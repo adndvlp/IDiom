@@ -17,7 +17,10 @@ for (const [locale, route, heading, status] of [
     assert.match(html, new RegExp(`<html[^>]* lang="${locale}"`));
     assert.match(html, /<nav[^>]*>[\s\S]*?IDiom[\s\S]*?<\/nav>/);
     assert.ok(html.includes(heading));
-    assert.ok(html.includes(status));
+    const index = JSON.parse(await readFile(join(output, route, 'navigation/cards.json'), 'utf8'));
+    const languages = new Set(Object.values(index).map(({languageId}) => languageId));
+    assert.equal(html.includes(status), languages.size === 0);
+    for (const id of languages) assert.ok(html.includes(`href="${baseUrl + route}apuntes/${id}/"`), id);
     assert.ok(html.includes(`rel="canonical" href="${url + baseUrl + route}"`));
     for (const [language, path] of [['es', ''], ['en', 'en/']]) {
       assert.ok(html.includes(`href="${url + baseUrl + path}" hreflang="${language}"`) ||
@@ -52,6 +55,7 @@ test(`estático ${baseUrl}: artefacto portable sin runtime de AllDoc`, async () 
     if (/\.(html|js|json|xml)$/.test(path)) {
       assert.doesNotMatch(await readFile(join(output, path), 'utf8'), /fixture-(?:ar|zh|ru)|Ficha de prueba|Paradigma de prueba/);
     }
-    assert.doesNotMatch(path, /(?:^|[/\\])(?:node_modules|practice|runtime|vendor)(?:[/\\]|$)|\.(?:wasm|onnx)$/i);
+    assert.doesNotMatch(path, /(?:^|[/\\])(?:node_modules|runtime|vendor)(?:[/\\]|$)|\.(?:wasm|onnx)$/i);
+    assert.doesNotMatch(path, /^(?:en[/\\])?practice(?:[/\\]|$)/i);
   }
 });

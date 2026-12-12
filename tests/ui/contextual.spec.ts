@@ -148,9 +148,15 @@ test('un cambio de idioma cancela la carga anterior y evita resultados obsoletos
   }
 });
 
-production('el sitio sin fichas revisadas muestra disponibilidad explícita', async ({page}) => {
+production('la consulta en producción indica si el catálogo tiene expresiones disponibles', async ({page}) => {
   await page.goto(`${base}en/`);
+  const hasLanguages = await page.getByRole('region', {name: 'Catalog', exact: true}).getByRole('link').count() > 0;
   const panel = await openContext(page, 'Contextual lookup');
-  await expect(panel.getByRole('status')).toHaveText('There are no published expressions to look up yet.');
-  await expect(panel.getByRole('button', {name: 'Look up in corpus'})).toHaveCount(0);
+  if (hasLanguages) {
+    await expect(panel.getByRole('button', {name: 'Look up in corpus'})).toBeDisabled();
+    await expect(panel.getByRole('combobox', {name: 'Studied language'})).toBeVisible();
+  } else {
+    await expect(panel.getByRole('status')).toHaveText('There are no published expressions to look up yet.');
+    await expect(panel.getByRole('button', {name: 'Look up in corpus'})).toHaveCount(0);
+  }
 });

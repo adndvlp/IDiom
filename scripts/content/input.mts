@@ -150,7 +150,8 @@ async function readDirectory<T>(dir: string, extension: '.json' | '.md', parse: 
   return records;
 }
 
-async function readLanguage(path: string, id: string): Promise<LanguageBundle> {
+export async function readLanguage(path: string, id: string): Promise<LanguageBundle> {
+  validName(id, idPattern, path);
   const names = await entries(path);
   const profilePath = join(path, 'profile.json');
   const profile = await readJson<LanguageProfile>(profilePath, 'profile');
@@ -248,8 +249,7 @@ export async function readContent(root: string): Promise<EditorialContent> {
   const languages: LanguageBundle[] = [];
   const languagesPath = join(root, 'languages');
   for (const name of await entries(languagesPath, true)) {
-    const id = validName(name, idPattern, languagesPath);
-    languages.push(await readLanguage(join(languagesPath, id), id));
+    languages.push(await readLanguage(join(languagesPath, name), name));
   }
   const ui: EditorialContent['ui'] = {};
   const localesPath = join(root, 'locales');
@@ -264,24 +264,33 @@ export async function readContent(root: string): Promise<EditorialContent> {
 
 export async function verifyAudioFiles(root: string, content: EditorialContent, published: ReadonlySet<string> = new Set()) {
   const files = new Map<string, Buffer>();
-  for (const {profile, audio} of content.languages) {
-    for (const asset of audio) {
-      let path = join(root, 'languages', profile.id);
-      const parts = asset.path.split('/');
-      try {
-        for (const segment of parts.slice(0, -1)) {
-          path = join(path, segment);
-          if (!(await lstat(path)).isDirectory()) throw new Error('el directorio debe ser regular');
-        }
-        path = join(path, parts.at(-1)!);
-        if (!(await lstat(path)).isFile()) throw new Error('se requiere un archivo de audio regular');
-        const bytes = await readFile(path);
-        const digest = createHash('sha256').update(bytes).digest('hex');
-        if (digest !== asset.sha256) throw new Error('SHA-256 no coincide');
-        if (published.has(`${profile.id}/${asset.id}`)) files.set(publicAudioPath(profile.id, asset), bytes);
-      } catch (error) {
-        throw new ContentError('asset', path, error instanceof Error ? error.message : String(error));
+  for (const language of content.languages) {
+    for (const [path, bytes] of await verifyLanguageAudioFiles(join(root, 'languages', language.profile.id), language, published)) {
+      files.set(path, bytes);
+    }
+  }
+  return files;
+}
+
+export async function verifyLanguageAudioFiles(directory: string, {profile, audio}: LanguageBundle,
+  published: ReadonlySet<string> = new Set()) {
+  const files = new Map<string, Buffer>();
+  for (const asset of audio) {
+    let path = directory;
+    const parts = asset.path.split('/');
+    try {
+      for (const segment of parts.slice(0, -1)) {
+        path = join(path, segment);
+        if (!(await lstat(path)).isDirectory()) throw new Error('el directorio debe ser regular');
       }
+      path = join(path, parts.at(-1)!);
+      if (!(await lstat(path)).isFile()) throw new Error('se requiere un archivo de audio regular');
+      const bytes = await readFile(path);
+      const digest = createHash('sha256').update(bytes).digest('hex');
+      if (digest !== asset.sha256) throw new Error('SHA-256 no coincide');
+      if (published.has(`${profile.id}/${asset.id}`)) files.set(publicAudioPath(profile.id, asset), bytes);
+    } catch (error) {
+      throw new ContentError('asset', path, error instanceof Error ? error.message : String(error));
     }
   }
   return files;

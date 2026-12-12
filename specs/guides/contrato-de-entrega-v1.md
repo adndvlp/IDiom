@@ -67,3 +67,17 @@ La entrega de mandarín usa el perfil `zh-hans`, la escritura simplificada `zh-H
 `npm run verify:publication` comprueba la entrega sin escribir archivos. `npm run verify:publication -- --input <directorio>` admite una copia aislada con la estructura de `content/`. Comprueba las revisiones, la disponibilidad bilingüe, las proyecciones de rutas, los índices y la integridad del audio. Con el perfil en borrador devuelve el estado pendiente y un código de salida distinto de cero. En CI, `--if-published` permite el estado pendiente durante la preparación y valida el bloque cuando se publica el perfil.
 
 El registro de estándar se incorpora mediante el contrato de P10. Si están pendientes la fuente o el permiso, la consulta conserva el aviso de cobertura pendiente. Ejercicios y traducción libre son capacidades independientes. [Verificación de P11](../verification/P11-piloto.md).
+
+## Integración por bloques P12
+
+Cada entrega comprende el árbol completo del idioma tal como quedaría con el bloque nuevo. Parte del directorio vigente del idioma y conserva sus fichas anteriores. El directorio de entrega contiene `profile.json` en su raíz. El SDD particular se entrega por separado bajo `specs/languages/<id>/`.
+
+```sh
+npm run content:verify-language -- <id> --delivery <directorio-del-idioma>
+```
+
+El verificador compone el candidato en memoria con el currículo, los locales y los demás idiomas del repositorio. Se puede elegir otra copia base con `--input <directorio-content>`. Comprueba el contrato común, las referencias, la integridad del audio, las rutas históricas y las revisiones de registros previamente publicados. El informe distingue los borradores y las fichas publicadas, las localizaciones vigentes y los locales con fallback, así como los audios verificados y las ediciones de estándares presentes en el candidato.
+
+Para trasladar una ficha conserva su ID y declara el grupo anterior. Para retirarla conserva el registro con su ruta histórica. Si cambias el texto, la anotación, las lecturas o la forma sintetizada de un original publicado, incrementa su revisión y actualiza las revisiones asociadas. Incorpora los bloques revisados dentro del directorio del idioma y conserva los cambios al currículo o a la plataforma como propuestas transversales.
+
+Las entregas se pueden verificar mientras el piloto está pendiente. La comprobación del candidato público exige P11 verificado antes de incluir idiomas adicionales. Cada idioma avanza por sus propios bloques revisados. Las ediciones de estándares pendientes conservan el estado previsto por P10. [Verificación de P12](../verification/P12-idiomas.md).

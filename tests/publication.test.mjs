@@ -1,12 +1,13 @@
 import assert from 'node:assert/strict';
 import {spawnSync} from 'node:child_process';
-import {mkdir, mkdtemp, rm, writeFile} from 'node:fs/promises';
+import {mkdtemp, rm} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
-import {dirname, join} from 'node:path';
+import {join} from 'node:path';
 import test from 'node:test';
 import {assessPilot} from '../scripts/content/publication.mts';
 import {compileContent} from '../src/domain/content/generate.mts';
 import {pilotCandidateFixture} from './fixtures/p11.mjs';
+import {writeContentFixture, writeFixtureFile, writeLanguageFixture} from './fixtures/content-files.mjs';
 
 const candidate = () => pilotCandidateFixture().content;
 
@@ -77,31 +78,10 @@ test('la CLI admite un candidato aislado, comprueba los bytes y distingue el bor
   const {content, media} = pilotCandidateFixture();
   const [language] = content.languages;
   const root = 'languages/zh-hans';
-  async function save(path, value) {
-    const file = join(input, path);
-    await mkdir(dirname(file), {recursive: true});
-    await writeFile(file, Buffer.isBuffer(value) || typeof value === 'string' ? value : JSON.stringify(value));
-  }
-  const md = (header, body = '') => `---\n${JSON.stringify(header)}\n---\n${body}`;
+  const save = (path, value) => writeFixtureFile(join(input, path), value);
   const run = (...args) => spawnSync(process.execPath, ['scripts/content/verify-publication.mts', '--input', input, ...args], {encoding: 'utf8'});
-  await Promise.all([
-    save('manifest.json', {schemaVersion: 1, locales: content.locales}),
-    save('curriculum/groups.json', content.groups),
-    save('curriculum/concepts.json', content.concepts),
-    save(`${root}/profile.json`, language.profile),
-    save(`${root}/sources.json`, language.sources),
-    save(`${root}/audio.json`, language.audio),
-    save(`${root}/publication.json`, language.publication),
-    ...language.cards.map((card) => save(`${root}/groups/${card.groupId}/${card.id}.md`, md(card))),
-    ...language.expressions.map((entry) => save(`${root}/expressions/${entry.id}.json`, entry)),
-    ...language.examples.map((example) => save(`${root}/examples/${example.id}.json`, example)),
-    ...language.cardLocalizations.map(({definition, ...header}) =>
-      save(`${root}/locales/${header.locale}/cards/${header.cardId}.md`, md(header,
-        `## ${header.locale === 'es' ? 'Definición' : 'Definition'}\n\n${definition}`))),
-    ...language.expressionLocalizations.map((entry) =>
-      save(`${root}/locales/${entry.locale}/expressions/${entry.expressionId}.json`, entry)),
-    ...Array.from(media, ([path, bytes]) => save(`${root}/${path}`, bytes)),
-  ]);
+  await writeContentFixture(input, {...content, languages: []});
+  await writeLanguageFixture(join(input, root), language, media);
   const ready = run();
   assert.equal(ready.status, 0, ready.stderr || ready.stdout);
   assert.match(ready.stdout, /Fichas bilingües: 1\. Archivos de muestra: 3/);
@@ -117,8 +97,9 @@ test('la CLI admite un candidato aislado, comprueba los bytes y distingue el bor
   assert.equal(wrongContract.status, 1);
   assert.match(wrongContract.stderr, /publication\.json/);
   await save(`${root}/publication.json`, language.publication);
-  await save(`${root}/profile.json`, {...language.profile, status: 'draft'});
-  await Promise.all(language.cards.map((card) => save(`${root}/groups/${card.groupId}/${card.id}.md`, md({...card, status: 'draft'}))));
+  language.profile.status = 'draft';
+  for (const card of language.cards) card.status = 'draft';
+  await writeLanguageFixture(join(input, root), language, media);
   assert.equal(run().status, 1);
   const pending = run('--if-published');
   assert.equal(pending.status, 0, pending.stderr);

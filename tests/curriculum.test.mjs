@@ -11,6 +11,14 @@ import {fixture} from './fixtures/p01.mjs';
 const load = () => readContent(resolve('content'));
 const json = (files, name) => JSON.parse(files.get(name));
 
+async function pendingPilot() {
+  const input = await load();
+  const profile = input.languages.find(({profile}) => profile.id === 'zh-hans').profile;
+  const language = {...fixture().languages[0], profile: {...profile, status: 'draft', groupOrder: []},
+    mappings: [], cards: [], expressions: [], sources: [], cardLocalizations: [], expressionLocalizations: []};
+  return {...input, languages: [language]};
+}
+
 function curricularKeys(source) {
   const table = source.split('## Ampliación común propuesta')[0];
   return table.split('\n').filter((row) => row.startsWith('| ') && row.includes('(`'))
@@ -42,7 +50,7 @@ test('el validador rechaza un núcleo incompleto y ciclos de prerrequisitos', as
 });
 
 test('el piloto y la prioridad aparecen como planificación sin rutas ni fichas públicas', async () => {
-  const input = await load();
+  const input = await pendingPilot();
   const files = compileContent(input);
   const pilot = input.languages.find(({profile}) => profile.id === 'zh-hans').profile;
   assert.equal(pilot.tag, 'zh-Hans');
@@ -109,7 +117,7 @@ test('el orden editorial es independiente de una estimación con empates y de lo
 });
 
 test('una ausencia explícita necesita una nota y se distingue de un mapeo pendiente', async () => {
-  const input = await load();
+  const input = await pendingPilot();
   const [pilot] = input.languages;
   pilot.mappings.push({conceptId: 'pronouns/third-person-neuter', relation: 'not-applicable', cardIds: [], noteKey: 'fixture-note'});
   assert.throws(() => validateContent(input), {code: 'mapping'});

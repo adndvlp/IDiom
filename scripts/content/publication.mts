@@ -6,7 +6,7 @@ import type {AudioAsset, Card, CardKey, EditorialContent, LanguageBundle} from '
 import type {CorpusEntry} from '../../src/domain/contextual/types.mts';
 import type {SearchDocument} from '../../src/domain/navigation/types.mts';
 
-const pilotId = 'zh-hans';
+export const pilotId = 'zh-hans';
 const pilotLocales = ['es', 'en'] as const;
 const mounts = ['/', '/IDiom/'];
 type IssueCode = 'profile' | 'block' | 'locale' | 'audio' | 'artifact';
