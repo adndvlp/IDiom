@@ -1,0 +1,35 @@
+{
+  "id": "noun-ren",
+  "languageId": "zh-hans",
+  "text": "人",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "rén"
+    },
+    {
+      "system": "pinyin",
+      "value": "rén",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "人",
+      "kind": "word",
+      "pos": "noun",
+      "lemmaId": "person"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "msu-family-occupations",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

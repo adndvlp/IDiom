@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-zai",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "estar en",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "estar en",
+      "kind": "meaning"
+    }
+  ]
+}

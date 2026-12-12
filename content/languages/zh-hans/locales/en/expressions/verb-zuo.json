@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-zuo",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "do / make",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "do / make",
+      "kind": "meaning"
+    }
+  ]
+}

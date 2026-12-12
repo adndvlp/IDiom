@@ -1,0 +1,13 @@
+{
+  "id": "third-person-three-groups",
+  "expressionIds": [
+    "they-mixed-drink-tea",
+    "they-women-drink-tea",
+    "they-animals-drink-water"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "chingram-personal-pronouns"
+  ],
+  "revision": 1
+}

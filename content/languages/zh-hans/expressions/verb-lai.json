@@ -1,0 +1,35 @@
+{
+  "id": "verb-lai",
+  "languageId": "zh-hans",
+  "text": "来",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "lái"
+    },
+    {
+      "system": "pinyin",
+      "value": "lái",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "来",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "come"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "msu-daily-actions",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

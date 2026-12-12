@@ -1,0 +1,11 @@
+{
+  "id": "person-origin",
+  "expressionIds": [
+    "we-are-from-mexico"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "msu-family-occupations"
+  ],
+  "revision": 1
+}

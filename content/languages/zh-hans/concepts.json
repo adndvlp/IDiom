@@ -98,5 +98,56 @@
     "order": 1,
     "kind": "dialogue",
     "intent": "Presentación: saludo, nombre, edad, residencia"
+  },
+  {
+    "id": "personal-pronoun-table",
+    "groupId": "pronouns",
+    "prerequisites": [
+      "pronouns/third-person-plural",
+      "pronouns/second-person-plural"
+    ],
+    "order": 9,
+    "kind": "paradigm",
+    "intent": "Tabla de pronombres personales"
+  },
+  {
+    "id": "come",
+    "groupId": "verbs",
+    "prerequisites": [
+      "verbs/go"
+    ],
+    "order": 9,
+    "kind": "lexeme",
+    "intent": "Venir · 来"
+  },
+  {
+    "id": "live",
+    "groupId": "verbs",
+    "prerequisites": [
+      "hello-world/give-residence"
+    ],
+    "order": 10,
+    "kind": "lexeme",
+    "intent": "Vivir o residir · 住"
+  },
+  {
+    "id": "call-name",
+    "groupId": "verbs",
+    "prerequisites": [
+      "hello-world/give-name"
+    ],
+    "order": 11,
+    "kind": "lexeme",
+    "intent": "Llamarse · 叫"
+  },
+  {
+    "id": "location-zai",
+    "groupId": "verbs",
+    "prerequisites": [
+      "verbs/be-identity"
+    ],
+    "order": 12,
+    "kind": "lexeme",
+    "intent": "Estar en · 在"
   }
 ]

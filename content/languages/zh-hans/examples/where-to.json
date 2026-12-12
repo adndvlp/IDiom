@@ -1,0 +1,12 @@
+{
+  "id": "where-to",
+  "expressionIds": [
+    "where-are-you-going",
+    "i-go-to-beijing"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "msu-daily-actions"
+  ],
+  "revision": 1
+}

@@ -1172,3 +1172,17 @@ La propuesta editorial identifica afinidad temática entre la tarea inicial de i
 El corpus mínimo P11 propuesto se identifica en el informe adjunto: `ni-hao`, `residence-mexico` del ejemplo `intro-full` y `tone-ma1`–`tone-ma4`. Son IDs de expresiones, no de audio. No se dispone de grabaciones autorizadas ni evaluación auditiva competente. Todas las expresiones mantienen `audioIds: []`; cuatro contrastes aislados tienen `synthesis: null` para evitar presentar la voz automática como referencia del contraste. En las demás, la síntesis del dispositivo queda sujeta a disponibilidad y reglas de plataforma; no se declara síntesis validada. No se incluyen `audio.json`, `publication.json` ni `media/` ficticios. La licencia del contenido propio sigue sujeta a la decisión del titular; no se trasladan licencias de terceros a la obra nueva.
 
 La validación del repositorio y los pendientes constan en el [registro de integración](../verification/P11-zh-hans-B01.md). La revisión humana del original y las traducciones, la acreditación de derechos y las muestras P11 siguen pendientes. El archivo `informe-b01.md` del ZIP conserva la evidencia del borrador anterior a la integración.
+
+## 10. Entrega editorial B02a
+
+B02a integra 25 de las 70 fichas previstas para B02. El catálogo de mandarín reúne 47 fichas en borrador. Se añadieron los grupos de pronombres, verbos y sustantivos al perfil, cada uno con ficha introductoria.
+
+| Grupo | Fichas de B02a |
+|---|---|
+| Pronombres (10) | `pronouns-overview`, `first-person-singular`, `second-person-singular`, `third-person-masculine`, `third-person-feminine`, `third-person-neuter`, `first-person-plural`, `second-person-plural`, `third-person-plural`, `personal-pronoun-table` |
+| Verbos (13) | `verbs-overview`, `be-identity`, `have`, `do-make`, `say`, `like`, `go`, `eat`, `drink`, `come`, `live`, `call-name`, `location-zai` |
+| Sustantivos (2) | `nouns-overview`, `person` |
+
+Las 25 intenciones del currículo común ya tienen mapeo editorial en el borrador. Los mapeos de 他 y 她 son funcionales. El de 它 es parcial y se ampliará con `demonstratives` cuando se integre esa ficha. La tabla reúne 12 formas de pronombre y los ejemplos aprovechan los saludos, nombres y respuestas de B01.
+
+Las próximas entregas completan los sustantivos pendientes junto con los números, clasificadores y estructuras que los necesitan. `pronoun-subject-object` se desarrolla cuando esté disponible `basic-svo`. La publicación de estos borradores requiere revisión lingüística y localizada, y el piloto conserva sus condiciones de salida. [Registro de B02a](../verification/P12-zh-hans-B02a.md).

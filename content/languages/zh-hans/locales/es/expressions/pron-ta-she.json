@@ -1,0 +1,16 @@
+{
+  "expressionId": "pron-ta-she",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ella",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ella",
+      "kind": "meaning"
+    }
+  ]
+}

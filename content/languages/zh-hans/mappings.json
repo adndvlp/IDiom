@@ -54,5 +54,127 @@
     "cardIds": [
       "give-residence"
     ]
+  },
+  {
+    "conceptId": "pronouns/first-person-singular",
+    "relation": "direct",
+    "cardIds": [
+      "first-person-singular"
+    ]
+  },
+  {
+    "conceptId": "pronouns/second-person-singular",
+    "relation": "direct",
+    "cardIds": [
+      "second-person-singular"
+    ]
+  },
+  {
+    "conceptId": "pronouns/third-person-masculine",
+    "relation": "functional",
+    "cardIds": [
+      "third-person-masculine"
+    ],
+    "noteKey": "map-third-person-masculine"
+  },
+  {
+    "conceptId": "pronouns/third-person-feminine",
+    "relation": "functional",
+    "cardIds": [
+      "third-person-feminine"
+    ],
+    "noteKey": "map-third-person-feminine"
+  },
+  {
+    "conceptId": "pronouns/third-person-neuter",
+    "relation": "partial",
+    "cardIds": [
+      "third-person-neuter"
+    ],
+    "noteKey": "map-third-person-neuter"
+  },
+  {
+    "conceptId": "pronouns/first-person-plural",
+    "relation": "direct",
+    "cardIds": [
+      "first-person-plural"
+    ]
+  },
+  {
+    "conceptId": "pronouns/second-person-plural",
+    "relation": "direct",
+    "cardIds": [
+      "second-person-plural"
+    ]
+  },
+  {
+    "conceptId": "pronouns/third-person-plural",
+    "relation": "direct",
+    "cardIds": [
+      "third-person-plural"
+    ]
+  },
+  {
+    "conceptId": "verbs/be-identity",
+    "relation": "direct",
+    "cardIds": [
+      "be-identity"
+    ]
+  },
+  {
+    "conceptId": "verbs/have",
+    "relation": "direct",
+    "cardIds": [
+      "have"
+    ]
+  },
+  {
+    "conceptId": "verbs/do-make",
+    "relation": "direct",
+    "cardIds": [
+      "do-make"
+    ]
+  },
+  {
+    "conceptId": "verbs/say",
+    "relation": "direct",
+    "cardIds": [
+      "say"
+    ]
+  },
+  {
+    "conceptId": "verbs/like",
+    "relation": "direct",
+    "cardIds": [
+      "like"
+    ]
+  },
+  {
+    "conceptId": "verbs/go",
+    "relation": "direct",
+    "cardIds": [
+      "go"
+    ]
+  },
+  {
+    "conceptId": "verbs/eat",
+    "relation": "direct",
+    "cardIds": [
+      "eat"
+    ]
+  },
+  {
+    "conceptId": "verbs/drink",
+    "relation": "direct",
+    "cardIds": [
+      "drink"
+    ]
+  },
+  {
+    "conceptId": "nouns/person",
+    "relation": "direct",
+    "cardIds": [
+      "person"
+    ]
   }
 ]

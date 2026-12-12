@@ -1,0 +1,8 @@
+{
+  "exampleId": "identify-by-role",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Ocupación y estado",
+  "explanation": "老师 y 学生 nombran ocupaciones o papeles. 很好 describe cómo está alguien y forma su propio predicado."
+}

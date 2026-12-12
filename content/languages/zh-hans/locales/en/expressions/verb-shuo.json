@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-shuo",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "say / speak",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "say / speak",
+      "kind": "meaning"
+    }
+  ]
+}

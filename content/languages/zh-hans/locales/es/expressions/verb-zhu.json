@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-zhu",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "vivir / residir",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "vivir / residir",
+      "kind": "meaning"
+    }
+  ]
+}

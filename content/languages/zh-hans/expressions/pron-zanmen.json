@@ -1,0 +1,39 @@
+{
+  "id": "pron-zanmen",
+  "languageId": "zh-hans",
+  "text": "咱们",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "zánmen"
+    },
+    {
+      "system": "pinyin",
+      "value": "zánmen",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "咱们",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "first-person-plural",
+      "features": {
+        "person": "first",
+        "number": "plural"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-personal-pronouns",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "informal"
+}

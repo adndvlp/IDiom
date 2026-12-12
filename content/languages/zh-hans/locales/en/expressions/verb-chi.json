@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-chi",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "eat",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "eat",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "pron-ta-he",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "él",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "él",
+      "kind": "meaning"
+    }
+  ]
+}

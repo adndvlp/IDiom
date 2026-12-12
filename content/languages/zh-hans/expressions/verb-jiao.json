@@ -1,0 +1,35 @@
+{
+  "id": "verb-jiao",
+  "languageId": "zh-hans",
+  "text": "叫",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "jiào"
+    },
+    {
+      "system": "pinyin",
+      "value": "jiào",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "叫",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "call-name"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "msu-first-contact",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

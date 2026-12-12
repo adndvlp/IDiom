@@ -1,0 +1,16 @@
+{
+  "expressionId": "pron-nin",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "usted",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "usted",
+      "kind": "meaning"
+    }
+  ]
+}

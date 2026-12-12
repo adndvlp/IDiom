@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-shi",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ser",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ser",
+      "kind": "meaning"
+    }
+  ]
+}

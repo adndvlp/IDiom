@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-xihuan",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "like",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "like",
+      "kind": "meaning"
+    }
+  ]
+}

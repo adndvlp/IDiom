@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-you",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "have",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "have",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "we-like-beijing",
+  "languageId": "zh-hans",
+  "text": "我们喜欢北京。",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Wǒmen xǐhuan Běijīng."
+    },
+    {
+      "system": "pinyin",
+      "value": "wǒmen",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "xǐhuan",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "Běijīng",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "我们",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "first-person-plural",
+      "features": {
+        "person": "first",
+        "number": "plural"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "喜欢",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "like"
+    },
+    {
+      "id": "s3",
+      "text": "北京",
+      "kind": "word",
+      "pos": "proper-noun"
+    },
+    {
+      "id": "s4",
+      "text": "。",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "msu-phone",
+    "pinyin-gbt-16159-2012",
+    "chingram-personal-pronouns",
+    "binus-zhu"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

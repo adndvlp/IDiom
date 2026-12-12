@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-zai",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "be in / at",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "be in / at",
+      "kind": "meaning"
+    }
+  ]
+}

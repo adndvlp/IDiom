@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-lai",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "venir",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "venir",
+      "kind": "meaning"
+    }
+  ]
+}

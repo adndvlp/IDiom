@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-zhu",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "live / reside",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "live / reside",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "i-am-also-a-teacher",
+  "languageId": "zh-hans",
+  "text": "我也是老师。",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Wǒ yě shì lǎoshī."
+    },
+    {
+      "system": "pinyin",
+      "value": "wǒ",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "yě",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "shì",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "lǎoshī",
+      "segmentIds": [
+        "s4"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "我",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "first-person-singular",
+      "features": {
+        "person": "first",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "也",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s3",
+      "text": "是",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "be-identity"
+    },
+    {
+      "id": "s4",
+      "text": "老师",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s5",
+      "text": "。",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "msu-family-occupations",
+    "pinyin-gbt-16159-2012",
+    "chingram-personal-pronouns",
+    "msu-first-contact"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

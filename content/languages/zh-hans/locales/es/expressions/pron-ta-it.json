@@ -1,0 +1,16 @@
+{
+  "expressionId": "pron-ta-it",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "referente no humano",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "referente no humano",
+      "kind": "meaning"
+    }
+  ]
+}

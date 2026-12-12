@@ -1,0 +1,16 @@
+{
+  "expressionId": "pron-wo",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "yo / me",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "yo / me",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "you-all-live-beijing",
+  "languageId": "zh-hans",
+  "text": "你们也住在北京吗？",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Nǐmen yě zhù zài Běijīng ma?"
+    },
+    {
+      "system": "pinyin",
+      "value": "nǐmen",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "yě",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "zhù",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "zài",
+      "segmentIds": [
+        "s4"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "Běijīng",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "ma",
+      "segmentIds": [
+        "s6"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "你们",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "second-person-plural",
+      "features": {
+        "person": "second",
+        "number": "plural"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "也",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s3",
+      "text": "住",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "live"
+    },
+    {
+      "id": "s4",
+      "text": "在",
+      "kind": "word",
+      "pos": "adposition"
+    },
+    {
+      "id": "s5",
+      "text": "北京",
+      "kind": "word",
+      "pos": "proper-noun"
+    },
+    {
+      "id": "s6",
+      "text": "吗",
+      "kind": "word",
+      "pos": "particle"
+    },
+    {
+      "id": "s7",
+      "text": "？",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-personal-pronouns",
+    "pinyin-gbt-16159-2012",
+    "msu-first-contact",
+    "binus-zhu"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

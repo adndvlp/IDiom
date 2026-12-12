@@ -1,0 +1,16 @@
+{
+  "expressionId": "pron-ni",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "tú / te",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "tú / te",
+      "kind": "meaning"
+    }
+  ]
+}

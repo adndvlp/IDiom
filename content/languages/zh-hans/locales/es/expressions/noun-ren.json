@@ -1,0 +1,16 @@
+{
+  "expressionId": "noun-ren",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "persona",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "persona",
+      "kind": "meaning"
+    }
+  ]
+}

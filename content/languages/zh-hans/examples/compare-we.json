@@ -1,0 +1,12 @@
+{
+  "id": "compare-we",
+  "expressionIds": [
+    "we-go-tomorrow",
+    "lets-go-together"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "chingram-personal-pronouns"
+  ],
+  "revision": 1
+}

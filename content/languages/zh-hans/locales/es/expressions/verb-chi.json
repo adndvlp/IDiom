@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-chi",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "comer",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "comer",
+      "kind": "meaning"
+    }
+  ]
+}

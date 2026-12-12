@@ -1,0 +1,72 @@
+{
+  "id": "i-do-homework",
+  "languageId": "zh-hans",
+  "text": "我做作业。",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Wǒ zuò zuòyè."
+    },
+    {
+      "system": "pinyin",
+      "value": "wǒ",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "zuò",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "zuòyè",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "我",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "first-person-singular",
+      "features": {
+        "person": "first",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "做",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "do-make"
+    },
+    {
+      "id": "s3",
+      "text": "作业",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s4",
+      "text": "。",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "msu-daily-actions",
+    "pinyin-gbt-16159-2012",
+    "chingram-personal-pronouns"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

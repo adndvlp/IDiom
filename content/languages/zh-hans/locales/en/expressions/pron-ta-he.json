@@ -1,0 +1,16 @@
+{
+  "expressionId": "pron-ta-he",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "he / him",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "he / him",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "say-a-language-or-content",
+  "expressionIds": [
+    "she-speaks-chinese",
+    "what-are-you-saying"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "msu-daily-actions"
+  ],
+  "revision": 1
+}

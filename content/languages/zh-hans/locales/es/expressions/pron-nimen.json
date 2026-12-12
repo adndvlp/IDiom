@@ -1,0 +1,16 @@
+{
+  "expressionId": "pron-nimen",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ustedes / vosotros",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ustedes / vosotros",
+      "kind": "meaning"
+    }
+  ]
+}

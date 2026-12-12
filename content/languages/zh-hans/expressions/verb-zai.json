@@ -1,0 +1,35 @@
+{
+  "id": "verb-zai",
+  "languageId": "zh-hans",
+  "text": "在",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "zài"
+    },
+    {
+      "system": "pinyin",
+      "value": "zài",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "在",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "location-zai"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-location-words",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

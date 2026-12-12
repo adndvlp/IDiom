@@ -1,0 +1,16 @@
+{
+  "expressionId": "pron-tamen-she",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "they / them",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "they / them",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "verb-shuo",
+  "languageId": "zh-hans",
+  "text": "说",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "shuō"
+    },
+    {
+      "system": "pinyin",
+      "value": "shuō",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "说",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "say"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "msu-daily-actions",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

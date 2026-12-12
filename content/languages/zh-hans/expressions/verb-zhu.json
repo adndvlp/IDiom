@@ -1,0 +1,35 @@
+{
+  "id": "verb-zhu",
+  "languageId": "zh-hans",
+  "text": "住",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "zhù"
+    },
+    {
+      "system": "pinyin",
+      "value": "zhù",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "住",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "live"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "binus-zhu",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

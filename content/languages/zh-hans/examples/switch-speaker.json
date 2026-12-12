@@ -1,0 +1,13 @@
+{
+  "id": "switch-speaker",
+  "expressionIds": [
+    "name-andres",
+    "ni-ne",
+    "name-maria"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "chingram-personal-pronouns"
+  ],
+  "revision": 1
+}

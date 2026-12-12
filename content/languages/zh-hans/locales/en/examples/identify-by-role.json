@@ -1,0 +1,8 @@
+{
+  "exampleId": "identify-by-role",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Occupation and state",
+  "explanation": "老师 and 学生 identify roles. 很好 describes how someone is and serves as its own predicate."
+}

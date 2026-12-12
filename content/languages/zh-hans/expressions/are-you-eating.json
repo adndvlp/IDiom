@@ -1,0 +1,86 @@
+{
+  "id": "are-you-eating",
+  "languageId": "zh-hans",
+  "text": "你吃饭吗？",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Nǐ chī fàn ma?"
+    },
+    {
+      "system": "pinyin",
+      "value": "nǐ",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "chī",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "fàn",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "ma",
+      "segmentIds": [
+        "s4"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "你",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "second-person-singular",
+      "features": {
+        "person": "second",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "吃",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "eat"
+    },
+    {
+      "id": "s3",
+      "text": "饭",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s4",
+      "text": "吗",
+      "kind": "word",
+      "pos": "particle"
+    },
+    {
+      "id": "s5",
+      "text": "？",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "msu-food-and-drink",
+    "pinyin-gbt-16159-2012",
+    "chingram-personal-pronouns",
+    "msu-first-contact"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

@@ -1,0 +1,8 @@
+{
+  "exampleId": "switch-speaker",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Quién habla ahora",
+  "explanation": "A se presenta y pasa el turno a B con 你呢. Cuando B responde, 我 se refiere a B."
+}

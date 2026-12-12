@@ -1,0 +1,12 @@
+{
+  "id": "taste-and-preference",
+  "expressionIds": [
+    "i-like-drinking-tea",
+    "we-like-beijing"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "msu-phone"
+  ],
+  "revision": 1
+}

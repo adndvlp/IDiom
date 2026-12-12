@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-jiao",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "llamarse",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "llamarse",
+      "kind": "meaning"
+    }
+  ]
+}

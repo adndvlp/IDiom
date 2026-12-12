@@ -1,0 +1,8 @@
+{
+  "exampleId": "switch-speaker",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Who is speaking now",
+  "explanation": "A gives a name and passes the turn to B with 你呢. When B replies, 我 refers to B."
+}

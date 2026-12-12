@@ -1,0 +1,16 @@
+{
+  "expressionId": "pron-zanmen",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "we, including you",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "we, including you",
+      "kind": "meaning"
+    }
+  ]
+}

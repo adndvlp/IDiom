@@ -1,0 +1,35 @@
+{
+  "id": "verb-he",
+  "languageId": "zh-hans",
+  "text": "喝",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "hē"
+    },
+    {
+      "system": "pinyin",
+      "value": "hē",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "喝",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "drink"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "msu-food-and-drink",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

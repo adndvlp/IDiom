@@ -1,0 +1,12 @@
+{
+  "id": "singular-third-person-location",
+  "expressionIds": [
+    "he-lives",
+    "she-also-lives"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "chingram-personal-pronouns"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,35 @@
+{
+  "id": "verb-shi",
+  "languageId": "zh-hans",
+  "text": "是",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "shì"
+    },
+    {
+      "system": "pinyin",
+      "value": "shì",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "是",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "be-identity"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "msu-family-occupations",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

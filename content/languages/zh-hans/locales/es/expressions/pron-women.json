@@ -1,0 +1,16 @@
+{
+  "expressionId": "pron-women",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "nosotros / nosotras",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "nosotros / nosotras",
+      "kind": "meaning"
+    }
+  ]
+}

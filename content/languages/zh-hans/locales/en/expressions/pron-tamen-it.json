@@ -1,0 +1,16 @@
+{
+  "expressionId": "pron-tamen-it",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "they / them (non-human)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "they / them (non-human)",
+      "kind": "meaning"
+    }
+  ]
+}

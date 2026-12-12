@@ -1,0 +1,11 @@
+{
+  "id": "a-rabbit-drinks",
+  "expressionIds": [
+    "it-drinks-water"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "chingram-personal-pronouns"
+  ],
+  "revision": 1
+}

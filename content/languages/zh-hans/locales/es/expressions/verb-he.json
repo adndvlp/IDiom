@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-he",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "beber",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "beber",
+      "kind": "meaning"
+    }
+  ]
+}

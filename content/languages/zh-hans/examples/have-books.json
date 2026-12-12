@@ -1,0 +1,12 @@
+{
+  "id": "have-books",
+  "expressionIds": [
+    "i-have-two-books",
+    "i-have-no-books"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "msu-family-occupations"
+  ],
+  "revision": 1
+}

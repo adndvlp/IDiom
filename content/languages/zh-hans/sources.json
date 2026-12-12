@@ -208,5 +208,65 @@
     "checkedAt": "2026-12-12",
     "scope": "P. impresa 6 (PDF 18), fórmulas de bienestar, 呢, 也, agradecimiento, saludo y despedida.",
     "evidence": "Extracción textual consultada; captura PDF 18 no disponible. Fuente de contraste, no se reproduce diálogo ni canción."
+  },
+  {
+    "id": "chingram-personal-pronouns",
+    "title": "ChinGram: Personal pronouns",
+    "url": "https://chingram.upol.cz/grammar/personal-pronouns",
+    "author": "ChinGram / Palacký University",
+    "checkedAt": "2026-12-12",
+    "scope": "Referencia de los pronombres personales, las grafías de tā y tāmen y el contraste entre 我们 y 咱们.",
+    "evidence": "Consultado en el sitio institucional para contrastar patrones y redactar ejemplos propios.",
+    "license": "Referencia bibliográfica. Consulta del texto en el sitio institucional."
+  },
+  {
+    "id": "chingram-grammar-basics",
+    "title": "ChinGram: Grammar Basics",
+    "url": "https://chingram.upol.cz/grammar-basics",
+    "author": "ChinGram / Palacký University",
+    "checkedAt": "2026-12-12",
+    "scope": "Referencia sobre el orden de palabras y las propiedades de sustantivos y verbos.",
+    "evidence": "Consultado en el sitio institucional para contrastar patrones y redactar ejemplos propios.",
+    "license": "Referencia bibliográfica. Consulta del texto en el sitio institucional."
+  },
+  {
+    "id": "chingram-location-words",
+    "title": "ChinGram: Location words",
+    "url": "https://chingram.upol.cz/grammar/location-words",
+    "author": "ChinGram / Palacký University",
+    "checkedAt": "2026-12-12",
+    "scope": "Usos de 在 como verbo de ubicación y en frases preposicionales.",
+    "evidence": "Consultado en el sitio institucional para contrastar patrones y redactar ejemplos propios.",
+    "license": "Referencia bibliográfica. Consulta del texto en el sitio institucional."
+  },
+  {
+    "id": "msu-family-occupations",
+    "title": "Elementary Chinese I: Talking About Family Members",
+    "url": "https://openbooks.lib.msu.edu/chs101/open/download?type=pdf#page=62",
+    "author": "Wenying Zhou / Michigan State University Libraries",
+    "checkedAt": "2026-12-12",
+    "scope": "Lección 2, diálogo 2 y notas sobre 有, 没有, predicados con 是, ocupaciones y procedencia.",
+    "evidence": "Consultado en el sitio institucional para contrastar patrones y redactar ejemplos propios.",
+    "license": "CC BY-NC 4.0, con excepciones. Referencia bibliográfica."
+  },
+  {
+    "id": "msu-daily-actions",
+    "title": "Elementary Chinese II: 起床以后",
+    "url": "https://openbooks.lib.msu.edu/chs102/chapter/lesson-8-dialogue-1/",
+    "author": "Wenying Zhou / Michigan State University Libraries",
+    "checkedAt": "2026-12-12",
+    "scope": "Lección 8, diálogo 1. Usos de 做, 说, 去 y 来 en frases cotidianas.",
+    "evidence": "Consultado en el sitio institucional para contrastar patrones y redactar ejemplos propios.",
+    "license": "CC BY-NC 4.0, con excepciones. Referencia bibliográfica."
+  },
+  {
+    "id": "msu-food-and-drink",
+    "title": "Elementary Chinese I: Eating and Drinking",
+    "url": "https://openbooks.lib.msu.edu/chs101/open/download?type=print_pdf#page=109",
+    "author": "Wenying Zhou / Michigan State University Libraries",
+    "checkedAt": "2026-12-12",
+    "scope": "Lección 5. Usos de 吃 y 喝 y vocabulario de comidas y bebidas.",
+    "evidence": "Consultado en el sitio institucional para contrastar patrones y redactar ejemplos propios.",
+    "license": "CC BY-NC 4.0, con excepciones. Referencia bibliográfica."
   }
 ]

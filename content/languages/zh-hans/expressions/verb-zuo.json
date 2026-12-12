@@ -1,0 +1,35 @@
+{
+  "id": "verb-zuo",
+  "languageId": "zh-hans",
+  "text": "做",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "zuò"
+    },
+    {
+      "system": "pinyin",
+      "value": "zuò",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "做",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "do-make"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "msu-daily-actions",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}
