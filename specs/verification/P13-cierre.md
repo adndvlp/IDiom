@@ -16,9 +16,9 @@ El workflow existente conserva la verificación de borradores y añade publicaci
 
 `verify:dependencies` verificó 1 178 versiones con licencias inventariadas. El comando de SBOM produjo un documento SPDX 2.3 con 1 179 entradas, incluido el proyecto.
 
-OSV-Scanner 2.7.1 examinó las 1 178 dependencias detectadas en el lockfile usando la base pública de npm, descargada por GET. La ejecución del escáner con `--offline --no-resolve` usó solamente el archivo local y la copia de avisos. [Versión del escáner](https://github.com/google/osv-scanner/releases/tag/v2.7.1), [modo offline](https://google.github.io/osv-scanner/usage/offline-mode/). Los hashes del lockfile y de la base están en el [registro de auditoría](../dependencies/release-audit.json). El SHA-256 del ejecutable macOS arm64 fue `b22c02877a811c8f78956e8643efa554932b7378f590d13f8e97d4e9448a29f3` y coincidió con la suma publicada.
+OSV-Scanner 2.7.1 examinó las 1 178 dependencias detectadas en el lockfile usando la base pública de npm, descargada por GET. La ejecución del escáner con `--offline --no-resolve` usó solamente el archivo local y la copia de avisos. [Versión del escáner](https://github.com/google/osv-scanner/releases/tag/v2.7.1), [modo offline](https://google.github.io/osv-scanner/usage/offline-mode/). El lockfile original tenía SHA-256 `740fbc07eb15e1137a89aa595ed44dfbc31f4f306bfcec99a5eecf213fa59534`. El SHA-256 del ejecutable macOS arm64 fue `b22c02877a811c8f78956e8643efa554932b7378f590d13f8e97d4e9448a29f3` y coincidió con la suma publicada.
 
-La base reportó **ocho avisos** sobre cuatro versiones, con dos de severidad alta, cinco media y uno baja. `npm ls --omit=dev` situó `serialize-javascript` en plugins de empaquetado y minificación, y `uuid` en SockJS del servidor de desarrollo. Sigue pendiente evaluar la exposición del artefacto y documentar las mitigaciones.
+La base reportó **ocho avisos** sobre cuatro versiones, con dos de severidad alta, cinco media y uno baja. `npm ls --omit=dev` situó `serialize-javascript` en plugins de empaquetado y minificación, y `uuid` en SockJS del servidor de desarrollo. El [seguimiento de seguridad](P13-seguridad.md) registra las correcciones y el escaneo del lockfile posterior.
 
 | Dependencia | Avisos y puntuación OSV | Versión con correcciones indicada por OSV |
 | --- | --- | --- |
@@ -36,7 +36,7 @@ La base reportó **ocho avisos** sobre cuatro versiones, con dos de severidad al
 | D09–D12 | [Render](P05-render.md) y [audio](P06-audio.md), localización versionada y validación de medios. Continúan pendientes las revisiones lingüísticas y de pronunciación de los recursos reales. |
 | D13 | [Consulta contextual](P07-contextual.md) y [traducción libre](P08-libre.md). El manifiesto expone cero direcciones acreditadas. |
 | D14–D17 | [Navegación](P03-navegacion.md), [ejercicios](P09-ejercicios.md) y [estándares](P10-estandares.md). Biblioteca y progreso locales, uso sin cuenta y práctica opcional. |
-| D18–D19 | CI, revisión de licencias y auditoría local de P13, con [procedimiento de contribución](../../CONTRIBUTING.md). Registro de derechos, textos de licencia y revisión de avisos pendientes. |
+| D18–D19 | CI, revisión de licencias y auditoría local de P13, con [procedimiento de contribución](../../CONTRIBUTING.md). Registro de derechos y textos de licencia pendientes. |
 | D20 | [Estándares](P10-estandares.md) y [piloto](P11-piloto.md). Implementación verificada con datos sintéticos. Registro oficial y permisos pendientes del contenido real. |
 
 ## Pruebas
@@ -61,5 +61,4 @@ En la primera pasada, WebKit mostró un fallo intermitente al pulsar un enlace d
 
 - Entrega editorial bilingüe y audio revisado del piloto P11. Los estándares y las ampliaciones requieren sus propios recursos externos.
 - Acreditación de derechos de distribución y textos de licencia aplicables al código, contenido, audio y terceros.
-- Revisión de seguridad de los ocho avisos del lockfile.
 - Ejecución del workflow en GitHub y comprobación de las rutas y los recursos desde el dominio publicado.

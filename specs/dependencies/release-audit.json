@@ -1,8 +1,8 @@
 {
-  "lockfileSha256": "740fbc07eb15e1137a89aa595ed44dfbc31f4f306bfcec99a5eecf213fa59534",
-  "status": "pending",
+  "lockfileSha256": "d9e77f5eac2e918fc8557a2b8284b63481d999235b83fc23bf58fa789f9474d7",
+  "status": "reviewed",
   "unmitigatedCritical": 0,
-  "evidence": "specs/verification/P13-cierre.md",
+  "evidence": "specs/verification/P13-seguridad.md",
   "scanner": "OSV-Scanner 2.7.1",
   "scannedAt": "2026-12-12",
   "npmDatabaseSha256": "56375157c9584e89b19d34ab69df79de7a1e265b2c64594bdfd1f7a4c3ed1c03"
