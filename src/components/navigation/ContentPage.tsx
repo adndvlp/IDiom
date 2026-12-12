@@ -110,10 +110,9 @@ export default function ContentPage({page, language}: {page: NavigationPage; lan
       <meta property="og:url" content={siteConfig.url + page.path}/>
       <meta property="og:locale" content={locale}/>
       {(page.kind === 'fallback' || page.kind === 'retired') && <meta name="robots" content="noindex"/>}
-      {page.kind === 'card' && <>
-        <link rel="alternate" hrefLang={locale} href={siteConfig.url + page.path}/>
-        {page.alternates?.map((item) => <link key={item.locale} rel="alternate" hrefLang={item.locale} href={siteConfig.url + item.path}/>)}
-      </>}
+      {page.kind === 'card' && <link rel="alternate" hrefLang={locale} href={siteConfig.url + page.path}/>}
+      {page.kind === 'card' && page.alternates?.map((item) =>
+        <link key={item.locale} rel="alternate" hrefLang={item.locale} href={siteConfig.url + item.path}/>)}
     </Head>
     <div className={'idiom-reading-layout' + (language ? ' idiom-has-sidebar' : '')}>
       {language && <Sidebar key={page.path} language={language} groupId={groupId} cardKey={'card' in page ? page.card.key : undefined}/>}

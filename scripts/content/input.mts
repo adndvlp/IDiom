@@ -10,7 +10,7 @@ import type {StandardsRegistry} from '../../src/domain/standards/types.mts';
 import type {
   AudioAsset, Card, CardLocalization, ConceptMapping, ContentManifest, EditorialContent, Example,
   ExampleLocalization, Expression, ExpressionLocalization, Group, LanguageBundle, LanguageProfile,
-  Source, UniversalConcept,
+  PublicationSelection, Source, UniversalConcept,
 } from '../../src/domain/content/types.mts';
 
 type SchemaName = Parameters<typeof assertSchema>[1];
@@ -156,12 +156,12 @@ async function readLanguage(path: string, id: string): Promise<LanguageBundle> {
   const profile = await readJson<LanguageProfile>(profilePath, 'profile');
   requireMatch(profile.id, id, profilePath);
   const allowed = new Set(['profile.json', 'groups.json', 'concepts.json', 'mappings.json', 'sources.json',
-    'audio.json', 'exercises.json', 'standards.json', 'groups', 'expressions', 'examples', 'locales', 'media']);
+    'audio.json', 'exercises.json', 'standards.json', 'publication.json', 'groups', 'expressions', 'examples', 'locales', 'media']);
   for (const name of names) {
     if (!allowed.has(name)) throw new ContentError('input', join(path, name), 'entrada ajena al contrato');
   }
 
-  const [groups, concepts, mappings, sources, audio, exercises, standards, expressions, examples] = await Promise.all([
+  const [groups, concepts, mappings, sources, audio, exercises, standards, publication, expressions, examples] = await Promise.all([
     readRecords<Group>(path, 'groups.json', 'group', true),
     readRecords<UniversalConcept>(path, 'concepts.json', 'concept', true),
     readRecords<ConceptMapping>(path, 'mappings.json', 'mapping', true),
@@ -169,6 +169,7 @@ async function readLanguage(path: string, id: string): Promise<LanguageBundle> {
     readRecords<AudioAsset>(path, 'audio.json', 'audio', true),
     readRecords<Exercise>(path, 'exercises.json', 'exercise', true),
     names.includes('standards.json') ? readJson<StandardsRegistry>(join(path, 'standards.json'), 'standardsRegistry') : undefined,
+    names.includes('publication.json') ? readJson<PublicationSelection>(join(path, 'publication.json'), 'publication') : undefined,
     readDirectory(join(path, 'expressions'), '.json', async (file, expressionId) => {
       const expression = await readJson<Expression>(file, 'expression');
       requireMatch(expression.id, expressionId, file);
@@ -230,7 +231,8 @@ async function readLanguage(path: string, id: string): Promise<LanguageBundle> {
       return localized;
     }));
   }
-  return {profile, groups, concepts, mappings, cards, expressions, examples, sources, audio, exercises, ...(standards && {standards}),
+  return {profile, groups, concepts, mappings, cards, expressions, examples, sources, audio, exercises,
+    ...(standards && {standards}), ...(publication && {publication}),
     cardLocalizations, expressionLocalizations, exampleLocalizations, mappingNotes};
 }
 

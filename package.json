@@ -14,6 +14,7 @@
     "test:ui": "npm run verify:navigation && playwright test",
     "verify:dependencies": "node scripts/verify-dependencies.mjs",
     "verify:static": "node scripts/verify-static.mjs",
+    "verify:publication": "node scripts/content/verify-publication.mts",
     "measure:static": "node scripts/measure-static.mjs",
     "content:validate": "node scripts/content/cli.mts validate",
     "content:generate": "node scripts/content/cli.mts generate",

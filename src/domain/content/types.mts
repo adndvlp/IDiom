@@ -171,6 +171,11 @@ export interface AudioAsset {
   verified: boolean;
 }
 
+export interface PublicationSelection {
+  version: 1;
+  audioSamples: {expression: Id; phrase: {exampleId: Id; audioId: Id}; contrast: Id[]};
+}
+
 export interface LanguageBundle {
   profile: LanguageProfile;
   groups: Group[];
@@ -183,6 +188,7 @@ export interface LanguageBundle {
   audio: AudioAsset[];
   exercises?: Exercise[];
   standards?: StandardsRegistry;
+  publication?: PublicationSelection;
   cardLocalizations: CardLocalization[];
   expressionLocalizations: ExpressionLocalization[];
   exampleLocalizations: ExampleLocalization[];

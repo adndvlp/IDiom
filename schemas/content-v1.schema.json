@@ -1012,6 +1012,23 @@
         "editions": {"type": "array", "items": {"$ref": "#/$defs/standardEdition"}}
       }
     },
+    "publication": {
+      "type": "object", "additionalProperties": false, "required": ["version", "audioSamples"],
+      "properties": {
+        "version": {"const": 1},
+        "audioSamples": {
+          "type": "object", "additionalProperties": false, "required": ["expression", "phrase", "contrast"],
+          "properties": {
+            "expression": {"$ref": "#/$defs/id"},
+            "phrase": {
+              "type": "object", "additionalProperties": false, "required": ["exampleId", "audioId"],
+              "properties": {"exampleId": {"$ref": "#/$defs/id"}, "audioId": {"$ref": "#/$defs/id"}}
+            },
+            "contrast": {"type": "array", "uniqueItems": true, "minItems": 1, "items": {"$ref": "#/$defs/id"}}
+          }
+        }
+      }
+    },
     "languageBundle": {
       "type": "object",
       "additionalProperties": false,
@@ -1086,6 +1103,7 @@
           "items": {"$ref": "#/$defs/exercise"}
         },
         "standards": {"$ref": "#/$defs/standardsRegistry"},
+        "publication": {"$ref": "#/$defs/publication"},
         "cardLocalizations": {
           "type": "array",
           "items": {

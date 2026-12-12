@@ -17,6 +17,7 @@ Cada colaboración entrega el SDD particular en `specs/languages/<id>/` y el con
 | `languages/<id>/locales/<locale>/expressions/<id>.json`, `examples/<id>.json` | Traducción natural y glosas de la expresión. Localización opcional del título o la explicación de un ejemplo. |
 | `languages/<id>/locales/<locale>/mapping-notes.json` | Diccionario opcional de notas de mapeo. Usa la clave declarada en `noteKey` en al menos un locale del perfil. |
 | `languages/<id>/media/` | Recursos de audio identificados en `audio.json`, con extensión admitida, licencia, fuentes y SHA-256. |
+| `languages/<id>/publication.json` | Selección de muestras de audio por función para verificar el candidato de publicación. |
 
 El [JSON Schema](../../schemas/content-v1.schema.json) define los campos de cada tipo en `$defs`. Los [tipos de dominio](../../src/domain/content/types.mts) exponen el mismo contrato al código. Los nombres de archivo deben coincidir con los IDs del registro. Los campos de texto usan UTF-8 y Unicode NFC. La suma de segmentos preserva también los espacios y la puntuación. `lemmaId` referencia una ficha léxica del mismo idioma. Una glosa sin segmentos se declara `implicit`.
 
@@ -56,3 +57,13 @@ npm run content:generate -- --check
 Para revisar una entrega incorporada en otra carpeta, pasa `--input <directorio>` con la misma estructura. `content:generate` acepta `--output <directorio>` para generar una vista aislada. Si la carpeta de salida ya existe debe pertenecer al generador. El código y las fuentes editoriales siguen siendo los archivos que se revisan en Git.
 
 Por defecto, `src/generated/content/` recibe `manifest.json` con rutas, catálogo, idiomas planificados y equivalentes publicados, `curriculum.json` con la traza, los estados de mapeo y las sugerencias de incorporación, `originals.json` con originales normalizados, JSON por locale, índices de búsqueda, wrappers MDX derivados y los archivos de audio publicables. Los wrappers referencian datos normalizados y están disponibles para los paquetes de navegación y render. El build de la portada verifica y regenera este directorio.
+
+## Verificación del piloto P11
+
+La entrega de mandarín usa el perfil `zh-hans`, la escritura simplificada `zh-Hans` y la variante de voz `zh-CN`. Todas las fichas publicadas del bloque inicial deben tener ficha y expresiones vigentes y revisadas en español e inglés. El equipo editorial entrega el SDD particular, el bloque coherente de consulta y el respaldo de la revisión de cada muestra.
+
+`publication.json` usa `version: 1` y contiene `audioSamples`. Su campo `expression` identifica un audio asociado a una expresión principal de una ficha publicada. `phrase` identifica `exampleId` y `audioId`, vinculados a una expresión del ejemplo publicado. `contrast` enumera los IDs de audio que cubren el contraste revisado. Todos los archivos deben estar declarados en `audio.json` y formar parte del contenido publicable. La revisión lingüística acredita qué expresión, frase y contraste representan las grabaciones.
+
+`npm run verify:publication` comprueba la entrega sin escribir archivos. `npm run verify:publication -- --input <directorio>` admite una copia aislada con la estructura de `content/`. Comprueba las revisiones, la disponibilidad bilingüe, las proyecciones de rutas, los índices y la integridad del audio. Con el perfil en borrador devuelve el estado pendiente y un código de salida distinto de cero. En CI, `--if-published` permite el estado pendiente durante la preparación y valida el bloque cuando se publica el perfil.
+
+El registro de estándar se incorpora mediante el contrato de P10. Si están pendientes la fuente o el permiso, la consulta conserva el aviso de cobertura pendiente. Ejercicios y traducción libre son capacidades independientes. [Verificación de P11](../verification/P11-piloto.md).

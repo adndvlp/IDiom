@@ -23,6 +23,7 @@ jobs:
       - run: npm ci --no-audit
       - run: npm run verify:dependencies
       - run: npm run content:validate
+      - run: npm run verify:publication -- --if-published
       - run: npm run typecheck
       - run: npm test
       - run: npm run verify:static
