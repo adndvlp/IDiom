@@ -1,0 +1,14 @@
+{
+  "id": "trace-basic-characters",
+  "expressionIds": [
+    "number-10",
+    "noun-ren",
+    "hanzi-mouth",
+    "hanzi-wood"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "hanzi-strokes-gf-0023-2020"
+  ],
+  "revision": 1
+}

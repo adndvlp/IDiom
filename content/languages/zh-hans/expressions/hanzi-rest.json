@@ -1,0 +1,34 @@
+{
+  "id": "hanzi-rest",
+  "languageId": "zh-hans",
+  "text": "休",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "xiū"
+    },
+    {
+      "system": "pinyin",
+      "value": "xiū",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "休",
+      "kind": "word",
+      "pos": "verb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "hanzi-components-gf-0014-2009",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

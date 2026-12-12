@@ -1,0 +1,16 @@
+{
+  "expressionId": "form-bao",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "bag or package",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "bag or package",
+      "kind": "meaning"
+    }
+  ]
+}

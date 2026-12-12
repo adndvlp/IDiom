@@ -1,0 +1,16 @@
+{
+  "expressionId": "form-bei",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "vaso o taza",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "vaso o taza",
+      "kind": "meaning"
+    }
+  ]
+}

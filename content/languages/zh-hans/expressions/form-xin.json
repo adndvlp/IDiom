@@ -1,0 +1,34 @@
+{
+  "id": "form-xin",
+  "languageId": "zh-hans",
+  "text": "新",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "xīn"
+    },
+    {
+      "system": "pinyin",
+      "value": "xīn",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "新",
+      "kind": "word",
+      "pos": "adjective"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "openlearn-pinyin-finals",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

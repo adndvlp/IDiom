@@ -1,0 +1,16 @@
+{
+  "expressionId": "form-ri",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "día",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "día",
+      "kind": "meaning"
+    }
+  ]
+}

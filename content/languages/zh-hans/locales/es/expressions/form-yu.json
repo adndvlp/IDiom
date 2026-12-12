@@ -1,0 +1,16 @@
+{
+  "expressionId": "form-yu",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "pez",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "pez",
+      "kind": "meaning"
+    }
+  ]
+}

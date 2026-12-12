@@ -1,0 +1,16 @@
+{
+  "expressionId": "form-pa",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "estar boca abajo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "estar boca abajo",
+      "kind": "meaning"
+    }
+  ]
+}

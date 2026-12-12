@@ -1,0 +1,8 @@
+{
+  "exampleId": "find-parts-in-a-character",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Identifying parts",
+  "explanation": "Find 亻 and 木 in 休, two forms of 木 in 林, and 口 inside 问. Then compare the left-hand part of 妈 and 吗."
+}

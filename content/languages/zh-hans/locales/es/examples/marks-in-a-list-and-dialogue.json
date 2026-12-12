@@ -1,0 +1,8 @@
+{
+  "exampleId": "marks-in-a-list-and-dialogue",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Leer los signos junto al texto",
+  "explanation": "Localiza 、 en la enumeración de alimentos, ！ dentro de la cita y ？ al final de la pregunta. Después copia los tres ejemplos con su puntuación original."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "hanzi-mouth",
+  "languageId": "zh-hans",
+  "text": "口",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "kǒu"
+    },
+    {
+      "system": "pinyin",
+      "value": "kǒu",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "口",
+      "kind": "word",
+      "pos": "noun"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "hanzi-strokes-gf-0023-2020",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

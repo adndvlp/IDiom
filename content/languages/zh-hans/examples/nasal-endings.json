@@ -1,0 +1,14 @@
+{
+  "id": "nasal-endings",
+  "expressionIds": [
+    "form-shan",
+    "form-shang",
+    "form-xin",
+    "form-xing"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "openlearn-pinyin-finals"
+  ],
+  "revision": 1
+}

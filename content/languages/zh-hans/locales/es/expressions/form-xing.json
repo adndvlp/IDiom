@@ -1,0 +1,16 @@
+{
+  "expressionId": "form-xing",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "estrella",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "estrella",
+      "kind": "meaning"
+    }
+  ]
+}

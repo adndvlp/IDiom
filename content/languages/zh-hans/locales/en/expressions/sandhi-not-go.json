@@ -1,0 +1,32 @@
+{
+  "expressionId": "sandhi-not-go",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "not go",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "not",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "go",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "bú in speech",
+      "note": "Before fourth-tone qù, bù is pronounced with second tone."
+    }
+  ]
+}

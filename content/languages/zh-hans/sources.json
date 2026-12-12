@@ -334,5 +334,94 @@
     "checkedAt": "2026-12-12",
     "scope": "Lecturas de los sustantivos sin determinante y límites de la interpretación indefinida.",
     "evidence": "Resumen y referencia académica consultados para delimitar la explicación introductoria."
+  },
+  {
+    "id": "kansas-pinyin-aspiration",
+    "title": "Ting Yi Ting — Lesson 5: g and k",
+    "url": "https://opentext.ku.edu/tingyiting/chapter/lesson5/",
+    "author": "University of Kansas",
+    "checkedAt": "2026-12-12",
+    "scope": "Contraste de aspiración en g/k y analogía con b/p y d/t.",
+    "evidence": "Explicación de la posición y la salida de aire consultada. Ejercicios, tablas y audio del curso excluidos.",
+    "license": "CC BY-NC 4.0 general de Ting Yi Ting, con excepciones. Consulta solamente."
+  },
+  {
+    "id": "openlearn-pinyin-initials",
+    "title": "Getting started with Chinese 3 — Basic pronunciation",
+    "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=108700&section=1.2",
+    "author": "The Open University",
+    "checkedAt": "2026-12-12",
+    "scope": "Iniciales j/q/x, zh/ch/sh/r y z/c/s. Posición de la lengua e i tras sibilantes.",
+    "evidence": "Explicación de las series consultada. Ejemplos y redacción de IDiom propios.",
+    "license": "CC BY-NC-SA 4.0 general del curso, con excepciones. Consulta solamente."
+  },
+  {
+    "id": "openlearn-pinyin-finals",
+    "title": "Getting started with Chinese 2 — Finals",
+    "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1",
+    "author": "The Open University",
+    "checkedAt": "2026-12-12",
+    "scope": "Finales simples, diptongos y contraste de n y ng.",
+    "evidence": "Descripción textual de finales y posición lingual consultada. Sin incorporar materiales del curso."
+  },
+  {
+    "id": "hunan-pinyin-scheme",
+    "title": "汉语拼音方案",
+    "url": "https://jwc.hnfnu.edu.cn/info/1055/3129.htm",
+    "author": "Hunan First Normal University, reproducción del esquema nacional",
+    "checkedAt": "2026-12-12",
+    "scope": "Convenciones y/w, abreviaturas iu/ui/un y marcas de tono.",
+    "evidence": "Secciones de finales y tonos del esquema. Se contrastó el apóstrofo con la reproducción de GB/T 16159-2012.",
+    "edition": "1958"
+  },
+  {
+    "id": "mit-pinyin-tone-sandhi",
+    "title": "Hanyu Pinyin for Mandarin Speakers — Tones",
+    "url": "https://web.mit.edu/jinzhang/www/pinyin/tones/",
+    "author": "Jin Zhang, sitio alojado por MIT",
+    "checkedAt": "2026-12-12",
+    "scope": "Cambios de tono de 一 y 不 en habla.",
+    "evidence": "Reglas y ejemplos de tono contextual consultados. Se conservan yī y bù en las lecturas de referencia conforme a GB/T 16159-2012."
+  },
+  {
+    "id": "msu-hanzi-structure",
+    "title": "Elementary Chinese I — Chinese Characters",
+    "url": "https://openbooks.lib.msu.edu/chs101/open/download?type=print_pdf#page=20",
+    "author": "Wenying Zhou / Michigan State University",
+    "checkedAt": "2026-12-12",
+    "scope": "Carácter escrito y composición visual. Capítulo Chinese Characters.",
+    "evidence": "Capítulo consultado. Ejemplos, explicaciones y ejercicios de IDiom propios.",
+    "edition": "2022",
+    "license": "CC BY-NC 4.0, salvo excepciones indicadas. Consulta solamente."
+  },
+  {
+    "id": "hanzi-strokes-gf-0023-2020",
+    "title": "通用规范汉字笔顺规范 (GF 0023-2020)",
+    "url": "https://www.moe.gov.cn/jyb_sjzl/ziliao/A19/202103/W020210318300204215237.pdf",
+    "author": "Ministerio de Educación y Comisión Estatal de Lengua de China",
+    "checkedAt": "2026-12-12",
+    "scope": "Orden de trazos de 十, 人, 口 y 木.",
+    "evidence": "Se consultaron las entradas de los cuatro caracteres y la clasificación de trazos. Descripciones en prosa propias, sin reproducir diagramas.",
+    "edition": "2020"
+  },
+  {
+    "id": "hanzi-components-gf-0014-2009",
+    "title": "现代常用字部件及部件名称规范 (GF 0014-2009)",
+    "url": "https://hudong.moe.gov.cn/jyb_xwfb/moe_2082/siju/yywzxxgls/ztzl_yywzgfbz/201001/t20100115_75696.html",
+    "author": "Ministerio de Educación y Comisión Estatal de Lengua de China",
+    "checkedAt": "2026-12-12",
+    "scope": "Componentes de caracteres y alcance de su descomposición.",
+    "evidence": "Entrada institucional y documento normativo consultados. Terminología de radical de índice contrastada en GF 0017-2013 §3.4 y §3.8.",
+    "edition": "2009"
+  },
+  {
+    "id": "chinese-punctuation-gbt-15834-2011",
+    "title": "标点符号用法 (GB/T 15834-2011)",
+    "url": "https://www.moe.gov.cn/ewebeditor/uploadfile/2015/01/13/20150113091548267.pdf",
+    "author": "Ministerio de Educación de China, copia institucional de la norma nacional",
+    "checkedAt": "2026-12-12",
+    "scope": "Signos de cierre, coma, coma de enumeración, dos puntos y comillas en escritura horizontal.",
+    "evidence": "Sección 4 consultada. Se redactaron oraciones originales para ilustrar la enumeración y la cita.",
+    "edition": "2011"
   }
 ]

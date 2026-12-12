@@ -1,0 +1,20 @@
+{
+  "id": "initial-groups",
+  "expressionIds": [
+    "form-ji",
+    "number-7",
+    "pinyin-xian",
+    "form-zhi",
+    "verb-chi",
+    "form-shi",
+    "form-ri",
+    "form-zu",
+    "form-cu",
+    "form-su"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "openlearn-pinyin-initials"
+  ],
+  "revision": 1
+}

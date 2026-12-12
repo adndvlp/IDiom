@@ -1,0 +1,16 @@
+{
+  "expressionId": "form-wei",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "rodear",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "rodear",
+      "kind": "meaning"
+    }
+  ]
+}

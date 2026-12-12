@@ -1,0 +1,16 @@
+{
+  "expressionId": "form-xu",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "need",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "need",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "compare-bu-in-context",
+  "expressionIds": [
+    "sandhi-not-go",
+    "i-do-not-drink-tea"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "mit-pinyin-tone-sandhi"
+  ],
+  "revision": 1
+}

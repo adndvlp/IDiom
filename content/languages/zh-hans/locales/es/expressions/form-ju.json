@@ -1,0 +1,16 @@
+{
+  "expressionId": "form-ju",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "oración o frase",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "oración o frase",
+      "kind": "meaning"
+    }
+  ]
+}

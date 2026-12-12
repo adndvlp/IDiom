@@ -1,0 +1,16 @@
+{
+  "expressionId": "form-ge",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "hermano mayor",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hermano mayor",
+      "kind": "meaning"
+    }
+  ]
+}

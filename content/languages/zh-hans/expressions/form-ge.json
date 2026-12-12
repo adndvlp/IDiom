@@ -1,0 +1,34 @@
+{
+  "id": "form-ge",
+  "languageId": "zh-hans",
+  "text": "哥",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "gē"
+    },
+    {
+      "system": "pinyin",
+      "value": "gē",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "哥",
+      "kind": "word",
+      "pos": "noun"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "kansas-pinyin-aspiration",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

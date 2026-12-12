@@ -1,0 +1,8 @@
+{
+  "exampleId": "trace-basic-characters",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Four short stroke sequences",
+  "explanation": "Draw 十 from left to right and then down. In 人, draw the left-falling stroke before the right-falling stroke. In 口, draw the left side, then the top and right side as one bent stroke, then the base. In 木, draw the horizontal, the vertical, then the two falling strokes, left before right."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "aspiration-with-lips",
+  "expressionIds": [
+    "number-8",
+    "form-pa"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "kansas-pinyin-aspiration"
+  ],
+  "revision": 1
+}

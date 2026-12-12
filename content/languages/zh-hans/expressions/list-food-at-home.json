@@ -1,0 +1,128 @@
+{
+  "id": "list-food-at-home",
+  "languageId": "zh-hans",
+  "text": "家里有茶、水和米饭。",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Jiā li yǒu chá, shuǐ hé mǐfàn."
+    },
+    {
+      "system": "pinyin",
+      "value": "jiā",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "li",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "yǒu",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "chá",
+      "segmentIds": [
+        "s4"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "shuǐ",
+      "segmentIds": [
+        "s6"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "hé",
+      "segmentIds": [
+        "s7"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "mǐfàn",
+      "segmentIds": [
+        "s8"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "家",
+      "kind": "word",
+      "pos": "noun",
+      "lemmaId": "home"
+    },
+    {
+      "id": "s2",
+      "text": "里",
+      "kind": "word",
+      "pos": "adposition"
+    },
+    {
+      "id": "s3",
+      "text": "有",
+      "kind": "word",
+      "pos": "verb"
+    },
+    {
+      "id": "s4",
+      "text": "茶",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s5",
+      "text": "、",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s6",
+      "text": "水",
+      "kind": "word",
+      "pos": "noun",
+      "lemmaId": "water"
+    },
+    {
+      "id": "s7",
+      "text": "和",
+      "kind": "word",
+      "pos": "conjunction"
+    },
+    {
+      "id": "s8",
+      "text": "米饭",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s9",
+      "text": "。",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chinese-punctuation-gbt-15834-2011",
+    "pinyin-gbt-16159-2012",
+    "msu-family-occupations",
+    "chingram-location-words",
+    "msu-food-and-drink",
+    "msu-hanzi-structure"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "form-zu",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "alquilar",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "alquilar",
+      "kind": "meaning"
+    }
+  ]
+}

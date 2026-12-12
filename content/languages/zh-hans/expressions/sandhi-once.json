@@ -1,0 +1,47 @@
+{
+  "id": "sandhi-once",
+  "languageId": "zh-hans",
+  "text": "一次",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "yī cì"
+    },
+    {
+      "system": "pinyin",
+      "value": "yī",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "cì",
+      "segmentIds": [
+        "s2"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "一",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s2",
+      "text": "次",
+      "kind": "word",
+      "pos": "classifier"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "mit-pinyin-tone-sandhi",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

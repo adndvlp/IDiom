@@ -1,0 +1,16 @@
+{
+  "expressionId": "hanzi-rest",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "descansar",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "descansar",
+      "kind": "meaning"
+    }
+  ]
+}

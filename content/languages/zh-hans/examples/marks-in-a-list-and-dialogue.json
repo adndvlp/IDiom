@@ -1,0 +1,13 @@
+{
+  "id": "marks-in-a-list-and-dialogue",
+  "expressionIds": [
+    "list-food-at-home",
+    "quote-a-greeting",
+    "is-she-a-student"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "chinese-punctuation-gbt-15834-2011"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "form-shan",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "mountain",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "mountain",
+      "kind": "meaning"
+    }
+  ]
+}

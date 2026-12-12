@@ -1,0 +1,16 @@
+{
+  "expressionId": "hanzi-ask",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ask",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ask",
+      "kind": "meaning"
+    }
+  ]
+}

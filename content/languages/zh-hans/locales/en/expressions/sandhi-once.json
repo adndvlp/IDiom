@@ -1,0 +1,32 @@
+{
+  "expressionId": "sandhi-once",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "once",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "one",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "occurrence",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "yí in speech",
+      "note": "Before fourth-tone cì, yī is pronounced with second tone."
+    }
+  ]
+}

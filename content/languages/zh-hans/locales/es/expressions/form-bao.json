@@ -1,0 +1,16 @@
+{
+  "expressionId": "form-bao",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "bolsa o paquete",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "bolsa o paquete",
+      "kind": "meaning"
+    }
+  ]
+}

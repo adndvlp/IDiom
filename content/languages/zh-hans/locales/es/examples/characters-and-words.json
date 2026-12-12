@@ -1,0 +1,8 @@
+{
+  "exampleId": "characters-and-words",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Contar caracteres y palabras",
+  "explanation": "人 es un carácter y aquí también es una palabra. 老师 tiene dos caracteres y se aprende como una palabra. 我是学生 tiene cuatro caracteres y se puede leer en tres palabras."
+}

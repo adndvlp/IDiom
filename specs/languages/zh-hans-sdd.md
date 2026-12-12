@@ -1146,7 +1146,7 @@ Todas consultadas el 2026-12-12. «Consulta» significa lo descrito, no acceso a
 
 - Diccionarios normativos `现代汉语词典` y `现代汉语规范词典`, edición, autoridad y entradas concretas; acceso bibliográfico o licenciado pendiente. No atribuirles todavía definiciones o lecturas específicas. Usar también recursos institucionales con entrada verificable y edición identificada; contrastar polisemia, tonos neutros, escritura, registro y ejemplos.
 - Corpus CCL y BCC (Beijing Language and Culture University) como herramientas de uso; BCC identificado en guía institucional de Penn State (https://sites.psu.edu/calpercorpusportal/resources/resource-guide-fo-chinese/english/), acceso directo y licencia pendientes. Consultar distribuciones por registro y variedad, no solo recuentos brutos; documentar consulta exacta y criterios, redactar ejemplos nuevos. No hacer scraping masivo de diccionarios ni exámenes.
-- Norma de puntuación GB/T 15834 y esquema original de Hanyu Pinyin, norma de nombres propios y pronunciaciones alternativas: localizar edición y texto autorizado antes de fichas de ortografía fina. Gramáticas completas y material institucional de enseñanza avanzado: consultar capítulos concretos y registrar páginas, no extrapolar del índice.
+- B02d registra GB/T 15834-2011 y el esquema original de Hanyu Pinyin. Para las fichas de ortografía fina quedan por localizar la norma de nombres propios y las referencias sobre pronunciaciones alternativas. Para los lotes avanzados, consultar y registrar las secciones pertinentes de gramáticas completas y de materiales institucionales.
 - Evidencia lingüística por lote: contrastar al menos una fuente autorizada de regla/forma y una evidencia independiente pertinente cuando el caso sea dudoso; revisión de habla natural, corpus y ejemplos por lector competente. Verificar todas las traducciones y toda la pronunciación antes de publicar. La consulta inicial delimita el plan, no sustituye esa investigación exhaustiva por ficha.
 
 **Cierre B00 (histórico):** diseño y muestra documental listos para revisión. El perfil original se conservó sin fichas en B00. Véase el cierre editorial B01 a continuación.
@@ -1212,3 +1212,14 @@ B02c integra 12 fichas. B02 alcanza 60 de sus 70 fichas previstas y el perfil de
 | Hola Mundo (1) | `introduce-other` |
 
 Las preguntas de sí o no y las respuestas breves reutilizan expresiones de identidad y posesión. Los ejemplos contrastan el hábito negado con 不 y un hecho que no ocurrió con 没. La ficha de 这 y 那 amplía el mapeo parcial de `pronouns/third-person-neuter` junto con la ficha de 它. Para cerrar B02 quedan las diez fichas de escritura y pronunciación de B02d. [Registro de B02c](../verification/P12-zh-hans-B02c.md).
+
+## 13. Entrega editorial B02d
+
+B02d incorpora diez fichas en español e inglés al grupo `script-sounds`. El inventario B02 queda completo con 70 de 70 fichas y el perfil de mandarín acumula 92 borradores con B01.
+
+| Alcance | Fichas de B02d |
+| --- | --- |
+| Pronunciación y pinyin (6) | `aspiration`, `sibilants`, `vowels-finals`, `umlaut`, `pinyin-spelling`, `sandhi-yi-bu` |
+| Escritura (4) | `hanzi`, `strokes`, `components`, `punctuation` |
+
+Se añaden contrastes de aspiración, grupos de sibilantes, finales nasales y vocales redondeadas. Los ejemplos de 一 y 不 conservan el pinyin de cita e incluyen ayudas localizadas del tono en habla. Las fichas de escritura presentan la relación entre carácter y palabra, el orden de cuatro caracteres, sus componentes y signos de puntuación en contexto. La revisión lingüística bilingüe, los derechos y las muestras de audio del piloto P11 siguen pendientes. [Registro de B02d](../verification/P12-zh-hans-B02d.md).

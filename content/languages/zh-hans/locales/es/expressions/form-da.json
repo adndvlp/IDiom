@@ -1,0 +1,16 @@
+{
+  "expressionId": "form-da",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "armar",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "armar",
+      "kind": "meaning"
+    }
+  ]
+}

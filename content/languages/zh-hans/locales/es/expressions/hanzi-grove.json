@@ -1,0 +1,16 @@
+{
+  "expressionId": "hanzi-grove",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "arboleda",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "arboleda",
+      "kind": "meaning"
+    }
+  ]
+}

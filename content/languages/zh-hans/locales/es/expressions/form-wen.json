@@ -1,0 +1,16 @@
+{
+  "expressionId": "form-wen",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "escrito",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "escrito",
+      "kind": "meaning"
+    }
+  ]
+}

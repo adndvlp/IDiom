@@ -1,0 +1,15 @@
+{
+  "id": "spell-syllable-boundaries",
+  "expressionIds": [
+    "number-1",
+    "number-5",
+    "form-yu",
+    "pinyin-xian",
+    "number-twenty-two"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "pinyin-orthography-text"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "hanzi-mouth",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "mouth",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "mouth",
+      "kind": "meaning"
+    }
+  ]
+}

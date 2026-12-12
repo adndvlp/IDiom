@@ -1,0 +1,34 @@
+{
+  "id": "hanzi-grove",
+  "languageId": "zh-hans",
+  "text": "林",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "lín"
+    },
+    {
+      "system": "pinyin",
+      "value": "lín",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "林",
+      "kind": "word",
+      "pos": "noun"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "hanzi-components-gf-0014-2009",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "find-parts-in-a-character",
+  "expressionIds": [
+    "hanzi-rest",
+    "hanzi-grove",
+    "hanzi-ask",
+    "tone-ma1",
+    "form-ma"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "hanzi-components-gf-0014-2009"
+  ],
+  "revision": 1
+}

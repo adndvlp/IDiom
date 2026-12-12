@@ -1,0 +1,16 @@
+{
+  "expressionId": "form-cu",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "grueso",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "grueso",
+      "kind": "meaning"
+    }
+  ]
+}

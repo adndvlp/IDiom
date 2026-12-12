@@ -1,0 +1,16 @@
+{
+  "expressionId": "form-ji",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "gallina o pollo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "gallina o pollo",
+      "kind": "meaning"
+    }
+  ]
+}

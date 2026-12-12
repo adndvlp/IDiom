@@ -1,0 +1,16 @@
+{
+  "expressionId": "form-zu",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "rent",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "rent",
+      "kind": "meaning"
+    }
+  ]
+}

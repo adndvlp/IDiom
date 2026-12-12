@@ -1,0 +1,16 @@
+{
+  "expressionId": "form-ke",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "branch or discipline",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "branch or discipline",
+      "kind": "meaning"
+    }
+  ]
+}

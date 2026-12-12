@@ -1,0 +1,16 @@
+{
+  "expressionId": "form-nu-diaeresis",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "mujer",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "mujer",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "hanzi-grove",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "grove",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "grove",
+      "kind": "meaning"
+    }
+  ]
+}

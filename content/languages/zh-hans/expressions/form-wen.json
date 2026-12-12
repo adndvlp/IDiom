@@ -1,0 +1,34 @@
+{
+  "id": "form-wen",
+  "languageId": "zh-hans",
+  "text": "文",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "wén"
+    },
+    {
+      "system": "pinyin",
+      "value": "wén",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "文",
+      "kind": "word",
+      "pos": "noun"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "hunan-pinyin-scheme",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

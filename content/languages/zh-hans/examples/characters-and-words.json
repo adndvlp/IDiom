@@ -1,0 +1,13 @@
+{
+  "id": "characters-and-words",
+  "expressionIds": [
+    "noun-ren",
+    "pinyin-teacher",
+    "i-am-a-student"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "msu-hanzi-structure"
+  ],
+  "revision": 1
+}

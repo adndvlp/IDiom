@@ -477,5 +477,106 @@
     "order": 10,
     "kind": "expression",
     "intent": "Presentar a otra persona con 这是"
+  },
+  {
+    "id": "aspiration",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "zh-hans/script-sounds/syllable-structure"
+    ],
+    "order": 6,
+    "kind": "sound",
+    "intent": "Aspiración en b/p, d/t y g/k"
+  },
+  {
+    "id": "sibilants",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "zh-hans/script-sounds/aspiration"
+    ],
+    "order": 7,
+    "kind": "sound",
+    "intent": "Iniciales j/q/x, zh/ch/sh/r y z/c/s"
+  },
+  {
+    "id": "vowels-finals",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "zh-hans/script-sounds/syllable-structure"
+    ],
+    "order": 8,
+    "kind": "sound",
+    "intent": "Vocales, diptongos y finales nasales"
+  },
+  {
+    "id": "umlaut",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "zh-hans/script-sounds/vowels-finals"
+    ],
+    "order": 9,
+    "kind": "sound",
+    "intent": "La ü en pinyin"
+  },
+  {
+    "id": "pinyin-spelling",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "zh-hans/script-sounds/vowels-finals",
+      "zh-hans/script-sounds/umlaut"
+    ],
+    "order": 10,
+    "kind": "sound",
+    "intent": "Reglas de escritura del pinyin"
+  },
+  {
+    "id": "sandhi-yi-bu",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "zh-hans/script-sounds/lexical-tones"
+    ],
+    "order": 11,
+    "kind": "sound",
+    "intent": "Cambios de tono de 一 y 不"
+  },
+  {
+    "id": "hanzi",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "zh-hans/script-sounds/pinyin"
+    ],
+    "order": 12,
+    "kind": "script",
+    "intent": "Caracteres, sílabas y palabras"
+  },
+  {
+    "id": "strokes",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "zh-hans/script-sounds/hanzi"
+    ],
+    "order": 13,
+    "kind": "script",
+    "intent": "Trazos básicos y orden de escritura"
+  },
+  {
+    "id": "components",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "zh-hans/script-sounds/strokes"
+    ],
+    "order": 14,
+    "kind": "script",
+    "intent": "Componentes y radicales"
+  },
+  {
+    "id": "punctuation",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "zh-hans/script-sounds/hanzi"
+    ],
+    "order": 15,
+    "kind": "script",
+    "intent": "Puntuación, espacios y dirección"
   }
 ]
