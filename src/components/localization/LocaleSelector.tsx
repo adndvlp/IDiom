@@ -6,6 +6,7 @@ import IconLanguage from '@theme/Icon/Language';
 import type {LocaleDestination} from '../../domain/navigation/types.mts';
 import {localeQuery} from '../../domain/localization/locale.mts';
 import {rememberLocale} from '../../storage/preferences.mts';
+import {disclosureEvents} from '../navigation/disclosure';
 import {useNavigation, useNavigationText} from '../navigation/navigation';
 
 export const LocaleDestinations = createContext<LocaleDestination[] | undefined>(undefined);
@@ -47,11 +48,7 @@ export default function LocaleSelector() {
   const current = i18n.localeConfigs[locale];
 
   if (homes.length < 2) return null;
-  return <details key={pathname} className="idiom-locale-selector" onKeyDown={(event) => {
-    if (event.key !== 'Escape' || !event.currentTarget.open) return;
-    event.currentTarget.open = false;
-    event.currentTarget.querySelector('summary')?.focus();
-  }}>
+  return <details key={pathname} className="idiom-locale-selector" {...disclosureEvents}>
     <summary title={text.explanationLanguage} data-short-locale={locale.split('-')[0].toUpperCase()}>
       <IconLanguage/><bdi lang={current.htmlLang}>{current.label}</bdi>
     </summary>

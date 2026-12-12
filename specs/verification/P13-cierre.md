@@ -57,6 +57,8 @@ Entorno macOS 27.0.1 arm64, Node 26.13.1, npm 11.20.0, Docusaurus 3.10.2, TypeSc
 
 En la primera pasada, WebKit mostró un fallo intermitente al pulsar un enlace de equivalencias. La prueba pasó a activar ese enlace con teclado, conservando las comprobaciones de destino e historial. El recorrido ajustado pasó cinco repeticiones en WebKit.
 
+El [seguimiento de accesibilidad](P13-accesibilidad.md) registra las correcciones de menús y controles de audio y la verificación con zoom nativo al 200 % en Chromium.
+
 ## Dependencias pendientes
 
 - Entrega editorial bilingüe y audio revisado del piloto P11. Los estándares y las ampliaciones requieren sus propios recursos externos.

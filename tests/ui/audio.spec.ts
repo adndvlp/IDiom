@@ -74,10 +74,13 @@ test('reproduce un WAV real bajo demanda desde la ruta compartida y respeta la v
 });
 
 test('la voz del dispositivo usa el original y preserva selección y velocidad al cambiar locale', async ({page}) => {
-  await mockSpeech(page, [remote, otherRegion, second, first]);
+  await page.setViewportSize({width: 320, height: 512});
+  const longVoice = {...first, name: 'Voz sintética local de prueba con un nombre largo para el selector'};
+  await mockSpeech(page, [remote, otherRegion, second, longVoice]);
   await page.goto(`${base}${reading}entry/`);
   const voice = page.getByRole('combobox', {name: 'Voz del dispositivo'});
   await expect(voice.locator('option')).toHaveCount(2);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
   await voice.selectOption('b');
   await page.getByRole('combobox', {name: 'Velocidad de audio'}).selectOption('0.75');
   await page.getByRole('button', {name: /^Escuchar/}).press('Enter');
