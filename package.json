@@ -18,6 +18,7 @@
     "verify:publication": "node scripts/content/verify-publication.mts",
     "verify:release": "node scripts/content/verify-release.mts",
     "measure:static": "node scripts/measure-static.mjs",
+    "measure:translation": "node scripts/translation/measure.mts",
     "content:validate": "node scripts/content/cli.mts validate",
     "content:verify-language": "node scripts/content/verify-language.mts",
     "content:generate": "node scripts/content/cli.mts generate",

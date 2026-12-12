@@ -50,7 +50,8 @@ export function translationErrorKind(error: unknown): 'unsupported' | 'quota' | 
   return 'error';
 }
 
-export function browserTranslation(release: TranslationRelease, api?: TranslatorAPI): TranslationProvider {
+export function browserTranslation(release: Pick<TranslationRelease, 'source' | 'target' | 'version' | 'pivot'>,
+  api?: TranslatorAPI): TranslationProvider {
   const pair = {sourceLanguage: release.source, targetLanguage: release.target};
   const matches = (source: string, target: string) => source === pair.sourceLanguage && target === pair.targetLanguage;
   const info = {id: 'chrome-translator', version: release.version, mode: 'local' as const, license: 'browser-managed'};

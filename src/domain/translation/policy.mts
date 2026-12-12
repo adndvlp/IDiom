@@ -17,7 +17,7 @@ export interface TranslationRelease {
   pivot?: string;
 }
 
-function canonicalTag(value: unknown): value is string {
+export function canonicalTag(value: unknown): value is string {
   try {
     return typeof value === 'string' && new Intl.Locale(value).baseName === value;
   } catch {

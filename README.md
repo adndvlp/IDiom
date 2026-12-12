@@ -46,4 +46,6 @@ npm run test:ui
 
 `npm run verify:release` comprueba el piloto, los derechos y la auditoría antes de publicar. El [procedimiento de contribución y publicación](CONTRIBUTING.md) documenta las verificaciones de cada release y el [cierre P13](specs/verification/P13-cierre.md) registra las pruebas y los pendientes actuales.
 
+`npm run measure:translation -- --input <archivo>` mide una dirección de traducción libre con muestras de desarrollo externas. El [banco de medición de P08](specs/verification/P08-benchmark.md) describe la entrada, la preparación de recursos y los resultados del informe.
+
 El [SDD maestro](specs/idiom-sdd.md) y el [plan de implementación](specs/implementation-plan.md) definen la arquitectura. Las verificaciones registran las pruebas y pendientes de la [base](specs/verification/P00-base.md), el [contrato](specs/verification/P01-contrato.md), el [currículo](specs/verification/P02-curriculo.md), la [navegación](specs/verification/P03-navegacion.md), la [localización](specs/verification/P04-localizacion.md), el [render lingüístico](specs/verification/P05-render.md), el [audio](specs/verification/P06-audio.md) y la [consulta contextual](specs/verification/P07-contextual.md).

@@ -51,5 +51,5 @@ En el artefacto público, el registro de acreditaciones está vacío, por lo que
 ## Dependencias pendientes
 
 - El corpus de aceptación con 30 frases por dirección, derechos de uso y revisión lingüística externa. Ninguna dirección pública se acredita con el corpus sintético.
-- Descarga de recursos reales con consentimiento, verificación de licencia y limitaciones, inferencia offline con recursos preparados, memoria, tamaño y p50/p95 en diez ejecuciones frías y calientes por entorno. Se mantienen los umbrales del contrato.
+- Descarga de recursos reales con consentimiento, verificación de licencia y limitaciones, inferencia offline con recursos preparados, memoria, tamaño y p50/p95 en diez ejecuciones frías y calientes por entorno. El [banco de medición de P08](P08-benchmark.md) prepara el recorrido y sus informes. Se mantienen los umbrales del contrato.
 - Pruebas en hardware Android y iOS y revisión manual con lector de pantalla y zoom nativo. Las pruebas de viewport no acreditan motores móviles.
