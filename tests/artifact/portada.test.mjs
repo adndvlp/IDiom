@@ -49,7 +49,7 @@ test(`estático ${baseUrl}: artefacto portable sin runtime de AllDoc`, async () 
   const files = await readdir(output, {recursive: true});
   for (const path of files) {
     if (/\.(html|js|json|xml)$/.test(path)) {
-      assert.doesNotMatch(await readFile(join(output, path), 'utf8'), /fixture-zh|fixture-ru|Ficha de prueba/);
+      assert.doesNotMatch(await readFile(join(output, path), 'utf8'), /fixture-(?:ar|zh|ru)|Ficha de prueba|Paradigma de prueba/);
     }
     assert.doesNotMatch(path, /(?:^|[/\\])(?:node_modules|practice|runtime|vendor)(?:[/\\]|$)|\.(?:wasm|onnx)$/i);
   }

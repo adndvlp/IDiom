@@ -7,7 +7,7 @@ import {
 import {ContentError} from './schema.mts';
 import type {
   AudioAsset, Card, CardKey, ConceptMapping, EditorialContent, Example, Expression, ExpressionLocalization,
-  LanguageProfile, Locale, Source,
+  LanguageProfile, Locale, ParadigmLabels, Source,
 } from './types.mts';
 import {validateContent} from './validate.mts';
 
@@ -29,6 +29,7 @@ interface LocalizedCard {
   notes: MarkdownNode[][];
   searchTerms: string[];
   aliases?: string[];
+  paradigm?: ParadigmLabels;
   sourceRevision: number;
 }
 
@@ -40,13 +41,21 @@ interface SearchEntry {
   terms: string[];
 }
 
-interface LocalizedBundle {
+export interface LocalizedBundle {
   locale: Locale;
   ui: Record<string, string>;
   mappingNotes: Record<string, string>;
   cards: Record<string, LocalizedCard>;
   expressions: Record<string, Omit<ExpressionLocalization, 'review' | 'status'>>;
   examples: Record<string, {title?: string; explanation?: MarkdownNode[]; sourceRevision: number}>;
+}
+
+export interface CompiledOriginals {
+  cards: Record<string, Omit<Card, 'review' | 'exampleException' | 'previousGroupIds'>>;
+  expressions: Record<string, Expression>;
+  examples: Record<string, Example>;
+  sources: Record<string, Source>;
+  audio: Record<string, AudioAsset>;
 }
 
 function sortKeys(value: unknown): unknown {
@@ -71,13 +80,7 @@ export function compileContent(input: unknown, {includeFixtures = false} = {}): 
   const locales = new Map<string, LocalizedBundle>();
   const indexes = new Map<string, SearchEntry[]>();
   const profiles: Record<string, LanguageProfile> = {};
-  const originals = {
-    cards: {} as Record<string, Omit<Card, 'review' | 'exampleException' | 'previousGroupIds'>>,
-    expressions: {} as Record<string, Expression>,
-    examples: {} as Record<string, Example>,
-    sources: {} as Record<string, Source>,
-    audio: {} as Record<string, AudioAsset>,
-  };
+  const originals: CompiledOriginals = {cards: {}, expressions: {}, examples: {}, sources: {}, audio: {}};
 
   for (const locale of content.locales) {
     locales.set(locale, {locale, ui: content.ui[locale] ?? {}, mappingNotes: {}, cards: {}, expressions: {}, examples: {}});
@@ -168,6 +171,7 @@ export function compileContent(input: unknown, {includeFixtures = false} = {}): 
           notes: (fields.notes ?? []).map((note) => parseMarkdown(note, cardKey)),
           searchTerms: fields.searchTerms,
           aliases: fields.aliases,
+          paradigm: fields.paradigm,
           sourceRevision: fields.sourceRevision,
         };
         const terms = new Set([card.id, fields.title, ...fields.searchTerms, ...(fields.aliases ?? [])]);

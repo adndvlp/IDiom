@@ -102,6 +102,16 @@ function checkCards(language: LanguageBundle, index: Index, groups: Map<string, 
     if (card.status === 'published') publicGroups.add(card.groupId);
     for (const id of card.conceptIds) required(concepts, id, entry);
     for (const id of card.expressionIds) required(index.expressions, id, entry);
+    if (card.paradigm) {
+      const table = `${entry}/paradigm`;
+      const {columnIds, rows} = card.paradigm;
+      indexBy(rows, ({id}) => id, table);
+      for (const {id, cells} of rows) {
+        if (cells.length !== columnIds.length || cells.some((cell) => cell !== null && !card.expressionIds.includes(cell))) {
+          throw new ContentError('paradigm', `${table}/${id}`, 'las celdas deben corresponder a las columnas y usar expresiones de la ficha');
+        }
+      }
+    }
     for (const id of card.exampleIds) required(index.examples, id, entry);
     for (const id of card.sourceIds) required(index.sources, id, entry);
     checkReview(card.status, card.review, entry);
@@ -171,6 +181,15 @@ function checkLocalizations(language: LanguageBundle, index: Index) {
     const entry = `${location}/${localization.locale}/cards/${localization.cardId}`;
     const card = required(index.cards, localization.cardId, entry);
     checkLocalization(localization, card.revision, language.profile, entry);
+    const table = card.paradigm;
+    const labels = localization.paradigm;
+    if (labels || (table && isReviewed(localization.status))) {
+      const matches = (ids: string[], fields: Record<string, string>) =>
+        ids.length === Object.keys(fields).length && ids.every((id) => Object.hasOwn(fields, id));
+      if (!table || !labels || !matches(table.columnIds, labels.columns) || !matches(table.rows.map(({id}) => id), labels.rows)) {
+        throw new ContentError('paradigm', entry, 'las etiquetas localizadas deben cubrir exactamente las columnas y filas');
+      }
+    }
     if (localization.status === 'published' && card.status !== 'published') {
       throw new ContentError('publication', entry, 'una localización publicada requiere una ficha publicada');
     }

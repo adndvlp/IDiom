@@ -22,6 +22,12 @@ El [JSON Schema](../../schemas/content-v1.schema.json) define los campos de cada
 
 Un concepto puede declarar `aliases` como segmentos ASCII de su mismo grupo y namespace. Las referencias se normalizan a la identidad canónica y las colisiones se rechazan. Las fichas localizadas pueden declarar `aliases` como textos de búsqueda del locale. Una ficha publicada puede apuntar a varios conceptos y un concepto puede corresponder a varias fichas.
 
+## Tablas de formas
+
+Usa `paradigm` en el frontmatter de la ficha si necesitas una tabla. Declara `columnIds` en orden y `rows` como una lista de objetos con `id` y `cells`. Cada fila contiene una celda por columna. Cada celda referencia un ID de `expressionIds` de la misma ficha o usa `null` si la forma no se registró. Los IDs de fila son únicos y una expresión puede aparecer en varias celdas.
+
+En el frontmatter de cada localización revisada incluye `paradigm.caption`, `paradigm.rowHeading`, `paradigm.columns` y `paradigm.rows`. Los últimos dos son diccionarios de etiquetas con exactamente los IDs declarados por la ficha. La revisión localizada sigue la revisión de la ficha. [Esquemas de la matriz y sus rótulos](../../schemas/content-v1.schema.json).
+
 ## Revisión y rutas
 
 - Una ficha `reviewed` o `published`, y cada localización con uno de esos estados, lleva `review` con `reviewer`, `date` en formato `YYYY-MM-DD` y `evidence`. La revisión de una ficha documenta el original. La de su localización documenta la traducción y las ayudas de esa revisión. Una ficha publicada requiere fuentes y un ejemplo o `exampleException` justificado.

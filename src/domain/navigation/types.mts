@@ -1,5 +1,5 @@
-import type {MarkdownNode} from '../content/markdown.mts';
 import type {CardKey, Relation} from '../content/types.mts';
+import type {ReadingContent} from '../reading/types.mts';
 
 export interface LanguageLink {
   id: string;
@@ -63,10 +63,8 @@ export type NavigationPage = BasePage & (
   | {kind: 'retired'}
   | {kind: 'redirect'; to: string}
   | {kind: 'fallback'; groupId: string; card: CardLink; alternates: LocaleLink[]}
-  | {kind: 'card'; groupId: string; card: CardLink; definition: MarkdownNode[];
-      expressions: {id: string; lang: string; direction: 'ltr' | 'rtl'; text: string}[];
-      references: Record<string, CardLink | {path: string}>;
-      equivalents: (CardLink & {relation: Relation; note?: string})[]}
+  | ({kind: 'card'; groupId: string; card: CardLink;
+      equivalents: (CardLink & {relation: Relation; note?: string})[]} & ReadingContent)
 );
 
 export type NavigationRoute = NavigationPage & {language?: LanguageNavigation};

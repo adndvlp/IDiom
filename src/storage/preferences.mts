@@ -32,12 +32,19 @@ export function readPreferences(locales: readonly string[]): Preferences {
   }
 }
 
-export function rememberLocale(locale: string, locales: readonly string[]) {
-  if (!locales.includes(locale)) return;
+function updatePreferences(changes: Preferences, locales: readonly string[]) {
   try {
     const preferences = readPreferences(locales);
-    window.localStorage.setItem(preferencesKey, JSON.stringify({...preferences, locale}));
+    window.localStorage.setItem(preferencesKey, JSON.stringify({...preferences, ...changes}));
   } catch {
-    // An explicit URL still works when browser storage is unavailable.
+    // Reading controls stay usable for the current page without storage.
   }
+}
+
+export function rememberLocale(locale: string, locales: readonly string[]) {
+  if (locales.includes(locale)) updatePreferences({locale}, locales);
+}
+
+export function rememberGlosses(showGlosses: boolean, locales: readonly string[]) {
+  updatePreferences({showGlosses}, locales);
 }

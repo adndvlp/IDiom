@@ -13,6 +13,11 @@ const es = {
   retired: 'Ficha retirada', retiredHelp: 'Esta ficha ya no forma parte del catálogo.',
   moved: 'La ficha cambió de ruta', continue: 'Abrir la ficha', equivalents: 'Ver equivalentes',
   functional: 'Equivalente funcional', partial: 'Equivalente parcial',
+  readings: 'Lecturas', learnerReadings: 'Ayuda fonética', glosses: 'Glosas', implicitGloss: 'Implícito',
+  continuousText: 'Texto continuo', annotations: 'Anotaciones', translation: 'Traducción natural',
+  examples: 'Ejemplos', prerequisites: 'Fichas relacionadas', remember: 'Para recordar', notes: 'Notas', sources: 'Fuentes',
+  lemma: 'Ficha léxica', noForm: 'Sin forma registrada',
+  register: {neutral: 'Registro neutro', formal: 'Registro formal', informal: 'Registro informal', other: 'Otro registro'},
 };
 const en: typeof es = {
   homeTitle: 'Language reference', catalog: 'Catalog', catalogEmpty: 'No entries have been published yet.',
@@ -29,6 +34,11 @@ const en: typeof es = {
   retired: 'Entry retired', retiredHelp: 'This entry is no longer in the catalog.',
   moved: 'This entry has moved', continue: 'Open the entry', equivalents: 'Show equivalents',
   functional: 'Functional equivalent', partial: 'Partial equivalent',
+  readings: 'Readings', learnerReadings: 'Pronunciation help', glosses: 'Glosses', implicitGloss: 'Implicit',
+  continuousText: 'Continuous text', annotations: 'Annotations', translation: 'Natural translation',
+  examples: 'Examples', prerequisites: 'Related entries', remember: 'Remember', notes: 'Notes', sources: 'Sources',
+  lemma: 'Lexical entry', noForm: 'No form recorded',
+  register: {neutral: 'Neutral register', formal: 'Formal register', informal: 'Informal register', other: 'Other register'},
 };
 
 const messages: Readonly<Record<string, typeof es>> = {es, en};

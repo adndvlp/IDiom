@@ -1,11 +1,11 @@
-import {createElement, useEffect, useId, useState} from 'react';
+import {useEffect, useId, useState} from 'react';
 import Link from '@docusaurus/Link';
 import Head from '@docusaurus/Head';
 import {useHistory} from '@docusaurus/router';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import {LocaleAnchor, LocaleDestinations} from '../localization/LocaleSelector';
-import type {MarkdownNode} from '../../domain/content/markdown.mts';
+import CardReading from '../reading/CardReading';
 import type {CardLink, LanguageNavigation, NavigationPage} from '../../domain/navigation/types.mts';
 import {useLibrary} from './library-context';
 import {useNavigation, useNavigationText} from './navigation';
@@ -51,32 +51,6 @@ function Sidebar({language, groupId, cardKey}: {language: LanguageNavigation; gr
   </aside>;
 }
 
-function Definition({nodes, references}: {nodes: MarkdownNode[]; references: CardPage['references']}) {
-  return nodes.map((node, index) => {
-    if (node.type === 'text') return <span key={index}>{node.value}</span>;
-    if (node.type === 'inlineCode') return <code key={index}>{node.value}</code>;
-    if (node.type === 'code') return <pre key={index}><code>{node.value}</code></pre>;
-    if (node.type === 'break') return <br key={index}/>;
-    if (node.type === 'thematicBreak') return <hr key={index}/>;
-    if (!('children' in node)) return null;
-    const children = <Definition nodes={node.children} references={references}/>;
-    switch (node.type) {
-      case 'paragraph': return <p key={index}>{children}</p>;
-      case 'strong': return <strong key={index}>{children}</strong>;
-      case 'emphasis': return <em key={index}>{children}</em>;
-      case 'blockquote': return <blockquote key={index}>{children}</blockquote>;
-      case 'listItem': return <li key={index}>{children}</li>;
-      case 'list': return node.ordered ? <ol key={index} start={node.start ?? undefined}>{children}</ol> : <ul key={index}>{children}</ul>;
-      case 'heading': return createElement(`h${Math.max(2, node.depth)}`, {key: index}, children);
-      case 'link': {
-        if (!node.url.startsWith('card:')) return <a key={index} href={node.url}>{children}</a>;
-        const reference = references[node.url.slice(5)];
-        return reference ? <Link key={index} to={reference.path} autoAddBaseUrl={false}>{children}</Link> : <span key={index}>{children}</span>;
-      }
-    }
-  });
-}
-
 function ReadCard({page}: {page: CardPage}) {
   const text = useNavigationText();
   const {entries, status, change} = useLibrary();
@@ -91,10 +65,7 @@ function ReadCard({page}: {page: CardPage}) {
         <span aria-hidden="true">{favorite ? '★' : '☆'}</span> {favorite ? text.unfavorite : text.favorite}
       </button>
     </div>
-    <div className="idiom-definition"><Definition nodes={page.definition} references={page.references}/></div>
-    {page.expressions.length > 0 && <div className="idiom-originals">
-      {page.expressions.map((expression) => <p key={expression.id} lang={expression.lang} dir={expression.direction}>{expression.text}</p>)}
-    </div>}
+    <CardReading key={key} content={page}/>
     {page.equivalents.length > 0 && <details className="idiom-equivalents"><summary>{text.equivalents}</summary>
       <ul className="idiom-card-list">{page.equivalents.map((entry) => <li key={entry.key}>
         <Link to={entry.path} autoAddBaseUrl={false}>{entry.title}</Link> · {entry.language}

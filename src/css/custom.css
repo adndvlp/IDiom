@@ -121,6 +121,47 @@ main.idiom-reading.container { padding-block: 2rem; }
 .idiom-originals { font-size: clamp(1.35rem, 3.5vw, 2.2rem); margin-block: 1rem; padding: .85rem 1rem; border-radius: .55rem;
   border: 1px solid var(--idiom-line); background: var(--idiom-panel); }
 .idiom-originals p { margin-block: .4rem; }
+.idiom-expression { margin-block: 1.25rem; scroll-margin-block-start: calc(var(--ifm-navbar-height) + 1rem); }
+.idiom-expression + .idiom-expression { border-block-start: 1px solid var(--idiom-line); padding-block-start: 1rem; }
+.idiom-original-text { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.5; }
+.idiom-expression [data-category='noun'], .idiom-expression [data-category='proper-noun'] { color: #addaff; }
+.idiom-expression [data-category='pronoun'], .idiom-expression [data-category='determiner'] { color: #ffdd98; }
+.idiom-expression [data-category='verb'], .idiom-expression [data-category='auxiliary'] { color: #9fe9bd; }
+.idiom-expression [data-category='adjective'], .idiom-expression [data-category='numeral'] { color: #dfc6ff; }
+.idiom-expression [data-category='adverb'], .idiom-expression [data-category='interjection'] { color: #ffc3d2; }
+.idiom-expression [data-category='article'], .idiom-expression [data-category='adposition'] { color: #afe5e2; }
+.idiom-expression [data-category='conjunction'], .idiom-expression [data-category='particle'] { color: #ffbe9b; }
+.idiom-reading-disclosure { margin-block: .45rem; }
+.idiom-reading-disclosure summary { cursor: pointer; color: var(--ifm-color-primary); }
+.idiom-reading-list, .idiom-gloss-list, .idiom-grammar-list, .idiom-prerequisites, .idiom-sources ul {
+  list-style: none; padding: 0; margin: 0; }
+.idiom-reading-list li, .idiom-gloss-list li, .idiom-grammar-list li {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .7rem; padding: .3rem 0; }
+.idiom-reading-system, .idiom-gloss-list li > :first-child, .idiom-natural-translation > span, .idiom-grammar-list li > span {
+  font-size: .875rem; color: var(--idiom-muted); }
+.idiom-quoted-segments { white-space: pre-wrap; }
+.idiom-grammar-list dl, .idiom-grammar-list dd { margin: 0; }
+.idiom-grammar-list dl > div { display: flex; flex-wrap: wrap; gap: .35rem; }
+.idiom-grammar-list dt { font-weight: 600; }
+.idiom-natural-translation { margin-block: .7rem; }
+.idiom-natural-translation p { margin: 0; }
+.idiom-reading-options { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin-block: 1rem; }
+.idiom-reading-options label { display: inline-flex; align-items: center; gap: .35rem; cursor: pointer; }
+.idiom-reading-options input { accent-color: var(--ifm-color-primary); }
+.idiom-reading-section { border-block-start: 1px solid var(--idiom-line); padding-block-start: 1rem; margin-block: 1.75rem; }
+.idiom-reading-section h2 { font-size: 1.3rem; }
+.idiom-reading-section h3 { font-size: 1.1rem; }
+.idiom-example + .idiom-example { margin-block-start: 1.5rem; }
+.idiom-prerequisites { display: flex; flex-wrap: wrap; gap: .4rem .65rem; }
+.idiom-sources li + li { margin-block-start: .35rem; }
+.idiom-paradigm {
+  max-inline-size: 100%; overflow: auto; margin-block: 1.3rem;
+  border: 1px solid var(--idiom-line); border-radius: .55rem; }
+.idiom-paradigm table { display: table; min-inline-size: 100%; margin: 0; }
+.idiom-paradigm caption { text-align: start; padding: .55rem .75rem; font-weight: 600; }
+.idiom-paradigm th, .idiom-paradigm td { min-inline-size: 7rem; padding: .55rem .75rem; text-align: start; }
+.idiom-paradigm td bdi { display: inline-block; max-inline-size: 16ch; overflow-wrap: anywhere; }
+.idiom-paradigm:focus-visible, .idiom-reading :focus-visible { outline: 2px solid var(--ifm-color-primary); outline-offset: 2px; }
 .idiom-equivalents summary { cursor: pointer; color: var(--ifm-color-primary); }
 .idiom-equivalents small { display: block; color: var(--idiom-muted); margin-inline-start: .5rem; }
 

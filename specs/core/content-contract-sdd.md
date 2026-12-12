@@ -26,11 +26,20 @@ interface ConceptMapping {
   conceptId: Id; relation: Relation; cardIds: Id[];
   noteKey?: string; // required for partial/functional/not-applicable
 }
+interface Paradigm {
+  columnIds: Id[];
+  rows: {id: Id; cells: (Id | null)[]}[];
+}
+interface ParadigmLabels {
+  caption: string; rowHeading: string;
+  columns: Record<Id, string>; rows: Record<Id, string>;
+}
 interface Card {
   id: Id; languageId: Id; groupId: Id; kind: Kind; status: Status;
   conceptIds: Id[]; prerequisites: Id[]; expressionIds: Id[];
   exampleIds: Id[]; sourceIds: Id[]; revision: number;
   replacedBy?: Id; // retired only
+  paradigm?: Paradigm;
 }
 interface Expression {
   id: Id; languageId: Id; text: string; lang: LangTag;
@@ -49,6 +58,7 @@ interface CardLocalization {
   cardId: Id; locale: Locale; title: string; definition: string;
   remember?: string; notes?: string[]; searchTerms: string[];
   status: Status; sourceRevision: number;
+  paradigm?: ParadigmLabels;
 }
 interface ExpressionLocalization {
   expressionId: Id; locale: Locale; naturalTranslation: string;
@@ -86,6 +96,8 @@ Pipeline: parse UTF-8 → validar esquema → resolver referencias y DAG → rev
 Registro semántico común inicial: noun, proper-noun, pronoun, verb, auxiliary, adjective, adverb, determiner, article, adposition, conjunction, numeral, particle, interjection, unknown. Rasgos gramaticales extensibles (persona, número, género, caso, aspecto, tiempo, modo); no imponer los valores de español a otras lenguas. La categoría de una palabra depende del contexto. Mantener color común por categoría, más etiqueta/leyenda accesible; extensiones de categoría requieren propuesta y fallback neutro. No colorear puntuación como palabra.
 
 Preservar `expression.text` exacto y segmentación editorial: concatenar segmentos incluyendo espacios/puntuación. Una glosa puede abarcar varios segmentos o ninguno si explica algo implícito; no falsificar equivalencia. Sin glosa mostrar nada, no una traducción inventada. Render agrupaciones sin alterar orden ni texto copiable. Chino y otras escrituras sin espacios se anotan explícitamente. Romanización por sistema y región; IPA/ayudas localizadas no son equivalentes. No reproducir la transcripción en lugar del texto objetivo salvo disambiguación editorial explícita validada en audio.
+
+Una ficha puede definir una matriz de formas mediante `paradigm`. Los IDs de columna determinan el orden de cada fila. Las celdas usan IDs de `expressionIds` de la ficha o `null` para indicar que no se registró una forma. Las localizaciones revisadas incluyen el título, el encabezado de fila y las etiquetas de todas las filas y columnas. Las fichas sin matriz se siguen compilando con la representación lineal de expresiones.
 
 ## 5. Validación y publicación
 

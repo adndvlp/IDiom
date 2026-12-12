@@ -48,6 +48,18 @@ export interface ConceptMapping {
   noteKey?: string;
 }
 
+export interface Paradigm {
+  columnIds: Id[];
+  rows: {id: Id; cells: (Id | null)[]}[];
+}
+
+export interface ParadigmLabels {
+  caption: string;
+  rowHeading: string;
+  columns: Record<Id, string>;
+  rows: Record<Id, string>;
+}
+
 export interface Card {
   id: Id;
   languageId: Id;
@@ -63,6 +75,7 @@ export interface Card {
   replacedBy?: Id;
   previousGroupIds?: Id[];
   exampleException?: string;
+  paradigm?: Paradigm;
   review?: Review;
 }
 
@@ -104,6 +117,7 @@ export interface CardLocalization extends Localization {
   notes?: string[];
   searchTerms: string[];
   aliases?: string[];
+  paradigm?: ParadigmLabels;
 }
 
 export interface ExpressionLocalization extends Localization {

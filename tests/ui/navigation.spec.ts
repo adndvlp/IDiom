@@ -70,7 +70,7 @@ test('búsqueda multiescritura espera la composición, recorre resultados y filt
   const options = modal.getByRole('listbox').getByRole('option');
   await expect(options.filter({hasText: 'Ficha de prueba'})).toHaveCount(1);
   expect(requests.map(({pathname, search}) => pathname + search).sort()).toEqual([
-    '/IDiom/navigation/search/fixture-ru.json', '/IDiom/navigation/search/fixture-zh.json',
+    '/IDiom/navigation/search/fixture-ar.json', '/IDiom/navigation/search/fixture-ru.json', '/IDiom/navigation/search/fixture-zh.json',
   ]);
   await input.fill('nǐ hǎo');
   await expect(options.first()).toContainText('nǐ hǎo');

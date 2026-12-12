@@ -1,7 +1,7 @@
-import type {MarkdownNode} from '../src/domain/content/markdown.mts';
-import type {Card, CardKey, Expression, LanguageProfile, Relation, UniversalConcept} from '../src/domain/content/types.mts';
-import type {PublicRoute} from '../src/domain/content/generate.mts';
+import type {CardKey, LanguageProfile, Relation, UniversalConcept} from '../src/domain/content/types.mts';
+import type {CompiledOriginals, LocalizedBundle, PublicRoute} from '../src/domain/content/generate.mts';
 import type {CardLink, LanguageNavigation, LocaleDestination, NavigationIndex, NavigationRoute, SearchDocument} from '../src/domain/navigation/types.mts';
+import {projectReading} from './reading-data.mts';
 
 interface Manifest {
   locales: string[];
@@ -10,19 +10,6 @@ interface Manifest {
   plannedLanguages: string[];
   routes: PublicRoute[];
   conceptMappings: Record<string, Record<string, {relation: Relation; cardKeys: CardKey[]; noteKey?: string}>>;
-}
-
-interface LocalContent {
-  ui: Record<string, string>;
-  cards: Record<string, {title: string; definition: MarkdownNode[]}>;
-  mappingNotes: Record<string, string>;
-}
-
-function *internalLinks(nodes: MarkdownNode[]): Generator<string> {
-  for (const node of nodes) {
-    if (node.type === 'link' && node.url.startsWith('card:')) yield node.url.slice(5);
-    if ('children' in node) yield* internalLinks(node.children);
-  }
 }
 
 export const navigationInputs = (locale: string) =>
@@ -35,9 +22,9 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
     return JSON.parse(json) as T;
   }
   const manifest = read<Manifest>('manifest.json');
-  const originals = read<{cards: Record<string, Card>; expressions: Record<string, Expression>}>('originals.json');
+  const originals = read<CompiledOriginals>('originals.json');
   const {concepts} = read<{concepts: Record<string, UniversalConcept>}>('curriculum.json');
-  const local = read<LocalContent>(`locales/${locale}.json`);
+  const local = read<LocalizedBundle>(`locales/${locale}.json`);
   const localePrefix = (value: string) => value === manifest.locales[0] ? '/' : `/${value}/`;
   const prefix = localePrefix(locale);
   const root = siteBase ?? (prefix !== '/' && base.endsWith(prefix) ? base.slice(0, 1 - prefix.length) : base);
@@ -122,12 +109,7 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
       routes.push({...page, kind: 'fallback'});
       continue;
     }
-    const definition = local.cards[route.cardKey].definition;
-    const references = Object.fromEntries([...internalLinks(definition)].map((key) => [key, destinations.get(key)]));
-    const expressions = card.expressionIds.map((id) => {
-      const {lang, text} = originals.expressions[`${card.languageId}/${id}`];
-      return {id, lang, text, direction: manifest.languages[card.languageId].direction};
-    });
+    const reading = projectReading(route.cardKey, manifest.languages[card.languageId].direction, originals, local, cards, destinations);
     const equivalents = new Map<string, NonNullable<Extract<NavigationRoute, {kind: 'card'}>['equivalents']>[number]>();
     for (const target of manifest.languageOrder) {
       if (target === card.languageId) continue;
@@ -141,9 +123,7 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
         }
       }
     }
-    routes.push({...page, kind: 'card', definition, references: Object.fromEntries(
-      Object.entries(references).filter((entry): entry is [string, {path: string}] => entry[1] !== undefined)),
-    expressions, equivalents: [...equivalents.values()]});
+    routes.push({...page, ...reading, kind: 'card', equivalents: [...equivalents.values()]});
   }
 
   const global: NavigationIndex = {locale, home: base, homes: sharedDestinations(base), assets: `${base}navigation/`,

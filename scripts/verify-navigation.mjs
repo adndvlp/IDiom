@@ -3,11 +3,11 @@ import {mkdir, mkdtemp, rm, writeFile} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {dirname, join} from 'node:path';
 import {compileContent} from '../src/domain/content/generate.mts';
-import {navigationFixture} from '../tests/fixtures/p03.mjs';
+import {readingFixture} from '../tests/fixtures/p05.mjs';
 
 const input = await mkdtemp(join(tmpdir(), 'idiom-nav-fixtures-'));
 try {
-  for (const [path, data] of compileContent(navigationFixture(), {includeFixtures: true})) {
+  for (const [path, data] of compileContent(readingFixture(), {includeFixtures: true})) {
     const file = join(input, path);
     await mkdir(dirname(file), {recursive: true});
     await writeFile(file, data);
