@@ -1,0 +1,15 @@
+{
+  "id": "age-child",
+  "expressionIds": [
+    "ask-age-child",
+    "age-8"
+  ],
+  "prerequisiteIds": [
+    "hello"
+  ],
+  "sourceIds": [
+    "msu-age",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1
+}

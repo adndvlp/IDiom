@@ -1,0 +1,20 @@
+{
+  "id": "syllable-compare",
+  "expressionIds": [
+    "tone-ma3",
+    "pinyin-book",
+    "pinyin-green",
+    "pinyin-teacher"
+  ],
+  "prerequisiteIds": [
+    "pinyin"
+  ],
+  "sourceIds": [
+    "msu-tones",
+    "mit-wheatley-2011",
+    "pinyin-gbt-16159-2012",
+    "msu-finals",
+    "openlearn-tones"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,23 @@
+{
+  "expressionId": "goodbye-huitou",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¡Nos vemos luego!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "más tarde",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "ver(se)",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "expressionId": "ask-residence-er",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¿Dónde vives?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "tú",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "vivir / residir",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "en",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "dónde",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "nǎr: una sílaba",
+      "note": "La r modifica la vocal; no pronuncies una sílaba er independiente ni una erre española."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "conceptId": "hello-world/greet-and-ask-wellbeing",
+    "relation": "direct",
+    "cardIds": [
+      "greet-and-ask-wellbeing"
+    ]
+  },
+  {
+    "conceptId": "hello-world/reply-wellbeing",
+    "relation": "direct",
+    "cardIds": [
+      "reply-wellbeing"
+    ]
+  },
+  {
+    "conceptId": "hello-world/ask-name",
+    "relation": "direct",
+    "cardIds": [
+      "ask-name"
+    ]
+  },
+  {
+    "conceptId": "hello-world/give-name",
+    "relation": "direct",
+    "cardIds": [
+      "give-name"
+    ]
+  },
+  {
+    "conceptId": "hello-world/ask-age",
+    "relation": "direct",
+    "cardIds": [
+      "ask-age"
+    ]
+  },
+  {
+    "conceptId": "hello-world/give-age",
+    "relation": "direct",
+    "cardIds": [
+      "give-age"
+    ]
+  },
+  {
+    "conceptId": "hello-world/ask-residence",
+    "relation": "direct",
+    "cardIds": [
+      "ask-residence"
+    ]
+  },
+  {
+    "conceptId": "hello-world/give-residence",
+    "relation": "direct",
+    "cardIds": [
+      "give-residence"
+    ]
+  }
+]

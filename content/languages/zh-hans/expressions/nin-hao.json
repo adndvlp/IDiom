@@ -1,0 +1,52 @@
+{
+  "id": "nin-hao",
+  "languageId": "zh-hans",
+  "text": "您好",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "nín hǎo"
+    },
+    {
+      "system": "pinyin",
+      "value": "nín",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "hǎo",
+      "segmentIds": [
+        "s2"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "您",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "second",
+        "number": "singular",
+        "register": "polite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "好",
+      "kind": "word",
+      "pos": "adjective"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "msu-first-contact",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "formal"
+}

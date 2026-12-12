@@ -1,0 +1,17 @@
+{
+  "id": "tone-contrast",
+  "expressionIds": [
+    "tone-ma1",
+    "tone-ma2",
+    "tone-ma3",
+    "tone-ma4"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "msu-tones",
+    "mit-wheatley-2011",
+    "pinyin-gbt-16159-2012",
+    "openlearn-tones"
+  ],
+  "revision": 1
+}

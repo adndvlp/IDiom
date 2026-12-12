@@ -1,0 +1,16 @@
+{
+  "expressionId": "pinyin-teacher",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "docente",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "docente",
+      "kind": "meaning"
+    }
+  ]
+}

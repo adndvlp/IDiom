@@ -1,0 +1,37 @@
+{
+  "expressionId": "wo-ye-hen-hao",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "I’m fine too.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "I",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "also",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "degree",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "well / good",
+      "kind": "meaning"
+    }
+  ]
+}

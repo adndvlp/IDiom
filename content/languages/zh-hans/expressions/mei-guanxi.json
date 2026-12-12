@@ -1,0 +1,51 @@
+{
+  "id": "mei-guanxi",
+  "languageId": "zh-hans",
+  "text": "没关系",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "méi guānxi"
+    },
+    {
+      "system": "pinyin",
+      "value": "méi",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "guānxi",
+      "segmentIds": [
+        "s2"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "没",
+      "kind": "word",
+      "pos": "adverb",
+      "features": {
+        "function": "negation"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "关系",
+      "kind": "word",
+      "pos": "noun"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "msu-courtesy",
+    "pinyin-gbt-16159-2012",
+    "mit-wheatley-unit3-2011"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

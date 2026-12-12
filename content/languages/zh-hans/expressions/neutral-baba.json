@@ -1,0 +1,35 @@
+{
+  "id": "neutral-baba",
+  "languageId": "zh-hans",
+  "text": "爸爸",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "bàba"
+    },
+    {
+      "system": "pinyin",
+      "value": "bàba",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "爸爸",
+      "kind": "word",
+      "pos": "noun"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "msu-characters",
+    "msu-tones",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

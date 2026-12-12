@@ -1,0 +1,8 @@
+{
+  "exampleId": "intro-full",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Presentación acumulativa",
+  "explanation": "Dos compañeros de intercambio practican con datos ficticios. A saluda y pregunta cómo está B. B responde y devuelve la pregunta. A contesta. B pregunta el nombre. A se presenta y dice 你呢？ para devolver la pregunta. B se presenta y hace dos preguntas, primero la edad y luego dónde vive A. A responde después de cada pregunta. A se despide y B contesta."
+}

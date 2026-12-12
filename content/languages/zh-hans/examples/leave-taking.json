@@ -1,0 +1,16 @@
+{
+  "id": "leave-taking",
+  "expressionIds": [
+    "goodbye-zaijian",
+    "goodbye-huitou"
+  ],
+  "prerequisiteIds": [
+    "hello"
+  ],
+  "sourceIds": [
+    "mit-greetings",
+    "mit-wheatley-2011",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1
+}

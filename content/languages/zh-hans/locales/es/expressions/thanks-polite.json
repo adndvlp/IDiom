@@ -1,0 +1,23 @@
+{
+  "expressionId": "thanks-polite",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¡Gracias!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "agradecer",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "a usted (respetuoso)",
+      "kind": "meaning"
+    }
+  ]
+}

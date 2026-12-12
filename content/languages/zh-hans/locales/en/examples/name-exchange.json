@@ -1,0 +1,8 @@
+{
+  "exampleId": "name-exchange",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Exchange names",
+  "explanation": "A asks; B gives a name and returns the question; A introduces themself. 叫 introduces the name. 我 means I; 你呢 picks up the same question. The answer previews the self-introduction card."
+}

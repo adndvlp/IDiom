@@ -1,0 +1,61 @@
+{
+  "id": "ni-ne",
+  "languageId": "zh-hans",
+  "text": "你呢？",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Nǐ ne?"
+    },
+    {
+      "system": "pinyin",
+      "value": "nǐ",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "ne",
+      "segmentIds": [
+        "s2"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "你",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "second",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "呢",
+      "kind": "word",
+      "pos": "particle",
+      "features": {
+        "function": "follow-up-question"
+      }
+    },
+    {
+      "id": "s3",
+      "text": "？",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "msu-first-contact",
+    "msu-tones",
+    "pinyin-gbt-16159-2012",
+    "csu-beginning-chinese"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

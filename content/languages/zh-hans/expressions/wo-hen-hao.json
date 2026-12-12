@@ -1,0 +1,74 @@
+{
+  "id": "wo-hen-hao",
+  "languageId": "zh-hans",
+  "text": "我很好。",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Wǒ hěn hǎo."
+    },
+    {
+      "system": "pinyin",
+      "value": "wǒ",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "hěn",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "hǎo",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "我",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "first",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "很",
+      "kind": "word",
+      "pos": "adverb",
+      "features": {
+        "function": "degree"
+      }
+    },
+    {
+      "id": "s3",
+      "text": "好",
+      "kind": "word",
+      "pos": "adjective"
+    },
+    {
+      "id": "s4",
+      "text": "。",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "mit-wheatley-2011",
+    "msu-first-contact",
+    "pinyin-gbt-16159-2012",
+    "csu-beginning-chinese"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

@@ -1,0 +1,23 @@
+{
+  "expressionId": "mei-guanxi",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "No pasa nada.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "no hay",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "relación / importancia",
+      "kind": "meaning"
+    }
+  ]
+}

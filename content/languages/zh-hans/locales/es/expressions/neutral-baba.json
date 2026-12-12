@@ -1,0 +1,16 @@
+{
+  "expressionId": "neutral-baba",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "papá",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "papá",
+      "kind": "meaning"
+    }
+  ]
+}

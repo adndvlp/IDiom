@@ -1,0 +1,131 @@
+{
+  "id": "wellbeing-reply",
+  "languageId": "zh-hans",
+  "text": "我很好，谢谢，你呢？",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Wǒ hěn hǎo, xièxie, nǐ ne?"
+    },
+    {
+      "system": "pinyin",
+      "value": "wǒ",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "hěn",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "hǎo",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "xièxie",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "nǐ",
+      "segmentIds": [
+        "s7"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "ne",
+      "segmentIds": [
+        "s8"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "我",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "first",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "很",
+      "kind": "word",
+      "pos": "adverb",
+      "features": {
+        "function": "degree"
+      }
+    },
+    {
+      "id": "s3",
+      "text": "好",
+      "kind": "word",
+      "pos": "adjective"
+    },
+    {
+      "id": "s4",
+      "text": "，",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s5",
+      "text": "谢谢",
+      "kind": "word",
+      "pos": "verb"
+    },
+    {
+      "id": "s6",
+      "text": "，",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s7",
+      "text": "你",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "second",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s8",
+      "text": "呢",
+      "kind": "word",
+      "pos": "particle",
+      "features": {
+        "function": "follow-up-question"
+      }
+    },
+    {
+      "id": "s9",
+      "text": "？",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "mit-wheatley-2011",
+    "msu-first-contact",
+    "msu-tones",
+    "pinyin-gbt-16159-2012",
+    "csu-beginning-chinese"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

@@ -1,0 +1,23 @@
+{
+  "expressionId": "goodbye-huitou",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "See you later!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "later",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "see (each other)",
+      "kind": "meaning"
+    }
+  ]
+}

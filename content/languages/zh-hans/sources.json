@@ -1,0 +1,212 @@
+[
+  {
+    "id": "pinyin-gbt-16159-2012",
+    "title": "GB/T 16159-2012 汉语拼音正词法基本规则",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=5645BD8DB9D8D73053AD3A2397E15E74",
+    "author": "SAMR / SAC",
+    "edition": "2012",
+    "checkedAt": "2026-12-12",
+    "scope": "Ficha de la norma vigente y autoridad.",
+    "evidence": "Consulta de ficha institucional; no reproducción de la norma."
+  },
+  {
+    "id": "pinyin-orthography-text",
+    "title": "汉语拼音正词法基本规则 (GB/T 16159-2012)",
+    "url": "https://www.htu.edu.cn/yw/2018/1008/c14252a129573/page.htm",
+    "author": "Henan Normal University (reproducción de norma nacional)",
+    "edition": "2012",
+    "checkedAt": "2026-12-12",
+    "scope": "Reglas de escritura por palabras, nombres, tonos de cita de 一 y 不 y puntuación.",
+    "evidence": "HTML consultado, secciones 5.1–5.5, 6.2 y 7 de marcado, división y puntuación (numeración de la reproducción web); conserva tonos de 一/不 por defecto, permite sandhi en enseñanza."
+  },
+  {
+    "id": "mit-wheatley-2011",
+    "title": "Learning Chinese: A Foundation Course in Mandarin — Unit 1",
+    "url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/e997e90bb0ac79ea7d75c3d2f5fcf8b7_MITRES_21G_003S11_unit01.pdf",
+    "author": "Julian K. Wheatley / MIT OCW",
+    "edition": "2007, OCW 2011",
+    "checkedAt": "2026-12-12",
+    "scope": "Unidad 1: §1.1, §1.9.2–1.9.3, §1.10 y resumen de patrones; saludos, despedidas, predicados y tonos.",
+    "evidence": "Extracción textual de las secciones y captura de p. PDF 1; Huítóu jiàn documentado separado. Sin importación de ejercicios ni audio.",
+    "license": "CC BY-NC-SA 4.0 general de OCW, con excepciones; consulta solamente."
+  },
+  {
+    "id": "mit-greetings",
+    "title": "Learning Chinese — Part I",
+    "url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/pages/online-textbook/part-i-introduction-units-1-4-character-lessons-1-3/",
+    "author": "Julian K. Wheatley / MIT OCW",
+    "edition": "2011",
+    "checkedAt": "2026-12-12",
+    "scope": "Índice de saludos, despedidas y fonología.",
+    "evidence": "Índice consultado; no se importaron lecciones ni grabaciones.",
+    "license": "CC BY-NC-SA 4.0 general de OCW, con excepciones; consulta solamente."
+  },
+  {
+    "id": "msu-first-contact",
+    "title": "Elementary Chinese I — Meeting People for the First Time",
+    "url": "https://openbooks.lib.msu.edu/chs101/chapter/chapter-1/",
+    "author": "Wenying Zhou / Michigan State University",
+    "edition": "2022",
+    "checkedAt": "2026-12-12",
+    "scope": "Notas 1, 4, 5, 6, 7, 8 y 10; saludo, tratamiento, 叫, 什么, 呢, orden de preguntas.",
+    "evidence": "Capítulo HTML, vocabulario y notas 127–167 de la extracción consultados; diálogos de IDiom redactados independientemente.",
+    "license": "CC BY-NC 4.0, excepto donde se indique otra condición; consulta solamente, sin importar texto, tablas, imágenes ni audio."
+  },
+  {
+    "id": "msu-tones",
+    "title": "Elementary Chinese I — Tones",
+    "url": "https://openbooks.lib.msu.edu/chs101/chapter/tones/",
+    "author": "Wenying Zhou / Michigan State University",
+    "edition": "2022",
+    "checkedAt": "2026-12-12",
+    "scope": "Cuatro tonos y tono neutro.",
+    "evidence": "HTML: explicación de tonos y ausencia de marca del neutro; no se escucharon videos.",
+    "license": "CC BY-NC 4.0, excepto donde se indique otra condición; consulta solamente, sin importar texto, tablas, imágenes ni audio."
+  },
+  {
+    "id": "msu-finals",
+    "title": "Elementary Chinese I — Simple Finals and Initials",
+    "url": "https://openbooks.lib.msu.edu/chs101/chapter/basic-simple-vowels-finals/",
+    "author": "Wenying Zhou / Michigan State University",
+    "edition": "2022",
+    "checkedAt": "2026-12-12",
+    "scope": "Inventario introductorio de finales simples e iniciales.",
+    "evidence": "Resultado indexado e índice del libro; no se reprodujeron tablas ni videos.",
+    "license": "CC BY-NC 4.0, excepto donde se indique otra condición; consulta solamente, sin importar texto, tablas, imágenes ni audio."
+  },
+  {
+    "id": "msu-age",
+    "title": "Elementary Chinese I — Lesson 3 Dialogue 1: Schedule a time to meet",
+    "url": "https://openbooks.lib.msu.edu/chs101/open/download?type=pdf",
+    "author": "Wenying Zhou / Michigan State University",
+    "edition": "2022",
+    "checkedAt": "2026-12-12",
+    "scope": "Páginas PDF 67, 70, 72 y 75 según índice de búsqueda: 多大, 几岁, 岁 y adecuación contextual.",
+    "evidence": "Extractos textuales indexados de esas páginas, no lectura completa del capítulo ni escucha.",
+    "license": "CC BY-NC 4.0, excepto donde se indique otra condición; consulta solamente, sin importar texto, tablas, imágenes ni audio."
+  },
+  {
+    "id": "ucsd-mandarin-sandhi",
+    "title": "More Than You Want To Know About Chinese Tone",
+    "url": "https://pages.ucsd.edu/~dkjordan/chin/chin/pinyin3.html",
+    "author": "David K. Jordan / University of California San Diego",
+    "edition": "página web sin edición determinada",
+    "checkedAt": "2026-12-12",
+    "scope": "Cambio contextual de tono, dos terceros tonos consecutivos.",
+    "evidence": "Sección Tone Sandhi consultada para contrastar la realización de dos terceros tonos sin pausa. Consulta textual."
+  },
+  {
+    "id": "binus-zhu",
+    "title": "住 — Chinese Department",
+    "url": "https://chinese.binus.ac.id/glossary/%E4%BD%8F/",
+    "author": "BINUS University, Chinese Department",
+    "edition": "página web",
+    "checkedAt": "2026-12-12",
+    "scope": "Entrada 住 y ejemplo de pregunta de residencia.",
+    "evidence": "Página consultada y frase indexada; no se copió su ejemplo de vivienda."
+  },
+  {
+    "id": "msu-courtesy",
+    "title": "Elementary Chinese I — Chinese Characters",
+    "url": "https://openbooks.lib.msu.edu/chs101/open/download?type=pdf",
+    "author": "Wenying Zhou / Michigan State University",
+    "edition": "2022",
+    "checkedAt": "2026-12-12",
+    "scope": "Página PDF 23: fórmulas de disculpa y respuesta.",
+    "evidence": "Extracto textual indexado; no importación de ejercicios.",
+    "license": "CC BY-NC 4.0, excepto donde se indique otra condición; consulta solamente, sin importar texto, tablas, imágenes ni audio."
+  },
+  {
+    "id": "msu-characters",
+    "title": "Elementary Chinese I — Talking About a Photo",
+    "url": "https://openbooks.lib.msu.edu/chs101/chapter/lesson-3a-talking-about-a-photo/",
+    "author": "Wenying Zhou / Michigan State University",
+    "edition": "2022",
+    "checkedAt": "2026-12-12",
+    "scope": "Vocabulario de parentesco, lectura de sílabas átonas; 妈妈.",
+    "evidence": "HTML, vocabulario suplementario consultado.",
+    "license": "CC BY-NC 4.0, excepto donde se indique otra condición; consulta solamente, sin importar texto, tablas, imágenes ni audio."
+  },
+  {
+    "id": "msu-phone",
+    "title": "Elementary Chinese I — Leaving a message",
+    "url": "https://openbooks.lib.msu.edu/chs101/chapter/lesson-6-dialogue-1-call-a-friend/",
+    "author": "Wenying Zhou / Michigan State University",
+    "edition": "2022",
+    "checkedAt": "2026-12-12",
+    "scope": "Uso de 对不起 en contexto conversacional.",
+    "evidence": "Extracto de diálogo indexado, no reproducción.",
+    "license": "CC BY-NC 4.0, excepto donde se indique otra condición; consulta solamente, sin importar texto, tablas, imágenes ni audio."
+  },
+  {
+    "id": "hsk-3-syllabus-2025-11",
+    "title": "HSK 考试大纲 — niveles 1–9",
+    "url": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf",
+    "author": "Center for Language Education and Cooperation / Chinese Testing International",
+    "edition": "2025-11",
+    "checkedAt": "2026-12-12",
+    "scope": "Índice, apartado de tareas HSK 1, información personal.",
+    "evidence": "Extracción textual de índice y primera tarea, líneas 87–97; las capturas del PDF oficial devolvieron error de acceso. Correspondencia orientativa, no lista oficial reproducida."
+  },
+  {
+    "id": "hsk-official-overview",
+    "title": "HSK — official overview",
+    "url": "https://www.chinesetest.cn/HSK",
+    "author": "Chinese Testing International",
+    "edition": "consulta 2026",
+    "checkedAt": "2026-12-12",
+    "scope": "Estructura del HSK 3.0, componentes y anuncio de transición.",
+    "evidence": "Resultado oficial indexado: lanzamiento mundial anunciado 2026-12-13; no se acredita lanzamiento futuro ni resultados de examen."
+  },
+  {
+    "id": "mit-wheatley-unit3-2011",
+    "title": "Learning Chinese: A Foundation Course in Mandarin — Unit 3",
+    "url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/7413ef603a88dea457928c1f6f8230bc_MITRES_21G_003S11_unit03.pdf",
+    "author": "Julian K. Wheatley / MIT OpenCourseWare",
+    "edition": "2007, OCW 2011",
+    "checkedAt": "2026-12-12",
+    "scope": "§3.6.1–3.6.2, agradecimiento, respuesta, disculpa y tonos neutros de kèqi, guānxi, duìbuqǐ.",
+    "evidence": "Texto de pp. impresas 102–103 y captura de p. PDF 15; referencia lingüística, sin reproducir texto explicativo, ejercicios o audio.",
+    "license": "CC BY-NC-SA 4.0 general de OCW, con excepciones; consulta solamente."
+  },
+  {
+    "id": "moe-gf-announcement",
+    "title": "《国际中文教育中文水平等级标准》发布",
+    "url": "https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202103/t20210329_523304.html",
+    "author": "Ministerio de Educación de China / Comisión Estatal de Lengua",
+    "edition": "GF 0025-2021",
+    "checkedAt": "2026-12-12",
+    "scope": "Anuncio oficial: entrada en vigor 2021-07-01, tres etapas/nueve niveles, elementos lingüísticos y cinco competencias.",
+    "evidence": "Anuncio institucional indexado; cotejo del marco y vigencia, no reproducción de inventarios."
+  },
+  {
+    "id": "openlearn-tones",
+    "title": "Beginners’ Chinese: a taster course — 1.3 Tones",
+    "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=106502&section=3.3",
+    "author": "The Open University",
+    "edition": "página web, edición no indicada",
+    "checkedAt": "2026-12-12",
+    "scope": "Marcación de tonos y comparación mā/má/mǎ/mà.",
+    "evidence": "Sección HTML y transcripción consultadas; no se escuchó ni importó audio. La descripción del neutro se contrasta con otras fuentes, no se adopta una altura fija."
+  },
+  {
+    "id": "openlearn-pinyin-spelling",
+    "title": "Getting started with Chinese 3 — 1.3 Pinyin spelling conventions",
+    "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=108700&section=1.3",
+    "author": "The Open University",
+    "checkedAt": "2026-12-12",
+    "scope": "Sección For ü sobre la escritura de ü tras j, q, x y en sílabas sin inicial.",
+    "evidence": "Sección HTML y agradecimientos del curso consultados para redactar una explicación propia.",
+    "license": "CC BY-NC-SA 4.0 según los agradecimientos del curso, con excepciones. Referencia de consulta."
+  },
+  {
+    "id": "csu-beginning-chinese",
+    "title": "Unit Plans on Selected Topics for Beginning Chinese",
+    "url": "https://www.csuohio.edu/sites/default/files/BOOK%20Unit%20Plans%20on%20Selected%20Topics%20for%20Beginning%20Chinese.pdf",
+    "author": "Cleveland State University (institución alojadora)",
+    "edition": "edición no determinada",
+    "checkedAt": "2026-12-12",
+    "scope": "P. impresa 6 (PDF 18), fórmulas de bienestar, 呢, 也, agradecimiento, saludo y despedida.",
+    "evidence": "Extracción textual consultada; captura PDF 18 no disponible. Fuente de contraste, no se reproduce diálogo ni canción."
+  }
+]

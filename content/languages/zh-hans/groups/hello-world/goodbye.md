@@ -1,0 +1,22 @@
+---
+id: goodbye
+languageId: zh-hans
+groupId: hello-world
+kind: expression
+status: draft
+conceptIds:
+- zh-hans/hello-world/goodbye
+prerequisites:
+- hello-world-overview
+- hello
+expressionIds:
+- goodbye-zaijian
+- goodbye-huitou
+exampleIds:
+- leave-taking
+sourceIds:
+- mit-wheatley-2011
+- mit-greetings
+- pinyin-gbt-16159-2012
+revision: 1
+---

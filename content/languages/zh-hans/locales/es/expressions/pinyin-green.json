@@ -1,0 +1,25 @@
+{
+  "expressionId": "pinyin-green",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "verde",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "verde",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "lǜ [ly]",
+      "note": "Coloca la lengua para i y redondea los labios como para u."
+    }
+  ]
+}

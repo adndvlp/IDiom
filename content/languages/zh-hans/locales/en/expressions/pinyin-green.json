@@ -1,0 +1,25 @@
+{
+  "expressionId": "pinyin-green",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "green",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "green",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "lǜ [ly]",
+      "note": "Use an ee tongue position with rounded lips."
+    }
+  ]
+}

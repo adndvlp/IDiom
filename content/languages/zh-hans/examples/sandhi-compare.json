@@ -1,0 +1,21 @@
+{
+  "id": "sandhi-compare",
+  "expressionIds": [
+    "ni-hao",
+    "nin-hao",
+    "wo-hen-hao",
+    "ask-residence-li"
+  ],
+  "prerequisiteIds": [
+    "lexical-tones"
+  ],
+  "sourceIds": [
+    "msu-first-contact",
+    "ucsd-mandarin-sandhi",
+    "pinyin-gbt-16159-2012",
+    "mit-wheatley-2011",
+    "binus-zhu",
+    "csu-beginning-chinese"
+  ],
+  "revision": 1
+}

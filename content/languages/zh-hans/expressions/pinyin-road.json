@@ -1,0 +1,35 @@
+{
+  "id": "pinyin-road",
+  "languageId": "zh-hans",
+  "text": "路",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "lù"
+    },
+    {
+      "system": "pinyin",
+      "value": "lù",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "路",
+      "kind": "word",
+      "pos": "noun"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "msu-finals",
+    "mit-wheatley-2011",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

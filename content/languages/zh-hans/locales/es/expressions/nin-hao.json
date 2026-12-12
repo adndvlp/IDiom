@@ -1,0 +1,23 @@
+{
+  "expressionId": "nin-hao",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Hola (trato respetuoso).",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "usted",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "bien / bueno",
+      "kind": "meaning"
+    }
+  ]
+}

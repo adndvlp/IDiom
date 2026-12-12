@@ -1,0 +1,110 @@
+{
+  "id": "hello-how-are-you",
+  "languageId": "zh-hans",
+  "text": "你好，你好吗？",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Nǐ hǎo, nǐ hǎo ma?"
+    },
+    {
+      "system": "pinyin",
+      "value": "nǐ",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "hǎo",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "nǐ",
+      "segmentIds": [
+        "s4"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "hǎo",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "ma",
+      "segmentIds": [
+        "s6"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "你",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "second",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "好",
+      "kind": "word",
+      "pos": "adjective"
+    },
+    {
+      "id": "s3",
+      "text": "，",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s4",
+      "text": "你",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "second",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s5",
+      "text": "好",
+      "kind": "word",
+      "pos": "adjective"
+    },
+    {
+      "id": "s6",
+      "text": "吗",
+      "kind": "word",
+      "pos": "particle",
+      "features": {
+        "function": "polar-question"
+      }
+    },
+    {
+      "id": "s7",
+      "text": "？",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "mit-wheatley-2011",
+    "msu-first-contact",
+    "msu-tones",
+    "pinyin-gbt-16159-2012",
+    "csu-beginning-chinese"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

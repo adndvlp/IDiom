@@ -1,0 +1,88 @@
+{
+  "id": "ask-residence-er",
+  "languageId": "zh-hans",
+  "text": "你住在哪儿？",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Nǐ zhù zài nǎr?"
+    },
+    {
+      "system": "pinyin",
+      "value": "nǐ",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "zhù",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "zài",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "nǎr",
+      "segmentIds": [
+        "s4"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "你",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "second",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "住",
+      "kind": "word",
+      "pos": "verb"
+    },
+    {
+      "id": "s3",
+      "text": "在",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "function": "locative"
+      }
+    },
+    {
+      "id": "s4",
+      "text": "哪儿",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "function": "interrogative-location"
+      }
+    },
+    {
+      "id": "s5",
+      "text": "？",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "binus-zhu",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

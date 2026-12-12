@@ -1,0 +1,33 @@
+{
+  "expressionId": "ni-hao",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Hola.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "tú",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "bien / bueno",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "segmentIds": [
+        "s1",
+        "s2"
+      ],
+      "text": "ní hǎo (habla enlazada)",
+      "note": "El primer tono 3 asciende ante el segundo. No cambies el pinyin de cita."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "age-adults",
+  "expressionIds": [
+    "ask-age-adult",
+    "age-22",
+    "ni-ne",
+    "age-20"
+  ],
+  "prerequisiteIds": [
+    "hello",
+    "reply-wellbeing"
+  ],
+  "sourceIds": [
+    "msu-age",
+    "pinyin-gbt-16159-2012",
+    "pinyin-orthography-text",
+    "msu-first-contact",
+    "msu-tones",
+    "csu-beginning-chinese"
+  ],
+  "revision": 1
+}

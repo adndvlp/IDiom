@@ -1,0 +1,53 @@
+{
+  "id": "goodbye-huitou",
+  "languageId": "zh-hans",
+  "text": "回头见！",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Huítóu jiàn!"
+    },
+    {
+      "system": "pinyin",
+      "value": "huítóu",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "jiàn",
+      "segmentIds": [
+        "s2"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "回头",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s2",
+      "text": "见",
+      "kind": "word",
+      "pos": "verb"
+    },
+    {
+      "id": "s3",
+      "text": "！",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "mit-greetings",
+    "mit-wheatley-2011",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "informal"
+}

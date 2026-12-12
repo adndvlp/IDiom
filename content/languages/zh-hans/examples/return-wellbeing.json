@@ -1,0 +1,19 @@
+{
+  "id": "return-wellbeing",
+  "expressionIds": [
+    "ni-hao-ma",
+    "wellbeing-reply",
+    "wo-ye-hen-hao"
+  ],
+  "prerequisiteIds": [
+    "greet-and-ask-wellbeing"
+  ],
+  "sourceIds": [
+    "mit-wheatley-2011",
+    "msu-first-contact",
+    "msu-tones",
+    "pinyin-gbt-16159-2012",
+    "csu-beginning-chinese"
+  ],
+  "revision": 1
+}

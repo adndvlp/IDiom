@@ -1,0 +1,36 @@
+{
+  "id": "xie-xie",
+  "languageId": "zh-hans",
+  "text": "谢谢",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "xièxie"
+    },
+    {
+      "system": "pinyin",
+      "value": "xièxie",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "谢谢",
+      "kind": "word",
+      "pos": "verb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "mit-wheatley-2011",
+    "mit-greetings",
+    "pinyin-gbt-16159-2012",
+    "mit-wheatley-unit3-2011"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

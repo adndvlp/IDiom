@@ -56,7 +56,7 @@ Sobre `6507ef1`, la CLI de publicación requería un árbol completo de contenid
 
 ## Dependencias pendientes
 
-- El [SDD particular de mandarín](../languages/zh-hans-sdd.md) está en el repositorio. Falta el bloque inicial revisado en español e inglés, con fuentes, mapeos, ejemplos y evidencia lingüística.
+- El [SDD particular](../languages/zh-hans-sdd.md) y las 22 fichas bilingües de mandarín están en el repositorio. El [registro de B01](P11-zh-hans-B01.md) documenta el borrador integrado y la revisión lingüística pendiente.
 - Muestras autorizadas de expresión, frase y contraste, con revisión de pronunciación, variante e inteligibilidad. La comprobación automática evalúa la integridad y la referencia de cada recurso.
 - Registro mínimo de estándar cuando se disponga de fuente y permiso. La vista conserva el estado pendiente.
-- Formalización de los derechos y licencia propia registrados en [P00](P00-base.md#seguridad-y-autorización-de-publicación) y revisión del despliegue en P13. El repositorio conserva únicamente el perfil en borrador y la publicación real espera la entrega externa.
+- Formalización de los derechos y licencia propia registrados en [P00](P00-base.md#seguridad-y-autorización-de-publicación) y revisión del despliegue en P13.

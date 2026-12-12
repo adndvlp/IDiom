@@ -1,0 +1,8 @@
+{
+  "exampleId": "name-exchange",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Intercambiar nombres",
+  "explanation": "A pregunta; B dice su nombre y devuelve la pregunta; A se presenta. 叫 introduce el nombre. El significado de 我 es «yo»; 你呢 recupera la misma pregunta. La respuesta anticipa la ficha de presentación."
+}

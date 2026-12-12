@@ -1,0 +1,22 @@
+{
+  "id": "courtesy-combined",
+  "expressionIds": [
+    "duibuqi",
+    "mei-guanxi",
+    "thanks-you",
+    "bu-keqi"
+  ],
+  "prerequisiteIds": [
+    "hello"
+  ],
+  "sourceIds": [
+    "msu-courtesy",
+    "msu-phone",
+    "pinyin-gbt-16159-2012",
+    "msu-first-contact",
+    "mit-wheatley-2011",
+    "pinyin-orthography-text",
+    "mit-wheatley-unit3-2011"
+  ],
+  "revision": 1
+}

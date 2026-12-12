@@ -1,0 +1,25 @@
+{
+  "expressionId": "xie-xie",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Gracias.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "agradecer",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "xièxie: x [ɕ]",
+      "note": "Acerca la lengua al paladar; segunda sílaba breve y ligera."
+    }
+  ]
+}

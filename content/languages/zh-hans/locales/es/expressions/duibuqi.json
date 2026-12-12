@@ -1,0 +1,16 @@
+{
+  "expressionId": "duibuqi",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Lo siento.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "disculpa",
+      "kind": "meaning"
+    }
+  ]
+}

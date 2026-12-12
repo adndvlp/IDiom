@@ -1,0 +1,8 @@
+{
+  "exampleId": "sandhi-compare",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Third tone in context",
+  "explanation": "In 你好 the first 3 rises; 您好 begins with lexical tone 2. 我很好 has three third tones: phrasing affects realization, so do not mechanically convert every tone. In 哪里, nǎ changes before lǐ."
+}

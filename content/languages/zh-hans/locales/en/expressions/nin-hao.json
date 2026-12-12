@@ -1,0 +1,23 @@
+{
+  "expressionId": "nin-hao",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Hello (respectful address).",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "you (respectful)",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "well / good",
+      "kind": "meaning"
+    }
+  ]
+}

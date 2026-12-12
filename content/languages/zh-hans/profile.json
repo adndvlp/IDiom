@@ -10,7 +10,12 @@
     "pinyin"
   ],
   "status": "draft",
-  "groupOrder": [],
+  "groupOrder": [
+    "hello-world",
+    "script-sounds",
+    "interjections",
+    "dialogues"
+  ],
   "availableLocales": [
     "es",
     "en"

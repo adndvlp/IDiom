@@ -1,0 +1,37 @@
+{
+  "id": "tone-ma4",
+  "languageId": "zh-hans",
+  "text": "骂",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "mà"
+    },
+    {
+      "system": "pinyin",
+      "value": "mà",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "骂",
+      "kind": "word",
+      "pos": "verb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "msu-tones",
+    "mit-wheatley-2011",
+    "pinyin-gbt-16159-2012",
+    "openlearn-tones"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

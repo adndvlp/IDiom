@@ -1,0 +1,28 @@
+{
+  "expressionId": "ni-ne",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "And you?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "you",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "follow-up question",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [],
+      "text": "The topic of the previous question is understood.",
+      "kind": "implicit"
+    }
+  ]
+}

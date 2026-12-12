@@ -1,0 +1,102 @@
+[
+  {
+    "id": "hello",
+    "groupId": "hello-world",
+    "prerequisites": [],
+    "order": 0,
+    "kind": "expression",
+    "intent": "Saludar: 你好 / 您好"
+  },
+  {
+    "id": "goodbye",
+    "groupId": "hello-world",
+    "prerequisites": [
+      "zh-hans/hello-world/hello"
+    ],
+    "order": 9,
+    "kind": "expression",
+    "intent": "Despedirse: 再见 / 回头见"
+  },
+  {
+    "id": "pinyin",
+    "groupId": "script-sounds",
+    "prerequisites": [],
+    "order": 1,
+    "kind": "sound",
+    "intent": "Leer Hanyu Pinyin y sus límites"
+  },
+  {
+    "id": "syllable-structure",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "zh-hans/script-sounds/pinyin"
+    ],
+    "order": 2,
+    "kind": "sound",
+    "intent": "Iniciales, finales y estructura silábica"
+  },
+  {
+    "id": "lexical-tones",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "zh-hans/script-sounds/syllable-structure"
+    ],
+    "order": 3,
+    "kind": "sound",
+    "intent": "Cuatro tonos: 妈 麻 马 骂"
+  },
+  {
+    "id": "neutral-tone",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "zh-hans/script-sounds/lexical-tones"
+    ],
+    "order": 4,
+    "kind": "sound",
+    "intent": "Tono neutro y ritmo: 妈妈 / 吗"
+  },
+  {
+    "id": "third-tone-sandhi",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "zh-hans/script-sounds/lexical-tones"
+    ],
+    "order": 5,
+    "kind": "sound",
+    "intent": "Tercer tono contextual: 你好"
+  },
+  {
+    "id": "thanks",
+    "groupId": "interjections",
+    "prerequisites": [
+      "zh-hans/hello-world/hello"
+    ],
+    "order": 1,
+    "kind": "expression",
+    "intent": "Agradecer: 谢谢 / 不客气"
+  },
+  {
+    "id": "apology",
+    "groupId": "interjections",
+    "prerequisites": [
+      "zh-hans/hello-world/hello"
+    ],
+    "order": 2,
+    "kind": "expression",
+    "intent": "Disculparse: 对不起 / 没关系"
+  },
+  {
+    "id": "intro-dialogue",
+    "groupId": "dialogues",
+    "prerequisites": [
+      "hello-world/give-name",
+      "hello-world/give-age",
+      "hello-world/give-residence",
+      "hello-world/reply-wellbeing",
+      "zh-hans/hello-world/goodbye"
+    ],
+    "order": 1,
+    "kind": "dialogue",
+    "intent": "Presentación: saludo, nombre, edad, residencia"
+  }
+]

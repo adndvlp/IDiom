@@ -1,0 +1,8 @@
+{
+  "exampleId": "syllable-compare",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Separar inicial y final",
+  "explanation": "m + a, sh + u, l + ü: añade el tono indicado. sh es una sola inicial aunque tenga dos letras. 老师 tiene dos sílabas, lǎo y shī; la i después de sh tiene un valor especial, distinto de la i de otros contextos."
+}

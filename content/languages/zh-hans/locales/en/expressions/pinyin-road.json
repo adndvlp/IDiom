@@ -1,0 +1,16 @@
+{
+  "expressionId": "pinyin-road",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "road",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "road",
+      "kind": "meaning"
+    }
+  ]
+}

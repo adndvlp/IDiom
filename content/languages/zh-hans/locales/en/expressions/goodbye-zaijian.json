@@ -1,0 +1,16 @@
+{
+  "expressionId": "goodbye-zaijian",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Goodbye!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "goodbye",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "expressionId": "xie-xie",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Thank you.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "thank",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "xièxie: x [ɕ]",
+      "note": "Bring the tongue close to the palate; second syllable short and light."
+    }
+  ]
+}

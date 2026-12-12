@@ -1,0 +1,23 @@
+{
+  "expressionId": "good-morning",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Good morning!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "morning",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "well / good",
+      "kind": "meaning"
+    }
+  ]
+}

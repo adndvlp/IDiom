@@ -1,0 +1,32 @@
+{
+  "expressionId": "bu-keqi",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "You’re welcome.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "not",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "be formal / stand on ceremony",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "bú in speech",
+      "note": "Before kè (tone 4), bù is pronounced with a rising tone."
+    }
+  ]
+}

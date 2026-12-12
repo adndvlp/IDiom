@@ -1,0 +1,35 @@
+{
+  "id": "neutral-mama",
+  "languageId": "zh-hans",
+  "text": "妈妈",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "māma"
+    },
+    {
+      "system": "pinyin",
+      "value": "māma",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "妈妈",
+      "kind": "word",
+      "pos": "noun"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "msu-characters",
+    "msu-tones",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

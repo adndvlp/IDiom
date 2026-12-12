@@ -1,0 +1,8 @@
+{
+  "exampleId": "age-adults",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Age among acquaintances",
+  "explanation": "A asks when appropriate; B answers 22 and returns the question; A is 20. 你呢 picks up the previous question; the full answer previews the next card."
+}

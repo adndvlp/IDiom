@@ -1,0 +1,16 @@
+{
+  "expressionId": "tone-ma3",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "horse",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "horse",
+      "kind": "meaning"
+    }
+  ]
+}

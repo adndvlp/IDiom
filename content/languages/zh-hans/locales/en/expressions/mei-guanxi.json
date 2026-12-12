@@ -1,0 +1,23 @@
+{
+  "expressionId": "mei-guanxi",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "It’s okay.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "there is no",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "connection / relevance",
+      "kind": "meaning"
+    }
+  ]
+}

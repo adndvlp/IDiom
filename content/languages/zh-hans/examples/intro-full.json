@@ -1,0 +1,37 @@
+{
+  "id": "intro-full",
+  "expressionIds": [
+    "hello-how-are-you",
+    "wellbeing-reply",
+    "wo-ye-hen-hao",
+    "ask-name-full",
+    "name-andres",
+    "ni-ne",
+    "name-maria",
+    "ask-age-adult",
+    "age-22",
+    "ask-residence-er",
+    "residence-mexico",
+    "goodbye-zaijian",
+    "goodbye-huitou"
+  ],
+  "prerequisiteIds": [
+    "give-name",
+    "give-age",
+    "give-residence",
+    "reply-wellbeing",
+    "goodbye"
+  ],
+  "sourceIds": [
+    "mit-wheatley-2011",
+    "msu-first-contact",
+    "msu-tones",
+    "pinyin-gbt-16159-2012",
+    "pinyin-orthography-text",
+    "msu-age",
+    "binus-zhu",
+    "mit-greetings",
+    "csu-beginning-chinese"
+  ],
+  "revision": 1
+}

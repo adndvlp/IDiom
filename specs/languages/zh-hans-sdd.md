@@ -1,8 +1,10 @@
 # IDiom — SDD de chino mandarín simplificado
 
-**ID:** `zh-hans` · **Versión:** 0.1 · **Fecha:** 2026-12-12 · **Estado:** propuesta editorial, `draft`; no constituye contenido publicado ni implementación.  
-**Ruta:** `specs/languages/zh-hans/zh-hans-sdd.md`.  
-**Responsabilidad:** originales, anotaciones, localizaciones `es`/`en`, derechos, revisión y cobertura del idioma. Codex conserva plataforma, contratos y compilación.
+**ID** `zh-hans` · **Versión** 0.2 · **Fecha** 2026-12-12 · **Estado** B01 integrado en `draft`. Publicación pendiente de revisión humana, derechos y audio.
+
+**Ruta** `specs/languages/zh-hans-sdd.md`.
+
+Codex desarrolla e integra los originales, las anotaciones y las localizaciones `es`/`en`. Las revisiones lingüísticas humanas y los permisos de publicación se acreditan en cada bloque.
 
 ## 1. Punto de partida y alcance
 
@@ -10,7 +12,7 @@
 
 Se enseña mandarín estándar contemporáneo (普通话 Pǔtōnghuà), con caracteres normativos de China continental, registro cotidiano neutro y progresión hacia escritura formal. No se equipara todo el chino (macrolengua) con mandarín, ni escritura simplificada con una variedad oral. Se documentarán diferencias regionales pertinentes sin mezclar pronunciaciones en la misma lectura; cantonés, taiwanés tradicional, chino clásico y dialectología quedan fuera del núcleo. El estudiante no necesita saber chino, lingüística, inglés ni programación. La consulta es libre y el orden solo pedagógico. [P1, P2, R1, R4, R7]
 
-Perfil vigente leído por GitHub: `content/languages/zh-hans/profile.json`, blob `3a96f9b0b6df88292a5179e688c25ce0011478a7`. La carpeta contiene únicamente ese archivo al consultar la rama predeterminada. No hay fichas existentes que renombrar. Se conserva el perfil sin activar grupos hasta tener su `overview` y su contenido. Valores exactos:
+Perfil inicial de B00 en `content/languages/zh-hans/profile.json`, blob `3a96f9b0b6df88292a5179e688c25ce0011478a7`. El perfil integrado de B01 declara los cuatro grupos de §9.1.
 
 ```json
 {"id":"zh-hans","tag":"zh-Hans","voiceLocales":["zh-CN"],"script":"Hans","direction":"ltr","defaultReadingSystems":["pinyin"],"status":"draft","groupOrder":[],"availableLocales":["es","en"]}
@@ -565,7 +567,7 @@ ES, Definición: en una presentación informal entre adultos se saludan, pregunt
 | A | 你住在哪儿？ · Nǐ zhù zài nǎr? | 你/住/在/哪儿/？: tú, vivir, en, dónde | you, live, at, where | ¿Dónde vives? / Where do you live? |
 | B | 我住在墨西哥。 · Wǒ zhù zài Mòxīgē. | 我/住/在/墨西哥/。: yo, vivir, en, México | I, live, in, Mexico | Vivo en México. / I live in Mexico. |
 | A | 再见！ · Zàijiàn! | 再见/！: adiós | goodbye | ¡Hasta luego! / Goodbye! |
-| B | 回头见！ · Huítóujiàn! | 回头见/！: hasta luego | see you later | ¡Nos vemos! / See you later! |
+| B | 回头见！ · Huítóu jiàn! | 回头见/！: hasta luego | see you later | ¡Nos vemos! / See you later! |
 
 En la implementación de C: pronombres `pronoun`, 好 `adjective`, 很/也/多 (en esta función) `adverb`, 叫/住 `verb`, 在 `adposition`, 名字 `noun`, 什么/哪儿 `pronoun`, 岁 unidad de edad (glosa función, clasificación revisada), 二十二 `numeral`, 安德烈斯 y 墨西哥 `proper-noun`, 吗/呢/了 `particle`, 谢谢/再见 fórmulas con categoría según análisis de uso; las puntuaciones se mantienen sin glosa. Ejemplo con `expressionIds` en orden; los cierres distintos son variantes naturales ya previstas en `goodbye`. Anticipos B02/B03: 是/叫, preguntas, números, tiempo y lugar, negación no necesaria. El revisor comprobará lectura contextual (你好 con sandhi), nombres, la naturalidad de 多大了, pausas y elección de registro. Referencias R7, R8. No audio ni revisión ficticia.
 
@@ -1056,7 +1058,7 @@ B00 = este diseño, sin cambios en contenido. B01–B09 = 305 fichas nominales, 
 
 El flujo de revisión humana debe registrar revisor real, cualificación/alcance, fecha, revisión y evidencia de correcciones. El trabajo asistido por IA no recibe revisión ficticia ni se declara aprobado. Cuando hay duda se entrega `draft`, no `reviewed` o `published`. No cambiar el perfil a `published` para sortear pruebas. Para revisión es/en incluir significado, pragmática, naturalidad, anotaciones, ayudas y lecturas. Los ejemplos anticipados requieren nota breve incluso si el contrato admite dependencia omitida. Las fuentes de corpus solo sustentan juicio, no se extraen concordancias como contenido propio.
 
-### 7.2 Árbol de entrega y protocolo con Codex
+### 7.2 Árbol de entrega y validación
 
 En cada bloque, tomar `content/languages/zh-hans/` vigente antes de empezar, conservar todo lo que no cambia y adjuntar SDD separado, lista de altas, modificaciones, traslados y retiros, fuentes, comprobaciones y pendientes fuera del árbol. Para B00 solo se entrega este SDD: no activar `groupOrder`, crear placeholders ni escribir registros de contenido. Para B01, se espera `profile.json` con `groupOrder` de grupos activos que tienen introducción (sin activar los otros), `concepts.json` local según lo materializado, `mappings.json` de intenciones presentes, `sources.json`, `groups/<grupo>/<id>.md`, `expressions/<id>.json`, `examples/<id>.json`, y localizaciones es/en; `audio.json`, `media/` y `publication.json` solo con recursos y revisiones reales. Omitir archivos/carpetas opcionales vacíos. Todos los grupos previstos son comunes, por lo que no se requiere `groups.json` local en esta propuesta. No entregar `content/manifest.json`, locales UI, currículo, esquemas ni artefactos generados.
 
@@ -1072,7 +1074,7 @@ npm run content:generate -- --input /ruta/candidato/content --output /ruta/vista
 npm run verify:publication -- --input /ruta/candidato/content
 ```
 
-El primero acepta `--input /ruta/copia-content` para elegir la base. La publicación requiere revisión bilingüe, audio y todas las condiciones P11. `--if-published` es para CI mientras el piloto está pendiente, no un sustituto de la aprobación. Registrar comando exacto, código de salida, commit, fecha y salida pertinente. En este entorno, el acceso de lectura al repositorio mediante GitHub funcionó, pero `git ls-remote` en el contenedor falló por resolución DNS; no hay checkout ni Node del proyecto acreditados. No se ejecutaron scripts de IDiom ni pruebas de UI/audio. Se realizó únicamente comprobación estructural de la propuesta de inventario (ver §8). No escribir en GitHub sin encargo de integración.
+El primero acepta `--input /ruta/copia-content` para elegir la base. La publicación requiere revisión bilingüe, audio y todas las condiciones P11. CI usa `--if-published` para admitir bloques en preparación. Para cada bloque se registra el comando, el código de salida, el commit base y la evidencia. La sección 8 conserva el resultado histórico de B00. Las comprobaciones de B01 están en el [registro de integración](../verification/P11-zh-hans-B01.md).
 
 ## 8. Decisiones, pendientes y bibliografía
 
@@ -1147,4 +1149,26 @@ Todas consultadas el 2026-12-12. «Consulta» significa lo descrito, no acceso a
 - Norma de puntuación GB/T 15834 y esquema original de Hanyu Pinyin, norma de nombres propios y pronunciaciones alternativas: localizar edición y texto autorizado antes de fichas de ortografía fina. Gramáticas completas y material institucional de enseñanza avanzado: consultar capítulos concretos y registrar páginas, no extrapolar del índice.
 - Evidencia lingüística por lote: contrastar al menos una fuente autorizada de regla/forma y una evidencia independiente pertinente cuando el caso sea dudoso; revisión de habla natural, corpus y ejemplos por lector competente. Verificar todas las traducciones y toda la pronunciación antes de publicar. La consulta inicial delimita el plan, no sustituye esa investigación exhaustiva por ficha.
 
-**Cierre B00:** diseño y muestra documental listos para revisión. Contenido vigente intacto. Próxima entrega editorial: B01 en formato v1, con borradores bilingües y sus fuentes reales; publicación únicamente después de cumplir gates de revisión, derechos y audio.
+**Cierre B00 (histórico):** diseño y muestra documental listos para revisión. El perfil original se conservó sin fichas en B00. Véase el cierre editorial B01 a continuación.
+
+## 9. Entrega editorial B01 — 2026-12-12
+
+**Estado** Las 22 fichas previstas y sus localizaciones están integradas en `draft` con revisión inicial 1. El alcance nominal continúa en la secuencia de §7.
+
+### 9.1 Inventario materializado
+
+- 22 originales Markdown, 44 fichas localizadas (`es`/`en`), 43 expresiones JSON y 86 localizaciones de expresión, 22 ejemplos y 44 localizaciones de ejemplo, 10 conceptos propios, 8 mapeos directos al currículo común y 20 fuentes. Cada ficha incluye ejemplos y expresiones con ambos locales. Los cuatro grupos del bloque tienen `overview`.
+- El borrador del ZIP `IDiom-zh-hans-B01.zip` se integró en `content/languages/zh-hans/` sobre el perfil inicial. La integración aclaró las marcas de tono y la escritura de `ü`, precisó los turnos del diálogo extendido y corrigió el enlace de la fuente sobre sandhi.
+- Cambio del perfil: exclusivamente `groupOrder` = `hello-world`, `script-sounds`, `interjections`, `dialogues`. Todas las otras propiedades se conservan. No se crea `groups.json`; los cuatro grupos son comunes. `hello` y `goodbye` usan conceptos locales con orden 0 y 9 en su grupo para encuadrar los ocho conceptos semilla comunes (1–8). Otros conceptos propios usan el orden del inventario dentro de su grupo.
+- Redacción propia: fórmulas convencionales, nombres ficticios y escenarios nuevos. No se importó ningún corpus, diálogo, ejercicio, tabla oficial, imagen ni audio de terceros. El README del ZIP de origen y las ocho intenciones de Paso 1 se preservan; las otras 17 intenciones esperan el lote previsto en el SDD. Los mapeos que aún no tienen fichas no se declaran. El detalle de fuentes consultadas en B01 reside en `sources.json`.
+- Decisiones lingüísticas: pinyin de cita más alineaciones por segmento; primera lectura sin `segmentIds` y lecturas alineadas con `segmentIds`. Se mantiene ortografía de palabra: `Huítóu jiàn` (MIT, unidad 1 §1.9.3; corrige la muestra preliminar unida). En `bù kèqi` se conserva bù según GB/T 16159-2012, y el cambio a bú se explica aparte. Las lecturas neutras se eligen por contexto; no se exige un contorno fijo. No se inventan lemas aún inexistentes ni categorías transversales nuevas. Los ejemplos anticipan 我/你, 叫, números, 在, 很, 吗, 呢 y 了 con notas breves, sin referencias a fichas futuras. Se conserva la identidad de cada ficha del inventario.
+
+### 9.2 Estándares y evidencia B01
+
+La propuesta editorial identifica afinidad temática entre la tarea inicial de información personal del temario HSK 3.0 de 2025-11 y las fichas `ask-name`, `give-name`, `ask-age`, `give-age` e `intro-dialogue`. El bloque introduce la lectura de preguntas y respuestas. El cotejo granular, la revisión de permisos y el inventario por edición siguen pendientes de §6.
+
+### 9.3 Audio, derechos, comprobaciones y cierre
+
+El corpus mínimo P11 propuesto se identifica en el informe adjunto: `ni-hao`, `residence-mexico` del ejemplo `intro-full` y `tone-ma1`–`tone-ma4`. Son IDs de expresiones, no de audio. No se dispone de grabaciones autorizadas ni evaluación auditiva competente. Todas las expresiones mantienen `audioIds: []`; cuatro contrastes aislados tienen `synthesis: null` para evitar presentar la voz automática como referencia del contraste. En las demás, la síntesis del dispositivo queda sujeta a disponibilidad y reglas de plataforma; no se declara síntesis validada. No se incluyen `audio.json`, `publication.json` ni `media/` ficticios. La licencia del contenido propio sigue sujeta a la decisión del titular; no se trasladan licencias de terceros a la obra nueva.
+
+La validación del repositorio y los pendientes constan en el [registro de integración](../verification/P11-zh-hans-B01.md). La revisión humana del original y las traducciones, la acreditación de derechos y las muestras P11 siguen pendientes. El archivo `informe-b01.md` del ZIP conserva la evidencia del borrador anterior a la integración.

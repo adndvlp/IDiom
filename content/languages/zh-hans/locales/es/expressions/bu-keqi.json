@@ -1,0 +1,32 @@
+{
+  "expressionId": "bu-keqi",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "De nada.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "no",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "ser ceremonioso",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "bú en habla",
+      "note": "Ante kè (tono 4), bù se realiza con tono ascendente."
+    }
+  ]
+}

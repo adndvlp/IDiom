@@ -1,0 +1,16 @@
+{
+  "expressionId": "tone-ma4",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "regañar",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "regañar",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "tone-ma1",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "mom",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "mom",
+      "kind": "meaning"
+    }
+  ]
+}

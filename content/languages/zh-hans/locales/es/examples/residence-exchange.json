@@ -1,0 +1,8 @@
+{
+  "exampleId": "residence-exchange",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Intercambiar lugares de residencia",
+  "explanation": "A pregunta dónde vive B; B contesta México y pregunta a A; A responde Pekín. 你呢 recupera la pregunta anterior; la fórmula de respuesta se muestra completa para anticipar la ficha siguiente."
+}

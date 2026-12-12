@@ -1,0 +1,16 @@
+{
+  "expressionId": "tone-ma2",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "cáñamo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cáñamo",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "bu-keqi",
+  "languageId": "zh-hans",
+  "text": "不客气",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "bù kèqi"
+    },
+    {
+      "system": "pinyin",
+      "value": "bù",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "kèqi",
+      "segmentIds": [
+        "s2"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "不",
+      "kind": "word",
+      "pos": "adverb",
+      "features": {
+        "function": "negation"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "客气",
+      "kind": "word",
+      "pos": "adjective"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "mit-wheatley-2011",
+    "pinyin-gbt-16159-2012",
+    "pinyin-orthography-text",
+    "mit-wheatley-unit3-2011"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

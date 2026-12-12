@@ -1,0 +1,16 @@
+{
+  "expressionId": "duibuqi",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "I’m sorry.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "sorry",
+      "kind": "meaning"
+    }
+  ]
+}

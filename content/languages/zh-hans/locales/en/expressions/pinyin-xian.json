@@ -1,0 +1,16 @@
+{
+  "expressionId": "pinyin-xian",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Xi’an",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Xi'an",
+      "kind": "meaning"
+    }
+  ]
+}

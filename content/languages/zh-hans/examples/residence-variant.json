@@ -1,0 +1,17 @@
+{
+  "id": "residence-variant",
+  "expressionIds": [
+    "ask-residence-li",
+    "residence-beijing"
+  ],
+  "prerequisiteIds": [
+    "hello"
+  ],
+  "sourceIds": [
+    "binus-zhu",
+    "pinyin-gbt-16159-2012",
+    "ucsd-mandarin-sandhi",
+    "pinyin-orthography-text"
+  ],
+  "revision": 1
+}
