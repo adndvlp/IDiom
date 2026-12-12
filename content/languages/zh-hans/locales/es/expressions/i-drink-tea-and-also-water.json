@@ -1,0 +1,51 @@
+{
+  "expressionId": "i-drink-tea-and-also-water",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Tomo té y también agua.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "yo / me",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "beber",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "té",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "además",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s6"
+      ],
+      "text": "beber",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "agua",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "adj-tired",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "cansado",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cansado",
+      "kind": "meaning"
+    }
+  ]
+}

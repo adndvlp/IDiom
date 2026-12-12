@@ -19,8 +19,11 @@
     "numbers-quantity",
     "sentences",
     "polarity-questions",
+    "adjectives",
+    "adverbs",
     "determiners",
     "interjections",
+    "tense-aspect-mood",
     "dialogues"
   ],
   "availableLocales": [

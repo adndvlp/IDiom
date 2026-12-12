@@ -1,0 +1,15 @@
+{
+  "id": "read-hours-and-minutes",
+  "expressionIds": [
+    "time-two-oclock",
+    "time-two-thirty",
+    "time-three-fifteen",
+    "time-eight-ten",
+    "time-two-thirty-pm"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "mit-wheatley-clock"
+  ],
+  "revision": 1
+}

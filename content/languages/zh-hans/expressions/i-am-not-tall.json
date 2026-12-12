@@ -1,0 +1,73 @@
+{
+  "id": "i-am-not-tall",
+  "languageId": "zh-hans",
+  "text": "我不高。",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Wǒ bù gāo."
+    },
+    {
+      "system": "pinyin",
+      "value": "wǒ",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "bù",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "gāo",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "我",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "first-person-singular",
+      "features": {
+        "person": "first",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "不",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s3",
+      "text": "高",
+      "kind": "word",
+      "pos": "adjective",
+      "lemmaId": "size-adjectives"
+    },
+    {
+      "id": "s4",
+      "text": "。",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cambridge-mandarin-adjectives",
+    "pinyin-gbt-16159-2012",
+    "chingram-personal-pronouns",
+    "chingram-negation-bu"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

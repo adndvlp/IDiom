@@ -1,0 +1,136 @@
+{
+  "id": "i-drink-tea-and-she-does-too",
+  "languageId": "zh-hans",
+  "text": "我喝茶，她也喝茶。",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Wǒ hē chá, tā yě hē chá."
+    },
+    {
+      "system": "pinyin",
+      "value": "wǒ",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "hē",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "chá",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "tā",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "yě",
+      "segmentIds": [
+        "s6"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "hē",
+      "segmentIds": [
+        "s7"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "chá",
+      "segmentIds": [
+        "s8"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "我",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "first-person-singular",
+      "features": {
+        "person": "first",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "喝",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "drink"
+    },
+    {
+      "id": "s3",
+      "text": "茶",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s4",
+      "text": "，",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s5",
+      "text": "她",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "third-person-feminine",
+      "features": {
+        "person": "third",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s6",
+      "text": "也",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s7",
+      "text": "喝",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "drink"
+    },
+    {
+      "id": "s8",
+      "text": "茶",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s9",
+      "text": "。",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-adverb-hai",
+    "pinyin-gbt-16159-2012",
+    "chingram-personal-pronouns",
+    "msu-food-and-drink"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

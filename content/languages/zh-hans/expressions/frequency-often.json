@@ -1,0 +1,34 @@
+{
+  "id": "frequency-often",
+  "languageId": "zh-hans",
+  "text": "常常",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "chángcháng"
+    },
+    {
+      "system": "pinyin",
+      "value": "chángcháng",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "常常",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "umn-adverbs-frequency",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

@@ -1,0 +1,8 @@
+{
+  "exampleId": "read-hours-and-minutes",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Distinguir hora, media, cuarto y minutos",
+  "explanation": "Lee 2:00, 2:30, 3:15 y 8:10 en los cuatro primeros ejemplos. 下午 en el último indica que se trata de 14:30."
+}

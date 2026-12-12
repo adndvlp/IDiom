@@ -1,0 +1,30 @@
+{
+  "expressionId": "time-two-thirty",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "las dos y media",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "dos",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "hora del reloj",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "media hora",
+      "kind": "meaning"
+    }
+  ]
+}

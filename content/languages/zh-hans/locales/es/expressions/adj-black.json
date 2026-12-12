@@ -1,0 +1,16 @@
+{
+  "expressionId": "adj-black",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "negro",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "negro",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "blue-book",
+  "languageId": "zh-hans",
+  "text": "蓝色的书",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "lánsè de shū"
+    },
+    {
+      "system": "pinyin",
+      "value": "lánsè",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "de",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "shū",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "蓝色",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s2",
+      "text": "的",
+      "kind": "word",
+      "pos": "particle"
+    },
+    {
+      "id": "s3",
+      "text": "书",
+      "kind": "word",
+      "pos": "noun"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-adjective-de",
+    "pinyin-gbt-16159-2012",
+    "cambridge-mandarin-adjectives",
+    "msu-finals"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "compare-tea-habits",
+  "expressionIds": [
+    "i-always-drink-tea",
+    "i-often-drink-tea",
+    "i-sometimes-drink-tea",
+    "i-rarely-drink-tea"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "umn-adverbs-frequency"
+  ],
+  "revision": 1
+}

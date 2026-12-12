@@ -1,0 +1,51 @@
+{
+  "expressionId": "we-all-like-this-book",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "We all like this book.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "we / us",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "all or both",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "like",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "this",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "classifier for books",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s6"
+      ],
+      "text": "book",
+      "kind": "meaning"
+    }
+  ]
+}

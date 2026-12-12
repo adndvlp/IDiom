@@ -1,0 +1,88 @@
+{
+  "id": "she-is-still-at-school",
+  "languageId": "zh-hans",
+  "text": "她还在学校。",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Tā hái zài xuéxiào."
+    },
+    {
+      "system": "pinyin",
+      "value": "tā",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "hái",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "zài",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "xuéxiào",
+      "segmentIds": [
+        "s4"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "她",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "third-person-feminine",
+      "features": {
+        "person": "third",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "还",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s3",
+      "text": "在",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "location-zai"
+    },
+    {
+      "id": "s4",
+      "text": "学校",
+      "kind": "word",
+      "pos": "noun",
+      "lemmaId": "school"
+    },
+    {
+      "id": "s5",
+      "text": "。",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-adverb-hai",
+    "pinyin-gbt-16159-2012",
+    "chingram-personal-pronouns",
+    "chingram-location-words",
+    "msu-daily-actions"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

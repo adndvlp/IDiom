@@ -1,0 +1,18 @@
+{
+  "id": "choose-the-dimension",
+  "expressionIds": [
+    "this-book-is-big",
+    "i-am-not-tall",
+    "adj-large",
+    "adj-small",
+    "adj-tall",
+    "adj-short-height",
+    "adj-long",
+    "adj-short-length"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "cambridge-mandarin-adjectives"
+  ],
+  "revision": 1
+}

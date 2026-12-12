@@ -1,0 +1,16 @@
+{
+  "expressionId": "adj-large",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "large or big",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "large or big",
+      "kind": "meaning"
+    }
+  ]
+}

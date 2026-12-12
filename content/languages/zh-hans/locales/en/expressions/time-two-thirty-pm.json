@@ -1,0 +1,37 @@
+{
+  "expressionId": "time-two-thirty-pm",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "half past two in the afternoon",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "in the afternoon",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "two",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "o’clock",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "half an hour",
+      "kind": "meaning"
+    }
+  ]
+}

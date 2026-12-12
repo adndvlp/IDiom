@@ -1,0 +1,46 @@
+{
+  "expressionId": "time-three-fifteen",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "a quarter past three",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "three",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "o’clock",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "one",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "quarter hour",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "yí in speech",
+      "note": "Before fourth-tone kè, yī is pronounced with second tone."
+    }
+  ]
+}

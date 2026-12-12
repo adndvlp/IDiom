@@ -1,0 +1,16 @@
+{
+  "expressionId": "adj-long",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "long",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "long",
+      "kind": "meaning"
+    }
+  ]
+}

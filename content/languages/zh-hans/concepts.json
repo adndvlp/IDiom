@@ -752,5 +752,152 @@
     "order": 4,
     "kind": "rule",
     "intent": "Posesión y vínculo con 的"
+  },
+  {
+    "id": "quality-adjectives",
+    "groupId": "adjectives",
+    "prerequisites": [
+      "nouns/person"
+    ],
+    "order": 1,
+    "kind": "lexeme",
+    "intent": "Cualidades y estados con 好、忙、累、难 y 容易"
+  },
+  {
+    "id": "size-adjectives",
+    "groupId": "adjectives",
+    "prerequisites": [
+      "zh-hans/adjectives/quality-adjectives"
+    ],
+    "order": 2,
+    "kind": "lexeme",
+    "intent": "Tamaño, altura y longitud"
+  },
+  {
+    "id": "color-adjectives",
+    "groupId": "adjectives",
+    "prerequisites": [
+      "zh-hans/adjectives/quality-adjectives"
+    ],
+    "order": 3,
+    "kind": "lexeme",
+    "intent": "Colores básicos"
+  },
+  {
+    "id": "adjective-attributive",
+    "groupId": "adjectives",
+    "prerequisites": [
+      "zh-hans/adjectives/quality-adjectives",
+      "zh-hans/nouns/book"
+    ],
+    "order": 4,
+    "kind": "rule",
+    "intent": "Adjetivos delante del nombre con y sin 的"
+  },
+  {
+    "id": "degree-hen",
+    "groupId": "adjectives",
+    "prerequisites": [
+      "zh-hans/sentences/adjectival-predicate"
+    ],
+    "order": 5,
+    "kind": "rule",
+    "intent": "Grado y énfasis con 很、太 y 真"
+  },
+  {
+    "id": "clock-time",
+    "groupId": "numbers-quantity",
+    "prerequisites": [
+      "zh-hans/numbers-quantity/numbers-to-99"
+    ],
+    "order": 7,
+    "kind": "rule",
+    "intent": "Dar la hora con 点、分、半 y 刻"
+  },
+  {
+    "id": "adjectival-predicate",
+    "groupId": "sentences",
+    "prerequisites": [
+      "zh-hans/adjectives/quality-adjectives",
+      "zh-hans/sentences/basic-svo"
+    ],
+    "order": 6,
+    "kind": "rule",
+    "intent": "Predicado de cualidad con un adjetivo"
+  },
+  {
+    "id": "time-place-order",
+    "groupId": "sentences",
+    "prerequisites": [
+      "zh-hans/sentences/basic-svo",
+      "zh-hans/numbers-quantity/clock-time",
+      "zh-hans/sentences/locative-predicate"
+    ],
+    "order": 7,
+    "kind": "rule",
+    "intent": "Orden de tiempo y lugar antes del verbo"
+  },
+  {
+    "id": "noun-modifier-order",
+    "groupId": "sentences",
+    "prerequisites": [
+      "zh-hans/determiners/de-possession",
+      "zh-hans/adjectives/quality-adjectives"
+    ],
+    "order": 8,
+    "kind": "rule",
+    "intent": "Orden de los modificadores del sustantivo"
+  },
+  {
+    "id": "time-adverbs",
+    "groupId": "adverbs",
+    "prerequisites": [
+      "zh-hans/sentences/time-place-order"
+    ],
+    "order": 1,
+    "kind": "rule",
+    "intent": "Hoy, ayer y mañana en la oración"
+  },
+  {
+    "id": "frequency-adverbs",
+    "groupId": "adverbs",
+    "prerequisites": [
+      "zh-hans/sentences/basic-svo"
+    ],
+    "order": 2,
+    "kind": "rule",
+    "intent": "Frecuencia con 总是、常常、有时 y 很少"
+  },
+  {
+    "id": "all-adverb",
+    "groupId": "adverbs",
+    "prerequisites": [
+      "zh-hans/pronouns/personal-pronoun-table",
+      "zh-hans/sentences/basic-svo"
+    ],
+    "order": 3,
+    "kind": "rule",
+    "intent": "Alcance y posición de 都"
+  },
+  {
+    "id": "also-adverb",
+    "groupId": "adverbs",
+    "prerequisites": [
+      "zh-hans/sentences/basic-svo"
+    ],
+    "order": 4,
+    "kind": "rule",
+    "intent": "Adición y continuidad con 也 y 还"
+  },
+  {
+    "id": "time-reference",
+    "groupId": "tense-aspect-mood",
+    "prerequisites": [
+      "zh-hans/adverbs/time-adverbs",
+      "zh-hans/verbs/verb-invariance"
+    ],
+    "order": 1,
+    "kind": "rule",
+    "intent": "Referencia temporal sin conjugación"
   }
 ]

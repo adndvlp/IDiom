@@ -1,0 +1,16 @@
+{
+  "expressionId": "adj-busy",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ocupado",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ocupado",
+      "kind": "meaning"
+    }
+  ]
+}

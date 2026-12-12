@@ -1237,3 +1237,17 @@ B03a abre el bloque con 17 de las 67 fichas previstas. El perfil de mandarín ac
 | Determinación (1) | `de-possession` |
 
 La segmentación y el teclado pinyin reutilizan formas de B01 y B02. Los ejemplos sobre el libro introducen el objeto implícito y la posesión con 的, y el nombre 陈雨禾 ilustra el orden y la capitalización en pinyin. El trabajo sobre cualidades y orden de modificadores continúa en B03b. [Registro de B03a](../verification/P12-zh-hans-B03a.md).
+
+## 15. Entrega editorial B03b
+
+B03b incorpora 17 fichas en español e inglés. B03 reúne 34 de sus 67 fichas previstas y el perfil de mandarín acumula 126 borradores. Se añaden las introducciones de adjetivos, adverbios y tiempo, aspecto y modalidad.
+
+| Grupo | Fichas de B03b |
+| --- | --- |
+| Adjetivos (6) | `adjectives-overview`, `quality-adjectives`, `size-adjectives`, `color-adjectives`, `adjective-attributive`, `degree-hen` |
+| Adverbios (5) | `adverbs-overview`, `time-adverbs`, `frequency-adverbs`, `all-adverb`, `also-adverb` |
+| Estructura de oraciones (3) | `adjectival-predicate`, `time-place-order`, `noun-modifier-order` |
+| Números y cantidad (1) | `clock-time` |
+| Tiempo, aspecto y modalidad (2) | `tense-aspect-mood-overview`, `time-reference` |
+
+`clock-time` se adelanta a B03b porque `time-place-order` la requiere antes de `time-adverbs` y `time-reference`. Los ejemplos reutilizan los libros, la escuela y el té de los bloques anteriores para practicar la descripción, la frecuencia, el alcance de 都 y el orden de tiempo y lugar. [Registro de B03b](../verification/P12-zh-hans-B03b.md).

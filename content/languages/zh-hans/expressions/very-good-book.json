@@ -1,0 +1,76 @@
+{
+  "id": "very-good-book",
+  "languageId": "zh-hans",
+  "text": "很好的书",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "hěn hǎo de shū"
+    },
+    {
+      "system": "pinyin",
+      "value": "hěn",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "hǎo",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "de",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "shū",
+      "segmentIds": [
+        "s4"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "很",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s2",
+      "text": "好",
+      "kind": "word",
+      "pos": "adjective",
+      "lemmaId": "quality-adjectives"
+    },
+    {
+      "id": "s3",
+      "text": "的",
+      "kind": "word",
+      "pos": "particle"
+    },
+    {
+      "id": "s4",
+      "text": "书",
+      "kind": "word",
+      "pos": "noun"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-adjective-de",
+    "pinyin-gbt-16159-2012",
+    "chingram-degree-adverbs",
+    "msu-finals"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

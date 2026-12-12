@@ -1,0 +1,16 @@
+{
+  "expressionId": "degree-zhen-form",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "de verdad o realmente",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "de verdad o realmente",
+      "kind": "meaning"
+    }
+  ]
+}

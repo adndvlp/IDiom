@@ -1,0 +1,16 @@
+{
+  "expressionId": "adj-tall",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "alto",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "alto",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "place-and-time-before-action",
+  "expressionIds": [
+    "i-study-at-school-tomorrow",
+    "tomorrow-at-two-i-study-at-school",
+    "i-am-at-school-today"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "chingram-zai-time-place"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,8 @@
+{
+  "exampleId": "mood-energy-and-difficulty",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "How someone feels and how difficult something is",
+  "explanation": "Find 好, 忙 and 累 in the remarks about people. Compare 难 with 容易 to describe difficulty."
+}

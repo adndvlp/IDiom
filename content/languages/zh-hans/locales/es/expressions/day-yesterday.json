@@ -1,0 +1,16 @@
+{
+  "expressionId": "day-yesterday",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ayer",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ayer",
+      "kind": "meaning"
+    }
+  ]
+}

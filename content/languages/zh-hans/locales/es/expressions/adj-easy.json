@@ -1,0 +1,16 @@
+{
+  "expressionId": "adj-easy",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "fácil",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "fácil",
+      "kind": "meaning"
+    }
+  ]
+}

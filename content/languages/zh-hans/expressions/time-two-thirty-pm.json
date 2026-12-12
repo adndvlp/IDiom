@@ -1,0 +1,74 @@
+{
+  "id": "time-two-thirty-pm",
+  "languageId": "zh-hans",
+  "text": "下午两点半",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "xiàwǔ liǎng diǎn bàn"
+    },
+    {
+      "system": "pinyin",
+      "value": "xiàwǔ",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "liǎng",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "diǎn",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "bàn",
+      "segmentIds": [
+        "s4"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "下午",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s2",
+      "text": "两",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s3",
+      "text": "点",
+      "kind": "word",
+      "pos": "classifier"
+    },
+    {
+      "id": "s4",
+      "text": "半",
+      "kind": "word",
+      "pos": "numeral"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "mit-wheatley-clock",
+    "pinyin-gbt-16159-2012",
+    "chingram-numerals"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

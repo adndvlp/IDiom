@@ -1,0 +1,35 @@
+{
+  "id": "adj-white",
+  "languageId": "zh-hans",
+  "text": "白",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "bái"
+    },
+    {
+      "system": "pinyin",
+      "value": "bái",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "白",
+      "kind": "word",
+      "pos": "adjective",
+      "lemmaId": "color-adjectives"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cambridge-mandarin-adjectives",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

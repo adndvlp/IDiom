@@ -1,0 +1,16 @@
+{
+  "expressionId": "adj-good",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "bueno o bien",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "bueno o bien",
+      "kind": "meaning"
+    }
+  ]
+}

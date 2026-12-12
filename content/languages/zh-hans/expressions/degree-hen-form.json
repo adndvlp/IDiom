@@ -1,0 +1,34 @@
+{
+  "id": "degree-hen-form",
+  "languageId": "zh-hans",
+  "text": "很",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "hěn"
+    },
+    {
+      "system": "pinyin",
+      "value": "hěn",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "很",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-degree-adverbs",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

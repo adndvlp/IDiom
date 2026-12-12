@@ -1,0 +1,35 @@
+{
+  "id": "adj-tall",
+  "languageId": "zh-hans",
+  "text": "高",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "gāo"
+    },
+    {
+      "system": "pinyin",
+      "value": "gāo",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "高",
+      "kind": "word",
+      "pos": "adjective",
+      "lemmaId": "size-adjectives"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cambridge-mandarin-adjectives",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

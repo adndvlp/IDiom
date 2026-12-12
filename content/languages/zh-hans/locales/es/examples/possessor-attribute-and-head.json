@@ -1,0 +1,8 @@
+{
+  "exampleId": "possessor-attribute-and-head",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Leer desde la descripción hasta el nombre",
+  "explanation": "Encuentra 书 al final de las tres expresiones. En 我的蓝色的书, 我的 señala de quién es y 蓝色的 indica su color."
+}

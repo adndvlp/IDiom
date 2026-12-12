@@ -1,0 +1,8 @@
+{
+  "exampleId": "read-hours-and-minutes",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Distinguishing the hour, half past, quarter past and minutes",
+  "explanation": "Read 2:00, 2:30, 3:15 and 8:10 in the first four examples. 下午 in the last one specifies 14:30."
+}

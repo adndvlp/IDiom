@@ -1,0 +1,16 @@
+{
+  "expressionId": "adverb-also-ye",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "también",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "también",
+      "kind": "meaning"
+    }
+  ]
+}

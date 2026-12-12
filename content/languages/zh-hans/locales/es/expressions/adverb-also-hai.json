@@ -1,0 +1,16 @@
+{
+  "expressionId": "adverb-also-hai",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "además o todavía",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "además o todavía",
+      "kind": "meaning"
+    }
+  ]
+}

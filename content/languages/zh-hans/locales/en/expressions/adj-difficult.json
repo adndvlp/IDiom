@@ -1,0 +1,16 @@
+{
+  "expressionId": "adj-difficult",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "difficult",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "difficult",
+      "kind": "meaning"
+    }
+  ]
+}

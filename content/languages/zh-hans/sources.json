@@ -539,5 +539,116 @@
     "checkedAt": "2026-12-12",
     "scope": "想 y 要 como verbos de intención, deseo o necesidad según el contexto.",
     "evidence": "Entrada sobre verbos modales. El ejemplo con 要 seguido de objeto presenta una elección de compra."
+  },
+  {
+    "id": "cambridge-mandarin-adjectives",
+    "title": "A Reference Grammar of Chinese — Adjectives and adjective phrases",
+    "url": "https://www.cambridge.org/core/books/abs/reference-grammar-of-chinese/adjectives-and-adjective-phrases/285850A5CB04C1791D8B82658C896C8D",
+    "author": "Cambridge University Press & Assessment",
+    "checkedAt": "2026-12-12",
+    "scope": "Categoría adjetival y función modificadora. Clasificación semántica con ejemplos de color y cualidades.",
+    "evidence": "Descripción de la categoría consultada. Se redactaron explicaciones y ejemplos propios."
+  },
+  {
+    "id": "chingram-degree-adverbs",
+    "title": "Degree adverbs hěn 很, fēicháng 非常, tài 太, zhēn 真, duō(me) 多(么), hǎo 好",
+    "url": "https://chingram.upol.cz/grammar/degree-adverbs-hen-%E5%BE%88-feichang-%E9%9D%9E%E5%B8%B8-tai-%E5%A4%AA-zhen-%E7%9C%9F-duome-%E5%A4%9A%E4%B9%88-hao-%E5%A5%BD",
+    "author": "ChinGram / Palacký University Olomouc",
+    "checkedAt": "2026-12-12",
+    "scope": "Grado neutro y enfático con 很, exceso con 太 y reacción con 真.",
+    "evidence": "Sección de grado alto consultada y aplicada a los ejemplos de la ficha."
+  },
+  {
+    "id": "chingram-adjective-de",
+    "title": "Structural particle de 的",
+    "url": "https://chingram.upol.cz/grammar/structural-particle-de-%E7%9A%84",
+    "author": "ChinGram / Palacký University Olomouc",
+    "checkedAt": "2026-12-12",
+    "scope": "Descripción nominal con 的, modificación con expresión de grado y posesión.",
+    "evidence": "Secciones de modificadores descriptivos, grado y relaciones consultadas."
+  },
+  {
+    "id": "oxford-noun-modifier",
+    "title": "Grammar database — Noun qualifiers",
+    "url": "https://www.ctcfl.ox.ac.uk/materials_lang-work_grammar-database_grammar-database/",
+    "author": "University of Oxford, Centre for Teaching Chinese as a Foreign Language",
+    "checkedAt": "2026-12-12",
+    "scope": "Posición de la descripción ante un sustantivo. Combinación léxica 好书 sin 的.",
+    "evidence": "Sección de modificadores nominales consultada. 好书 se usa como unidad léxica básica."
+  },
+  {
+    "id": "chingram-dates-times",
+    "title": "Dates and times",
+    "url": "https://chingram.upol.cz/grammar/dates-and-times",
+    "author": "ChinGram / Palacký University Olomouc",
+    "checkedAt": "2026-12-12",
+    "scope": "Hora y posición de expresiones temporales. Marcadores de día.",
+    "evidence": "Secciones de horas y expresiones temporales consultadas."
+  },
+  {
+    "id": "mit-wheatley-clock",
+    "title": "Learning Chinese: A Foundation Course in Mandarin — Unit 4",
+    "url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/d235cb303b7d11e1e24cdcd322ac15bc_MITRES_21G_003S11_unit04.pdf#page=8",
+    "author": "Julian K. Wheatley / MIT OpenCourseWare",
+    "checkedAt": "2026-12-12",
+    "scope": "Unidad 4, lectura de horas, minutos, media hora y cuarto. Orden de unidades temporales.",
+    "evidence": "Página 8 del PDF y contraste de la forma 两点 con la lección 3 de Elementary Chinese I de MSU.",
+    "edition": "2007, OCW 2011",
+    "license": "CC BY-NC-SA 4.0 general de OCW, con excepciones. Consulta solamente."
+  },
+  {
+    "id": "chingram-zai-time-place",
+    "title": "Preposition zài 在",
+    "url": "https://chingram.upol.cz/grammar/preposition-zai-%E5%9C%A8-%EF%BC%88%E5%A4%84%E6%89%80%EF%BC%89",
+    "author": "ChinGram / Palacký University Olomouc",
+    "checkedAt": "2026-12-12",
+    "scope": "Orden de los complementos de tiempo y lugar antes de la acción.",
+    "evidence": "Apartado sobre expresiones temporales y función locativa de 在."
+  },
+  {
+    "id": "umn-adverbs-frequency",
+    "title": "PPS K–12 Chinese Language Curriculum — Functions and Forms",
+    "url": "https://archive.carla.umn.edu/conferences/past/immersion2008/documents/Bacon_Hakam_Yin_FunctionsForms.pdf#page=9",
+    "author": "Portland Public Schools, archivo CARLA / University of Minnesota",
+    "checkedAt": "2026-12-12",
+    "scope": "Formas de frecuencia 总是, 常常, 有时 y 很少.",
+    "evidence": "Fila de frecuencia consultada como referencia lingüística. Las cuatro frases con 喝茶 se redactaron para la ficha."
+  },
+  {
+    "id": "chingram-adverb-dou",
+    "title": "Adverb dōu 都 “all, both”",
+    "url": "https://chingram.upol.cz/grammar/adverb-dou-%E9%83%BD-all-both",
+    "author": "ChinGram / Palacký University Olomouc",
+    "checkedAt": "2026-12-12",
+    "scope": "Posición de 都 y alcance sobre el grupo que precede al predicado.",
+    "evidence": "Forma básica consultada y contrastada con los ejemplos propios sobre libros y escuela."
+  },
+  {
+    "id": "chingram-adverb-hai",
+    "title": "Adverb hái 还/還 expressing relation and time",
+    "url": "https://chingram.upol.cz/grammar/the-adverb-hai-%E8%BF%98-%E9%82%84-expressing-relation-and-time",
+    "author": "ChinGram / Palacký University Olomouc",
+    "checkedAt": "2026-12-12",
+    "scope": "Adición y continuidad de 还. Comparación con el paralelismo de 也.",
+    "evidence": "Secciones de usos y comparación consultadas. Intercambios propios."
+  },
+  {
+    "id": "openlearn-time-reference",
+    "title": "Getting started with Chinese 2 — Week 2",
+    "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=106447&section=3",
+    "author": "The Open University",
+    "checkedAt": "2026-12-12",
+    "scope": "Expresión del tiempo mediante el contexto y formas temporales con verbo invariable.",
+    "evidence": "Recuadro de futuro inmediato consultado. Ejemplos propios con 在.",
+    "license": "CC BY-NC-SA 4.0 general del curso, con excepciones. Consulta solamente."
+  },
+  {
+    "id": "cambridge-mandarin-aspect",
+    "title": "A Reference Grammar of Chinese — Aspectual system",
+    "url": "https://www.cambridge.org/core/books/abs/reference-grammar-of-chinese/aspectual-system/921D0DF2AB7AB27A2A34510A1C080327",
+    "author": "Cambridge University Press & Assessment",
+    "checkedAt": "2026-12-12",
+    "scope": "Diferencia entre el desarrollo o presentación de un hecho y su ubicación temporal.",
+    "evidence": "Introducción del capítulo consultada como referencia para la ficha introductoria."
   }
 ]

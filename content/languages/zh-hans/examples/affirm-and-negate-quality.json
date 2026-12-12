@@ -1,0 +1,13 @@
+{
+  "id": "affirm-and-negate-quality",
+  "expressionIds": [
+    "this-book-is-difficult",
+    "this-book-is-not-difficult",
+    "i-am-a-student"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "chingram-degree-adverbs"
+  ],
+  "revision": 1
+}

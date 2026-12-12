@@ -1,0 +1,8 @@
+{
+  "exampleId": "mood-energy-and-difficulty",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Cómo está alguien y cómo es una tarea",
+  "explanation": "Identifica 好, 忙 y 累 en las respuestas sobre personas. Para hablar de dificultad, compara 难 con 容易."
+}

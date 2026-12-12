@@ -1,0 +1,17 @@
+{
+  "id": "recognise-book-colours",
+  "expressionIds": [
+    "adj-red",
+    "adj-white",
+    "adj-black",
+    "adj-blue",
+    "pinyin-green",
+    "red-book",
+    "blue-book"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "cambridge-mandarin-adjectives"
+  ],
+  "revision": 1
+}

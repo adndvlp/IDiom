@@ -1,0 +1,16 @@
+{
+  "expressionId": "good-book",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "buen libro",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "buen libro",
+      "kind": "meaning"
+    }
+  ]
+}

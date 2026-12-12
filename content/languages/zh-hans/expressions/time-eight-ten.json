@@ -1,0 +1,74 @@
+{
+  "id": "time-eight-ten",
+  "languageId": "zh-hans",
+  "text": "八点十分",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "bā diǎn shí fēn"
+    },
+    {
+      "system": "pinyin",
+      "value": "bā",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "diǎn",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "shí",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "fēn",
+      "segmentIds": [
+        "s4"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "八",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s2",
+      "text": "点",
+      "kind": "word",
+      "pos": "classifier"
+    },
+    {
+      "id": "s3",
+      "text": "十",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s4",
+      "text": "分",
+      "kind": "word",
+      "pos": "classifier"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "mit-wheatley-clock",
+    "pinyin-gbt-16159-2012",
+    "chingram-numerals"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

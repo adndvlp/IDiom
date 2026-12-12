@@ -1,0 +1,16 @@
+{
+  "expressionId": "degree-tai-form",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "too or very",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "too or very",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "adj-short-length",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "short in length",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "short in length",
+      "kind": "meaning"
+    }
+  ]
+}

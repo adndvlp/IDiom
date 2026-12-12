@@ -1,0 +1,13 @@
+{
+  "id": "add-or-continue-with-ye-hai",
+  "expressionIds": [
+    "i-drink-tea-and-she-does-too",
+    "i-drink-tea-and-also-water",
+    "she-is-still-at-school"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "chingram-adverb-hai"
+  ],
+  "revision": 1
+}

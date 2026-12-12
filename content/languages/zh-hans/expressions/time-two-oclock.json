@@ -1,0 +1,48 @@
+{
+  "id": "time-two-oclock",
+  "languageId": "zh-hans",
+  "text": "两点",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "liǎng diǎn"
+    },
+    {
+      "system": "pinyin",
+      "value": "liǎng",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "diǎn",
+      "segmentIds": [
+        "s2"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "两",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s2",
+      "text": "点",
+      "kind": "word",
+      "pos": "classifier"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "mit-wheatley-clock",
+    "pinyin-gbt-16159-2012",
+    "chingram-numerals"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

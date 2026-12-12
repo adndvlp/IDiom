@@ -1,0 +1,16 @@
+{
+  "expressionId": "adj-white",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "white",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "white",
+      "kind": "meaning"
+    }
+  ]
+}

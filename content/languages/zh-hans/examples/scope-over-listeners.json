@@ -1,0 +1,12 @@
+{
+  "id": "scope-over-listeners",
+  "expressionIds": [
+    "we-all-like-this-book",
+    "they-are-all-at-school"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "chingram-adverb-dou"
+  ],
+  "revision": 1
+}

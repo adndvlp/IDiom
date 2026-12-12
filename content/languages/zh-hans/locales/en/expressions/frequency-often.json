@@ -1,0 +1,16 @@
+{
+  "expressionId": "frequency-often",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "often",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "often",
+      "kind": "meaning"
+    }
+  ]
+}

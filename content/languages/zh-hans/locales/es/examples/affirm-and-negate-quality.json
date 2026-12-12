@@ -1,0 +1,8 @@
+{
+  "exampleId": "affirm-and-negate-quality",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Reconocer el tipo de predicado",
+  "explanation": "En 很难 y 不难, el núcleo es el adjetivo 难. En 是学生, 是 identifica el papel de una persona."
+}

@@ -1,0 +1,143 @@
+{
+  "id": "i-study-at-school-tomorrow",
+  "languageId": "zh-hans",
+  "text": "我明天下午两点在学校学习。",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Wǒ míngtiān xiàwǔ liǎng diǎn zài xuéxiào xuéxí."
+    },
+    {
+      "system": "pinyin",
+      "value": "wǒ",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "míngtiān",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "xiàwǔ",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "liǎng",
+      "segmentIds": [
+        "s4"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "diǎn",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "zài",
+      "segmentIds": [
+        "s6"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "xuéxiào",
+      "segmentIds": [
+        "s7"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "xuéxí",
+      "segmentIds": [
+        "s8"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "我",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "first-person-singular",
+      "features": {
+        "person": "first",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "明天",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s3",
+      "text": "下午",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s4",
+      "text": "两",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s5",
+      "text": "点",
+      "kind": "word",
+      "pos": "classifier"
+    },
+    {
+      "id": "s6",
+      "text": "在",
+      "kind": "word",
+      "pos": "adposition"
+    },
+    {
+      "id": "s7",
+      "text": "学校",
+      "kind": "word",
+      "pos": "noun",
+      "lemmaId": "school"
+    },
+    {
+      "id": "s8",
+      "text": "学习",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "study-work"
+    },
+    {
+      "id": "s9",
+      "text": "。",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-zai-time-place",
+    "pinyin-gbt-16159-2012",
+    "chingram-personal-pronouns",
+    "chingram-dates-times",
+    "mit-wheatley-clock",
+    "chingram-numerals",
+    "msu-daily-actions",
+    "gf-0025-2021-word-forms"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

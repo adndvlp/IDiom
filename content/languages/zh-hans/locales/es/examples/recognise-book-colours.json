@@ -1,0 +1,8 @@
+{
+  "exampleId": "recognise-book-colours",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Leer el color de dos cubiertas",
+  "explanation": "Localiza 红 y 蓝 en 红色的书 y 蓝色的书. 色 indica que se habla del color. Lee después 白, 黑 y 绿."
+}

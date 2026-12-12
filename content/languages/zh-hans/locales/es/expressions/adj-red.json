@@ -1,0 +1,16 @@
+{
+  "expressionId": "adj-red",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "rojo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "rojo",
+      "kind": "meaning"
+    }
+  ]
+}
