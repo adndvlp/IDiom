@@ -61,4 +61,4 @@ En la primera pasada, WebKit mostró un fallo intermitente al pulsar un enlace d
 
 - Entrega editorial bilingüe y audio revisado del piloto P11. Los estándares y las ampliaciones requieren sus propios recursos externos.
 - Acreditación de derechos de distribución y textos de licencia aplicables al código, contenido, audio y terceros.
-- Ejecución del workflow en GitHub y comprobación de las rutas y los recursos desde el dominio publicado.
+- Ejecución del workflow en GitHub y comprobación de las rutas y los recursos desde el dominio publicado. La [verificación HTTP de continuación](P13-hosting.md) está disponible para ese artefacto.

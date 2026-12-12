@@ -1,4 +1,9 @@
 import {expect} from '@playwright/test';
+import {resolveSiteSettings} from '../../config/site-settings.mts';
+import {verifyArtifact} from '../../scripts/content/artifact.mts';
+import {compileContent} from '../../src/domain/content/generate.mts';
+import {standardsFixture} from '../fixtures/p10.mjs';
+import {fixtureTranslationReleases} from '../support/fixture-translation.mts';
 import {localePicker, staticTest} from '../support/static-test';
 
 const preview = staticTest('build-navigation');
@@ -7,6 +12,18 @@ const language = 'apuntes/fixture-zh/';
 const sample = `${language}sample/render/`;
 const original = '你好， 12。';
 const audio = /\/IDiom\/media\/fixture-zh\/[a-f0-9]{64}\.wav$/;
+
+preview('compara las respuestas HTTP del piloto técnico con su artefacto', async ({baseURL}) => {
+  const {content} = standardsFixture();
+  const {httpResponses} = await verifyArtifact({
+    ...resolveSiteSettings({...process.env, IDIOM_BASE_URL: '/IDiom/'}),
+    directory: 'build-navigation',
+    files: compileContent(content, {includeFixtures: true}),
+    releases: fixtureTranslationReleases,
+    servedOrigin: baseURL!,
+  });
+  expect(httpResponses).toBeGreaterThanOrEqual(15);
+});
 
 preview('recorre la consulta bilingüe del piloto técnico con búsqueda, audio y trazabilidad', async ({page, baseURL}) => {
   const requestedAudio: string[] = [];

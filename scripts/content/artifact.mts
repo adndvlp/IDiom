@@ -5,6 +5,7 @@ import {join, relative, resolve, sep} from 'node:path';
 import {buildNavigation, capabilityPath, projectCapabilities} from '../../plugins/navigation-data.mts';
 import type {NavigationRoute} from '../../src/domain/navigation/types.mts';
 import type {TranslationRelease} from '../../src/domain/translation/policy.mts';
+import {verifyHostedArtifact} from './hosted-artifact.mts';
 
 interface ArtifactOptions {
   directory: string;
@@ -12,6 +13,7 @@ interface ArtifactOptions {
   url: string;
   baseUrl: string;
   releases: readonly TranslationRelease[];
+  servedOrigin?: string;
 }
 
 type Page = NavigationRoute | {kind: 'home' | 'error'; path: string};
@@ -44,7 +46,7 @@ function checkPage(html: string, page: Page, locale: string, url: string, baseUr
     assert.ok(target.pathname.startsWith(baseUrl) && files.has(outputPath(decodeURIComponent(target.pathname), baseUrl)),
       `${page.path}: destino ausente ${reference}`);
   }
-  if (page.kind === 'error') return;
+  if (page.kind === 'error') return tags;
 
   const canonical = page.kind === 'redirect' ? page.to : page.path;
   const links = attributes('link');
@@ -64,14 +66,16 @@ function checkPage(html: string, page: Page, locale: string, url: string, baseUr
     assert.deepEqual(actual.map(({hreflang, href}) => `${hreflang} ${href}`).sort(),
       expected.map(({locale, path}) => `${locale} ${url + path}`).sort(), `${page.path}: traducciones indexables`);
   }
+  return tags;
 }
 
-export async function verifyArtifact({directory, files, url, baseUrl, releases}: ArtifactOptions) {
+export async function verifyArtifact({directory, files, url, baseUrl, releases, servedOrigin}: ArtifactOptions, request = fetch) {
   const root = resolve(directory);
   const {locales} = JSON.parse(files.get('manifest.json')!) as {locales: string[]};
   const markers = new Set(['.nojekyll', ...locales.slice(1).map((locale) => `${locale}/.nojekyll`)]);
   const emitted = new Set<string>();
   const expected = new Set<string>();
+  const hosted = servedOrigin ? {origin: servedOrigin, targets: new Map<string, string>(), missing: [] as string[]} : undefined;
   let bytes = 0;
   let routes = 0;
   for (const entry of await readdir(root, {recursive: true, withFileTypes: true})) {
@@ -93,6 +97,16 @@ export async function verifyArtifact({directory, files, url, baseUrl, releases}:
     const prefix = index === 0 ? '' : `${locale}/`;
     const base = baseUrl + prefix;
     const navigation = buildNavigation(files, locale, base, baseUrl);
+    const samples = new Set([base]);
+    if (hosted) {
+      const sample = navigation.routes.find((page) => page.kind === 'card' && page.alternates?.length) ??
+        navigation.routes.find((page) => page.kind === 'card' || page.kind === 'fallback');
+      if (sample) samples.add(sample.path);
+      for (const path of [capabilityPath, 'navigation/cards.json']) hosted.targets.set(base + path, prefix + path);
+      const missing = base + '__idiom_missing_path__/';
+      assert.ok(!emitted.has(outputPath(missing, baseUrl)), `La ruta de prueba existe en el artefacto: ${missing}`);
+      hosted.missing.push(missing);
+    }
     navigation.assets.set(capabilityPath, JSON.stringify(projectCapabilities(navigation, releases)));
     for (const [path, body] of navigation.assets) {
       const file = prefix + path;
@@ -100,6 +114,8 @@ export async function verifyArtifact({directory, files, url, baseUrl, releases}:
       assert.ok((await readFile(join(root, file), 'utf8')) === body, `Índice distinto de la proyección: ${file}`);
     }
     if (index === 0) {
+      const firstAudio = navigation.audio[0]?.[0];
+      if (hosted && firstAudio) hosted.targets.set(baseUrl + firstAudio, firstAudio);
       for (const [path, sha256] of navigation.audio) {
         expected.add(path);
         assert.equal(createHash('sha256').update(await readFile(join(root, path))).digest('hex'), sha256, `SHA-256: ${path}`);
@@ -109,7 +125,17 @@ export async function verifyArtifact({directory, files, url, baseUrl, releases}:
     for (const page of pages) {
       const path = outputPath(page.path, baseUrl);
       expected.add(path);
-      checkPage(await readFile(join(root, path), 'utf8'), page, locale, url, baseUrl, emitted);
+      const tags = checkPage(await readFile(join(root, path), 'utf8'), page, locale, url, baseUrl, emitted);
+      if (hosted && samples.has(page.path)) {
+        hosted.targets.set(page.path, path);
+        for (const {name, attrs} of tags) {
+          const reference = name === 'script' ? attrs.src : name === 'link' && attrs.rel === 'stylesheet' ? attrs.href : undefined;
+          if (reference) {
+            const target = new URL(reference, url + page.path);
+            hosted.targets.set(target.pathname + target.search, outputPath(decodeURIComponent(target.pathname), baseUrl));
+          }
+        }
+      }
     }
     routes += pages.length;
   }
@@ -118,5 +144,8 @@ export async function verifyArtifact({directory, files, url, baseUrl, releases}:
       assert.ok(expected.has(file), `Archivo fuera del manifiesto: ${file}`);
     }
   }
-  return {routes, files: emitted.size, bytes};
+  return {
+    routes, files: emitted.size, bytes,
+    ...(hosted && {httpResponses: await verifyHostedArtifact(hosted.origin, root, hosted.targets, hosted.missing, request)}),
+  };
 }

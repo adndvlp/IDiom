@@ -14,7 +14,18 @@ Cada idioma entrega su SDD particular y sus fuentes según el [contrato de integ
 2. Ejecuta `npm run verify:dependencies` y repite la auditoría de seguridad del lockfile. Vincula el informe de la release y el SHA-256 del lockfile en `specs/dependencies/release-audit.json`. Usa `status: "reviewed"` al concluir la revisión de los hallazgos y registra las mitigaciones y el número de avisos críticos sin mitigar en `unmitigatedCritical`. La compuerta exige cero. Conserva el informe, la versión del escáner, la fecha y el hash de la base de avisos utilizada.
 3. Ejecuta `npm run verify:release`, `npm run typecheck`, `npm test`, `npm run verify:static`, `npm run test:ui` y `npm run measure:static -- --check`. Revisa `navigation/capabilities.json` en `es` y `en`. El manifiesto v1 refleja fichas vigentes, fallbacks y particiones publicadas en ese locale. La voz depende del dispositivo y la traducción libre depende de las direcciones acreditadas y del entorno del navegador.
 4. En el repositorio de destino, selecciona GitHub Actions como origen de Pages. Ejecuta manualmente **Verificación de IDiom** sobre `main`. El workflow aplica las compuertas, incorpora licencias y la SBOM SPDX a `build-pages/release/` y publica el artefacto de `/IDiom/`. El contenido público y su build no requieren credenciales del lector. [Workflows personalizados de GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
-5. Registra la URL de despliegue y verifica desde ella la portada, una ruta profunda por locale al abrirla directamente y recargar, los recursos de cada locale, el audio común y una ruta inexistente. Comprueba el cambio de lengua entre fichas revisadas y las solicitudes del navegador durante esos recorridos. Conserva el resultado junto al commit y el informe de release.
+5. Registra la URL de despliegue y compara las respuestas HTTP con el artefacto publicado mediante la comprobación de hosting. Abre y recarga una ficha de cada locale en el navegador. Comprueba el cambio de lengua entre fichas revisadas y las solicitudes del navegador durante esos recorridos. Conserva el resultado junto al commit y el informe de release.
+
+### Comprobación de hosting
+
+Usa el artefacto subido por el workflow y el contenido generado del mismo commit. Indica el directorio del artefacto en `IDIOM_OUTPUT_DIR` y el montaje en `IDIOM_BASE_URL`. El argumento `--served-origin` recibe únicamente el origen HTTP(S). `IDIOM_SITE_URL` conserva el origen canónico con el que se compiló ese artefacto.
+
+```sh
+IDIOM_OUTPUT_DIR=build-pages IDIOM_BASE_URL=/IDiom/ \
+  npm run verify:artifact -- --served-origin https://adndvlp.github.io
+```
+
+El comando exige HTTP 200, MIME compatible y bytes idénticos para las portadas, una ficha disponible por locale, sus scripts y hojas de estilo, los índices de fichas y capacidades y una muestra de audio cuando existe. Una ruta inexistente en cada locale debe devolver HTTP 404. La misma comprobación sirve para una vista previa local. [Páginas de error en GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-custom-404-page-for-your-github-pages-site).
 
 ### Auditoría local de dependencias
 
