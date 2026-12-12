@@ -1186,3 +1186,17 @@ B02a integra 25 de las 70 fichas previstas para B02. El catálogo de mandarín r
 Las 25 intenciones del currículo común ya tienen mapeo editorial en el borrador. Los mapeos de 他 y 她 son funcionales. El de 它 es parcial y se ampliará con `demonstratives` cuando se integre esa ficha. La tabla reúne 12 formas de pronombre y los ejemplos aprovechan los saludos, nombres y respuestas de B01.
 
 Las próximas entregas completan los sustantivos pendientes junto con los números, clasificadores y estructuras que los necesitan. `pronoun-subject-object` se desarrolla cuando esté disponible `basic-svo`. La publicación de estos borradores requiere revisión lingüística y localizada, y el piloto conserva sus condiciones de salida. [Registro de B02a](../verification/P12-zh-hans-B02a.md).
+
+## 11. Entrega editorial B02b
+
+B02b integra 23 fichas. Con B02a están redactadas 48 de las 70 previstas para B02. El perfil acumula 70 fichas en borrador desde B01 e incorpora los grupos `numbers-quantity` y `sentences`, cada uno con su introducción.
+
+| Grupo | Fichas de B02b |
+| --- | --- |
+| Sustantivos (8) | `student`, `teacher`, `book`, `water`, `food`, `school`, `home`, `name` |
+| Números y cantidad (7) | `numbers-quantity-overview`, `numbers-zero-ten`, `numbers-to-99`, `er-liang`, `classifier-general`, `classifier-book`, `age-sui` |
+| Estructura de oraciones (5) | `sentences-overview`, `basic-svo`, `nominal-predicate`, `locative-predicate`, `existential-sentence` |
+| Verbos (2) | `existence-you`, `verb-invariance` |
+| Pronombres (1) | `pronoun-subject-object` |
+
+Las fichas reutilizan expresiones de presentación, edad, residencia y posesión. Los ejemplos nuevos distinguen el conteo con 个 y 本, los papeles de sujeto y objeto, y la ubicación con 在 frente a la existencia con 有. El grupo de cantidad incorpora una tabla de cero a diez con sus lecturas. [Registro de B02b](../verification/P12-zh-hans-B02b.md).

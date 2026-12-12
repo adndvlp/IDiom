@@ -1,0 +1,8 @@
+{
+  "exampleId": "two-in-different-positions",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Two in a number and before a classifier",
+  "explanation": "Read 二 and 二十二 as numbers. In 两个人 and 两本书, the two comes directly before the classifier and is written 两."
+}

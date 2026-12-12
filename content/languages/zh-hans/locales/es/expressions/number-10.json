@@ -1,0 +1,16 @@
+{
+  "expressionId": "number-10",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "diez",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "diez",
+      "kind": "meaning"
+    }
+  ]
+}

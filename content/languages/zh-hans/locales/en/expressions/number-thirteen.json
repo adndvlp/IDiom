@@ -1,0 +1,16 @@
+{
+  "expressionId": "number-thirteen",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "thirteen",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "thirteen",
+      "kind": "meaning"
+    }
+  ]
+}

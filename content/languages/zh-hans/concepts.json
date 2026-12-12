@@ -149,5 +149,224 @@
     "order": 12,
     "kind": "lexeme",
     "intent": "Estar en · 在"
+  },
+  {
+    "id": "student",
+    "groupId": "nouns",
+    "prerequisites": [
+      "nouns/person"
+    ],
+    "order": 2,
+    "kind": "lexeme",
+    "intent": "Estudiante · 学生"
+  },
+  {
+    "id": "teacher",
+    "groupId": "nouns",
+    "prerequisites": [
+      "nouns/person"
+    ],
+    "order": 3,
+    "kind": "lexeme",
+    "intent": "Docente · 老师"
+  },
+  {
+    "id": "book",
+    "groupId": "nouns",
+    "prerequisites": [
+      "nouns/person"
+    ],
+    "order": 4,
+    "kind": "lexeme",
+    "intent": "Libro · 书"
+  },
+  {
+    "id": "water",
+    "groupId": "nouns",
+    "prerequisites": [
+      "verbs/drink"
+    ],
+    "order": 5,
+    "kind": "lexeme",
+    "intent": "Agua · 水"
+  },
+  {
+    "id": "food",
+    "groupId": "nouns",
+    "prerequisites": [
+      "verbs/eat"
+    ],
+    "order": 6,
+    "kind": "lexeme",
+    "intent": "Comida y alimentos · 饭 y 食物"
+  },
+  {
+    "id": "school",
+    "groupId": "nouns",
+    "prerequisites": [
+      "verbs/go"
+    ],
+    "order": 7,
+    "kind": "lexeme",
+    "intent": "Escuela · 学校"
+  },
+  {
+    "id": "home",
+    "groupId": "nouns",
+    "prerequisites": [
+      "zh-hans/verbs/live"
+    ],
+    "order": 8,
+    "kind": "lexeme",
+    "intent": "Casa y hogar · 家"
+  },
+  {
+    "id": "name",
+    "groupId": "nouns",
+    "prerequisites": [
+      "zh-hans/verbs/call-name"
+    ],
+    "order": 9,
+    "kind": "lexeme",
+    "intent": "Nombre y apellido · 名字 y 姓"
+  },
+  {
+    "id": "numbers-zero-ten",
+    "groupId": "numbers-quantity",
+    "prerequisites": [],
+    "order": 1,
+    "kind": "paradigm",
+    "intent": "Cero a diez · 零 a 十"
+  },
+  {
+    "id": "numbers-to-99",
+    "groupId": "numbers-quantity",
+    "prerequisites": [
+      "zh-hans/numbers-quantity/numbers-zero-ten"
+    ],
+    "order": 2,
+    "kind": "rule",
+    "intent": "Once a noventa y nueve"
+  },
+  {
+    "id": "er-liang",
+    "groupId": "numbers-quantity",
+    "prerequisites": [
+      "zh-hans/numbers-quantity/numbers-zero-ten"
+    ],
+    "order": 3,
+    "kind": "rule",
+    "intent": "Dos · 二 y 两"
+  },
+  {
+    "id": "classifier-general",
+    "groupId": "numbers-quantity",
+    "prerequisites": [
+      "zh-hans/numbers-quantity/er-liang",
+      "nouns/person"
+    ],
+    "order": 4,
+    "kind": "rule",
+    "intent": "Contar con el clasificador 个"
+  },
+  {
+    "id": "classifier-book",
+    "groupId": "numbers-quantity",
+    "prerequisites": [
+      "zh-hans/numbers-quantity/classifier-general",
+      "zh-hans/nouns/book"
+    ],
+    "order": 5,
+    "kind": "lexeme",
+    "intent": "Contar libros con 本"
+  },
+  {
+    "id": "age-sui",
+    "groupId": "numbers-quantity",
+    "prerequisites": [
+      "zh-hans/numbers-quantity/numbers-to-99",
+      "hello-world/give-age"
+    ],
+    "order": 6,
+    "kind": "rule",
+    "intent": "Edad con 岁"
+  },
+  {
+    "id": "basic-svo",
+    "groupId": "sentences",
+    "prerequisites": [
+      "pronouns/first-person-singular",
+      "verbs/eat",
+      "zh-hans/nouns/food"
+    ],
+    "order": 1,
+    "kind": "rule",
+    "intent": "Sujeto, verbo y objeto"
+  },
+  {
+    "id": "nominal-predicate",
+    "groupId": "sentences",
+    "prerequisites": [
+      "verbs/be-identity",
+      "nouns/person"
+    ],
+    "order": 2,
+    "kind": "rule",
+    "intent": "Identificar con un predicado nominal"
+  },
+  {
+    "id": "locative-predicate",
+    "groupId": "sentences",
+    "prerequisites": [
+      "zh-hans/verbs/location-zai",
+      "zh-hans/nouns/school"
+    ],
+    "order": 3,
+    "kind": "rule",
+    "intent": "Ubicar con sujeto + 在 + lugar"
+  },
+  {
+    "id": "existential-sentence",
+    "groupId": "sentences",
+    "prerequisites": [
+      "zh-hans/verbs/existence-you",
+      "zh-hans/nouns/home"
+    ],
+    "order": 4,
+    "kind": "rule",
+    "intent": "Indicar qué hay con lugar + 有"
+  },
+  {
+    "id": "pronoun-subject-object",
+    "groupId": "pronouns",
+    "prerequisites": [
+      "zh-hans/pronouns/personal-pronoun-table",
+      "zh-hans/sentences/basic-svo"
+    ],
+    "order": 10,
+    "kind": "rule",
+    "intent": "Un pronombre en dos posiciones"
+  },
+  {
+    "id": "existence-you",
+    "groupId": "verbs",
+    "prerequisites": [
+      "verbs/have",
+      "zh-hans/verbs/location-zai"
+    ],
+    "order": 13,
+    "kind": "rule",
+    "intent": "Hay · 有"
+  },
+  {
+    "id": "verb-invariance",
+    "groupId": "verbs",
+    "prerequisites": [
+      "verbs/be-identity",
+      "zh-hans/pronouns/personal-pronoun-table"
+    ],
+    "order": 14,
+    "kind": "rule",
+    "intent": "El verbo conserva su forma"
   }
 ]

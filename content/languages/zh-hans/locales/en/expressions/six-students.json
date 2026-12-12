@@ -1,0 +1,30 @@
+{
+  "expressionId": "six-students",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "six students",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "six",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "general classifier",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "student",
+      "kind": "meaning"
+    }
+  ]
+}

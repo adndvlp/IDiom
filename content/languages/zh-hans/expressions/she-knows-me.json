@@ -1,0 +1,68 @@
+{
+  "id": "she-knows-me",
+  "languageId": "zh-hans",
+  "text": "她认识我。",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Tā rènshi wǒ."
+    },
+    {
+      "system": "pinyin",
+      "value": "tā",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "rènshi",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "wǒ",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "她",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "third-person-feminine"
+    },
+    {
+      "id": "s2",
+      "text": "认识",
+      "kind": "word",
+      "pos": "verb"
+    },
+    {
+      "id": "s3",
+      "text": "我",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "first-person-singular"
+    },
+    {
+      "id": "s4",
+      "text": "。",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-personal-pronouns",
+    "pinyin-gbt-16159-2012",
+    "msu-first-contact"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

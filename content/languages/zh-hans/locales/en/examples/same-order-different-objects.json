@@ -1,0 +1,8 @@
+{
+  "exampleId": "same-order-different-objects",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Two actions with objects",
+  "explanation": "The person doing the action comes first. The object tells you what they eat or what she drinks."
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "noun-food",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "food",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "food",
+      "kind": "meaning"
+    }
+  ]
+}

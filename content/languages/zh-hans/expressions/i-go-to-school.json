@@ -1,0 +1,70 @@
+{
+  "id": "i-go-to-school",
+  "languageId": "zh-hans",
+  "text": "我去学校。",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Wǒ qù xuéxiào."
+    },
+    {
+      "system": "pinyin",
+      "value": "wǒ",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "qù",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "xuéxiào",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "我",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "first-person-singular"
+    },
+    {
+      "id": "s2",
+      "text": "去",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "go"
+    },
+    {
+      "id": "s3",
+      "text": "学校",
+      "kind": "word",
+      "pos": "noun",
+      "lemmaId": "school"
+    },
+    {
+      "id": "s4",
+      "text": "。",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-location-words",
+    "pinyin-gbt-16159-2012",
+    "chingram-personal-pronouns",
+    "msu-daily-actions"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

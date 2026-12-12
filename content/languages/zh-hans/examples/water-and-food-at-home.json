@@ -1,0 +1,13 @@
+{
+  "id": "water-and-food-at-home",
+  "expressionIds": [
+    "my-home",
+    "water-at-home",
+    "food-at-home"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "chingram-location-words"
+  ],
+  "revision": 1
+}

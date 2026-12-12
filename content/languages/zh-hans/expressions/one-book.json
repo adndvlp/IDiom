@@ -1,0 +1,64 @@
+{
+  "id": "one-book",
+  "languageId": "zh-hans",
+  "text": "一本书",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "yī běn shū"
+    },
+    {
+      "system": "pinyin",
+      "value": "yī",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "běn",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "shū",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "一",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s2",
+      "text": "本",
+      "kind": "word",
+      "pos": "classifier",
+      "lemmaId": "classifier-book"
+    },
+    {
+      "id": "s3",
+      "text": "书",
+      "kind": "word",
+      "pos": "noun",
+      "lemmaId": "book"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "mit-wheatley-unit2-2011",
+    "pinyin-gbt-16159-2012",
+    "chingram-numerals",
+    "chingram-noun-classifiers"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

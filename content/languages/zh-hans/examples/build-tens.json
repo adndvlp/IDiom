@@ -1,0 +1,15 @@
+{
+  "id": "build-tens",
+  "expressionIds": [
+    "number-thirteen",
+    "number-forty",
+    "number-sixty-eight",
+    "number-twenty-two",
+    "number-ninety-nine"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "chingram-numerals"
+  ],
+  "revision": 1
+}

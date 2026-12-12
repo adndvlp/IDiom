@@ -1,0 +1,16 @@
+{
+  "expressionId": "noun-student",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "student",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "student",
+      "kind": "meaning"
+    }
+  ]
+}

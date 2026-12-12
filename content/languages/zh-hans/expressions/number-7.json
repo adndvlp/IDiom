@@ -1,0 +1,34 @@
+{
+  "id": "number-7",
+  "languageId": "zh-hans",
+  "text": "七",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "qī"
+    },
+    {
+      "system": "pinyin",
+      "value": "qī",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "七",
+      "kind": "word",
+      "pos": "numeral"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-numerals",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "unit-sui",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "años de edad",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "años de edad",
+      "kind": "meaning"
+    }
+  ]
+}

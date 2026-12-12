@@ -1,0 +1,8 @@
+{
+  "exampleId": "count-people-and-students",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Contar personas",
+  "explanation": "El número cambia de 两 a 六. 个 se mantiene porque ambas expresiones cuentan personas."
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "noun-meal",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "comida / arroz cocido",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "comida / arroz cocido",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "same-order-different-objects",
+  "expressionIds": [
+    "they-eat-rice",
+    "she-drinks-water"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "chingram-grammar-basics"
+  ],
+  "revision": 1
+}

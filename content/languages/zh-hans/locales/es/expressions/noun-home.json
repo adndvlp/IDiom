@@ -1,0 +1,16 @@
+{
+  "expressionId": "noun-home",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "casa / hogar",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "casa / hogar",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "noun-water",
+  "languageId": "zh-hans",
+  "text": "水",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "shuǐ"
+    },
+    {
+      "system": "pinyin",
+      "value": "shuǐ",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "水",
+      "kind": "word",
+      "pos": "noun",
+      "lemmaId": "water"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "msu-food-and-drink",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

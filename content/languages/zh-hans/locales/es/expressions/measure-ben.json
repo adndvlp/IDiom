@@ -1,0 +1,16 @@
+{
+  "expressionId": "measure-ben",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "clasificador de libros",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "clasificador de libros",
+      "kind": "function"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "name-and-surname",
+  "expressionIds": [
+    "name-andres",
+    "what-is-your-surname",
+    "surname-chen"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "msu-first-contact"
+  ],
+  "revision": 1
+}

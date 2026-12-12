@@ -268,5 +268,34 @@
     "scope": "Lección 5. Usos de 吃 y 喝 y vocabulario de comidas y bebidas.",
     "evidence": "Consultado en el sitio institucional para contrastar patrones y redactar ejemplos propios.",
     "license": "CC BY-NC 4.0, con excepciones. Referencia bibliográfica."
+  },
+  {
+    "id": "chingram-numerals",
+    "title": "ChinGram: Numerals",
+    "url": "https://chingram.upol.cz/grammar/numerals",
+    "author": "ChinGram / Palacký University",
+    "checkedAt": "2026-12-12",
+    "scope": "Numerales cardinales, formación de decenas y alternancia 二 y 两.",
+    "evidence": "Secciones sobre cardinales y el numeral dos consultadas para elaborar ejemplos propios."
+  },
+  {
+    "id": "chingram-noun-classifiers",
+    "title": "ChinGram: Measure words – nouns",
+    "url": "https://chingram.upol.cz/grammar/measure-words-nouns",
+    "author": "ChinGram / Palacký University",
+    "checkedAt": "2026-12-12",
+    "scope": "Patrón número + clasificador + sustantivo y usos de 个 y 本.",
+    "evidence": "Explicación gramatical y tabla de referencia consultadas. Redacción y ejemplos del bloque elaborados para IDiom."
+  },
+  {
+    "id": "mit-wheatley-unit2-2011",
+    "title": "Learning Chinese: A Foundation Course in Mandarin — Unit 2",
+    "url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/533eaf6eb819cabf6473006586f6ab86_MITRES_21G_003S11_unit02.pdf",
+    "author": "Julian K. Wheatley / MIT OpenCourseWare",
+    "edition": "2007, OCW 2011",
+    "checkedAt": "2026-12-12",
+    "scope": "Unidad 2, §2.4.1 sobre clasificadores y §2.4.2 sobre posesión con 的.",
+    "evidence": "Se cotejaron el clasificador 本, el uso de 两 y el patrón posesivo para redactar explicaciones y ejemplos propios.",
+    "license": "CC BY-NC-SA 4.0 según MIT OpenCourseWare, con excepciones. Referencia bibliográfica."
   }
 ]

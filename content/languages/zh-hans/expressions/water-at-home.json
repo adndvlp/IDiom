@@ -1,0 +1,82 @@
+{
+  "id": "water-at-home",
+  "languageId": "zh-hans",
+  "text": "家里有水。",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Jiā lǐ yǒu shuǐ."
+    },
+    {
+      "system": "pinyin",
+      "value": "jiā",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "lǐ",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "yǒu",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "shuǐ",
+      "segmentIds": [
+        "s4"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "家",
+      "kind": "word",
+      "pos": "noun",
+      "lemmaId": "home"
+    },
+    {
+      "id": "s2",
+      "text": "里",
+      "kind": "word",
+      "pos": "adposition"
+    },
+    {
+      "id": "s3",
+      "text": "有",
+      "kind": "word",
+      "pos": "verb"
+    },
+    {
+      "id": "s4",
+      "text": "水",
+      "kind": "word",
+      "pos": "noun",
+      "lemmaId": "water"
+    },
+    {
+      "id": "s5",
+      "text": "。",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-location-words",
+    "pinyin-gbt-16159-2012",
+    "msu-family-occupations",
+    "msu-food-and-drink"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

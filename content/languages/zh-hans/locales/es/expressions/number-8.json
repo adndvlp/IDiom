@@ -1,0 +1,16 @@
+{
+  "expressionId": "number-8",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ocho",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ocho",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "books-on-table-exist",
+  "languageId": "zh-hans",
+  "text": "桌子上有三本书。",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Zhuōzi shang yǒu sān běn shū."
+    },
+    {
+      "system": "pinyin",
+      "value": "zhuōzi",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "shang",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "yǒu",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "sān",
+      "segmentIds": [
+        "s4"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "běn",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "shū",
+      "segmentIds": [
+        "s6"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "桌子",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s2",
+      "text": "上",
+      "kind": "word",
+      "pos": "adposition"
+    },
+    {
+      "id": "s3",
+      "text": "有",
+      "kind": "word",
+      "pos": "verb"
+    },
+    {
+      "id": "s4",
+      "text": "三",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s5",
+      "text": "本",
+      "kind": "word",
+      "pos": "classifier",
+      "lemmaId": "classifier-book"
+    },
+    {
+      "id": "s6",
+      "text": "书",
+      "kind": "word",
+      "pos": "noun",
+      "lemmaId": "book"
+    },
+    {
+      "id": "s7",
+      "text": "。",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-location-words",
+    "pinyin-gbt-16159-2012",
+    "chingram-numerals",
+    "chingram-noun-classifiers",
+    "mit-wheatley-unit2-2011"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

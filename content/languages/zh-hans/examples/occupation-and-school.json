@@ -1,0 +1,13 @@
+{
+  "id": "occupation-and-school",
+  "expressionIds": [
+    "i-am-a-student",
+    "i-am-also-a-teacher",
+    "teachers-are-at-school"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "msu-family-occupations"
+  ],
+  "revision": 1
+}

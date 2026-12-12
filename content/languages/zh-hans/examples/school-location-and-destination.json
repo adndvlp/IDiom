@@ -1,0 +1,12 @@
+{
+  "id": "school-location-and-destination",
+  "expressionIds": [
+    "teachers-are-at-school",
+    "i-go-to-school"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "chingram-location-words"
+  ],
+  "revision": 1
+}

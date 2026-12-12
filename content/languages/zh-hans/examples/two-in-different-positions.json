@@ -1,0 +1,14 @@
+{
+  "id": "two-in-different-positions",
+  "expressionIds": [
+    "number-2",
+    "number-twenty-two",
+    "two-people",
+    "i-have-two-books"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "chingram-numerals"
+  ],
+  "revision": 1
+}

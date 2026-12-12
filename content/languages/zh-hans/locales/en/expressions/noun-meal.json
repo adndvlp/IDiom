@@ -1,0 +1,16 @@
+{
+  "expressionId": "noun-meal",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "meal / cooked rice",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "meal / cooked rice",
+      "kind": "meaning"
+    }
+  ]
+}

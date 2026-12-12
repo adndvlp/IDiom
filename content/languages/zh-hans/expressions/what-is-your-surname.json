@@ -1,0 +1,97 @@
+{
+  "id": "what-is-your-surname",
+  "languageId": "zh-hans",
+  "text": "你的姓是什么？",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Nǐ de xìng shì shénme?"
+    },
+    {
+      "system": "pinyin",
+      "value": "nǐ",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "de",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "xìng",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "shì",
+      "segmentIds": [
+        "s4"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "shénme",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "你",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "second-person-singular"
+    },
+    {
+      "id": "s2",
+      "text": "的",
+      "kind": "word",
+      "pos": "particle"
+    },
+    {
+      "id": "s3",
+      "text": "姓",
+      "kind": "word",
+      "pos": "noun",
+      "lemmaId": "name"
+    },
+    {
+      "id": "s4",
+      "text": "是",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "be-identity"
+    },
+    {
+      "id": "s5",
+      "text": "什么",
+      "kind": "word",
+      "pos": "pronoun"
+    },
+    {
+      "id": "s6",
+      "text": "？",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "msu-first-contact",
+    "pinyin-gbt-16159-2012",
+    "chingram-personal-pronouns",
+    "mit-wheatley-unit2-2011",
+    "msu-family-occupations"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

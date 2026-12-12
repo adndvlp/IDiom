@@ -1,0 +1,8 @@
+{
+  "exampleId": "name-and-surname",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Nombre y apellido",
+  "explanation": "La primera frase da un nombre. En 你的姓, 姓 es un sustantivo. En 我姓陈, 姓 funciona como verbo e introduce el apellido."
+}

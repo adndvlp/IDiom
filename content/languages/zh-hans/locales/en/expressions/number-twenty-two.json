@@ -1,0 +1,16 @@
+{
+  "expressionId": "number-twenty-two",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "twenty-two",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "twenty-two",
+      "kind": "meaning"
+    }
+  ]
+}

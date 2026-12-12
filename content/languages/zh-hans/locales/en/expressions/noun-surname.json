@@ -1,0 +1,16 @@
+{
+  "expressionId": "noun-surname",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "surname",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "surname",
+      "kind": "meaning"
+    }
+  ]
+}

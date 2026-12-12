@@ -1,0 +1,63 @@
+{
+  "id": "two-people",
+  "languageId": "zh-hans",
+  "text": "两个人",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "liǎng gè rén"
+    },
+    {
+      "system": "pinyin",
+      "value": "liǎng",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "gè",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "rén",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "两",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s2",
+      "text": "个",
+      "kind": "word",
+      "pos": "classifier"
+    },
+    {
+      "id": "s3",
+      "text": "人",
+      "kind": "word",
+      "pos": "noun",
+      "lemmaId": "person"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-noun-classifiers",
+    "pinyin-gbt-16159-2012",
+    "chingram-numerals",
+    "msu-family-occupations"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

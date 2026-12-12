@@ -1,0 +1,16 @@
+{
+  "expressionId": "number-4",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "cuatro",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cuatro",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "reverse-who-knows-whom",
+  "expressionIds": [
+    "i-know-her",
+    "she-knows-me"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "chingram-personal-pronouns"
+  ],
+  "revision": 1
+}
