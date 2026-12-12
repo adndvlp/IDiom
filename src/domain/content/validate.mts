@@ -6,6 +6,7 @@ import {
 import {assertSchema, ContentError} from './schema.mts';
 import type {Card, EditorialContent, Group, LanguageBundle, LanguageProfile, Review, Status, UniversalConcept} from './types.mts';
 import {matchingPronunciation} from '../audio/voices.mts';
+import {checkExercise} from './exercise-contract.mts';
 
 const languages = new Intl.DisplayNames('en', {type: 'language', fallback: 'none'});
 const scripts = new Intl.DisplayNames('en', {type: 'script', fallback: 'none'});
@@ -331,6 +332,17 @@ export function validateContent(data: unknown): EditorialContent {
     checkExpressions(language, index, concepts, target);
     checkLocalizations(language, index);
     checkPublication(language, index);
+    const exerciseCards = new Map<string, string>();
+    for (const exercise of indexBy(language.exercises ?? [], (row) => `${row.locale}/${row.id}`, `${location}/exercises`).values()) {
+      const entry = `${location}/exercises/${exercise.locale}/${exercise.id}`;
+      const card = required(index.cards, exercise.cardId, entry);
+      if (exerciseCards.has(exercise.id) && exerciseCards.get(exercise.id) !== card.id) {
+        throw new ContentError('reference', entry, 'las localizaciones de un ejercicio deben usar la misma ficha');
+      }
+      exerciseCards.set(exercise.id, card.id);
+      checkLocalization({...exercise, sourceRevision: exercise.cardRevision}, card.revision, profile, entry);
+      checkExercise(exercise, language, card, index, entry);
+    }
 
     checkMappings(language, index, concepts, Boolean(input.languagePolicy));
     for (const localized of language.cardLocalizations) {

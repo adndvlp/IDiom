@@ -13,6 +13,6 @@ export function LibraryProvider({children}: {children: ReactNode}) {
 export function useLibrary() {
   const library = useContext(LibraryContext);
   if (!library) throw new Error('LibraryProvider missing');
-  const snapshot = useSyncExternalStore(library.subscribe, library.getSnapshot, library.getServerSnapshot);
-  return {...snapshot, change: library.change};
+  const {data: entries, status} = useSyncExternalStore(library.subscribe, library.getSnapshot, library.getServerSnapshot);
+  return {entries, status, change: library.change};
 }

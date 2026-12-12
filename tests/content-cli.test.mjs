@@ -128,3 +128,24 @@ test('la generación conserva un directorio de salida sin marca de propiedad', a
   assert.match(result.stderr, /directorio de salida/);
   assert.equal(await readFile(unrelated, 'utf8'), 'conservar');
 });
+
+test('la CLI integra ejercicios revisados desde el archivo opcional del idioma', async (t) => {
+  const {run, save, root, output, language} = await contentFixture(t, 'sample');
+  const exercise = {
+    id: 'sample-task', cardId: 'entry', revision: 1, cardRevision: 1,
+    expressionRefs: [{id: 'example', revision: 1}], status: 'reviewed',
+    kind: 'flashcard', assessment: 'self', locale: 'es', review: language.cards[0].review,
+    prompt: 'Consigna sintética.', feedback: 'Feedback sintético.', acceptedAnswers: ['Muestra'], competencyIds: [],
+  };
+  await save(`${root}/exercises.json`, [exercise]);
+  const build = run('generate');
+  assert.equal(build.status, 0, build.stderr);
+  const es = JSON.parse(await readFile(join(output, 'locales/es.json'), 'utf8'));
+  const en = JSON.parse(await readFile(join(output, 'locales/en.json'), 'utf8'));
+  assert.deepEqual(es.exercises['sample/entry'].map(({id}) => id), [exercise.id]);
+  assert.equal(en.exercises, undefined);
+  await save(`${root}/exercises.json`, [{...exercise, revision: 0}]);
+  const invalid = run('validate');
+  assert.equal(invalid.status, 1);
+  assert.match(invalid.stderr, /exercises\.json\[0\]\/revision/);
+});

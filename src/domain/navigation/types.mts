@@ -64,12 +64,12 @@ interface BasePage {
 }
 
 export type NavigationPage = BasePage & (
-  | {kind: 'language'}
+  | {kind: 'language'; practice?: true}
   | {kind: 'group'; groupId: string}
   | {kind: 'retired'}
   | {kind: 'redirect'; to: string}
   | {kind: 'fallback'; groupId: string; card: CardLink; alternates: LocaleLink[]}
-  | ({kind: 'card'; groupId: string; card: CardLink;
+  | ({kind: 'card'; groupId: string; card: CardLink; practice?: true;
       equivalents: (CardLink & {relation: Relation; note?: string})[]} & ReadingContent)
 );
 

@@ -7,6 +7,7 @@ import Layout from '@theme/Layout';
 import {LocaleAnchor, LocaleDestinations} from '../localization/LocaleSelector';
 import {ContextualEntry} from '../contextual/ContextualButton';
 import CardReading from '../reading/CardReading';
+import PracticeTrigger from '../practice/PracticeTrigger';
 import type {CardLink, LanguageNavigation, NavigationPage} from '../../domain/navigation/types.mts';
 import {useLibrary} from './library-context';
 import {useNavigation, useNavigationText} from './navigation';
@@ -67,6 +68,7 @@ function ReadCard({page}: {page: CardPage}) {
       </button>
     </div>
     <CardReading key={key} content={page}/>
+    {page.practice && <div className="idiom-reading-section"><PracticeTrigger key={key} kind="exercise" cardId={key}/></div>}
     {page.equivalents.length > 0 && <details className="idiom-equivalents"><summary>{text.equivalents}</summary>
       <ul className="idiom-card-list">{page.equivalents.map((entry) => <li key={entry.key}>
         <Link to={entry.path} autoAddBaseUrl={false}>{entry.title}</Link> · {entry.language}
@@ -122,6 +124,9 @@ export default function ContentPage({page, language}: {page: NavigationPage; lan
           <span aria-current="page">{title}</span>
         </nav>
         {page.kind === 'card' ? <ReadCard page={page}/> : <h1>{title}</h1>}
+        {page.kind === 'language' && language &&
+          <div className="idiom-reading-section"><PracticeTrigger key={language.id} kind="agenda" languageId={language.id}
+            language={language.label} hasExercises={page.practice === true}/></div>}
         {page.kind === 'language' && language && <ul className="idiom-catalog-grid">
           {language.groups.map((entry) => <li key={entry.id}><Link to={entry.path} autoAddBaseUrl={false}>{entry.label}<span aria-hidden="true">↗</span></Link></li>)}
         </ul>}

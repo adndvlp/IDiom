@@ -1,6 +1,6 @@
 # Plan incremental de implementación y aceptación
 
-Estado inicial del SDD v0.2: ninguna implementación ni prueba ejecutada. El avance se registra en las verificaciones de [P00](verification/P00-base.md), [P01](verification/P01-contrato.md), [P02](verification/P02-curriculo.md), [P03](verification/P03-navegacion.md), [P04](verification/P04-localizacion.md), [P05](verification/P05-render.md), [P06](verification/P06-audio.md), [P07](verification/P07-contextual.md) y [P08](verification/P08-libre.md). Cada paquete se abre con alcance y dependencias, inventario, prueba roja y cierre verificable. La aprobación de producto no autoriza cambios masivos ni certifica proveedores. Paquetes de consulta no dependen de motores opcionales.
+Estado inicial del SDD v0.2: ninguna implementación ni prueba ejecutada. El avance se registra en las verificaciones de [P00](verification/P00-base.md), [P01](verification/P01-contrato.md), [P02](verification/P02-curriculo.md), [P03](verification/P03-navegacion.md), [P04](verification/P04-localizacion.md), [P05](verification/P05-render.md), [P06](verification/P06-audio.md), [P07](verification/P07-contextual.md), [P08](verification/P08-libre.md) y [P09](verification/P09-ejercicios.md). Cada paquete se abre con alcance y dependencias, inventario, prueba roja y cierre verificable. La aprobación de producto no autoriza cambios masivos ni certifica proveedores. Paquetes de consulta no dependen de motores opcionales.
 
 | Paquete | Dependencias | Entregable | Prueba roja y cierre |
 |---|---|---|---|

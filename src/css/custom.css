@@ -217,6 +217,23 @@ html:has(.idiom-contextual[open]) { overflow: hidden; scrollbar-gutter: stable; 
 .idiom-contextual-links li { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .55rem; padding-block: .21rem; }
 .idiom-contextual-links small, .idiom-contextual-matches button > span, .idiom-contextual-matches small { color: var(--idiom-muted); }
 .idiom-contextual-trigger { margin-block: .55rem; }
+.idiom-practice-dialog { width: min(calc(100% - 1.5rem), 42rem); overscroll-behavior: contain; overflow-wrap: anywhere; }
+html:has(.idiom-practice-dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
+.idiom-practice-actions, .idiom-practice-settings, .idiom-practice-grades { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; }
+.idiom-practice-settings, .idiom-practice-feedback, .idiom-review-list > li { padding: .65rem; border: 1px solid var(--idiom-line); border-radius: .45rem; }
+.idiom-practice-step { margin-block: .9rem .4rem; color: var(--idiom-muted); }
+.idiom-practice-round h3 { white-space: pre-wrap; }
+.idiom-practice-round p, .idiom-practice-agenda p { margin-block: .55rem; }
+.idiom-practice-form { display: grid; gap: .8rem; }
+.idiom-practice-form fieldset, .idiom-practice-grades { border: 0; margin: 0; padding: .45rem 0; }
+.idiom-practice-form fieldset label { display: flex; gap: .45rem; align-items: baseline; padding-block: .25rem; }
+.idiom-practice-form textarea { display: block; width: 100%; min-width: 0; padding: .45rem .55rem; resize: vertical;
+  color: inherit; background: var(--ifm-background-color); border: 1px solid var(--idiom-line); border-radius: .4rem; }
+.idiom-practice-feedback { margin-block: .65rem; }
+.idiom-practice-order { display: flex; flex-wrap: wrap; gap: 1.55rem; min-height: 1.3rem; margin: 0; }
+.idiom-review-list { list-style: none; padding: 0; display: grid; gap: .65rem; margin-block: .65rem; }
+.idiom-review-list .idiom-practice-actions { margin-block-start: .45rem; }
+.idiom-practice-confirm { margin-block-start: .65rem; }
 .idiom-example { scroll-margin-block-start: calc(var(--ifm-navbar-height) + 1rem); }
 
 @media (max-width: 1100px) {

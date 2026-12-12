@@ -11,6 +11,8 @@ import type {
 } from './types.mts';
 import {validateContent} from './validate.mts';
 import {publicAudioPath} from '../audio/assets.mts';
+import type {Exercise} from '../../learning/types.mts';
+import {isReviewed} from './relations.mts';
 
 export type PublicRoute = {
   cardKey: CardKey;
@@ -49,7 +51,10 @@ export interface LocalizedBundle {
   cards: Record<string, LocalizedCard>;
   expressions: Record<string, Omit<ExpressionLocalization, 'review' | 'status'>>;
   examples: Record<string, {title?: string; explanation?: MarkdownNode[]; sourceRevision: number}>;
+  exercises?: Record<string, CompiledExercise[]>;
 }
+
+export type CompiledExercise = Omit<Exercise, 'review' | 'status' | 'locale' | 'cardId' | 'cardRevision' | 'expressionRefs'>;
 
 export interface CompiledOriginals {
   cards: Record<string, Omit<Card, 'review' | 'exampleException' | 'previousGroupIds'>>;
@@ -101,6 +106,16 @@ export function compileContent(input: unknown, {includeFixtures = false} = {}): 
       (includeFixtures || !isFixture(card.id))).map((card) => [card.id, card]));
     const isPublic = (id: string) => publicCards.has(id);
     const key = (id: string): CardKey => `${profile.id}/${id}`;
+    const practice = new Map<string, CompiledExercise[]>();
+    for (const {review: _review, status, locale, cardId, cardRevision: _cardRevision, expressionRefs, ...exercise}
+        of language.exercises ?? []) {
+      if (!isReviewed(status) || !isPublic(cardId) || (!includeFixtures &&
+          [exercise.id, exercise.audioId ?? '', ...expressionRefs.map(({id}) => id)].some(isFixture))) continue;
+      const key = localKey(locale, cardId);
+      const entries = practice.get(key) ?? [];
+      entries.push(exercise);
+      practice.set(key, entries);
+    }
     if (publicCards.size) {
       const groups = new Set([...publicCards.values()].map((card) => card.groupId));
       profiles[profile.id] = {...profile, groupOrder: profile.groupOrder.filter((id) => groups.has(id))};
@@ -165,6 +180,8 @@ export function compileContent(input: unknown, {includeFixtures = false} = {}): 
           continue;
         }
         addRoute({cardKey, locale, path, kind: 'card'});
+        const exercises = practice.get(localKey(locale, card.id));
+        if (exercises) (localized.exercises ??= {})[cardKey] = exercises.sort((a, b) => a.id < b.id ? -1 : 1);
         const fields = index.cardLocalizations.get(localKey(locale, card.id))!;
         localized.cards[cardKey] = {
           title: fields.title,

@@ -3,6 +3,7 @@ import type {CompiledOriginals, LocalizedBundle, PublicRoute} from '../src/domai
 import type {CardLink, LanguageNavigation, LocaleDestination, NavigationIndex, NavigationRoute, SearchDocument} from '../src/domain/navigation/types.mts';
 import {projectReading} from './reading-data.mts';
 import {corpusPayload} from './contextual-data.mts';
+import type {AgendaItem, PracticeExercise} from '../src/learning/types.mts';
 
 interface Manifest {
   locales: string[];
@@ -26,6 +27,9 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
   const originals = read<CompiledOriginals>('originals.json');
   const {concepts} = read<{concepts: Record<string, UniversalConcept>}>('curriculum.json');
   const local = read<LocalizedBundle>(`locales/${locale}.json`);
+  const practiceLanguages = new Set(Object.keys(local.exercises ?? {}).map((key) => key.split('/')[0]));
+  const agenda = new Map<string, AgendaItem[]>();
+  const practiceAssets = new Map<string, string>();
   const localePrefix = (value: string) => value === manifest.locales[0] ? '/' : `/${value}/`;
   const prefix = localePrefix(locale);
   const root = siteBase ?? (prefix !== '/' && base.endsWith(prefix) ? base.slice(0, 1 - prefix.length) : base);
@@ -85,7 +89,8 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
     const {direction, tag} = manifest.languages[id];
     const language = {id, label: label('language', id), path: languageIndex(id), groups, direction, tag};
     languages.set(id, language);
-    routes.push({kind: 'language', path: language.path, language, localeDestinations: sharedDestinations(language.path)});
+    routes.push({kind: 'language', path: language.path, language, localeDestinations: sharedDestinations(language.path),
+      ...(practiceLanguages.has(id) ? {practice: true as const} : {})});
     for (const group of groups) routes.push({kind: 'group', path: group.path, groupId: group.id, language,
       localeDestinations: sharedDestinations(group.path)});
   }
@@ -114,6 +119,20 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
       continue;
     }
     const reading = projectReading(route.cardKey, manifest.languages[card.languageId], root, originals, local, cards, destinations);
+    const exercises = local.exercises?.[route.cardKey];
+    if (exercises) {
+      const entries = agenda.get(card.languageId) ?? [];
+      const payload: PracticeExercise[] = exercises.map(({id, answerIn, audioId, ...exercise}) => {
+        const identity = {cardId: route.cardKey, exerciseId: id, locale, revision: exercise.revision};
+        entries.push({...identity, kind: exercise.kind, title: link.title, path});
+        const asset = audioId ? originals.audio[`${card.languageId}/${audioId}`] : undefined;
+        const audio = asset && {url: root + asset.path, lang: asset.lang, origin: asset.kind,
+          transcript: originals.expressions[`${card.languageId}/${asset.expressionId}`].text};
+        return {...exercise, ...identity, answerLang: answerIn === 'explanation' ? locale : language!.tag, audio};
+      });
+      agenda.set(card.languageId, entries);
+      practiceAssets.set(`navigation/practice/${route.cardKey}.json`, JSON.stringify(payload));
+    }
     const equivalents = new Map<string, NonNullable<Extract<NavigationRoute, {kind: 'card'}>['equivalents']>[number]>();
     for (const target of manifest.languageOrder) {
       if (target === card.languageId) continue;
@@ -127,7 +146,8 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
         }
       }
     }
-    routes.push({...page, ...reading, kind: 'card', equivalents: [...equivalents.values()]});
+    routes.push({...page, ...reading, kind: 'card', equivalents: [...equivalents.values()],
+      ...(exercises ? {practice: true as const} : {})});
   }
 
   const global: Omit<NavigationIndex, 'translationReleases'> = {locale, home: base, homes: sharedDestinations(base), assets: `${base}navigation/`,
@@ -141,6 +161,8 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
   const assets = new Map<string, string>([['navigation/cards.json', JSON.stringify(Object.fromEntries(cards))]]);
   for (const [id, entries] of shards) assets.set(`navigation/search/${id}.json`, JSON.stringify(entries));
   for (const [path, payload] of corpusPayload(routes, originals, local, languages.keys())) assets.set(path, payload);
+  for (const [path, payload] of practiceAssets) assets.set(path, payload);
+  for (const [id, entries] of agenda) assets.set(`navigation/review/${id}.json`, JSON.stringify(entries));
   const audio = [...new Map(Object.values(originals.audio).map(({path, sha256}) => [path, sha256])).entries()];
   return {global, routes, assets, audio};
 }
