@@ -12,5 +12,5 @@
     "noEmit": true,
     "allowJs": true
   },
-  "include": ["config/**/*.mts", "src/**/*.ts", "src/**/*.mts", "scripts/content/**.mts", "src/**/*.tsx", "*.ts", "tests/**/*.ts"]
+  "include": ["config/**/*.mts", "plugins/**/*.mts", "src/**/*.ts", "src/**/*.mts", "scripts/content/**.mts", "src/**/*.tsx", "*.ts", "tests/**/*.ts"]
 }

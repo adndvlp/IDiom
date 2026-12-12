@@ -5,18 +5,19 @@
   "license": "UNLICENSED",
   "description": "Sitio estático de consulta de idiomas",
   "scripts": {
-    "start": "docusaurus start",
+    "start": "npm run content:generate && docusaurus start",
     "build": "npm run content:generate && docusaurus build",
     "serve": "docusaurus serve",
     "typecheck": "tsc --noEmit",
     "test": "node --test tests/*.test.mjs",
     "test:artifact": "node --test tests/artifact/*.test.mjs",
-    "test:ui": "playwright test",
+    "test:ui": "npm run verify:navigation && playwright test",
     "verify:dependencies": "node scripts/verify-dependencies.mjs",
     "verify:static": "node scripts/verify-static.mjs",
     "measure:static": "node scripts/measure-static.mjs",
     "content:validate": "node scripts/content/cli.mts validate",
-    "content:generate": "node scripts/content/cli.mts generate"
+    "content:generate": "node scripts/content/cli.mts generate",
+    "verify:navigation": "node scripts/verify-navigation.mjs"
   },
   "engines": {
     "node": ">=26.13.1 <27",

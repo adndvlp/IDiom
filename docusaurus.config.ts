@@ -2,9 +2,12 @@ import type {Config} from '@docusaurus/types';
 import type {Options, ThemeConfig} from '@docusaurus/preset-classic';
 import {resolveSiteSettings} from './config/site-settings.mts';
 
+const settings = resolveSiteSettings(process.env);
+
 const config: Config = {
   title: 'IDiom',
-  ...resolveSiteSettings(process.env),
+  ...settings,
+  plugins: [['./plugins/navigation.mts', {siteBase: settings.baseUrl}]],
   trailingSlash: true,
   onBrokenLinks: 'throw',
   markdown: {

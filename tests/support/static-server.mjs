@@ -2,11 +2,6 @@ import {readFile} from 'node:fs/promises';
 import {createServer} from 'node:http';
 import {extname, resolve, sep} from 'node:path';
 
-const mounts = [
-  {prefix: '/IDiom/', dir: resolve('build-pages')},
-  {prefix: '/', dir: resolve('build')},
-];
-
 const types = {
   '.html': 'text/html; charset=utf-8',
   '.js': 'text/javascript; charset=utf-8',
@@ -15,7 +10,11 @@ const types = {
   '.json': 'application/json; charset=utf-8',
 };
 
-export function createStaticServer() {
+export function createStaticServer(projectBuild = 'build-pages') {
+  const mounts = [
+    {prefix: '/IDiom/', dir: resolve(projectBuild)},
+    {prefix: '/', dir: resolve('build')},
+  ];
   return createServer(async (request, response) => {
     if (request.method !== 'GET' && request.method !== 'HEAD') {
       response.writeHead(405, {Allow: 'GET, HEAD'}).end();

@@ -1,0 +1,9 @@
+# ADR 0004 · Navegación estática y biblioteca local
+
+**Estado** aceptada para P03 · **Fecha** 2026-12-11.
+
+El plugin de Docusaurus proyecta los artefactos de P01 y P02 para cada locale. El manifiesto aporta rutas, identidades y el orden del catálogo. Los paquetes aportan títulos, fragmentos de búsqueda y pares de rutas equivalentes. Las rutas públicas renderizan HTML estático y las rutas de traslado incluyen un destino utilizable desde ese HTML. Las páginas de retiro y fallback se excluyen del sitemap. Las fichas exponen alternates únicamente para las explicaciones vigentes. La base de la configuración del sitio se aplica a los enlaces y recursos. [Ciclo de vida de los plugins de Docusaurus](https://docusaurus.io/docs/api/plugin-methods/lifecycle-apis).
+
+Cada idioma publicado tiene un índice de búsqueda estático que se descarga al escribir una consulta. El filtro de idioma acota las descargas y los índices descargados se reutilizan durante la visita. Los originales, alias y títulos se comparan en el cliente. Las peticiones contienen la ruta fija del índice y el texto permanece en el navegador. Los datos sintéticos se compilan en un artefacto independiente con su propia configuración y caché de compilación.
+
+La biblioteca identifica una ficha por `CardKey`, que conserva la identidad tras un cambio de grupo o locale. IndexedDB guarda un documento versionado por origen. Cada escritura lee y actualiza dentro de una transacción para conservar cambios simultáneos de distintas pestañas. El catálogo resuelve las claves a las rutas vigentes. La biblioteca puede funcionar en memoria durante la visita si el almacenamiento falla. El intercambio voluntario se hace con archivos JSON locales y el borrado se aplica a la lista confirmada. [Guía de IndexedDB](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Using_IndexedDB).

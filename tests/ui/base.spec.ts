@@ -1,27 +1,7 @@
-import {once} from 'node:events';
-import {expect, test as baseTest} from '@playwright/test';
-import {createStaticServer} from '../support/static-server.mjs';
+import {expect} from '@playwright/test';
+import {staticTest} from '../support/static-test';
 
-const test = baseTest.extend<{}, {staticOrigin: string}>({
-  staticOrigin: [async ({}, use) => {
-    const server = createStaticServer();
-    server.listen(0, '127.0.0.1');
-    await once(server, 'listening');
-    const address = server.address();
-    if (!address || typeof address === 'string') throw new Error('No se abrió el servidor de pruebas.');
-    try {
-      await use(`http://127.0.0.1:${address.port}`);
-    } finally {
-      await new Promise<void>((resolve, reject) => {
-        server.close((error) => error ? reject(error) : resolve());
-        server.closeAllConnections();
-      });
-    }
-  }, {scope: 'worker'}],
-  baseURL: async ({staticOrigin}, use) => {
-    await use(staticOrigin);
-  },
-});
+const test = staticTest();
 
 for (const base of ['/', '/IDiom/']) {
   test(`${base} sirve ambos idiomas, enlaces y activos en un servidor de archivos`, async ({page, baseURL}) => {

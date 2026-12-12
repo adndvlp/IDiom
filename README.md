@@ -1,6 +1,6 @@
 # IDiom
 
-Sitio estático de consulta de idiomas. La base P00 incluye la portada y el encabezado en español e inglés. El catálogo queda disponible para integrar fichas revisadas cuando se reciban los paquetes editoriales.
+Sitio estático de consulta de idiomas. La interfaz incluye portada, catálogo, navegación por grupos y fichas, búsqueda local y biblioteca personal. El catálogo publica los idiomas con fichas revisadas cuando se integran sus paquetes editoriales.
 
 ## Desarrollo
 
@@ -36,6 +36,6 @@ npm run test:ui
 
 `npm run build` genera `build/`. La variable `IDIOM_BASE_URL` selecciona la ruta de montaje y `IDIOM_SITE_URL` establece el origen de URLs canónicas y del sitemap. Los valores predeterminados son `/` y `https://adndvlp.github.io`.
 
-`verify:static` compila y comprueba dos artefactos, en `build/` para raíz y `build-pages/` para `/IDiom/`. Cada uno incluye `en/`, HTML de error y `.nojekyll`. Las pruebas de navegador sirven estos archivos en loopback. En un runner Linux nuevo, usa también `--with-deps` al instalar los navegadores.
+`verify:static` compila y comprueba dos artefactos, en `build/` para raíz y `build-pages/` para `/IDiom/`. Cada uno incluye `en/`, HTML de error y `.nojekyll`. `verify:navigation` genera `build-navigation/` con fichas sintéticas aisladas para probar rutas, búsqueda y almacenamiento. `test:ui` genera ese tercer artefacto y sirve los tres en loopback. En un runner Linux nuevo, usa también `--with-deps` al instalar los navegadores.
 
-El [SDD maestro](specs/idiom-sdd.md) y el [plan de implementación](specs/implementation-plan.md) definen la arquitectura. La [verificación P00](specs/verification/P00-base.md) registra las pruebas de base, la auditoría de AllDoc y los pendientes de publicación. Las verificaciones [P01](specs/verification/P01-contrato.md) y [P02](specs/verification/P02-curriculo.md) detallan las comprobaciones del contenido y del currículo.
+El [SDD maestro](specs/idiom-sdd.md) y el [plan de implementación](specs/implementation-plan.md) definen la arquitectura. Las verificaciones registran las pruebas y pendientes de la [base](specs/verification/P00-base.md), el [contrato](specs/verification/P01-contrato.md), el [currículo](specs/verification/P02-curriculo.md) y la [navegación](specs/verification/P03-navegacion.md).

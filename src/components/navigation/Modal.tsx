@@ -1,0 +1,42 @@
+import {useCallback, useId, useRef, useState} from 'react';
+import type {ReactNode, RefObject} from 'react';
+import {useNavigationText} from './navigation';
+
+export function useModal() {
+  const dialog = useRef<HTMLDialogElement>(null);
+  const before = useRef<HTMLElement | null>(null);
+  const [open, setOpen] = useState(false);
+  const show = useCallback((trigger?: HTMLElement) => {
+    if (!dialog.current || dialog.current.open) return;
+    const active = document.activeElement;
+    before.current = trigger ?? (active instanceof HTMLElement ? active : null);
+    dialog.current.showModal();
+    setOpen(true);
+  }, []);
+  return {
+    dialog, open, show,
+    close() {dialog.current?.close();},
+    afterClose() {
+      setOpen(false);
+      if (before.current?.isConnected) before.current.focus();
+    },
+  };
+}
+
+export function Modal({dialog, title, children, onClose, composing}: {
+  dialog: RefObject<HTMLDialogElement | null>; title: string; children: ReactNode; onClose: () => void;
+  composing?: RefObject<boolean>;
+}) {
+  const heading = useId();
+  const text = useNavigationText();
+  return (
+    <dialog ref={dialog} className="idiom-dialog" aria-labelledby={heading} onClose={onClose}
+      onCancel={(event) => {if (composing?.current) event.preventDefault();}}>
+      <div className="idiom-dialog-heading">
+        <h2 id={heading}>{title}</h2>
+        <button type="button" className="idiom-button" onClick={() => dialog.current?.close()}>{text.close}</button>
+      </div>
+      {children}
+    </dialog>
+  );
+}
