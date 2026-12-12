@@ -258,6 +258,12 @@ npm run content:verify-language -- zh-hans --delivery /ruta/entrega/content/lang
 
 El informe indica estado del perfil, fichas publicadas, revisadas, en borrador y retiradas, localizaciones vigentes y pendientes, audios verificados en la proyección pública y ediciones de estándares registradas. Si el idioma ya existía, también comprueba el historial de rutas y las revisiones de los originales publicados. Para comparar con otra copia del contenido base, añade `--input /ruta/copia-content`.
 
+Para ejecutar la comprobación de publicación del piloto sobre la misma carpeta del idioma, usa este comando.
+
+```sh
+npm run verify:publication -- --delivery /ruta/entrega/content/languages/zh-hans
+```
+
 Cuando el mantenedor incorpore el candidato a una copia con el árbol completo de `content/`, puede validar, generar y comprobar ese artefacto. Usa rutas separadas para fuentes y salida. El generador reconoce sus propias carpetas a través de un marcador.
 
 ```sh

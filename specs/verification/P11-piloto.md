@@ -42,6 +42,18 @@ El primer recorrido detectó que el HTML bilingüe omitía los enlaces `hreflang
 
 `npm run measure:static` midió cinco visitas a `/IDiom/` en el perfil móvil reproducible de Chromium. Los LCP fueron 1 704, 1 244, 1 256, 1 256 y 1 280 ms. La mediana fue **1 256 ms** y el CLS fue **0** en las cinco visitas. La medición corresponde a la portada actual con el perfil en borrador.
 
+## Verificación de una carpeta de entrega
+
+Sobre `6507ef1`, la CLI de publicación requería un árbol completo de contenido. `--delivery` permite comprobar una carpeta `zh-hans` junto con el currículo, los locales y los demás idiomas del contenido base. El candidato se compone en memoria. La prueba usa un perfil base en borrador y una entrega sintética externa. Comprueba el informe bilingüe, el rechazo de un archivo con SHA-256 distinto y la conservación del perfil base. [Guía de integración](../guides/guia-integracion-contenido.md#7-validación-y-devolución-al-mantenedor).
+
+| Comprobación | Resultado observado |
+| --- | --- |
+| `node --test tests/publication.test.mjs` | La nueva prueba, ejecutada con `--test-name-pattern='carpeta de entrega'`, falló en la base por la opción desconocida. Seis pruebas verdes con el cambio. |
+| `npm run verify:publication` y `npm run verify:publication -- --if-published` | El repositorio indica piloto pendiente. Salidas 1 y 0, respectivamente. |
+| `npm run typecheck` y `npm test` | Tipos correctos y 91 pruebas verdes. |
+| `npm run verify:static` y `npm run verify:navigation` | Builds `es/en` en raíz y `/IDiom/`, diez pruebas de artefacto verdes y 44 páginas sintéticas verificadas. |
+| `npm exec -- playwright test tests/ui/pilot.spec.ts --reporter=dot` | Nueve recorridos verdes en Chromium, Firefox y WebKit. |
+
 ## Dependencias pendientes
 
 - SDD particular y bloque inicial de mandarín revisado en español e inglés, con fuentes, mapeos, ejemplos y evidencia lingüística.

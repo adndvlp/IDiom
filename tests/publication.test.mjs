@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {spawnSync} from 'node:child_process';
-import {mkdtemp, rm} from 'node:fs/promises';
+import {mkdtemp, readFile, rm} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import test from 'node:test';
@@ -104,4 +104,32 @@ test('la CLI admite un candidato aislado, comprueba los bytes y distingue el bor
   const pending = run('--if-published');
   assert.equal(pending.status, 0, pending.stderr);
   assert.match(pending.stdout, /pendiente de entrega editorial/);
+});
+
+test('la CLI verifica la carpeta de entrega del piloto contra el contenido base', async (t) => {
+  const workspace = await mkdtemp(join(tmpdir(), 'idiom-pilot-delivery-'));
+  t.after(() => rm(workspace, {recursive: true, force: true}));
+  const input = join(workspace, 'content');
+  const directory = join(workspace, 'entrega');
+  const {content, media} = pilotCandidateFixture();
+  const [language] = content.languages;
+  const profile = join(input, 'languages/zh-hans/profile.json');
+  await writeContentFixture(input, {...content, languages: []});
+  await writeFixtureFile(profile, {...language.profile, status: 'draft', groupOrder: []});
+  const baseProfile = await readFile(profile, 'utf8');
+  await writeLanguageFixture(directory, language, media);
+  const run = () => spawnSync(process.execPath,
+    ['scripts/content/verify-publication.mts', '--input', input, '--delivery', directory], {encoding: 'utf8'});
+
+  const ready = run();
+  assert.equal(ready.status, 0, ready.stderr || ready.stdout);
+  assert.match(ready.stdout, /Fichas bilingües: 1\. Archivos de muestra: 3/);
+
+  const audio = join(directory, language.audio[0].path);
+  await writeFixtureFile(audio, 'modified delivery bytes');
+  const corrupt = run();
+  assert.equal(corrupt.status, 1);
+  assert.ok(corrupt.stderr.includes(audio));
+  assert.match(corrupt.stderr, /SHA-256 no coincide/);
+  assert.equal(await readFile(profile, 'utf8'), baseProfile);
 });
