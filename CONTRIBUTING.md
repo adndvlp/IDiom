@@ -25,7 +25,7 @@ IDIOM_OUTPUT_DIR=build-pages IDIOM_BASE_URL=/IDiom/ \
   npm run verify:artifact -- --served-origin https://adndvlp.github.io
 ```
 
-El comando exige HTTP 200, MIME compatible y bytes idénticos para las portadas, una ficha disponible por locale, sus scripts y hojas de estilo, los índices de fichas y capacidades y una muestra de audio cuando existe. Una ruta inexistente en cada locale debe devolver HTTP 404. La misma comprobación sirve para una vista previa local. [Páginas de error en GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-custom-404-page-for-your-github-pages-site).
+El comando exige HTTP 200, MIME compatible y bytes idénticos para las portadas, una ficha disponible por locale, sus scripts y hojas de estilo, los índices de fichas y capacidades y una muestra de audio cuando existe. En cada locale también comprueba un archivo de cada función que tenga un índice propio en el build, como búsqueda, consulta contextual, ejercicios, repaso y estándares. Una ruta inexistente en cada locale debe devolver HTTP 404. La misma comprobación sirve para una vista previa local. [Páginas de error en GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-custom-404-page-for-your-github-pages-site).
 
 ### Auditoría local de dependencias
 

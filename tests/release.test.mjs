@@ -163,6 +163,19 @@ test('el cierre comprueba rutas profundas, índices, audio y referencias en ambo
     new URL(url).pathname.endsWith('/navigation/cards.json')
       ? new Response('{}', {headers: {'content-type': 'application/json'}})
       : serve(url, options)), /cards\.json.*artefacto/);
+  await assert.rejects(verifyServed(async (url, options) =>
+    new URL(url).pathname === mount + 'en/navigation/practice/fixture-zh/render.json'
+      ? new Response('Página desconocida', {status: 404, headers: {'content-type': 'text/html'}})
+      : serve(url, options)), /en\/navigation\/practice\/.*se recibió 404/);
+  await assert.rejects(verifyServed(async (url, options) =>
+    new URL(url).pathname === mount + 'navigation/standards/fixture-zh.json'
+      ? new Response('[]', {headers: {'content-type': 'application/json'}})
+      : serve(url, options)), /navigation\/standards\/.*artefacto/);
+  for (const prefix of ['', 'en/']) {
+    for (const partition of ['search', 'contextual', 'practice', 'review', 'standards']) {
+      assert.equal([...requested].filter((path) => path.startsWith(`${mount}${prefix}navigation/${partition}/`)).length, 1);
+    }
+  }
   await put('.env', 'FIXTURE_ONLY=true');
   await assert.rejects(verify, /Archivo oculto inesperado: .env/);
   await rm(join(dir, '.env'));

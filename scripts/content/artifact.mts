@@ -102,16 +102,23 @@ export async function verifyArtifact({directory, files, url, baseUrl, releases, 
       const sample = navigation.routes.find((page) => page.kind === 'card' && page.alternates?.length) ??
         navigation.routes.find((page) => page.kind === 'card' || page.kind === 'fallback');
       if (sample) samples.add(sample.path);
-      for (const path of [capabilityPath, 'navigation/cards.json']) hosted.targets.set(base + path, prefix + path);
       const missing = base + '__idiom_missing_path__/';
       assert.ok(!emitted.has(outputPath(missing, baseUrl)), `La ruta de prueba existe en el artefacto: ${missing}`);
       hosted.missing.push(missing);
     }
     navigation.assets.set(capabilityPath, JSON.stringify(projectCapabilities(navigation, releases)));
+    const sampledPartitions = new Set<string>();
     for (const [path, body] of navigation.assets) {
       const file = prefix + path;
       expected.add(file);
       assert.ok((await readFile(join(root, file), 'utf8')) === body, `Índice distinto de la proyección: ${file}`);
+      if (hosted) {
+        const [, partition] = path.split('/', 2);
+        if (!sampledPartitions.has(partition)) {
+          sampledPartitions.add(partition);
+          hosted.targets.set(base + path, file);
+        }
+      }
     }
     if (index === 0) {
       const firstAudio = navigation.audio[0]?.[0];
