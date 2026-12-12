@@ -73,6 +73,40 @@ test('las rutas publicadas se preservan mediante traslado o retiro con la misma 
   assert.throws(() => assessLanguageDelivery(base, 'fr', removed), {code: 'route'});
 });
 
+test('una identidad retirada puede enlazar un reemplazo con ID propio', () => {
+  const base = expansionFixture();
+  const [fr] = base.languages;
+  const published = structuredClone(fr);
+  fr.profile.status = fr.cards[0].status = 'retired';
+
+  assert.throws(() => assessLanguageDelivery(base, 'fr', published), {
+    code: 'route', message: /fr\/entry.*identidad retirada/,
+  });
+
+  const delivery = structuredClone(published);
+  const [replacement] = delivery.cards;
+  replacement.id = 'next-entry';
+  delivery.cards.push({...fr.cards[0], replacedBy: replacement.id});
+  for (const localization of delivery.cardLocalizations) localization.cardId = replacement.id;
+  for (const mapping of delivery.mappings) mapping.cardIds = [replacement.id];
+  for (const exercise of delivery.exercises) exercise.cardId = replacement.id;
+  const report = assessLanguageDelivery(base, 'fr', delivery);
+  assert.equal(report.cards.retired, 1);
+  assert.equal(report.cards.published, 1);
+  const files = compileContent({...base, languages: [delivery]});
+  const {routes} = JSON.parse(files.get('manifest.json'));
+  assert.deepEqual(routes.find(({path}) => path === '/apuntes/fr/sample/entry/'), {
+    cardKey: 'fr/entry', locale: 'es', path: '/apuntes/fr/sample/entry/',
+    kind: 'redirect', to: '/apuntes/fr/sample/next-entry/',
+  });
+  const reused = structuredClone(delivery);
+  reused.cards[1] = {...published.cards[0], kind: 'expression'};
+  reused.cardLocalizations.push(...published.cardLocalizations);
+  assert.throws(() => assessLanguageDelivery({...base, languages: [delivery]}, 'fr', reused), {
+    code: 'route', message: /fr\/entry.*identidad retirada/,
+  });
+});
+
 test('la revisión vigente debe cambiar si se modifica un original ya publicado', () => {
   const base = expansionFixture();
   const delivery = structuredClone(base.languages[0]);

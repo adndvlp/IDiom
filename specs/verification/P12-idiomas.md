@@ -32,6 +32,18 @@ Los builds temporales compilaron ese fixture con la configuración de navegació
 
 `npm run measure:static` midió cinco visitas a la portada actual de `/IDiom/` con el perfil móvil reproducible de Chromium. Los LCP fueron 1 400, 1 268, 1 244, 1 256 y 1 300 ms. La mediana fue **1 268 ms** y el CLS fue **0** en las cinco visitas.
 
+## Conservación de identidades retiradas
+
+Sobre `002108f`, el verificador aceptaba reactivar una ficha retirada si la entrega conservaba su ruta e ID. La comprobación compara el estado con el contenido base. La regresión usa un bloque sintético y cubre el retiro directo, el retiro con redirección y la incorporación de un reemplazo con ID propio. [Prueba de integración](../../tests/expansion.test.mjs).
+
+| Comprobación | Resultado observado |
+| --- | --- |
+| `node --test --test-name-pattern='una identidad retirada' tests/expansion.test.mjs` | Falló en la base porque aceptaba la reactivación. Pasó con la comprobación del estado. |
+| `npm run typecheck`, `npm test` y `npm run content:validate` | Tipos correctos, 92 pruebas verdes y contenido base válido. |
+| `npm run verify:publication -- --if-published` | Salida 0 con el piloto pendiente. |
+| `npm run verify:static` y `npm run verify:navigation` | Compilaciones `es/en` en raíz y `/IDiom/`, diez pruebas de artefacto verdes y 44 páginas sintéticas verificadas. |
+| `npm exec -- playwright test tests/ui/navigation.spec.ts --grep 'redirects, retiro' --reporter=dot` | Tres ejecuciones verdes en Chromium, Firefox y WebKit. |
+
 ## Dependencias pendientes
 
 - Publicación del bloque piloto P11 y sus revisiones externas. El candidato actual conserva el perfil de mandarín en borrador.

@@ -101,6 +101,12 @@ export function assessLanguageDelivery(base: EditorialContent, languageId: strin
   const after = JSON.parse(candidateFiles.get('originals.json')!) as CompiledOriginals;
   const incumbent = base.languages.find(({profile}) => profile.id === languageId);
   if (incumbent) {
+    const retiredIds = new Set(incumbent.cards.filter(({status}) => status === 'retired').map(({id}) => id));
+    for (const {id, status} of delivery.cards) {
+      if (status !== 'retired' && retiredIds.has(id)) {
+        throw new ContentError('route', `${prefix}${id}`, 'la identidad retirada debe conservarse como retired; usa otro ID para el reemplazo');
+      }
+    }
     checkRevisions(incumbent.expressions, delivery.expressions, before.expressions, prefix, 'Original',
       ({text, lang, segments, readings, synthesis}) => ({text, lang, segments, readings, synthesis: synthesis && synthesis.text}));
     checkRevisions(incumbent.examples, delivery.examples, before.examples, prefix, 'Ejemplo', ({expressionIds}) => expressionIds);
