@@ -206,6 +206,9 @@ html:has(.idiom-contextual[open]) { overflow: hidden; scrollbar-gutter: stable; 
 .idiom-contextual-form select, .idiom-contextual-form textarea { display: block; width: 100%; min-width: 0; padding: .45rem .55rem;
   font: inherit; color: inherit; background: var(--ifm-background-color); border: 1px solid var(--idiom-line); border-radius: .4rem; }
 .idiom-contextual-form textarea { resize: vertical; }
+.idiom-contextual-form > p { margin: 0; }
+.idiom-free-actions { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.idiom-free-output { white-space: pre-wrap; unicode-bidi: plaintext; }
 .idiom-contextual-result { border-block-start: 1px solid var(--idiom-line); margin-block-start: .65rem; padding-block-start: .65rem; }
 .idiom-contextual-original { white-space: pre-wrap; font-size: 1.45rem; }
 .idiom-contextual-matches, .idiom-contextual-links { list-style: none; margin: .65rem 0; padding: 0; }

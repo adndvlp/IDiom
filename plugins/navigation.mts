@@ -3,12 +3,14 @@ import {readFile} from 'node:fs/promises';
 import {join, resolve} from 'node:path';
 import type {LoadContext, Plugin} from '@docusaurus/types';
 import {messagesFor} from '../src/domain/localization/messages.mts';
+import {translationReleases} from '../src/domain/translation/policy.mts';
+import {publishedTranslationReleases} from '../config/translation-releases.mts';
 import {buildNavigation, navigationInputs} from './navigation-data.mts';
 
 type NavigationContent = Omit<ReturnType<typeof buildNavigation>, 'assets' | 'audio'> & {assets: Map<string, string | Buffer>};
 
 export default function navigation(context: LoadContext, rawOptions: unknown): Plugin<NavigationContent> {
-  const options = rawOptions as {siteBase: string; contentDir?: string};
+  const options = rawOptions as {siteBase: string; contentDir?: string; fixtureTranslationReleases?: unknown};
   const locale = context.i18n.currentLocale;
   const directory = resolve(context.siteDir, options.contentDir ?? 'src/generated/content');
   const inputs = navigationInputs(locale);
@@ -36,7 +38,14 @@ export default function navigation(context: LoadContext, rawOptions: unknown): P
       return {...content, assets};
     },
     async contentLoaded({content, actions}) {
-      actions.setGlobalData(content.global);
+      const releases = translationReleases(options.fixtureTranslationReleases ?? publishedTranslationReleases);
+      if (options.fixtureTranslationReleases === undefined) {
+        for (const evidence of new Set(releases.map((entry) => entry.evidence))) {
+          const report = await readFile(resolve(context.siteDir, evidence), 'utf8');
+          if (!report.trim()) throw new Error(`Informe de traducción vacío: ${evidence}`);
+        }
+      }
+      actions.setGlobalData({...content.global, translationReleases: releases});
       const languageFiles = new Map<string, string>();
       for (const [index, {language, ...page}] of content.routes.entries()) {
         if (language && !languageFiles.has(language.id)) {

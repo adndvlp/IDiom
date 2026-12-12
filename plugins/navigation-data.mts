@@ -82,7 +82,8 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
       entries.sort((a, b) => (order.get(a.key)! - order.get(b.key)!) || (a.key < b.key ? -1 : 1));
       return [{id: groupId, label: label('group', groupId), path: `${languageIndex(id)}${groupId}/`, cards: entries}];
     });
-    const language = {id, label: label('language', id), path: languageIndex(id), groups, direction: manifest.languages[id].direction};
+    const {direction, tag} = manifest.languages[id];
+    const language = {id, label: label('language', id), path: languageIndex(id), groups, direction, tag};
     languages.set(id, language);
     routes.push({kind: 'language', path: language.path, language, localeDestinations: sharedDestinations(language.path)});
     for (const group of groups) routes.push({kind: 'group', path: group.path, groupId: group.id, language,
@@ -129,8 +130,8 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
     routes.push({...page, ...reading, kind: 'card', equivalents: [...equivalents.values()]});
   }
 
-  const global: NavigationIndex = {locale, home: base, homes: sharedDestinations(base), assets: `${base}navigation/`,
-    languages: [...languages.values()].map(({id, label, path}) => ({id, label, path})),
+  const global: Omit<NavigationIndex, 'translationReleases'> = {locale, home: base, homes: sharedDestinations(base), assets: `${base}navigation/`,
+    languages: [...languages.values()].map(({id, label, path, tag}) => ({id, label, path, tag})),
     planned: manifest.plannedLanguages.map((id) => ({id, label: label('language', id)}))};
   const shards = new Map<string, SearchDocument[]>([...languages.keys()].map((id) => [id, []]));
   for (const {cardKey, terms, aliases} of read<{cardKey: CardKey; terms: string[]; aliases?: string[]}[]>(`search/${locale}.json`)) {

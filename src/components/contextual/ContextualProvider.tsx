@@ -8,6 +8,7 @@ import {Modal, useModal} from '../navigation/Modal';
 import {useNavigation, useNavigationText} from '../navigation/navigation';
 import {OpenContextual} from './ContextualButton';
 import ContextualResult from './ContextualResult';
+import FreeTranslation from './FreeTranslation';
 
 type Tab = 'contextual' | 'free';
 type CorpusLoad = {path: string; entries: CorpusEntry[]; error: boolean};
@@ -55,7 +56,7 @@ export default function ContextualProvider({children}: {children: ReactNode}) {
   const composing = useRef(false);
   const id = useId();
   const [tab, setTab] = useState<Tab>('contextual');
-  const [draft, setDraft] = useState('');
+  const [studied, setStudied] = useState('');
   const [seed, setSeed] = useState<ContextSeed>();
   const [language, setLanguage] = useState('');
   const [direction, setDirection] = useState<ContextDirection>('original');
@@ -85,6 +86,8 @@ export default function ContextualProvider({children}: {children: ReactNode}) {
 
   function showContext(trigger: HTMLElement, target?: ContextSeed) {
     const active = navigation.languages.find(({path}) => history.location.pathname.startsWith(path));
+    const seeded = target && navigation.languages.find(({id}) => id === target.languageId);
+    setStudied(seeded?.tag ?? active?.tag ?? '');
     setLanguage(target?.languageId ?? active?.id ?? navigation.languages[0]?.id ?? '');
     setSeed(target);
     setSelected(target?.expressionId ? `${target.languageId}/${target.expressionId}` : undefined);
@@ -128,7 +131,10 @@ export default function ContextualProvider({children}: {children: ReactNode}) {
         }}>
           <div className="idiom-contextual-fields">
             <label>{text.language}<select value={language} onChange={(event) => {
-              setLanguage(event.currentTarget.value);
+              const chosen = navigation.languages.find(({id}) => id === event.currentTarget.value);
+              if (!chosen) return;
+              setLanguage(chosen.id);
+              setStudied(chosen.tag);
               clearSelection();
             }}>
               {navigation.languages.map(({id, label}) => <option key={id} value={id}>{label}</option>)}
@@ -162,10 +168,7 @@ export default function ContextualProvider({children}: {children: ReactNode}) {
         </>}
       </div>
       <div role="tabpanel" id={`${id}-free`} aria-labelledby={`${id}-free-tab`} hidden={tab !== 'free'}>
-        <p>{text.unavailable}</p>
-        <label className="idiom-contextual-form">{text.draft}<textarea rows={5} value={draft} dir="auto"
-          onChange={(event) => setDraft(event.currentTarget.value)} onCompositionStart={() => {composing.current = true;}}
-          onCompositionEnd={() => {composing.current = false;}}/></label>
+        <FreeTranslation active={open && tab === 'free'} studied={studied} composing={composing}/>
       </div>
     </Modal>
   </OpenContextual.Provider>;

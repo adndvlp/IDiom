@@ -1,11 +1,13 @@
 import type {CardKey, Relation} from '../content/types.mts';
 import type {ReadingContent} from '../reading/types.mts';
 import type {ContextSeed} from '../contextual/types.mts';
+import type {TranslationRelease} from '../translation/policy.mts';
 
 export interface LanguageLink {
   id: string;
   label: string;
   path: string;
+  tag: string;
 }
 
 export interface CardLink {
@@ -30,6 +32,7 @@ export interface NavigationIndex {
   languages: LanguageLink[];
   planned: {id: string; label: string}[];
   assets: string;
+  translationReleases: readonly TranslationRelease[];
 }
 
 export interface GroupNavigation {
