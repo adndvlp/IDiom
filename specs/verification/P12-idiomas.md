@@ -47,5 +47,5 @@ Sobre `002108f`, el verificador aceptaba reactivar una ficha retirada si la entr
 ## Dependencias pendientes
 
 - Publicación del bloque piloto P11 y sus revisiones externas. El candidato actual conserva el perfil de mandarín en borrador.
-- SDD particulares y bloques editoriales de francés, ruso, alemán y ampliaciones, con fuentes, mapeos, localizaciones revisadas y muestras de audio cuando proceda.
+- Los SDD particulares de [francés](../languages/fr-sdd.md), [ruso](../languages/ru-sdd.md) y [alemán](../languages/de-sdd.md) están en el repositorio. Faltan las entregas editoriales por bloques, incluidas las fuentes, los mapeos, las localizaciones revisadas y las muestras de audio que correspondan.
 - Registro, ediciones y permisos de estándares por idioma. Los datos técnicos de prueba no acreditan calidad lingüística, pronunciación ni alcance oficial.
