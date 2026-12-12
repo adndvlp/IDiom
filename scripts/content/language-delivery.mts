@@ -1,13 +1,22 @@
 import {isDeepStrictEqual} from 'node:util';
 import {compileContent} from '../../src/domain/content/generate.mts';
-import type {CompiledOriginals, PublicRoute} from '../../src/domain/content/generate.mts';
+import type {CompiledOriginals, LocalizedBundle, PublicRoute} from '../../src/domain/content/generate.mts';
 import {isFixture} from '../../src/domain/content/relations.mts';
 import {ContentError} from '../../src/domain/content/schema.mts';
-import type {EditorialContent, LanguageBundle} from '../../src/domain/content/types.mts';
+import type {AudioAsset, CardKey, EditorialContent, LanguageBundle} from '../../src/domain/content/types.mts';
+import {normalizeAnswer, solutions} from '../../src/learning/exercises.mts';
+import {itemId} from '../../src/learning/schedule.mts';
+import type {Exercise} from '../../src/learning/types.mts';
 
 interface DeliveryManifest {
   routes: PublicRoute[];
   standards?: Record<string, unknown[]>;
+}
+
+function checkRevision(before: number, revision: number, key: string, kind: string, previous: unknown, current: unknown) {
+  if (revision < before || (revision === before && !isDeepStrictEqual(previous, current))) {
+    throw new ContentError('revision', key, `${kind} publicado en revisión ${before}; actualiza la revisión y sus referencias asociadas`);
+  }
 }
 
 function checkRevisions<T extends {id: string; revision?: number}>(previous: readonly T[], current: readonly T[],
@@ -17,10 +26,57 @@ function checkRevisions<T extends {id: string; revision?: number}>(previous: rea
     const key = prefix + original.id;
     const updated = byId.get(original.id);
     if (!updated || !Object.hasOwn(published, key)) continue;
-    const revision = updated.revision ?? 1;
-    const before = original.revision ?? 1;
-    if (revision < before || (revision === before && !isDeepStrictEqual(reviewedText(original), reviewedText(updated)))) {
-      throw new ContentError('revision', key, `${kind} publicado en revisión ${before}; actualiza la revisión del original y sus revisiones asociadas`);
+    checkRevision(original.revision ?? 1, updated.revision ?? 1, key, kind, reviewedText(original), reviewedText(updated));
+  }
+}
+
+function exerciseContent(exercise: Exercise, studyLanguage: string, audio?: AudioAsset) {
+  const answerLang = exercise.answerIn === 'explanation' ? exercise.locale : studyLanguage;
+  const normalizedSet = (answers: readonly string[]) =>
+    [...new Set(answers.map((answer) => normalizeAnswer(answer, answerLang, exercise.normalization)))].sort();
+  return {
+    kind: exercise.kind,
+    prompt: exercise.prompt,
+    assessment: exercise.assessment,
+    answerLang,
+    ignoreCase: exercise.normalization?.ignoreCase === true,
+    ignorePunctuation: exercise.normalization?.ignorePunctuation === true,
+    answers: normalizedSet(solutions(exercise)),
+    distractors: normalizedSet(exercise.distractors ?? []),
+    tokens: exercise.tokens,
+    separator: exercise.kind === 'order' ? exercise.separator ?? ' ' : undefined,
+    expressions: exercise.expressionRefs.map(({id, revision}) => `${id}/${revision}`).sort(),
+    competencies: [...exercise.competencyIds].sort(),
+    audio: audio && {sha256: audio.sha256, lang: audio.lang},
+  };
+}
+
+function checkExerciseRevisions(incumbent: LanguageBundle, delivery: LanguageBundle,
+  previousFiles: ReadonlyMap<string, string>, locales: readonly string[]) {
+  const prefix = `${incumbent.profile.id}/`;
+  const index = (language: LanguageBundle) => {
+    const audio = new Map(language.audio.map((asset) => [asset.id, asset]));
+    const exercises = new Map((language.exercises ?? []).map((exercise) => [
+      itemId({cardId: `${language.profile.id}/${exercise.cardId}`, exerciseId: exercise.id,
+        locale: exercise.locale, revision: exercise.revision}), exercise,
+    ]));
+    return {audio, exercises, tag: language.profile.tag};
+  };
+  const before = index(incumbent);
+  const after = index(delivery);
+  for (const locale of locales) {
+    const {exercises} = JSON.parse(previousFiles.get(`locales/${locale}.json`)!) as LocalizedBundle;
+    for (const [cardId, published] of Object.entries(exercises ?? {})) {
+      if (!cardId.startsWith(prefix)) continue;
+      for (const {id, revision} of published) {
+        const key = itemId({cardId: cardId as CardKey, exerciseId: id, locale, revision});
+        const updated = after.exercises.get(key);
+        if (!updated) continue;
+        const original = before.exercises.get(key)!;
+        checkRevision(revision, updated.revision, key, 'Ejercicio',
+          exerciseContent(original, before.tag, original.audioId ? before.audio.get(original.audioId) : undefined),
+          exerciseContent(updated, after.tag, updated.audioId ? after.audio.get(updated.audioId) : undefined));
+      }
     }
   }
 }
@@ -50,6 +106,7 @@ export function assessLanguageDelivery(base: EditorialContent, languageId: strin
     checkRevisions(incumbent.examples, delivery.examples, before.examples, prefix, 'Ejemplo', ({expressionIds}) => expressionIds);
     checkRevisions(incumbent.cards, delivery.cards, before.cards, prefix, 'Ficha',
       ({kind, expressionIds, exampleIds, paradigm}) => ({kind, expressionIds, exampleIds, paradigm}));
+    checkExerciseRevisions(incumbent, delivery, previousFiles, base.locales);
   }
 
   const cards = {published: 0, reviewed: 0, draft: 0, retired: 0};

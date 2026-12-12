@@ -7,6 +7,7 @@ import test from 'node:test';
 import {assessLanguageDelivery} from '../scripts/content/language-delivery.mts';
 import {compileContent} from '../src/domain/content/generate.mts';
 import {buildNavigation} from '../plugins/navigation-data.mts';
+import {scheduleReviews} from '../src/learning/schedule.mts';
 import {expansionFixture} from './fixtures/p12.mjs';
 import {pilotCandidateFixture} from './fixtures/p11.mjs';
 import {writeContentFixture, writeFixtureFile, writeLanguageFixture} from './fixtures/content-files.mjs';
@@ -85,6 +86,54 @@ test('la revisión vigente debe cambiar si se modifica un original ya publicado'
   exercise.revision = 2;
   exercise.expressionRefs[0].revision = 2;
   exercise.acceptedAnswers = ['É 02'];
+  assert.equal(assessLanguageDelivery(base, 'fr', delivery).cards.published, 1);
+});
+
+test('un cambio en la corrección publicada requiere una nueva revisión en el locale afectado', () => {
+  const base = expansionFixture();
+  const [fr] = base.languages;
+  const [spanish] = fr.exercises;
+  fr.exercises.push({...spanish, locale: 'en', kind: 'guided-translation', assessment: 'graded'});
+  const delivery = structuredClone(fr);
+  const [es, en] = delivery.exercises;
+  es.feedback = 'Ajuste explicativo de prueba.';
+  es.review = {...es.review, evidence: 'Revisión técnica de prueba del feedback.'};
+  es.acceptedAnswers = ['  É 01  '];
+  assert.equal(assessLanguageDelivery(base, 'fr', delivery).cards.published, 1);
+
+  en.acceptedAnswers = ['É 02'];
+  assert.throws(() => assessLanguageDelivery(base, 'fr', delivery), {
+    code: 'revision',
+    message: /^fr\/entry\/sample-task\/en:/,
+  });
+  en.revision = 2;
+  assert.equal(assessLanguageDelivery(base, 'fr', delivery).cards.published, 1);
+  const old = JSON.parse(assets(compileContent(base), 'en').get('navigation/review/fr.json'))[0];
+  const active = JSON.parse(assets(compileContent({...base, languages: [delivery]}), 'en').get('navigation/review/fr.json'))[0];
+  const event = {...old, id: 'test-event', at: 1, grade: 'good', mode: 'graded', correct: true};
+  assert.equal(scheduleReviews([old], [event]).length, 1);
+  assert.deepEqual(scheduleReviews([active], [event]), []);
+  assert.equal(es.revision, 1);
+  assert.throws(() => assessLanguageDelivery({...base, languages: [delivery]}, 'fr', fr), {code: 'revision'});
+});
+
+test('la revisión de escucha protege el audio publicado y admite editar un ejercicio aún en borrador', () => {
+  const base = expansionFixture();
+  const [fr] = base.languages;
+  const [original] = pilotCandidateFixture().content.languages[0].audio;
+  const audio = {...original, id: 'clip', expressionId: 'example', lang: 'fr'};
+  fr.audio.push(audio);
+  fr.expressions[0].audioIds.push(audio.id);
+  Object.assign(fr.exercises[0], {kind: 'listening', assessment: 'graded', audioId: audio.id});
+
+  const delivery = structuredClone(fr);
+  delivery.audio[0].sha256 = 'e'.repeat(64);
+  assert.throws(() => assessLanguageDelivery(base, 'fr', delivery), {code: 'revision'});
+  delivery.exercises[0].revision++;
+  assert.equal(assessLanguageDelivery(base, 'fr', delivery).cards.published, 1);
+
+  fr.exercises[0].status = 'draft';
+  delivery.exercises[0].revision = 1;
   assert.equal(assessLanguageDelivery(base, 'fr', delivery).cards.published, 1);
 });
 
