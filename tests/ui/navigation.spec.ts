@@ -46,7 +46,7 @@ test('catálogo, grupo y equivalencias usan enlaces independientes y mantienen e
   await expect(page).toHaveURL(entry);
   await page.getByText('Ver equivalentes').click();
   await expect(main(page).getByRole('link', {name: 'Variante de prueba'})).toBeVisible();
-  await main(page).getByRole('link', {name: 'Equivalente de prueba'}).click();
+  await main(page).getByRole('link', {name: 'Equivalente de prueba'}).press('Enter');
   await expect(page).toHaveURL(`${ru}sample/entry/`);
   await page.goBack();
   await expect(page).toHaveURL(entry);

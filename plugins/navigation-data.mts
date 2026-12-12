@@ -1,6 +1,7 @@
 import type {CardKey, LanguageProfile, Relation, UniversalConcept} from '../src/domain/content/types.mts';
 import type {CompiledOriginals, LocalizedBundle, PublicRoute} from '../src/domain/content/generate.mts';
-import type {CardLink, LanguageNavigation, LocaleDestination, NavigationIndex, NavigationRoute, SearchDocument} from '../src/domain/navigation/types.mts';
+import type {CapabilityManifest, CardLink, LanguageNavigation, LocaleDestination, NavigationIndex, NavigationRoute, SearchDocument} from '../src/domain/navigation/types.mts';
+import type {TranslationRelease} from '../src/domain/translation/policy.mts';
 import {projectReading} from './reading-data.mts';
 import {corpusPayload} from './contextual-data.mts';
 import type {AgendaItem, PracticeExercise} from '../src/learning/types.mts';
@@ -19,6 +20,43 @@ interface Manifest {
 
 export const navigationInputs = (locale: string) =>
   ['manifest.json', 'originals.json', 'curriculum.json', `locales/${locale}.json`, `search/${locale}.json`];
+
+export const capabilityPath = 'navigation/capabilities.json';
+
+export function projectCapabilities(navigation: ReturnType<typeof buildNavigation>,
+  releases: readonly TranslationRelease[]): CapabilityManifest {
+  const {global, assets, routes} = navigation;
+  const languages = new Map(global.languages.map(({id}) => [id, {
+    entries: 0,
+    fallbacks: 0,
+    audio: new Set<string>(),
+    contextual: (JSON.parse(assets.get(`navigation/contextual/${id}.json`)!) as unknown[]).length > 0,
+    practice: assets.has(`navigation/review/${id}.json`),
+    standards: assets.has(`navigation/standards/${id}.json`),
+  }]));
+  for (const route of routes) {
+    if (route.kind !== 'card' && route.kind !== 'fallback') continue;
+    const language = languages.get(route.card.languageId)!;
+    if (route.kind === 'fallback') {
+      language.fallbacks++;
+      continue;
+    }
+    language.entries++;
+    for (const expression of Object.values(route.expressions)) {
+      for (const asset of expression.audio) language.audio.add(asset.path);
+    }
+  }
+  return {
+    version: 1,
+    locale: global.locale,
+    languages: Object.fromEntries([...languages].map(([id, {audio, ...counts}]) => [id, {...counts, reviewedAudio: audio.size}])),
+    deviceSpeech: 'depends-on-local-voice',
+    freeTranslation: {
+      engine: 'chrome-on-device',
+      directions: releases.map(({evidence: _, ...direction}) => direction),
+    },
+  };
+}
 
 export function buildNavigation(files: ReadonlyMap<string, string>, locale: string, base: string, siteBase?: string) {
   function read<T>(name: string): T {
@@ -154,7 +192,7 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
       ...(exercises ? {practice: true as const} : {})});
   }
 
-  const global: Omit<NavigationIndex, 'translationReleases'> = {locale, home: base, homes: sharedDestinations(base), assets: `${base}navigation/`,
+  const global: Omit<NavigationIndex, 'translationReleases' | 'capabilities'> = {locale, home: base, homes: sharedDestinations(base), assets: `${base}navigation/`,
     languages: [...languages.values()].map(({id, label, path, tag}) => ({id, label, path, tag})),
     planned: manifest.plannedLanguages.map((id) => ({id, label: label('language', id)}))};
   const shards = new Map<string, SearchDocument[]>([...languages.keys()].map((id) => [id, []]));

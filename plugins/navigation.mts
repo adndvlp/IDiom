@@ -5,9 +5,13 @@ import type {LoadContext, Plugin} from '@docusaurus/types';
 import {messagesFor} from '../src/domain/localization/messages.mts';
 import {translationReleases} from '../src/domain/translation/policy.mts';
 import {publishedTranslationReleases} from '../config/translation-releases.mts';
-import {buildNavigation, navigationInputs} from './navigation-data.mts';
+import {buildNavigation, capabilityPath, navigationInputs, projectCapabilities} from './navigation-data.mts';
 
-type NavigationContent = Omit<ReturnType<typeof buildNavigation>, 'assets' | 'audio'> & {assets: Map<string, string | Buffer>};
+type NavigationContent = Omit<ReturnType<typeof buildNavigation>, 'assets' | 'audio'> & {
+  assets: Map<string, string | Buffer>;
+  capabilities: ReturnType<typeof projectCapabilities>;
+  releases: ReturnType<typeof translationReleases>;
+};
 
 export default function navigation(context: LoadContext, rawOptions: unknown): Plugin<NavigationContent> {
   const options = rawOptions as {siteBase: string; contentDir?: string; fixtureTranslationReleases?: unknown};
@@ -19,7 +23,8 @@ export default function navigation(context: LoadContext, rawOptions: unknown): P
     getPathsToWatch: () => [...inputs.map((file) => join(directory, file)), join(directory, 'media/**/*')],
     async loadContent() {
       const entries = await Promise.all(inputs.map(async (file) => [file, await readFile(join(directory, file), 'utf8')] as const));
-      const {assets: indexes, audio, ...content} = buildNavigation(new Map(entries), locale, context.baseUrl, options.siteBase);
+      const navigation = buildNavigation(new Map(entries), locale, context.baseUrl, options.siteBase);
+      const {assets: indexes, audio, ...content} = navigation;
       const {defaultLocale, locales} = context.i18n;
       const homes = content.global.homes;
       if (homes[0]?.locale !== defaultLocale || homes.length !== locales.length ||
@@ -27,17 +32,6 @@ export default function navigation(context: LoadContext, rawOptions: unknown): P
         throw new Error('Los locales del manifiesto deben coincidir con la configuración de Docusaurus.');
       }
       for (const home of homes) messagesFor(home.locale);
-      const assets = new Map<string, string | Buffer>(indexes);
-      if (context.baseUrl === options.siteBase) {
-        for (const [path, sha256] of audio) {
-          const bytes = await readFile(join(directory, path));
-          if (createHash('sha256').update(bytes).digest('hex') !== sha256) throw new Error(`SHA-256 no coincide: ${path}`);
-          assets.set(path, bytes);
-        }
-      }
-      return {...content, assets};
-    },
-    async contentLoaded({content, actions}) {
       const releases = translationReleases(options.fixtureTranslationReleases ?? publishedTranslationReleases);
       if (options.fixtureTranslationReleases === undefined) {
         for (const evidence of new Set(releases.map((entry) => entry.evidence))) {
@@ -45,7 +39,20 @@ export default function navigation(context: LoadContext, rawOptions: unknown): P
           if (!report.trim()) throw new Error(`Informe de traducción vacío: ${evidence}`);
         }
       }
-      actions.setGlobalData({...content.global, translationReleases: releases});
+      const capabilities = projectCapabilities(navigation, releases);
+      const assets = new Map<string, string | Buffer>(indexes);
+      assets.set(capabilityPath, JSON.stringify(capabilities));
+      if (context.baseUrl === options.siteBase) {
+        for (const [path, sha256] of audio) {
+          const bytes = await readFile(join(directory, path));
+          if (createHash('sha256').update(bytes).digest('hex') !== sha256) throw new Error(`SHA-256 no coincide: ${path}`);
+          assets.set(path, bytes);
+        }
+      }
+      return {...content, assets, capabilities, releases};
+    },
+    async contentLoaded({content, actions}) {
+      actions.setGlobalData({...content.global, translationReleases: content.releases, capabilities: content.capabilities});
       const languageFiles = new Map<string, string>();
       for (const [index, {language, ...page}] of content.routes.entries()) {
         if (language && !languageFiles.has(language.id)) {

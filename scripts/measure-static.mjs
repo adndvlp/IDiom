@@ -67,4 +67,9 @@ try {
 }
 
 const median = (key) => samples.map((sample) => sample[key]).sort((a, b) => a - b)[2];
-console.log(JSON.stringify({samples, medianLcpMs: median('lcpMs'), medianCls: median('cls')}, null, 2));
+const report = {samples, medianLcpMs: median('lcpMs'), medianCls: median('cls')};
+console.log(JSON.stringify(report, null, 2));
+if (process.argv.includes('--check')) {
+  assert.ok(report.medianLcpMs <= 2500, 'La mediana de LCP supera 2 500 ms.');
+  assert.ok(report.medianCls <= 0.1, 'La mediana de CLS supera 0,1.');
+}

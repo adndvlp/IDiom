@@ -10,6 +10,7 @@ for (const [baseUrl, outputDir] of [['/', 'build'], ['/IDiom/', 'build-pages']])
 
   for (const args of [
     ['run', 'build', '--', '--out-dir', outputDir],
+    ['run', 'verify:artifact'],
     ['run', 'test:artifact'],
   ]) {
     const result = spawnSync(process.execPath, [process.env.npm_execpath, ...args], {

@@ -33,6 +33,27 @@ export interface NavigationIndex {
   planned: {id: string; label: string}[];
   assets: string;
   translationReleases: readonly TranslationRelease[];
+  capabilities: CapabilityManifest;
+}
+
+export interface LanguageCapabilities {
+  entries: number;
+  fallbacks: number;
+  reviewedAudio: number;
+  contextual: boolean;
+  practice: boolean;
+  standards: boolean;
+}
+
+export interface CapabilityManifest {
+  version: 1;
+  locale: string;
+  languages: Record<string, LanguageCapabilities>;
+  deviceSpeech: 'depends-on-local-voice';
+  freeTranslation: {
+    engine: 'chrome-on-device';
+    directions: Omit<TranslationRelease, 'evidence'>[];
+  };
 }
 
 export interface GroupNavigation {
