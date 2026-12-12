@@ -1,1 +1,214 @@
-[]
+[
+  {
+    "id": "greet-and-ask-wellbeing",
+    "groupId": "hello-world",
+    "prerequisites": [],
+    "order": 1,
+    "kind": "expression",
+    "intent": "Saludar y preguntar por el bienestar"
+  },
+  {
+    "id": "reply-wellbeing",
+    "groupId": "hello-world",
+    "prerequisites": [
+      "hello-world/greet-and-ask-wellbeing"
+    ],
+    "order": 2,
+    "kind": "expression",
+    "intent": "Responder sobre el bienestar"
+  },
+  {
+    "id": "ask-name",
+    "groupId": "hello-world",
+    "prerequisites": [],
+    "order": 3,
+    "kind": "expression",
+    "intent": "Preguntar el nombre"
+  },
+  {
+    "id": "give-name",
+    "groupId": "hello-world",
+    "prerequisites": [
+      "hello-world/ask-name"
+    ],
+    "order": 4,
+    "kind": "expression",
+    "intent": "Dar el nombre"
+  },
+  {
+    "id": "ask-age",
+    "groupId": "hello-world",
+    "prerequisites": [],
+    "order": 5,
+    "kind": "expression",
+    "intent": "Preguntar la edad"
+  },
+  {
+    "id": "give-age",
+    "groupId": "hello-world",
+    "prerequisites": [
+      "hello-world/ask-age"
+    ],
+    "order": 6,
+    "kind": "expression",
+    "intent": "Dar la edad"
+  },
+  {
+    "id": "ask-residence",
+    "groupId": "hello-world",
+    "prerequisites": [],
+    "order": 7,
+    "kind": "expression",
+    "intent": "Preguntar el lugar de residencia"
+  },
+  {
+    "id": "give-residence",
+    "groupId": "hello-world",
+    "prerequisites": [
+      "hello-world/ask-residence"
+    ],
+    "order": 8,
+    "kind": "expression",
+    "intent": "Indicar el lugar de residencia"
+  },
+  {
+    "id": "first-person-singular",
+    "groupId": "pronouns",
+    "prerequisites": [],
+    "order": 1,
+    "kind": "lexeme",
+    "intent": "Referencia a la primera persona singular"
+  },
+  {
+    "id": "second-person-singular",
+    "groupId": "pronouns",
+    "prerequisites": [],
+    "order": 2,
+    "kind": "lexeme",
+    "intent": "Referencia a la segunda persona singular"
+  },
+  {
+    "id": "third-person-masculine",
+    "groupId": "pronouns",
+    "prerequisites": [],
+    "order": 3,
+    "kind": "lexeme",
+    "intent": "Referencia masculina de tercera persona"
+  },
+  {
+    "id": "third-person-feminine",
+    "groupId": "pronouns",
+    "prerequisites": [],
+    "order": 4,
+    "kind": "lexeme",
+    "intent": "Referencia femenina de tercera persona"
+  },
+  {
+    "id": "third-person-neuter",
+    "groupId": "pronouns",
+    "prerequisites": [],
+    "order": 5,
+    "kind": "lexeme",
+    "intent": "Referencia neutra de tercera persona"
+  },
+  {
+    "id": "first-person-plural",
+    "groupId": "pronouns",
+    "prerequisites": [],
+    "order": 6,
+    "kind": "lexeme",
+    "intent": "Referencia a la primera persona plural"
+  },
+  {
+    "id": "second-person-plural",
+    "groupId": "pronouns",
+    "prerequisites": [],
+    "order": 7,
+    "kind": "lexeme",
+    "intent": "Referencia a la segunda persona plural"
+  },
+  {
+    "id": "third-person-plural",
+    "groupId": "pronouns",
+    "prerequisites": [],
+    "order": 8,
+    "kind": "lexeme",
+    "intent": "Referencia a la tercera persona plural"
+  },
+  {
+    "id": "be-identity",
+    "groupId": "verbs",
+    "prerequisites": [
+      "pronouns/first-person-singular"
+    ],
+    "order": 1,
+    "kind": "expression",
+    "intent": "Expresar identidad"
+  },
+  {
+    "id": "have",
+    "groupId": "verbs",
+    "prerequisites": [],
+    "order": 2,
+    "kind": "lexeme",
+    "intent": "Expresar posesión"
+  },
+  {
+    "id": "do-make",
+    "groupId": "verbs",
+    "prerequisites": [],
+    "order": 3,
+    "kind": "lexeme",
+    "intent": "Expresar acción o realización"
+  },
+  {
+    "id": "say",
+    "groupId": "verbs",
+    "prerequisites": [],
+    "order": 4,
+    "kind": "lexeme",
+    "intent": "Expresar el acto de decir"
+  },
+  {
+    "id": "like",
+    "groupId": "verbs",
+    "prerequisites": [],
+    "order": 5,
+    "kind": "lexeme",
+    "intent": "Expresar gusto"
+  },
+  {
+    "id": "go",
+    "groupId": "verbs",
+    "prerequisites": [],
+    "order": 6,
+    "kind": "lexeme",
+    "intent": "Expresar ida"
+  },
+  {
+    "id": "eat",
+    "groupId": "verbs",
+    "prerequisites": [],
+    "order": 7,
+    "kind": "lexeme",
+    "intent": "Expresar la acción de comer"
+  },
+  {
+    "id": "drink",
+    "groupId": "verbs",
+    "prerequisites": [],
+    "order": 8,
+    "kind": "lexeme",
+    "intent": "Expresar la acción de beber"
+  },
+  {
+    "id": "person",
+    "groupId": "nouns",
+    "prerequisites": [
+      "verbs/be-identity"
+    ],
+    "order": 1,
+    "kind": "lexeme",
+    "intent": "Referencia a una persona"
+  }
+]

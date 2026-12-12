@@ -1,3 +1,4 @@
+import {compileCurriculum, plannedLanguages, studiedLanguageOrder} from './curriculum.mts';
 import {parseMarkdown} from './markdown.mts';
 import type {MarkdownNode} from './markdown.mts';
 import {
@@ -5,7 +6,8 @@ import {
 } from './relations.mts';
 import {ContentError} from './schema.mts';
 import type {
-  AudioAsset, Card, CardKey, Example, Expression, ExpressionLocalization, LanguageProfile, Locale, Source,
+  AudioAsset, Card, CardKey, ConceptMapping, EditorialContent, Example, Expression, ExpressionLocalization,
+  LanguageProfile, Locale, Source,
 } from './types.mts';
 import {validateContent} from './validate.mts';
 
@@ -26,6 +28,7 @@ interface LocalizedCard {
   remember?: MarkdownNode[];
   notes: MarkdownNode[][];
   searchTerms: string[];
+  aliases?: string[];
   sourceRevision: number;
 }
 
@@ -33,12 +36,14 @@ interface SearchEntry {
   cardKey: CardKey;
   path: string;
   title: string;
+  aliases?: string[];
   terms: string[];
 }
 
 interface LocalizedBundle {
   locale: Locale;
   ui: Record<string, string>;
+  mappingNotes: Record<string, string>;
   cards: Record<string, LocalizedCard>;
   expressions: Record<string, Omit<ExpressionLocalization, 'review' | 'status'>>;
   examples: Record<string, {title?: string; explanation?: MarkdownNode[]; sourceRevision: number}>;
@@ -75,7 +80,7 @@ export function compileContent(input: unknown, {includeFixtures = false} = {}): 
   };
 
   for (const locale of content.locales) {
-    locales.set(locale, {locale, ui: content.ui[locale] ?? {}, cards: {}, expressions: {}, examples: {}});
+    locales.set(locale, {locale, ui: content.ui[locale] ?? {}, mappingNotes: {}, cards: {}, expressions: {}, examples: {}});
     indexes.set(locale, []);
   }
 
@@ -162,9 +167,10 @@ export function compileContent(input: unknown, {includeFixtures = false} = {}): 
           remember: fields.remember ? parseMarkdown(fields.remember, cardKey) : undefined,
           notes: (fields.notes ?? []).map((note) => parseMarkdown(note, cardKey)),
           searchTerms: fields.searchTerms,
+          aliases: fields.aliases,
           sourceRevision: fields.sourceRevision,
         };
-        const terms = new Set([card.id, fields.title, ...fields.searchTerms]);
+        const terms = new Set([card.id, fields.title, ...fields.searchTerms, ...(fields.aliases ?? [])]);
         for (const id of expressionIds) {
           const {review: _review, status: _status, ...expression} = index.expressionLocalizations.get(localKey(locale, id))!;
           localized.expressions[key(id)] = expression;
@@ -182,7 +188,7 @@ export function compileContent(input: unknown, {includeFixtures = false} = {}): 
               explanation: example.explanation ? parseMarkdown(example.explanation, key(id)) : undefined};
           }
         }
-        indexes.get(locale)!.push({cardKey, path, title: fields.title, terms: [...terms]});
+        indexes.get(locale)!.push({cardKey, path, title: fields.title, aliases: fields.aliases, terms: [...terms]});
         const wrapper = `import localized from '../../../../locales/${locale}.json';\n\n` +
           `export const cardKey = ${JSON.stringify(cardKey)};\n\nexport const card = localized.cards[cardKey];\n`;
         files.set(`docs/${locale}/${profile.id}/${card.groupId}/${card.id}.mdx`, wrapper);
@@ -195,12 +201,39 @@ export function compileContent(input: unknown, {includeFixtures = false} = {}): 
       throw new ContentError('route', route.path, `el destino del redirect no es público: ${route.to}`);
     }
   }
+  const languageOrder = studiedLanguageOrder(content, Object.keys(profiles));
+  const publishedCards = new Set(Object.keys(originals.cards));
+  const conceptMappings = addPublishedMappings(content, publishedCards, locales);
   files.set('manifest.json', serialize({schemaVersion: content.schemaVersion, locales: content.locales,
-    languages: profiles, routes: [...routes.values()].sort(byPath)}));
+    languages: profiles, languageOrder, plannedLanguages: plannedLanguages(content, new Set(languageOrder)),
+    conceptMappings, routes: [...routes.values()].sort(byPath)}));
+  files.set('curriculum.json', serialize(compileCurriculum(content, publishedCards, includeFixtures)));
   files.set('originals.json', serialize(originals));
   for (const [locale, bundle] of locales) {
     files.set(`locales/${locale}.json`, serialize(bundle));
     files.set(`search/${locale}.json`, serialize(indexes.get(locale)!.sort(byPath)));
   }
   return new Map([...files].sort(([a], [b]) => a < b ? -1 : a > b ? 1 : 0));
+}
+
+function addPublishedMappings(content: EditorialContent, publicCards: ReadonlySet<string>, locales: Map<Locale, LocalizedBundle>) {
+  type PublicMapping = Omit<ConceptMapping, 'conceptId' | 'cardIds'> & {cardKeys: CardKey[]};
+  const projected = new Map<string, Record<string, PublicMapping>>();
+  for (const {profile, mappings, mappingNotes} of content.languages) {
+    for (const {conceptId, relation, cardIds, noteKey} of mappings) {
+      const cardKeys = cardIds.map((id): CardKey => `${profile.id}/${id}`).filter((key) => publicCards.has(key));
+      if (!cardKeys.length) continue;
+      const language = projected.get(profile.id) ?? {};
+      language[conceptId] = {relation, cardKeys, noteKey};
+      projected.set(profile.id, language);
+      if (!noteKey) continue;
+      for (const [locale, bundle] of locales) {
+        const notes = mappingNotes?.[locale];
+        if (notes && Object.hasOwn(notes, noteKey) && cardKeys.some((key) => Object.hasOwn(bundle.cards, key))) {
+          bundle.mappingNotes[`${profile.id}/${noteKey}`] = notes[noteKey];
+        }
+      }
+    }
+  }
+  return Object.fromEntries(projected);
 }

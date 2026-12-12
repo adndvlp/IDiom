@@ -1,12 +1,12 @@
 # Contrato de entrega de contenido v1
 
-Cada colaboración entrega el SDD particular en `specs/languages/<id>/` y el contenido de su idioma en `content/languages/<id>/`. P01 valida el formato y las relaciones. P02 aporta los registros del currículo común. Los valores iniciales del sitio están en `content/manifest.json`.
+Cada colaboración entrega el SDD particular en `specs/languages/<id>/` y el contenido de su idioma en `content/languages/<id>/`. P01 valida el formato y las relaciones. P02 aporta los [registros y la trazabilidad del currículo común](../adrs/0003-curriculo-comun-y-orden.md). Los valores iniciales del sitio están en `content/manifest.json`.
 
 ## Archivos
 
 | Ruta bajo `content/` | Datos |
 | --- | --- |
-| `manifest.json` | `schemaVersion: 1` y `locales`. `es` encabeza la lista y usa rutas sin prefijo. |
+| `manifest.json` | `schemaVersion: 1`, `locales` y, en el repositorio principal, `languagePolicy`. `es` encabeza la lista de locales y usa rutas sin prefijo. |
 | `curriculum/groups.json`, `curriculum/concepts.json` | Arreglos de grupos y conceptos comunes. La clave de concepto es `groupId/conceptId`. |
 | `locales/<locale>/ui.json` | Diccionario opcional de mensajes de interfaz. |
 | `languages/<id>/profile.json` | Perfil con etiqueta canónica, escritura, locales admitidos, orden de grupos y estado. |
@@ -15,9 +15,12 @@ Cada colaboración entrega el SDD particular en `specs/languages/<id>/` y el con
 | `languages/<id>/expressions/<id>.json`, `examples/<id>.json` | Un registro por archivo. Los ejemplos referencian expresiones por ID. |
 | `languages/<id>/locales/<locale>/cards/<card>.md` | Frontmatter de localización y secciones de nivel 2. Se usan `Definición` o `Definition`, `Para recordar` o `Remember`, y `Nota` o `Note`. Cada `Nota` puede repetirse como sección independiente. |
 | `languages/<id>/locales/<locale>/expressions/<id>.json`, `examples/<id>.json` | Traducción natural y glosas de la expresión. Localización opcional del título o la explicación de un ejemplo. |
+| `languages/<id>/locales/<locale>/mapping-notes.json` | Diccionario opcional de notas de mapeo. Usa la clave declarada en `noteKey` en al menos un locale del perfil. |
 | `languages/<id>/media/` | Recursos de audio identificados en `audio.json`, con extensión admitida, licencia, fuentes y SHA-256. |
 
 El [JSON Schema](../../schemas/content-v1.schema.json) define los campos de cada tipo en `$defs`. Los [tipos de dominio](../../src/domain/content/types.mts) exponen el mismo contrato al código. Los nombres de archivo deben coincidir con los IDs del registro. Los campos de texto usan UTF-8 y Unicode NFC. La suma de segmentos preserva también los espacios y la puntuación. `lemmaId` referencia una ficha léxica del mismo idioma. Una glosa sin segmentos se declara `implicit`.
+
+Un concepto puede declarar `aliases` como segmentos ASCII de su mismo grupo y namespace. Las referencias se normalizan a la identidad canónica y las colisiones se rechazan. Las fichas localizadas pueden declarar `aliases` como textos de búsqueda del locale. Una ficha publicada puede apuntar a varios conceptos y un concepto puede corresponder a varias fichas.
 
 ## Revisión y rutas
 
@@ -40,4 +43,4 @@ npm run content:generate -- --check
 
 Para revisar una entrega incorporada en otra carpeta, pasa `--input <directorio>` con la misma estructura. `content:generate` acepta `--output <directorio>` para generar una vista aislada. Si la carpeta de salida ya existe debe pertenecer al generador. El código y las fuentes editoriales siguen siendo los archivos que se revisan en Git.
 
-Por defecto, `src/generated/content/` recibe `manifest.json` con rutas y catálogo, `originals.json` con originales normalizados, JSON por locale, índices de búsqueda y wrappers MDX derivados. Los wrappers referencian datos normalizados y están disponibles para los paquetes de navegación y render. El build de la portada verifica y regenera este directorio. P06 incorporará la distribución de archivos de audio a partir de estos registros.
+Por defecto, `src/generated/content/` recibe `manifest.json` con rutas, catálogo, idiomas planificados y equivalentes publicados, `curriculum.json` con la traza, los estados de mapeo y las sugerencias de incorporación, `originals.json` con originales normalizados, JSON por locale, índices de búsqueda y wrappers MDX derivados. Los wrappers referencian datos normalizados y están disponibles para los paquetes de navegación y render. El build de la portada verifica y regenera este directorio. P06 incorporará la distribución de archivos de audio a partir de estos registros.

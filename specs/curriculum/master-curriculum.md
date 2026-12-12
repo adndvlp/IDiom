@@ -46,3 +46,6 @@ Orden inicial por defecto: Hola Mundo → escritura/pronunciación (en paralelo)
 ## Política de incorporación
 
 Dos listas independientes: idiomas estudiados y lenguas de explicación. Arranque propuesto: español/inglés como explicación; mandarín piloto, francés/ruso/alemán prioritarios por solicitud, sin pretender que ese sea un ranking mundial. Tras piloto, priorizar por hablantes totales L1+L2, fuente y año únicos, distinguir macrolenguas y variedades (chino vs mandarín, árabe estándar vs variedades, etc.). Fuente candidata [Ethnologue 200 2026](https://shop.ethnologue.com/products/2026-ethnologue-200), no se adquirió tabla completa. P02 debe seleccionar un inventario accesible/licenciado, registrar recuento, fecha y criterio de desempate; si la fuente es de pago o no autoriza redistribución, guardar solo decisiones justificadas y usar otra fuente pública. No inventar ranking ni recopilar cifras no verificadas. Prioridad personal explícita puede adelantar idiomas, identificada como excepción. Orden del header estable por manifiesto, no reordenado dinámicamente por popularidad.
+
+
+La [implementación de P02](../adrs/0003-curriculo-comun-y-orden.md) fija la traza, las etiquetas de semilla y la fuente de estimaciones. El [registro de verificación](../verification/P02-curriculo.md) documenta las pruebas y las dependencias editoriales.

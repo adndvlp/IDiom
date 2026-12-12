@@ -192,14 +192,19 @@ async function readLanguage(path: string, id: string): Promise<LanguageBundle> {
   const cardLocalizations: CardLocalization[] = [];
   const expressionLocalizations: ExpressionLocalization[] = [];
   const exampleLocalizations: ExampleLocalization[] = [];
+  const mappingNotes: NonNullable<LanguageBundle['mappingNotes']> = {};
   const localesPath = join(path, 'locales');
   for (const language of await entries(localesPath, true)) {
     const locale = validName(language, localePattern, localesPath);
     const folder = join(localesPath, locale);
-    for (const name of await entries(folder)) {
-      if (!['cards', 'expressions', 'examples'].includes(name)) {
+    const localizedNames = await entries(folder);
+    for (const name of localizedNames) {
+      if (!['cards', 'expressions', 'examples', 'mapping-notes.json'].includes(name)) {
         throw new ContentError('input', join(folder, name), 'localización ajena al contrato');
       }
+    }
+    if (localizedNames.includes('mapping-notes.json')) {
+      mappingNotes[locale] = await readJson<Record<string, string>>(join(folder, 'mapping-notes.json'), 'ui');
     }
     cardLocalizations.push(...await readDirectory(join(folder, 'cards'), '.md', async (file, cardId) => {
       const localized = parseCardLocalization(await readText(file), file);
@@ -221,7 +226,7 @@ async function readLanguage(path: string, id: string): Promise<LanguageBundle> {
     }));
   }
   return {profile, groups, concepts, mappings, cards, expressions, examples, sources, audio,
-    cardLocalizations, expressionLocalizations, exampleLocalizations};
+    cardLocalizations, expressionLocalizations, exampleLocalizations, mappingNotes};
 }
 
 export async function readContent(root: string): Promise<EditorialContent> {

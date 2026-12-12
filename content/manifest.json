@@ -1,4 +1,97 @@
 {
   "schemaVersion": 1,
-  "locales": ["es", "en"]
+  "locales": [
+    "es",
+    "en"
+  ],
+  "languagePolicy": {
+    "version": 1,
+    "priority": [
+      {
+        "languageId": "zh-hans",
+        "reason": "pilot"
+      },
+      {
+        "languageId": "fr",
+        "reason": "requested"
+      },
+      {
+        "languageId": "ru",
+        "reason": "requested"
+      },
+      {
+        "languageId": "de",
+        "reason": "requested"
+      }
+    ],
+    "population": {
+      "source": "CIA World Factbook, World — People and Society / Languages",
+      "edition": "2024",
+      "year": 2022,
+      "checkedAt": "2026-12-11",
+      "url": "https://www.thefactbook.org/world/2024",
+      "license": "CC0-1.0",
+      "metric": "world-percent-l1-l2",
+      "estimates": [
+        {
+          "code": "eng",
+          "value": 18.8,
+          "scope": "language",
+          "languageId": "en"
+        },
+        {
+          "code": "cmn",
+          "value": 13.8,
+          "scope": "language"
+        },
+        {
+          "code": "hin",
+          "value": 7.5,
+          "scope": "language",
+          "languageId": "hi"
+        },
+        {
+          "code": "spa",
+          "value": 6.9,
+          "scope": "language",
+          "languageId": "es"
+        },
+        {
+          "code": "fra",
+          "value": 3.4,
+          "scope": "language",
+          "languageId": "fr"
+        },
+        {
+          "code": "ara",
+          "value": 3.4,
+          "scope": "macrolanguage"
+        },
+        {
+          "code": "ben",
+          "value": 3.4,
+          "scope": "language",
+          "languageId": "bn"
+        },
+        {
+          "code": "rus",
+          "value": 3.2,
+          "scope": "language",
+          "languageId": "ru"
+        },
+        {
+          "code": "por",
+          "value": 3.2,
+          "scope": "language",
+          "languageId": "pt"
+        },
+        {
+          "code": "urd",
+          "value": 2.9,
+          "scope": "language",
+          "languageId": "ur"
+        }
+      ]
+    }
+  }
 }

@@ -18,3 +18,7 @@ El [inventario npm](specs/dependencies/npm-inventory.tsv) registra las versiones
 El inventario resuelve tres paquetes antiguos cuya licencia no figura como campo SPDX en el lockfile. Se comprobaron el archivo `LICENSE` en `eval@0.1.8`, el campo `licenses` y el aviso de `format.js` en `format@0.2.2`, y el archivo `License` en `require-like@0.1.2`. Los tres identifican MIT.
 
 La publicación exige confirmar los avisos y textos aplicables al artefacto final y guardar su SBOM. Puede generarse el inventario SPDX local mediante `npm sbom --sbom-format spdx --package-lock-only`. Los ejecutables de navegador de Playwright se instalan para pruebas y conservan sus propios avisos.
+
+## Datos de planificación
+
+Las estimaciones lingüísticas de `content/manifest.json` proceden de la sección mundial del CIA World Factbook, edición 2024 y estimaciones de 2022. El archivo histórico identifica los datos originales como de dominio público y la copia JSON consultada declara CC0 1.0. [Ficha archivada](https://www.thefactbook.org/world/2024), [licencia de la copia JSON](https://github.com/factbook/factbook.json/blob/master/LICENSE.md).

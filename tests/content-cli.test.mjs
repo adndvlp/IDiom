@@ -29,7 +29,9 @@ async function contentFixture(testContext) {
   await Promise.all([
     save('manifest.json', {schemaVersion: 1, locales: data.locales}),
     save('curriculum/groups.json', data.groups), save('curriculum/concepts.json', data.concepts),
-    save(`${root}/profile.json`, language.profile), save(`${root}/mappings.json`, language.mappings),
+    save(`${root}/profile.json`, language.profile),
+    save(`${root}/mappings.json`, [{...language.mappings[0], relation: 'functional', noteKey: 'fixture-note'}]),
+    save(`${root}/locales/es/mapping-notes.json`, {'fixture-note': 'Nota sintética'}),
     save(`${root}/sources.json`, language.sources),
     save(`${root}/groups/sample/entry.md`, frontmatter(language.cards[0])),
     save(`${root}/expressions/example.json`, language.expressions[0]),

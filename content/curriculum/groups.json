@@ -1,1 +1,78 @@
-[]
+[
+  {
+    "id": "hello-world",
+    "order": 1
+  },
+  {
+    "id": "script-sounds",
+    "order": 2
+  },
+  {
+    "id": "pronouns",
+    "order": 3
+  },
+  {
+    "id": "verbs",
+    "order": 4
+  },
+  {
+    "id": "nouns",
+    "order": 5
+  },
+  {
+    "id": "adjectives",
+    "order": 6
+  },
+  {
+    "id": "adverbs",
+    "order": 7
+  },
+  {
+    "id": "determiners",
+    "order": 8
+  },
+  {
+    "id": "adpositions",
+    "order": 9
+  },
+  {
+    "id": "conjunctions",
+    "order": 10
+  },
+  {
+    "id": "interjections",
+    "order": 11
+  },
+  {
+    "id": "numbers-quantity",
+    "order": 12
+  },
+  {
+    "id": "sentences",
+    "order": 13
+  },
+  {
+    "id": "polarity-questions",
+    "order": 14
+  },
+  {
+    "id": "tense-aspect-mood",
+    "order": 15
+  },
+  {
+    "id": "thematic-vocabulary",
+    "order": 16
+  },
+  {
+    "id": "daily-expressions",
+    "order": 17
+  },
+  {
+    "id": "dialogues",
+    "order": 18
+  },
+  {
+    "id": "advanced-constructions",
+    "order": 19
+  }
+]

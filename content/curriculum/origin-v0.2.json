@@ -1,0 +1,52 @@
+{
+  "source": "specs/curriculum/master-curriculum.md",
+  "edition": "0.2",
+  "section": "Núcleo de origen: preservar el ZIP",
+  "steps": [
+    {
+      "groupId": "hello-world",
+      "conceptIds": [
+        "greet-and-ask-wellbeing",
+        "reply-wellbeing",
+        "ask-name",
+        "give-name",
+        "ask-age",
+        "give-age",
+        "ask-residence",
+        "give-residence"
+      ]
+    },
+    {
+      "groupId": "pronouns",
+      "conceptIds": [
+        "first-person-singular",
+        "second-person-singular",
+        "third-person-masculine",
+        "third-person-feminine",
+        "third-person-neuter",
+        "first-person-plural",
+        "second-person-plural",
+        "third-person-plural"
+      ]
+    },
+    {
+      "groupId": "verbs",
+      "conceptIds": [
+        "be-identity",
+        "have",
+        "do-make",
+        "say",
+        "like",
+        "go",
+        "eat",
+        "drink"
+      ]
+    },
+    {
+      "groupId": "nouns",
+      "conceptIds": [
+        "person"
+      ]
+    }
+  ]
+}

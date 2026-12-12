@@ -1,3 +1,4 @@
+import {canonicalizeConceptReferences, validateCurriculum} from './curriculum.mts';
 import {markdownLinks, parseMarkdown, publicUrl} from './markdown.mts';
 import {
   assertDag, availableCardLocales, expressionIdsFor, indexBy, isFixture, isReviewed, languageIndex, required,
@@ -228,14 +229,45 @@ function checkPublication(language: LanguageBundle, index: Index) {
   }
 }
 
-export function validateContent(input: unknown): EditorialContent {
-  assertSchema<EditorialContent>(input, 'content', 'content');
-  assertUnicode(input, 'content');
+function checkMappings(language: LanguageBundle, index: Index, concepts: Map<string, UniversalConcept>, requireNotes: boolean) {
+  const {profile} = language;
+  const location = `languages/${profile.id}`;
+  const noteKeys = new Set<string>();
+  for (const [locale, notes] of Object.entries(language.mappingNotes ?? {})) {
+    if (!profile.availableLocales.includes(locale)) {
+      throw new ContentError('locale', `${location}/mapping-notes`, `localización no declarada en el perfil: ${locale}`);
+    }
+    for (const key of Object.keys(notes)) noteKeys.add(key);
+  }
+  for (const mapping of indexBy(language.mappings, ({conceptId}) => conceptId, `${location}/mappings`).values()) {
+    const entry = `${location}/mappings/${mapping.conceptId}`;
+    required(concepts, mapping.conceptId, entry);
+    const isAbsent = mapping.relation === 'not-applicable';
+    if (isAbsent !== (mapping.cardIds.length === 0) || (mapping.relation !== 'direct' && !mapping.noteKey)) {
+      throw new ContentError('mapping', entry, 'las fichas y la nota deben corresponder a la clase de relación');
+    }
+    if (requireNotes && mapping.noteKey && !noteKeys.has(mapping.noteKey)) {
+      throw new ContentError('mapping', entry, `nota de mapeo inexistente: ${mapping.noteKey}`);
+    }
+    for (const id of mapping.cardIds) {
+      if (!required(index.cards, id, entry).conceptIds.includes(mapping.conceptId)) {
+        throw new ContentError('mapping', entry, `la ficha ${id} no declara el concepto`);
+      }
+    }
+  }
+}
+
+export function validateContent(data: unknown): EditorialContent {
+  assertSchema<EditorialContent>(data, 'content', 'content');
+  assertUnicode(data, 'content');
+  const input = canonicalizeConceptReferences(data);
   if (input.locales[0] !== 'es') throw new ContentError('locale', 'manifest', 'es debe ocupar la primera posición');
   for (const locale of input.locales) canonicalTag(locale, 'manifest/locales');
   for (const locale of Object.keys(input.ui)) {
     if (!input.locales.includes(locale)) throw new ContentError('locale', 'locales/ui', `locale no registrado: ${locale}`);
   }
+  if (input.languagePolicy) checkDate(input.languagePolicy.population.checkedAt, 'manifest/languagePolicy/population');
+  validateCurriculum(input);
   const byLanguage = indexBy(input.languages, ({profile}) => profile.id, 'languages');
   const cards = indexBy(input.languages.flatMap((language) => language.cards),
     (card) => `${card.languageId}/${card.id}`, 'cards');
@@ -271,19 +303,7 @@ export function validateContent(input: unknown): EditorialContent {
     checkLocalizations(language, index);
     checkPublication(language, index);
 
-    for (const mapping of indexBy(language.mappings, ({conceptId}) => conceptId, `${location}/mappings`).values()) {
-      const entry = `${location}/mappings/${mapping.conceptId}`;
-      required(concepts, mapping.conceptId, entry);
-      const isAbsent = mapping.relation === 'not-applicable';
-      if (isAbsent !== (mapping.cardIds.length === 0) || (mapping.relation !== 'direct' && !mapping.noteKey)) {
-        throw new ContentError('mapping', entry, 'las fichas y la nota deben corresponder a la clase de relación');
-      }
-      for (const id of mapping.cardIds) {
-        if (!required(index.cards, id, entry).conceptIds.includes(mapping.conceptId)) {
-          throw new ContentError('mapping', entry, `la ficha ${id} no declara el concepto`);
-        }
-      }
-    }
+    checkMappings(language, index, concepts, Boolean(input.languagePolicy));
     for (const localized of language.cardLocalizations) {
       const card = index.cards.get(localized.cardId)!;
       const entry = `${location}/locales/${localized.locale}/cards/${card.id}`;

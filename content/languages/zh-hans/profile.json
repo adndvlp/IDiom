@@ -1,0 +1,18 @@
+{
+  "id": "zh-hans",
+  "tag": "zh-Hans",
+  "voiceLocales": [
+    "zh-CN"
+  ],
+  "script": "Hans",
+  "direction": "ltr",
+  "defaultReadingSystems": [
+    "pinyin"
+  ],
+  "status": "draft",
+  "groupOrder": [],
+  "availableLocales": [
+    "es",
+    "en"
+  ]
+}

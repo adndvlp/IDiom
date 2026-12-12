@@ -100,6 +100,9 @@
           },
           "uniqueItems": true,
           "minItems": 1
+        },
+        "languagePolicy": {
+          "$ref": "#/$defs/languagePolicy"
         }
       }
     },
@@ -164,6 +167,13 @@
         },
         "intent": {
           "$ref": "#/$defs/text"
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "uniqueItems": true
         }
       }
     },
@@ -543,6 +553,13 @@
         },
         "review": {
           "$ref": "#/$defs/review"
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          },
+          "uniqueItems": true
         }
       }
     },
@@ -904,6 +921,15 @@
           "items": {
             "$ref": "#/$defs/exampleLocalization"
           }
+        },
+        "mappingNotes": {
+          "type": "object",
+          "propertyNames": {
+            "$ref": "#/$defs/tag"
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/ui"
+          }
         }
       }
     },
@@ -957,6 +983,133 @@
           "additionalProperties": {
             "$ref": "#/$defs/ui"
           }
+        },
+        "languagePolicy": {
+          "$ref": "#/$defs/languagePolicy"
+        }
+      }
+    },
+    "languagePriority": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "languageId",
+        "reason"
+      ],
+      "properties": {
+        "languageId": {
+          "$ref": "#/$defs/id"
+        },
+        "reason": {
+          "type": "string",
+          "enum": [
+            "pilot",
+            "requested",
+            "speaker-estimate"
+          ]
+        }
+      }
+    },
+    "speakerEstimate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "code",
+        "scope",
+        "value"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "pattern": "^[a-z]{3}$"
+        },
+        "scope": {
+          "type": "string",
+          "enum": [
+            "language",
+            "macrolanguage"
+          ]
+        },
+        "value": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 9007199254740991
+        },
+        "languageId": {
+          "$ref": "#/$defs/id"
+        }
+      }
+    },
+    "population": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source",
+        "edition",
+        "year",
+        "checkedAt",
+        "url",
+        "license",
+        "metric",
+        "estimates"
+      ],
+      "properties": {
+        "source": {
+          "$ref": "#/$defs/text"
+        },
+        "edition": {
+          "$ref": "#/$defs/text"
+        },
+        "year": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9999
+        },
+        "checkedAt": {
+          "$ref": "#/$defs/date"
+        },
+        "url": {
+          "$ref": "#/$defs/text"
+        },
+        "license": {
+          "$ref": "#/$defs/text"
+        },
+        "metric": {
+          "type": "string",
+          "enum": [
+            "world-percent-l1-l2",
+            "speaker-count-l1-l2"
+          ]
+        },
+        "estimates": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/speakerEstimate"
+          }
+        }
+      }
+    },
+    "languagePolicy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "priority",
+        "population"
+      ],
+      "properties": {
+        "version": {
+          "type": "integer",
+          "const": 1
+        },
+        "priority": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/languagePriority"
+          }
+        },
+        "population": {
+          "$ref": "#/$defs/population"
         }
       }
     }

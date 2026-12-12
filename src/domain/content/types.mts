@@ -38,6 +38,7 @@ export interface UniversalConcept {
   order: number;
   kind: Kind;
   intent: string;
+  aliases?: Id[];
 }
 
 export interface ConceptMapping {
@@ -102,6 +103,7 @@ export interface CardLocalization extends Localization {
   remember?: string;
   notes?: string[];
   searchTerms: string[];
+  aliases?: string[];
 }
 
 export interface ExpressionLocalization extends Localization {
@@ -164,11 +166,35 @@ export interface LanguageBundle {
   cardLocalizations: CardLocalization[];
   expressionLocalizations: ExpressionLocalization[];
   exampleLocalizations: ExampleLocalization[];
+  mappingNotes?: Record<Locale, Record<string, string>>;
+}
+
+export interface SpeakerEstimate {
+  code: string;
+  scope: 'language' | 'macrolanguage';
+  value: number;
+  languageId?: Id;
+}
+
+export interface LanguagePolicy {
+  version: 1;
+  priority: {languageId: Id; reason: 'pilot' | 'requested' | 'speaker-estimate'}[];
+  population: {
+    source: string;
+    edition: string;
+    year: number;
+    checkedAt: string;
+    url: string;
+    license: string;
+    metric: 'world-percent-l1-l2' | 'speaker-count-l1-l2';
+    estimates: SpeakerEstimate[];
+  };
 }
 
 export interface ContentManifest {
   schemaVersion: 1;
   locales: Locale[];
+  languagePolicy?: LanguagePolicy;
 }
 
 export interface EditorialContent extends ContentManifest {
