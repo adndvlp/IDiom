@@ -1,5 +1,6 @@
 import type {CardKey, Relation} from '../content/types.mts';
 import type {ReadingContent} from '../reading/types.mts';
+import type {ContextSeed} from '../contextual/types.mts';
 
 export interface LanguageLink {
   id: string;
@@ -40,6 +41,7 @@ export interface GroupNavigation {
 
 export interface LanguageNavigation extends LanguageLink {
   groups: GroupNavigation[];
+  direction: 'ltr' | 'rtl';
 }
 
 export interface LocaleLink {
@@ -55,6 +57,7 @@ interface BasePage {
   path: string;
   alternates?: LocaleLink[];
   localeDestinations?: LocaleDestination[];
+  contextual?: ContextSeed;
 }
 
 export type NavigationPage = BasePage & (

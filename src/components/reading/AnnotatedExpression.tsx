@@ -1,4 +1,5 @@
 import {useId} from 'react';
+import type {ReactNode} from 'react';
 import Link from '@docusaurus/Link';
 import {categoryLabels, segmentCategory, segmentRuns} from '../../domain/reading/annotations.mts';
 import type {ReadableExpression, ReadableLocalization, ReadingContent} from '../../domain/reading/types.mts';
@@ -36,9 +37,9 @@ function Grammar({expression, lemmas}: {expression: ReadableExpression; lemmas: 
   </details>;
 }
 
-export default function AnnotatedExpression({expression, localization, lemmas, continuous, showGlosses, anchor}: {
+export default function AnnotatedExpression({expression, localization, lemmas, continuous, showGlosses, anchor, contextAction}: {
   expression: ReadableExpression; localization: ReadableLocalization; lemmas: ReadingContent['lemmas'];
-  continuous: boolean; showGlosses: boolean; anchor?: string;
+  continuous: boolean; showGlosses: boolean; anchor?: string; contextAction?: ReactNode;
 }) {
   const text = useNavigationText();
   const {locale} = useNavigation();
@@ -66,6 +67,7 @@ export default function AnnotatedExpression({expression, localization, lemmas, c
         expression.segments.map((segment) => <span key={segment.id} data-category={segmentCategory(segment)}>{segment.text}</span>)}</p>
     </div>
     <ExpressionAudio expression={expression}/>
+    {contextAction && <div className="idiom-contextual-trigger">{contextAction}</div>}
     {!continuous && showGlosses && localization.glosses.length > 0 && <ul className="idiom-gloss-list" aria-label={text.glosses}>
       {localization.glosses.map((gloss, index) => <li key={index}>
         {gloss.segmentIds.length > 0 ? <QuotedSegments expression={expression} ids={gloss.segmentIds}/> : <span>{text.implicitGloss}</span>}

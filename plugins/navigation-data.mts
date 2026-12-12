@@ -2,6 +2,7 @@ import type {CardKey, LanguageProfile, Relation, UniversalConcept} from '../src/
 import type {CompiledOriginals, LocalizedBundle, PublicRoute} from '../src/domain/content/generate.mts';
 import type {CardLink, LanguageNavigation, LocaleDestination, NavigationIndex, NavigationRoute, SearchDocument} from '../src/domain/navigation/types.mts';
 import {projectReading} from './reading-data.mts';
+import {corpusPayload} from './contextual-data.mts';
 
 interface Manifest {
   locales: string[];
@@ -81,7 +82,7 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
       entries.sort((a, b) => (order.get(a.key)! - order.get(b.key)!) || (a.key < b.key ? -1 : 1));
       return [{id: groupId, label: label('group', groupId), path: `${languageIndex(id)}${groupId}/`, cards: entries}];
     });
-    const language = {id, label: label('language', id), path: languageIndex(id), groups};
+    const language = {id, label: label('language', id), path: languageIndex(id), groups, direction: manifest.languages[id].direction};
     languages.set(id, language);
     routes.push({kind: 'language', path: language.path, language, localeDestinations: sharedDestinations(language.path)});
     for (const group of groups) routes.push({kind: 'group', path: group.path, groupId: group.id, language,
@@ -104,7 +105,9 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
     const link = cards.get(route.cardKey)!;
     const translations = localeDestinations.filter((item) => item.locale !== locale && item.available)
       .map(({locale: target, path: href}) => ({locale: target, path: href}));
-    const page = {path, language, card: link, groupId: card.groupId, alternates: translations, localeDestinations};
+    const contextual = {languageId: card.languageId, cardKey: route.cardKey, expressionId: card.expressionIds[0] ??
+      card.exampleIds.map((id) => originals.examples[`${card.languageId}/${id}`].expressionIds[0]).find(Boolean)};
+    const page = {path, language, card: link, groupId: card.groupId, alternates: translations, localeDestinations, contextual};
     if (route.kind === 'fallback') {
       routes.push({...page, kind: 'fallback'});
       continue;
@@ -136,6 +139,7 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
   }
   const assets = new Map<string, string>([['navigation/cards.json', JSON.stringify(Object.fromEntries(cards))]]);
   for (const [id, entries] of shards) assets.set(`navigation/search/${id}.json`, JSON.stringify(entries));
+  for (const [path, payload] of corpusPayload(routes, originals, local, languages.keys())) assets.set(path, payload);
   const audio = [...new Map(Object.values(originals.audio).map(({path, sha256}) => [path, sha256])).entries()];
   return {global, routes, assets, audio};
 }

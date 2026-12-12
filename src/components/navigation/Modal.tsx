@@ -23,14 +23,14 @@ export function useModal() {
   };
 }
 
-export function Modal({dialog, title, children, onClose, composing}: {
+export function Modal({dialog, title, children, onClose, composing, className}: {
   dialog: RefObject<HTMLDialogElement | null>; title: string; children: ReactNode; onClose: () => void;
-  composing?: RefObject<boolean>;
+  composing?: RefObject<boolean>; className?: string;
 }) {
   const heading = useId();
   const text = useNavigationText();
   return (
-    <dialog ref={dialog} className="idiom-dialog" aria-labelledby={heading} onClose={onClose}
+    <dialog ref={dialog} className={className ? `idiom-dialog ${className}` : 'idiom-dialog'} aria-labelledby={heading} onClose={onClose}
       onCancel={(event) => {if (composing?.current) event.preventDefault();}}>
       <div className="idiom-dialog-heading">
         <h2 id={heading}>{title}</h2>

@@ -21,6 +21,15 @@ const es = {
   listen: 'Escuchar', stopAudio: 'Detener audio', retryAudio: 'Reintentar audio', audioRate: 'Velocidad de audio', audioVoice: 'Voz del dispositivo',
   audioUnavailable: 'Audio no disponible', audioLoading: 'Cargando audio…', audioPlaying: 'Reproduciendo', audioError: 'No se pudo reproducir el audio.',
   audioOrigin: {recorded: 'Grabación revisada', generated: 'Síntesis revisada', device: 'Voz sintética del dispositivo'},
+  contextual: {title: 'Consulta contextual', open: 'Consultar contexto', tab: 'Contextual', free: 'Libre',
+    unavailable: 'La traducción libre está pendiente de validación.', draft: 'Borrador',
+    label: 'Texto para buscar en el corpus', language: 'Idioma estudiado', direction: 'Dirección',
+    original: 'Del idioma estudiado', explanation: 'Desde la lengua de explicación', lookup: 'Consultar corpus',
+    empty: 'Todavía no hay expresiones publicadas para consultar.', prompt: 'Escribe una expresión, una lectura o un término.',
+    loading: 'Cargando corpus…', loadError: 'No se pudo cargar el corpus.', retry: 'Reintentar',
+    noMatch: 'No hay coincidencias en el corpus.', noTranslation: 'Esta expresión no tiene traducción revisada en esta lengua de explicación.',
+    otherLocales: 'Disponible en otras lenguas de explicación', variants: 'Coincidencias y variantes', relatedTerm: 'Término de ficha',
+    origin: 'Ficha de origen', revision: 'Revisión', examples: 'Ejemplos de las fichas', example: 'Ejemplo'},
 };
 const en: typeof es = {
   homeTitle: 'Language reference', catalog: 'Catalog', catalogEmpty: 'No entries have been published yet.',
@@ -45,6 +54,15 @@ const en: typeof es = {
   listen: 'Listen', stopAudio: 'Stop audio', retryAudio: 'Retry audio', audioRate: 'Audio speed', audioVoice: 'Device voice',
   audioUnavailable: 'Audio unavailable', audioLoading: 'Loading audio…', audioPlaying: 'Playing', audioError: 'Audio could not be played.',
   audioOrigin: {recorded: 'Reviewed recording', generated: 'Reviewed synthesis', device: 'Synthetic device voice'},
+  contextual: {title: 'Contextual lookup', open: 'Look up in context', tab: 'Contextual', free: 'Free',
+    unavailable: 'Free translation is pending validation.', draft: 'Draft',
+    label: 'Text to look up in the corpus', language: 'Studied language', direction: 'Direction',
+    original: 'From the studied language', explanation: 'From the explanation language', lookup: 'Look up in corpus',
+    empty: 'There are no published expressions to look up yet.', prompt: 'Enter an expression, a reading, or a term.',
+    loading: 'Loading corpus…', loadError: 'The corpus could not be loaded.', retry: 'Retry',
+    noMatch: 'No matches in the corpus.', noTranslation: 'This expression has no reviewed translation in this explanation language.',
+    otherLocales: 'Available in other explanation languages', variants: 'Matches and variants', relatedTerm: 'Entry term',
+    origin: 'Source entry', revision: 'Revision', examples: 'Examples from entries', example: 'Example'},
 };
 
 const messages: Readonly<Record<string, typeof es>> = {es, en};

@@ -4,6 +4,7 @@ import NavbarLogo from '@theme/Navbar/Logo';
 import SearchDialog from '../../../components/navigation/SearchDialog';
 import LibraryDialog from '../../../components/navigation/LibraryDialog';
 import LocaleSelector from '../../../components/localization/LocaleSelector';
+import ContextualButton from '../../../components/contextual/ContextualButton';
 import {useNavigation, useNavigationText} from '../../../components/navigation/navigation';
 
 export default function NavbarContent() {
@@ -28,6 +29,7 @@ export default function NavbarContent() {
     <div className="navbar__items navbar__items--right idiom-navbar-tools">
       <SearchDialog/>
       <LibraryDialog/>
+      <ContextualButton header/>
       <LocaleSelector/>
     </div>
   </div>;

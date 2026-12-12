@@ -5,6 +5,7 @@ import {useHistory} from '@docusaurus/router';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import {LocaleAnchor, LocaleDestinations} from '../localization/LocaleSelector';
+import {ContextualEntry} from '../contextual/ContextualButton';
 import CardReading from '../reading/CardReading';
 import type {CardLink, LanguageNavigation, NavigationPage} from '../../domain/navigation/types.mts';
 import {useLibrary} from './library-context';
@@ -99,7 +100,8 @@ export default function ContentPage({page, language}: {page: NavigationPage; lan
   const group = language?.groups.find(({id}) => id === groupId);
   const title = page.kind === 'card' ? page.card.title : page.kind === 'fallback' ? text.fallback
     : page.kind === 'retired' ? text.retired : (group?.label ?? language?.label ?? text.languages);
-  return <LocaleDestinations.Provider value={page.localeDestinations}><Layout title={title} noFooter>
+  return <ContextualEntry.Provider value={page.contextual}>
+    <LocaleDestinations.Provider value={page.localeDestinations}><Layout title={title} noFooter>
     <Head>
       <link rel="canonical" href={siteConfig.url + page.path}/>
       <meta property="og:url" content={siteConfig.url + page.path}/>
@@ -132,5 +134,6 @@ export default function ContentPage({page, language}: {page: NavigationPage; lan
         </ul></>}
       </main>
     </div>
-  </Layout></LocaleDestinations.Provider>;
+    </Layout></LocaleDestinations.Provider>
+  </ContextualEntry.Provider>;
 }

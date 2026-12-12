@@ -1,9 +1,10 @@
-import {useEffect, useId, useState} from 'react';
+import {useContext, useEffect, useId, useState} from 'react';
 import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import type {ReadingContent} from '../../domain/reading/types.mts';
 import {readPreferences, rememberGlosses} from '../../storage/preferences.mts';
 import {useNavigationText} from '../navigation/navigation';
+import ContextualButton, {ContextualEntry} from '../contextual/ContextualButton';
 import AnnotatedExpression from './AnnotatedExpression';
 import {AudioPlaybackProvider, AudioSpeed} from './ExpressionAudio';
 import ReadingMarkdown from './ReadingMarkdown';
@@ -36,6 +37,7 @@ function ParadigmTable({paradigm, expressions}: {paradigm: NonNullable<ReadingCo
 
 export default function CardReading({content}: {content: ReadingContent}) {
   const text = useNavigationText();
+  const entry = useContext(ContextualEntry);
   const {i18n: {locales}} = useDocusaurusContext();
   const [ready, setReady] = useState(false);
   const [showGlosses, setShowGlosses] = useState(true);
@@ -51,9 +53,13 @@ export default function CardReading({content}: {content: ReadingContent}) {
     segments.some(({pos, lemmaId, features}) => pos || lemmaId || features)) ||
     Object.values(content.expressionLocalizations).some(({learnerReadings}) => learnerReadings?.length);
   const markdown = (nodes: ReadingContent['definition']) => <ReadingMarkdown nodes={nodes} references={content.references}/>;
-  const annotated = (id: string, anchor?: string) => <AnnotatedExpression key={id} anchor={anchor}
-    expression={content.expressions[id]} localization={content.expressionLocalizations[id]} lemmas={content.lemmas}
-    continuous={continuous} showGlosses={showGlosses}/>;
+  function annotated(id: string, anchor?: string, exampleId?: string) {
+    const expression = content.expressions[id];
+    return <AnnotatedExpression key={id} anchor={anchor} expression={expression}
+      localization={content.expressionLocalizations[id]} lemmas={content.lemmas} continuous={continuous} showGlosses={showGlosses}
+      contextAction={<ContextualButton expression={expression.text}
+        seed={{languageId: expression.languageId, cardKey: entry?.cardKey, expressionId: id, exampleId}}/>}/>;
+  }
 
   return <AudioPlaybackProvider profile={content.audioProfile}>
     <div className="idiom-definition">{markdown(content.definition)}</div>
@@ -70,10 +76,10 @@ export default function CardReading({content}: {content: ReadingContent}) {
     {content.expressionIds.map((id) => annotated(id, expressionAnchor(id)))}
     {content.examples.length > 0 && <section className="idiom-reading-section">
       <h2>{text.examples}</h2>
-      {content.examples.map(({id, title, explanation, expressionIds, prerequisites}) => <article key={id} className="idiom-example">
+      {content.examples.map(({id, title, explanation, expressionIds, prerequisites}) => <article key={id} id={`example-${id}`} className="idiom-example">
         {title && <h3>{title}</h3>}
         {explanation && markdown(explanation)}
-        {expressionIds.map((id) => annotated(id))}
+        {expressionIds.map((expressionId) => annotated(expressionId, undefined, id))}
         {prerequisites.length > 0 && <ul aria-label={text.prerequisites} className="idiom-prerequisites">
           {prerequisites.map(({key, path, title}) => <li key={key}><Link to={path} autoAddBaseUrl={false}>{title}</Link></li>)}
         </ul>}

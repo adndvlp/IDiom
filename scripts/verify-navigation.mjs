@@ -3,11 +3,11 @@ import {mkdir, mkdtemp, rm, writeFile} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {dirname, join} from 'node:path';
 import {compileContent} from '../src/domain/content/generate.mts';
-import {audioFixture} from '../tests/fixtures/p06.mjs';
+import {contextualFixture} from '../tests/fixtures/p07.mjs';
 
 const input = await mkdtemp(join(tmpdir(), 'idiom-nav-fixtures-'));
 try {
-  const {content, media} = audioFixture();
+  const {content, media} = contextualFixture();
   for (const [path, data] of [...compileContent(content, {includeFixtures: true}), ...media]) {
     const file = join(input, path);
     await mkdir(dirname(file), {recursive: true});

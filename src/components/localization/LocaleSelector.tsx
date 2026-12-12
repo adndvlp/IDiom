@@ -52,7 +52,9 @@ export default function LocaleSelector() {
     event.currentTarget.open = false;
     event.currentTarget.querySelector('summary')?.focus();
   }}>
-    <summary title={text.explanationLanguage}><IconLanguage/><bdi lang={current.htmlLang}>{current.label}</bdi></summary>
+    <summary title={text.explanationLanguage} data-short-locale={locale.split('-')[0].toUpperCase()}>
+      <IconLanguage/><bdi lang={current.htmlLang}>{current.label}</bdi>
+    </summary>
     <ul aria-label={text.explanationLanguage}>
       {homes.map((home) => {
         const destination = destinations.find((item) => item.locale === home.locale) ?? home;
