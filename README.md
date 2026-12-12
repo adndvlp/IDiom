@@ -13,6 +13,16 @@ npm start
 
 `npm start -- --locale en` inicia la vista en inglés.
 
+## Integración de contenido
+
+Los paquetes editoriales siguen el [contrato de entrega v1](specs/guides/contrato-de-entrega-v1.md). Los comandos de validación y compilación trabajan sobre Markdown y JSON en `content/`.
+
+```sh
+npm run content:validate
+npm run content:generate
+npm run content:generate -- --check
+```
+
 ## Compilación y verificación
 
 ```sh
@@ -28,4 +38,4 @@ npm run test:ui
 
 `verify:static` compila y comprueba dos artefactos, en `build/` para raíz y `build-pages/` para `/IDiom/`. Cada uno incluye `en/`, HTML de error y `.nojekyll`. Las pruebas de navegador sirven estos archivos en loopback. En un runner Linux nuevo, usa también `--with-deps` al instalar los navegadores.
 
-El [SDD maestro](specs/idiom-sdd.md) y el [plan de implementación](specs/implementation-plan.md) definen la arquitectura. La [verificación P00](specs/verification/P00-base.md) registra las pruebas, la auditoría de AllDoc y los pendientes de publicación.
+El [SDD maestro](specs/idiom-sdd.md) y el [plan de implementación](specs/implementation-plan.md) definen la arquitectura. La [verificación P00](specs/verification/P00-base.md) registra las pruebas de base, la auditoría de AllDoc y los pendientes de publicación. La [verificación P01](specs/verification/P01-contrato.md) detalla las comprobaciones del contenido.

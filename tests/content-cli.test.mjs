@@ -1,0 +1,100 @@
+import assert from 'node:assert/strict';
+import {spawnSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
+import {mkdir, mkdtemp, readFile, rm, writeFile} from 'node:fs/promises';
+import {tmpdir} from 'node:os';
+import {dirname, join} from 'node:path';
+import {test} from 'node:test';
+import {fileURLToPath} from 'node:url';
+import {fixture} from './fixtures/p01.mjs';
+
+const cli = fileURLToPath(new URL('../scripts/content/cli.mts', import.meta.url));
+
+async function contentFixture(testContext) {
+  const workspace = await mkdtemp(join(tmpdir(), 'idiom-content-'));
+  testContext.after(() => rm(workspace, {recursive: true, force: true}));
+  const input = join(workspace, 'content');
+  const output = join(workspace, 'generated');
+  const data = fixture();
+  const language = data.languages[0];
+  const root = `languages/${language.profile.id}`;
+  async function save(path, value) {
+    const file = join(input, path);
+    await mkdir(dirname(file), {recursive: true});
+    await writeFile(file, typeof value === 'string' || Buffer.isBuffer(value) ? value : JSON.stringify(value));
+    return file;
+  }
+  const frontmatter = (metadata, body = '') => `---\n${JSON.stringify(metadata)}\n---\n${body}`;
+  const {definition, ...metadata} = language.cardLocalizations[0];
+  await Promise.all([
+    save('manifest.json', {schemaVersion: 1, locales: data.locales}),
+    save('curriculum/groups.json', data.groups), save('curriculum/concepts.json', data.concepts),
+    save(`${root}/profile.json`, language.profile), save(`${root}/mappings.json`, language.mappings),
+    save(`${root}/sources.json`, language.sources),
+    save(`${root}/groups/sample/entry.md`, frontmatter(language.cards[0])),
+    save(`${root}/expressions/example.json`, language.expressions[0]),
+    save(`${root}/locales/es/cards/entry.md`, frontmatter(metadata, `## Definición\n\n${definition}\n`)),
+    save(`${root}/locales/es/expressions/example.json`, language.expressionLocalizations[0]),
+  ]);
+  function run(command, ...options) {
+    return spawnSync(process.execPath, [cli, command, '--input', input, '--output', output, ...options], {encoding: 'utf8'});
+  }
+  return {input, output, root, language, save, run};
+}
+
+test('la CLI valida fuentes, genera y detecta un artefacto desactualizado', async (t) => {
+  const {run, output, save, root} = await contentFixture(t);
+  assert.equal(run('validate').status, 0);
+  assert.equal(run('generate', '--check').status, 1);
+  assert.equal(run('generate').status, 0);
+  assert.equal(run('generate', '--check').status, 0);
+  const manifest = join(output, 'manifest.json');
+  const bytes = await readFile(manifest, 'utf8');
+  assert.deepEqual(JSON.parse(bytes).routes, []);
+
+  await writeFile(manifest, '{}');
+  const mismatch = run('generate', '--check');
+  assert.equal(mismatch.status, 1);
+  assert.match(mismatch.stderr, /desactualizada/);
+  assert.equal(run('generate').status, 0);
+  assert.equal(await readFile(manifest, 'utf8'), bytes);
+
+  await save(`${root}/expressions/extra.json`, '{');
+  const invalid = run('generate');
+  assert.equal(invalid.status, 1);
+  assert.match(invalid.stderr, /JSON inválido/);
+  assert.equal(await readFile(manifest, 'utf8'), bytes);
+});
+
+test('la CLI comprueba la identidad de archivo y el hash de un recurso local', async (t) => {
+  const {run, save, root, language} = await contentFixture(t);
+  const bytes = Buffer.from('Fixture de integridad, sin audio real', 'utf8');
+  const asset = {id: 'fixture-audio', expressionId: 'example', lang: 'es', textRevision: 1,
+    kind: 'recorded', path: 'media/sample.wav', sha256: createHash('sha256').update(bytes).digest('hex'),
+    voiceId: 'fixture', license: 'CC0-1.0', sourceIds: ['source'], verified: false};
+  await Promise.all([
+    save(`${root}/audio.json`, [asset]), save(`${root}/${asset.path}`, bytes),
+    save(`${root}/expressions/example.json`, {...language.expressions[0], audioIds: [asset.id]}),
+  ]);
+  assert.equal(run('validate').status, 0);
+  await save(`${root}/${asset.path}`, 'Contenido alterado');
+  const altered = run('validate');
+  assert.equal(altered.status, 1);
+  assert.match(altered.stderr, /SHA-256 no coincide/);
+
+  await save(`${root}/expressions/example.json`, {...language.expressions[0], id: 'different'});
+  const mismatch = run('validate');
+  assert.equal(mismatch.status, 1);
+  assert.match(mismatch.stderr, /identidad declarada/);
+});
+
+test('la generación conserva un directorio de salida sin marca de propiedad', async (t) => {
+  const {run, output} = await contentFixture(t);
+  const unrelated = join(output, 'keep.txt');
+  await mkdir(output);
+  await writeFile(unrelated, 'conservar');
+  const result = run('generate');
+  assert.equal(result.status, 1);
+  assert.match(result.stderr, /directorio de salida/);
+  assert.equal(await readFile(unrelated, 'utf8'), 'conservar');
+});

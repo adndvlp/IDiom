@@ -22,8 +22,10 @@ jobs:
           cache: npm
       - run: npm ci --no-audit
       - run: npm run verify:dependencies
+      - run: npm run content:validate
       - run: npm run typecheck
       - run: npm test
       - run: npm run verify:static
+      - run: npm run content:generate -- --check
       - run: npm exec -- playwright install --with-deps --only-shell chromium firefox webkit
       - run: npm run test:ui

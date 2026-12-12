@@ -7,3 +7,5 @@
 /test-results/
 .DS_Store
 /IDiom-SDD-v0.2.zip
+/src/generated/content/
+/src/generated/content.lock/

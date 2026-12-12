@@ -1,0 +1,43 @@
+# Contrato de entrega de contenido v1
+
+Cada colaboración entrega el SDD particular en `specs/languages/<id>/` y el contenido de su idioma en `content/languages/<id>/`. P01 valida el formato y las relaciones. P02 aporta los registros del currículo común. Los valores iniciales del sitio están en `content/manifest.json`.
+
+## Archivos
+
+| Ruta bajo `content/` | Datos |
+| --- | --- |
+| `manifest.json` | `schemaVersion: 1` y `locales`. `es` encabeza la lista y usa rutas sin prefijo. |
+| `curriculum/groups.json`, `curriculum/concepts.json` | Arreglos de grupos y conceptos comunes. La clave de concepto es `groupId/conceptId`. |
+| `locales/<locale>/ui.json` | Diccionario opcional de mensajes de interfaz. |
+| `languages/<id>/profile.json` | Perfil con etiqueta canónica, escritura, locales admitidos, orden de grupos y estado. |
+| `languages/<id>/{groups,concepts,mappings,sources,audio}.json` | Arreglos opcionales. Un grupo local tiene ID y orden. Un concepto local usa `languageId/groupId/conceptId`. Un mapeo declara su relación y las fichas que le corresponden. |
+| `languages/<id>/groups/<group>/<card>.md` | Frontmatter YAML con metadatos de ficha. Escribe las explicaciones en su archivo localizado. |
+| `languages/<id>/expressions/<id>.json`, `examples/<id>.json` | Un registro por archivo. Los ejemplos referencian expresiones por ID. |
+| `languages/<id>/locales/<locale>/cards/<card>.md` | Frontmatter de localización y secciones de nivel 2. Se usan `Definición` o `Definition`, `Para recordar` o `Remember`, y `Nota` o `Note`. Cada `Nota` puede repetirse como sección independiente. |
+| `languages/<id>/locales/<locale>/expressions/<id>.json`, `examples/<id>.json` | Traducción natural y glosas de la expresión. Localización opcional del título o la explicación de un ejemplo. |
+| `languages/<id>/media/` | Recursos de audio identificados en `audio.json`, con extensión admitida, licencia, fuentes y SHA-256. |
+
+El [JSON Schema](../../schemas/content-v1.schema.json) define los campos de cada tipo en `$defs`. Los [tipos de dominio](../../src/domain/content/types.mts) exponen el mismo contrato al código. Los nombres de archivo deben coincidir con los IDs del registro. Los campos de texto usan UTF-8 y Unicode NFC. La suma de segmentos preserva también los espacios y la puntuación. `lemmaId` referencia una ficha léxica del mismo idioma. Una glosa sin segmentos se declara `implicit`.
+
+## Revisión y rutas
+
+- Una ficha `reviewed` o `published`, y cada localización con uno de esos estados, lleva `review` con `reviewer`, `date` en formato `YYYY-MM-DD` y `evidence`. La revisión de una ficha documenta el original. La de su localización documenta la traducción y las ayudas de esa revisión. Una ficha publicada requiere fuentes y un ejemplo o `exampleException` justificado.
+- Una expresión o un ejemplo sin `revision` usa la revisión `1`. Al cambiar el original, incrementa su revisión y actualiza las referencias de localización o audio. Una localización revisada usa el `sourceRevision` vigente. Un idioma publicado requiere fichas publicadas. Un grupo activo usa una ficha `overview` o justifica su excepción con `overviewException`.
+- El sitio conservará `languageId/cardId` al mover una ficha. Registra sus grupos anteriores en `previousGroupIds` para generar redirects. Conserva la ficha retirada con `status: retired` para reservar su identidad y su ruta. `replacedBy` es opcional y apunta a otra ficha publicada o retirada del mismo idioma. Una ficha retirada sin reemplazo conserva su ruta de retiro.
+- Una ficha publicada necesita al menos un locale con la ficha y todas sus expresiones revisadas. Otros locales reciben una entrada de fallback con los destinos disponibles. Las fichas en borrador y los IDs reservados `fixture-` quedan fuera de las salidas públicas.
+
+## Markdown seguro
+
+El cuerpo usa Markdown con párrafos, listas, citas, código, énfasis y enlaces. El HTML se conserva como texto. Para enlaces externos usa HTTP(S) con URL absoluta sin credenciales. Usa `card:languageId/cardId` como destino de un enlace para identificar una ficha. Una ficha pública enlaza a destinos publicados o retirados. Entrega imágenes y otros recursos por sus contratos de activos.
+
+## Validación en el repositorio
+
+```sh
+npm run content:validate
+npm run content:generate
+npm run content:generate -- --check
+```
+
+Para revisar una entrega incorporada en otra carpeta, pasa `--input <directorio>` con la misma estructura. `content:generate` acepta `--output <directorio>` para generar una vista aislada. Si la carpeta de salida ya existe debe pertenecer al generador. El código y las fuentes editoriales siguen siendo los archivos que se revisan en Git.
+
+Por defecto, `src/generated/content/` recibe `manifest.json` con rutas y catálogo, `originals.json` con originales normalizados, JSON por locale, índices de búsqueda y wrappers MDX derivados. Los wrappers referencian datos normalizados y están disponibles para los paquetes de navegación y render. El build de la portada verifica y regenera este directorio. P06 incorporará la distribución de archivos de audio a partir de estos registros.

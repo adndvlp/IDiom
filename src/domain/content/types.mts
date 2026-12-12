@@ -1,0 +1,179 @@
+export type Id = string;
+export type LangTag = string;
+export type Locale = LangTag;
+export type Status = 'draft' | 'reviewed' | 'published' | 'retired';
+export type Kind = 'overview' | 'lexeme' | 'expression' | 'rule' | 'paradigm' | 'script' | 'sound' | 'dialogue';
+export type Relation = 'direct' | 'functional' | 'partial' | 'not-applicable';
+export type ConceptKey = `${Id}/${Id}` | `${Id}/${Id}/${Id}`;
+export type CardKey = `${Id}/${Id}`;
+
+export interface Review {
+  reviewer: string;
+  date: string;
+  evidence: string;
+}
+
+export interface LanguageProfile {
+  id: Id;
+  tag: LangTag;
+  voiceLocales: LangTag[];
+  script: string;
+  direction: 'ltr' | 'rtl';
+  defaultReadingSystems: string[];
+  status: Status;
+  groupOrder: Id[];
+  availableLocales: Locale[];
+}
+
+export interface Group {
+  id: Id;
+  order: number;
+  overviewException?: string;
+}
+
+export interface UniversalConcept {
+  id: Id;
+  groupId: Id;
+  prerequisites: ConceptKey[];
+  order: number;
+  kind: Kind;
+  intent: string;
+}
+
+export interface ConceptMapping {
+  conceptId: ConceptKey;
+  relation: Relation;
+  cardIds: Id[];
+  noteKey?: string;
+}
+
+export interface Card {
+  id: Id;
+  languageId: Id;
+  groupId: Id;
+  kind: Kind;
+  status: Status;
+  conceptIds: ConceptKey[];
+  prerequisites: Id[];
+  expressionIds: Id[];
+  exampleIds: Id[];
+  sourceIds: Id[];
+  revision: number;
+  replacedBy?: Id;
+  previousGroupIds?: Id[];
+  exampleException?: string;
+  review?: Review;
+}
+
+export interface Segment {
+  id: Id;
+  text: string;
+  kind: 'word' | 'morpheme' | 'space' | 'punctuation' | 'other';
+  pos?: string;
+  features?: Record<string, string>;
+  lemmaId?: Id;
+  conceptIds?: ConceptKey[];
+}
+
+export interface Expression {
+  id: Id;
+  languageId: Id;
+  text: string;
+  lang: LangTag;
+  revision?: number;
+  readings: {system: string; value: string; segmentIds?: Id[]}[];
+  segments: Segment[];
+  audioIds: Id[];
+  register?: 'neutral' | 'formal' | 'informal' | 'other';
+  sourceIds: Id[];
+}
+
+interface Localization {
+  locale: Locale;
+  status: Status;
+  sourceRevision: number;
+  review?: Review;
+}
+
+export interface CardLocalization extends Localization {
+  cardId: Id;
+  title: string;
+  definition: string;
+  remember?: string;
+  notes?: string[];
+  searchTerms: string[];
+}
+
+export interface ExpressionLocalization extends Localization {
+  expressionId: Id;
+  naturalTranslation: string;
+  glosses: {segmentIds: Id[]; text: string; kind: 'meaning' | 'function' | 'implicit'}[];
+  learnerReadings?: {segmentIds?: Id[]; text: string; note?: string}[];
+}
+
+export interface Example {
+  id: Id;
+  expressionIds: Id[];
+  prerequisiteIds: Id[];
+  sourceIds: Id[];
+  revision?: number;
+}
+
+export interface ExampleLocalization extends Localization {
+  exampleId: Id;
+  title?: string;
+  explanation?: string;
+}
+
+export interface Source {
+  id: Id;
+  title: string;
+  url?: string;
+  author?: string;
+  edition?: string;
+  checkedAt: string;
+  scope: string;
+  license?: string;
+  evidence: string;
+}
+
+export interface AudioAsset {
+  id: Id;
+  expressionId: Id;
+  lang: LangTag;
+  textRevision: number;
+  kind: 'recorded' | 'generated';
+  path: string;
+  sha256: string;
+  voiceId: string;
+  license: string;
+  sourceIds: Id[];
+  verified: boolean;
+}
+
+export interface LanguageBundle {
+  profile: LanguageProfile;
+  groups: Group[];
+  concepts: UniversalConcept[];
+  mappings: ConceptMapping[];
+  cards: Card[];
+  expressions: Expression[];
+  examples: Example[];
+  sources: Source[];
+  audio: AudioAsset[];
+  cardLocalizations: CardLocalization[];
+  expressionLocalizations: ExpressionLocalization[];
+  exampleLocalizations: ExampleLocalization[];
+}
+
+export interface ContentManifest {
+  schemaVersion: 1;
+  locales: Locale[];
+}
+
+export interface EditorialContent extends ContentManifest {
+  groups: Group[];
+  concepts: UniversalConcept[];
+  languages: LanguageBundle[];
+  ui: Record<Locale, Record<string, string>>;
+}

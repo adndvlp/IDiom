@@ -6,7 +6,7 @@
   "description": "Sitio estático de consulta de idiomas",
   "scripts": {
     "start": "docusaurus start",
-    "build": "docusaurus build",
+    "build": "npm run content:generate && docusaurus build",
     "serve": "docusaurus serve",
     "typecheck": "tsc --noEmit",
     "test": "node --test tests/*.test.mjs",
@@ -14,7 +14,9 @@
     "test:ui": "playwright test",
     "verify:dependencies": "node scripts/verify-dependencies.mjs",
     "verify:static": "node scripts/verify-static.mjs",
-    "measure:static": "node scripts/measure-static.mjs"
+    "measure:static": "node scripts/measure-static.mjs",
+    "content:validate": "node scripts/content/cli.mts validate",
+    "content:generate": "node scripts/content/cli.mts generate"
   },
   "engines": {
     "node": ">=26.13.1 <27",
@@ -31,8 +33,12 @@
     "@docusaurus/module-type-aliases": "3.10.2",
     "@docusaurus/types": "3.10.2",
     "@playwright/test": "1.65.1",
+    "@types/mdast": "4.0.4",
     "@types/node": "26.6.6",
     "@types/react": "19.3.0",
+    "ajv": "8.20.0",
+    "js-yaml": "4.3.2",
+    "mdast-util-from-markdown": "2.1.0",
     "typescript": "7.0.2"
   },
   "overrides": {

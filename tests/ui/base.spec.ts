@@ -27,6 +27,7 @@ for (const base of ['/', '/IDiom/']) {
   test(`${base} sirve ambos idiomas, enlaces y activos en un servidor de archivos`, async ({page, baseURL}) => {
     const externalRequests: string[] = [];
     const failedRequests: string[] = [];
+    const cancelledRequests = new Set<string>();
     const pageErrors: string[] = [];
     page.on('pageerror', (error) => pageErrors.push(error.message));
     page.on('response', (response) => {
@@ -34,9 +35,11 @@ for (const base of ['/', '/IDiom/']) {
     });
     page.on('requestfailed', (request) => {
       const reason = request.failure()?.errorText;
-      // A navigation can cancel in-flight prefetches and page chunks.
-      if (reason === 'NS_BINDING_ABORTED' || reason === 'net::ERR_ABORTED') return;
-      failedRequests.push(`${request.url()} (${reason})`);
+      if (reason && ['NS_BINDING_ABORTED', 'net::ERR_ABORTED', 'cancelled'].includes(reason)) {
+        cancelledRequests.add(request.url());
+      } else {
+        failedRequests.push(`${request.url()} (${reason})`);
+      }
     });
     await page.route('**/*', (route) => {
       const url = route.request().url();
@@ -66,6 +69,10 @@ for (const base of ['/', '/IDiom/']) {
     await expect(page.getByRole('heading', {name: 'Language reference'})).toBeVisible();
     expect(externalRequests).toEqual([]);
     expect(failedRequests).toEqual([]);
+    // Leaving a document can cancel its prefetches. Check that those files still resolve.
+    for (const url of cancelledRequests) {
+      expect((await page.request.head(url)).status(), url).toBe(200);
+    }
     expect(pageErrors).toEqual([]);
   });
 

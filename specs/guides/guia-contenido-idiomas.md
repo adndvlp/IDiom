@@ -2,7 +2,9 @@
 
 Finalidad: encontrar un concepto, entenderlo en pocas líneas, escucharlo y ver cómo se usa en una expresión concreta. Escribir para consulta, no capítulos largos. Explicaciones en la lengua seleccionada, texto original intacto; significados naturales, no traducir palabra por palabra como sustituto. Registro, dialecto, género y formalidad donde cambien uso. Ejemplos originales y contextualizados, con notas breves de errores habituales y prerequisitos, reutilizar conceptos anteriores. No introducir construcciones incorrectas para evitar anticipar gramática.
 
-## Formato de muestra (provisional hasta P01)
+## Ejemplo del formato v1
+
+Sigue el [contrato de entrega v1](contrato-de-entrega-v1.md) para preparar y verificar los archivos.
 
 Ejemplo ilustrativo `zh-hans` / saludo simple; no es una ficha publicada, ni revisión lingüística independiente. El autor debe aportar fuentes concretas, revisión y archivos localizados antes de publicar.
 

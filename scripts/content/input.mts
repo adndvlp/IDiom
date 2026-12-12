@@ -1,0 +1,272 @@
+import {createHash} from 'node:crypto';
+import {createRequire} from 'node:module';
+import {lstat, readFile, readdir} from 'node:fs/promises';
+import {join} from 'node:path';
+import {fromMarkdown} from 'mdast-util-from-markdown';
+import {assertSchema, ContentError} from '../../src/domain/content/schema.mts';
+import type {
+  AudioAsset, Card, CardLocalization, ConceptMapping, ContentManifest, EditorialContent, Example,
+  ExampleLocalization, Expression, ExpressionLocalization, Group, LanguageBundle, LanguageProfile,
+  Source, UniversalConcept,
+} from '../../src/domain/content/types.mts';
+
+type SchemaName = Parameters<typeof assertSchema>[1];
+const {load, JSON_SCHEMA} = createRequire(import.meta.url)('js-yaml') as {
+  load(source: string, options: {schema: unknown; maxDepth: number}): unknown;
+  JSON_SCHEMA: unknown;
+};
+const idPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+const localePattern = /^[a-zA-Z0-9]+(?:-[a-zA-Z0-9]+)*$/;
+const decoder = new TextDecoder('utf-8', {fatal: true});
+
+function frontmatter(input: string, location: string) {
+  const match = /^---[ \t]*\r?\n([\s\S]*?)\r?\n---[ \t]*(?:\r?\n|$)/.exec(input);
+  if (!match) throw new ContentError('frontmatter', location, 'se requiere frontmatter delimitado por ---');
+  try {
+    const metadata = load(match[1], {schema: JSON_SCHEMA, maxDepth: 12});
+    if (!metadata || typeof metadata !== 'object' || Array.isArray(metadata)) {
+      throw new Error('se requiere un mapa YAML');
+    }
+    // YAML anchors share objects by reference. Reject them before schema validation.
+    const objects = new WeakSet<object>();
+    function check(value: unknown) {
+      if (value === null || typeof value !== 'object') return;
+      if (objects.has(value)) throw new Error('las referencias YAML compartidas no se admiten');
+      objects.add(value);
+      Object.values(value).forEach(check);
+    }
+    check(metadata);
+    return {metadata, body: input.slice(match[0].length)};
+  } catch (error) {
+    throw new ContentError('frontmatter', location, error instanceof Error ? error.message : String(error));
+  }
+}
+
+export function parseCard(input: string, location: string): Card {
+  const {metadata, body} = frontmatter(input, location);
+  if (body.trim()) throw new ContentError('frontmatter', location, 'el texto de ficha pertenece a su localización');
+  assertSchema<Card>(metadata, 'card', location);
+  return metadata;
+}
+
+const sections = new Map([
+  ['definición', 'definition'], ['definition', 'definition'],
+  ['para recordar', 'remember'], ['remember', 'remember'], ['to remember', 'remember'],
+  ['nota', 'note'], ['note', 'note'],
+]);
+
+export function parseCardLocalization(input: string, location: string): CardLocalization {
+  const {metadata, body} = frontmatter(input, location);
+  for (const field of ['definition', 'remember', 'notes']) {
+    if (Object.hasOwn(metadata, field)) throw new ContentError('frontmatter', location, `el campo ${field} va en el cuerpo`);
+  }
+
+  const headings = fromMarkdown(body).children.filter((node) => node.type === 'heading').filter(({depth}) => depth === 2);
+  if (!headings.length || body.slice(0, headings[0].position!.start.offset).trim()) {
+    throw new ContentError('markdown', location, 'el cuerpo debe comenzar con un encabezado de sección de nivel 2');
+  }
+  const fields: {definition?: string; remember?: string; notes: string[]} = {notes: []};
+  for (const [index, heading] of headings.entries()) {
+    const label = heading.children.length === 1 && heading.children[0].type === 'text'
+      ? heading.children[0].value.trim().toLowerCase() : '';
+    const field = sections.get(label);
+    const text = body.slice(heading.position!.end.offset, headings[index + 1]?.position!.start.offset).trim();
+    if (!field || !text) throw new ContentError('markdown', location, `sección desconocida o vacía: ${label}`);
+    if (field === 'note') fields.notes.push(text);
+    else if (field === 'definition' || field === 'remember') {
+      if (fields[field]) throw new ContentError('markdown', location, `sección repetida: ${label}`);
+      fields[field] = text;
+    }
+  }
+  const result = {...metadata, ...fields};
+  assertSchema<CardLocalization>(result, 'cardLocalization', location);
+  return result;
+}
+
+async function readText(path: string): Promise<string> {
+  try {
+    if (!(await lstat(path)).isFile()) throw new Error('se requiere un archivo regular');
+    return decoder.decode(await readFile(path));
+  } catch (error) {
+    throw new ContentError('input', path, error instanceof Error ? error.message : String(error));
+  }
+}
+
+async function parseJson(path: string): Promise<unknown> {
+  const input = await readText(path);
+  try {
+    return JSON.parse(input);
+  } catch {
+    throw new ContentError('input', path, 'JSON inválido');
+  }
+}
+
+async function readJson<T>(path: string, definition: SchemaName): Promise<T> {
+  const value = await parseJson(path);
+  assertSchema<T>(value, definition, path);
+  return value;
+}
+
+async function entries(path: string, optional = false): Promise<string[]> {
+  try {
+    if (!(await lstat(path)).isDirectory()) throw new ContentError('input', path, 'se requiere un directorio regular');
+    return (await readdir(path)).filter((name) => name !== '.DS_Store').sort();
+  } catch (error) {
+    if (optional && (error as NodeJS.ErrnoException).code === 'ENOENT') return [];
+    throw error;
+  }
+}
+
+function validName(value: string, pattern: RegExp, path: string): string {
+  if (!pattern.test(value)) throw new ContentError('input', path, `nombre de archivo o directorio inválido: ${value}`);
+  return value;
+}
+
+function requireMatch(value: string, expected: string, path: string) {
+  if (value !== expected) throw new ContentError('input', path, `la identidad declarada debe coincidir con ${expected}`);
+}
+
+async function readRecords<T>(dir: string, filename: string, name: SchemaName, optional = false): Promise<T[]> {
+  if (optional && !(await entries(dir)).includes(filename)) return [];
+  const path = join(dir, filename);
+  const records = await parseJson(path);
+  if (!Array.isArray(records)) throw new ContentError('schema', path, 'se requiere un arreglo');
+  return records.map((record: unknown, index) => {
+    assertSchema<T>(record, name, `${path}[${index}]`);
+    return record;
+  });
+}
+
+async function readDirectory<T>(dir: string, extension: '.json' | '.md', parse: (path: string, id: string) => Promise<T>) {
+  const records: T[] = [];
+  for (const name of await entries(dir, true)) {
+    if (!name.endsWith(extension)) throw new ContentError('input', join(dir, name), `se espera extensión ${extension}`);
+    const id = validName(name.slice(0, -extension.length), idPattern, dir);
+    records.push(await parse(join(dir, name), id));
+  }
+  return records;
+}
+
+async function readLanguage(path: string, id: string): Promise<LanguageBundle> {
+  const names = await entries(path);
+  const profilePath = join(path, 'profile.json');
+  const profile = await readJson<LanguageProfile>(profilePath, 'profile');
+  requireMatch(profile.id, id, profilePath);
+  const allowed = new Set(['profile.json', 'groups.json', 'concepts.json', 'mappings.json', 'sources.json',
+    'audio.json', 'groups', 'expressions', 'examples', 'locales', 'media']);
+  for (const name of names) {
+    if (!allowed.has(name)) throw new ContentError('input', join(path, name), 'entrada ajena al contrato');
+  }
+
+  const [groups, concepts, mappings, sources, audio, expressions, examples] = await Promise.all([
+    readRecords<Group>(path, 'groups.json', 'group', true),
+    readRecords<UniversalConcept>(path, 'concepts.json', 'concept', true),
+    readRecords<ConceptMapping>(path, 'mappings.json', 'mapping', true),
+    readRecords<Source>(path, 'sources.json', 'source', true),
+    readRecords<AudioAsset>(path, 'audio.json', 'audio', true),
+    readDirectory(join(path, 'expressions'), '.json', async (file, expressionId) => {
+      const expression = await readJson<Expression>(file, 'expression');
+      requireMatch(expression.id, expressionId, file);
+      requireMatch(expression.languageId, id, file);
+      return expression;
+    }),
+    readDirectory(join(path, 'examples'), '.json', async (file, exampleId) => {
+      const example = await readJson<Example>(file, 'example');
+      requireMatch(example.id, exampleId, file);
+      return example;
+    }),
+  ]);
+  const cards: Card[] = [];
+  const groupsPath = join(path, 'groups');
+  for (const groupName of await entries(groupsPath, true)) {
+    const groupId = validName(groupName, idPattern, groupsPath);
+    cards.push(...await readDirectory(join(groupsPath, groupId), '.md', async (file, cardId) => {
+      const card = parseCard(await readText(file), file);
+      requireMatch(card.id, cardId, file);
+      requireMatch(card.languageId, id, file);
+      requireMatch(card.groupId, groupId, file);
+      return card;
+    }));
+  }
+
+  const cardLocalizations: CardLocalization[] = [];
+  const expressionLocalizations: ExpressionLocalization[] = [];
+  const exampleLocalizations: ExampleLocalization[] = [];
+  const localesPath = join(path, 'locales');
+  for (const language of await entries(localesPath, true)) {
+    const locale = validName(language, localePattern, localesPath);
+    const folder = join(localesPath, locale);
+    for (const name of await entries(folder)) {
+      if (!['cards', 'expressions', 'examples'].includes(name)) {
+        throw new ContentError('input', join(folder, name), 'localización ajena al contrato');
+      }
+    }
+    cardLocalizations.push(...await readDirectory(join(folder, 'cards'), '.md', async (file, cardId) => {
+      const localized = parseCardLocalization(await readText(file), file);
+      requireMatch(localized.cardId, cardId, file);
+      requireMatch(localized.locale, locale, file);
+      return localized;
+    }));
+    expressionLocalizations.push(...await readDirectory(join(folder, 'expressions'), '.json', async (file, expressionId) => {
+      const localized = await readJson<ExpressionLocalization>(file, 'expressionLocalization');
+      requireMatch(localized.expressionId, expressionId, file);
+      requireMatch(localized.locale, locale, file);
+      return localized;
+    }));
+    exampleLocalizations.push(...await readDirectory(join(folder, 'examples'), '.json', async (file, exampleId) => {
+      const localized = await readJson<ExampleLocalization>(file, 'exampleLocalization');
+      requireMatch(localized.exampleId, exampleId, file);
+      requireMatch(localized.locale, locale, file);
+      return localized;
+    }));
+  }
+  return {profile, groups, concepts, mappings, cards, expressions, examples, sources, audio,
+    cardLocalizations, expressionLocalizations, exampleLocalizations};
+}
+
+export async function readContent(root: string): Promise<EditorialContent> {
+  await entries(root);
+  const manifest = await readJson<ContentManifest>(join(root, 'manifest.json'), 'manifest');
+  const curriculum = join(root, 'curriculum');
+  await entries(curriculum);
+  const [groups, concepts] = await Promise.all([
+    readRecords<Group>(curriculum, 'groups.json', 'group'),
+    readRecords<UniversalConcept>(curriculum, 'concepts.json', 'concept'),
+  ]);
+  const languages: LanguageBundle[] = [];
+  const languagesPath = join(root, 'languages');
+  for (const name of await entries(languagesPath, true)) {
+    const id = validName(name, idPattern, languagesPath);
+    languages.push(await readLanguage(join(languagesPath, id), id));
+  }
+  const ui: EditorialContent['ui'] = {};
+  const localesPath = join(root, 'locales');
+  for (const name of await entries(localesPath, true)) {
+    const locale = validName(name, localePattern, localesPath);
+    const folder = join(localesPath, locale);
+    await entries(folder);
+    ui[locale] = await readJson<Record<string, string>>(join(folder, 'ui.json'), 'ui');
+  }
+  return {...manifest, groups, concepts, languages, ui};
+}
+
+export async function verifyAudioFiles(root: string, content: EditorialContent) {
+  for (const {profile, audio} of content.languages) {
+    for (const asset of audio) {
+      let path = join(root, 'languages', profile.id);
+      const parts = asset.path.split('/');
+      try {
+        for (const segment of parts.slice(0, -1)) {
+          path = join(path, segment);
+          if (!(await lstat(path)).isDirectory()) throw new Error('el directorio debe ser regular');
+        }
+        path = join(path, parts.at(-1)!);
+        if (!(await lstat(path)).isFile()) throw new Error('se requiere un archivo de audio regular');
+        const digest = createHash('sha256').update(await readFile(path)).digest('hex');
+        if (digest !== asset.sha256) throw new Error('SHA-256 no coincide');
+      } catch (error) {
+        throw new ContentError('asset', path, error instanceof Error ? error.message : String(error));
+      }
+    }
+  }
+}
