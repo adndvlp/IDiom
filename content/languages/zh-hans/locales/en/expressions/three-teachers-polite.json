@@ -1,0 +1,30 @@
+{
+  "expressionId": "three-teachers-polite",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "three teachers",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "three",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "people, polite classifier",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "teacher",
+      "kind": "meaning"
+    }
+  ]
+}

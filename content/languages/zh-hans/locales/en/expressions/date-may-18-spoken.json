@@ -1,0 +1,30 @@
+{
+  "expressionId": "date-may-18-spoken",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "18 May",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "May",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "eighteen",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "day of the month",
+      "kind": "meaning"
+    }
+  ]
+}

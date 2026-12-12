@@ -1,0 +1,30 @@
+{
+  "expressionId": "one-kilo-of-rice",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "un kilo de arroz crudo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "uno",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "kilogramo",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "arroz crudo",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-xingqi",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "semana",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "semana",
+      "kind": "meaning"
+    }
+  ]
+}

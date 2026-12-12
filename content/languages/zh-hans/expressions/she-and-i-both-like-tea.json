@@ -1,0 +1,119 @@
+{
+  "id": "she-and-i-both-like-tea",
+  "languageId": "zh-hans",
+  "text": "我跟她都喜欢茶。",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Wǒ gēn tā dōu xǐhuan chá."
+    },
+    {
+      "system": "pinyin",
+      "value": "wǒ",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "gēn",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "tā",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "dōu",
+      "segmentIds": [
+        "s4"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "xǐhuan",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "chá",
+      "segmentIds": [
+        "s6"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "我",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "first-person-singular",
+      "features": {
+        "person": "first",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "跟",
+      "kind": "word",
+      "pos": "conjunction"
+    },
+    {
+      "id": "s3",
+      "text": "她",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "third-person-feminine",
+      "features": {
+        "person": "third",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s4",
+      "text": "都",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s5",
+      "text": "喜欢",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "like"
+    },
+    {
+      "id": "s6",
+      "text": "茶",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s7",
+      "text": "。",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cambridge-noun-coordination",
+    "pinyin-gbt-16159-2012",
+    "chingram-personal-pronouns",
+    "chingram-adverb-dou",
+    "msu-phone",
+    "msu-food-and-drink"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

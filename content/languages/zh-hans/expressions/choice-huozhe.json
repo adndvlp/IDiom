@@ -1,0 +1,34 @@
+{
+  "id": "choice-huozhe",
+  "languageId": "zh-hans",
+  "text": "或者",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "huòzhě"
+    },
+    {
+      "system": "pinyin",
+      "value": "huòzhě",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "或者",
+      "kind": "word",
+      "pos": "conjunction"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-huozhe-haishi",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

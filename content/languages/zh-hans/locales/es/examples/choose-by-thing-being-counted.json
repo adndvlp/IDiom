@@ -1,0 +1,8 @@
+{
+  "exampleId": "choose-by-thing-being-counted",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Escoger el clasificador según el referente",
+  "explanation": "Compara 件 para prendas con 条 para un pantalón. Después identifica qué clasificadores acompañan al papel, al gato, a los autos y a los docentes."
+}

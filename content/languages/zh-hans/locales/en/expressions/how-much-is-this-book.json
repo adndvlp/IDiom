@@ -1,0 +1,44 @@
+{
+  "expressionId": "how-much-is-this-book",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "How much is this book?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "this",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "classifier for books",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "book",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "how much or how many",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "money",
+      "kind": "meaning"
+    }
+  ]
+}

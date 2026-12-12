@@ -1,0 +1,61 @@
+{
+  "id": "date-may-18-spoken",
+  "languageId": "zh-hans",
+  "text": "五月十八号",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Wǔyuè shíbā hào"
+    },
+    {
+      "system": "pinyin",
+      "value": "Wǔyuè",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "shíbā",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "hào",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "五月",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s2",
+      "text": "十八",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s3",
+      "text": "号",
+      "kind": "word",
+      "pos": "noun"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-dates-times",
+    "pinyin-gbt-16159-2012",
+    "xinhua-pinyin-number-forms"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

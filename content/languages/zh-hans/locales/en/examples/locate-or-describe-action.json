@@ -1,0 +1,8 @@
+{
+  "exampleId": "locate-or-describe-action",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Locating a person and then an activity",
+  "explanation": "In 我今天在学校, 在学校 says where I am. In 我在教室里学习, 在教室里 says where I study."
+}

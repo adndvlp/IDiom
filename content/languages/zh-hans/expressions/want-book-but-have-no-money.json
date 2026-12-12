@@ -1,0 +1,163 @@
+{
+  "id": "want-book-but-have-no-money",
+  "languageId": "zh-hans",
+  "text": "我想买这本书，可是没有钱。",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Wǒ xiǎng mǎi zhè běn shū, kěshì méiyǒu qián."
+    },
+    {
+      "system": "pinyin",
+      "value": "wǒ",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "xiǎng",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "mǎi",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "zhè",
+      "segmentIds": [
+        "s4"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "běn",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "shū",
+      "segmentIds": [
+        "s6"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "kěshì",
+      "segmentIds": [
+        "s8"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "méiyǒu",
+      "segmentIds": [
+        "s9"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "qián",
+      "segmentIds": [
+        "s10"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "我",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "first-person-singular",
+      "features": {
+        "person": "first",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "想",
+      "kind": "word",
+      "pos": "auxiliary"
+    },
+    {
+      "id": "s3",
+      "text": "买",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "buy-sell"
+    },
+    {
+      "id": "s4",
+      "text": "这",
+      "kind": "word",
+      "pos": "pronoun"
+    },
+    {
+      "id": "s5",
+      "text": "本",
+      "kind": "word",
+      "pos": "classifier",
+      "lemmaId": "classifier-book"
+    },
+    {
+      "id": "s6",
+      "text": "书",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s7",
+      "text": "，",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s8",
+      "text": "可是",
+      "kind": "word",
+      "pos": "conjunction"
+    },
+    {
+      "id": "s9",
+      "text": "没有",
+      "kind": "word",
+      "pos": "verb"
+    },
+    {
+      "id": "s10",
+      "text": "钱",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s11",
+      "text": "。",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-contrast-conjunctions",
+    "pinyin-gbt-16159-2012",
+    "chingram-personal-pronouns",
+    "chingram-modal-terminology",
+    "gf-0025-2021-word-forms",
+    "msu-characters",
+    "chingram-noun-classifiers",
+    "msu-finals",
+    "chingram-aspect-le",
+    "chingram-amounts-money"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

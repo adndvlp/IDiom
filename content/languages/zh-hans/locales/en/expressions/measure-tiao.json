@@ -1,0 +1,16 @@
+{
+  "expressionId": "measure-tiao",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "long objects and some garments",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "long objects and some garments",
+      "kind": "function"
+    }
+  ]
+}

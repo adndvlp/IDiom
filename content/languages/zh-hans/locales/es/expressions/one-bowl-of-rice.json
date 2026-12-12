@@ -1,0 +1,30 @@
+{
+  "expressionId": "one-bowl-of-rice",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "un tazón de arroz cocido",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "uno",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "tazón de",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "arroz cocido",
+      "kind": "meaning"
+    }
+  ]
+}

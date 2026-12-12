@@ -1,0 +1,116 @@
+{
+  "id": "they-each-have-a-book",
+  "languageId": "zh-hans",
+  "text": "他们各有一本书。",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Tāmen gè yǒu yī běn shū."
+    },
+    {
+      "system": "pinyin",
+      "value": "tāmen",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "gè",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "yǒu",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "yī",
+      "segmentIds": [
+        "s4"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "běn",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "shū",
+      "segmentIds": [
+        "s6"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "他们",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "third-person-plural",
+      "features": {
+        "person": "third",
+        "number": "plural"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "各",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s3",
+      "text": "有",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "have"
+    },
+    {
+      "id": "s4",
+      "text": "一",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s5",
+      "text": "本",
+      "kind": "word",
+      "pos": "classifier",
+      "lemmaId": "classifier-book"
+    },
+    {
+      "id": "s6",
+      "text": "书",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s7",
+      "text": "。",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-terminology",
+    "pinyin-gbt-16159-2012",
+    "chingram-personal-pronouns",
+    "msu-family-occupations",
+    "chingram-numerals",
+    "chingram-noun-classifiers",
+    "msu-finals"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

@@ -1,0 +1,102 @@
+{
+  "id": "how-many-books-have-you",
+  "languageId": "zh-hans",
+  "text": "你有几本书？",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Nǐ yǒu jǐ běn shū?"
+    },
+    {
+      "system": "pinyin",
+      "value": "nǐ",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "yǒu",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "jǐ",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "běn",
+      "segmentIds": [
+        "s4"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "shū",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "你",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "second-person-singular",
+      "features": {
+        "person": "second",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "有",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "have"
+    },
+    {
+      "id": "s3",
+      "text": "几",
+      "kind": "word",
+      "pos": "pronoun"
+    },
+    {
+      "id": "s4",
+      "text": "本",
+      "kind": "word",
+      "pos": "classifier",
+      "lemmaId": "classifier-book"
+    },
+    {
+      "id": "s5",
+      "text": "书",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s6",
+      "text": "？",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-ji-duoshao",
+    "pinyin-gbt-16159-2012",
+    "chingram-personal-pronouns",
+    "msu-family-occupations",
+    "chingram-noun-classifiers",
+    "msu-finals"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "distribute-books",
+  "expressionIds": [
+    "every-student-has-books",
+    "they-each-have-a-book"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "chingram-adverb-dou"
+  ],
+  "revision": 1
+}

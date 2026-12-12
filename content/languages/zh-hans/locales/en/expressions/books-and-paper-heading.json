@@ -1,0 +1,30 @@
+{
+  "expressionId": "books-and-paper-heading",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "books and paper",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "book",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "and",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "paper",
+      "kind": "meaning"
+    }
+  ]
+}

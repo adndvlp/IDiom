@@ -1,0 +1,30 @@
+{
+  "expressionId": "one-pair-of-trousers",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "un pantalón",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "uno",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "objetos alargados y ciertas prendas",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "pantalón",
+      "kind": "meaning"
+    }
+  ]
+}

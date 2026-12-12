@@ -1,0 +1,14 @@
+{
+  "id": "read-year-month-day",
+  "expressionIds": [
+    "date-2026-may-18",
+    "date-may-18-spoken",
+    "word-xingqiyi",
+    "word-xingqi"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "chingram-dates-times"
+  ],
+  "revision": 1
+}

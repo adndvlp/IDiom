@@ -1,0 +1,34 @@
+{
+  "id": "word-xingqiyi",
+  "languageId": "zh-hans",
+  "text": "星期一",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Xīngqīyī"
+    },
+    {
+      "system": "pinyin",
+      "value": "Xīngqīyī",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "星期一",
+      "kind": "word",
+      "pos": "noun"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "xinhua-pinyin-number-forms",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

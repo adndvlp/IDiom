@@ -1,0 +1,13 @@
+{
+  "id": "classify-spatial-relationships",
+  "expressionIds": [
+    "study-in-the-classroom",
+    "from-home-to-school",
+    "i-go-to-school-with-her"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "chingram-zai-time-place"
+  ],
+  "revision": 1
+}

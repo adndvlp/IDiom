@@ -1,0 +1,65 @@
+{
+  "id": "walk-forward",
+  "languageId": "zh-hans",
+  "text": "往前走。",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Wǎng qián zǒu."
+    },
+    {
+      "system": "pinyin",
+      "value": "wǎng",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "qián",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "zǒu",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "往",
+      "kind": "word",
+      "pos": "adposition"
+    },
+    {
+      "id": "s2",
+      "text": "前",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s3",
+      "text": "走",
+      "kind": "word",
+      "pos": "verb"
+    },
+    {
+      "id": "s4",
+      "text": "。",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "montreal-directional-prepositions",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

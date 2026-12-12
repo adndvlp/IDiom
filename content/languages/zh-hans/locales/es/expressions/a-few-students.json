@@ -1,0 +1,30 @@
+{
+  "expressionId": "a-few-students",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "unos cuantos estudiantes",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "unos cuantos",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "clasificador general",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "estudiante",
+      "kind": "meaning"
+    }
+  ]
+}

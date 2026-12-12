@@ -1251,3 +1251,17 @@ B03b incorpora 17 fichas en español e inglés. B03 reúne 34 de sus 67 fichas p
 | Tiempo, aspecto y modalidad (2) | `tense-aspect-mood-overview`, `time-reference` |
 
 `clock-time` se adelanta a B03b porque `time-place-order` la requiere antes de `time-adverbs` y `time-reference`. Los ejemplos reutilizan los libros, la escuela y el té de los bloques anteriores para practicar la descripción, la frecuencia, el alcance de 都 y el orden de tiempo y lugar. [Registro de B03b](../verification/P12-zh-hans-B03b.md).
+
+## 16. Entrega editorial B03c
+
+B03c incorpora 20 fichas en español e inglés. El bloque B03 reúne 54 de 67 fichas y el perfil de mandarín acumula 146 borradores. Se añaden al perfil los grupos `adpositions` y `conjunctions`, cada uno con su introducción.
+
+| Grupo | Fichas de B03c |
+| --- | --- |
+| Números y cantidad (7) | `numbers-large`, `classifier-objects`, `measure-units`, `ordinal-numbers`, `money-price`, `dates-calendar`, `phone-digits` |
+| Afirmación, negación e interrogación (2) | `question-quantity`, `question-alternative` |
+| Determinación (2) | `quantifier-some`, `each-every` |
+| Relaciones (5) | `adpositions-overview`, `locative-coverb`, `localizers`, `origin-destination`, `with-coverb` |
+| Conectores (4) | `conjunctions-overview`, `and-nouns`, `or-choice`, `contrast-but` |
+
+Las preguntas de cantidad se incorporan junto con los clasificadores y los precios. `question-alternative` se incorpora como prerrequisito de `or-choice`. Los ejemplos distinguen cantidades y secuencias de dígitos, cuentan con recipientes y medidas de peso y reutilizan expresiones de la escuela para explicar ubicación, dirección y compañía. [Registro de B03c](../verification/P12-zh-hans-B03c.md).

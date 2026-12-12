@@ -1,0 +1,46 @@
+{
+  "expressionId": "i-buy-some-books",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Compro algunos libros.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "yo / me",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "comprar",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "algunos o algo de",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "libro",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "yìxiē en habla",
+      "note": "En 一些 se oye yì ante xiē, de primer tono."
+    }
+  ]
+}

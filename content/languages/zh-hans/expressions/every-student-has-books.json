@@ -1,0 +1,110 @@
+{
+  "id": "every-student-has-books",
+  "languageId": "zh-hans",
+  "text": "每个学生都有书。",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Měi gè xuésheng dōu yǒu shū."
+    },
+    {
+      "system": "pinyin",
+      "value": "měi",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "gè",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "xuésheng",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "dōu",
+      "segmentIds": [
+        "s4"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "yǒu",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "shū",
+      "segmentIds": [
+        "s6"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "每",
+      "kind": "word",
+      "pos": "determiner"
+    },
+    {
+      "id": "s2",
+      "text": "个",
+      "kind": "word",
+      "pos": "classifier"
+    },
+    {
+      "id": "s3",
+      "text": "学生",
+      "kind": "word",
+      "pos": "noun",
+      "lemmaId": "student"
+    },
+    {
+      "id": "s4",
+      "text": "都",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s5",
+      "text": "有",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "have"
+    },
+    {
+      "id": "s6",
+      "text": "书",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s7",
+      "text": "。",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-adverb-dou",
+    "pinyin-gbt-16159-2012",
+    "chingram-terminology",
+    "chingram-noun-classifiers",
+    "msu-family-occupations",
+    "msu-finals"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "question-how-many-duoshao",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "cuánto o cuántos",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cuánto o cuántos",
+      "kind": "meaning"
+    }
+  ]
+}

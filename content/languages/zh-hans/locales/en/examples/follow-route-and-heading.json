@@ -1,0 +1,8 @@
+{
+  "exampleId": "follow-route-and-heading",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Separating endpoints from direction",
+  "explanation": "从家 marks the starting point and 到学校 the destination. 往前 and 向左 describe which way to move."
+}

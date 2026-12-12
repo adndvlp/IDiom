@@ -1,0 +1,138 @@
+{
+  "id": "busy-but-want-to-go",
+  "languageId": "zh-hans",
+  "text": "我很忙，但是我想去。",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Wǒ hěn máng, dànshì wǒ xiǎng qù."
+    },
+    {
+      "system": "pinyin",
+      "value": "wǒ",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "hěn",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "máng",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "dànshì",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "wǒ",
+      "segmentIds": [
+        "s6"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "xiǎng",
+      "segmentIds": [
+        "s7"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "qù",
+      "segmentIds": [
+        "s8"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "我",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "first-person-singular",
+      "features": {
+        "person": "first",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "很",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s3",
+      "text": "忙",
+      "kind": "word",
+      "pos": "adjective",
+      "lemmaId": "quality-adjectives"
+    },
+    {
+      "id": "s4",
+      "text": "，",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s5",
+      "text": "但是",
+      "kind": "word",
+      "pos": "conjunction"
+    },
+    {
+      "id": "s6",
+      "text": "我",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "first-person-singular",
+      "features": {
+        "person": "first",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s7",
+      "text": "想",
+      "kind": "word",
+      "pos": "auxiliary"
+    },
+    {
+      "id": "s8",
+      "text": "去",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "go"
+    },
+    {
+      "id": "s9",
+      "text": "。",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-contrast-conjunctions",
+    "pinyin-gbt-16159-2012",
+    "chingram-personal-pronouns",
+    "chingram-degree-adverbs",
+    "chingram-modal-terminology",
+    "msu-daily-actions"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

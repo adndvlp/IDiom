@@ -1,0 +1,47 @@
+{
+  "id": "next-to-the-table",
+  "languageId": "zh-hans",
+  "text": "桌子旁边",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "zhuōzi pángbiān"
+    },
+    {
+      "system": "pinyin",
+      "value": "zhuōzi",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "pángbiān",
+      "segmentIds": [
+        "s2"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "桌子",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s2",
+      "text": "旁边",
+      "kind": "word",
+      "pos": "noun"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-location-words",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

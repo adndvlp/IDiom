@@ -899,5 +899,191 @@
     "order": 1,
     "kind": "rule",
     "intent": "Referencia temporal sin conjugación"
+  },
+  {
+    "id": "numbers-large",
+    "groupId": "numbers-quantity",
+    "prerequisites": [
+      "zh-hans/numbers-quantity/numbers-to-99"
+    ],
+    "order": 8,
+    "kind": "rule",
+    "intent": "Centenas, miles, 万 y 亿"
+  },
+  {
+    "id": "classifier-objects",
+    "groupId": "numbers-quantity",
+    "prerequisites": [
+      "zh-hans/numbers-quantity/classifier-general"
+    ],
+    "order": 9,
+    "kind": "rule",
+    "intent": "Clasificadores para objetos, animales y personas"
+  },
+  {
+    "id": "measure-units",
+    "groupId": "numbers-quantity",
+    "prerequisites": [
+      "zh-hans/numbers-quantity/classifier-general",
+      "zh-hans/nouns/water"
+    ],
+    "order": 10,
+    "kind": "rule",
+    "intent": "Recipientes y medidas con 杯、瓶、碗、斤 y 公斤"
+  },
+  {
+    "id": "ordinal-numbers",
+    "groupId": "numbers-quantity",
+    "prerequisites": [
+      "zh-hans/numbers-quantity/numbers-to-99"
+    ],
+    "order": 11,
+    "kind": "rule",
+    "intent": "Ordinales con 第"
+  },
+  {
+    "id": "money-price",
+    "groupId": "numbers-quantity",
+    "prerequisites": [
+      "zh-hans/numbers-quantity/numbers-to-99"
+    ],
+    "order": 12,
+    "kind": "rule",
+    "intent": "Precios en yuanes, jiao y fen"
+  },
+  {
+    "id": "dates-calendar",
+    "groupId": "numbers-quantity",
+    "prerequisites": [
+      "zh-hans/numbers-quantity/numbers-large"
+    ],
+    "order": 13,
+    "kind": "rule",
+    "intent": "Fechas, años, meses y días de la semana"
+  },
+  {
+    "id": "phone-digits",
+    "groupId": "numbers-quantity",
+    "prerequisites": [
+      "zh-hans/numbers-quantity/numbers-zero-ten"
+    ],
+    "order": 14,
+    "kind": "rule",
+    "intent": "Dígitos para teléfonos y habitaciones"
+  },
+  {
+    "id": "question-quantity",
+    "groupId": "polarity-questions",
+    "prerequisites": [
+      "zh-hans/polarity-questions/question-words",
+      "zh-hans/numbers-quantity/age-sui"
+    ],
+    "order": 7,
+    "kind": "rule",
+    "intent": "Preguntar por cantidad con 几、多少 y 多大"
+  },
+  {
+    "id": "question-alternative",
+    "groupId": "polarity-questions",
+    "prerequisites": [
+      "zh-hans/polarity-questions/question-ma",
+      "zh-hans/polarity-questions/question-words"
+    ],
+    "order": 8,
+    "kind": "rule",
+    "intent": "Preguntas de elección con 还是"
+  },
+  {
+    "id": "quantifier-some",
+    "groupId": "determiners",
+    "prerequisites": [
+      "zh-hans/numbers-quantity/classifier-general"
+    ],
+    "order": 5,
+    "kind": "rule",
+    "intent": "Algunos, algo de y unos cuantos"
+  },
+  {
+    "id": "each-every",
+    "groupId": "determiners",
+    "prerequisites": [
+      "zh-hans/numbers-quantity/classifier-general",
+      "zh-hans/adverbs/all-adverb"
+    ],
+    "order": 6,
+    "kind": "rule",
+    "intent": "Distribución con 每 y 各"
+  },
+  {
+    "id": "locative-coverb",
+    "groupId": "adpositions",
+    "prerequisites": [
+      "zh-hans/sentences/time-place-order"
+    ],
+    "order": 1,
+    "kind": "rule",
+    "intent": "Lugar de una acción con 在"
+  },
+  {
+    "id": "localizers",
+    "groupId": "adpositions",
+    "prerequisites": [
+      "zh-hans/sentences/locative-predicate"
+    ],
+    "order": 2,
+    "kind": "rule",
+    "intent": "Localizadores después del nombre"
+  },
+  {
+    "id": "origin-destination",
+    "groupId": "adpositions",
+    "prerequisites": [
+      "verbs/go",
+      "zh-hans/verbs/come",
+      "zh-hans/adpositions/locative-coverb"
+    ],
+    "order": 3,
+    "kind": "rule",
+    "intent": "Origen, destino y dirección con 从、到、往 y 向"
+  },
+  {
+    "id": "with-coverb",
+    "groupId": "adpositions",
+    "prerequisites": [
+      "zh-hans/sentences/basic-svo"
+    ],
+    "order": 4,
+    "kind": "rule",
+    "intent": "Compañía con 跟 y 和"
+  },
+  {
+    "id": "and-nouns",
+    "groupId": "conjunctions",
+    "prerequisites": [
+      "zh-hans/sentences/basic-svo"
+    ],
+    "order": 1,
+    "kind": "rule",
+    "intent": "Coordinación de nombres con 和、跟 y 与"
+  },
+  {
+    "id": "or-choice",
+    "groupId": "conjunctions",
+    "prerequisites": [
+      "zh-hans/polarity-questions/question-alternative"
+    ],
+    "order": 2,
+    "kind": "rule",
+    "intent": "Alternativas con 或者、或 y 还是"
+  },
+  {
+    "id": "contrast-but",
+    "groupId": "conjunctions",
+    "prerequisites": [
+      "zh-hans/sentences/basic-svo"
+    ],
+    "order": 3,
+    "kind": "rule",
+    "intent": "Contraste con 但是、可是 y 不过"
   }
 ]

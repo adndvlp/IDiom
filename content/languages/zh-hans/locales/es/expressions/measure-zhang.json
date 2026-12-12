@@ -1,0 +1,16 @@
+{
+  "expressionId": "measure-zhang",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "objetos extendidos o planos",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "objetos extendidos o planos",
+      "kind": "function"
+    }
+  ]
+}

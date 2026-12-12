@@ -1,0 +1,16 @@
+{
+  "expressionId": "digit-yao",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "uno, al dictar dígitos",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "uno, al dictar dígitos",
+      "kind": "meaning"
+    }
+  ]
+}

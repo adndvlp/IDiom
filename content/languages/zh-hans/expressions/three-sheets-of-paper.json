@@ -1,0 +1,62 @@
+{
+  "id": "three-sheets-of-paper",
+  "languageId": "zh-hans",
+  "text": "三张纸",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "sān zhāng zhǐ"
+    },
+    {
+      "system": "pinyin",
+      "value": "sān",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "zhāng",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "zhǐ",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "三",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s2",
+      "text": "张",
+      "kind": "word",
+      "pos": "classifier"
+    },
+    {
+      "id": "s3",
+      "text": "纸",
+      "kind": "word",
+      "pos": "noun"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-noun-classifiers",
+    "pinyin-gbt-16159-2012",
+    "chingram-numerals",
+    "gf-0025-2021-word-forms"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

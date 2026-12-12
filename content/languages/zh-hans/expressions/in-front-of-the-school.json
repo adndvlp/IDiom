@@ -1,0 +1,49 @@
+{
+  "id": "in-front-of-the-school",
+  "languageId": "zh-hans",
+  "text": "学校前面",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "xuéxiào qiánmiàn"
+    },
+    {
+      "system": "pinyin",
+      "value": "xuéxiào",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "qiánmiàn",
+      "segmentIds": [
+        "s2"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "学校",
+      "kind": "word",
+      "pos": "noun",
+      "lemmaId": "school"
+    },
+    {
+      "id": "s2",
+      "text": "前面",
+      "kind": "word",
+      "pos": "noun"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-location-words",
+    "pinyin-gbt-16159-2012",
+    "msu-daily-actions"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

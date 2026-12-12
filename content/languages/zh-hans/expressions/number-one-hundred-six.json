@@ -1,0 +1,60 @@
+{
+  "id": "number-one-hundred-six",
+  "languageId": "zh-hans",
+  "text": "一百零六",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "yībǎi líng liù"
+    },
+    {
+      "system": "pinyin",
+      "value": "yībǎi",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "líng",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "liù",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "一百",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s2",
+      "text": "零",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s3",
+      "text": "六",
+      "kind": "word",
+      "pos": "numeral"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-numerals",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "two-cups-of-tea",
+  "languageId": "zh-hans",
+  "text": "两杯茶",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "liǎng bēi chá"
+    },
+    {
+      "system": "pinyin",
+      "value": "liǎng",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "bēi",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "chá",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "两",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s2",
+      "text": "杯",
+      "kind": "word",
+      "pos": "classifier"
+    },
+    {
+      "id": "s3",
+      "text": "茶",
+      "kind": "word",
+      "pos": "noun"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-noun-classifiers",
+    "pinyin-gbt-16159-2012",
+    "chingram-numerals",
+    "msu-food-and-drink"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

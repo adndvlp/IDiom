@@ -1,0 +1,74 @@
+{
+  "id": "price-three-kuai-five-mao",
+  "languageId": "zh-hans",
+  "text": "三块五毛",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "sān kuài wǔ máo"
+    },
+    {
+      "system": "pinyin",
+      "value": "sān",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "kuài",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "wǔ",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "máo",
+      "segmentIds": [
+        "s4"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "三",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s2",
+      "text": "块",
+      "kind": "word",
+      "pos": "classifier"
+    },
+    {
+      "id": "s3",
+      "text": "五",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s4",
+      "text": "毛",
+      "kind": "word",
+      "pos": "classifier"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-amounts-money",
+    "pinyin-gbt-16159-2012",
+    "chingram-numerals"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

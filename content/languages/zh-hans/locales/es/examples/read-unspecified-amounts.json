@@ -1,0 +1,8 @@
+{
+  "exampleId": "read-unspecified-amounts",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Una cantidad abierta y un número exacto",
+  "explanation": "一些书 expresa una cantidad abierta. 有些学生 señala a una parte del grupo. 几个学生 sugiere unos cuantos en este contexto. 六个学生 fija la cantidad en seis."
+}

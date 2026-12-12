@@ -1,0 +1,100 @@
+{
+  "id": "study-in-the-classroom",
+  "languageId": "zh-hans",
+  "text": "我在教室里学习。",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Wǒ zài jiàoshì li xuéxí."
+    },
+    {
+      "system": "pinyin",
+      "value": "wǒ",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "zài",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "jiàoshì",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "li",
+      "segmentIds": [
+        "s4"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "xuéxí",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "我",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "first-person-singular",
+      "features": {
+        "person": "first",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "在",
+      "kind": "word",
+      "pos": "adposition"
+    },
+    {
+      "id": "s3",
+      "text": "教室",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s4",
+      "text": "里",
+      "kind": "word",
+      "pos": "adposition"
+    },
+    {
+      "id": "s5",
+      "text": "学习",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "study-work"
+    },
+    {
+      "id": "s6",
+      "text": "。",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-zai-time-place",
+    "pinyin-gbt-16159-2012",
+    "chingram-personal-pronouns",
+    "gf-0025-2021-word-forms",
+    "chingram-location-words"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

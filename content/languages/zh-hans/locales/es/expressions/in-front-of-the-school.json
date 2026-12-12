@@ -1,0 +1,23 @@
+{
+  "expressionId": "in-front-of-the-school",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "delante de la escuela",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "escuela",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "delante",
+      "kind": "meaning"
+    }
+  ]
+}

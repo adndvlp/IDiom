@@ -1,0 +1,34 @@
+{
+  "id": "ten-thousand-unit",
+  "languageId": "zh-hans",
+  "text": "一万",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "yīwàn"
+    },
+    {
+      "system": "pinyin",
+      "value": "yīwàn",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "一万",
+      "kind": "word",
+      "pos": "numeral"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-numerals",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

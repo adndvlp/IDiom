@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-xingqi",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "week",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "week",
+      "kind": "meaning"
+    }
+  ]
+}

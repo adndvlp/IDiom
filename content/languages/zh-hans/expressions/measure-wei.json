@@ -1,0 +1,34 @@
+{
+  "id": "measure-wei",
+  "languageId": "zh-hans",
+  "text": "位",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "wèi"
+    },
+    {
+      "system": "pinyin",
+      "value": "wèi",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "位",
+      "kind": "word",
+      "pos": "classifier"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-noun-classifiers",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

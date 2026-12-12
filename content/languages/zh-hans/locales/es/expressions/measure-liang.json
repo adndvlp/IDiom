@@ -1,0 +1,16 @@
+{
+  "expressionId": "measure-liang",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "vehículos con ruedas",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "vehículos con ruedas",
+      "kind": "function"
+    }
+  ]
+}

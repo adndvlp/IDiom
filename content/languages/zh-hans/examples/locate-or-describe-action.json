@@ -1,0 +1,13 @@
+{
+  "id": "locate-or-describe-action",
+  "expressionIds": [
+    "i-am-at-school-today",
+    "study-in-the-classroom",
+    "i-study-at-school-tomorrow"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "chingram-zai-time-place"
+  ],
+  "revision": 1
+}

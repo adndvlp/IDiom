@@ -650,5 +650,143 @@
     "checkedAt": "2026-12-12",
     "scope": "Diferencia entre el desarrollo o presentación de un hecho y su ubicación temporal.",
     "evidence": "Introducción del capítulo consultada como referencia para la ficha introductoria."
+  },
+  {
+    "id": "chingram-ordinal-numbers",
+    "title": "Ordinal number",
+    "url": "https://chingram.upol.cz/grammar/ordinal-number",
+    "author": "ChinGram / Palacký University Olomouc",
+    "checkedAt": "2026-12-12",
+    "scope": "Formación con 第, segundo con 二 y posición del clasificador.",
+    "evidence": "Sección de estructura y guía docente consultadas. Ortografía cotejada con GB/T 16159-2012 §6.1.5.4."
+  },
+  {
+    "id": "xinhua-pinyin-number-forms",
+    "title": "新华拼写词典 — 数词和量词",
+    "url": "https://pinyin.info/readings/xinhua_pinxie_cidian/b03_numbers_classifiers.html",
+    "author": "Xinhua Pinyin Cidian, extracto alojado en Pinyin.info",
+    "checkedAt": "2026-12-12",
+    "scope": "Escritura del año, día, mes y día de la semana en pinyin.",
+    "evidence": "Secciones de calendario y numerales consultadas. Fecha y ejemplos propios."
+  },
+  {
+    "id": "fujian-weights-measures",
+    "title": "农村社会经济综合统计报表制度",
+    "url": "https://tjj.fujian.gov.cn/xxgk/zdff/202410/P020241024592998124217.pdf#page=93",
+    "author": "Fujian Provincial Bureau of Statistics",
+    "checkedAt": "2026-12-12",
+    "scope": "Equivalencias de masa entre 市斤, 公斤 y gramos.",
+    "evidence": "Apéndice de equivalencias consultado. El alcance es China continental."
+  },
+  {
+    "id": "chingram-amounts-money",
+    "title": "Amounts of money",
+    "url": "https://chingram.upol.cz/grammar/amounts-of-money",
+    "author": "ChinGram / Palacký University Olomouc",
+    "checkedAt": "2026-12-12",
+    "scope": "Unidades monetarias, variantes coloquiales y preguntas de precio.",
+    "evidence": "Descripción de 元/块, 角/毛 y 分 consultada. Los importes son ejemplos didácticos."
+  },
+  {
+    "id": "china-rmb-denominations",
+    "title": "中华人民共和国人民币管理条例",
+    "url": "https://big5.www.gov.cn/gate/big5/www.gov.cn/gongbao/content/2019/content_5468922.htm",
+    "author": "Consejo de Estado de China",
+    "checkedAt": "2026-12-12",
+    "scope": "Denominaciones de yuan, jiao y fen.",
+    "evidence": "Artículo 4 consultado como referencia de las unidades."
+  },
+  {
+    "id": "mit-wheatley-phone-digits",
+    "title": "Learning Chinese: A Foundation Course in Mandarin — Unit 3",
+    "url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/7413ef603a88dea457928c1f6f8230bc_MITRES_21G_003S11_unit03.pdf#page=27",
+    "author": "Julian K. Wheatley / MIT OpenCourseWare",
+    "checkedAt": "2026-12-12",
+    "scope": "Lectura de números telefónicos con líng y yāo en China continental.",
+    "evidence": "Página 27 del PDF. Secuencias didácticas creadas para IDiom.",
+    "edition": "2007, OCW 2011",
+    "license": "CC BY-NC-SA 4.0 general de OCW, con excepciones. Consulta solamente."
+  },
+  {
+    "id": "chingram-ji-duoshao",
+    "title": "Interrogative pronouns jǐ 几 and duōshao 多少 — Teacher’s Guide",
+    "url": "https://chingram.upol.cz/grammar/interrogative-pronouns-ji-%E5%87%A0-%E5%B9%BE-and-duoshao-%E5%A4%9A%E5%B0%91-how-many/teachers-guide-interrogative-pronouns-%E5%87%A0-%E5%B9%BE-and-%E5%A4%9A%E5%B0%91",
+    "author": "ChinGram / Palacký University Olomouc",
+    "checkedAt": "2026-12-12",
+    "scope": "Cantidad esperada con 几 y 多少, y uso del clasificador.",
+    "evidence": "Secciones de uso y errores de aprendizaje consultadas. Preguntas propias."
+  },
+  {
+    "id": "chingram-huozhe-haishi",
+    "title": "Comparison between the conjunctions huòzhě 或者 and háishi 还是",
+    "url": "https://chingram.upol.cz/grammar/comparison-conjunctions-huozhe-%E6%88%96%E8%80%85-and-haishi-%E8%BF%98-%E6%98%AF-or",
+    "author": "ChinGram / Palacký University Olomouc",
+    "checkedAt": "2026-12-12",
+    "scope": "Enunciados con 或者 y preguntas de elección con 还是.",
+    "evidence": "Comparación consultada. Las fichas se centran en el patrón básico de pregunta directa."
+  },
+  {
+    "id": "ucl-mandarin-quantifiers",
+    "title": "Mandarin A-Level Book 1 — Quantifiers",
+    "url": "https://ci.ioe.ac.uk/wp-content/uploads/2023/09/Mandarin-A-Level-Book-1.pdf#page=52",
+    "author": "IOE, University College London",
+    "checkedAt": "2026-12-12",
+    "scope": "Lectura de 一些 y 几 con clasificador.",
+    "evidence": "Explicación de 一些 y 几 consultada. La construcción 有些学生 aparece en el informe de la Shanghai University of Traditional Chinese Medicine sobre escritura de caracteres."
+  },
+  {
+    "id": "chingram-terminology",
+    "title": "Terminology — Indefinite pronouns and prepositions",
+    "url": "https://chingram.upol.cz/terminology",
+    "author": "ChinGram / Palacký University Olomouc",
+    "checkedAt": "2026-12-12",
+    "scope": "Distribución de 每 y 各. Función de las adposiciones y sus complementos.",
+    "evidence": "Entradas terminológicas consultadas. El alcance de 都 se cotejó en su ficha particular."
+  },
+  {
+    "id": "chingram-cong-origin",
+    "title": "Preposition cóng 从 “from; since”",
+    "url": "https://chingram.upol.cz/grammar/preposition-cong-%E4%BB%8E-from-since",
+    "author": "ChinGram / Palacký University Olomouc",
+    "checkedAt": "2026-12-12",
+    "scope": "Origen con 从 y extremo con 到.",
+    "evidence": "Secciones de origen y combinación con 到 consultadas."
+  },
+  {
+    "id": "montreal-directional-prepositions",
+    "title": "Frame Semantics for the field of climate change: Discovering frames based on Chinese and English terms",
+    "url": "https://olst.ling.umontreal.ca/static/pdf/Zheng_Ying_2021_memoire-FINAL.pdf#page=122",
+    "author": "Ying Zheng / Université de Montréal",
+    "checkedAt": "2026-12-12",
+    "scope": "Dirección con 往 y 向 antes de verbos de movimiento.",
+    "evidence": "Página 122 del PDF consultada. Indicaciones de recorrido propias.",
+    "edition": "2021"
+  },
+  {
+    "id": "chingram-gen-companion",
+    "title": "Preposition gēn 跟 “with”",
+    "url": "https://chingram.upol.cz/grammar/preposition-gen-%E8%B7%9Fwith",
+    "author": "ChinGram / Palacký University Olomouc",
+    "checkedAt": "2026-12-12",
+    "scope": "Compañía con 跟 y contraste entre preposición y coordinación.",
+    "evidence": "Funciones de compañía cotejadas con la gramática de referencia de Cambridge para 和."
+  },
+  {
+    "id": "cambridge-noun-coordination",
+    "title": "A Reference Grammar of Chinese — Coordinators",
+    "url": "https://api.pageplace.de/preview/DT0400.9781316396872_A26660948/preview-9781316396872_A26660948.pdf#page=55",
+    "author": "Cambridge University Press & Assessment, extracto editorial",
+    "checkedAt": "2026-12-12",
+    "scope": "Coordinación de nombres con 和, 跟 y 与. Diferencias de registro.",
+    "evidence": "Apartado de conectores consultado. Enunciados y título de práctica propios."
+  },
+  {
+    "id": "chingram-contrast-conjunctions",
+    "title": "Sentence with suīrán, dànshì, kěshì and búguò",
+    "url": "https://chingram.upol.cz/grammar/conjunctions-danshi-%E4%BD%86%E6%98%AF-keshi-%E5%8F%AF%E6%98%AF-and-buguo-%E4%B8%8D%E8%BF%87-but-however-and-the-construction-suirandanshi-%E8%99%BD",
+    "author": "ChinGram / Palacký University Olomouc",
+    "checkedAt": "2026-12-12",
+    "scope": "Usos de 但是, 可是 y 不过 y diferencia de registro.",
+    "evidence": "Sección de conectores en el segundo enunciado consultada. La lectura de cita de 不 sigue la convención de pinyin del perfil."
   }
 ]

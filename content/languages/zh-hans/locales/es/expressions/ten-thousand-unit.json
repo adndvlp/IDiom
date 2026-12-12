@@ -1,0 +1,16 @@
+{
+  "expressionId": "ten-thousand-unit",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "diez mil",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "diez mil",
+      "kind": "meaning"
+    }
+  ]
+}

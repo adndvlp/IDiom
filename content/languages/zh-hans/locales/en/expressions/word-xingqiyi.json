@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-xingqiyi",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Monday",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Monday",
+      "kind": "meaning"
+    }
+  ]
+}

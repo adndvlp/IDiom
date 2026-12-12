@@ -1,0 +1,34 @@
+{
+  "id": "digit-yao",
+  "languageId": "zh-hans",
+  "text": "幺",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "yāo"
+    },
+    {
+      "system": "pinyin",
+      "value": "yāo",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "幺",
+      "kind": "word",
+      "pos": "numeral"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "mit-wheatley-phone-digits",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

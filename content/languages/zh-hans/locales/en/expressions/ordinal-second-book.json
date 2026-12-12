@@ -1,0 +1,30 @@
+{
+  "expressionId": "ordinal-second-book",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "the second book",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "second",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "classifier for books",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "book",
+      "kind": "meaning"
+    }
+  ]
+}

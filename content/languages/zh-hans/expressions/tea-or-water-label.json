@@ -1,0 +1,62 @@
+{
+  "id": "tea-or-water-label",
+  "languageId": "zh-hans",
+  "text": "茶或水",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "chá huò shuǐ"
+    },
+    {
+      "system": "pinyin",
+      "value": "chá",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "huò",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "shuǐ",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "茶",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s2",
+      "text": "或",
+      "kind": "word",
+      "pos": "conjunction"
+    },
+    {
+      "id": "s3",
+      "text": "水",
+      "kind": "word",
+      "pos": "noun",
+      "lemmaId": "water"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-huozhe-haishi",
+    "pinyin-gbt-16159-2012",
+    "msu-food-and-drink"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

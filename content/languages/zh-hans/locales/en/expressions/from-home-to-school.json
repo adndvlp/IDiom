@@ -1,0 +1,37 @@
+{
+  "expressionId": "from-home-to-school",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "from home to school",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "from",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "home",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "to",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "school",
+      "kind": "meaning"
+    }
+  ]
+}

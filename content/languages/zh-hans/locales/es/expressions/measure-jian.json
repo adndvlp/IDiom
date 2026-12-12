@@ -1,0 +1,16 @@
+{
+  "expressionId": "measure-jian",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "prendas o piezas",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "prendas o piezas",
+      "kind": "function"
+    }
+  ]
+}

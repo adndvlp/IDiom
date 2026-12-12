@@ -1,0 +1,30 @@
+{
+  "expressionId": "tea-or-water-label",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "té o agua",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "té",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "o",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "agua",
+      "kind": "meaning"
+    }
+  ]
+}

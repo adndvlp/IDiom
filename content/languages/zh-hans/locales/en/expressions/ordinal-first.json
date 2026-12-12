@@ -1,0 +1,16 @@
+{
+  "expressionId": "ordinal-first",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "first",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "first",
+      "kind": "meaning"
+    }
+  ]
+}

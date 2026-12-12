@@ -1,0 +1,23 @@
+{
+  "expressionId": "under-the-table",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "debajo de la mesa",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "mesa",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "debajo",
+      "kind": "meaning"
+    }
+  ]
+}

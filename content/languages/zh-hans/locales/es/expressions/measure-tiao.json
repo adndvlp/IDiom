@@ -1,0 +1,16 @@
+{
+  "expressionId": "measure-tiao",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "objetos alargados y ciertas prendas",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "objetos alargados y ciertas prendas",
+      "kind": "function"
+    }
+  ]
+}

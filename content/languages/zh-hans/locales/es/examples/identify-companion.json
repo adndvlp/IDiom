@@ -1,0 +1,8 @@
+{
+  "exampleId": "identify-companion",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Distinguir quién actúa y con quién",
+  "explanation": "En 我明天跟她去学校, 跟她 introduce a la acompañante. En 我跟她都喜欢茶, 我跟她 forma el grupo al que se aplica 都."
+}

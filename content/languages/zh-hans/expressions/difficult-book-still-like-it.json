@@ -1,0 +1,163 @@
+{
+  "id": "difficult-book-still-like-it",
+  "languageId": "zh-hans",
+  "text": "这本书很难，不过我很喜欢。",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Zhè běn shū hěn nán, bùguò wǒ hěn xǐhuan."
+    },
+    {
+      "system": "pinyin",
+      "value": "zhè",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "běn",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "shū",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "hěn",
+      "segmentIds": [
+        "s4"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "nán",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "bùguò",
+      "segmentIds": [
+        "s7"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "wǒ",
+      "segmentIds": [
+        "s8"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "hěn",
+      "segmentIds": [
+        "s9"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "xǐhuan",
+      "segmentIds": [
+        "s10"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "这",
+      "kind": "word",
+      "pos": "pronoun"
+    },
+    {
+      "id": "s2",
+      "text": "本",
+      "kind": "word",
+      "pos": "classifier",
+      "lemmaId": "classifier-book"
+    },
+    {
+      "id": "s3",
+      "text": "书",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s4",
+      "text": "很",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s5",
+      "text": "难",
+      "kind": "word",
+      "pos": "adjective",
+      "lemmaId": "quality-adjectives"
+    },
+    {
+      "id": "s6",
+      "text": "，",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s7",
+      "text": "不过",
+      "kind": "word",
+      "pos": "conjunction"
+    },
+    {
+      "id": "s8",
+      "text": "我",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "first-person-singular",
+      "features": {
+        "person": "first",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s9",
+      "text": "很",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s10",
+      "text": "喜欢",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "like"
+    },
+    {
+      "id": "s11",
+      "text": "。",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-contrast-conjunctions",
+    "pinyin-gbt-16159-2012",
+    "msu-characters",
+    "chingram-noun-classifiers",
+    "msu-finals",
+    "chingram-degree-adverbs",
+    "gf-0025-2021-word-forms",
+    "chingram-personal-pronouns",
+    "msu-phone"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

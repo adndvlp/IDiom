@@ -1,0 +1,14 @@
+{
+  "id": "read-identifiers-as-digits",
+  "expressionIds": [
+    "extension-106",
+    "room-1201",
+    "digit-yao",
+    "number-one-hundred-six"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "mit-wheatley-phone-digits"
+  ],
+  "revision": 1
+}

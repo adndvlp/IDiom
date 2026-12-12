@@ -1,0 +1,8 @@
+{
+  "exampleId": "where-relative-to-what",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Identificar el punto de referencia",
+  "explanation": "Localiza la mesa, el salón o la escuela. En 桌子下, 下 va después de 桌子. En 学校前面, 前面 va después de 学校."
+}

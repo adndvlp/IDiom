@@ -1,0 +1,16 @@
+{
+  "expressionId": "quant-each-mei",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "each or every",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "each or every",
+      "kind": "meaning"
+    }
+  ]
+}

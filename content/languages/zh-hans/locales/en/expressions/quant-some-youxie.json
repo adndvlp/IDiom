@@ -1,0 +1,16 @@
+{
+  "expressionId": "quant-some-youxie",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "some of a group",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "some of a group",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "question-how-many-duoshao",
+  "languageId": "zh-hans",
+  "text": "多少",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "duōshao"
+    },
+    {
+      "system": "pinyin",
+      "value": "duōshao",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "多少",
+      "kind": "word",
+      "pos": "pronoun"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-ji-duoshao",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

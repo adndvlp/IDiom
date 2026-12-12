@@ -1,0 +1,16 @@
+{
+  "expressionId": "question-how-many-ji",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "cuántos",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cuántos",
+      "kind": "meaning"
+    }
+  ]
+}

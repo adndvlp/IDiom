@@ -1,0 +1,23 @@
+{
+  "expressionId": "behind-the-school",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "detrás de la escuela",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "escuela",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "detrás",
+      "kind": "meaning"
+    }
+  ]
+}

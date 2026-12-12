@@ -1,0 +1,23 @@
+{
+  "expressionId": "outside-the-classroom",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "fuera del salón de clases",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "salón de clases",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "fuera",
+      "kind": "meaning"
+    }
+  ]
+}

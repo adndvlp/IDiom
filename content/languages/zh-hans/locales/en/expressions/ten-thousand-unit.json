@@ -1,0 +1,16 @@
+{
+  "expressionId": "ten-thousand-unit",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ten thousand",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ten thousand",
+      "kind": "meaning"
+    }
+  ]
+}

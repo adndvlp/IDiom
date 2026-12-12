@@ -1,0 +1,8 @@
+{
+  "exampleId": "read-year-month-day",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Leer la fecha del calendario",
+  "explanation": "Lee 二〇二六 cifra por cifra. Identifica luego el mes y el día. 日 y 号 marcan el día del mes en estas dos formas. 星期一 nombra el lunes."
+}

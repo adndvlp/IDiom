@@ -1,0 +1,16 @@
+{
+  "expressionId": "choice-haishi",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "o, en una pregunta de elección",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "o, en una pregunta de elección",
+      "kind": "meaning"
+    }
+  ]
+}

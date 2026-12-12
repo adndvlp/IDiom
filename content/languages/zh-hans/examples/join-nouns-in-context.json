@@ -1,0 +1,13 @@
+{
+  "id": "join-nouns-in-context",
+  "expressionIds": [
+    "i-buy-books-and-paper",
+    "she-and-i-both-like-tea",
+    "books-and-paper-heading"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "cambridge-noun-coordination"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,87 @@
+{
+  "id": "i-buy-some-books",
+  "languageId": "zh-hans",
+  "text": "我买一些书。",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Wǒ mǎi yīxiē shū."
+    },
+    {
+      "system": "pinyin",
+      "value": "wǒ",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "mǎi",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "yīxiē",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "shū",
+      "segmentIds": [
+        "s4"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "我",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "first-person-singular",
+      "features": {
+        "person": "first",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "买",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "buy-sell"
+    },
+    {
+      "id": "s3",
+      "text": "一些",
+      "kind": "word",
+      "pos": "determiner"
+    },
+    {
+      "id": "s4",
+      "text": "书",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s5",
+      "text": "。",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ucl-mandarin-quantifiers",
+    "pinyin-gbt-16159-2012",
+    "chingram-personal-pronouns",
+    "gf-0025-2021-word-forms",
+    "msu-finals"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

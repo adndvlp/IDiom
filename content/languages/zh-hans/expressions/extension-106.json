@@ -1,0 +1,75 @@
+{
+  "id": "extension-106",
+  "languageId": "zh-hans",
+  "text": "分机一〇六",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "fēnjī yī líng liù"
+    },
+    {
+      "system": "pinyin",
+      "value": "fēnjī",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "yī",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "líng",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "liù",
+      "segmentIds": [
+        "s4"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "分机",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s2",
+      "text": "一",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s3",
+      "text": "〇",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s4",
+      "text": "六",
+      "kind": "word",
+      "pos": "numeral"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "mit-wheatley-phone-digits",
+    "pinyin-gbt-16159-2012",
+    "chingram-numerals",
+    "xinhua-pinyin-number-forms"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

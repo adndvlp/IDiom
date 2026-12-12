@@ -1,0 +1,8 @@
+{
+  "exampleId": "read-order-in-a-list",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Posición y cantidad",
+  "explanation": "第二本书 señala cuál es el libro en una serie. En 两本书, 两 indica cuántos libros hay. Busca después el número de página en 第十二页."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "quant-some-youxie",
+  "languageId": "zh-hans",
+  "text": "有些",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "yǒuxiē"
+    },
+    {
+      "system": "pinyin",
+      "value": "yǒuxiē",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "有些",
+      "kind": "word",
+      "pos": "determiner"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ucl-mandarin-quantifiers",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

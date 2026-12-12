@@ -1,0 +1,23 @@
+{
+  "expressionId": "next-to-the-table",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "next to the table",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "table",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "next to",
+      "kind": "meaning"
+    }
+  ]
+}

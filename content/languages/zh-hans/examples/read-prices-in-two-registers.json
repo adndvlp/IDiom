@@ -1,0 +1,13 @@
+{
+  "id": "read-prices-in-two-registers",
+  "expressionIds": [
+    "price-three-yuan-five-jiao",
+    "price-three-kuai-five-mao",
+    "price-six-fen"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "chingram-amounts-money"
+  ],
+  "revision": 1
+}

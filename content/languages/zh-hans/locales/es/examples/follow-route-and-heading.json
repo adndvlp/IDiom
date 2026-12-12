@@ -1,0 +1,8 @@
+{
+  "exampleId": "follow-route-and-heading",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Separar los extremos de la dirección",
+  "explanation": "从家 indica el origen y 到学校 indica el destino. 往前 y 向左 describen hacia dónde moverse."
+}

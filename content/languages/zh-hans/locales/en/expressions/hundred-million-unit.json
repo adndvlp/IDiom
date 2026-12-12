@@ -1,0 +1,16 @@
+{
+  "expressionId": "hundred-million-unit",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "one hundred million",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "one hundred million",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "expressionId": "outside-the-classroom",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "outside the classroom",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "classroom",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "outside",
+      "kind": "meaning"
+    }
+  ]
+}

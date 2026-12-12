@@ -1,0 +1,16 @@
+{
+  "expressionId": "quant-some-yixie",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "algunos o algo de",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "algunos o algo de",
+      "kind": "meaning"
+    }
+  ]
+}

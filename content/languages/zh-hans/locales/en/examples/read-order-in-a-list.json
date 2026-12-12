@@ -1,0 +1,8 @@
+{
+  "exampleId": "read-order-in-a-list",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Position and quantity",
+  "explanation": "第二本书 identifies a book’s position in a sequence. In 两本书, 两 says how many books there are. Then find the page number in 第十二页."
+}

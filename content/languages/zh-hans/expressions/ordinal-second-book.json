@@ -1,0 +1,63 @@
+{
+  "id": "ordinal-second-book",
+  "languageId": "zh-hans",
+  "text": "第二本书",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "dì-èr běn shū"
+    },
+    {
+      "system": "pinyin",
+      "value": "dì-èr",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "běn",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "shū",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "第二",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s2",
+      "text": "本",
+      "kind": "word",
+      "pos": "classifier",
+      "lemmaId": "classifier-book"
+    },
+    {
+      "id": "s3",
+      "text": "书",
+      "kind": "word",
+      "pos": "noun"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-ordinal-numbers",
+    "pinyin-gbt-16159-2012",
+    "chingram-noun-classifiers",
+    "msu-finals"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "follow-route-and-heading",
+  "expressionIds": [
+    "from-home-to-school",
+    "walk-forward",
+    "turn-left-here"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "montreal-directional-prepositions"
+  ],
+  "revision": 1
+}

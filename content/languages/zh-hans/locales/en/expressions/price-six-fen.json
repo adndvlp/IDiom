@@ -1,0 +1,23 @@
+{
+  "expressionId": "price-six-fen",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "six fen",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "six",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "hundredth of a yuan",
+      "kind": "function"
+    }
+  ]
+}
