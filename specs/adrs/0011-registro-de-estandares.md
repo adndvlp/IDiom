@@ -9,7 +9,7 @@ Cada idioma puede incluir `content/languages/<id>/standards.json`. La versión 1
 
 Las ediciones verificadas requieren fuentes enlazadas, evidencia de revisión y respaldo para el uso de las referencias y descripciones. El equipo editorial comprueba el alcance de esa autorización. Una fuente o permiso pendiente se registra como borrador. La edición queda fuera del artefacto público hasta que se pueda verificar. Se pueden declarar enlaces revisados de práctica externa mediante `practiceSourceIds`.
 
-Cada grupo de nivel y habilidad declara una unidad. Para mostrar su denominador el editor adjunta `sourceId`, `locator`, `count` y revisión del inventario completo. El total declarado debe coincidir con los requisitos únicos del grupo, incluidos los que todavía carecen de mapeo. El contrato exige IDs y localizadores únicos dentro de la edición. Si falta el inventario completo, la cobertura se muestra como indeterminada. La compilación publica las correspondencias entre ediciones verificadas con la fuente y el tipo de relación.
+Cada grupo de nivel y habilidad declara una unidad. Para mostrar su denominador el editor adjunta `sourceId`, `locator`, `count` y revisión del inventario completo. El total declarado debe coincidir con los requisitos únicos del grupo, incluidos los que todavía carecen de mapeo. Dentro de una edición, el contrato exige IDs únicos y comprueba cada cita por URL normalizada y localizador sin espacios exteriores. Las fuentes sin URL en borradores se identifican por `sourceId`. Si falta el inventario completo, la cobertura se muestra como indeterminada. La compilación publica las correspondencias entre ediciones verificadas con la fuente y el tipo de relación.
 
 ## Proyección y progreso
 

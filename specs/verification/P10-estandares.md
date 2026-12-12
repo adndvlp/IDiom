@@ -37,6 +37,17 @@ La compilación de prueba genera 6 550 B de JSON de estándares repartidos entre
 
 `npm run measure:static` midió cinco visitas a `/IDiom/` en el perfil móvil reproducible de Chromium. Los LCP fueron 1 572, 1 268, 1 772, 1 316 y 1 300 ms. La mediana fue **1 316 ms** y el CLS fue **0** en las cinco visitas.
 
+## Regresión de citas duplicadas
+
+Sobre `4b9e9de`, una edición podía sumar dos requisitos que citaban el mismo documento y localizador mediante IDs de fuente distintos. La regresión usa un host en mayúsculas, el puerto HTTPS explícito y espacios exteriores en el localizador para reproducir el doble conteo. La validación comprueba la cita normalizada dentro de cada edición. La prueba admite el mismo localizador en documentos distintos y comprueba el inventario publicado. [Prueba de estándares](../../tests/standards.test.mjs).
+
+| Comprobación | Resultado observado |
+| --- | --- |
+| `node --test tests/standards.test.mjs` | Rojo en la base porque aceptaba la cita duplicada. Seis pruebas verdes con el cambio. |
+| `npm run typecheck` y `npm test` | Tipos correctos y 90 pruebas verdes. |
+| `npm run verify:static` y `npm run verify:navigation` | Builds `es/en` en raíz y `/IDiom/`, diez pruebas de artefacto verdes y 44 páginas sintéticas verificadas. |
+| `npm exec -- playwright test tests/ui/standards.spec.ts --reporter=dot` | 15 de 15 en Chromium, Firefox y WebKit. |
+
 ## Dependencias pendientes
 
 - Las fuentes oficiales, permisos de uso, descripciones originales, denominadores auditados y correspondencias de cada edición serán entregados y revisados externamente. El artefacto público carece de inventarios oficiales y de porcentajes de cobertura.

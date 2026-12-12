@@ -52,6 +52,26 @@ test('el validador rechaza totales inconsistentes, derechos pendientes y mapeos 
   }
 });
 
+test('una edición no puede contar dos veces el mismo localizador de una fuente enlazada', () => {
+  const {content} = standardsFixture();
+  const [language] = content.languages;
+  const [edition] = language.standards.editions;
+  const [first, repeated] = edition.requirements;
+  const original = language.sources.find(({id}) => id === first.sourceId);
+  const alias = {...original, id: 'fixture-source-alias', url: 'https://EXAMPLE.ORG:443/fixture-standard'};
+  language.sources.push(alias);
+  edition.sourceIds.push(alias.id);
+  repeated.sourceId = alias.id;
+  repeated.locator = ` ${first.locator} `;
+
+  assert.throws(() => compile(content), {code: 'duplicate', message: /sample-1\/locators/});
+
+  alias.url = 'https://example.org/another-fixture';
+  const [projected] = JSON.parse(buildNavigation(compile(content), 'es', '/IDiom/').assets.get(path));
+  assert.equal(projected.scopes[0].denominator, 3);
+  assert.equal(projected.scopes[0].requirements.length, 3);
+});
+
 test('progreso distingue visita, marca voluntaria y aprobación con revisión vigente', () => {
   const [edition, next] = JSON.parse(buildNavigation(compile(), 'es', '/IDiom/').assets.get(path));
   const location = {languageId: 'fixture-zh', standardId: edition.id, edition: edition.edition, locale: 'es'};

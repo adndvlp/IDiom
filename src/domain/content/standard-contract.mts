@@ -1,5 +1,6 @@
 import {canGrade, editionKey, scopeKey} from '../standards/coverage.mts';
 import type {Requirement, StandardEdition} from '../standards/types.mts';
+import {publicUrl} from './markdown.mts';
 import {indexBy, isReviewed, required} from './relations.mts';
 import type {LanguageIndex} from './relations.mts';
 import {ContentError} from './schema.mts';
@@ -54,14 +55,17 @@ export function checkStandards(language: LanguageBundle, index: LanguageIndex, c
     }
     for (const id of edition.practiceSourceIds ?? []) source(id, entry);
     const requirements = indexBy(edition.requirements, ({id}) => id, `${entry}/requirements`);
-    indexBy(edition.requirements, ({sourceId, locator}) => JSON.stringify([sourceId, locator.trim()]), `${entry}/locators`);
+    indexBy(edition.requirements, ({id, sourceId, locator}) => {
+      const where = `${entry}/${id}`;
+      const {url} = source(sourceId, where);
+      return JSON.stringify([url ? publicUrl(url, where) : sourceId, locator.trim()]);
+    }, `${entry}/locators`);
     const scopes = indexBy(edition.scopes, ({level, skill}) => scopeKey(level, skill), `${entry}/scopes`);
     const totals = new Map<string, number>();
     for (const requirement of requirements.values()) {
       const where = `${entry}/${requirement.id}`;
       const scope = scopeKey(requirement.level, requirement.skill);
       required(scopes, scope, where);
-      source(requirement.sourceId, where);
       checkRequirement(requirement, language, index, where);
       totals.set(scope, (totals.get(scope) ?? 0) + 1);
     }
