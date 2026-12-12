@@ -4,6 +4,7 @@ import {lstat, readFile, readdir} from 'node:fs/promises';
 import {join} from 'node:path';
 import {fromMarkdown} from 'mdast-util-from-markdown';
 import {assertSchema, ContentError} from '../../src/domain/content/schema.mts';
+import {publicAudioPath} from '../../src/domain/audio/assets.mts';
 import type {
   AudioAsset, Card, CardLocalization, ConceptMapping, ContentManifest, EditorialContent, Example,
   ExampleLocalization, Expression, ExpressionLocalization, Group, LanguageBundle, LanguageProfile,
@@ -255,7 +256,8 @@ export async function readContent(root: string): Promise<EditorialContent> {
   return {...manifest, groups, concepts, languages, ui};
 }
 
-export async function verifyAudioFiles(root: string, content: EditorialContent) {
+export async function verifyAudioFiles(root: string, content: EditorialContent, published: ReadonlySet<string> = new Set()) {
+  const files = new Map<string, Buffer>();
   for (const {profile, audio} of content.languages) {
     for (const asset of audio) {
       let path = join(root, 'languages', profile.id);
@@ -267,11 +269,14 @@ export async function verifyAudioFiles(root: string, content: EditorialContent) 
         }
         path = join(path, parts.at(-1)!);
         if (!(await lstat(path)).isFile()) throw new Error('se requiere un archivo de audio regular');
-        const digest = createHash('sha256').update(await readFile(path)).digest('hex');
+        const bytes = await readFile(path);
+        const digest = createHash('sha256').update(bytes).digest('hex');
         if (digest !== asset.sha256) throw new Error('SHA-256 no coincide');
+        if (published.has(`${profile.id}/${asset.id}`)) files.set(publicAudioPath(profile.id, asset), bytes);
       } catch (error) {
         throw new ContentError('asset', path, error instanceof Error ? error.message : String(error));
       }
     }
   }
+  return files;
 }

@@ -3,6 +3,7 @@ import Link from '@docusaurus/Link';
 import {categoryLabels, segmentCategory, segmentRuns} from '../../domain/reading/annotations.mts';
 import type {ReadableExpression, ReadableLocalization, ReadingContent} from '../../domain/reading/types.mts';
 import {useNavigation, useNavigationText} from '../navigation/navigation';
+import ExpressionAudio from './ExpressionAudio';
 
 function QuotedSegments({expression, ids}: {expression: ReadableExpression; ids: readonly string[]}) {
   const runs = segmentRuns(expression.segments, ids);
@@ -64,6 +65,7 @@ export default function AnnotatedExpression({expression, localization, lemmas, c
       <p className="idiom-original-text" lang={expression.lang} dir={expression.direction}>{continuous ? expression.text :
         expression.segments.map((segment) => <span key={segment.id} data-category={segmentCategory(segment)}>{segment.text}</span>)}</p>
     </div>
+    <ExpressionAudio expression={expression}/>
     {!continuous && showGlosses && localization.glosses.length > 0 && <ul className="idiom-gloss-list" aria-label={text.glosses}>
       {localization.glosses.map((gloss, index) => <li key={index}>
         {gloss.segmentIds.length > 0 ? <QuotedSegments expression={expression} ids={gloss.segmentIds}/> : <span>{text.implicitGloss}</span>}

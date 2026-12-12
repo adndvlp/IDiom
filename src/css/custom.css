@@ -145,6 +145,12 @@ main.idiom-reading.container { padding-block: 2rem; }
 .idiom-grammar-list dt { font-weight: 600; }
 .idiom-natural-translation { margin-block: .7rem; }
 .idiom-natural-translation p { margin: 0; }
+.idiom-audio-controls, .idiom-audio-control { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .7rem; }
+.idiom-audio-controls { margin-block: .6rem; }
+.idiom-audio-controls > span, .idiom-audio-control { font-size: .875rem; }
+.idiom-audio-control select { max-inline-size: 100%; padding: .25rem; color: inherit; font: inherit;
+  background: var(--idiom-panel); border: 1px solid var(--idiom-line); border-radius: .35rem; }
+.idiom-audio-controls button:disabled { cursor: default; }
 .idiom-reading-options { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin-block: 1rem; }
 .idiom-reading-options label { display: inline-flex; align-items: center; gap: .35rem; cursor: pointer; }
 .idiom-reading-options input { accent-color: var(--ifm-color-primary); }

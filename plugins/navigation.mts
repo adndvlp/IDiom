@@ -5,17 +5,19 @@ import type {LoadContext, Plugin} from '@docusaurus/types';
 import {messagesFor} from '../src/domain/localization/messages.mts';
 import {buildNavigation, navigationInputs} from './navigation-data.mts';
 
-export default function navigation(context: LoadContext, rawOptions: unknown): Plugin<ReturnType<typeof buildNavigation>> {
+type NavigationContent = Omit<ReturnType<typeof buildNavigation>, 'assets' | 'audio'> & {assets: Map<string, string | Buffer>};
+
+export default function navigation(context: LoadContext, rawOptions: unknown): Plugin<NavigationContent> {
   const options = rawOptions as {siteBase: string; contentDir?: string};
   const locale = context.i18n.currentLocale;
   const directory = resolve(context.siteDir, options.contentDir ?? 'src/generated/content');
   const inputs = navigationInputs(locale);
   return {
     name: 'idiom-navigation',
-    getPathsToWatch: () => inputs.map((file) => join(directory, file)),
+    getPathsToWatch: () => [...inputs.map((file) => join(directory, file)), join(directory, 'media/**/*')],
     async loadContent() {
       const entries = await Promise.all(inputs.map(async (file) => [file, await readFile(join(directory, file), 'utf8')] as const));
-      const content = buildNavigation(new Map(entries), locale, context.baseUrl, options.siteBase);
+      const {assets: indexes, audio, ...content} = buildNavigation(new Map(entries), locale, context.baseUrl, options.siteBase);
       const {defaultLocale, locales} = context.i18n;
       const homes = content.global.homes;
       if (homes[0]?.locale !== defaultLocale || homes.length !== locales.length ||
@@ -23,7 +25,15 @@ export default function navigation(context: LoadContext, rawOptions: unknown): P
         throw new Error('Los locales del manifiesto deben coincidir con la configuración de Docusaurus.');
       }
       for (const home of homes) messagesFor(home.locale);
-      return content;
+      const assets = new Map<string, string | Buffer>(indexes);
+      if (context.baseUrl === options.siteBase) {
+        for (const [path, sha256] of audio) {
+          const bytes = await readFile(join(directory, path));
+          if (createHash('sha256').update(bytes).digest('hex') !== sha256) throw new Error(`SHA-256 no coincide: ${path}`);
+          assets.set(path, bytes);
+        }
+      }
+      return {...content, assets};
     },
     async contentLoaded({content, actions}) {
       actions.setGlobalData(content.global);

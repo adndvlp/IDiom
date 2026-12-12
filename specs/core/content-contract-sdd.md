@@ -45,6 +45,7 @@ interface Expression {
   id: Id; languageId: Id; text: string; lang: LangTag;
   readings: {system: string; value: string; segmentIds?: Id[]}[];
   segments: Segment[]; audioIds: Id[];
+  synthesis?: {text: string; review: {reviewer: string; date: string; evidence: string}} | null;
   register?: 'neutral'|'formal'|'informal'|'other';
   sourceIds: Id[];
 }
@@ -96,6 +97,8 @@ Pipeline: parse UTF-8 → validar esquema → resolver referencias y DAG → rev
 Registro semántico común inicial: noun, proper-noun, pronoun, verb, auxiliary, adjective, adverb, determiner, article, adposition, conjunction, numeral, particle, interjection, unknown. Rasgos gramaticales extensibles (persona, número, género, caso, aspecto, tiempo, modo); no imponer los valores de español a otras lenguas. La categoría de una palabra depende del contexto. Mantener color común por categoría, más etiqueta/leyenda accesible; extensiones de categoría requieren propuesta y fallback neutro. No colorear puntuación como palabra.
 
 Preservar `expression.text` exacto y segmentación editorial: concatenar segmentos incluyendo espacios/puntuación. Una glosa puede abarcar varios segmentos o ninguno si explica algo implícito; no falsificar equivalencia. Sin glosa mostrar nada, no una traducción inventada. Render agrupaciones sin alterar orden ni texto copiable. Chino y otras escrituras sin espacios se anotan explícitamente. Romanización por sistema y región; IPA/ayudas localizadas no son equivalentes. No reproducir la transcripción en lugar del texto objetivo salvo disambiguación editorial explícita validada en audio.
+
+`synthesis: null` desactiva la voz del dispositivo para una expresión y admite archivos revisados. El objeto `synthesis` permite un texto de síntesis en la escritura del original con evidencia de revisión. Cuando se omite el campo, la voz del dispositivo recibe `expression.text`. El audio verificado debe corresponder a la revisión y a la variante de la expresión.
 
 Una ficha puede definir una matriz de formas mediante `paradigm`. Los IDs de columna determinan el orden de cada fila. Las celdas usan IDs de `expressionIds` de la ficha o `null` para indicar que no se registró una forma. Las localizaciones revisadas incluyen el título, el encabezado de fila y las etiquetas de todas las filas y columnas. Las fichas sin matriz se siguen compilando con la representación lineal de expresiones.
 

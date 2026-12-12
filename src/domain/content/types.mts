@@ -98,6 +98,7 @@ export interface Expression {
   readings: {system: string; value: string; segmentIds?: Id[]}[];
   segments: Segment[];
   audioIds: Id[];
+  synthesis?: {text: string; review: Review} | null;
   register?: 'neutral' | 'formal' | 'informal' | 'other';
   sourceIds: Id[];
 }

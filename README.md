@@ -1,6 +1,6 @@
 # IDiom
 
-Sitio estático de consulta de idiomas. La interfaz incluye portada, catálogo, fichas anotadas, búsqueda local y biblioteca personal. El catálogo publica los idiomas con fichas revisadas cuando se integran sus paquetes editoriales.
+Sitio estático de consulta de idiomas. La interfaz incluye portada, catálogo, fichas anotadas, audio bajo demanda, búsqueda local y biblioteca personal. El catálogo publica los idiomas con fichas revisadas cuando se integran sus paquetes editoriales.
 
 ## Desarrollo
 
@@ -40,4 +40,4 @@ npm run test:ui
 
 `verify:static` compila y comprueba dos artefactos, en `build/` para raíz y `build-pages/` para `/IDiom/`. Cada uno incluye `en/`, HTML de error y `.nojekyll`. `verify:navigation` genera `build-navigation/` con fichas sintéticas aisladas para probar rutas, búsqueda y almacenamiento. `test:ui` genera ese tercer artefacto y sirve los tres en loopback. En un runner Linux nuevo, usa también `--with-deps` al instalar los navegadores.
 
-El [SDD maestro](specs/idiom-sdd.md) y el [plan de implementación](specs/implementation-plan.md) definen la arquitectura. Las verificaciones registran las pruebas y pendientes de la [base](specs/verification/P00-base.md), el [contrato](specs/verification/P01-contrato.md), el [currículo](specs/verification/P02-curriculo.md), la [navegación](specs/verification/P03-navegacion.md), la [localización](specs/verification/P04-localizacion.md) y el [render lingüístico](specs/verification/P05-render.md).
+El [SDD maestro](specs/idiom-sdd.md) y el [plan de implementación](specs/implementation-plan.md) definen la arquitectura. Las verificaciones registran las pruebas y pendientes de la [base](specs/verification/P00-base.md), el [contrato](specs/verification/P01-contrato.md), el [currículo](specs/verification/P02-curriculo.md), la [navegación](specs/verification/P03-navegacion.md), la [localización](specs/verification/P04-localizacion.md), el [render lingüístico](specs/verification/P05-render.md) y el [audio](specs/verification/P06-audio.md).

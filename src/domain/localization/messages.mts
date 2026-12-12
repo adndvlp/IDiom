@@ -18,6 +18,9 @@ const es = {
   examples: 'Ejemplos', prerequisites: 'Fichas relacionadas', remember: 'Para recordar', notes: 'Notas', sources: 'Fuentes',
   lemma: 'Ficha léxica', noForm: 'Sin forma registrada',
   register: {neutral: 'Registro neutro', formal: 'Registro formal', informal: 'Registro informal', other: 'Otro registro'},
+  listen: 'Escuchar', stopAudio: 'Detener audio', retryAudio: 'Reintentar audio', audioRate: 'Velocidad de audio', audioVoice: 'Voz del dispositivo',
+  audioUnavailable: 'Audio no disponible', audioLoading: 'Cargando audio…', audioPlaying: 'Reproduciendo', audioError: 'No se pudo reproducir el audio.',
+  audioOrigin: {recorded: 'Grabación revisada', generated: 'Síntesis revisada', device: 'Voz sintética del dispositivo'},
 };
 const en: typeof es = {
   homeTitle: 'Language reference', catalog: 'Catalog', catalogEmpty: 'No entries have been published yet.',
@@ -39,6 +42,9 @@ const en: typeof es = {
   examples: 'Examples', prerequisites: 'Related entries', remember: 'Remember', notes: 'Notes', sources: 'Sources',
   lemma: 'Lexical entry', noForm: 'No form recorded',
   register: {neutral: 'Neutral register', formal: 'Formal register', informal: 'Informal register', other: 'Other register'},
+  listen: 'Listen', stopAudio: 'Stop audio', retryAudio: 'Retry audio', audioRate: 'Audio speed', audioVoice: 'Device voice',
+  audioUnavailable: 'Audio unavailable', audioLoading: 'Loading audio…', audioPlaying: 'Playing', audioError: 'Audio could not be played.',
+  audioOrigin: {recorded: 'Reviewed recording', generated: 'Reviewed synthesis', device: 'Synthetic device voice'},
 };
 
 const messages: Readonly<Record<string, typeof es>> = {es, en};

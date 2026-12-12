@@ -109,7 +109,7 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
       routes.push({...page, kind: 'fallback'});
       continue;
     }
-    const reading = projectReading(route.cardKey, manifest.languages[card.languageId].direction, originals, local, cards, destinations);
+    const reading = projectReading(route.cardKey, manifest.languages[card.languageId], root, originals, local, cards, destinations);
     const equivalents = new Map<string, NonNullable<Extract<NavigationRoute, {kind: 'card'}>['equivalents']>[number]>();
     for (const target of manifest.languageOrder) {
       if (target === card.languageId) continue;
@@ -136,5 +136,6 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
   }
   const assets = new Map<string, string>([['navigation/cards.json', JSON.stringify(Object.fromEntries(cards))]]);
   for (const [id, entries] of shards) assets.set(`navigation/search/${id}.json`, JSON.stringify(entries));
-  return {global, routes, assets};
+  const audio = [...new Map(Object.values(originals.audio).map(({path, sha256}) => [path, sha256])).entries()];
+  return {global, routes, assets, audio};
 }

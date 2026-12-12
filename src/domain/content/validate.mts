@@ -5,6 +5,7 @@ import {
 } from './relations.mts';
 import {assertSchema, ContentError} from './schema.mts';
 import type {Card, EditorialContent, Group, LanguageBundle, LanguageProfile, Review, Status, UniversalConcept} from './types.mts';
+import {matchingPronunciation} from '../audio/voices.mts';
 
 const languages = new Intl.DisplayNames('en', {type: 'language', fallback: 'none'});
 const scripts = new Intl.DisplayNames('en', {type: 'script', fallback: 'none'});
@@ -139,6 +140,12 @@ function checkExpressions(language: LanguageBundle, index: Index, concepts: Map<
     const entry = `languages/${profile.id}/expressions/${expression.id}`;
     if (expression.languageId !== profile.id) throw new ContentError('reference', entry, 'idioma de expresión incorrecto');
     targetTag(expression.lang, target, profile.script, entry);
+    if (expression.synthesis) {
+      checkDate(expression.synthesis.review.date, `${entry}/synthesis`);
+      if (['Hans', 'Hant'].includes(profile.script) && !/\p{Script=Han}/u.test(expression.synthesis.text)) {
+        throw new ContentError('locale', `${entry}/synthesis`, 'la síntesis del original requiere texto en escritura han');
+      }
+    }
     const segments = indexBy(expression.segments, ({id}) => id, `${entry}/segments`);
     if (expression.segments.map(({text}) => text).join('') !== expression.text) {
       throw new ContentError('segments', entry, 'la concatenación de segmentos debe coincidir exactamente con el texto');
@@ -164,6 +171,9 @@ function checkExpressions(language: LanguageBundle, index: Index, concepts: Map<
     const entry = `languages/${profile.id}/audio/${asset.id}`;
     const expression = required(index.expressions, asset.expressionId, entry);
     targetTag(asset.lang, target, profile.script, entry);
+    if (asset.verified && !matchingPronunciation(new Intl.Locale(asset.lang), new Intl.Locale(expression.lang), profile.script)) {
+      throw new ContentError('locale', entry, 'el audio verificado debe corresponder a la variante de la expresión');
+    }
     if (!expression.audioIds.includes(asset.id)) throw new ContentError('reference', entry, 'la expresión debe declarar el audio');
     if (asset.textRevision > (expression.revision ?? 1) || (asset.verified && asset.textRevision !== (expression.revision ?? 1))) {
       throw new ContentError('revision', entry, 'la evidencia de audio debe corresponder a la revisión vigente');

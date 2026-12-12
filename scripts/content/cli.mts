@@ -1,6 +1,7 @@
 import {resolve} from 'node:path';
 import {parseArgs} from 'node:util';
 import {compileContent} from '../../src/domain/content/generate.mts';
+import type {CompiledOriginals} from '../../src/domain/content/generate.mts';
 import {validateContent} from '../../src/domain/content/validate.mts';
 import {readContent, verifyAudioFiles} from './input.mts';
 import {writeContent} from './output.mts';
@@ -26,9 +27,11 @@ try {
     console.log(`Contrato v${content.schemaVersion} válido. Idiomas: ${content.languages.length}.`);
   } else {
     const files = compileContent(content);
-    await verifyAudioFiles(input, content);
-    await writeContent(input, resolve(values.output), files, values.check);
-    console.log(`${files.size} archivos de contenido ${values.check ? 'verificados' : 'generados'}.`);
+    const {audio} = JSON.parse(files.get('originals.json')!) as CompiledOriginals;
+    const media = await verifyAudioFiles(input, content, new Set(Object.keys(audio)));
+    const generated = new Map<string, string | Buffer>([...files, ...media]);
+    await writeContent(input, resolve(values.output), generated, values.check);
+    console.log(`${generated.size} archivos de contenido ${values.check ? 'verificados' : 'generados'}.`);
   }
 } catch (error) {
   console.error(error instanceof Error ? error.message : String(error));

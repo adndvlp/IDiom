@@ -41,7 +41,9 @@ async function managedDirectory(path: string): Promise<boolean> {
   throw new ContentError('output', path, 'el directorio de salida existente no pertenece al generador de IDiom');
 }
 
-async function matches(path: string, files: Map<string, string>): Promise<boolean> {
+type GeneratedFiles = ReadonlyMap<string, string | Buffer>;
+
+async function matches(path: string, files: GeneratedFiles): Promise<boolean> {
   const found = new Set<string>();
   async function walk(folder: string, prefix: string): Promise<boolean> {
     for (const entry of await readdir(folder, {withFileTypes: true})) {
@@ -51,7 +53,9 @@ async function matches(path: string, files: Map<string, string>): Promise<boolea
         if (!await walk(filename, `${key}/`)) return false;
         continue;
       }
-      if (!entry.isFile() || !files.has(key) || files.get(key) !== await readFile(filename, 'utf8')) return false;
+      const expected = files.get(key);
+      if (!entry.isFile() || expected === undefined) return false;
+      if (!(typeof expected === 'string' ? Buffer.from(expected) : expected).equals(await readFile(filename))) return false;
       found.add(key);
     }
     return true;
@@ -59,7 +63,7 @@ async function matches(path: string, files: Map<string, string>): Promise<boolea
   return await walk(path, '') && found.size === files.size;
 }
 
-export async function writeContent(input: string, output: string, generated: Map<string, string>, check: boolean) {
+export async function writeContent(input: string, output: string, generated: GeneratedFiles, check: boolean) {
   const source = await realpath(input);
   if (contains(input, output) || contains(output, input)) {
     throw new ContentError('output', output, 'las rutas de entrada y salida deben estar separadas');

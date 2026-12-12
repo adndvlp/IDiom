@@ -7,16 +7,22 @@ import {dirname, join} from 'node:path';
 import {test} from 'node:test';
 import {fileURLToPath} from 'node:url';
 import {fixture} from './fixtures/p01.mjs';
+import {testWave} from './fixtures/p06.mjs';
 
 const cli = fileURLToPath(new URL('../scripts/content/cli.mts', import.meta.url));
 
-async function contentFixture(testContext) {
+async function contentFixture(testContext, publishedId) {
   const workspace = await mkdtemp(join(tmpdir(), 'idiom-content-'));
   testContext.after(() => rm(workspace, {recursive: true, force: true}));
   const input = join(workspace, 'content');
   const output = join(workspace, 'generated');
   const data = fixture();
   const language = data.languages[0];
+  if (publishedId) {
+    language.profile.id = publishedId;
+    language.cards[0].languageId = publishedId;
+    language.expressions[0].languageId = publishedId;
+  }
   const root = `languages/${language.profile.id}`;
   async function save(path, value) {
     const file = join(input, path);
@@ -88,6 +94,28 @@ test('la CLI comprueba la identidad de archivo y el hash de un recurso local', a
   const mismatch = run('validate');
   assert.equal(mismatch.status, 1);
   assert.match(mismatch.stderr, /identidad declarada/);
+});
+
+test('la salida atómica incluye solo los bytes publicados y rechaza alteraciones', async (t) => {
+  const {run, save, root, output, language} = await contentFixture(t, 'sample');
+  const bytes = testWave();
+  const asset = {id: 'tone', expressionId: 'example', lang: 'es', textRevision: 1,
+    kind: 'generated', path: 'media/sample.wav', sha256: createHash('sha256').update(bytes).digest('hex'),
+    voiceId: 'fixture-tone', license: 'CC0-1.0', sourceIds: ['source'], verified: true};
+  await Promise.all([
+    save(`${root}/audio.json`, [asset]), save(`${root}/${asset.path}`, bytes),
+    save(`${root}/expressions/example.json`, {...language.expressions[0], audioIds: [asset.id]}),
+  ]);
+  const result = run('generate');
+  assert.equal(result.status, 0, result.stderr);
+  const path = join(output, `media/sample/${asset.sha256}.wav`);
+  assert.deepEqual(await readFile(path), bytes);
+  assert.equal(run('generate', '--check').status, 0);
+  await writeFile(path, 'alterado');
+  assert.equal(run('generate', '--check').status, 1);
+  await save(`${root}/audio.json`, [{...asset, verified: false}]);
+  assert.equal(run('generate').status, 0);
+  await assert.rejects(readFile(path), {code: 'ENOENT'});
 });
 
 test('la generación conserva un directorio de salida sin marca de propiedad', async (t) => {

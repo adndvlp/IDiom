@@ -39,6 +39,12 @@ En el frontmatter de cada localización revisada incluye `paradigm.caption`, `pa
 
 El cuerpo usa Markdown con párrafos, listas, citas, código, énfasis y enlaces. El HTML se conserva como texto. Para enlaces externos usa HTTP(S) con URL absoluta sin credenciales. Usa `card:languageId/cardId` como destino de un enlace para identificar una ficha. Una ficha pública enlaza a destinos publicados o retirados. Entrega imágenes y otros recursos por sus contratos de activos.
 
+## Audio
+
+Vincula cada audio a su expresión mediante `audioIds` y declara `textRevision`, SHA-256, licencia, fuentes y variante. Marca `verified` después de revisar la pronunciación para la revisión correspondiente. La compilación copia los recursos verificados referenciados por fichas publicadas y los sirve en una ruta con SHA-256 compartida por los locales.
+
+Para una lectura ambigua puedes entregar audio revisado y usar `synthesis: null` para desactivar la voz del dispositivo. Si hay una variante textual para síntesis aprobada, indica `synthesis.text` y `synthesis.review` en la expresión. Usa la escritura original. Los campos de romanización y ayuda fonética se destinan a la lectura en pantalla.
+
 ## Validación en el repositorio
 
 ```sh
@@ -49,4 +55,4 @@ npm run content:generate -- --check
 
 Para revisar una entrega incorporada en otra carpeta, pasa `--input <directorio>` con la misma estructura. `content:generate` acepta `--output <directorio>` para generar una vista aislada. Si la carpeta de salida ya existe debe pertenecer al generador. El código y las fuentes editoriales siguen siendo los archivos que se revisan en Git.
 
-Por defecto, `src/generated/content/` recibe `manifest.json` con rutas, catálogo, idiomas planificados y equivalentes publicados, `curriculum.json` con la traza, los estados de mapeo y las sugerencias de incorporación, `originals.json` con originales normalizados, JSON por locale, índices de búsqueda y wrappers MDX derivados. Los wrappers referencian datos normalizados y están disponibles para los paquetes de navegación y render. El build de la portada verifica y regenera este directorio. P06 incorporará la distribución de archivos de audio a partir de estos registros.
+Por defecto, `src/generated/content/` recibe `manifest.json` con rutas, catálogo, idiomas planificados y equivalentes publicados, `curriculum.json` con la traza, los estados de mapeo y las sugerencias de incorporación, `originals.json` con originales normalizados, JSON por locale, índices de búsqueda, wrappers MDX derivados y los archivos de audio publicables. Los wrappers referencian datos normalizados y están disponibles para los paquetes de navegación y render. El build de la portada verifica y regenera este directorio.

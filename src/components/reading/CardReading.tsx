@@ -5,6 +5,7 @@ import type {ReadingContent} from '../../domain/reading/types.mts';
 import {readPreferences, rememberGlosses} from '../../storage/preferences.mts';
 import {useNavigationText} from '../navigation/navigation';
 import AnnotatedExpression from './AnnotatedExpression';
+import {AudioPlaybackProvider, AudioSpeed} from './ExpressionAudio';
 import ReadingMarkdown from './ReadingMarkdown';
 
 const expressionAnchor = (id: string) => `expression-${id}`;
@@ -54,9 +55,10 @@ export default function CardReading({content}: {content: ReadingContent}) {
     expression={content.expressions[id]} localization={content.expressionLocalizations[id]} lemmas={content.lemmas}
     continuous={continuous} showGlosses={showGlosses}/>;
 
-  return <>
+  return <AudioPlaybackProvider profile={content.audioProfile}>
     <div className="idiom-definition">{markdown(content.definition)}</div>
     {content.paradigm && <ParadigmTable paradigm={content.paradigm} expressions={content.expressions}/>}
+    <AudioSpeed expressions={expressions}/>
     {ready && hasAnnotations && <div className="idiom-reading-options">
       {hasGlosses && <label><input type="checkbox" checked={showGlosses} disabled={continuous} onChange={(event) => {
         setShowGlosses(event.currentTarget.checked);
@@ -87,5 +89,5 @@ export default function CardReading({content}: {content: ReadingContent}) {
         {[author, edition, license].filter(Boolean).map((detail, index) => <span key={index}> · <bdi>{detail}</bdi></span>)}
       </li>)}</ul>
     </section>}
-  </>;
+  </AudioPlaybackProvider>;
 }

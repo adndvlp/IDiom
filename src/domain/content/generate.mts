@@ -10,6 +10,7 @@ import type {
   LanguageProfile, Locale, ParadigmLabels, Source,
 } from './types.mts';
 import {validateContent} from './validate.mts';
+import {publicAudioPath} from '../audio/assets.mts';
 
 export type PublicRoute = {
   cardKey: CardKey;
@@ -52,7 +53,7 @@ export interface LocalizedBundle {
 
 export interface CompiledOriginals {
   cards: Record<string, Omit<Card, 'review' | 'exampleException' | 'previousGroupIds'>>;
-  expressions: Record<string, Expression>;
+  expressions: Record<string, Omit<Expression, 'synthesis'> & {synthesisText?: string | null}>;
   examples: Record<string, Example>;
   sources: Record<string, Source>;
   audio: Record<string, AudioAsset>;
@@ -133,15 +134,16 @@ export function compileContent(input: unknown, {includeFixtures = false} = {}): 
       addSources(card.sourceIds);
       const expressionIds = expressionIdsFor(card, index);
       for (const id of expressionIds) {
-        const expression = index.expressions.get(id)!;
+        const {synthesis, ...expression} = index.expressions.get(id)!;
         const audioIds = expression.audioIds.filter((audioId) => index.audio.get(audioId)!.verified);
         const segments = expression.segments.map(({lemmaId, ...segment}) =>
           lemmaId && isPublic(lemmaId) ? {...segment, lemmaId} : segment);
-        originals.expressions[key(id)] = {...expression, revision: expression.revision ?? 1, audioIds, segments};
+        originals.expressions[key(id)] = {...expression, revision: expression.revision ?? 1, audioIds, segments,
+          synthesisText: synthesis === null ? null : synthesis?.text};
         addSources(expression.sourceIds);
         for (const audioId of audioIds) {
           const audio = index.audio.get(audioId)!;
-          originals.audio[key(audioId)] = {...audio, path: `media/${profile.id}/${audio.path.slice('media/'.length)}`};
+          originals.audio[key(audioId)] = {...audio, path: publicAudioPath(profile.id, audio)};
           addSources(audio.sourceIds);
         }
       }

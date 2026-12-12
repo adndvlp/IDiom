@@ -1,11 +1,13 @@
 import type {MarkdownNode} from '../content/markdown.mts';
-import type {Expression, ExpressionLocalization, Id, Paradigm, ParadigmLabels, Source} from '../content/types.mts';
+import type {AudioAsset, Expression, ExpressionLocalization, Id, LanguageProfile, Paradigm, ParadigmLabels, Source} from '../content/types.mts';
 import type {CardLink} from '../navigation/types.mts';
 
-export type ReadableExpression = Expression & {direction: 'ltr' | 'rtl'};
+export type ReadableAudio = Pick<AudioAsset, 'path' | 'kind' | 'lang' | 'license'>;
+export type ReadableExpression = Omit<Expression, 'synthesis'> & {direction: 'ltr' | 'rtl'; synthesisText?: string | null; audio: ReadableAudio[]};
 export type ReadableLocalization = Pick<ExpressionLocalization, 'locale' | 'glosses' | 'naturalTranslation' | 'learnerReadings'>;
 
 export interface ReadingContent {
+  audioProfile: Pick<LanguageProfile, 'script' | 'voiceLocales'>;
   definition: MarkdownNode[];
   remember?: MarkdownNode[];
   notes: MarkdownNode[][];

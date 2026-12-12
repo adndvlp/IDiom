@@ -1,11 +1,11 @@
 import {markdownLinks} from '../src/domain/content/markdown.mts';
 import type {MarkdownNode} from '../src/domain/content/markdown.mts';
 import type {CompiledOriginals, LocalizedBundle} from '../src/domain/content/generate.mts';
-import type {CardKey} from '../src/domain/content/types.mts';
+import type {CardKey, LanguageProfile} from '../src/domain/content/types.mts';
 import type {CardLink} from '../src/domain/navigation/types.mts';
 import type {ReadingContent, ReadableExpression, ReadableLocalization} from '../src/domain/reading/types.mts';
 
-export function projectReading(cardKey: CardKey, direction: ReadableExpression['direction'], originals: CompiledOriginals,
+export function projectReading(cardKey: CardKey, profile: LanguageProfile, siteBase: string, originals: CompiledOriginals,
   local: LocalizedBundle, cards: ReadonlyMap<string, CardLink>, destinations: ReadonlyMap<string, {path: string}>): ReadingContent {
   const card = originals.cards[cardKey];
   const current = local.cards[cardKey];
@@ -32,7 +32,11 @@ export function projectReading(cardKey: CardKey, direction: ReadableExpression['
   for (const id of expressionIds) {
     const source = originals.expressions[key(id)];
     const {locale, naturalTranslation, glosses, learnerReadings} = local.expressions[key(id)];
-    expressions.push([id, {...source, direction}]);
+    const audio = source.audioIds.map((audioId) => {
+      const {path, kind, lang, license} = originals.audio[key(audioId)];
+      return {path: siteBase + path, kind, lang, license};
+    });
+    expressions.push([id, {...source, audio, direction: profile.direction}]);
     expressionLocalizations.push([id, {locale, naturalTranslation, glosses, learnerReadings}]);
     for (const sourceId of source.sourceIds) sourceIds.add(sourceId);
     for (const {lemmaId} of source.segments) {
@@ -49,7 +53,8 @@ export function projectReading(cardKey: CardKey, direction: ReadableExpression['
     }
   }
 
-  return {definition, remember, notes, expressionIds: card.expressionIds, expressions: Object.fromEntries(expressions),
+  return {definition, remember, notes, audioProfile: {script: profile.script, voiceLocales: profile.voiceLocales},
+    expressionIds: card.expressionIds, expressions: Object.fromEntries(expressions),
     expressionLocalizations: Object.fromEntries(expressionLocalizations), examples, lemmas: Object.fromEntries(lemmas),
     paradigm: card.paradigm && current.paradigm ? {structure: card.paradigm, labels: current.paradigm} : undefined,
     sources: [...sourceIds].map((id) => originals.sources[key(id)]), references: Object.fromEntries(references)};

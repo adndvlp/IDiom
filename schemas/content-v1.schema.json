@@ -552,6 +552,20 @@
             "informal",
             "other"
           ]
+        },
+        "synthesis": {
+          "anyOf": [
+            {"type": "null"},
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["text", "review"],
+              "properties": {
+                "text": {"$ref": "#/$defs/text"},
+                "review": {"$ref": "#/$defs/review"}
+              }
+            }
+          ]
         }
       }
     },
