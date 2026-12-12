@@ -13,6 +13,8 @@ import {validateContent} from './validate.mts';
 import {publicAudioPath} from '../audio/assets.mts';
 import type {Exercise} from '../../learning/types.mts';
 import {isReviewed} from './relations.mts';
+import {compileStandards} from './compile-standards.mts';
+import type {CompiledEdition} from '../standards/types.mts';
 
 export type PublicRoute = {
   cardKey: CardKey;
@@ -86,6 +88,7 @@ export function compileContent(input: unknown, {includeFixtures = false} = {}): 
   const locales = new Map<string, LocalizedBundle>();
   const indexes = new Map<string, SearchEntry[]>();
   const profiles: Record<string, LanguageProfile> = {};
+  const standards: Record<string, CompiledEdition[]> = {};
   const originals: CompiledOriginals = {cards: {}, expressions: {}, examples: {}, sources: {}, audio: {}};
 
   for (const locale of content.locales) {
@@ -119,6 +122,8 @@ export function compileContent(input: unknown, {includeFixtures = false} = {}): 
     if (publicCards.size) {
       const groups = new Set([...publicCards.values()].map((card) => card.groupId));
       profiles[profile.id] = {...profile, groupOrder: profile.groupOrder.filter((id) => groups.has(id))};
+      const editions = compileStandards(language, index, includeFixtures);
+      if (editions.length) standards[profile.id] = editions;
     }
     function addSources(ids: string[]) {
       for (const id of ids) originals.sources[key(id)] = index.sources.get(id)!;
@@ -229,7 +234,7 @@ export function compileContent(input: unknown, {includeFixtures = false} = {}): 
   const conceptMappings = addPublishedMappings(content, publishedCards, locales);
   files.set('manifest.json', serialize({schemaVersion: content.schemaVersion, locales: content.locales,
     languages: profiles, languageOrder, plannedLanguages: plannedLanguages(content, new Set(languageOrder)),
-    conceptMappings, routes: [...routes.values()].sort(byPath)}));
+    conceptMappings, routes: [...routes.values()].sort(byPath), ...(Object.keys(standards).length ? {standards} : {})}));
   files.set('curriculum.json', serialize(compileCurriculum(content, publishedCards, includeFixtures)));
   files.set('originals.json', serialize(originals));
   for (const [locale, bundle] of locales) {

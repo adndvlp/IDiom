@@ -64,7 +64,7 @@ interface BasePage {
 }
 
 export type NavigationPage = BasePage & (
-  | {kind: 'language'; practice?: true}
+  | {kind: 'language'; practice?: true; standards?: true}
   | {kind: 'group'; groupId: string}
   | {kind: 'retired'}
   | {kind: 'redirect'; to: string}

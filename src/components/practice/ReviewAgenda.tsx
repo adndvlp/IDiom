@@ -7,7 +7,7 @@ import {validateReviewData} from '../../storage/review-data.mts';
 import {useNavigation, useNavigationText} from '../navigation/navigation';
 import PracticeLoad from './PracticeLoad';
 import ReviewToggle from './ReviewToggle';
-import {usePracticeAsset} from './usePracticeAsset';
+import {useStaticCollection} from '../navigation/useStaticCollection';
 import {useReviews} from './useReviews';
 
 export default function ReviewAgenda({path, languageId, language, onNavigate}: {
@@ -15,7 +15,7 @@ export default function ReviewAgenda({path, languageId, language, onNavigate}: {
 }) {
   const {locale} = useNavigation();
   const {practice: text, cancel} = useNavigationText();
-  const {state, retry} = usePracticeAsset<AgendaItem>(path);
+  const {state, retry} = useStaticCollection<AgendaItem>(path);
   const store = useReviews();
   const {data, status, change} = store;
   const [now, setNow] = useState(Date.now);

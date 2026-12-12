@@ -7,7 +7,7 @@ import {useNavigationText} from '../navigation/navigation';
 import ListenExercise from './ListenExercise';
 import PracticeLoad from './PracticeLoad';
 import ReviewToggle from './ReviewToggle';
-import {usePracticeAsset} from './usePracticeAsset';
+import {useStaticCollection} from '../navigation/useStaticCollection';
 import {useReviews} from './useReviews';
 
 function OrderInput({tokens, order, onChange, lang}: {
@@ -149,7 +149,7 @@ function ExerciseList({items, selected, onFinish, composing}: {
 export default function PracticeSession({path, selected, onFinish, composing}: {
   path: string; selected?: string; onFinish: () => void; composing: RefObject<boolean>;
 }) {
-  const {state, retry} = usePracticeAsset<PracticeExercise>(path);
+  const {state, retry} = useStaticCollection<PracticeExercise>(path);
   const text = useNavigationText().practice;
   if (!state || 'error' in state) return <PracticeLoad error={Boolean(state)} retry={retry}/>;
   return state.data.length ? <ExerciseList key={selected} items={state.data} selected={selected} onFinish={onFinish} composing={composing}/> :

@@ -1,4 +1,5 @@
 import type {Exercise} from '../../learning/types.mts';
+import type {StandardsRegistry} from '../standards/types.mts';
 
 export type Id = string;
 export type LangTag = string;
@@ -181,6 +182,7 @@ export interface LanguageBundle {
   sources: Source[];
   audio: AudioAsset[];
   exercises?: Exercise[];
+  standards?: StandardsRegistry;
   cardLocalizations: CardLocalization[];
   expressionLocalizations: ExpressionLocalization[];
   exampleLocalizations: ExampleLocalization[];

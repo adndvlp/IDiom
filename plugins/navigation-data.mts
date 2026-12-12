@@ -4,12 +4,15 @@ import type {CardLink, LanguageNavigation, LocaleDestination, NavigationIndex, N
 import {projectReading} from './reading-data.mts';
 import {corpusPayload} from './contextual-data.mts';
 import type {AgendaItem, PracticeExercise} from '../src/learning/types.mts';
+import type {CompiledEdition} from '../src/domain/standards/types.mts';
+import {projectCoverage} from './coverage-data.mts';
 
 interface Manifest {
   locales: string[];
   languages: Record<string, LanguageProfile>;
   languageOrder: string[];
   plannedLanguages: string[];
+  standards?: Record<string, CompiledEdition[]>;
   routes: PublicRoute[];
   conceptMappings: Record<string, Record<string, {relation: Relation; cardKeys: CardKey[]; noteKey?: string}>>;
 }
@@ -90,7 +93,8 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
     const language = {id, label: label('language', id), path: languageIndex(id), groups, direction, tag};
     languages.set(id, language);
     routes.push({kind: 'language', path: language.path, language, localeDestinations: sharedDestinations(language.path),
-      ...(practiceLanguages.has(id) ? {practice: true as const} : {})});
+      ...(practiceLanguages.has(id) ? {practice: true as const} : {}),
+      ...(manifest.standards?.[id]?.length ? {standards: true as const} : {})});
     for (const group of groups) routes.push({kind: 'group', path: group.path, groupId: group.id, language,
       localeDestinations: sharedDestinations(group.path)});
   }
@@ -163,6 +167,11 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
   for (const [path, payload] of corpusPayload(routes, originals, local, languages.keys())) assets.set(path, payload);
   for (const [path, payload] of practiceAssets) assets.set(path, payload);
   for (const [id, entries] of agenda) assets.set(`navigation/review/${id}.json`, JSON.stringify(entries));
+  for (const id of languages.keys()) {
+    const editions = manifest.standards?.[id];
+    if (editions?.length) assets.set(`navigation/standards/${id}.json`,
+      JSON.stringify(projectCoverage(id, editions, local, cards, originals.audio)));
+  }
   const audio = [...new Map(Object.values(originals.audio).map(({path, sha256}) => [path, sha256])).entries()];
   return {global, routes, assets, audio};
 }

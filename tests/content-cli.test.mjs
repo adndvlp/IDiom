@@ -149,3 +149,26 @@ test('la CLI integra ejercicios revisados desde el archivo opcional del idioma',
   assert.equal(invalid.status, 1);
   assert.match(invalid.stderr, /exercises\.json\[0\]\/revision/);
 });
+
+test('la CLI lee registros de estándares opcionales y publica únicamente ediciones con respaldo', async (t) => {
+  const {run, save, root, output, language} = await contentFixture(t, 'sample');
+  const source = {...language.sources[0], url: 'https://example.org/fixture-standard'};
+  const review = language.cards[0].review;
+  const edition = {id: 'sample-framework', edition: 'sample-1', title: 'Marco sintético', authority: 'Autoridad sintética',
+    sourceIds: [source.id], status: 'verified', review, reuseEvidence: 'Descripción sintética propia',
+    levels: ['N1'], scopes: [{level: 'N1', skill: 'reading', unit: 'descriptor',
+      denominator: {sourceId: source.id, locator: 'Inventario sintético', count: 1, review}}],
+    requirements: [{id: 'sample-item', level: 'N1', skill: 'reading', sourceId: source.id, locator: '1',
+      descriptions: {es: 'Descripción sintética'}, verification: 'mapped', cardIds: ['entry'], exerciseIds: []}],
+  };
+  await save(`${root}/sources.json`, [source]);
+  await save(`${root}/standards.json`, {version: 1, editions: [edition, {...edition, edition: 'sample-draft', status: 'draft'}]});
+  const generated = run('generate');
+  assert.equal(generated.status, 0, generated.stderr);
+  const manifest = JSON.parse(await readFile(join(output, 'manifest.json'), 'utf8'));
+  assert.deepEqual(manifest.standards.sample.map(({edition}) => edition), ['sample-1']);
+  await save(`${root}/sources.json`, language.sources);
+  const invalid = run('validate');
+  assert.equal(invalid.status, 1);
+  assert.match(invalid.stderr, /faltan fuentes enlazadas/);
+});

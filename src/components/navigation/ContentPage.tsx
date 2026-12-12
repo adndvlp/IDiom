@@ -8,6 +8,7 @@ import {LocaleAnchor, LocaleDestinations} from '../localization/LocaleSelector';
 import {ContextualEntry} from '../contextual/ContextualButton';
 import CardReading from '../reading/CardReading';
 import PracticeTrigger from '../practice/PracticeTrigger';
+import CoverageTrigger from '../standards/CoverageTrigger';
 import type {CardLink, LanguageNavigation, NavigationPage} from '../../domain/navigation/types.mts';
 import {useLibrary} from './library-context';
 import {useNavigation, useNavigationText} from './navigation';
@@ -125,8 +126,11 @@ export default function ContentPage({page, language}: {page: NavigationPage; lan
         </nav>
         {page.kind === 'card' ? <ReadCard page={page}/> : <h1>{title}</h1>}
         {page.kind === 'language' && language &&
-          <div className="idiom-reading-section"><PracticeTrigger key={language.id} kind="agenda" languageId={language.id}
-            language={language.label} hasExercises={page.practice === true}/></div>}
+          <div className="idiom-reading-section idiom-language-actions">
+            <PracticeTrigger key={language.id} kind="agenda" languageId={language.id}
+              language={language.label} hasExercises={page.practice === true}/>
+            <CoverageTrigger key={`coverage-${language.id}`} languageId={language.id} hasStandards={page.standards === true}/>
+          </div>}
         {page.kind === 'language' && language && <ul className="idiom-catalog-grid">
           {language.groups.map((entry) => <li key={entry.id}><Link to={entry.path} autoAddBaseUrl={false}>{entry.label}<span aria-hidden="true">↗</span></Link></li>)}
         </ul>}

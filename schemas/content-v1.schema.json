@@ -944,6 +944,74 @@
         "competencyIds": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}}
       }
     },
+    "standardSkill": {
+      "enum": ["vocabulary", "grammar", "reading", "listening", "writing", "speaking", "interaction", "script", "other"]
+    },
+    "standardScope": {
+      "type": "object", "additionalProperties": false, "required": ["level", "skill", "unit"],
+      "properties": {
+        "level": {"$ref": "#/$defs/key"},
+        "skill": {"$ref": "#/$defs/standardSkill"},
+        "unit": {"enum": ["descriptor", "entry", "task", "requirement"]},
+        "denominator": {
+          "type": "object", "additionalProperties": false, "required": ["sourceId", "locator", "count", "review"],
+          "properties": {
+            "sourceId": {"$ref": "#/$defs/id"}, "locator": {"$ref": "#/$defs/text"},
+            "count": {"$ref": "#/$defs/revision"}, "review": {"$ref": "#/$defs/review"}
+          }
+        }
+      }
+    },
+    "standardRequirement": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "level", "skill", "sourceId", "locator", "descriptions", "verification", "cardIds", "exerciseIds"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "level": {"$ref": "#/$defs/key"}, "skill": {"$ref": "#/$defs/standardSkill"},
+        "sourceId": {"$ref": "#/$defs/id"}, "locator": {"$ref": "#/$defs/text"},
+        "descriptions": {
+          "type": "object", "minProperties": 1,
+          "propertyNames": {"$ref": "#/$defs/tag"}, "additionalProperties": {"$ref": "#/$defs/text"}
+        },
+        "verification": {"enum": ["unmapped", "partial", "mapped"]},
+        "cardIds": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+        "exerciseIds": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+        "rubric": {"enum": ["all", "any"]}
+      }
+    },
+    "standardCorrespondence": {
+      "type": "object", "additionalProperties": false,
+      "required": ["fromEdition", "fromRequirement", "toRequirement", "relation", "sourceId", "locator", "review"],
+      "properties": {
+        "fromEdition": {"$ref": "#/$defs/id"}, "fromRequirement": {"$ref": "#/$defs/id"}, "toRequirement": {"$ref": "#/$defs/id"},
+        "relation": {"enum": ["equivalent", "partial"]}, "sourceId": {"$ref": "#/$defs/id"},
+        "locator": {"$ref": "#/$defs/text"}, "review": {"$ref": "#/$defs/review"}
+      }
+    },
+    "standardEdition": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "edition", "title", "authority", "status", "sourceIds", "levels", "scopes", "requirements"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "edition": {"$ref": "#/$defs/id"},
+        "title": {"$ref": "#/$defs/text"}, "authority": {"$ref": "#/$defs/text"},
+        "status": {"enum": ["draft", "verified"]},
+        "sourceIds": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+        "effectiveFrom": {"$ref": "#/$defs/date"},
+        "levels": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/key"}},
+        "reuseEvidence": {"$ref": "#/$defs/text"},
+        "review": {"$ref": "#/$defs/review"},
+        "scopes": {"type": "array", "items": {"$ref": "#/$defs/standardScope"}},
+        "requirements": {"type": "array", "items": {"$ref": "#/$defs/standardRequirement"}},
+        "practiceSourceIds": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+        "correspondences": {"type": "array", "items": {"$ref": "#/$defs/standardCorrespondence"}}
+      }
+    },
+    "standardsRegistry": {
+      "type": "object", "additionalProperties": false, "required": ["version", "editions"],
+      "properties": {
+        "version": {"const": 1},
+        "editions": {"type": "array", "items": {"$ref": "#/$defs/standardEdition"}}
+      }
+    },
     "languageBundle": {
       "type": "object",
       "additionalProperties": false,
@@ -1017,6 +1085,7 @@
           "type": "array",
           "items": {"$ref": "#/$defs/exercise"}
         },
+        "standards": {"$ref": "#/$defs/standardsRegistry"},
         "cardLocalizations": {
           "type": "array",
           "items": {

@@ -7,6 +7,7 @@ import {assertSchema, ContentError} from './schema.mts';
 import type {Card, EditorialContent, Group, LanguageBundle, LanguageProfile, Review, Status, UniversalConcept} from './types.mts';
 import {matchingPronunciation} from '../audio/voices.mts';
 import {checkExercise} from './exercise-contract.mts';
+import {checkStandards} from './standard-contract.mts';
 
 const languages = new Intl.DisplayNames('en', {type: 'language', fallback: 'none'});
 const scripts = new Intl.DisplayNames('en', {type: 'script', fallback: 'none'});
@@ -343,6 +344,7 @@ export function validateContent(data: unknown): EditorialContent {
       checkLocalization({...exercise, sourceRevision: exercise.cardRevision}, card.revision, profile, entry);
       checkExercise(exercise, language, card, index, entry);
     }
+    checkStandards(language, index, checkDate);
 
     checkMappings(language, index, concepts, Boolean(input.languagePolicy));
     for (const localized of language.cardLocalizations) {

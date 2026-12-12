@@ -6,6 +6,7 @@ import {fromMarkdown} from 'mdast-util-from-markdown';
 import {assertSchema, ContentError} from '../../src/domain/content/schema.mts';
 import {publicAudioPath} from '../../src/domain/audio/assets.mts';
 import type {Exercise} from '../../src/learning/types.mts';
+import type {StandardsRegistry} from '../../src/domain/standards/types.mts';
 import type {
   AudioAsset, Card, CardLocalization, ConceptMapping, ContentManifest, EditorialContent, Example,
   ExampleLocalization, Expression, ExpressionLocalization, Group, LanguageBundle, LanguageProfile,
@@ -155,18 +156,19 @@ async function readLanguage(path: string, id: string): Promise<LanguageBundle> {
   const profile = await readJson<LanguageProfile>(profilePath, 'profile');
   requireMatch(profile.id, id, profilePath);
   const allowed = new Set(['profile.json', 'groups.json', 'concepts.json', 'mappings.json', 'sources.json',
-    'audio.json', 'exercises.json', 'groups', 'expressions', 'examples', 'locales', 'media']);
+    'audio.json', 'exercises.json', 'standards.json', 'groups', 'expressions', 'examples', 'locales', 'media']);
   for (const name of names) {
     if (!allowed.has(name)) throw new ContentError('input', join(path, name), 'entrada ajena al contrato');
   }
 
-  const [groups, concepts, mappings, sources, audio, exercises, expressions, examples] = await Promise.all([
+  const [groups, concepts, mappings, sources, audio, exercises, standards, expressions, examples] = await Promise.all([
     readRecords<Group>(path, 'groups.json', 'group', true),
     readRecords<UniversalConcept>(path, 'concepts.json', 'concept', true),
     readRecords<ConceptMapping>(path, 'mappings.json', 'mapping', true),
     readRecords<Source>(path, 'sources.json', 'source', true),
     readRecords<AudioAsset>(path, 'audio.json', 'audio', true),
     readRecords<Exercise>(path, 'exercises.json', 'exercise', true),
+    names.includes('standards.json') ? readJson<StandardsRegistry>(join(path, 'standards.json'), 'standardsRegistry') : undefined,
     readDirectory(join(path, 'expressions'), '.json', async (file, expressionId) => {
       const expression = await readJson<Expression>(file, 'expression');
       requireMatch(expression.id, expressionId, file);
@@ -228,7 +230,7 @@ async function readLanguage(path: string, id: string): Promise<LanguageBundle> {
       return localized;
     }));
   }
-  return {profile, groups, concepts, mappings, cards, expressions, examples, sources, audio, exercises,
+  return {profile, groups, concepts, mappings, cards, expressions, examples, sources, audio, exercises, ...(standards && {standards}),
     cardLocalizations, expressionLocalizations, exampleLocalizations, mappingNotes};
 }
 
