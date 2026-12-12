@@ -15,7 +15,8 @@ export function navigationFixture() {
     target.cards = [{...reference, languageId: id, previousGroupIds: ['previous']}];
     target.expressions = [{...expression, languageId: id, lang: tag, text, readings: romanization ? [{system: 'fixture', value: romanization}] : [],
       segments: [{id: 'a', text, kind: 'word'}]}];
-    target.cardLocalizations = titles.map(([locale, title]) => ({...cardText, locale, title, aliases: ['muestra de navegación']}));
+    target.cardLocalizations = titles.map(([locale, title]) => ({...cardText, locale, title,
+      definition: locale === 'en' ? 'Test **text**.' : cardText.definition, aliases: ['muestra de navegación']}));
     target.expressionLocalizations = titles.map(([locale, title]) => ({...gloss, locale, naturalTranslation: title, glosses: []}));
   }
   populate(zh, zhId, 'zh-Hans', 'Hans', '你好', [['es', 'Ficha de prueba'], ['en', 'Test entry']], 'nǐ hǎo');

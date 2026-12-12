@@ -1,9 +1,10 @@
 import {readFile} from 'node:fs/promises';
 import {expect} from '@playwright/test';
 import type {Page} from '@playwright/test';
-import {staticTest} from '../support/static-test';
+import {localePicker, staticTest} from '../support/static-test';
 
 const test = staticTest('build-navigation');
+test.use({locale: 'es-MX'});
 const base = '/IDiom/';
 const zh = `${base}apuntes/fixture-zh/`;
 const ru = `${base}apuntes/fixture-ru/`;
@@ -59,6 +60,7 @@ test('búsqueda multiescritura espera la composición, recorre resultados y filt
     if (request.url().includes('/navigation/search/')) requests.push(new URL(request.url()));
   });
   await page.goto(base);
+  await expect(page.locator('html')).toHaveAttribute('data-has-hydrated', 'true');
   await page.keyboard.press('Control+k');
   const modal = page.getByRole('dialog', {name: 'Buscar fichas'});
   const input = modal.getByRole('combobox', {name: 'Buscar por texto, título o alias'});
@@ -114,7 +116,7 @@ test('los favoritos y recientes sobreviven recarga, cambio de locale y escritura
   await library.getByRole('button', {name: 'Recientes', exact: true}).click();
   await expect(library.getByRole('link', {name: /Detalle de prueba/})).toHaveCount(1);
   await library.getByRole('button', {name: 'Cerrar'}).click();
-  await page.getByRole('button', {name: 'Español', exact: true}).click();
+  await localePicker(page).click();
   await page.getByRole('link', {name: 'English', exact: true}).click();
   await expect(page).toHaveURL(english);
   await expect(page.getByRole('button', {name: 'Remove from favorites'})).toHaveAttribute('aria-pressed', 'true');

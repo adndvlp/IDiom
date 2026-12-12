@@ -14,7 +14,7 @@ const samples = [];
 try {
   browser = await chromium.launch();
   for (let run = 1; run <= 5; run++) {
-    const context = await browser.newContext({...devices['Pixel 7'], viewport: {width: 360, height: 800}});
+    const context = await browser.newContext({...devices['Pixel 7'], locale: 'es-MX', viewport: {width: 360, height: 800}});
     try {
       const page = await context.newPage();
       const cdp = await context.newCDPSession(page);

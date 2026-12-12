@@ -25,6 +25,7 @@ export interface SearchDocument extends CardLink {
 export interface NavigationIndex {
   locale: string;
   home: string;
+  homes: LocaleDestination[];
   languages: LanguageLink[];
   planned: {id: string; label: string}[];
   assets: string;
@@ -46,9 +47,14 @@ export interface LocaleLink {
   path: string;
 }
 
+export interface LocaleDestination extends LocaleLink {
+  available: boolean;
+}
+
 interface BasePage {
   path: string;
   alternates?: LocaleLink[];
+  localeDestinations?: LocaleDestination[];
 }
 
 export type NavigationPage = BasePage & (

@@ -1,6 +1,11 @@
 import {once} from 'node:events';
 import {test as baseTest} from '@playwright/test';
+import type {Page} from '@playwright/test';
 import {createStaticServer} from './static-server.mjs';
+
+export function localePicker(page: Page) {
+  return page.locator('.idiom-locale-selector summary');
+}
 
 export function staticTest(projectBuild?: string) {
   return baseTest.extend<{}, {staticOrigin: string}>({

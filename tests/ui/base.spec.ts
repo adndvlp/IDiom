@@ -1,7 +1,8 @@
 import {expect} from '@playwright/test';
-import {staticTest} from '../support/static-test';
+import {localePicker, staticTest} from '../support/static-test';
 
 const test = staticTest();
+test.use({locale: 'es-MX'});
 
 for (const base of ['/', '/IDiom/']) {
   test(`${base} sirve ambos idiomas, enlaces y activos en un servidor de archivos`, async ({page, baseURL}) => {
@@ -38,7 +39,7 @@ for (const base of ['/', '/IDiom/']) {
     await page.reload();
     await expect(page.getByRole('heading', {name: 'Language reference'})).toBeVisible();
 
-    await page.getByRole('button', {name: 'English'}).click();
+    await localePicker(page).click();
     await page.getByRole('link', {name: 'Español', exact: true}).click();
     await expect(page).toHaveURL(baseURL + base);
     await expect(page.locator('html')).toHaveAttribute('lang', 'es');

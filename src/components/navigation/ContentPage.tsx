@@ -4,6 +4,7 @@ import Head from '@docusaurus/Head';
 import {useHistory} from '@docusaurus/router';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
+import {LocaleAnchor, LocaleDestinations} from '../localization/LocaleSelector';
 import type {MarkdownNode} from '../../domain/content/markdown.mts';
 import type {CardLink, LanguageNavigation, NavigationPage} from '../../domain/navigation/types.mts';
 import {useLibrary} from './library-context';
@@ -121,13 +122,13 @@ function Moved({page}: {page: Extract<NavigationPage, {kind: 'redirect'}>}) {
 export default function ContentPage({page, language}: {page: NavigationPage; language?: LanguageNavigation}) {
   const text = useNavigationText();
   const {home, locale} = useNavigation();
-  const {siteConfig, i18n} = useDocusaurusContext();
+  const {siteConfig} = useDocusaurusContext();
   if (page.kind === 'redirect') return <Moved page={page}/>;
   const groupId = 'groupId' in page ? page.groupId : undefined;
   const group = language?.groups.find(({id}) => id === groupId);
   const title = page.kind === 'card' ? page.card.title : page.kind === 'fallback' ? text.fallback
     : page.kind === 'retired' ? text.retired : (group?.label ?? language?.label ?? text.languages);
-  return <Layout title={title} noFooter>
+  return <LocaleDestinations.Provider value={page.localeDestinations}><Layout title={title} noFooter>
     <Head>
       <link rel="canonical" href={siteConfig.url + page.path}/>
       <meta property="og:url" content={siteConfig.url + page.path}/>
@@ -155,10 +156,10 @@ export default function ContentPage({page, language}: {page: NavigationPage; lan
         {page.kind === 'retired' && <p>{text.retiredHelp}</p>}
         {page.kind === 'fallback' && <><p>{text.fallbackHelp}</p><ul className="idiom-card-list">
           {page.alternates.map((item) => <li key={item.locale}>
-            <a href={item.path} hrefLang={item.locale} lang={item.locale}>{i18n.localeConfigs[item.locale]?.label ?? item.locale}</a>
+            <LocaleAnchor destination={{...item, available: true}}/>
           </li>)}
         </ul></>}
       </main>
     </div>
-  </Layout>;
+  </Layout></LocaleDestinations.Provider>;
 }

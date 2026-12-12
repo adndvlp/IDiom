@@ -1,7 +1,7 @@
 import type {MarkdownNode} from '../src/domain/content/markdown.mts';
 import type {Card, CardKey, Expression, LanguageProfile, Relation, UniversalConcept} from '../src/domain/content/types.mts';
 import type {PublicRoute} from '../src/domain/content/generate.mts';
-import type {CardLink, LanguageNavigation, LocaleLink, NavigationIndex, NavigationRoute, SearchDocument} from '../src/domain/navigation/types.mts';
+import type {CardLink, LanguageNavigation, LocaleDestination, NavigationIndex, NavigationRoute, SearchDocument} from '../src/domain/navigation/types.mts';
 
 interface Manifest {
   locales: string[];
@@ -45,19 +45,22 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
     ? base + path.slice(localePrefix(value).length) : root + path.slice(1);
   const label = (kind: 'language' | 'group', id: string) => local.ui[`${kind}.${id}.label`] ?? id;
   const languageIndex = (id: string) => `${base}apuntes/${id}/`;
+  const sharedDestinations = (path: string): LocaleDestination[] => manifest.locales.map((target) => ({
+    locale: target, path: mount(`${localePrefix(target)}${path.slice(base.length)}`, target), available: true,
+  }));
   const routes: NavigationRoute[] = [];
   const cards = new Map<string, CardLink>();
   const order = new Map<string, number>();
   const groupsByLanguage = new Map<string, Map<string, CardLink[]>>();
-  const alternates = new Map<string, LocaleLink[]>();
+  const localizedRoutes = new Map<string, LocaleDestination[]>();
   const destinations = new Map<string, {path: string}>();
   const localRoutes = manifest.routes.filter((route) => route.locale === locale);
 
   for (const route of manifest.routes) {
-    if (route.kind !== 'card') continue;
-    const entries = alternates.get(route.cardKey) ?? [];
-    entries.push({locale: route.locale, path: mount(route.path, route.locale)});
-    alternates.set(route.cardKey, entries);
+    if (route.kind === 'redirect') continue;
+    const entries = localizedRoutes.get(route.cardKey) ?? [];
+    entries.push({locale: route.locale, path: mount(route.path, route.locale), available: route.kind !== 'fallback'});
+    localizedRoutes.set(route.cardKey, entries);
   }
   for (const route of localRoutes) {
     const path = mount(route.path, locale);
@@ -93,8 +96,9 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
     });
     const language = {id, label: label('language', id), path: languageIndex(id), groups};
     languages.set(id, language);
-    routes.push({kind: 'language', path: language.path, language});
-    for (const group of groups) routes.push({kind: 'group', path: group.path, groupId: group.id, language});
+    routes.push({kind: 'language', path: language.path, language, localeDestinations: sharedDestinations(language.path)});
+    for (const group of groups) routes.push({kind: 'group', path: group.path, groupId: group.id, language,
+      localeDestinations: sharedDestinations(group.path)});
   }
 
   for (const route of localRoutes) {
@@ -104,14 +108,16 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
       routes.push({kind: 'redirect', path, to: mount(route.to, locale)});
       continue;
     }
+    const localeDestinations = localizedRoutes.get(route.cardKey)!;
     if (route.kind === 'retired') {
-      routes.push({kind: 'retired', path, language});
+      routes.push({kind: 'retired', path, language, localeDestinations});
       continue;
     }
     const card = originals.cards[route.cardKey];
     const link = cards.get(route.cardKey)!;
-    const translations = (alternates.get(route.cardKey) ?? []).filter((translation) => translation.locale !== locale);
-    const page = {path, language, card: link, groupId: card.groupId, alternates: translations};
+    const translations = localeDestinations.filter((item) => item.locale !== locale && item.available)
+      .map(({locale: target, path: href}) => ({locale: target, path: href}));
+    const page = {path, language, card: link, groupId: card.groupId, alternates: translations, localeDestinations};
     if (route.kind === 'fallback') {
       routes.push({...page, kind: 'fallback'});
       continue;
@@ -140,7 +146,7 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
     expressions, equivalents: [...equivalents.values()]});
   }
 
-  const global: NavigationIndex = {locale, home: base, assets: `${base}navigation/`,
+  const global: NavigationIndex = {locale, home: base, homes: sharedDestinations(base), assets: `${base}navigation/`,
     languages: [...languages.values()].map(({id, label, path}) => ({id, label, path})),
     planned: manifest.plannedLanguages.map((id) => ({id, label: label('language', id)}))};
   const shards = new Map<string, SearchDocument[]>([...languages.keys()].map((id) => [id, []]));

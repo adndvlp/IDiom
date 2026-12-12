@@ -2,6 +2,7 @@ import {createHash} from 'node:crypto';
 import {readFile} from 'node:fs/promises';
 import {join, resolve} from 'node:path';
 import type {LoadContext, Plugin} from '@docusaurus/types';
+import {messagesFor} from '../src/domain/localization/messages.mts';
 import {buildNavigation, navigationInputs} from './navigation-data.mts';
 
 export default function navigation(context: LoadContext, rawOptions: unknown): Plugin<ReturnType<typeof buildNavigation>> {
@@ -14,7 +15,15 @@ export default function navigation(context: LoadContext, rawOptions: unknown): P
     getPathsToWatch: () => inputs.map((file) => join(directory, file)),
     async loadContent() {
       const entries = await Promise.all(inputs.map(async (file) => [file, await readFile(join(directory, file), 'utf8')] as const));
-      return buildNavigation(new Map(entries), locale, context.baseUrl, options.siteBase);
+      const content = buildNavigation(new Map(entries), locale, context.baseUrl, options.siteBase);
+      const {defaultLocale, locales} = context.i18n;
+      const homes = content.global.homes;
+      if (homes[0]?.locale !== defaultLocale || homes.length !== locales.length ||
+          homes.some((home) => !locales.includes(home.locale))) {
+        throw new Error('Los locales del manifiesto deben coincidir con la configuración de Docusaurus.');
+      }
+      for (const home of homes) messagesFor(home.locale);
+      return content;
     },
     async contentLoaded({content, actions}) {
       actions.setGlobalData(content.global);

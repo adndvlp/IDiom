@@ -13,6 +13,8 @@ npm start
 
 `npm start -- --locale en` inicia la vista en inglés.
 
+El servidor de desarrollo sirve un locale por sesión. El cambio de idioma de explicación y la preferencia de entrada se prueban con los artefactos estáticos que incluyen `es` y `en`.
+
 ## Integración de contenido
 
 Los paquetes editoriales siguen el [contrato de entrega v1](specs/guides/contrato-de-entrega-v1.md). El [currículo común](specs/curriculum/master-curriculum.md) fija las 25 claves que usarán esas entregas. La validación y compilación trabajan sobre Markdown y JSON en `content/`.
@@ -38,4 +40,4 @@ npm run test:ui
 
 `verify:static` compila y comprueba dos artefactos, en `build/` para raíz y `build-pages/` para `/IDiom/`. Cada uno incluye `en/`, HTML de error y `.nojekyll`. `verify:navigation` genera `build-navigation/` con fichas sintéticas aisladas para probar rutas, búsqueda y almacenamiento. `test:ui` genera ese tercer artefacto y sirve los tres en loopback. En un runner Linux nuevo, usa también `--with-deps` al instalar los navegadores.
 
-El [SDD maestro](specs/idiom-sdd.md) y el [plan de implementación](specs/implementation-plan.md) definen la arquitectura. Las verificaciones registran las pruebas y pendientes de la [base](specs/verification/P00-base.md), el [contrato](specs/verification/P01-contrato.md), el [currículo](specs/verification/P02-curriculo.md) y la [navegación](specs/verification/P03-navegacion.md).
+El [SDD maestro](specs/idiom-sdd.md) y el [plan de implementación](specs/implementation-plan.md) definen la arquitectura. Las verificaciones registran las pruebas y pendientes de la [base](specs/verification/P00-base.md), el [contrato](specs/verification/P01-contrato.md), el [currículo](specs/verification/P02-curriculo.md), la [navegación](specs/verification/P03-navegacion.md) y la [localización](specs/verification/P04-localizacion.md).

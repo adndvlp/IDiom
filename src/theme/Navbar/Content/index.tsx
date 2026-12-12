@@ -1,10 +1,9 @@
 import Link from '@docusaurus/Link';
 import {useLocation} from '@docusaurus/router';
-import NavbarItem from '@theme/NavbarItem';
 import NavbarLogo from '@theme/Navbar/Logo';
-import MobileToggle from '@theme/Navbar/MobileSidebar/Toggle';
 import SearchDialog from '../../../components/navigation/SearchDialog';
 import LibraryDialog from '../../../components/navigation/LibraryDialog';
+import LocaleSelector from '../../../components/localization/LocaleSelector';
 import {useNavigation, useNavigationText} from '../../../components/navigation/navigation';
 
 export default function NavbarContent() {
@@ -13,7 +12,6 @@ export default function NavbarContent() {
   const {pathname} = useLocation();
   return <div className="navbar__inner idiom-navbar">
     <div className="navbar__items idiom-navbar-brand">
-      <MobileToggle/>
       <NavbarLogo/>
       {languages.slice(0, 3).map(({id, label, path}) => <Link key={id} to={path} autoAddBaseUrl={false}
         aria-current={pathname.startsWith(path) ? 'true' : undefined} className="idiom-language-direct">{label}</Link>)}
@@ -30,7 +28,7 @@ export default function NavbarContent() {
     <div className="navbar__items navbar__items--right idiom-navbar-tools">
       <SearchDialog/>
       <LibraryDialog/>
-      <NavbarItem type="localeDropdown" position="right" items={[]} dropdownItemsBefore={[]} dropdownItemsAfter={[]}/>
+      <LocaleSelector/>
     </div>
   </div>;
 }

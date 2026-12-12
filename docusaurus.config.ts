@@ -17,8 +17,8 @@ const config: Config = {
     defaultLocale: 'es',
     locales: ['es', 'en'],
     localeConfigs: {
-      es: {label: 'Español'},
-      en: {label: 'English'},
+      es: {label: 'Español', htmlLang: 'es', direction: 'ltr'},
+      en: {label: 'English', htmlLang: 'en', direction: 'ltr'},
     },
   },
   presets: [
@@ -36,7 +36,7 @@ const config: Config = {
     },
     navbar: {
       title: 'IDiom',
-      items: [{type: 'localeDropdown', position: 'right'}],
+      items: [],
     },
   } satisfies ThemeConfig,
 };
