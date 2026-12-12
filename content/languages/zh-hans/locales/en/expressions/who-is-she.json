@@ -1,0 +1,30 @@
+{
+  "expressionId": "who-is-she",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Who is she?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "she",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "be",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "who",
+      "kind": "meaning"
+    }
+  ]
+}

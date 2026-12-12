@@ -1,0 +1,16 @@
+{
+  "expressionId": "form-that",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ese / eso",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ese / eso",
+      "kind": "meaning"
+    }
+  ]
+}

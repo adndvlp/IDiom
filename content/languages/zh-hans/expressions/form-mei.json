@@ -1,0 +1,34 @@
+{
+  "id": "form-mei",
+  "languageId": "zh-hans",
+  "text": "没",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "méi"
+    },
+    {
+      "system": "pinyin",
+      "value": "méi",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "没",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-aspect-le",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

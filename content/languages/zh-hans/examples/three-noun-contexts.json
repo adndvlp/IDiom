@@ -1,0 +1,13 @@
+{
+  "id": "three-noun-contexts",
+  "expressionIds": [
+    "i-am-a-student",
+    "known-books-on-table",
+    "a-book-on-table"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "liu-dong-le-bruyn-bare-nouns"
+  ],
+  "revision": 1
+}

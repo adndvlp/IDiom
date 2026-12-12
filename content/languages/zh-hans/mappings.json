@@ -89,7 +89,8 @@
     "conceptId": "pronouns/third-person-neuter",
     "relation": "partial",
     "cardIds": [
-      "third-person-neuter"
+      "third-person-neuter",
+      "demonstratives"
     ],
     "noteKey": "map-third-person-neuter"
   },

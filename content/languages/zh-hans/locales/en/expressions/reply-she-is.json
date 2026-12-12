@@ -1,0 +1,16 @@
+{
+  "expressionId": "reply-she-is",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Yes, she is.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "be",
+      "kind": "meaning"
+    }
+  ]
+}

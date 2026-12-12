@@ -368,5 +368,114 @@
     "order": 14,
     "kind": "rule",
     "intent": "El verbo conserva su forma"
+  },
+  {
+    "id": "question-ma",
+    "groupId": "polarity-questions",
+    "prerequisites": [
+      "zh-hans/sentences/nominal-predicate"
+    ],
+    "order": 1,
+    "kind": "rule",
+    "intent": "Preguntas de sí o no con 吗"
+  },
+  {
+    "id": "negation-bu",
+    "groupId": "polarity-questions",
+    "prerequisites": [
+      "zh-hans/sentences/nominal-predicate",
+      "zh-hans/sentences/basic-svo"
+    ],
+    "order": 2,
+    "kind": "rule",
+    "intent": "Negar con 不 y 不是"
+  },
+  {
+    "id": "negation-mei",
+    "groupId": "polarity-questions",
+    "prerequisites": [
+      "verbs/have",
+      "zh-hans/sentences/basic-svo"
+    ],
+    "order": 3,
+    "kind": "rule",
+    "intent": "Negar posesión o un hecho con 没(有)"
+  },
+  {
+    "id": "answer-echo",
+    "groupId": "polarity-questions",
+    "prerequisites": [
+      "zh-hans/polarity-questions/question-ma",
+      "zh-hans/polarity-questions/negation-bu",
+      "zh-hans/polarity-questions/negation-mei"
+    ],
+    "order": 4,
+    "kind": "rule",
+    "intent": "Responder retomando el predicado"
+  },
+  {
+    "id": "question-ne",
+    "groupId": "polarity-questions",
+    "prerequisites": [
+      "hello-world/reply-wellbeing",
+      "zh-hans/polarity-questions/question-ma"
+    ],
+    "order": 5,
+    "kind": "rule",
+    "intent": "Devolver o continuar una pregunta con 呢"
+  },
+  {
+    "id": "question-words",
+    "groupId": "polarity-questions",
+    "prerequisites": [
+      "zh-hans/sentences/basic-svo",
+      "hello-world/ask-residence"
+    ],
+    "order": 6,
+    "kind": "rule",
+    "intent": "Preguntar quién, qué, cuál y dónde"
+  },
+  {
+    "id": "demonstratives",
+    "groupId": "determiners",
+    "prerequisites": [
+      "zh-hans/numbers-quantity/classifier-general"
+    ],
+    "order": 1,
+    "kind": "rule",
+    "intent": "Señalar con 这 y 那"
+  },
+  {
+    "id": "bare-noun-reference",
+    "groupId": "determiners",
+    "prerequisites": [
+      "nouns/person",
+      "zh-hans/sentences/nominal-predicate"
+    ],
+    "order": 2,
+    "kind": "rule",
+    "intent": "El sustantivo sin determinante"
+  },
+  {
+    "id": "indefinite-one",
+    "groupId": "determiners",
+    "prerequisites": [
+      "zh-hans/numbers-quantity/classifier-general",
+      "zh-hans/determiners/bare-noun-reference"
+    ],
+    "order": 3,
+    "kind": "rule",
+    "intent": "Introducir un ejemplar con 一 y clasificador"
+  },
+  {
+    "id": "introduce-other",
+    "groupId": "hello-world",
+    "prerequisites": [
+      "verbs/be-identity",
+      "zh-hans/determiners/demonstratives"
+    ],
+    "order": 10,
+    "kind": "expression",
+    "intent": "Presentar a otra persona con 这是"
   }
 ]

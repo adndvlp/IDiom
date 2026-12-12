@@ -1,0 +1,16 @@
+{
+  "expressionId": "form-mei",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "negation of an event",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "did not",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "form-which",
+  "languageId": "zh-hans",
+  "text": "哪",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "nǎ"
+    },
+    {
+      "system": "pinyin",
+      "value": "nǎ",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "哪",
+      "kind": "word",
+      "pos": "pronoun"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "msu-characters",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

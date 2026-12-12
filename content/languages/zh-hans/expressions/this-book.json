@@ -1,0 +1,63 @@
+{
+  "id": "this-book",
+  "languageId": "zh-hans",
+  "text": "这本书",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "zhè běn shū"
+    },
+    {
+      "system": "pinyin",
+      "value": "zhè",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "běn",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "shū",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "这",
+      "kind": "word",
+      "pos": "pronoun"
+    },
+    {
+      "id": "s2",
+      "text": "本",
+      "kind": "word",
+      "pos": "classifier",
+      "lemmaId": "classifier-book"
+    },
+    {
+      "id": "s3",
+      "text": "书",
+      "kind": "word",
+      "pos": "noun",
+      "lemmaId": "book"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-noun-classifiers",
+    "pinyin-gbt-16159-2012",
+    "msu-characters"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

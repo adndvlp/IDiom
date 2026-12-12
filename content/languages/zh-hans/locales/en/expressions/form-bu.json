@@ -1,0 +1,16 @@
+{
+  "expressionId": "form-bu",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "negation",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "not",
+      "kind": "meaning"
+    }
+  ]
+}

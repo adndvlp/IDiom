@@ -1,0 +1,16 @@
+{
+  "expressionId": "form-which",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "cuál",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cuál",
+      "kind": "meaning"
+    }
+  ]
+}

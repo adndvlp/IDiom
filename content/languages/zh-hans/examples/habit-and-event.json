@@ -1,0 +1,12 @@
+{
+  "id": "habit-and-event",
+  "expressionIds": [
+    "i-do-not-drink-tea",
+    "i-did-not-drink-tea-today"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "chingram-aspect-le"
+  ],
+  "revision": 1
+}

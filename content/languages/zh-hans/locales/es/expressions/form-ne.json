@@ -1,0 +1,16 @@
+{
+  "expressionId": "form-ne",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "partícula de seguimiento",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "pregunta de seguimiento",
+      "kind": "function"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "who-is-she",
+  "languageId": "zh-hans",
+  "text": "她是谁？",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Tā shì shéi?"
+    },
+    {
+      "system": "pinyin",
+      "value": "tā",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "shì",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "shéi",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "她",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "third-person-feminine"
+    },
+    {
+      "id": "s2",
+      "text": "是",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "be-identity"
+    },
+    {
+      "id": "s3",
+      "text": "谁",
+      "kind": "word",
+      "pos": "pronoun"
+    },
+    {
+      "id": "s4",
+      "text": "？",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "msu-characters",
+    "pinyin-gbt-16159-2012",
+    "chingram-personal-pronouns",
+    "msu-family-occupations"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

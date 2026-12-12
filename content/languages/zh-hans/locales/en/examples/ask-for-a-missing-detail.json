@@ -1,0 +1,8 @@
+{
+  "exampleId": "ask-for-a-missing-detail",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Person, content, choice and location",
+  "explanation": "Find the missing information. 谁 asks for a person, 什么 for content, 哪 for a choice and 哪儿 or 哪里 for a place."
+}

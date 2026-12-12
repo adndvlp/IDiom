@@ -1,0 +1,23 @@
+{
+  "expressionId": "reply-she-is-not",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "No, she isn’t.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "not",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "be",
+      "kind": "meaning"
+    }
+  ]
+}

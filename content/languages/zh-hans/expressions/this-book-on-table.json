@@ -1,0 +1,109 @@
+{
+  "id": "this-book-on-table",
+  "languageId": "zh-hans",
+  "text": "这本书在桌子上。",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Zhè běn shū zài zhuōzi shang."
+    },
+    {
+      "system": "pinyin",
+      "value": "zhè",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "běn",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "shū",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "zài",
+      "segmentIds": [
+        "s4"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "zhuōzi",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "shang",
+      "segmentIds": [
+        "s6"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "这",
+      "kind": "word",
+      "pos": "pronoun"
+    },
+    {
+      "id": "s2",
+      "text": "本",
+      "kind": "word",
+      "pos": "classifier",
+      "lemmaId": "classifier-book"
+    },
+    {
+      "id": "s3",
+      "text": "书",
+      "kind": "word",
+      "pos": "noun",
+      "lemmaId": "book"
+    },
+    {
+      "id": "s4",
+      "text": "在",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "location-zai"
+    },
+    {
+      "id": "s5",
+      "text": "桌子",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s6",
+      "text": "上",
+      "kind": "word",
+      "pos": "adposition"
+    },
+    {
+      "id": "s7",
+      "text": "。",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-noun-classifiers",
+    "pinyin-gbt-16159-2012",
+    "msu-characters",
+    "chingram-location-words"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

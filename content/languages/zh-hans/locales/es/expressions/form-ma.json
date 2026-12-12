@@ -1,0 +1,16 @@
+{
+  "expressionId": "form-ma",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "partícula de pregunta de sí o no",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "pregunta de sí o no",
+      "kind": "function"
+    }
+  ]
+}

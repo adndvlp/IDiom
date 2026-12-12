@@ -1200,3 +1200,15 @@ B02b integra 23 fichas. Con B02a están redactadas 48 de las 70 previstas para B
 | Pronombres (1) | `pronoun-subject-object` |
 
 Las fichas reutilizan expresiones de presentación, edad, residencia y posesión. Los ejemplos nuevos distinguen el conteo con 个 y 本, los papeles de sujeto y objeto, y la ubicación con 在 frente a la existencia con 有. El grupo de cantidad incorpora una tabla de cero a diez con sus lecturas. [Registro de B02b](../verification/P12-zh-hans-B02b.md).
+
+## 12. Entrega editorial B02c
+
+B02c integra 12 fichas. B02 alcanza 60 de sus 70 fichas previstas y el perfil de mandarín reúne 82 fichas en borrador desde B01. Se incorporan los grupos `polarity-questions` y `determiners`, cada uno con su introducción.
+
+| Grupo | Fichas de B02c |
+| --- | --- |
+| Afirmación, negación e interrogación (7) | `polarity-questions-overview`, `question-ma`, `negation-bu`, `negation-mei`, `answer-echo`, `question-ne`, `question-words` |
+| Determinación (4) | `determiners-overview`, `demonstratives`, `bare-noun-reference`, `indefinite-one` |
+| Hola Mundo (1) | `introduce-other` |
+
+Las preguntas de sí o no y las respuestas breves reutilizan expresiones de identidad y posesión. Los ejemplos contrastan el hábito negado con 不 y un hecho que no ocurrió con 没. La ficha de 这 y 那 amplía el mapeo parcial de `pronouns/third-person-neuter` junto con la ficha de 它. Para cerrar B02 quedan las diez fichas de escritura y pronunciación de B02d. [Registro de B02c](../verification/P12-zh-hans-B02c.md).

@@ -1,0 +1,115 @@
+{
+  "id": "where-about-the-water",
+  "languageId": "zh-hans",
+  "text": "书在桌子上，水呢？",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Shū zài zhuōzi shang, shuǐ ne?"
+    },
+    {
+      "system": "pinyin",
+      "value": "shū",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "zài",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "zhuōzi",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "shang",
+      "segmentIds": [
+        "s4"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "shuǐ",
+      "segmentIds": [
+        "s6"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "ne",
+      "segmentIds": [
+        "s7"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "书",
+      "kind": "word",
+      "pos": "noun",
+      "lemmaId": "book"
+    },
+    {
+      "id": "s2",
+      "text": "在",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "location-zai"
+    },
+    {
+      "id": "s3",
+      "text": "桌子",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s4",
+      "text": "上",
+      "kind": "word",
+      "pos": "adposition"
+    },
+    {
+      "id": "s5",
+      "text": "，",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s6",
+      "text": "水",
+      "kind": "word",
+      "pos": "noun",
+      "lemmaId": "water"
+    },
+    {
+      "id": "s7",
+      "text": "呢",
+      "kind": "word",
+      "pos": "particle"
+    },
+    {
+      "id": "s8",
+      "text": "？",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "msu-first-contact",
+    "pinyin-gbt-16159-2012",
+    "chingram-noun-classifiers",
+    "chingram-location-words",
+    "msu-food-and-drink"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

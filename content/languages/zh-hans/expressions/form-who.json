@@ -1,0 +1,34 @@
+{
+  "id": "form-who",
+  "languageId": "zh-hans",
+  "text": "谁",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "shéi"
+    },
+    {
+      "system": "pinyin",
+      "value": "shéi",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "谁",
+      "kind": "word",
+      "pos": "pronoun"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "msu-characters",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

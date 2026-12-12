@@ -1,0 +1,16 @@
+{
+  "expressionId": "form-this",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "este / esto",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "este / esto",
+      "kind": "meaning"
+    }
+  ]
+}

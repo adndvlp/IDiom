@@ -1,0 +1,23 @@
+{
+  "expressionId": "reply-she-is-not",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "No, no lo es.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "no",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "ser",
+      "kind": "meaning"
+    }
+  ]
+}

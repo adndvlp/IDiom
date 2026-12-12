@@ -297,5 +297,42 @@
     "scope": "Unidad 2, §2.4.1 sobre clasificadores y §2.4.2 sobre posesión con 的.",
     "evidence": "Se cotejaron el clasificador 本, el uso de 两 y el patrón posesivo para redactar explicaciones y ejemplos propios.",
     "license": "CC BY-NC-SA 4.0 según MIT OpenCourseWare, con excepciones. Referencia bibliográfica."
+  },
+  {
+    "id": "chingram-final-ma",
+    "title": "ChinGram: Final particle ma 吗/嗎",
+    "url": "https://chingram.upol.cz/grammar/final-particle-ma-%E5%90%97",
+    "author": "ChinGram / Palacký University",
+    "checkedAt": "2026-12-12",
+    "scope": "Preguntas polares al final de una afirmación y respuestas que retoman el predicado.",
+    "evidence": "Referencia institucional para el contraste de la explicación y los ejemplos propios."
+  },
+  {
+    "id": "chingram-negation-bu",
+    "title": "ChinGram: Negation adverb bù 不",
+    "url": "https://chingram.upol.cz/grammar/the-negation-adverb-bu-%E4%B8%8D-not",
+    "author": "ChinGram / Palacký University",
+    "checkedAt": "2026-12-12",
+    "scope": "Posición de 不 y usos de la negación habitual o predicativa.",
+    "evidence": "Referencia institucional para el contraste de la explicación y los ejemplos propios."
+  },
+  {
+    "id": "chingram-aspect-le",
+    "title": "ChinGram: Aspectual particle le 了1",
+    "url": "https://chingram.upol.cz/grammar/aspectual-particle-le%E4%BA%86-1",
+    "author": "ChinGram / Palacký University",
+    "checkedAt": "2026-12-12",
+    "scope": "Apartado de negación con 没 delante del verbo para acciones que no ocurrieron o no se completaron.",
+    "evidence": "Referencia institucional para el contraste de la explicación y los ejemplos propios."
+  },
+  {
+    "id": "liu-dong-le-bruyn-bare-nouns",
+    "title": "Mandarin bare indefinites",
+    "url": "https://ojs.ub.uni-konstanz.de/sub/index.php/sub/article/view/1018",
+    "author": "Jianan Liu, Xiaoli Dong y Bert Le Bruyn",
+    "edition": "Proceedings of Sinn und Bedeutung 26, 2022",
+    "checkedAt": "2026-12-12",
+    "scope": "Lecturas de los sustantivos sin determinante y límites de la interpretación indefinida.",
+    "evidence": "Resumen y referencia académica consultados para delimitar la explicación introductoria."
   }
 ]

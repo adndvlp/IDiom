@@ -1,0 +1,16 @@
+{
+  "expressionId": "reply-have-books",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Sí, tengo.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "tener",
+      "kind": "meaning"
+    }
+  ]
+}

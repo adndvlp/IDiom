@@ -1,0 +1,14 @@
+{
+  "id": "point-out-books-and-students",
+  "expressionIds": [
+    "this-book",
+    "that-book",
+    "this-student",
+    "that-student"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "chingram-noun-classifiers"
+  ],
+  "revision": 1
+}

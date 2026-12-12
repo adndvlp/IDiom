@@ -1,0 +1,16 @@
+{
+  "expressionId": "reply-no-books",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "No, no tengo.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "no tener",
+      "kind": "meaning"
+    }
+  ]
+}

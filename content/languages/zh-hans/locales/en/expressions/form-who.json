@@ -1,0 +1,16 @@
+{
+  "expressionId": "form-who",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "who",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "who",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "reply-have-books",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Yes, I do.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "have",
+      "kind": "meaning"
+    }
+  ]
+}

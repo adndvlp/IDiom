@@ -1,0 +1,12 @@
+{
+  "id": "introduce-a-teacher",
+  "expressionIds": [
+    "this-is-teacher-chen",
+    "nin-hao"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "msu-characters"
+  ],
+  "revision": 1
+}

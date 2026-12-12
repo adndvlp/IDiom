@@ -1,0 +1,12 @@
+{
+  "id": "deny-an-identity-or-habit",
+  "expressionIds": [
+    "i-am-not-a-teacher",
+    "i-do-not-drink-tea"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "chingram-negation-bu"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,40 @@
+{
+  "id": "reply-no-books",
+  "languageId": "zh-hans",
+  "text": "没有。",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Méiyǒu."
+    },
+    {
+      "system": "pinyin",
+      "value": "méiyǒu",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "没有",
+      "kind": "word",
+      "pos": "verb"
+    },
+    {
+      "id": "s2",
+      "text": "。",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "mit-wheatley-unit3-2011",
+    "pinyin-gbt-16159-2012",
+    "msu-family-occupations"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}
