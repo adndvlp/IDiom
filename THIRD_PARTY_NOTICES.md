@@ -1,0 +1,17 @@
+# Avisos de terceros
+
+El [inventario npm](specs/dependencies/npm-inventory.tsv) registra las versiones y licencias del lockfile, incluidas las transitivas y las de desarrollo. Las licencias y los avisos originales acompañan a sus paquetes npm. La minificación genera archivos `.LICENSE.txt` junto al JavaScript cuando identifica avisos que debe extraer.
+
+| Componente | Versión | Licencia y fuente |
+| --- | --- | --- |
+| Docusaurus, preset clásico, tipos y alias de módulos | 3.10.2 | [MIT](https://github.com/meta/docusaurus/blob/v3.10.2/LICENSE) |
+| React y React DOM | 19.3.1 | [MIT](https://github.com/facebook/react/blob/v19.3.1/LICENSE) |
+| MDX React | 3.1.1 | [MIT](https://github.com/mdx-js/mdx/blob/3.1.1/license) |
+| TypeScript | 7.0.2 | [Apache-2.0](https://github.com/microsoft/typescript-go/blob/main/LICENSE) |
+| Playwright Test | 1.65.1 | [Apache-2.0](https://github.com/microsoft/playwright/blob/v1.65.1/LICENSE) |
+| Tipos de Node y React | 26.6.6 y 19.3.0 | MIT en los paquetes instalados. [DefinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped) |
+| GitHub Actions checkout y setup-node | v6.0.2 y v6.4.0 | [MIT para checkout](https://github.com/actions/checkout/blob/v6.0.2/LICENSE.md), [MIT para setup-node](https://github.com/actions/setup-node/blob/v6.4.0/LICENSE) |
+
+El inventario resuelve tres paquetes antiguos cuya licencia no figura como campo SPDX en el lockfile. Se comprobaron el archivo `LICENSE` en `eval@0.1.8`, el campo `licenses` y el aviso de `format.js` en `format@0.2.2`, y el archivo `License` en `require-like@0.1.2`. Los tres identifican MIT.
+
+La publicación exige confirmar los avisos y textos aplicables al artefacto final y guardar su SBOM. Puede generarse el inventario SPDX local mediante `npm sbom --sbom-format spdx --package-lock-only`. Los ejecutables de navegador de Playwright se instalan para pruebas y conservan sus propios avisos.

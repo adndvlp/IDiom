@@ -1,0 +1,40 @@
+html[data-theme='dark'] {
+  --ifm-background-color: #111715;
+  --ifm-navbar-background-color: #111715;
+  --ifm-navbar-shadow: 0 1px 0 #2c3833;
+  --ifm-color-primary: #98e1bf;
+  --ifm-font-color-base: #eef4ef;
+  --ifm-color-emphasis-700: #b6c8bd;
+}
+
+.navbar__title {
+  font-size: 1.25rem;
+  letter-spacing: -0.04em;
+}
+
+.idiom-home {
+  max-width: 68rem;
+  padding-block: clamp(3rem, 11vh, 8rem) 4rem;
+}
+
+.idiom-home h1 {
+  max-inline-size: 17ch;
+  margin-block-end: clamp(2.5rem, 6vw, 4.25rem);
+  font-size: clamp(2.75rem, 8vw, 5.5rem);
+  line-height: 1.02;
+  letter-spacing: -0.055em;
+  overflow-wrap: anywhere;
+}
+
+.idiom-catalog {
+  border-block-start: 1px solid #34423b;
+  padding-block-start: 1.25rem;
+}
+
+.idiom-catalog h2 {
+  font-size: 1.125rem;
+}
+
+.idiom-catalog p {
+  color: var(--ifm-color-emphasis-700);
+}

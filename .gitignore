@@ -1,1 +1,9 @@
 /tmp
+/node_modules/
+/.docusaurus/
+/build/
+/build-pages/
+/playwright-report/
+/test-results/
+.DS_Store
+/IDiom-SDD-v0.2.zip

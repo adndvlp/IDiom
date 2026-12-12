@@ -1,0 +1,31 @@
+# IDiom
+
+Sitio estático de consulta de idiomas. La base P00 incluye la portada y el encabezado en español e inglés. El catálogo queda disponible para integrar fichas revisadas cuando se reciban los paquetes editoriales.
+
+## Desarrollo
+
+Usa Node.js según `.node-version` y npm 11.
+
+```sh
+npm ci --no-audit
+npm start
+```
+
+`npm start -- --locale en` inicia la vista en inglés.
+
+## Compilación y verificación
+
+```sh
+npm run verify:dependencies
+npm run typecheck
+npm test
+npm run verify:static
+npm exec -- playwright install --only-shell chromium firefox webkit
+npm run test:ui
+```
+
+`npm run build` genera `build/`. La variable `IDIOM_BASE_URL` selecciona la ruta de montaje y `IDIOM_SITE_URL` establece el origen de URLs canónicas y del sitemap. Los valores predeterminados son `/` y `https://adndvlp.github.io`.
+
+`verify:static` compila y comprueba dos artefactos, en `build/` para raíz y `build-pages/` para `/IDiom/`. Cada uno incluye `en/`, HTML de error y `.nojekyll`. Las pruebas de navegador sirven estos archivos en loopback. En un runner Linux nuevo, usa también `--with-deps` al instalar los navegadores.
+
+El [SDD maestro](specs/idiom-sdd.md) y el [plan de implementación](specs/implementation-plan.md) definen la arquitectura. La [verificación P00](specs/verification/P00-base.md) registra las pruebas, la auditoría de AllDoc y los pendientes de publicación.

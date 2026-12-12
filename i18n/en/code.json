@@ -1,0 +1,5 @@
+{
+  "home.title": {"message": "Language reference"},
+  "home.catalog": {"message": "Catalog"},
+  "home.catalog.empty": {"message": "No entries have been published yet."}
+}
