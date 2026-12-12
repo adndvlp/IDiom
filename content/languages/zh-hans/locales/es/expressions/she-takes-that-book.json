@@ -1,0 +1,44 @@
+{
+  "expressionId": "she-takes-that-book",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Ella toma ese libro.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ella",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "tomar o sostener",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "ese / eso",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "clasificador de libros",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "libro",
+      "kind": "meaning"
+    }
+  ]
+}

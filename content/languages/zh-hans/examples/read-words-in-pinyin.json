@@ -1,0 +1,13 @@
+{
+  "id": "read-words-in-pinyin",
+  "expressionIds": [
+    "i-am-a-student",
+    "i-have-two-books",
+    "pinyin-xian"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "pinyin-orthography-text"
+  ],
+  "revision": 1
+}

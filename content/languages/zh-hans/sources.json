@@ -423,5 +423,121 @@
     "scope": "Signos de cierre, coma, coma de enumeración, dos puntos y comillas en escritura horizontal.",
     "evidence": "Sección 4 consultada. Se redactaron oraciones originales para ilustrar la enumeración y la cita.",
     "edition": "2011"
+  },
+  {
+    "id": "mit-hanzi-components",
+    "title": "Course Notes on Chinese Characters 1",
+    "url": "https://ocw.mit.edu/courses/21g-107-chinese-i-streamlined-fall-2014/d235719790573ebbafbbb62c2f2b5407_MIT21G_107F14_CourseNote_1.pdf#page=6",
+    "author": "Haohsiang Liao / MIT OpenCourseWare",
+    "checkedAt": "2026-12-12",
+    "scope": "Tipos de componente y serie de 青, §II.2.",
+    "evidence": "Página 6 consultada para los componentes y §II.1 para la estructura. Glosas y práctica propias.",
+    "edition": "2014",
+    "license": "CC BY-NC-SA 4.0 general de OCW, con excepciones. Consulta solamente."
+  },
+  {
+    "id": "moe-simplified-forms-2013",
+    "title": "汉字规范的科学化",
+    "url": "https://www.moe.gov.cn/jyb_xwfb/xw_fbh/moe_2069/s7135/s7562/s7569/201308/t20130827_156343.html",
+    "author": "Zhang Wanbin / Ministerio de Educación de China",
+    "checkedAt": "2026-12-12",
+    "scope": "Explicación de la tabla oficial de 2013 y de las correspondencias de una forma simplificada con varias tradicionales.",
+    "evidence": "Apartado sobre 发, 發 y 髮 consultado. El contraste de lecturas se cotejó con el material continental de 现代汉语 alojado por la Universidad China de Ciencias Políticas y Derecho.",
+    "edition": "2013"
+  },
+  {
+    "id": "microsoft-pinyin-ime",
+    "title": "Microsoft Simplified Chinese IME",
+    "url": "https://support.microsoft.com/en-gb/windows/hardware/input-devices/microsoft-simplified-chinese-ime",
+    "author": "Microsoft Support",
+    "checkedAt": "2026-12-12",
+    "scope": "Composición y ventana de candidatos en un método pinyin de chino simplificado.",
+    "evidence": "Sección IME de pinyin y ventana de conversión consultadas. La ficha usa pasos genéricos."
+  },
+  {
+    "id": "oxford-resultative-complements",
+    "title": "Grammar database — Resultative verb complements",
+    "url": "https://www.ctcfl.ox.ac.uk/materials_lang-work_grammar-database_grammar-database1/",
+    "author": "University of Oxford, Centre for Teaching Chinese as a Foreign Language",
+    "checkedAt": "2026-12-12",
+    "scope": "Contraste de actividad y resultado. Lecturas de 看见 y 听见.",
+    "evidence": "Sección de complementos resultativos consultada. Enunciados y explicaciones de IDiom propios."
+  },
+  {
+    "id": "gf-0025-2021-word-forms",
+    "title": "国际中文教育中文水平等级标准 (GF 0025-2021)",
+    "url": "https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202103/W020210329527301787356.pdf",
+    "author": "Ministerio de Educación y Comisión Estatal de Lengua de China",
+    "checkedAt": "2026-12-12",
+    "scope": "Referencia de escritura y pinyin de vocabulario puntual.",
+    "evidence": "Consulta puntual de entradas de vocabulario como 买 y 拿. Los ejemplos son de redacción propia.",
+    "edition": "2021"
+  },
+  {
+    "id": "cambridge-chinese-nominal-plural",
+    "title": "A Student Grammar of Chinese — Glossary",
+    "url": "https://assets.cambridge.org/97810092/33460/frontmatter/9781009233460_frontmatter.pdf#page=21",
+    "author": "Yongping Zhu y Chu-Ren Huang / Cambridge University Press & Assessment",
+    "checkedAt": "2026-12-12",
+    "scope": "Sufijo nominal 们 en 学生们.",
+    "evidence": "Glosario de términos gramaticales. Enunciados y práctica propios."
+  },
+  {
+    "id": "li-mandarin-gender",
+    "title": "Gender representation in Chinese language",
+    "url": "https://www.benjamins.com/catalog/scld.13.06li",
+    "author": "Lan Li / John Benjamins",
+    "checkedAt": "2026-12-12",
+    "scope": "Forma de los sustantivos y expresión léxica de género.",
+    "evidence": "Resumen editorial del capítulo consultado. Las frases de profesión se redactaron para el bloque.",
+    "edition": "2020"
+  },
+  {
+    "id": "names-gbt-28039-2011",
+    "title": "中国人名汉语拼音字母拼写规则 (GB/T 28039-2011)",
+    "url": "https://www.moe.gov.cn/ewebeditor/uploadfile/2015/01/13/20150113091249368.pdf#page=4",
+    "author": "SAMR / SAC, copia del Ministerio de Educación de China",
+    "checkedAt": "2026-12-12",
+    "scope": "Orden de apellido y nombre de pila, espacio y capitalización del nombre han.",
+    "evidence": "§5.1.1–5.1.2 consultadas. El nombre de ejemplo se construyó para la ficha.",
+    "edition": "2011"
+  },
+  {
+    "id": "mit-wheatley-address",
+    "title": "Learning Chinese: A Foundation Course in Mandarin — Unit 2",
+    "url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/533eaf6eb819cabf6473006586f6ab86_MITRES_21G_003S11_unit02.pdf#page=14",
+    "author": "Julian K. Wheatley / MIT OpenCourseWare",
+    "checkedAt": "2026-12-12",
+    "scope": "Tratamiento mediante apellido y título en un contexto profesional.",
+    "evidence": "Unidad 2, pasaje de preferencia por apellido y título consultado.",
+    "edition": "2007, OCW 2011",
+    "license": "CC BY-NC-SA 4.0 general de OCW, con excepciones. Consulta solamente."
+  },
+  {
+    "id": "cambridge-mandarin-omission",
+    "title": "Topic Structures, Phonetically (Un)Realised Subjects/Objects, and Ellipsis in L2 Chinese",
+    "url": "https://www.cambridge.org/core/books/abs/interlanguage-grammars-of-mandarin-chinese/topic-structures-phonetically-unrealised-subjectsobjects-and-ellipsis-in-l2-chinese/C365AF67928E6CC58F8C7A2763296606",
+    "author": "Cambridge University Press & Assessment",
+    "checkedAt": "2026-12-12",
+    "scope": "Omisión y recuperación contextual de sujetos y objetos.",
+    "evidence": "Resumen del capítulo consultado. El intercambio sobre el libro es de redacción propia."
+  },
+  {
+    "id": "chingram-de-possession",
+    "title": "Personal pronouns — Possession and close relations",
+    "url": "https://chingram.upol.cz/grammar/personal-pronouns",
+    "author": "ChinGram / Palacký University Olomouc",
+    "checkedAt": "2026-12-12",
+    "scope": "Pronombres con 的 para posesión y otros vínculos.",
+    "evidence": "§5 de la ficha y guía docente sobre el uso del marcador."
+  },
+  {
+    "id": "chingram-modal-terminology",
+    "title": "Terminology — Modal verbs",
+    "url": "https://chingram.upol.cz/terminology",
+    "author": "ChinGram / Palacký University Olomouc",
+    "checkedAt": "2026-12-12",
+    "scope": "想 y 要 como verbos de intención, deseo o necesidad según el contexto.",
+    "evidence": "Entrada sobre verbos modales. El ejemplo con 要 seguido de objeto presenta una elección de compra."
   }
 ]

@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-know-person",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "conocer",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "conocer",
+      "kind": "meaning"
+    }
+  ]
+}

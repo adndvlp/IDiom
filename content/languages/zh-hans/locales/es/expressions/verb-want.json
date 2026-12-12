@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-want",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "querer o pedir",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "querer o pedir",
+      "kind": "meaning"
+    }
+  ]
+}

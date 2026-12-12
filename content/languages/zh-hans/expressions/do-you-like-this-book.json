@@ -1,0 +1,117 @@
+{
+  "id": "do-you-like-this-book",
+  "languageId": "zh-hans",
+  "text": "你喜欢这本书吗？",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Nǐ xǐhuan zhè běn shū ma?"
+    },
+    {
+      "system": "pinyin",
+      "value": "nǐ",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "xǐhuan",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "zhè",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "běn",
+      "segmentIds": [
+        "s4"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "shū",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "ma",
+      "segmentIds": [
+        "s6"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "你",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "second-person-singular",
+      "features": {
+        "person": "second",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "喜欢",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "like"
+    },
+    {
+      "id": "s3",
+      "text": "这",
+      "kind": "word",
+      "pos": "pronoun"
+    },
+    {
+      "id": "s4",
+      "text": "本",
+      "kind": "word",
+      "pos": "classifier",
+      "lemmaId": "classifier-book"
+    },
+    {
+      "id": "s5",
+      "text": "书",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s6",
+      "text": "吗",
+      "kind": "word",
+      "pos": "particle"
+    },
+    {
+      "id": "s7",
+      "text": "？",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cambridge-mandarin-omission",
+    "pinyin-gbt-16159-2012",
+    "chingram-personal-pronouns",
+    "msu-phone",
+    "msu-characters",
+    "chingram-noun-classifiers",
+    "msu-finals",
+    "chingram-final-ma"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

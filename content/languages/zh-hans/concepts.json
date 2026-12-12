@@ -578,5 +578,179 @@
     "order": 15,
     "kind": "script",
     "intent": "Puntuación, espacios y dirección"
+  },
+  {
+    "id": "semantic-phonetic",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "zh-hans/script-sounds/components"
+    ],
+    "order": 16,
+    "kind": "script",
+    "intent": "Componentes de significado y sonido"
+  },
+  {
+    "id": "simplified-forms",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "zh-hans/script-sounds/hanzi"
+    ],
+    "order": 17,
+    "kind": "script",
+    "intent": "Caracteres simplificados y formas correspondientes"
+  },
+  {
+    "id": "word-segmentation",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "zh-hans/script-sounds/hanzi",
+      "zh-hans/script-sounds/pinyin-spelling"
+    ],
+    "order": 18,
+    "kind": "script",
+    "intent": "Separar palabras en pinyin"
+  },
+  {
+    "id": "ime",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "zh-hans/script-sounds/pinyin-spelling",
+      "zh-hans/script-sounds/hanzi"
+    ],
+    "order": 19,
+    "kind": "script",
+    "intent": "Escribir caracteres con un teclado pinyin"
+  },
+  {
+    "id": "see-look",
+    "groupId": "verbs",
+    "prerequisites": [
+      "zh-hans/sentences/basic-svo"
+    ],
+    "order": 15,
+    "kind": "lexeme",
+    "intent": "Mirar, leer y ver con 看 y 看见"
+  },
+  {
+    "id": "listen-hear",
+    "groupId": "verbs",
+    "prerequisites": [
+      "zh-hans/sentences/basic-svo"
+    ],
+    "order": 16,
+    "kind": "lexeme",
+    "intent": "Escuchar y oír con 听 y 听见"
+  },
+  {
+    "id": "ask-answer",
+    "groupId": "verbs",
+    "prerequisites": [
+      "zh-hans/sentences/basic-svo"
+    ],
+    "order": 17,
+    "kind": "lexeme",
+    "intent": "Preguntar y responder con 问 y 回答"
+  },
+  {
+    "id": "know",
+    "groupId": "verbs",
+    "prerequisites": [
+      "zh-hans/sentences/basic-svo"
+    ],
+    "order": 18,
+    "kind": "lexeme",
+    "intent": "Saber y conocer con 知道 y 认识"
+  },
+  {
+    "id": "study-work",
+    "groupId": "verbs",
+    "prerequisites": [
+      "zh-hans/sentences/basic-svo"
+    ],
+    "order": 19,
+    "kind": "lexeme",
+    "intent": "Estudiar y trabajar con 学、学习 y 工作"
+  },
+  {
+    "id": "buy-sell",
+    "groupId": "verbs",
+    "prerequisites": [
+      "zh-hans/sentences/basic-svo"
+    ],
+    "order": 20,
+    "kind": "lexeme",
+    "intent": "Comprar y vender con 买 y 卖"
+  },
+  {
+    "id": "want-need",
+    "groupId": "verbs",
+    "prerequisites": [
+      "zh-hans/sentences/basic-svo"
+    ],
+    "order": 21,
+    "kind": "rule",
+    "intent": "Querer y necesitar con 想、要 y 需要"
+  },
+  {
+    "id": "give-take",
+    "groupId": "verbs",
+    "prerequisites": [
+      "zh-hans/sentences/basic-svo"
+    ],
+    "order": 22,
+    "kind": "lexeme",
+    "intent": "Dar y tomar con 给 y 拿"
+  },
+  {
+    "id": "noun-number",
+    "groupId": "nouns",
+    "prerequisites": [
+      "nouns/person",
+      "zh-hans/pronouns/personal-pronoun-table"
+    ],
+    "order": 10,
+    "kind": "rule",
+    "intent": "Número de los sustantivos y sufijo 们"
+  },
+  {
+    "id": "noun-gender",
+    "groupId": "nouns",
+    "prerequisites": [
+      "nouns/person"
+    ],
+    "order": 11,
+    "kind": "rule",
+    "intent": "Género y significado de los sustantivos"
+  },
+  {
+    "id": "proper-names",
+    "groupId": "nouns",
+    "prerequisites": [
+      "zh-hans/nouns/name"
+    ],
+    "order": 12,
+    "kind": "rule",
+    "intent": "Nombre, apellido y tratamiento"
+  },
+  {
+    "id": "subject-omission",
+    "groupId": "sentences",
+    "prerequisites": [
+      "zh-hans/sentences/basic-svo"
+    ],
+    "order": 5,
+    "kind": "rule",
+    "intent": "Sujeto y objeto implícitos"
+  },
+  {
+    "id": "de-possession",
+    "groupId": "determiners",
+    "prerequisites": [
+      "pronouns/first-person-singular",
+      "zh-hans/nouns/book"
+    ],
+    "order": 4,
+    "kind": "rule",
+    "intent": "Posesión y vínculo con 的"
   }
 ]

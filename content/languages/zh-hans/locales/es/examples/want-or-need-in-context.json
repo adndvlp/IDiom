@@ -1,0 +1,8 @@
+{
+  "exampleId": "want-or-need-in-context",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Una intención, una elección y una necesidad",
+  "explanation": "Localiza la acción 买 tras 想, el objeto 这本书 tras 要 y lo que hace falta tras 需要."
+}

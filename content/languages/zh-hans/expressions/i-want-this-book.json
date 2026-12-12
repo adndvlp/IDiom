@@ -1,0 +1,101 @@
+{
+  "id": "i-want-this-book",
+  "languageId": "zh-hans",
+  "text": "我要这本书。",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Wǒ yào zhè běn shū."
+    },
+    {
+      "system": "pinyin",
+      "value": "wǒ",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "yào",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "zhè",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "běn",
+      "segmentIds": [
+        "s4"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "shū",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "我",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "first-person-singular",
+      "features": {
+        "person": "first",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "要",
+      "kind": "word",
+      "pos": "verb"
+    },
+    {
+      "id": "s3",
+      "text": "这",
+      "kind": "word",
+      "pos": "pronoun"
+    },
+    {
+      "id": "s4",
+      "text": "本",
+      "kind": "word",
+      "pos": "classifier",
+      "lemmaId": "classifier-book"
+    },
+    {
+      "id": "s5",
+      "text": "书",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s6",
+      "text": "。",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "chingram-modal-terminology",
+    "pinyin-gbt-16159-2012",
+    "chingram-personal-pronouns",
+    "msu-characters",
+    "chingram-noun-classifiers",
+    "msu-finals"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

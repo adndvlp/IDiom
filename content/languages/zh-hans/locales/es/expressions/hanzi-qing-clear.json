@@ -1,0 +1,16 @@
+{
+  "expressionId": "hanzi-qing-clear",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "claro o limpio",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "claro o limpio",
+      "kind": "meaning"
+    }
+  ]
+}

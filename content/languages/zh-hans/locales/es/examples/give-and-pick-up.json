@@ -1,0 +1,8 @@
+{
+  "exampleId": "give-and-pick-up",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Entregar un libro y tomarlo",
+  "explanation": "En 给她一本书, 她 es quien recibe el libro y 一本书 es lo que se entrega. En 拿那本书, 那本书 es la cosa que se toma."
+}

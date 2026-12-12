@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-sell",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "sell",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "sell",
+      "kind": "meaning"
+    }
+  ]
+}

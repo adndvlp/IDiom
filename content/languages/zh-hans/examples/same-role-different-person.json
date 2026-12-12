@@ -1,0 +1,14 @@
+{
+  "id": "same-role-different-person",
+  "expressionIds": [
+    "he-is-a-teacher",
+    "she-is-a-teacher",
+    "noun-man",
+    "noun-woman"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "li-mandarin-gender"
+  ],
+  "revision": 1
+}

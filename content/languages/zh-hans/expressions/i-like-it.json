@@ -1,0 +1,60 @@
+{
+  "id": "i-like-it",
+  "languageId": "zh-hans",
+  "text": "我喜欢。",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Wǒ xǐhuan."
+    },
+    {
+      "system": "pinyin",
+      "value": "wǒ",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "xǐhuan",
+      "segmentIds": [
+        "s2"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "我",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "first-person-singular",
+      "features": {
+        "person": "first",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "喜欢",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "like"
+    },
+    {
+      "id": "s3",
+      "text": "。",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cambridge-mandarin-omission",
+    "pinyin-gbt-16159-2012",
+    "chingram-personal-pronouns",
+    "msu-phone"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

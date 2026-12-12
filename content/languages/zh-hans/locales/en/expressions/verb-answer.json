@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-answer",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "answer",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "answer",
+      "kind": "meaning"
+    }
+  ]
+}

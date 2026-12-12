@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-know-person",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "know or be acquainted with",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "know or be acquainted with",
+      "kind": "meaning"
+    }
+  ]
+}

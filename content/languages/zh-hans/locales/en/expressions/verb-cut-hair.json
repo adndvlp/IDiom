@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-cut-hair",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "cut someone’s hair",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cut someone’s hair",
+      "kind": "meaning"
+    }
+  ]
+}

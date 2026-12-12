@@ -1,0 +1,12 @@
+{
+  "id": "listen-and-hear",
+  "expressionIds": [
+    "i-listen-to-music",
+    "i-heard-you"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "oxford-resultative-complements"
+  ],
+  "revision": 1
+}

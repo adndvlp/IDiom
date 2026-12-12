@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-hear",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "oír",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "oír",
+      "kind": "meaning"
+    }
+  ]
+}

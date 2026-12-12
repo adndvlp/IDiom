@@ -1,0 +1,16 @@
+{
+  "expressionId": "noun-chinese-language",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "chino (idioma)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "chino (idioma)",
+      "kind": "meaning"
+    }
+  ]
+}

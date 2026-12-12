@@ -1,0 +1,34 @@
+{
+  "id": "noun-music",
+  "languageId": "zh-hans",
+  "text": "音乐",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "yīnyuè"
+    },
+    {
+      "system": "pinyin",
+      "value": "yīnyuè",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "音乐",
+      "kind": "word",
+      "pos": "noun"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gf-0025-2021-word-forms",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

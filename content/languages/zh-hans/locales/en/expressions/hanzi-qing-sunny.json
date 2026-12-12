@@ -1,0 +1,16 @@
+{
+  "expressionId": "hanzi-qing-sunny",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "sunny or clear",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "sunny or clear",
+      "kind": "meaning"
+    }
+  ]
+}

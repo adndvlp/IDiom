@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-cut-hair",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "cortar el pelo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cortar el pelo",
+      "kind": "meaning"
+    }
+  ]
+}

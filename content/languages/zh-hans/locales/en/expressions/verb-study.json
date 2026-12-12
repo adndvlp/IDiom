@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-study",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "study or learn",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "study or learn",
+      "kind": "meaning"
+    }
+  ]
+}

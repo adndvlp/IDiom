@@ -1,0 +1,73 @@
+{
+  "id": "i-read-books",
+  "languageId": "zh-hans",
+  "text": "我看书。",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Wǒ kàn shū."
+    },
+    {
+      "system": "pinyin",
+      "value": "wǒ",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "kàn",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "shū",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "我",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "first-person-singular",
+      "features": {
+        "person": "first",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "看",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "see-look"
+    },
+    {
+      "id": "s3",
+      "text": "书",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s4",
+      "text": "。",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oxford-resultative-complements",
+    "pinyin-gbt-16159-2012",
+    "chingram-personal-pronouns",
+    "msu-finals"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

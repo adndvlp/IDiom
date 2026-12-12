@@ -1,0 +1,14 @@
+{
+  "id": "choose-ta-in-context",
+  "expressionIds": [
+    "pron-ta-he",
+    "pron-ta-she",
+    "pron-ta-it",
+    "noun-student"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "microsoft-pinyin-ime"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,8 @@
+{
+  "exampleId": "read-chen-name-and-title",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Surname, given name and title",
+  "explanation": "Find 陈 in all three expressions. In 陈雨禾 it comes before the given name. In 陈老师 it comes before the title."
+}

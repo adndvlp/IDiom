@@ -1,0 +1,74 @@
+{
+  "id": "we-are-students",
+  "languageId": "zh-hans",
+  "text": "我们是学生。",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Wǒmen shì xuésheng."
+    },
+    {
+      "system": "pinyin",
+      "value": "wǒmen",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "shì",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "xuésheng",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "我们",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "first-person-plural",
+      "features": {
+        "person": "first",
+        "number": "plural"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "是",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "be-identity"
+    },
+    {
+      "id": "s3",
+      "text": "学生",
+      "kind": "word",
+      "pos": "noun",
+      "lemmaId": "student"
+    },
+    {
+      "id": "s4",
+      "text": "。",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cambridge-chinese-nominal-plural",
+    "pinyin-gbt-16159-2012",
+    "chingram-personal-pronouns",
+    "msu-family-occupations"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

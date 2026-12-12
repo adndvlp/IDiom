@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-listen",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "listen",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "listen",
+      "kind": "meaning"
+    }
+  ]
+}

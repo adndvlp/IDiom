@@ -1,0 +1,13 @@
+{
+  "id": "read-chen-name-and-title",
+  "expressionIds": [
+    "surname-chen",
+    "person-chen-yuhe",
+    "this-is-teacher-chen"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "names-gbt-28039-2011"
+  ],
+  "revision": 1
+}

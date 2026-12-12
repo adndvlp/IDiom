@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-give",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "give",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "give",
+      "kind": "meaning"
+    }
+  ]
+}

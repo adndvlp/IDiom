@@ -1,0 +1,34 @@
+{
+  "id": "noun-woman",
+  "languageId": "zh-hans",
+  "text": "女人",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "nǚrén"
+    },
+    {
+      "system": "pinyin",
+      "value": "nǚrén",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "女人",
+      "kind": "word",
+      "pos": "noun"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "li-mandarin-gender",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

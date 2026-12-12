@@ -1,0 +1,16 @@
+{
+  "expressionId": "noun-music",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "música",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "música",
+      "kind": "meaning"
+    }
+  ]
+}

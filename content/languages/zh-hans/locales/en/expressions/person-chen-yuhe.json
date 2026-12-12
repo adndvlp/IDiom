@@ -1,0 +1,23 @@
+{
+  "expressionId": "person-chen-yuhe",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Chen Yuhe",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Chen (surname)",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "Yuhe (given name)",
+      "kind": "meaning"
+    }
+  ]
+}

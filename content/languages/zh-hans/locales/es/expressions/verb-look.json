@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-look",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "mirar o leer",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "mirar o leer",
+      "kind": "meaning"
+    }
+  ]
+}

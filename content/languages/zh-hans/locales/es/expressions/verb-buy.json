@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-buy",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "comprar",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "comprar",
+      "kind": "meaning"
+    }
+  ]
+}

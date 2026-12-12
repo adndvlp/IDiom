@@ -1,0 +1,8 @@
+{
+  "exampleId": "read-words-in-pinyin",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Separating words and identifying syllables",
+  "explanation": "Find three words in Wǒ shì xuésheng. In liǎng běn shū, separate the quantity, the classifier and the noun. Xī’an has two syllables within one place name."
+}

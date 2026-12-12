@@ -1,0 +1,72 @@
+{
+  "id": "she-answers-the-question",
+  "languageId": "zh-hans",
+  "text": "她回答问题。",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Tā huídá wèntí."
+    },
+    {
+      "system": "pinyin",
+      "value": "tā",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "huídá",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "wèntí",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "她",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "third-person-feminine",
+      "features": {
+        "person": "third",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "回答",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "ask-answer"
+    },
+    {
+      "id": "s3",
+      "text": "问题",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s4",
+      "text": "。",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gf-0025-2021-word-forms",
+    "pinyin-gbt-16159-2012",
+    "chingram-personal-pronouns"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

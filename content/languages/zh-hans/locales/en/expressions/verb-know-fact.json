@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-know-fact",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "know",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "know",
+      "kind": "meaning"
+    }
+  ]
+}

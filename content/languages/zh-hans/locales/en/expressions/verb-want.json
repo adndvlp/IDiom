@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-want",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "want or ask for",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "want or ask for",
+      "kind": "meaning"
+    }
+  ]
+}

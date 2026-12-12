@@ -1,0 +1,14 @@
+{
+  "id": "possessor-and-noun",
+  "expressionIds": [
+    "my-book",
+    "teacher-chen-book",
+    "my-home",
+    "i-know-her-name"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "chingram-de-possession"
+  ],
+  "revision": 1
+}

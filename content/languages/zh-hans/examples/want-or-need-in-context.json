@@ -1,0 +1,13 @@
+{
+  "id": "want-or-need-in-context",
+  "expressionIds": [
+    "i-would-like-to-buy-this-book",
+    "i-want-this-book",
+    "i-need-water"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "chingram-modal-terminology"
+  ],
+  "revision": 1
+}

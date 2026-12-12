@@ -1,0 +1,16 @@
+{
+  "expressionId": "hanzi-qing-sunny",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "despejado",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "despejado",
+      "kind": "meaning"
+    }
+  ]
+}

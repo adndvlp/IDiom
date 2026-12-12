@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-would-like",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "querer o tener ganas de",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "querer o tener ganas de",
+      "kind": "meaning"
+    }
+  ]
+}

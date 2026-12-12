@@ -1,0 +1,8 @@
+{
+  "exampleId": "read-chen-name-and-title",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Apellido, nombre de pila y tratamiento",
+  "explanation": "Encuentra 陈 en las tres expresiones. En 陈雨禾 va antes del nombre de pila. En 陈老师 va antes del título."
+}

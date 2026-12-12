@@ -1,0 +1,34 @@
+{
+  "id": "hanzi-jing-quiet",
+  "languageId": "zh-hans",
+  "text": "静",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "jìng"
+    },
+    {
+      "system": "pinyin",
+      "value": "jìng",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "静",
+      "kind": "word",
+      "pos": "adjective"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "mit-hanzi-components",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

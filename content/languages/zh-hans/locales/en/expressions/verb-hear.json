@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-hear",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "hear",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hear",
+      "kind": "meaning"
+    }
+  ]
+}

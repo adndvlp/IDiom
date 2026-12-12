@@ -1,0 +1,72 @@
+{
+  "id": "i-learn-chinese",
+  "languageId": "zh-hans",
+  "text": "我学汉语。",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Wǒ xué Hànyǔ."
+    },
+    {
+      "system": "pinyin",
+      "value": "wǒ",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "xué",
+      "segmentIds": [
+        "s2"
+      ]
+    },
+    {
+      "system": "pinyin",
+      "value": "Hànyǔ",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "我",
+      "kind": "word",
+      "pos": "pronoun",
+      "lemmaId": "first-person-singular",
+      "features": {
+        "person": "first",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "学",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "study-work"
+    },
+    {
+      "id": "s3",
+      "text": "汉语",
+      "kind": "word",
+      "pos": "noun"
+    },
+    {
+      "id": "s4",
+      "text": "。",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gf-0025-2021-word-forms",
+    "pinyin-gbt-16159-2012",
+    "chingram-personal-pronouns"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

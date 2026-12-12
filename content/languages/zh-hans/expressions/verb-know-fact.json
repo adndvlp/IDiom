@@ -1,0 +1,35 @@
+{
+  "id": "verb-know-fact",
+  "languageId": "zh-hans",
+  "text": "知道",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "zhīdào"
+    },
+    {
+      "system": "pinyin",
+      "value": "zhīdào",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "知道",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "know"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gf-0025-2021-word-forms",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

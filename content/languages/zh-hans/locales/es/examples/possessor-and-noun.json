@@ -1,0 +1,8 @@
+{
+  "exampleId": "possessor-and-noun",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Leer quién posee o con quién se relaciona",
+  "explanation": "Localiza 的 en 我的书 y 陈老师的书. Empieza por identificar a la persona y después el objeto. Aplica el mismo orden al leer 我的家 y 她的名字."
+}

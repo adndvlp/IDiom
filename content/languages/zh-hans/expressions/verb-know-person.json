@@ -1,0 +1,35 @@
+{
+  "id": "verb-know-person",
+  "languageId": "zh-hans",
+  "text": "认识",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "rènshi"
+    },
+    {
+      "system": "pinyin",
+      "value": "rènshi",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "认识",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "know"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "msu-first-contact",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

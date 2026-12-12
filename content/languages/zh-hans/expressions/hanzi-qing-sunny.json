@@ -1,0 +1,34 @@
+{
+  "id": "hanzi-qing-sunny",
+  "languageId": "zh-hans",
+  "text": "晴",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "qíng"
+    },
+    {
+      "system": "pinyin",
+      "value": "qíng",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "晴",
+      "kind": "word",
+      "pos": "adjective"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "mit-hanzi-components",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

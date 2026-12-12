@@ -1,0 +1,41 @@
+{
+  "id": "reply-like-it",
+  "languageId": "zh-hans",
+  "text": "喜欢。",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "Xǐhuan."
+    },
+    {
+      "system": "pinyin",
+      "value": "xǐhuan",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "喜欢",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "like"
+    },
+    {
+      "id": "s2",
+      "text": "。",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cambridge-mandarin-omission",
+    "pinyin-gbt-16159-2012",
+    "msu-phone"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

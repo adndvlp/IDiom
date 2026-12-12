@@ -1,0 +1,35 @@
+{
+  "id": "verb-hear",
+  "languageId": "zh-hans",
+  "text": "听见",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "tīngjiàn"
+    },
+    {
+      "system": "pinyin",
+      "value": "tīngjiàn",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "听见",
+      "kind": "word",
+      "pos": "verb",
+      "lemmaId": "listen-hear"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oxford-resultative-complements",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-take",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "tomar o sostener",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "tomar o sostener",
+      "kind": "meaning"
+    }
+  ]
+}

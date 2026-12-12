@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-develop",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "desarrollar(se)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "desarrollar(se)",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "noun-question",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "question or problem",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "question or problem",
+      "kind": "meaning"
+    }
+  ]
+}

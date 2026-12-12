@@ -1,0 +1,16 @@
+{
+  "expressionId": "verb-study",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "estudiar o aprender",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "estudiar o aprender",
+      "kind": "meaning"
+    }
+  ]
+}

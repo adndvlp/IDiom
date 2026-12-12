@@ -1,0 +1,13 @@
+{
+  "id": "omission-about-a-book",
+  "expressionIds": [
+    "do-you-like-this-book",
+    "i-like-it",
+    "reply-like-it"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "cambridge-mandarin-omission"
+  ],
+  "revision": 1
+}

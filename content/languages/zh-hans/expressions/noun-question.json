@@ -1,0 +1,34 @@
+{
+  "id": "noun-question",
+  "languageId": "zh-hans",
+  "text": "问题",
+  "lang": "zh-Hans",
+  "readings": [
+    {
+      "system": "pinyin",
+      "value": "wèntí"
+    },
+    {
+      "system": "pinyin",
+      "value": "wèntí",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "问题",
+      "kind": "word",
+      "pos": "noun"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gf-0025-2021-word-forms",
+    "pinyin-gbt-16159-2012"
+  ],
+  "revision": 1,
+  "register": "neutral"
+}

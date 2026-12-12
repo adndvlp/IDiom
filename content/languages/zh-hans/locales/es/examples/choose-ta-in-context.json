@@ -1,0 +1,8 @@
+{
+  "exampleId": "choose-ta-in-context",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Elegir por la palabra que quieres escribir",
+  "explanation": "Escribe `ta` con el teclado pinyin y busca 他, 她 o 它 según la persona o entidad de la que hablas. Después prueba `xuesheng` y selecciona 学生."
+}

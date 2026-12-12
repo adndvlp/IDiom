@@ -1,0 +1,16 @@
+{
+  "expressionId": "reply-like-it",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Sí, me gusta.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "gustar",
+      "kind": "meaning"
+    }
+  ]
+}

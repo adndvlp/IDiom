@@ -1,0 +1,16 @@
+{
+  "expressionId": "hanzi-jing-quiet",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "quieto o silencioso",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "quieto o silencioso",
+      "kind": "meaning"
+    }
+  ]
+}

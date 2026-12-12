@@ -1,0 +1,14 @@
+{
+  "id": "compare-qing-components",
+  "expressionIds": [
+    "hanzi-qing-color",
+    "hanzi-qing-clear",
+    "hanzi-qing-sunny",
+    "hanzi-jing-quiet"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "mit-hanzi-components"
+  ],
+  "revision": 1
+}
