@@ -1,0 +1,113 @@
+.idiom-navbar, .idiom-navbar-brand, .idiom-navbar-tools, .idiom-main-actions, .idiom-preferences,
+.idiom-logo, .idiom-menu summary, .idiom-menu a {
+  display: flex; align-items: center;
+}
+.idiom-navbar { width: 100%; max-width: 86rem; margin-inline: auto; height: 100%; gap: clamp(1.5rem, 4vw, 4rem); }
+.idiom-navbar-brand { gap: .4rem; min-width: 0; }
+.idiom-logo, .idiom-logo:hover {
+  color: var(--ink); text-decoration: none; font-size: 1.65rem; letter-spacing: -.062em;
+  gap: .42rem; font-weight: 760; line-height: 1; margin-inline-end: .45rem; flex-shrink: 0;
+}
+.idiom-logo img { inline-size: 2.45rem; block-size: auto; }
+.idiom-navbar-tools { flex: 1; justify-content: space-between; height: 100%; gap: 1rem; }
+.idiom-main-actions { gap: clamp(.4rem, 1.4vw, 1.45rem); height: 100%; }
+.idiom-main-actions .idiom-tool {
+  position: relative; padding-inline: .6rem; height: 100%; font-size: .96rem; font-weight: 540;
+  white-space: nowrap; letter-spacing: -.015em; gap: .5rem; border-radius: 0;
+}
+.idiom-main-actions .idiom-tool:is(:hover, [aria-current]) { color: var(--accent); text-decoration: none; }
+.idiom-main-actions .idiom-tool[aria-current] { font-weight: 650; }
+.idiom-main-actions .idiom-tool[aria-current]::after {
+  position: absolute; content: ''; bottom: 0; inset-inline: .45rem; height: 3px;
+  border-radius: 4px 4px 0 0; background: var(--accent);
+}
+.idiom-navbar[data-catalog="true"] .idiom-explore { display: none; }
+.idiom-navbar[data-catalog="true"] .idiom-navbar-tools { justify-content: flex-end; }
+.idiom-navbar[data-catalog="true"] { gap: 1.2rem; }
+.idiom-language-direct, .idiom-menu summary {
+  font-size: .92rem; font-weight: 550; color: var(--secondary); letter-spacing: -.012em;
+  border-radius: .7rem; gap: .45rem; padding: .6rem .65rem; line-height: 1.4;
+}
+.idiom-language-direct {
+  white-space: nowrap; max-width: 12rem; min-width: 0;
+  overflow: hidden; text-overflow: ellipsis;
+}
+.idiom-language-direct[aria-current], .idiom-menu a[aria-current] { background: var(--accent-soft); color: var(--accent); }
+.idiom-menu { position: relative; }
+.idiom-menu summary { white-space: nowrap; min-height: 2.65rem; }
+.idiom-menu summary svg:last-child { transition: transform .16s; }
+.idiom-menu[open] summary svg:last-child { transform: rotate(180deg); }
+.idiom-menu ul {
+  position: absolute; inset-inline-end: 0; z-index: 5; top: calc(100% + .6rem); padding: .45rem;
+  max-height: calc(100dvh - var(--ifm-navbar-height) - var(--bottom-bar, 0px) - 1rem);
+  min-width: 12.5rem; max-width: 17rem; overflow: auto;
+  border: 1px solid var(--line); border-radius: 1rem; background: var(--surface); box-shadow: var(--pop-shadow);
+}
+.idiom-menu a {
+  padding: .66rem .75rem; font-size: .93rem; border-radius: .65rem; color: var(--ink);
+  justify-content: space-between; gap: .5rem; line-height: 1.42; overflow-wrap: anywhere;
+}
+.idiom-menu small { display: block; padding: .1rem .75rem .45rem; color: var(--muted); }
+.idiom-language-overflow ul { inset-inline: 0 auto; }
+.idiom-menu-caption { font-size: .8rem; color: var(--muted); padding: .35rem .75rem .5rem; }
+.idiom-compact-overflow, .idiom-overflow-primary { display: none; }
+.idiom-preferences { gap: .7rem; }
+.idiom-preferences:has(.idiom-locale-selector)::before {
+  content: ''; width: 1px; height: 1.55rem; background: var(--line); order: 1;
+}
+.idiom-preferences .idiom-theme { width: 2.65rem; height: 2.65rem; border-radius: 50%; order: 2; }
+.idiom-menu summary:hover, .idiom-menu[open] summary, .idiom-menu a:hover, .idiom-language-direct:hover,
+.idiom-preferences .idiom-theme:hover { color: var(--accent); background: var(--soft); text-decoration: none; }
+
+@media (min-width: 1241px) and (max-width: 1340px) {
+  .idiom-navbar[data-catalog="true"] .idiom-main-actions { gap: .55rem; }
+  .idiom-navbar[data-catalog="true"] .idiom-preferences { gap: .4rem; }
+}
+@media (max-width: 1240px) {
+  .idiom-language-direct { display: none; }
+  .idiom-compact-overflow, .idiom-overflow-primary { display: block; }
+}
+@media (min-width: 761px) and (max-width: 1000px) {
+  .idiom-navbar[data-catalog="true"] .idiom-tool > span { display: none; }
+  .idiom-navbar { gap: .8rem; }
+  .idiom-main-actions { gap: .25rem; }
+  .idiom-main-actions .idiom-tool { padding-inline: .5rem; }
+}
+@media (max-width: 760px) {
+  .idiom-navbar { gap: .3rem; }
+  .idiom-navbar[data-catalog="true"] { gap: .3rem; }
+  .idiom-logo, .idiom-logo:hover { gap: .28rem; font-size: 1.4rem; margin-inline-end: 0; }
+  .idiom-logo img { inline-size: 2rem; }
+  .idiom-navbar-tools { justify-content: flex-end; }
+  .idiom-main-actions {
+    position: fixed; width: 100%; inset-inline: 0; bottom: 0; justify-content: space-evenly;
+    background: var(--surface); border-top: 1px solid var(--line); box-shadow: 0 -4px 20px #112e5d06;
+    padding: .2rem .5rem calc(.22rem + env(safe-area-inset-bottom)); height: var(--bottom-bar); gap: 0;
+  }
+  .idiom-main-actions .idiom-tool, .idiom-navbar[data-catalog="true"] .idiom-explore {
+    display: inline-flex; justify-content: center; flex-direction: column; gap: .25rem; font-size: .74rem;
+    flex: 1 1 0; white-space: normal; padding-inline: .1rem; color: var(--muted); line-height: 1.2;
+    border-radius: .75rem; max-width: 8rem;
+  }
+  .idiom-main-actions .idiom-tool[aria-current]::after { display: none; }
+  .idiom-main-actions .idiom-icon { width: 1.4rem; height: 1.4rem; }
+  .idiom-navbar[data-catalog="true"] .idiom-explore[aria-current] { color: var(--accent); }
+  .idiom-preferences { gap: .45rem; }
+  .idiom-menu summary { font-size: .875rem; gap: .26rem; padding-inline: .45rem; }
+  .idiom-language-overflow ul { inset-inline: 50% auto; transform: translateX(-50%); }
+}
+@media (max-width: 480px) {
+  .idiom-navbar[data-catalog="true"] .idiom-locale-selector summary bdi {
+    position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%);
+  }
+  .idiom-navbar[data-catalog="true"] .idiom-locale-selector summary svg:first-child { display: none; }
+  .idiom-navbar[data-catalog="true"] .idiom-locale-selector summary::before { content: attr(data-short-locale); }
+  .idiom-preferences { gap: .2rem; }
+}
+@media (max-width: 374px) {
+  .idiom-navbar-brand { gap: .4rem; }
+  .idiom-menu summary { padding-inline: .28rem; }
+  .idiom-navbar[data-catalog="true"] .idiom-preferences::before { display: none; }
+  .idiom-navbar .idiom-logo { font-size: 1.25rem; }
+  .idiom-navbar .idiom-logo img { inline-size: 1.75rem; }
+}

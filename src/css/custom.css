@@ -1,278 +1,161 @@
-html[data-theme='dark'] {
-  --ifm-background-color: #111715;
-  --ifm-navbar-background-color: #111715;
-  --ifm-navbar-shadow: 0 1px 0 #2c3833;
-  --ifm-color-primary: #98e1bf;
-  --ifm-font-color-base: #eef4ef;
-  --ifm-color-emphasis-700: #b6c8bd;
+@import './navigation.css';
+@import './atlas.css';
+@import './reading.css';
+@import './panels.css';
+
+:root, html[data-theme="light"] {
+  color-scheme: light;
+  --paper: #f8fafd;
+  --surface: #fff;
+  --soft: #edf2f9;
+  --ink: #13203b;
+  --secondary: #354560;
+  --muted: #596982;
+  --line: #dce3ed;
+  --border: #c5d0df;
+  --accent: #2356cf;
+  --accent-soft: #e8f0ff;
+  --primary: #2457d8;
+  --on-primary: white;
+  --danger: #ae2c39;
+  --shadow: 0 2px 4px #14285307, 0 7px 20px #14285306;
+  --pop-shadow: 0 24px 56px -12px #0a1b4830, 0 2px 8px #0a1b480c;
+  --sky: #c6e8ff;
+  --horizon: url('../artwork/day.webp');
+  --headline: #0e2042;
+  --subhead: #324968;
+  --warm: #88500e;
+  --warm-bg: #fff0d5;
 }
 
-.navbar__title {
-  font-size: 1.25rem;
-  letter-spacing: -0.04em;
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #0a1020;
+  --surface: #141e32;
+  --soft: #1c2940;
+  --ink: #f2f6ff;
+  --secondary: #d2ddf1;
+  --muted: #a6b6d1;
+  --line: #28364e;
+  --border: #445573;
+  --accent: #91b7ff;
+  --accent-soft: #1c3156;
+  --primary: #96bcff;
+  --on-primary: #071731;
+  --danger: #ffa7a9;
+  --shadow: 0 4px 14px #01040c24;
+  --pop-shadow: 0 24px 56px -12px #02061285, 0 3px 10px #0002;
+  --sky: #001536;
+  --horizon: url('../artwork/night.webp');
+  --headline: #f6f9ff;
+  --subhead: #ccdbf9;
+  --warm: #ffcf8e;
+  --warm-bg: #392d22;
 }
 
-.idiom-home {
-  max-width: 68rem;
-  padding-block: clamp(3rem, 11vh, 8rem) 4rem;
+html:root {
+  --gutter: clamp(1.25rem, 5vw, 5rem);
+  --measure: 74rem;
+  --ifm-color-primary: var(--accent);
+  --ifm-background-surface-color: var(--surface);
+  --ifm-font-family-base: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  --ifm-line-height-base: 1.55;
+  --ifm-navbar-height: 4.5rem;
+  --ifm-navbar-padding-horizontal: var(--gutter);
+  --ifm-navbar-shadow: 0 1px 0 color-mix(in srgb, var(--ink) 8%, transparent);
+  --ifm-heading-font-weight: 680;
+  --ifm-heading-line-height: 1.18;
+  --ifm-paragraph-margin-bottom: .9rem;
+  scroll-padding-block: calc(var(--ifm-navbar-height) + 1rem) calc(var(--bottom-bar, 0px) + 1rem);
 }
 
-.idiom-home h1 {
-  max-inline-size: 17ch;
-  margin-block-end: clamp(2.5rem, 6vw, 4.25rem);
-  font-size: clamp(2.75rem, 8vw, 5.5rem);
-  line-height: 1.02;
-  letter-spacing: -0.055em;
+body { background: var(--paper); }
+h1, h2, h3 { letter-spacing: -.035em; text-wrap: balance; }
+button, input, select, textarea { color: inherit; font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: default; }
+button, summary, a, label, select { touch-action: manipulation; }
+input, progress { accent-color: var(--accent); }
+input:is([type="checkbox"], [type="radio"]) { width: 1.05rem; height: 1.05rem; flex: none; margin: 0; }
+summary, select, label:has(input:is([type="checkbox"], [type="radio"])) { cursor: pointer; }
+summary { list-style: none; }
+summary::-webkit-details-marker { display: none; }
+:where(.idiom-navbar, .idiom-home, .idiom-reading-layout, .idiom-dialog) :where(ul, ol) { margin: 0; padding: 0; }
+:where(.idiom-navbar, .idiom-home, .idiom-reading-layout, .idiom-dialog) :where(ul) { list-style: none; }
+:where(.idiom-navbar, .idiom-home, .idiom-reading-layout, .idiom-dialog) :where(li + li) { margin: 0; }
+:where(.idiom-navbar, .idiom-home, .idiom-reading-layout, .idiom-dialog) :where(dl, dd) { margin: 0; }
+.idiom-icon { flex: none; vertical-align: middle; pointer-events: none; }
+.idiom-visually-hidden {
+  position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+}
+.idiom-muted { color: var(--muted); }
+.idiom-button, .idiom-icon-button, .idiom-tool {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .48rem;
+  padding: 0;
+  border: 0;
+  border-radius: .7rem;
+  color: var(--secondary);
+  background: transparent;
+  font-weight: 560;
+  font-size: .9rem;
+  line-height: 1.35;
+  transition: color .16s, background-color .16s, border-color .16s, box-shadow .16s;
+}
+.idiom-button {
+  min-block-size: 2.55rem;
+  max-inline-size: 100%;
+  padding: .55rem .95rem;
+  border: 1px solid var(--line);
+  background: var(--surface);
   overflow-wrap: anywhere;
+  letter-spacing: -.01em;
+  box-shadow: 0 1px 2px #10224405;
+}
+.idiom-button:disabled { color: var(--muted); background: var(--soft); box-shadow: none; }
+.idiom-icon-button { height: 2.5rem; width: 2.5rem; flex: none; border-radius: 50%; }
+.idiom-button:not(:disabled):hover, .idiom-button[aria-pressed="true"], .idiom-icon-button:hover {
+  background: var(--accent-soft);
+  border-color: transparent;
+  color: var(--accent);
+}
+.idiom-button:is(.idiom-primary, [type="submit"]):enabled {
+  background: var(--primary); color: var(--on-primary); border-color: transparent;
+}
+.idiom-button:is(.idiom-primary, [type="submit"]):enabled:hover { filter: brightness(1.09); }
+.idiom-button.idiom-danger { color: var(--danger); }
+.idiom-button.idiom-danger:hover { color: var(--danger); background: color-mix(in srgb, var(--danger) 9%, var(--surface)); }
+html :is(button, a, summary, input, textarea, select, [tabindex]):focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
 }
 
-.idiom-catalog {
-  border-block-start: 1px solid #34423b;
-  padding-block-start: 1.25rem;
+@media (max-width: 760px) {
+  html:root {
+    --ifm-navbar-height: 3.75rem;
+    --bottom-bar: calc(4.2rem + env(safe-area-inset-bottom));
+    --gutter: clamp(1rem, 4.8vw, 2rem);
+  }
+  body { padding-block-end: var(--bottom-bar); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::after, *::before {
+    scroll-behavior: auto !important;
+    transition-duration: 0s !important;
+    animation-duration: 0s !important;
+  }
 }
 
-.idiom-catalog h2 {
-  font-size: 1.125rem;
-}
-
-.idiom-catalog p {
-  color: var(--ifm-color-emphasis-700);
-}
-
-:root {
-  --idiom-line: #35453d;
-  --idiom-panel: #18211d;
-  --idiom-active: #243b30;
-  --idiom-muted: #b6c8bd;
-}
-
-.idiom-navbar-brand, .idiom-navbar-tools { gap: .55rem; }
-.idiom-navbar-brand { min-width: 0; }
-.idiom-navbar .navbar__brand { flex-shrink: 0; margin-inline-end: .75rem; }
-.idiom-language-direct, .idiom-language-overflow summary { padding: .35rem .55rem; border-radius: .35rem; }
-.idiom-language-direct[aria-current], .idiom-language-overflow a[aria-current] { color: var(--ifm-color-primary); }
-.idiom-language-overflow { position: relative; }
-.idiom-language-overflow summary { cursor: pointer; white-space: nowrap; }
-.idiom-language-overflow ul {
-  position: absolute; inset-inline-start: 0; z-index: 2; list-style: none; margin: .5rem 0 0; padding: .35rem;
-  min-inline-size: 11rem; max-inline-size: min(18rem, 55vw); max-block-size: 65vh; overflow: auto;
-  background: var(--idiom-panel); border: 1px solid var(--idiom-line); border-radius: .55rem;
-}
-.idiom-language-overflow a { display: block; padding: .35rem .55rem; overflow-wrap: anywhere; }
-.idiom-overflow-primary, .idiom-compact-overflow { display: none; }
-.idiom-locale-selector { position: relative; }
-.idiom-locale-selector summary {
-  display: flex; align-items: center; gap: .3rem; padding: .35rem .25rem;
-  cursor: pointer; white-space: nowrap; list-style: none;
-}
-.idiom-locale-selector summary::-webkit-details-marker { display: none; }
-.idiom-locale-selector summary svg { width: 1rem; height: 1rem; flex: none; }
-.idiom-locale-selector summary::after { content: ''; border-inline: .25rem solid transparent; border-block-start: .28rem solid; }
-.idiom-locale-selector ul {
-  position: absolute; z-index: 2; inset-inline-end: 0; margin: .35rem 0 0;
-  min-inline-size: 10rem; max-inline-size: 70vw; padding: .35rem; list-style: none;
-  background: var(--idiom-panel); border: 1px solid var(--idiom-line); border-radius: .55rem;
-}
-.idiom-locale-selector a { display: block; padding: .35rem .55rem; border-radius: .35rem; }
-.idiom-locale-selector a[aria-current='page'] { background: var(--idiom-active); }
-.idiom-locale-selector small { display: block; padding-inline: .55rem; color: var(--idiom-muted); }
-.idiom-tool, .idiom-button {
-  border: 1px solid var(--idiom-line); border-radius: .45rem; color: inherit; background: var(--idiom-panel);
-  cursor: pointer; font: inherit; line-height: 1.35;
-}
-.idiom-tool { display: inline-grid; place-items: center; width: 2.5rem; height: 2.5rem; flex: none; }
-.idiom-button { padding: .45rem .65rem; min-block-size: 2.35rem; }
-.idiom-tool:hover, .idiom-button:hover, .idiom-button[aria-pressed='true'] { background: var(--idiom-active); }
-.idiom-button:disabled { cursor: wait; opacity: .65; }
-.idiom-search-icon { position: relative; width: 1rem; height: 1rem; margin: -.12rem .12rem 0 0; border: 2px solid; border-radius: 50%; }
-.idiom-search-icon::after { content: ''; position: absolute; width: .48rem; height: 2px; background: currentColor;
-  right: -.36rem; bottom: -.2rem; transform: rotate(46deg); }
-.idiom-bookmark-icon { width: .85rem; height: 1.08rem; background: currentColor; clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 72%, 0 100%); }
-.idiom-contextual-icon { position: relative; width: 1.1rem; height: .85rem; margin-block-end: .14rem;
-  border: 1.5px solid currentColor; border-radius: .25rem; }
-.idiom-contextual-icon::after { content: ''; position: absolute; left: .16rem; bottom: -.22rem; width: .3rem; height: .3rem;
-  background: var(--idiom-panel); border-inline-start: 1.5px solid; border-block-end: 1.5px solid; transform: skewY(-35deg); }
-
-.idiom-planned { margin-block-start: 2.25rem; }
-.idiom-planned ul, .idiom-catalog-grid { list-style: none; margin: 0; padding: 0; }
-.idiom-planned ul { display: flex; flex-wrap: wrap; gap: .45rem .65rem; color: var(--idiom-muted); }
-.idiom-planned li { padding: .28rem .65rem; border: 1px solid var(--idiom-line); border-radius: 10rem; }
-.idiom-catalog-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: .75rem; }
-.idiom-catalog-grid a { display: flex; justify-content: space-between; gap: 1rem; padding: .9rem 1rem;
-  border: 1px solid var(--idiom-line); border-radius: .55rem; background: var(--idiom-panel); overflow-wrap: anywhere; }
-
-.idiom-reading-layout { max-width: 82rem; width: 100%; margin-inline: auto; padding: clamp(1rem, 4vw, 3rem); }
-.idiom-has-sidebar { display: grid; grid-template-columns: minmax(12rem, 17rem) minmax(0, 1fr); gap: clamp(1.5rem, 5vw, 4rem); }
-.idiom-reading { min-width: 0; max-width: 54rem; overflow-wrap: anywhere; }
-main.idiom-reading.container { padding-block: 2rem; }
-.idiom-reading h1 { font-size: clamp(2rem, 5vw, 3.35rem); letter-spacing: -.035em; line-height: 1.08; }
-.idiom-breadcrumb { display: flex; align-items: baseline; flex-wrap: wrap; gap: .3rem .55rem; color: var(--idiom-muted); margin-bottom: 1.5rem; font-size: .9rem; }
-.idiom-breadcrumb > * + *::before { content: '›'; display: inline-block; color: var(--idiom-muted); margin-inline-end: .55rem; }
-.idiom-sidebar { min-width: 0; border-inline-end: 1px solid var(--idiom-line); padding-inline-end: .9rem; }
-.idiom-sidebar-title { display: block; font-weight: 700; margin-block: .15rem .8rem; }
-.idiom-sidebar-group { border-block-start: 1px solid var(--idiom-line); }
-.idiom-sidebar-row { display: flex; align-items: center; gap: .3rem; }
-.idiom-sidebar-row > button { min-width: 0; flex: 1; color: inherit; background: transparent; border: 0;
-  cursor: pointer; font: inherit; text-align: start; padding: .65rem .25rem; overflow-wrap: anywhere; }
-.idiom-sidebar-row > button span { display: inline-block; width: 1.2rem; color: var(--ifm-color-primary); }
-.idiom-sidebar-row > a { padding: .4rem; }
-.idiom-card-list { list-style: none; margin: 0 0 .7rem; padding: 0; }
-.idiom-card-list a { display: inline-block; padding: .45rem .5rem; }
-.idiom-card-list a[aria-current='page'] { color: var(--ifm-font-color-base); background: var(--idiom-active); border-radius: .4rem; }
-.idiom-card-heading { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: .6rem 1.2rem; margin-bottom: 1rem; }
-.idiom-card-heading h1 { margin-bottom: 0; }
-.idiom-favorite span { color: var(--ifm-color-primary); }
-.idiom-originals { font-size: clamp(1.35rem, 3.5vw, 2.2rem); margin-block: 1rem; padding: .85rem 1rem; border-radius: .55rem;
-  border: 1px solid var(--idiom-line); background: var(--idiom-panel); }
-.idiom-originals p { margin-block: .4rem; }
-.idiom-expression { margin-block: 1.25rem; scroll-margin-block-start: calc(var(--ifm-navbar-height) + 1rem); }
-.idiom-expression + .idiom-expression { border-block-start: 1px solid var(--idiom-line); padding-block-start: 1rem; }
-.idiom-original-text { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.5; }
-.idiom-expression [data-category='noun'], .idiom-expression [data-category='proper-noun'] { color: #addaff; }
-.idiom-expression [data-category='pronoun'], .idiom-expression [data-category='determiner'] { color: #ffdd98; }
-.idiom-expression [data-category='verb'], .idiom-expression [data-category='auxiliary'] { color: #9fe9bd; }
-.idiom-expression [data-category='adjective'], .idiom-expression [data-category='numeral'] { color: #dfc6ff; }
-.idiom-expression [data-category='adverb'], .idiom-expression [data-category='interjection'] { color: #ffc3d2; }
-.idiom-expression [data-category='article'], .idiom-expression [data-category='adposition'] { color: #afe5e2; }
-.idiom-expression [data-category='conjunction'], .idiom-expression [data-category='particle'] { color: #ffbe9b; }
-.idiom-reading-disclosure { margin-block: .45rem; }
-.idiom-reading-disclosure summary { cursor: pointer; color: var(--ifm-color-primary); }
-.idiom-reading-list, .idiom-gloss-list, .idiom-grammar-list, .idiom-prerequisites, .idiom-sources ul {
-  list-style: none; padding: 0; margin: 0; }
-.idiom-reading-list li, .idiom-gloss-list li, .idiom-grammar-list li {
-  display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .7rem; padding: .3rem 0; }
-.idiom-reading-system, .idiom-gloss-list li > :first-child, .idiom-natural-translation > span, .idiom-grammar-list li > span {
-  font-size: .875rem; color: var(--idiom-muted); }
-.idiom-quoted-segments { white-space: pre-wrap; }
-.idiom-grammar-list dl, .idiom-grammar-list dd { margin: 0; }
-.idiom-grammar-list dl > div { display: flex; flex-wrap: wrap; gap: .35rem; }
-.idiom-grammar-list dt { font-weight: 600; }
-.idiom-natural-translation { margin-block: .7rem; }
-.idiom-natural-translation p { margin: 0; }
-.idiom-audio-controls, .idiom-audio-control { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .7rem; }
-.idiom-audio-controls { margin-block: .6rem; }
-.idiom-audio-controls > span, .idiom-audio-control { font-size: .875rem; }
-.idiom-audio-control { min-inline-size: 0; max-inline-size: 100%; }
-.idiom-audio-control select { min-inline-size: 0; max-inline-size: 100%; padding: .25rem; color: inherit; font: inherit;
-  background: var(--idiom-panel); border: 1px solid var(--idiom-line); border-radius: .35rem; }
-.idiom-audio-controls button:disabled { cursor: default; }
-.idiom-reading-options { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin-block: 1rem; }
-.idiom-reading-options label { display: inline-flex; align-items: center; gap: .35rem; cursor: pointer; }
-.idiom-reading-options input { accent-color: var(--ifm-color-primary); }
-.idiom-reading-section { border-block-start: 1px solid var(--idiom-line); padding-block-start: 1rem; margin-block: 1.75rem; }
-.idiom-reading-section h2 { font-size: 1.3rem; }
-.idiom-reading-section h3 { font-size: 1.1rem; }
-.idiom-example + .idiom-example { margin-block-start: 1.5rem; }
-.idiom-prerequisites { display: flex; flex-wrap: wrap; gap: .4rem .65rem; }
-.idiom-sources li + li { margin-block-start: .35rem; }
-.idiom-paradigm {
-  max-inline-size: 100%; overflow: auto; margin-block: 1.3rem;
-  border: 1px solid var(--idiom-line); border-radius: .55rem; }
-.idiom-paradigm table { display: table; min-inline-size: 100%; margin: 0; }
-.idiom-paradigm caption { text-align: start; padding: .55rem .75rem; font-weight: 600; }
-.idiom-paradigm th, .idiom-paradigm td { min-inline-size: 7rem; padding: .55rem .75rem; text-align: start; }
-.idiom-paradigm td bdi { display: inline-block; max-inline-size: 16ch; overflow-wrap: anywhere; }
-.idiom-paradigm:focus-visible, .idiom-reading :focus-visible { outline: 2px solid var(--ifm-color-primary); outline-offset: 2px; }
-.idiom-equivalents summary { cursor: pointer; color: var(--ifm-color-primary); }
-.idiom-equivalents small { display: block; color: var(--idiom-muted); margin-inline-start: .5rem; }
-
-.idiom-dialog { width: min(calc(100% - 1.5rem), 37rem); max-height: min(85dvh, 46rem); padding: 1.1rem;
-  color: var(--ifm-font-color-base); background: var(--idiom-panel); border: 1px solid var(--idiom-line); border-radius: .8rem; }
-.idiom-dialog::backdrop { background: rgb(0 0 0 / .65); }
-.idiom-dialog-heading, .idiom-library-actions, .idiom-library-tabs { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; margin-bottom: .9rem; }
-.idiom-dialog-heading { justify-content: space-between; }
-.idiom-dialog-heading h2 { margin: 0; font-size: 1.2rem; }
-.idiom-search-fields { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,10rem); gap: .55rem; }
-.idiom-search-fields > * { width: 100%; font: inherit; padding: .55rem; color: inherit; background: var(--ifm-background-color);
-  border: 1px solid var(--idiom-line); border-radius: .4rem; }
-.idiom-dialog :focus-visible, .idiom-navbar :focus-visible, .idiom-sidebar :focus-visible { outline: 2px solid var(--ifm-color-primary); outline-offset: 2px; }
-.idiom-dialog-status { min-height: 1.35rem; margin-top: .6rem; }
-.idiom-dialog-status, .idiom-muted, .idiom-results small { color: var(--idiom-muted); }
-.idiom-results { list-style: none; margin: 0 0 .8rem; padding: 0; overflow: auto; max-height: min(47dvh, 25rem); }
-.idiom-results a { display: grid; padding: .6rem; gap: .15rem; color: inherit; border-radius: .4rem; overflow-wrap: anywhere; }
-.idiom-results a:hover, .idiom-results [aria-selected='true'] a { background: var(--idiom-active); }
-.idiom-results span { color: var(--ifm-color-primary); }
-.idiom-library-entry { display: flex; justify-content: space-between; align-items: center; gap: .4rem; }
-.idiom-library-entry > *:first-child { min-width: 0; overflow-wrap: anywhere; }
-.idiom-library-entry button { flex: none; color: var(--ifm-color-primary); }
-
-html:has(.idiom-contextual[open]) { overflow: hidden; scrollbar-gutter: stable; }
-.idiom-contextual { width: min(calc(100% - 1.5rem), 46rem); overscroll-behavior: contain; overflow-wrap: anywhere; }
-.idiom-contextual-tabs { display: flex; gap: .5rem; border-block-end: 1px solid var(--idiom-line); padding-block-end: .65rem; margin-block-end: .9rem; }
-.idiom-contextual-tabs [aria-selected='true'], .idiom-contextual-matches [aria-pressed='true'] { background: var(--idiom-active); }
-.idiom-contextual-form { display: grid; gap: .65rem; margin-block-end: .85rem; }
-.idiom-contextual-form > button { justify-self: start; }
-.idiom-contextual-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: .65rem; }
-.idiom-contextual-form label { display: grid; gap: .25rem; }
-.idiom-contextual-form select, .idiom-contextual-form textarea { display: block; width: 100%; min-width: 0; padding: .45rem .55rem;
-  font: inherit; color: inherit; background: var(--ifm-background-color); border: 1px solid var(--idiom-line); border-radius: .4rem; }
-.idiom-contextual-form textarea { resize: vertical; }
-.idiom-contextual-form > p { margin: 0; }
-.idiom-free-actions { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
-.idiom-free-output { white-space: pre-wrap; unicode-bidi: plaintext; }
-.idiom-contextual-result { border-block-start: 1px solid var(--idiom-line); margin-block-start: .65rem; padding-block-start: .65rem; }
-.idiom-contextual-original { white-space: pre-wrap; font-size: 1.45rem; }
-.idiom-contextual-matches, .idiom-contextual-links { list-style: none; margin: .65rem 0; padding: 0; }
-.idiom-contextual-matches { display: flex; flex-wrap: wrap; gap: .45rem; }
-.idiom-contextual-matches button { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .5rem; text-align: start; }
-.idiom-contextual-links li { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .55rem; padding-block: .21rem; }
-.idiom-contextual-links small, .idiom-contextual-matches button > span, .idiom-contextual-matches small { color: var(--idiom-muted); }
-.idiom-contextual-trigger { margin-block: .55rem; }
-.idiom-practice-dialog { width: min(calc(100% - 1.5rem), 42rem); overscroll-behavior: contain; overflow-wrap: anywhere; }
-html:has(.idiom-practice-dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
-.idiom-practice-actions, .idiom-practice-settings, .idiom-practice-grades { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; }
-.idiom-practice-settings, .idiom-practice-feedback, .idiom-review-list > li { padding: .65rem; border: 1px solid var(--idiom-line); border-radius: .45rem; }
-.idiom-practice-step { margin-block: .9rem .4rem; color: var(--idiom-muted); }
-.idiom-practice-round h3 { white-space: pre-wrap; }
-.idiom-practice-round p, .idiom-practice-agenda p { margin-block: .55rem; }
-.idiom-practice-form { display: grid; gap: .8rem; }
-.idiom-practice-form fieldset, .idiom-practice-grades { border: 0; margin: 0; padding: .45rem 0; }
-.idiom-practice-form fieldset label { display: flex; gap: .45rem; align-items: baseline; padding-block: .25rem; }
-.idiom-practice-form textarea { display: block; width: 100%; min-width: 0; padding: .45rem .55rem; resize: vertical;
-  color: inherit; background: var(--ifm-background-color); border: 1px solid var(--idiom-line); border-radius: .4rem; }
-.idiom-practice-feedback { margin-block: .65rem; }
-.idiom-practice-order { display: flex; flex-wrap: wrap; gap: 1.55rem; min-height: 1.3rem; margin: 0; }
-.idiom-review-list { list-style: none; padding: 0; display: grid; gap: .65rem; margin-block: .65rem; }
-.idiom-review-list .idiom-practice-actions { margin-block-start: .45rem; }
-.idiom-practice-confirm { margin-block-start: .65rem; }
-.idiom-language-actions { display: flex; flex-wrap: wrap; gap: .55rem; }
-.idiom-coverage { width: min(calc(100% - 1.5rem), 48rem); overscroll-behavior: contain; overflow-wrap: anywhere; }
-html:has(.idiom-coverage[open]) { overflow: hidden; scrollbar-gutter: stable; }
-.idiom-coverage-field { display: grid; gap: .25rem; margin-block: .65rem; }
-.idiom-coverage-field select { display: block; width: 100%; min-width: 0; padding: .45rem .55rem;
-  color: inherit; background: var(--ifm-background-color); border: 1px solid var(--idiom-line); border-radius: .4rem; }
-.idiom-coverage p { margin-block: .55rem; }
-.idiom-coverage-toggle, .idiom-coverage-progress label { display: flex; align-items: baseline; gap: .45rem; }
-.idiom-coverage-scope, .idiom-coverage-external { margin-block-start: 1rem; }
-.idiom-coverage-scope h3, .idiom-coverage-requirement h4 { margin-block-end: .35rem; }
-.idiom-coverage-list { list-style: none; padding-inline-start: 0; margin-block-end: .8rem; }
-.idiom-coverage-requirement { padding: .65rem; margin-block: .55rem; border: 1px solid var(--idiom-line); border-radius: .45rem; }
-.idiom-coverage-cards { margin-block: .35rem; }
-.idiom-coverage-counts, .idiom-coverage-progress { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem .9rem; }
-.idiom-coverage-counts { margin-block: .65rem; }
-.idiom-coverage-counts dt { font-weight: 600; }
-.idiom-coverage-counts dd { margin: 0; }
-.idiom-example { scroll-margin-block-start: calc(var(--ifm-navbar-height) + 1rem); }
-
-@media (max-width: 1100px) {
-  .idiom-language-direct { display: none; }
-  .idiom-compact-overflow, .idiom-overflow-primary { display: list-item; }
-  .idiom-compact-overflow { display: block; }
-}
-@media (max-width: 700px) {
-  .idiom-has-sidebar { grid-template-columns: minmax(0,1fr); gap: 1.5rem; }
-  .idiom-sidebar { grid-row: 2; border-inline-end: 0; border-block-start: 1px solid var(--idiom-line); padding-block-start: 1rem; padding-inline-end: 0; }
-  .idiom-navbar .navbar__brand { margin-inline-end: .25rem; }
-  .idiom-navbar-brand, .idiom-navbar-tools { gap: .25rem; }
-  .idiom-locale-selector summary svg { display: none; }
-  .idiom-search-fields { grid-template-columns: minmax(0,1fr); }
-}
-@media (max-width: 420px) {
-  .navbar { --ifm-navbar-padding-horizontal: .5rem; }
-  .idiom-navbar .navbar__title { font-size: 1.125rem; }
-  .idiom-navbar-brand, .idiom-navbar-tools { gap: .125rem; }
-  .idiom-navbar-tools .idiom-tool { width: 2.25rem; height: 2.25rem; }
-  .idiom-language-overflow summary { padding-inline: .2rem; font-size: .875rem; }
-  .idiom-locale-selector summary::before { content: attr(data-short-locale); }
-  .idiom-locale-selector summary bdi { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media (scripting: none) {
+  html:root { --bottom-bar: 0px; }
+  .idiom-navbar .idiom-main-actions, .idiom-preferences .idiom-theme,
+  .idiom-preferences:has(.idiom-locale-selector)::before, .idiom-hero .idiom-query,
+  .idiom-catalog .idiom-view, .idiom-planned .idiom-tile > svg,
+  .idiom-reading .idiom-card-actions, .idiom-reading .idiom-language-actions,
+  .idiom-expression .idiom-expression-actions, .idiom-sidebar-row > button { display: none; }
+  .idiom-planned .idiom-tile:disabled { opacity: 1; pointer-events: none; }
+  .idiom-sidebar-row > a { width: 100%; justify-content: space-between; color: var(--ink); }
+  .idiom-sidebar-row > a::before { content: attr(aria-label); }
 }

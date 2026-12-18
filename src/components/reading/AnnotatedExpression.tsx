@@ -5,6 +5,7 @@ import {categoryLabels, segmentCategory, segmentRuns} from '../../domain/reading
 import type {ReadableExpression, ReadableLocalization, ReadingContent} from '../../domain/reading/types.mts';
 import {useNavigation, useNavigationText} from '../navigation/navigation';
 import ExpressionAudio from './ExpressionAudio';
+import Icon from '../Icon';
 
 function QuotedSegments({expression, ids}: {expression: ReadableExpression; ids: readonly string[]}) {
   const runs = segmentRuns(expression.segments, ids);
@@ -23,7 +24,7 @@ function Grammar({expression, lemmas}: {expression: ReadableExpression; lemmas: 
   });
   if (!entries.length) return null;
   return <details className="idiom-reading-disclosure">
-    <summary>{text.annotations}</summary>
+    <summary>{text.annotations}<Icon name="down" size={15}/></summary>
     <ul className="idiom-grammar-list">
       {entries.map(({segment, category, lemma, features}) => <li key={segment.id}>
         <bdi lang={expression.lang} dir={expression.direction} data-category={category}>{segment.text}</bdi>
@@ -48,35 +49,41 @@ export default function AnnotatedExpression({expression, localization, lemmas, c
     localization.naturalTranslation !== expression.text;
   return <div className="idiom-expression" id={anchor}>
     {expression.register && <span className="idiom-reading-system">{text.register[expression.register]}</span>}
-    {!continuous && expression.readings.length > 0 && <details className="idiom-reading-disclosure" open>
-      <summary>{text.readings}</summary>
-      <ul className="idiom-reading-list">{expression.readings.map((reading, index) => <li key={index}>
-        {reading.segmentIds && <QuotedSegments expression={expression} ids={reading.segmentIds}/>}
-        <bdi className="idiom-reading-system">{reading.system}</bdi><bdi>{reading.value}</bdi>
-      </li>)}</ul>
-    </details>}
-    {!continuous && Boolean(localization.learnerReadings?.length) && <details className="idiom-reading-disclosure">
-      <summary>{text.learnerReadings}</summary>
-      <ul className="idiom-reading-list">{localization.learnerReadings?.map((reading, index) => <li key={index}>
-        {reading.segmentIds && <QuotedSegments expression={expression} ids={reading.segmentIds}/>}
-        <bdi>{reading.text}</bdi>{reading.note && <span>{reading.note}</span>}
-      </li>)}</ul>
-    </details>}
-    <div className="idiom-originals">
-      <p className="idiom-original-text" lang={expression.lang} dir={expression.direction}>{continuous ? expression.text :
-        expression.segments.map((segment) => <span key={segment.id} data-category={segmentCategory(segment)}>{segment.text}</span>)}</p>
+    {!continuous && <div className="idiom-reading-aids">
+      {expression.readings.length > 0 && <details className="idiom-reading-disclosure" open>
+        <summary>{text.readings}<Icon name="down" size={15}/></summary>
+        <ul className="idiom-reading-list">{expression.readings.map((reading, index) => <li key={index}>
+          {reading.segmentIds && <QuotedSegments expression={expression} ids={reading.segmentIds}/>}
+          <bdi className="idiom-reading-system">{reading.system}</bdi><bdi>{reading.value}</bdi>
+        </li>)}</ul>
+      </details>}
+      {Boolean(localization.learnerReadings?.length) && <details className="idiom-reading-disclosure">
+        <summary>{text.learnerReadings}<Icon name="down" size={15}/></summary>
+        <ul className="idiom-reading-list">{localization.learnerReadings?.map((reading, index) => <li key={index}>
+          {reading.segmentIds && <QuotedSegments expression={expression} ids={reading.segmentIds}/>}
+          <bdi>{reading.text}</bdi>{reading.note && <span>{reading.note}</span>}
+        </li>)}</ul>
+      </details>}
+    </div>}
+    <div className="idiom-expression-core">
+      <div className="idiom-originals">
+        <p className="idiom-original-text" lang={expression.lang} dir={expression.direction}>{continuous ? expression.text :
+          expression.segments.map((segment) => <span key={segment.id} data-category={segmentCategory(segment)}>{segment.text}</span>)}</p>
+      </div>
+      {hasTranslation && <div className="idiom-natural-translation" lang={localization.locale} dir="auto" aria-labelledby={translationId} role="group">
+        <span id={translationId}>{text.translation}</span><p>{localization.naturalTranslation}</p>
+      </div>}
     </div>
-    <ExpressionAudio expression={expression}/>
-    {contextAction && <div className="idiom-contextual-trigger">{contextAction}</div>}
     {!continuous && showGlosses && localization.glosses.length > 0 && <ul className="idiom-gloss-list" aria-label={text.glosses}>
       {localization.glosses.map((gloss, index) => <li key={index}>
         {gloss.segmentIds.length > 0 ? <QuotedSegments expression={expression} ids={gloss.segmentIds}/> : <span>{text.implicitGloss}</span>}
         <bdi lang={localization.locale}>{gloss.text}</bdi>
       </li>)}
     </ul>}
-    {hasTranslation && <div className="idiom-natural-translation" lang={localization.locale} dir="auto" aria-labelledby={translationId} role="group">
-      <span id={translationId}>{text.translation}</span><p>{localization.naturalTranslation}</p>
-    </div>}
     {!continuous && <Grammar expression={expression} lemmas={lemmas}/>}
+    <div className="idiom-expression-actions">
+      <ExpressionAudio expression={expression}/>
+      {contextAction}
+    </div>
   </div>;
 }

@@ -18,9 +18,13 @@ async function expectDialogFits(panel: Locator) {
 }
 
 async function expectNavbarFits(page: Page) {
-  const menu = await page.locator('.idiom-language-overflow summary').boundingBox();
-  const tools = await page.locator('.idiom-navbar-tools').boundingBox();
-  expect(menu!.x + menu!.width).toBeLessThanOrEqual(tools!.x);
+  const menu = page.locator('.idiom-language-overflow summary');
+  const tools = page.locator('.idiom-navbar-tools');
+  await expect(menu).toBeVisible();
+  await expect(tools).toBeVisible();
+  const [menuBox, toolsBox] = await Promise.all([menu.boundingBox(), tools.boundingBox()]);
+  if (!menuBox || !toolsBox) throw new Error('La barra debe permanecer visible durante la medición.');
+  expect(menuBox.x + menuBox.width).toBeLessThanOrEqual(toolsBox.x);
 }
 
 for (const width of [640, 320]) {
@@ -60,6 +64,8 @@ for (const width of [640, 320]) {
       await locale.press('Enter');
       await english.press('Enter');
       await expect(page).toHaveURL(base + 'en/');
+      await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+      await expect(page.locator('html')).toHaveAttribute('data-has-hydrated', 'true');
       await expectNavbarFits(page);
     });
 

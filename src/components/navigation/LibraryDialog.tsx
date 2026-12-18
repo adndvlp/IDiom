@@ -6,6 +6,7 @@ import type {CardLink} from '../../domain/navigation/types.mts';
 import {useLibrary} from './library-context';
 import {Modal, useModal} from './Modal';
 import {useNavigation, useNavigationText} from './navigation';
+import Icon from '../Icon';
 
 export default function LibraryDialog() {
   const navigation = useNavigation();
@@ -55,13 +56,15 @@ export default function LibraryDialog() {
   }
 
   return <>
-    <button type="button" className="idiom-tool" aria-label={text.library} title={text.library} onClick={(event) => show(event.currentTarget)}>
-      <span className="idiom-bookmark-icon" aria-hidden="true"/>
+    <button type="button" className="idiom-tool" aria-label={text.library} title={text.library} aria-haspopup="dialog"
+      onClick={(event) => show(event.currentTarget)}>
+      <Icon name="bookmark"/><span>{text.interface.library}</span>
     </button>
-    <Modal dialog={dialog} title={text.library} onClose={() => {afterClose(); setConfirm(false); setError('');}}>
+    <Modal dialog={dialog} title={text.library} className="idiom-library" onClose={() => {afterClose(); setConfirm(false); setError('');}}>
       <div className="idiom-library-tabs" aria-label={text.library}>
         {(['favorites', 'recents'] as const).map((choice) => <button type="button" className="idiom-button" key={choice}
-          aria-pressed={section === choice} onClick={() => {setSection(choice); setConfirm(false);}}>{text[choice]}</button>)}
+          aria-pressed={section === choice} onClick={() => {setSection(choice); setConfirm(false);}}>
+          <Icon name={choice === 'favorites' ? 'bookmark' : 'clock'} size={17}/>{text[choice]}</button>)}
       </div>
       {status === 'memory' && <p role="status" className="idiom-muted">{text.memory}</p>}
       {error && <p role="alert">{error}</p>}
@@ -74,12 +77,16 @@ export default function LibraryDialog() {
                 <strong>{card.title}</strong><small>{card.language} › {card.group}</small>
                 {card.fallback && <small>{text.fallback}</small>}
               </Link> : <span>{key}</span>}
-              {favorite && <button className="idiom-button" aria-label={`${text.unfavorite} · ${card?.title ?? key}`} onClick={() => {
+              {favorite && <button className="idiom-icon-button" aria-label={`${text.unfavorite} · ${card?.title ?? key}`} onClick={() => {
                 void change({kind: 'toggle', key});
-              }}>★</button>}
+              }}><Icon name="bookmark" filled/></button>}
             </li>;
           })}
-        </ul> : <p className="idiom-muted">{empty}</p>}
+        </ul> : <div className="idiom-empty">
+          <Icon name={section === 'favorites' ? 'bookmark' : 'clock'} size={28}/>
+          <p>{empty}</p>
+          {section === 'favorites' && navigation.languages.length > 0 && <small>{text.interface.favoriteTip}</small>}
+        </div>}
       <div className="idiom-library-actions">
         <input ref={importer} type="file" accept=".json,application/json" aria-label={text.import} hidden onChange={(event) => {
           const file = event.currentTarget.files?.[0];
@@ -87,14 +94,15 @@ export default function LibraryDialog() {
           setError('');
           void importFile(file);
         }}/>
-        <button type="button" className="idiom-button" disabled={status === 'loading'} onClick={exportFile}>{text.export}</button>
-        <button type="button" className="idiom-button" onClick={() => importer.current?.click()}>{text.import}</button>
-        {list.length > 0 && !confirm && <button type="button" className="idiom-button" onClick={() => setConfirm(true)}>{text.reset}</button>}
+        <button type="button" className="idiom-button" disabled={status === 'loading' || !hasEntries}
+          onClick={exportFile}><Icon name="download" size={16}/>{text.export}</button>
+        <button type="button" className="idiom-button" onClick={() => importer.current?.click()}><Icon name="upload" size={16}/>{text.import}</button>
+        {list.length > 0 && !confirm && <button type="button" className="idiom-button idiom-danger" onClick={() => setConfirm(true)}>{text.reset}</button>}
       </div>
       {confirm && <div className="idiom-library-actions" role="group" aria-label={text.resetConfirm}>
         <span>{text.resetConfirm}</span>
         <button type="button" className="idiom-button" onClick={() => setConfirm(false)}>{text.cancel}</button>
-        <button type="button" className="idiom-button" onClick={() => {void change({kind: 'reset', section}); setConfirm(false);}}>{text.reset}</button>
+        <button type="button" className="idiom-button idiom-danger" onClick={() => {void change({kind: 'reset', section}); setConfirm(false);}}>{text.reset}</button>
       </div>}
     </Modal>
   </>;

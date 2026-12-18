@@ -1,5 +1,7 @@
 # Guía de integración de contenido de idiomas para IDiom
 
+**Para redactar una sola ficha o iniciar un idioma**, usa la [guía breve de Markdown](idioma-en-markdown.md) y la [plantilla](plantilla-idioma/). Esta guía extensa describe las entregas completas con registros separados.
+
 **Destinatarios** Chats especializados de ChatGPT y responsables de integrar sus entregas.  
 **Formato** Contrato de contenido v1 de IDiom, comprobado sobre el commit `1889955`.
 

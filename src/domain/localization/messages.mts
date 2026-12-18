@@ -1,4 +1,20 @@
 const es = {
+  interface: {
+    explore: 'Explorar', library: 'Biblioteca', lookup: 'Consulta', search: 'Buscar',
+    dark: 'Activar modo oscuro', light: 'Activar modo claro',
+    intro: 'Explora palabras, pronunciaciones y ejemplos en contexto.',
+    findLanguage: 'Buscar un idioma', findEntry: 'Buscar una palabra o expresión', clear: 'Limpiar búsqueda',
+    showAll: 'Ver todos los idiomas',
+    catalog: 'Catálogo de idiomas', view: 'Vista del catálogo', grid: 'Vista de cuadrícula', list: 'Vista de lista',
+    native: 'Nombre en el idioma', script: 'Escritura', code: 'Código de idioma',
+    scripts: {Hans: 'Caracteres chinos simplificados', Latn: 'Alfabeto latino', Cyrl: 'Alfabeto cirílico'},
+    preparing: 'Las fichas de este idioma estarán disponibles aquí cuando se complete su revisión.',
+    oneEntry: 'ficha', manyEntries: 'fichas', browseGroups: 'Ver grupos',
+    previous: 'Anterior', next: 'Siguiente', more: 'Más fichas', backToTop: 'Volver arriba',
+    searchTip: 'Busca por escritura original, pronunciación o significado.',
+    favoriteTip: 'Usa el marcador de una ficha para volver a ella desde aquí.',
+    missing: 'Página no encontrada', missingHelp: 'Comprueba la dirección o busca el idioma en el catálogo.',
+  },
   standards: {
     title: 'Cobertura de estándares', pending: 'Estándares pendientes de verificación para este idioma.',
     error: 'No se pudo cargar la cobertura.', retry: 'Reintentar', edition: 'Marco y edición', level: 'Nivel',
@@ -82,7 +98,7 @@ const es = {
     origin: 'Ficha de origen', revision: 'Revisión', examples: 'Ejemplos de las fichas', example: 'Ejemplo'},
   freeTranslation: {
     source: 'Idioma de origen', target: 'Idioma de destino', select: 'Selecciona un idioma', swap: 'Intercambiar idiomas',
-    draft: 'Borrador', limit: 'Límite de puntos de código', tooLong: 'Acorta el texto para traducir.',
+    draft: 'Borrador', limit: 'caracteres', tooLong: 'Acorta el texto para traducir.',
     translate: 'Traducir', cancel: 'Cancelar solicitud', clear: 'Limpiar', retry: 'Comprobar de nuevo',
     prepare: 'Permitir descarga y preparar',
     download: 'El navegador puede descargar recursos del par. El texto se procesa en este dispositivo.',
@@ -102,6 +118,22 @@ const es = {
   },
 };
 const en: typeof es = {
+  interface: {
+    explore: 'Explore', library: 'Library', lookup: 'Lookup', search: 'Search',
+    dark: 'Switch to dark mode', light: 'Switch to light mode',
+    intro: 'Explore words, pronunciation and examples in context.',
+    findLanguage: 'Search for a language', findEntry: 'Search for a word or expression', clear: 'Clear search',
+    showAll: 'Show all languages',
+    catalog: 'Language catalog', view: 'Catalog view', grid: 'Grid view', list: 'List view',
+    native: 'Native name', script: 'Writing system', code: 'Language code',
+    scripts: {Hans: 'Simplified Chinese characters', Latn: 'Latin alphabet', Cyrl: 'Cyrillic alphabet'},
+    preparing: 'Entries for this language will appear here once they have been reviewed.',
+    oneEntry: 'entry', manyEntries: 'entries', browseGroups: 'View groups',
+    previous: 'Previous', next: 'Next', more: 'More entries', backToTop: 'Back to top',
+    searchTip: 'Search by original spelling, pronunciation or meaning.',
+    favoriteTip: 'Use the bookmark on an entry to find it here later.',
+    missing: 'Page not found', missingHelp: 'Check the address or look for the language in the catalog.',
+  },
   standards: {
     title: 'Standards coverage', pending: 'Standards for this language are pending verification.',
     error: 'Coverage could not be loaded.', retry: 'Try again', edition: 'Framework and edition', level: 'Level',
@@ -185,7 +217,7 @@ const en: typeof es = {
     origin: 'Source entry', revision: 'Revision', examples: 'Examples from entries', example: 'Example'},
   freeTranslation: {
     source: 'Source language', target: 'Target language', select: 'Select a language', swap: 'Swap languages',
-    draft: 'Draft', limit: 'Code point limit', tooLong: 'Shorten your text to translate it.',
+    draft: 'Draft', limit: 'characters', tooLong: 'Shorten your text to translate it.',
     translate: 'Translate', cancel: 'Cancel request', clear: 'Clear', retry: 'Check again',
     prepare: 'Allow download and prepare',
     download: 'Your browser may download resources for this pair. Your text is processed on this device.',

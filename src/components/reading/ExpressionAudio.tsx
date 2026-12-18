@@ -10,6 +10,7 @@ import {createPlaybackController} from '../../services/audio/playback.mts';
 import type {PlaybackSource, PlaybackState, SpeechRate} from '../../services/audio/playback.mts';
 import {readPreferences, rememberSpeechRate, rememberSpeechVoice} from '../../storage/preferences.mts';
 import {useNavigation, useNavigationText} from '../navigation/navigation';
+import Icon from '../Icon';
 
 interface AudioContextValue {
   state?: PlaybackState;
@@ -119,7 +120,9 @@ export default function ExpressionAudio({expression}: {expression: ReadableExpre
   const status = state?.status === 'playing' ? text.audioPlaying : state?.status === 'loading' ? text.audioLoading : undefined;
   return <div className="idiom-audio-controls">
     <button type="button" className="idiom-button" aria-label={`${action} · ${expression.text}`} aria-pressed={active}
-      disabled={!sources.length} onClick={() => audio.play(id, sources)}>{action}</button>
+      disabled={!sources.length} onClick={() => audio.play(id, sources)}>
+      <Icon name={active ? 'stop' : 'audio'} filled={active} size={18}/>{action}
+    </button>
     <span role="status" className="idiom-muted">
       {state?.status === 'error' ? text.audioError : origin ? <>
         {status && `${status} · `}{text.audioOrigin[origin]}{variant}

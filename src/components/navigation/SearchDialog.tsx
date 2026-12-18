@@ -1,14 +1,32 @@
-import {useEffect, useId, useMemo, useRef, useState, useCallback} from 'react';
-import type {KeyboardEvent} from 'react';
+import {createContext, useCallback, useContext, useEffect, useId, useMemo, useRef, useState} from 'react';
+import type {KeyboardEvent, ReactNode} from 'react';
 import {useHistory, useLocation} from '@docusaurus/router';
 import {searchCards} from '../../domain/navigation/search.mts';
 import type {SearchDocument} from '../../domain/navigation/types.mts';
 import {useNavigation, useNavigationText} from './navigation';
 import {Modal, useModal} from './Modal';
+import Icon from '../Icon';
+import SearchShortcut, {useSearchShortcut} from './SearchShortcut';
 
 interface IndexState {scope: string; entries: SearchDocument[]; error: boolean}
 
-export default function SearchDialog() {
+const OpenSearch = createContext<((trigger: HTMLElement) => void) | undefined>(undefined);
+
+export function SearchButton({hero = false}: {hero?: boolean}) {
+  const show = useContext(OpenSearch);
+  const text = useNavigationText();
+  const {home} = useNavigation();
+  const {pathname} = useLocation();
+  if (!show) return null;
+  const label = !hero && pathname === home ? text.interface.search : text.search;
+  return <button type="button" className={hero ? 'idiom-query' : 'idiom-tool'} aria-label={label} title={text.search}
+    aria-haspopup="dialog" aria-keyshortcuts="Control+k Meta+k" onClick={(event) => show(event.currentTarget)}>
+    <Icon name="search" size={hero ? 23 : 20}/>
+    {hero ? <><span>{text.interface.findEntry}…</span><SearchShortcut/></> : <span>{text.interface.search}</span>}
+  </button>;
+}
+
+export default function SearchDialog({children}: {children: ReactNode}) {
   const navigation = useNavigation();
   const text = useNavigationText();
   const history = useHistory();
@@ -31,17 +49,10 @@ export default function SearchDialog() {
     input.current?.focus();
   }, [active, show]);
 
+  useSearchShortcut(showSearch);
   useEffect(() => {
-    function shortcut(event: globalThis.KeyboardEvent) {
-      if (event.defaultPrevented || event.isComposing || !(event.ctrlKey || event.metaKey) || event.key.toLowerCase() !== 'k' ||
-          document.querySelector('dialog[open]') || (event.target instanceof HTMLElement &&
-            (event.target.isContentEditable || event.target.matches('input, textarea, select')))) return;
-      event.preventDefault();
-      showSearch();
-    }
-    window.addEventListener('keydown', shortcut);
-    return () => window.removeEventListener('keydown', shortcut);
-  }, [showSearch]);
+    dialog.current?.close();
+  }, [dialog, location.pathname]);
 
   const hasQuery = committed.trim().length > 0;
   useEffect(() => {
@@ -91,25 +102,26 @@ export default function SearchDialog() {
     }
   }
 
-  return <>
-    <button type="button" className="idiom-tool" aria-label={text.search} title={text.search} onClick={(event) => showSearch(event.currentTarget)}>
-      <span className="idiom-search-icon" aria-hidden="true"/>
-    </button>
-    <Modal dialog={dialog} title={text.search} composing={composing} onClose={() => {
+  return <OpenSearch.Provider value={showSearch}>
+    {children}
+    <Modal dialog={dialog} title={text.search} className="idiom-search" composing={composing} onClose={() => {
       afterClose(); setQuery(''); commit(''); composing.current = false; setIndex(undefined);
     }}>
       <div className="idiom-search-fields">
-        <input ref={input} role="combobox" type="search" autoComplete="off" maxLength={128}
-          aria-label={text.searchLabel} placeholder={text.searchLabel} aria-autocomplete="list" aria-controls={resultsId}
-          aria-expanded={matches.length > 0} aria-activedescendant={matches[selected] ? `${resultsId}-${selected}` : undefined}
-          value={query} onKeyDown={onKey} onChange={(event) => {
-            setQuery(event.currentTarget.value);
-            if (!composing.current) commit(event.currentTarget.value);
-          }} onCompositionStart={() => {composing.current = true;}} onCompositionEnd={(event) => {
-            composing.current = false;
-            setQuery(event.currentTarget.value);
-            commit(event.currentTarget.value);
-          }}/>
+        <div className="idiom-search-input">
+          <Icon name="search"/>
+          <input ref={input} role="combobox" type="search" autoComplete="off" maxLength={128} dir="auto"
+            aria-label={text.searchLabel} placeholder={text.searchLabel} aria-autocomplete="list" aria-controls={resultsId}
+            aria-expanded={matches.length > 0} aria-activedescendant={matches[selected] ? `${resultsId}-${selected}` : undefined}
+            value={query} onKeyDown={onKey} onChange={(event) => {
+              setQuery(event.currentTarget.value);
+              if (!composing.current) commit(event.currentTarget.value);
+            }} onCompositionStart={() => {composing.current = true;}} onCompositionEnd={(event) => {
+              composing.current = false;
+              setQuery(event.currentTarget.value);
+              commit(event.currentTarget.value);
+            }}/>
+        </div>
         <select aria-label={text.languageFilter} value={scope} onChange={(event) => {
           setScope(event.currentTarget.value); setIndex(undefined); setSelected(0);
         }}>
@@ -118,8 +130,8 @@ export default function SearchDialog() {
         </select>
       </div>
       <div role="status" className="idiom-dialog-status">
-        {!navigation.languages.length ? text.noSearch : hasQuery && (ready?.error ? text.searchError : ready ?
-          !matches.length && text.noResults : text.loading)}
+        {!navigation.languages.length ? text.noSearch : !hasQuery ? text.interface.searchTip :
+          ready?.error ? text.searchError : ready ? !matches.length && text.noResults : text.loading}
       </div>
       <ul id={resultsId} role="listbox" aria-label={text.search} className="idiom-results">
         {matches.map((match, i) => <li key={match.key} role="option" id={`${resultsId}-${i}`} aria-selected={selected === i}>
@@ -129,9 +141,10 @@ export default function SearchDialog() {
           }}>
             <strong>{match.title}</strong><small>{match.language} › {match.group}</small>
             {match.snippet && match.snippet !== match.title && <span>{match.snippet}</span>}
+            <Icon name="arrow" size={18}/>
           </a>
         </li>)}
       </ul>
     </Modal>
-  </>;
+  </OpenSearch.Provider>;
 }

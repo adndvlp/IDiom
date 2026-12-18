@@ -3,6 +3,7 @@ import {createRequire} from 'node:module';
 import {lstat, readFile, readdir} from 'node:fs/promises';
 import {join} from 'node:path';
 import {fromMarkdown} from 'mdast-util-from-markdown';
+import {compactCard, compactProfile} from './compact.mts';
 import {assertSchema, ContentError} from '../../src/domain/content/schema.mts';
 import {publicAudioPath} from '../../src/domain/audio/assets.mts';
 import type {Exercise} from '../../src/learning/types.mts';
@@ -58,22 +59,27 @@ const sections = new Map([
   ['nota', 'note'], ['note', 'note'],
 ]);
 
+function markdownSections(body: string, location: string) {
+  const headings = fromMarkdown(body).children.filter((node) => node.type === 'heading').filter(({depth}) => depth === 2);
+  if (!headings.length || body.slice(0, headings[0].position!.start.offset).trim()) {
+    throw new ContentError('markdown', location, 'el cuerpo debe comenzar con un encabezado de sección de nivel 2');
+  }
+  return headings.map((heading, index) => {
+    const label = heading.children.length === 1 && heading.children[0].type === 'text'
+      ? heading.children[0].value.trim() : '';
+    const text = body.slice(heading.position!.end.offset, headings[index + 1]?.position!.start.offset).trim();
+    return {label, text};
+  });
+}
+
 export function parseCardLocalization(input: string, location: string): CardLocalization {
   const {metadata, body} = frontmatter(input, location);
   for (const field of ['definition', 'remember', 'notes']) {
     if (Object.hasOwn(metadata, field)) throw new ContentError('frontmatter', location, `el campo ${field} va en el cuerpo`);
   }
-
-  const headings = fromMarkdown(body).children.filter((node) => node.type === 'heading').filter(({depth}) => depth === 2);
-  if (!headings.length || body.slice(0, headings[0].position!.start.offset).trim()) {
-    throw new ContentError('markdown', location, 'el cuerpo debe comenzar con un encabezado de sección de nivel 2');
-  }
   const fields: {definition?: string; remember?: string; notes: string[]} = {notes: []};
-  for (const [index, heading] of headings.entries()) {
-    const label = heading.children.length === 1 && heading.children[0].type === 'text'
-      ? heading.children[0].value.trim().toLowerCase() : '';
-    const field = sections.get(label);
-    const text = body.slice(heading.position!.end.offset, headings[index + 1]?.position!.start.offset).trim();
+  for (const {label, text} of markdownSections(body, location)) {
+    const field = sections.get(label.toLowerCase());
     if (!field || !text) throw new ContentError('markdown', location, `sección desconocida o vacía: ${label}`);
     if (field === 'note') fields.notes.push(text);
     else if (field === 'definition' || field === 'remember') {
@@ -150,13 +156,27 @@ async function readDirectory<T>(dir: string, extension: '.json' | '.md', parse: 
   return records;
 }
 
+async function readProfile(path: string, names: string[], id: string) {
+  if (names.includes('idioma.md') === names.includes('profile.json')) {
+    throw new ContentError('input', path, 'se requiere exactamente un perfil, idioma.md o profile.json');
+  }
+  if (names.includes('idioma.md')) {
+    const file = join(path, 'idioma.md');
+    const {metadata, body} = frontmatter(await readText(file), file);
+    if (body.trim()) throw new ContentError('frontmatter', file, 'el perfil solo admite metadatos');
+    return compactProfile(metadata, id, file);
+  }
+  const file = join(path, 'profile.json');
+  const profile = await readJson<LanguageProfile>(file, 'profile');
+  requireMatch(profile.id, id, file);
+  return {profile, sources: []};
+}
+
 export async function readLanguage(path: string, id: string): Promise<LanguageBundle> {
   validName(id, idPattern, path);
   const names = await entries(path);
-  const profilePath = join(path, 'profile.json');
-  const profile = await readJson<LanguageProfile>(profilePath, 'profile');
-  requireMatch(profile.id, id, profilePath);
-  const allowed = new Set(['profile.json', 'groups.json', 'concepts.json', 'mappings.json', 'sources.json',
+  const {profile, sources: profileSources} = await readProfile(path, names, id);
+  const allowed = new Set(['idioma.md', 'fichas', 'profile.json', 'groups.json', 'concepts.json', 'mappings.json', 'sources.json',
     'audio.json', 'exercises.json', 'standards.json', 'publication.json', 'groups', 'expressions', 'examples', 'locales', 'media']);
   for (const name of names) {
     if (!allowed.has(name)) throw new ContentError('input', join(path, name), 'entrada ajena al contrato');
@@ -198,6 +218,21 @@ export async function readLanguage(path: string, id: string): Promise<LanguageBu
 
   const cardLocalizations: CardLocalization[] = [];
   const expressionLocalizations: ExpressionLocalization[] = [];
+  const fichasPath = join(path, 'fichas');
+  for (const groupName of await entries(fichasPath, true)) {
+    const groupId = validName(groupName, idPattern, fichasPath);
+    const records = await readDirectory(join(fichasPath, groupId), '.md', async (file, cardId) => {
+      const {metadata, body} = frontmatter(await readText(file), file);
+      return compactCard(metadata, markdownSections(body, file), profile, groupId, cardId, file);
+    });
+    for (const record of records) {
+      cards.push(record.card);
+      expressions.push(...record.expressions);
+      examples.push(...record.examples);
+      cardLocalizations.push(...record.cardLocalizations);
+      expressionLocalizations.push(...record.expressionLocalizations);
+    }
+  }
   const exampleLocalizations: ExampleLocalization[] = [];
   const mappingNotes: NonNullable<LanguageBundle['mappingNotes']> = {};
   const localesPath = join(path, 'locales');
@@ -232,7 +267,7 @@ export async function readLanguage(path: string, id: string): Promise<LanguageBu
       return localized;
     }));
   }
-  return {profile, groups, concepts, mappings, cards, expressions, examples, sources, audio, exercises,
+  return {profile, groups, concepts, mappings, cards, expressions, examples, sources: [...sources, ...profileSources], audio, exercises,
     ...(standards && {standards}), ...(publication && {publication}),
     cardLocalizations, expressionLocalizations, exampleLocalizations, mappingNotes};
 }

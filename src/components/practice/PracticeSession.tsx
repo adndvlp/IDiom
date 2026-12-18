@@ -101,7 +101,7 @@ function Round({exercise, store, onNext, onRepeat, composing}: {
       </div>
     </form>}
     {response && <>
-      <div role="status" className="idiom-practice-feedback">
+      <div role="status" className="idiom-practice-feedback" data-correct={response.mode === 'graded' ? response.correct : undefined}>
         <p><strong>{response.mode === 'self' ? text.self : response.correct ? text.correct : text.incorrect}</strong></p>
         {input && <p>{text.answer} · <bdi lang={exercise.answerLang}>{input}</bdi></p>}
         <p>{text.solutions}</p>
@@ -133,7 +133,10 @@ function ExerciseList({items, selected, onFinish, composing}: {
   return <>
     <ReviewToggle store={store}/>
     {exercise ? <>
-      <p className="idiom-practice-step">{text.step} {index + 1} {text.of} {items.length}</p>
+      <div className="idiom-practice-step">
+        <span>{text.step} {index + 1} {text.of} {items.length}</span>
+        <progress value={index + 1} max={items.length} aria-label={text.step}/>
+      </div>
       <Round key={`${exercise.exerciseId}/${exercise.revision}/${attempt}`} exercise={exercise} store={store} composing={composing}
         onNext={() => setIndex(index + 1)} onRepeat={() => setAttempt((value) => value + 1)}/>
     </> : <>

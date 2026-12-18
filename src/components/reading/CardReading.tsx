@@ -8,6 +8,7 @@ import ContextualButton, {ContextualEntry} from '../contextual/ContextualButton'
 import AnnotatedExpression from './AnnotatedExpression';
 import {AudioPlaybackProvider, AudioSpeed} from './ExpressionAudio';
 import ReadingMarkdown from './ReadingMarkdown';
+import Icon from '../Icon';
 
 const expressionAnchor = (id: string) => `expression-${id}`;
 
@@ -63,17 +64,19 @@ export default function CardReading({content}: {content: ReadingContent}) {
 
   return <AudioPlaybackProvider profile={content.audioProfile}>
     <div className="idiom-definition">{markdown(content.definition)}</div>
-    {content.paradigm && <ParadigmTable paradigm={content.paradigm} expressions={content.expressions}/>}
-    <AudioSpeed expressions={expressions}/>
-    {ready && hasAnnotations && <div className="idiom-reading-options">
-      {hasGlosses && <label><input type="checkbox" checked={showGlosses} disabled={continuous} onChange={(event) => {
-        setShowGlosses(event.currentTarget.checked);
-        rememberGlosses(event.currentTarget.checked, locales);
-      }}/>{text.glosses}</label>}
-      <label><input type="checkbox" checked={continuous} onChange={(event) => setContinuous(event.currentTarget.checked)}/>
-        {text.continuousText}</label>
-    </div>}
+    <div className="idiom-reading-options">
+      {ready && hasAnnotations && <>
+        {hasGlosses && <label><input type="checkbox" checked={showGlosses} disabled={continuous} onChange={(event) => {
+          setShowGlosses(event.currentTarget.checked);
+          rememberGlosses(event.currentTarget.checked, locales);
+        }}/>{text.glosses}</label>}
+        <label><input type="checkbox" checked={continuous} onChange={(event) => setContinuous(event.currentTarget.checked)}/>
+          {text.continuousText}</label>
+      </>}
+      <AudioSpeed expressions={expressions}/>
+    </div>
     {content.expressionIds.map((id) => annotated(id, expressionAnchor(id)))}
+    {content.paradigm && <ParadigmTable paradigm={content.paradigm} expressions={content.expressions}/>}
     {content.examples.length > 0 && <section className="idiom-reading-section">
       <h2>{text.examples}</h2>
       {content.examples.map(({id, title, explanation, expressionIds, prerequisites}) => <article key={id} id={`example-${id}`} className="idiom-example">
@@ -85,7 +88,9 @@ export default function CardReading({content}: {content: ReadingContent}) {
         </ul>}
       </article>)}
     </section>}
-    {content.remember && <section className="idiom-reading-section"><h2>{text.remember}</h2>{markdown(content.remember)}</section>}
+    {content.remember && <section className="idiom-reading-section idiom-remember">
+      <h2><Icon name="note"/>{text.remember}</h2>{markdown(content.remember)}
+    </section>}
     {content.notes.length > 0 && <section className="idiom-reading-section"><h2>{text.notes}</h2>
       {content.notes.map((note, index) => <div key={index}>{markdown(note)}</div>)}
     </section>}

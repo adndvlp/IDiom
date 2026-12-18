@@ -15,7 +15,11 @@ npm start
 
 El servidor de desarrollo sirve un locale por sesión. El cambio de idioma de explicación y la preferencia de entrada se prueban con los artefactos estáticos que incluyen `es` y `en`.
 
+La interfaz sigue el tema del dispositivo hasta que eliges modo claro u oscuro en la cabecera. Con `Ctrl K` o `⌘ K` puedes buscar fichas. Mientras el catálogo está en preparación, el atajo permite filtrar los idiomas por su nombre o su escritura nativa.
+
 ## Integración de contenido
+
+Para empezar un idioma, copia la [plantilla de dos archivos Markdown](specs/guides/plantilla-idioma/). Añade las siguientes fichas con un archivo por tema en `fichas/<grupo>/<id>.md`. La [guía breve](specs/guides/idioma-en-markdown.md) incluye una instrucción para modelos y un ejemplo para verificar en local.
 
 Los paquetes editoriales siguen el [contrato de entrega v1](specs/guides/contrato-de-entrega-v1.md). El [currículo común](specs/curriculum/master-curriculum.md) fija las 25 claves que usarán esas entregas. La validación y compilación trabajan sobre Markdown y JSON en `content/`.
 
@@ -39,6 +43,8 @@ npm run test:ui
 `npm run build` genera `build/`. La variable `IDIOM_BASE_URL` selecciona la ruta de montaje y `IDIOM_SITE_URL` establece el origen de URLs canónicas y del sitemap. Los valores predeterminados son `/` y `https://adndvlp.github.io`.
 
 `verify:static` compila y comprueba dos artefactos, en `build/` para raíz y `build-pages/` para `/IDiom/`. Cada uno incluye `en/`, HTML de error y `.nojekyll`. Cada locale publica `navigation/capabilities.json` con las funciones disponibles en su artefacto. `verify:navigation` genera `build-navigation/` con fichas sintéticas aisladas para probar rutas, búsqueda y almacenamiento. `test:ui` genera ese tercer artefacto y sirve los tres en loopback. En un runner Linux nuevo, usa también `--with-deps` al instalar los navegadores.
+
+Después de esas pruebas, `node scripts/capture-interface.mjs chromium` guarda capturas en `tmp/gui-evidence/chromium/`. También admite `firefox` y `webkit`. La [revisión visual](specs/verification/P15-interfaz.md) distingue las portadas públicas de las fichas sintéticas.
 
 `npm run verify:publication` comprueba un candidato editorial de P11. Acepta `-- --input <directorio>` para una entrega aislada. La CI usa `--if-published` para comprobar el candidato cuando el perfil pasa a publicado. [Contrato de entrega](specs/guides/contrato-de-entrega-v1.md#verificación-del-piloto-p11).
 

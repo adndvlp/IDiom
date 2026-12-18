@@ -4,6 +4,7 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import type {ContextSeed, CorpusEntry} from '../../domain/contextual/types.mts';
 import {useNavigation, useNavigationText} from '../navigation/navigation';
 import AnnotatedExpression from '../reading/AnnotatedExpression';
+import Icon from '../Icon';
 
 export default function ContextualResult({entry, seed, onNavigate}: {entry: CorpusEntry; seed?: ContextSeed; onNavigate: () => void}) {
   const text = useNavigationText().contextual;
@@ -38,7 +39,7 @@ export default function ContextualResult({entry, seed, onNavigate}: {entry: Corp
       </li>)}
     </ul>
     {examples.length > 0 && <details className="idiom-reading-disclosure">
-      <summary>{text.examples}</summary>
+      <summary>{text.examples}<Icon name="down" size={15}/></summary>
       <ul className="idiom-contextual-links">
         {related.map(({path, title, cardTitle, number: index}) => <li key={path}>
           <a href={path} onClick={(event) => navigate(event, path)}>{title ?? `${text.example} ${number.format(index)}`}</a>

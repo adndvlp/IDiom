@@ -54,3 +54,10 @@ test('el selector distingue destino revisado y fallback sin alterar la identidad
     assert.equal(bundle.expressions[`fixture-zh/${pilot.expressions[0].id}`].naturalTranslation, bundle.cards[originalKey].title);
   }
 });
+
+test('las dos paletas conviven con las preferencias de lectura y de idioma', () => {
+  for (const palette of ['light', 'dark']) {
+    const settings = {palette, locale: 'en', showGlosses: false, speechRate: 1};
+    assert.deepEqual(parsePreferences(JSON.stringify(settings), ['es', 'en']), settings);
+  }
+});

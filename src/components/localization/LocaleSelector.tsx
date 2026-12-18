@@ -2,7 +2,7 @@ import {createContext, useContext, useId} from 'react';
 import {useLocation} from '@docusaurus/router';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import {useHistorySelector} from '@docusaurus/theme-common';
-import IconLanguage from '@theme/Icon/Language';
+import Icon from '../Icon';
 import type {LocaleDestination} from '../../domain/navigation/types.mts';
 import {localeQuery} from '../../domain/localization/locale.mts';
 import {rememberLocale} from '../../storage/preferences.mts';
@@ -34,7 +34,8 @@ export function LocaleAnchor({destination}: {destination: LocaleDestination}) {
         if (destination.available && !event.metaKey && !event.ctrlKey && !event.altKey && !event.shiftKey) {
           rememberLocale(destination.locale, i18n.locales);
         }
-      }}><bdi lang={config.htmlLang}>{config.label}</bdi></a>
+      }}><bdi lang={config.htmlLang}>{config.label}</bdi>
+      {destination.locale === locale && <Icon name="check" size={17}/>}</a>
     {!destination.available && <small id={hint}>{text.localeUnavailable}</small>}
   </>;
 }
@@ -48,11 +49,12 @@ export default function LocaleSelector() {
   const current = i18n.localeConfigs[locale];
 
   if (homes.length < 2) return null;
-  return <details key={pathname} className="idiom-locale-selector" {...disclosureEvents}>
+  return <details key={pathname} className="idiom-menu idiom-locale-selector" {...disclosureEvents}>
     <summary title={text.explanationLanguage} data-short-locale={locale.split('-')[0].toUpperCase()}>
-      <IconLanguage/><bdi lang={current.htmlLang}>{current.label}</bdi>
+      <Icon name="globe" size={19}/><bdi lang={current.htmlLang}>{current.label}</bdi><Icon name="down" size={15}/>
     </summary>
     <ul aria-label={text.explanationLanguage}>
+      <li className="idiom-menu-caption" aria-hidden="true">{text.explanationLanguage}</li>
       {homes.map((home) => {
         const destination = destinations.find((item) => item.locale === home.locale) ?? home;
         return <li key={destination.locale}><LocaleAnchor destination={destination}/></li>;

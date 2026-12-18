@@ -1,0 +1,51 @@
+/* The site supplies the foundations used by the classic layout and the reading renderer. */
+html {
+  --ifm-z-index-fixed: 100;
+  --ifm-global-spacing: 1rem;
+  --ifm-color-emphasis-900: var(--ink);
+  --ifm-global-shadow-md: var(--pop-shadow);
+  font-family: var(--ifm-font-family-base);
+  line-height: var(--ifm-line-height-base);
+  background: var(--paper);
+  color: var(--ink);
+  text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body, figure, form, fieldset, input, button, select, textarea { margin: 0; }
+img, svg { max-inline-size: 100%; }
+button, input, textarea, select { letter-spacing: inherit; }
+button, input { overflow: visible; }
+button { text-transform: none; }
+[hidden] { display: none !important; }
+dialog { max-width: 100%; }
+h1, h2, h3, h4, h5, h6 {
+  margin: 0 0 1rem;
+  font-weight: var(--ifm-heading-font-weight);
+  line-height: var(--ifm-heading-line-height);
+  color: var(--ink);
+}
+:where(p, pre, blockquote, ul, ol, dl) { margin: 0 0 var(--ifm-paragraph-margin-bottom); }
+:where(ul, ol) { padding-inline-start: 1.35rem; }
+:where(li + li) { margin-block-start: .3rem; }
+strong, b, th { font-weight: 650; }
+small { font-size: .875em; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+table { border-collapse: collapse; }
+hr { margin: 1.5rem 0; border: 0; border-top: 1px solid var(--line); }
+blockquote { border-inline-start: .2rem solid var(--border); padding-inline-start: 1rem; color: var(--secondary); }
+pre, code, kbd { font-family: ui-monospace, monospace; }
+pre, code { background: var(--soft); border-radius: .45rem; padding: .1em .28em; }
+pre { padding: 1rem; overflow-x: auto; }
+pre code { padding: 0; }
+.container { margin-inline: auto; padding-inline: var(--gutter); width: 100%; }
+
+.navbar {
+  position: sticky; top: 0; z-index: var(--ifm-z-index-fixed);
+  height: var(--ifm-navbar-height); flex-shrink: 0; padding-inline: var(--gutter);
+  background: var(--surface); box-shadow: var(--ifm-navbar-shadow);
+}
+.navbar-sidebar__backdrop { display: none; }

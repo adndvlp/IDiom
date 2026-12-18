@@ -9,6 +9,8 @@ const types = {
   '.css': 'text/css; charset=utf-8',
   '.xml': 'application/xml; charset=utf-8',
   '.json': 'application/json; charset=utf-8',
+  '.webp': 'image/webp',
+  '.svg': 'image/svg+xml',
 };
 
 export function createStaticServer(projectBuild = 'build-pages') {

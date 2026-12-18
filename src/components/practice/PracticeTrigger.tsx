@@ -3,6 +3,7 @@ import {useHistory, useLocation} from '@docusaurus/router';
 import type {CardKey} from '../../domain/content/types.mts';
 import {Modal, useModal} from '../navigation/Modal';
 import {useNavigation, useNavigationText} from '../navigation/navigation';
+import Icon from '../Icon';
 
 const PracticeSession = lazy(() => import('./PracticeSession'));
 const ReviewAgenda = lazy(() => import('./ReviewAgenda'));
@@ -23,7 +24,9 @@ export default function PracticeTrigger(props: Props) {
   }, [selected, show]);
 
   return <>
-    <button type="button" className="idiom-button" aria-haspopup="dialog" onClick={(event) => show(event.currentTarget)}>
+    <button type="button" className={props.kind === 'exercise' ? 'idiom-button idiom-primary' : 'idiom-button'}
+      aria-haspopup="dialog" onClick={(event) => show(event.currentTarget)}>
+      <Icon name={props.kind === 'exercise' ? 'practice' : 'clock'} size={18}/>
       {props.kind === 'exercise' ? text.open : text.agenda}
     </button>
     <Modal dialog={dialog} className="idiom-practice-dialog" composing={composing}

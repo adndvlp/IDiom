@@ -4,12 +4,15 @@ Cada colaboración entrega el SDD particular en `specs/languages/<id>/` y el con
 
 ## Archivos
 
+Elige un solo perfil por idioma. Las [fichas compactas](idioma-en-markdown.md) pueden convivir con fichas en archivos separados dentro del mismo idioma. El lector valida los registros resultantes con el esquema v1 y rechaza identidades duplicadas.
+
 | Ruta bajo `content/` | Datos |
 | --- | --- |
 | `manifest.json` | `schemaVersion: 1`, `locales` y, en el repositorio principal, `languagePolicy`. `es` encabeza la lista de locales y usa rutas sin prefijo. |
 | `curriculum/groups.json`, `curriculum/concepts.json` | Arreglos de grupos y conceptos comunes. La clave de concepto es `groupId/conceptId`. |
 | `locales/<locale>/ui.json` | Diccionario opcional de mensajes de interfaz. |
-| `languages/<id>/profile.json` | Perfil con etiqueta canónica, escritura, locales admitidos, orden de grupos y estado. |
+| `languages/<id>/idioma.md` o `languages/<id>/profile.json` | Perfil del idioma. El Markdown necesita `tag`, `groupOrder` y `availableLocales`. Admite fuentes en `sources`. |
+| `languages/<id>/fichas/<group>/<card>.md` | Ficha con originales, traducciones y explicaciones. El nombre fija el ID. [Plantilla](plantilla-idioma/fichas/hello-world/saludo.md). |
 | `languages/<id>/{groups,concepts,mappings,sources,audio}.json` | Arreglos opcionales. Un grupo local tiene ID y orden. Un concepto local usa `languageId/groupId/conceptId`. Un mapeo declara su relación y las fichas que le corresponden. |
 | `languages/<id>/groups/<group>/<card>.md` | Frontmatter YAML con metadatos de ficha. Escribe las explicaciones en su archivo localizado. |
 | `languages/<id>/expressions/<id>.json`, `examples/<id>.json` | Un registro por archivo. Los ejemplos referencian expresiones por ID. |
@@ -64,7 +67,7 @@ La entrega de mandarín usa el perfil `zh-hans`, la escritura simplificada `zh-H
 
 `publication.json` usa `version: 1` y contiene `audioSamples`. Su campo `expression` identifica un audio asociado a una expresión principal de una ficha publicada. `phrase` identifica `exampleId` y `audioId`, vinculados a una expresión del ejemplo publicado. `contrast` enumera los IDs de audio que cubren el contraste revisado. Todos los archivos deben estar declarados en `audio.json` y formar parte del contenido publicable. La revisión lingüística acredita qué expresión, frase y contraste representan las grabaciones.
 
-`npm run verify:publication` comprueba la entrega sin escribir archivos. Usa `--delivery <directorio-del-idioma>` para comprobar la carpeta que contiene `profile.json` de `zh-hans`. El verificador combina la entrega en memoria con el currículo, los locales y los demás idiomas del contenido base y lee las muestras desde la carpeta entregada. `--input <directorio-content>` permite elegir otra copia del contenido base o comprobar un árbol completo ya integrado.
+`npm run verify:publication` comprueba la entrega sin escribir archivos. Usa `--delivery <directorio-del-idioma>` para comprobar la carpeta que contiene el perfil de `zh-hans`. El verificador combina la entrega en memoria con el currículo, los locales y los demás idiomas del contenido base y lee las muestras desde la carpeta entregada. `--input <directorio-content>` permite elegir otra copia del contenido base o comprobar un árbol completo ya integrado.
 
 El comando comprueba las revisiones, la disponibilidad bilingüe, las proyecciones de rutas, los índices y la integridad del audio. Con el perfil en borrador devuelve el estado pendiente y un código de salida distinto de cero. En CI, `--if-published` permite el estado pendiente durante la preparación y valida el bloque cuando se publica el perfil.
 
@@ -72,7 +75,7 @@ El registro de estándar se incorpora mediante el contrato de P10. Si están pen
 
 ## Integración por bloques P12
 
-Cada entrega comprende el árbol completo del idioma tal como quedaría con el bloque nuevo. Parte del directorio vigente del idioma y conserva sus fichas anteriores. El directorio de entrega contiene `profile.json` en su raíz. El SDD particular se entrega por separado bajo `specs/languages/<id>/`.
+Cada entrega comprende el árbol completo del idioma tal como quedaría con el bloque nuevo. Parte del directorio vigente del idioma y conserva sus fichas anteriores. El directorio de entrega contiene `idioma.md` o `profile.json` en su raíz. El SDD particular se entrega por separado bajo `specs/languages/<id>/`.
 
 ```sh
 npm run content:verify-language -- <id> --delivery <directorio-del-idioma>

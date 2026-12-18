@@ -20,7 +20,13 @@ export function assertSchema<T>(value: unknown, definition: Definition, location
   const validate = ajv.getSchema<T>(`${schema.$id}#/$defs/${definition}`);
   if (!validate) throw new Error(`Esquema interno ausente: ${definition}`);
   if (!validate(value)) {
-    const errors = ajv.errorsText(validate.errors, {dataVar: location});
-    throw new ContentError('schema', location, errors);
+    const details = validate.errors?.map((error) => {
+      const {keyword, params} = error;
+      if (keyword === 'additionalProperties') return {...error, message: `campo desconocido '${params.additionalProperty}'`};
+      if (keyword === 'required') return {...error, message: `falta el campo '${params.missingProperty}'`};
+      if (keyword === 'enum') return {...error, message: `admite ${params.allowedValues.join(', ')}`};
+      return error;
+    });
+    throw new ContentError('schema', location, ajv.errorsText(details, {dataVar: location}));
   }
 }

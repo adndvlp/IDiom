@@ -9,6 +9,7 @@ import {useNavigation, useNavigationText} from '../navigation/navigation';
 import {OpenContextual} from './ContextualButton';
 import ContextualResult from './ContextualResult';
 import FreeTranslation from './FreeTranslation';
+import Icon from '../Icon';
 
 type Tab = 'contextual' | 'free';
 type CorpusLoad = {path: string; entries: CorpusEntry[]; error: boolean};
@@ -150,9 +151,10 @@ export default function ContextualProvider({children}: {children: ReactNode}) {
             setQuery(event.currentTarget.value);
             clearSelection();
           }} onCompositionStart={() => {composing.current = true;}} onCompositionEnd={() => {composing.current = false;}}/></label>
-          <button className="idiom-button" type="submit" disabled={!query.trim()}>{text.lookup}</button>
+          <button className="idiom-button" type="submit" disabled={!query.trim()}><Icon name="search" size={17}/>{text.lookup}</button>
         </form>}
-        {message && <p role="status">{message}</p>}
+        {message && (language ? <p role="status">{message}</p> :
+          <div className="idiom-empty"><Icon name="book" size={28}/><p role="status">{message}</p></div>)}
         {corpus?.error && <button className="idiom-button" type="button" onClick={() => setRetry((value) => value + 1)}>{text.retry}</button>}
         {matches.length > 1 && <ul className="idiom-contextual-matches" aria-label={text.variants}>
           {matches.map(({entry, via}) => <li key={entry.key}><button type="button" className="idiom-button"

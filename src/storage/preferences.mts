@@ -6,7 +6,7 @@ interface Preferences {
   locale?: string;
   speechRate?: SpeechRate;
   speechVoices?: Record<string, string>;
-  palette?: 'dark';
+  palette?: 'dark' | 'light';
   showGlosses?: boolean;
 }
 
@@ -24,7 +24,7 @@ export function parsePreferences(raw: string | null, locales: readonly string[])
         /^[a-z]{2,8}(?:-[a-zA-Z0-9]{2,8}){0,4}$/.test(lang) && typeof voice === 'string' && voice.length > 0 && voice.length <= 512);
       if (entries.length) preferences.speechVoices = Object.fromEntries(entries);
     }
-    if (palette === 'dark') preferences.palette = palette;
+    if (palette === 'dark' || palette === 'light') preferences.palette = palette;
     if (typeof showGlosses === 'boolean') preferences.showGlosses = showGlosses;
     return preferences;
   } catch {
@@ -51,6 +51,10 @@ function updatePreferences(changes: Preferences, locales: readonly string[]) {
 
 export function rememberLocale(locale: string, locales: readonly string[]) {
   if (locales.includes(locale)) updatePreferences({locale}, locales);
+}
+
+export function rememberPalette(palette: 'dark' | 'light', locales: readonly string[]) {
+  updatePreferences({palette}, locales);
 }
 
 export function rememberGlosses(showGlosses: boolean, locales: readonly string[]) {

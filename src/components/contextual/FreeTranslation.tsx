@@ -5,6 +5,7 @@ import type {TranslationResult} from '../../services/translation/types.mts';
 import {useNavigation, useNavigationText} from '../navigation/navigation';
 import TranslationSpeech from './TranslationSpeech';
 import {useFreeTranslation} from './useFreeTranslation';
+import Icon from '../Icon';
 
 const initialLanguages = ['es', 'en', 'zh-Hans', 'fr', 'ru', 'de'];
 
@@ -66,16 +67,16 @@ export default function FreeTranslation({active, studied, composing}: {
 
   return <>
     <form className="idiom-contextual-form" onSubmit={(event) => {event.preventDefault(); submit();}}>
-      <div className="idiom-contextual-fields">
+      <div className="idiom-contextual-fields idiom-translation-direction">
         <label>{text.source}<select value={source} onChange={(event) => changeDirection(event.currentTarget.value, target)}>
           {languageOptions}
         </select></label>
+        <button className="idiom-icon-button" type="button" disabled={!source || !target || source === target}
+          aria-label={text.swap} title={text.swap} onClick={() => changeDirection(target, source)}><Icon name="swap"/></button>
         <label>{text.target}<select value={target} onChange={(event) => changeDirection(source, event.currentTarget.value)}>
           {languageOptions}
         </select></label>
       </div>
-      <button className="idiom-button" type="button" disabled={!source || !target || source === target}
-        onClick={() => changeDirection(target, source)}>{text.swap}</button>
       <label>{text.draft}<textarea rows={5} value={draft} lang={source || undefined} dir="auto"
         aria-invalid={overLimit || undefined} aria-describedby={`${id}-limit`}
         onChange={(event) => {
@@ -83,7 +84,7 @@ export default function FreeTranslation({active, studied, composing}: {
           setDraft(event.currentTarget.value);
           setRevision((value) => value + 1);
         }} onCompositionStart={() => {composing.current = true;}} onCompositionEnd={() => {composing.current = false;}}/></label>
-      <p id={`${id}-limit`}>{count} / {translationLimit} · {overLimit ? text.tooLong : text.limit}</p>
+      <p id={`${id}-limit`}>{count} / {translationLimit} {overLimit ? text.tooLong : text.limit}</p>
       <p role="status">{text.status[translation.status]}</p>
       <div className="idiom-free-actions">
         <button type="submit" className="idiom-button"

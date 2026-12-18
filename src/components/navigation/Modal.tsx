@@ -1,6 +1,7 @@
 import {useCallback, useId, useRef, useState} from 'react';
 import type {ReactNode, RefObject} from 'react';
 import {useNavigationText} from './navigation';
+import Icon from '../Icon';
 
 export function useModal() {
   const dialog = useRef<HTMLDialogElement>(null);
@@ -31,10 +32,18 @@ export function Modal({dialog, title, children, onClose, composing, className}: 
   const text = useNavigationText();
   return (
     <dialog ref={dialog} className={className ? `idiom-dialog ${className}` : 'idiom-dialog'} aria-labelledby={heading} onClose={onClose}
-      onCancel={(event) => {if (composing?.current) event.preventDefault();}}>
+      onCancel={(event) => {if (composing?.current) event.preventDefault();}}
+      onClick={(event) => {
+        if (event.target !== event.currentTarget || composing?.current) return;
+        const {top, right, bottom, left} = event.currentTarget.getBoundingClientRect();
+        if (event.clientX < left || event.clientX > right || event.clientY < top || event.clientY > bottom) {
+          event.currentTarget.close();
+        }
+      }}>
       <div className="idiom-dialog-heading">
         <h2 id={heading}>{title}</h2>
-        <button type="button" className="idiom-button" onClick={() => dialog.current?.close()}>{text.close}</button>
+        <button type="button" className="idiom-icon-button" aria-label={text.close} title={text.close}
+          onClick={() => dialog.current?.close()}><Icon name="close"/></button>
       </div>
       {children}
     </dialog>

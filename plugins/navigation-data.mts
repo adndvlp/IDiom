@@ -76,7 +76,12 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
   const root = siteBase ?? (prefix !== '/' && base.endsWith(prefix) ? base.slice(0, 1 - prefix.length) : base);
   const mount = (path: string, value: string) => value === locale
     ? base + path.slice(localePrefix(value).length) : root + path.slice(1);
-  const label = (kind: 'language' | 'group', id: string) => local.ui[`${kind}.${id}.label`] ?? id;
+  const languageNames = new Intl.DisplayNames([locale], {type: 'language', fallback: 'none'});
+  function label(kind: 'language' | 'group', id: string) {
+    const explicit = local.ui[`${kind}.${id}.label`];
+    const tag = kind === 'language' ? manifest.languages[id]?.tag : undefined;
+    return explicit ?? (tag ? languageNames.of(tag) : undefined) ?? id;
+  }
   const languageIndex = (id: string) => `${base}apuntes/${id}/`;
   const sharedDestinations = (path: string): LocaleDestination[] => manifest.locales.map((target) => ({
     locale: target, path: mount(`${localePrefix(target)}${path.slice(base.length)}`, target), available: true,
