@@ -120,6 +120,8 @@ preview('la expresión y las siete familias de colores se leen sobre ambas super
   for (const mode of ['light', 'dark']) {
     if (mode === 'dark') await page.getByRole('button', {name: 'Activar modo oscuro'}).click();
     await expect(page.locator('html')).toHaveAttribute('data-theme', mode);
+    await expect.poll(() => expression.evaluate((node) => getComputedStyle(node).getPropertyValue('--noun').trim()))
+      .toMatch(/^#[0-9a-f]{6}$/i);
     const ratios = await expression.evaluate((node) => {
       const style = getComputedStyle(node);
       function luminance(hex: string) {

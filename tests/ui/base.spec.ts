@@ -27,7 +27,7 @@ for (const base of ['/', '/IDiom/']) {
     });
     page.on('requestfailed', (request) => {
       const reason = request.failure()?.errorText;
-      if (reason && ['NS_BINDING_ABORTED', 'net::ERR_ABORTED', 'cancelled'].includes(reason)) {
+      if (reason && ['NS_BINDING_ABORTED', 'net::ERR_ABORTED', 'cancelled', 'Load request cancelled'].includes(reason)) {
         cancelledRequests.add(request.url());
       } else {
         failedRequests.push(`${request.url()} (${reason})`);
