@@ -49,6 +49,10 @@
 }
 .idiom-menu small { display: block; padding: .1rem .75rem .45rem; color: var(--muted); }
 .idiom-language-overflow ul { inset-inline: 0 auto; }
+.idiom-navbar-brand .idiom-language-overflow { min-width: 0; }
+.idiom-navbar-brand .idiom-language-overflow summary { max-width: 100%; }
+.idiom-menu-label { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.idiom-menu summary > svg { flex-shrink: 0; }
 .idiom-menu-caption { font-size: .8rem; color: var(--muted); padding: .35rem .75rem .5rem; }
 .idiom-compact-overflow, .idiom-overflow-primary { display: none; }
 .idiom-preferences { gap: .7rem; }

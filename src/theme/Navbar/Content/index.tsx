@@ -21,7 +21,7 @@ function Languages() {
       aria-current={pathname.startsWith(path) ? 'true' : undefined} className="idiom-language-direct">{label}</Link>)}
     <details key={pathname} {...disclosureEvents}
       className={'idiom-menu idiom-language-overflow' + (languages.length <= 3 ? ' idiom-compact-overflow' : '')}>
-      <summary>{text.languages}<Icon name="down" size={15}/></summary>
+      <summary><span className="idiom-menu-label">{text.languages}</span><Icon name="down" size={15}/></summary>
       <ul>
         {languages.map(({id, label, path}, index) => <li key={id} className={index < 3 ? 'idiom-overflow-primary' : undefined}>
           <Link to={path} autoAddBaseUrl={false} aria-current={pathname.startsWith(path) ? 'true' : undefined}
