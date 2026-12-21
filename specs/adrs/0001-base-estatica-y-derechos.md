@@ -1,6 +1,6 @@
 # ADR 0001 · Base estática y reutilización de AllDoc
 
-**Fecha** 2026-12-11 · **Estado** aceptada para desarrollo P00. La licencia y la autorización de publicación siguen pendientes.
+**Fecha** 2026-12-11 · **Estado** aceptada para desarrollo P00. Licencia adoptada el 2026-12-21; la autorización de publicación sigue pendiente.
 
 ## Decisión
 
@@ -34,10 +34,10 @@ Docusaurus satisface el objetivo de P00 y permite mantener la arquitectura acord
 
 | Material | Evidencia y estado |
 | --- | --- |
-| Código original de IDiom | Titularidad y texto definitivo por confirmar. La candidata `PolyForm-Noncommercial-1.0.0` admite usos institucionales expresos que debe confirmar el titular. |
+| Código original de IDiom | `PolyForm-Noncommercial-1.0.0`, adoptada el 2026-12-21 en `LICENSE`. Su texto admite usos institucionales expresos. |
 | Documentos del ZIP | Especificación proporcionada para el trabajo de implementación. La licencia para redistribuirlos debe confirmarse con su titular antes de publicar. |
-| Fichas, localizaciones, estándares y audio futuros | Permisos y evidencia de revisión por entrega. `CC-BY-NC-4.0` es candidata para contenido original. |
+| Fichas, localizaciones, estándares y audio futuros | Permisos y evidencia de revisión por entrega. El contenido original se distribuye bajo `CC-BY-NC-4.0`, con su texto en `licenses/`. |
 | npm y acciones CI | Conservan sus licencias propias. Las versiones están fijadas y sus fuentes están en los avisos y el inventario. |
 | Tipografía, iconos y otros activos | Se utilizan fuentes del sistema y los recursos incluidos en el tema de Docusaurus. Los únicos gráficos añadidos al repositorio en P00 son evidencias de prueba. |
 
-Falta formalizar la licencia propia y los términos de contribución antes de una publicación. IDiom se distribuye bajo la política de uso no comercial una vez formalizados los derechos. La declaración npm `UNLICENSED` y `private: true` describen el estado de desarrollo. [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/legalcode.es), [definición de Open Source de OSI](https://opensource.org/osd).
+IDiom adopta la política de uso no comercial: PolyForm Noncommercial 1.0.0 para el código y CC BY-NC 4.0 para el contenido original. Los textos provienen de la lista de licencias SPDX. Faltan el registro de derechos y los términos de contribución antes de una publicación. `private: true` evita publicar el paquete en npm. [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/legalcode.es), [definición de Open Source de OSI](https://opensource.org/osd).

@@ -10,13 +10,15 @@ permissions:
   contents: read
 
 concurrency:
-  group: ${{ github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && 'pages' || github.run_id }}
+  group: ${{ github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && 'pages' || github.run_id }}
   cancel-in-progress: false
 
 jobs:
   p00:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
+    outputs:
+      publish: ${{ steps.release.outcome == 'success' }}
     steps:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
         with:
@@ -27,7 +29,11 @@ jobs:
           cache: npm
       - run: npm ci --no-audit
       - run: npm run verify:dependencies
-      - if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+      # En main se publica en cuanto la revisión de publicación pasa. Un push con pendientes
+      # deja la CI en verde sin publicar; la ejecución manual exige la revisión completa.
+      - if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        id: release
+        continue-on-error: ${{ github.event_name == 'push' }}
         run: npm run verify:release
       - run: npm run content:validate
       - run: npm run verify:publication -- --if-published
@@ -41,7 +47,7 @@ jobs:
           sudo apt-get install -y --no-install-recommends pulseaudio
           pulseaudio --start --exit-idle-time=-1
       - run: npm run test:ui
-      - if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+      - if: steps.release.outcome == 'success'
         run: |
           npm run measure:static -- --check
           mkdir build-pages/release
@@ -49,13 +55,13 @@ jobs:
           cp -R licenses build-pages/release/
           npm sbom --sbom-format spdx --package-lock-only > build-pages/release/sbom.spdx.json
           IDIOM_OUTPUT_DIR=build-pages IDIOM_BASE_URL=/IDiom/ npm run verify:artifact
-      - if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+      - if: steps.release.outcome == 'success'
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: build-pages
           include-hidden-files: true
   pages:
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    if: needs.p00.outputs.publish == 'true'
     needs: p00
     runs-on: ubuntu-24.04
     timeout-minutes: 10

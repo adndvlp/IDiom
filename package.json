@@ -2,7 +2,7 @@
   "name": "idiom",
   "version": "0.0.0",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "description": "Sitio estático de consulta de idiomas",
   "scripts": {
     "start": "npm run content:generate && docusaurus start",
