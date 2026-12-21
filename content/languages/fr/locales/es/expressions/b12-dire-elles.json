@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-dire-elles",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ellas dicen",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ellas",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "dicen",
+      "kind": "meaning"
+    }
+  ]
+}

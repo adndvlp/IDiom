@@ -1,0 +1,46 @@
+{
+  "expressionId": "dialogue-cafe-e04",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Cuatro euros con cincuenta.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cuatro",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "euro",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "cincuenta",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[fiːɐ̯]",
+      "note": "Vocal central de r reducida.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈɔʏ̯ʁo]",
+      "note": "Vocal anterior breve con labios redondeados.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

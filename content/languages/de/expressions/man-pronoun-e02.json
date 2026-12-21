@@ -1,0 +1,88 @@
+{
+  "id": "man-pronoun-e02",
+  "languageId": "de",
+  "text": "Hier spricht man Deutsch.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[hiːɐ̯ ʃpʁɪçt man dɔʏ̯t͡ʃ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Hier",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "spricht",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "verb-form": "finite",
+        "tense": "present",
+        "mood": "indicative"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "man",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "case": "nominative",
+        "function": "generic"
+      },
+      "lemmaId": "man-pronoun"
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "Deutsch",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s8",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-pronouns",
+    "ids-b03-personal",
+    "ids-b03-reflexive",
+    "ids-b03-indefinite",
+    "ids-b03-dem-pronoun",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,46 @@
+{
+  "expressionId": "dialogue-introduction-e04",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Thanks, Andrés! Bye!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "thanks",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "Andrés",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "bye",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈdaŋkə]",
+      "note": "Short unstressed central vowel, like the first vowel of about.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[t͡ʃʏs]",
+      "note": "Use a short, relaxed front vowel with rounded lips.",
+      "segmentIds": [
+        "s7"
+      ]
+    }
+  ]
+}

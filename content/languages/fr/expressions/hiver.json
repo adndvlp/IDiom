@@ -1,0 +1,34 @@
+{
+  "id": "hiver",
+  "languageId": "fr",
+  "text": "hiver",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ivɛʁ/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "hiver",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "tv5-final",
+    "tv5-verb-final",
+    "tv5-liaison",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

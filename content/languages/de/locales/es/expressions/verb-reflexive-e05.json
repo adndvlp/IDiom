@@ -1,0 +1,67 @@
+{
+  "expressionId": "verb-reflexive-e05",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Esperamos con ilusión las vacaciones.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "nosotros/as",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "nos alegramos",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "nos",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "por/en (régimen)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s9"
+      ],
+      "text": "el (masc., acus.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s11"
+      ],
+      "text": "vacaciones",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[viːɐ̯]",
+      "note": "Vocal central de r reducida.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈfʁɔʏ̯ən]",
+      "note": "Vocal anterior breve con labios redondeados.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

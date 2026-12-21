@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-d",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "letra D",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letra D",
+      "kind": "meaning"
+    }
+  ]
+}

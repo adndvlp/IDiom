@@ -1,0 +1,46 @@
+{
+  "expressionId": "ask-name-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¿Cómo se llama usted?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cómo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "llamarse",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "usted",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[viː]",
+      "note": "Sostén la vocal marcada; evita convertirla en dos sílabas.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈhaɪ̯sən]",
+      "note": "E átona central y corta, no e española plena.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

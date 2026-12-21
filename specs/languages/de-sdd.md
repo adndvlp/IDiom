@@ -1,10 +1,10 @@
 # IDiom — SDD de alemán (Deutsch)
 
 **Ruta:** `specs/languages/de/de-sdd.md`  
-**Versión del diseño:** 0.1 · **Fecha:** 2026-12-12 (America/Mexico_City) · **Estado:** propuesta editorial `draft`  
+**Versión del diseño:** 0.4 · **Fecha:** 2026-12-12 (America/Mexico_City) · **Estado:** B01, B02 y B03 redactados íntegramente, candidato editorial acumulativo `draft`; revisión y publicación pendientes  
 **Contrato:** contenido v1 · **Identidad:** `de` · **Responsabilidad:** contenido lingüístico, no implementación de software.
 
-Este SDD fija el alcance y el inventario inicial revisable de alemán. No equivale a 339 fichas ya redactadas, a una certificación del MCER ni a una autorización de publicación. Las marcas **Fuente**, **Decisión** y **Pendiente** distinguen evidencia consultada, elección editorial y comprobación por realizar. Las referencias R01–R17 se resuelven en §8. La secuencia B01–B09 es la de producción editorial; no impone un itinerario obligatorio al lector.
+Este SDD conserva el alcance y el inventario revisable de alemán. B01 (86 fichas de A1 inicial), B02 (54 fichas de consolidación A1) y B03 (61 fichas de A2 inicial) están redactados en su totalidad: 201 de 339 fichas planificadas. Los bloques B04–B09 permanecen planificados y no se han desarrollado. No equivale a 339 fichas ya redactadas, a una certificación del MCER ni a una autorización de publicación. Las marcas **Fuente**, **Decisión** y **Pendiente** distinguen evidencia consultada, elección editorial y comprobación por realizar. Las referencias R01–R17 se resuelven en §8. La secuencia B01–B09 es la de producción editorial; no impone un itinerario obligatorio al lector.
 
 ## 1. Punto de partida, alcance y fuentes de partida
 
@@ -831,7 +831,7 @@ B00 corresponde al presente SDD (no altera contenido). B01–B09 son entregas ed
 | B08 | C1 | 16 | B07 | Valencias y estilo académico, modales epistémicos, conectores, variación, negociación y mediación. Auditar naturalidad de textos, colocaciones y matices. |
 | B09 | C2 | 6 | B08 | Implicaturas, estilo y ambigüedad, locuciones, reformulación y géneros. Validar con textos/turnos amplios y revisar huecos de los niveles anteriores; no declarar certificación. |
 
-B01, B02, B03 y B05 son macrobloques; no enviar 86/61 fichas sin revisión incremental. El Anexo B detalla lotes topológicos de hasta 20 fichas, todos con IDs exactos. Los lotes representan unidades de autoría y verificación aislada con la base anterior acumulada; solo se publica un subconjunto si constituye un bloque coherente, su overview está publicado y el mantenedor lo acepta. Los futuros bloques no dependen de que P08/P09 estén integrados. P11 mandarín verificado es gate transversal para catálogo público, no para redacción ni verificación aislada de de. En B00 no entregar un `profile.json` vacío ni placeholders de todo el temario.
+B01, B02, B03 y B05 son macrobloques; no enviar 86/61 fichas sin revisión incremental. El Anexo B detalla lotes topológicos de hasta 20 fichas, todos con IDs exactos. Los lotes representan unidades de autoría y verificación aislada con la base anterior acumulada; solo se publica un subconjunto si constituye un bloque coherente, su overview está publicado y el mantenedor lo acepta. Los futuros bloques no dependen de que P08/P09 estén integrados. P11 mandarín verificado es gate transversal para catálogo público, no para redacción ni verificación aislada de de. En B00 no entregar un `profile.json` vacío ni placeholders de todo el temario. B01 se entrega completo por solicitud expresa del propietario; se redactó por los cinco lotes del anexo y se comprobó el inventario acumulado. B02 se entregó completo en la revisión anterior (tres lotes); B03 se entrega completo en esta revisión (cuatro lotes). No se ha desarrollado ningún bloque posterior a B03.
 
 ### 7.2 Criterios editoriales y técnicos de cada lote
 
@@ -883,7 +883,7 @@ Cada lote adjunta el árbol completo de de tras incorporar el lote, el SDD revis
 | Pendiente / decisión adoptada sin instrucción expresa | Evidencia para cerrar | Afecta |
 |---|---|---|
 | Referencia Standarddeutsch de Alemania, cobertura de Austria/Suiza gradual; dos grupos propios; IPA; nivel A1–C2 y 339 fichas. | Revisión del propietario y de especialistas; ajustar inventario sin cambiar IDs ya publicados. | B00/B01 y B07–B09 |
-| Árbol de de vigente no recuperado (perfil 404). | Snapshot completo de `content/languages/de/` o confirmación de ausencia, commit y archivos; conservar todo registro histórico. | Antes de B01 |
+| Árbol de de: ausencia confirmada en la rama predeterminada al preparar B01; `content/languages` solo contenía `zh-hans`. | Reconciliar con HEAD de integración antes de copiar; conservar todo registro histórico que se haya incorporado después. | B01, integración |
 | Orden de ficha sin campo `order`; sistema `ipa` y etiquetas nuevas. | Probar esquema, generador y render con candidato real; decisión del mantenedor si falta soporte. | B01 |
 | Fuentes consultadas de forma selectiva para diseñar; falta comprobación exhaustiva de cada lema, transcripción, ejemplo, texto, lista y descriptor. | Fichas con fuentes granulares y revisión real por bloque. R08 y diccionarios de léxico; Profile deutsch de acceso completo pendiente. | Todos |
 | Derechos de autor del proyecto, listas, corpus y audio. | Acreditar política D19 (licencias candidatas del maestro, no licencia final inferida), permisos de tercero y de hablante/voz. | Publicación |
@@ -1580,3 +1580,92 @@ standards_verified=0
 ```
 
 Esta comprobación confirma consistencia estructural del diseño, no validez semántica de cada ficha ni compatibilidad certificada del compilador. Los bloques reales deben pasar las comprobaciones de §7.
+
+
+## 9. Registro de entrega B01 — 2026-12-12
+
+**Registro histórico de B01 (versión 0.2):** los estados y conteos de esta sección corresponden al cierre anterior. B02 se registra en el anexo siguiente.
+
+**Estado:** finalización de autoría de B01, no aprobación lingüística humana ni publicación. Los 86 IDs del anexo B se mantienen exactamente, así como sus tipos, grupos, conceptos y prerrequisitos. Los 339 IDs planificados no se renumeran. Se entregan los cinco lotes como un árbol completo nuevo, sin fichas vacías ni registros de B02–B09.
+
+| Métrica | B01 entregado |
+|---|---:|
+| Fichas originales | 86 |
+| Grupos activos (uno local, `cases`) | 14 |
+| Expresiones originales con lectura IPA | 384 |
+| Ejemplos, incluidas secuencias de diálogo | 177 |
+| Paradigmas | 7 |
+| Conceptos propios | 61 |
+| Mapeos comunes | 25 |
+| Localizaciones de ficha (ES + EN) | 172 |
+| Localizaciones de expresión (ES + EN) | 768 |
+| Localizaciones de ejemplo (ES + EN) | 354 |
+| Glosas localizadas | 1 848 |
+| Ayudas fonéticas localizadas | 1 092 |
+| Fuentes registradas | 25 |
+| Archivos de contenido | 1 948 |
+
+Los originales y sus localizaciones tienen revisión de contenido `1` (o `sourceRevision: 1`) y estado `draft` donde lo admite el contrato. Las expresiones y ejemplos no tienen campo `status` en v1. No se declara ninguna revisión humana. Se usan `de-DE`, `Latn` y `ipa`; la IPA entre corchetes es una lectura editorial amplia, no una transcripción de una grabación real. Las notas fonéticas focalizan articulaciones en cada idioma. En el caso del nombre Andrés se conserva una pronunciación hispánica de referencia; la lectura de nombres propios admite variación individual. `audioIds: []` y `synthesis: null` mantienen desactivada la síntesis para los originales de este candidato, a la espera de revisión. No se aportan binarios ni permisos de audio inventados.
+
+El registro `sources.json` contiene las fuentes efectivamente consultadas en B01, incluyendo las páginas específicas de grammis, la norma ortográfica de 2024, el portal de pronunciación, el examen A1 y el volumen complementario MCER 2020. Como contraste adicional se consultaron [Redemittel und Grammatik, Kapitel 1](https://lernen.goethe.de/deutschonline/A1/PDF/DE/deutschonline_Redemittel_und_Grammatik_1.pdf) de Goethe y [Grammatikübersicht Nicos Weg A1](https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf) de Deutsche Welle. El alcance individual y las restricciones de reutilización se especifican en cada registro de fuente; no se redistribuyen los materiales.
+
+B01 corresponde a la presentación básica, datos personales, fórmulas sociales, petición de repetición, reconocimiento de números, escritura, pronunciación, presente inicial y nominativo. La cobertura oficial A1 es parcial: B02 sigue pendiente; no se asigna un porcentaje ni se identifica cada ficha con un descriptor oficial. No se incorporan `standards.json` ni `exercises.json` en esta entrega base, de acuerdo con §4 y la guía. El informe `evidencia.md` incluye la trazabilidad de A1 y los comandos pendientes.
+
+**Verificación:** las comprobaciones independientes locales de campos, referencias, NFC, DAG, paradigmas, mapeos, segmentación y localizaciones han pasado. No equivalen a `npm run content:verify-language` ni a una evaluación lingüística humana. Se consultó el repositorio en modo lectura: rama `main`, HEAD recuperado `002108fa8e18dd04b798be9b08dd8b0989533d77`; blob del esquema v1 `43604b487800b032e6e47f841abba4c4600aa088`; el directorio `de` no existía en el listado consultado. Debe repetirse la comparación con la base vigente al integrar. Se conserva la separación entre contenido, SDD e informes. No se modificaron el repositorio ni los contratos transversales. B02 no iniciado.
+
+
+## Anexo — Cierre editorial de B02 (versión 0.3)
+
+**Registro histórico:** los estados y conteos de esta sección corresponden a la entrega anterior. B03 se registra en el anexo siguiente.
+
+**Fecha:** 2026-12-12. **Estado:** redacción completa en `draft`, no revisión humana ni publicación. La entrega acumulativa parte exactamente de `IDiom-de-B01.zip`; incluye B01 y B02. No se inicia B03. Se conservan los 339 IDs, los tipos, grupos, conceptos y dependencias de inventario. Se mantiene el perfil `de`, `Latn`, `de-DE`, IPA, `es`/`en`, y no se modifican registros comunes.
+
+### Alcance y trazabilidad
+
+| Lote | Fichas | Resultado |
+|---|---:|---|
+| B02.01 | 20 | Acusativo, pronombres objeto, flexión presente, plural, determinación, valencia, modales, separables, marco verbal, preguntas, negación. |
+| B02.02 | 20 | Respuestas breves, cardinales, precios, horarios, adjetivos, adverbios, preposiciones con acusativo, coordinación, presente, imperativo y familia. |
+| B02.03 | 14 | Alimentos, vivienda, personas, rutina, calendario, ciudad, peticiones, compras, preferencias, dos diálogos y un aviso propio. |
+| Total B02 | 54 | Redacción completa de todos los originales, localizaciones y ejemplos. |
+
+Se incorporan 539 expresiones nuevas y 158 ejemplos nuevos, con 13 expresiones de B01 referenciadas de nuevo sin modificar su contenido. Hay ocho paradigmas nuevos: pronombres de acusativo, cambios de raíz (fahren, essen, lesen), seis modales en presente, plural, artículos nominativo/acusativo, kein, posesivos nominativo/acusativo y formas de petición/imperativo. Las formas formales se agrupan pedagógicamente con el imperativo sin afirmar identidad morfológica: `Seien Sie` lleva Konjunktiv I; las formas ordinarias de trato formal son sincréticas. El dativo de `mir helfen`, `mit Karte`, `am Freitag` e `im Januar` se anticipa como fórmula fija, no como enseñanza completa de B03. La posición de `nicht` depende del foco y del predicado; no se impone un final universal. El plural se aprende por lema; se distinguen cantidad, género y caso. La transcripción es IPA segmental amplia de referencia alemana, no una grabación ni una transcripción comprobada de habla espontánea. Glosas agrupadas explican expresiones fijas y partes discontinuas, sin eliminar las glosas por palabra.
+
+### Orden, preservación y entrega
+
+Se amplía `profile.groupOrder` con `adjectives`, `adverbs`, `adpositions`, `conjunctions`, `tense-aspect-mood` respetando el orden del perfil completo y el orden relativo anterior. Se añaden 54 conceptos locales; los 25 mapeos compartidos, `groups.json`, los dos diccionarios de notas y todas las fichas, expresiones, ejemplos y localizaciones previas permanecen iguales byte por byte. Los registros anteriores de `concepts.json` y `sources.json` se conservan íntegros; solo se añaden entradas. Para `numbers-hundreds` se asigna `order: 31` en lugar del 29 derivado del inventario, ya ocupado por `age-numbers`; esto preserva los órdenes de B01 y evita colisión, sin alterar ID ni dependencias. La ordenación final del compilador sigue pendiente de comprobación. Se archivan los informes de B01 en `historial/B01/`, fuera del árbol de idioma.
+
+### Fuentes y estándares
+
+Se registran 23 nuevas referencias con fecha, alcance y evidencia en `sources.json`, conservando las 25 anteriores. Se contrastaron páginas de grammis/IDS sobre [modales](https://grammis.ids-mannheim.de/systematische-grammatik/380), [marco verbal](https://grammis.ids-mannheim.de/systematische-grammatik/1241), [posesivos](https://grammis.ids-mannheim.de/progr@mm/5308), [plural](https://grammis.ids-mannheim.de/progr@mm/4065), [negación](https://grammis.ids-mannheim.de/systematische-grammatik/788) y [formas de petición](https://grammis.ids-mannheim.de/systematische-grammatik/290), junto con los [objetivos A1 Goethe](https://www.goethe.de/ins/de/de/prf/gzsd1.cfm). Se usaron además extractos de páginas institucionales de gramática, preposiciones, interrogativos, coordinación, presente, flexión y práctica cotidiana. No se reproducen listas ni ejercicios oficiales, corpus, capturas, tablas o grabaciones. La consulta individual de diccionario de pronunciación y revisión humana sigue pendiente. No se afirma una licencia de redistribución de las fuentes externas. La tabla de correspondencia de `evidencia.md` es orientativa, no mapeo oficial exhaustivo. El inventario A1 del SDD (140 fichas) se ha redactado, pero el dominio A1, las destrezas productivas, comprensión auditiva, escritura libre, derechos y denominadores del MCER no quedan certificados.
+
+### Estado de comprobación
+
+Las comprobaciones independientes de contenido acumulado pasaron (67 533 aserciones). Se verificó además la conservación byte a byte de 1 945 de los 1 948 archivos de contenido de B01; los tres agregados restantes se ampliaron sin retirar sus registros. Se reconsultaron el esquema y los grupos/conceptos comunes del repositorio y se obtuvieron los mismos hashes de blob del registro anterior; la consulta de `de/profile.json` volvió a dar 404. Se toma el ZIP aportado como base autoritativa de esta entrega, sin suponer estado de integración en otras ramas. No se ejecutó el validador oficial ni el generador; tampoco pruebas de UI o de voz. Se mantienen las revisiones 1 y el estado `draft`, `audioIds: []` y `synthesis: null`. No se crean `standards.json`, `exercises.json` ni `publication.json` sin encargo específico ni evidencia necesaria. No se modifica software ni el repositorio. El bloque B03 está pendiente de autorización.
+
+
+## Anexo — Cierre editorial de B03 (versión 0.4)
+
+**Fecha:** 2026-12-12. **Estado:** redacción íntegra de B03; candidato acumulativo `draft`. Base exacta: `IDiom-de-B02.zip`. No se inicia B04. Se conservan los 339 IDs planificados, tipos, grupos, claves de concepto y dependencias del inventario. Se mantiene el perfil `de`, `Latn`, `ltr`, `de-DE`, IPA y locales `es`, `en`.
+
+| Lote | Fichas | Alcance |
+|---|---:|---|
+| B03.01 | 20 | Fonética, ortografía, género, dativo, pronombres y determinantes. |
+| B03.02 | 20 | Referencia y cuantificación, objetos, interrogación negativa, tiempo, medidas, declinación, comparación y régimen. |
+| B03.03 | 20 | Espacio, dirección, tiempo, formación de palabras, léxico y actos cotidianos; diálogo de orientación. |
+| B03.04 | 1 | Consulta ficticia y cita de seguimiento, con tareas de recepción y producción. |
+| Total | 61 | Todas las fichas de B03 redactadas; 201 de 339 acumuladas. |
+
+### Decisiones de contenido
+
+Se añaden 599 expresiones y 143 ejemplos, 14 paradigmas, 61 conceptos propios, un grupo propio y 34 fuentes. Se reutilizan 17 expresiones anteriores sin modificación. Los paradigmas incorporan los casos nominativo, acusativo y dativo cuando corresponden; el genitivo se reserva a su bloque previsto. Los artículos indefinidos carecen de plural propio (celda nula); las construcciones con kein y posesivos sí tienen plural. Los adjetivos distinguen concordancia débil, mixta y fuerte; los ordinales incluyen 1–21 y 100 con el sustantivo Tag y las dos construcciones de referencia. La tabla de Wechselpräpositionen compara las nueve preposiciones en usos espaciales: posición vs destino, no movimiento vs inmovilidad; los complementos lexicalizados mantienen su régimen. Se distingue el dativo singular/plural y la alternancia de sufijos, con plurales léxicos de referencia. El contraste con español o inglés se localiza sin tratar las traducciones como equivalencias palabra por palabra. Las conversaciones son originales y las de salud no ofrecen diagnóstico ni recomendaciones clínicas. La escritura suiza sin ß se menciona como contraste; la variante de referencia sigue siendo de Alemania. La aspiración selectiva [ʰ] y las ayudas de pronunciación se explican sin atribuir grabación ni contorno melódico verificado. Las lecturas son transcripciones segmentales editoriales amplias, sujetas a cotejo individual.
+
+### Orden, preservación y entrega
+
+Se activa el grupo propio `word-formation` (`order: 21`) con su `word-formation-overview`. Su etiqueta UI se propone fuera del contenido. Se conserva el orden relativo de todos los grupos anteriores y se añaden únicamente conceptos y fuentes nuevos a las listas agregadas. Los 25 mapeos comunes, notas de mapeo, fichas, originales, ejemplos y localizaciones de B01–B02 no cambian byte por byte. De 4 201 archivos anteriores de contenido, 4 197 permanecen idénticos y 4 agregados (`profile.json`, `groups.json`, `concepts.json`, `sources.json`) se amplían. Se conservan los registros anteriores de dichos agregados. Los informes B02 se archivan en `historial/B02/` junto con los de B01.
+
+### Evidencia, estándares y estado
+
+Se contrastaron páginas de [grammis/IDS sobre flexión adjetival](https://grammis.ids-mannheim.de/progr%40mm/4067), [pronombres](https://grammis.ids-mannheim.de/progr%40mm/4062), [preposiciones alternantes](https://grammis.ids-mannheim.de/progr%40mm/6858), [régimen verbal](https://grammis.ids-mannheim.de/progr%40mm/6734), [negación en preguntas](https://grammis.ids-mannheim.de/progr%40mm/6859), reglas ortográficas del Rat, objetivos [Goethe A2](https://www.goethe.de/ins/de/es/prf/gzsd2.cfm), Atlas zur deutschen Alltagssprache y una referencia académica sobre fonética. La modalidad exacta de consulta (página, extracto indexado o resumen) figura por fuente. No se copian tablas, ejercicios oficiales, corpus ni audio. No se presupone permiso de redistribución. A2 inicial es una asignación editorial orientativa; B04 aún está pendiente y el dominio del MCER no está certificado.
+
+La auditoría local pasó 113 615 aserciones, incluidas las de preservación, sin sustituir al validador oficial. Se comprobó de nuevo por lectura del repositorio el esquema v1 y los registros comunes: mismos hashes de blob que en B02. El perfil alemán sigue devolviendo 404 en la rama predeterminada consultada. No se verifican otras ramas ni el estado de integración posterior. No se ejecutó el validador oficial ni el generador, ni se efectuó revisión lingüística humana o pruebas de UI/audio. Todos los nuevos registros mantienen `draft`, revisión 1, `audioIds: []`, `synthesis: null`. No se generan ejercicios/estándares/publicación transversales sin evidencia y encargo; la tarea de recepción y producción está en la ficha de síntesis. B04 queda sin iniciar.

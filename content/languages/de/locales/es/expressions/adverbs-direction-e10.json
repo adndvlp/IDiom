@@ -1,0 +1,25 @@
+{
+  "expressionId": "adverbs-direction-e10",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "afuera (coloquial)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "afuera (coloquial)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ʁaʊ̯s]",
+      "note": "Desliza de a a u en una sílaba.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

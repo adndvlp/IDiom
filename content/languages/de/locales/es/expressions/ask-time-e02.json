@@ -1,0 +1,53 @@
+{
+  "expressionId": "ask-time-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Son las nueve.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "sujeto impersonal",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "es/está",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "nueve",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "hora/reloj",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[nɔʏ̯n]",
+      "note": "Vocal anterior breve con labios redondeados.",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "text": "[uːɐ̯]",
+      "note": "Vocal central de r reducida.",
+      "segmentIds": [
+        "s7"
+      ]
+    }
+  ]
+}

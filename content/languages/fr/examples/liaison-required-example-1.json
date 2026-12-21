@@ -1,0 +1,24 @@
+{
+  "id": "liaison-required-example-1",
+  "expressionIds": [
+    "b12-les-amis",
+    "b12-des-amis",
+    "b12-un-ami"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "h-muet-aspire",
+    "silent-endings"
+  ],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-elision",
+    "oqlf-h-muet",
+    "oqlf-h-aspire",
+    "oqlf-liaison-required",
+    "oqlf-liaison-forbidden",
+    "utexas-subjects",
+    "utexas-pronouns"
+  ],
+  "revision": 1
+}

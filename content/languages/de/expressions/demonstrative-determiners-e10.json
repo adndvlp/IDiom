@@ -1,0 +1,35 @@
+{
+  "id": "demonstrative-determiners-e10",
+  "languageId": "de",
+  "text": "diese",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈdiːzə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "diese",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nominative",
+        "number": "plural",
+        "function": "demonstrative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-articles",
+    "ids-b03-dem-determiner",
+    "ids-b03-pronouns",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,30 @@
+{
+  "id": "letter-e",
+  "languageId": "ru",
+  "text": "е",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "e"
+    },
+    {
+      "system": "ipa",
+      "value": "[je]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "е",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-alphabet",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

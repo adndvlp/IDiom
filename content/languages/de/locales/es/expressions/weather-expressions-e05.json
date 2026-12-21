@@ -1,0 +1,46 @@
+{
+  "expressionId": "weather-expressions-e05",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Hoy llueve.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hoy",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "llueve",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "sujeto impersonal",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈhɔʏ̯tə]",
+      "note": "Vocal anterior breve con labios redondeados.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈʁeːɡnət]",
+      "note": "Mantén la duración de la vocal.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

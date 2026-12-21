@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-bratja",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "brothers",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "brothers",
+      "kind": "meaning"
+    }
+  ]
+}

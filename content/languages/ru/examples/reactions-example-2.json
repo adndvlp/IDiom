@@ -1,0 +1,17 @@
+{
+  "id": "reactions-example-2",
+  "expressionIds": [
+    "reaction-hurray"
+  ],
+  "prerequisiteIds": [
+    "interjections-overview"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "cornell-address",
+    "cornell-grammar",
+    "gramota-apology",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

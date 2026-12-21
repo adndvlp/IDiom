@@ -1,0 +1,68 @@
+{
+  "id": "measures-e01",
+  "languageId": "de",
+  "text": "ein Kilo Äpfel",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[aɪ̯n ˈkiːlo ˈɛpfəl]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ein",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "neuter",
+        "number": "singular",
+        "case": "nominative",
+        "definiteness": "indefinite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Kilo",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "singular",
+        "function": "unit",
+        "case": "nominative"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "Äpfel",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "plural"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-cardinal",
+    "rat-orthography-2024",
+    "goethe-b03-a2",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

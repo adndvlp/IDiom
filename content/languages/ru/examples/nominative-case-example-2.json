@@ -1,0 +1,28 @@
+{
+  "id": "nominative-case-example-2",
+  "expressionIds": [
+    "b02-p-i-student",
+    "b02-p-i-read-book"
+  ],
+  "prerequisiteIds": [
+    "noun-cases-overview"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-accusative-animacy",
+    "gramota-conjugation",
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-animate",
+    "mn-case-usage",
+    "mn-conjugation",
+    "mn-declension-charts",
+    "mn-gender",
+    "mn-index",
+    "mn-nominal",
+    "mn-pronouns",
+    "mn-questions"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,36 @@
+{
+  "id": "demonstrative-determiners-e15",
+  "languageId": "de",
+  "text": "jenem",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈjeːnəm]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "jenem",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "dative",
+        "number": "singular",
+        "gender": "masculine",
+        "function": "demonstrative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-articles",
+    "ids-b03-dem-determiner",
+    "ids-b03-pronouns",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

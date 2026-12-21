@@ -1,0 +1,25 @@
+{
+  "expressionId": "vowels-front-rounded-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "sentir",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "sentir",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈfyːlən]",
+      "note": "Posición de i con labios redondeados; sostén la vocal.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

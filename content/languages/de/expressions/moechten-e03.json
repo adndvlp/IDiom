@@ -1,0 +1,58 @@
+{
+  "id": "moechten-e03",
+  "languageId": "de",
+  "text": "er möchte",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[eːɐ̯ ˈmœçtə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "er",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "gender": "masculine",
+        "case": "nominative"
+      },
+      "lemmaId": "third-person-masculine"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "möchte",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "mood": "subjunctive-ii",
+        "verb-form": "finite",
+        "tense": "present",
+        "person": "3",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-verb-inflection",
+    "ids-b02-valency",
+    "ids-b02-modal",
+    "ids-b02-modal-flexion",
+    "ids-b02-bracket",
+    "ids-b02-separable",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

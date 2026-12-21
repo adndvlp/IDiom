@@ -1,0 +1,52 @@
+{
+  "id": "vocab-identity-e08",
+  "languageId": "de",
+  "text": "der Deutsche",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[deːɐ̯ ˈdɔʏ̯t͡ʃə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "der",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "case": "nominative",
+        "definiteness": "definite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Deutsche",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "case": "nominative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-exams",
+    "ids-nouns",
+    "rat-capitals",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

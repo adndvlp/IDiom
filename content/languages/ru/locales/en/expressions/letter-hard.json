@@ -1,0 +1,22 @@
+{
+  "expressionId": "letter-hard",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letter Ъ / ъ (name: твёрдый знак)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letter Ъ / ъ (name: твёрдый знак)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈtvʲordɨj znak]",
+      "note": "IPA of the letter name, not its contextual value. Do not add a vowel for the sign inside a word."
+    }
+  ]
+}

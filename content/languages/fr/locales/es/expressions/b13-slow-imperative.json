@@ -1,0 +1,58 @@
+{
+  "expressionId": "b13-slow-imperative",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Hable más despacio, por favor.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hable / hablen",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "más",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "despacio",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s8"
+      ],
+      "text": "si",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s9"
+      ],
+      "text": "sujeto impersonal",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s11"
+      ],
+      "text": "le / a usted",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s13"
+      ],
+      "text": "agrada",
+      "kind": "meaning"
+    }
+  ]
+}

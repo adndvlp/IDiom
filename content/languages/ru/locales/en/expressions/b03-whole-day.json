@@ -1,0 +1,29 @@
+{
+  "expressionId": "b03-whole-day",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "all day",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "all / whole",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "day",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[vʲesʲ dʲenʲ]",
+      "note": "Analytic word-by-word reading: connected-speech reduction, assimilation and intonation may vary. This is not reviewed audio."
+    }
+  ]
+}

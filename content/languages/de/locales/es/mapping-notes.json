@@ -1,0 +1,10 @@
+{
+  "map-second-person-singular": "du es familiar; Sie expresa tratamiento formal singular o plural y lleva concordancia de tercera persona plural.",
+  "map-third-person-masculine": "er retoma referentes masculinos y sustantivos de género masculino, no solo varones.",
+  "map-third-person-feminine": "sie puede retomar un sustantivo femenino, incluso no humano; la concordancia distingue el plural.",
+  "map-third-person-neuter": "es es pronombre neutro o elemento impersonal; el demostrativo das no equivale siempre a es.",
+  "map-second-person-plural": "ihr se usa para varias personas tratadas informalmente; Sie es formal singular o plural.",
+  "map-do-make": "machen y tun no se distribuyen igual que hacer, do y make; aprender colocaciones y valencia.",
+  "map-like": "mögen admite un sujeto experimentante; gern modifica la actividad; gefallen coloca el experimentante en dativo.",
+  "map-go": "gehen y fahren distinguen, entre otros factores, modo de desplazamiento; kommen depende del punto de referencia."
+}

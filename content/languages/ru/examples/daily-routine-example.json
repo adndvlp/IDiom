@@ -1,0 +1,22 @@
+{
+  "id": "daily-routine-example",
+  "expressionIds": [
+    "b03-get-up-morning",
+    "b03-breakfast-morning",
+    "b03-work-home"
+  ],
+  "prerequisiteIds": [
+    "thematic-vocabulary-overview"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-accusative",
+    "mn-case-usage",
+    "mn-conjugation",
+    "mn-curricular-scope",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index"
+  ],
+  "revision": 1
+}

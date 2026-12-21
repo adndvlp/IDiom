@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-nine",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "nine",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "nine",
+      "kind": "meaning"
+    }
+  ]
+}

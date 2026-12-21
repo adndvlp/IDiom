@@ -1,0 +1,109 @@
+{
+  "id": "b03-read-hour",
+  "languageId": "ru",
+  "text": "Я читаю час.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Ja čitaju čas."
+    },
+    {
+      "system": "stress",
+      "value": "Я чита́ю час."
+    },
+    {
+      "system": "ipa",
+      "value": "[ja tɕɪˈtajʊ tɕas]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ja]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[tɕɪˈtajʊ]",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[tɕas]",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Я",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "1",
+        "number": "sg",
+        "function": "subject"
+      },
+      "lemmaId": "first-person-singular"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "читаю",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "1",
+        "number": "sg",
+        "lemma": "читать"
+      },
+      "lemmaId": "read-write"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "час",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "acc",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "час",
+        "function": "time-adverbial"
+      }
+    },
+    {
+      "id": "s6",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-case-usage",
+    "mn-direction"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

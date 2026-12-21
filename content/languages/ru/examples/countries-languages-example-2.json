@@ -1,0 +1,20 @@
+{
+  "id": "countries-languages-example-2",
+  "expressionIds": [
+    "b03-speak-well",
+    "b03-speak-spanish",
+    "b03-speak-english"
+  ],
+  "prerequisiteIds": [
+    "thematic-vocabulary-overview"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index",
+    "mn-phone"
+  ],
+  "revision": 1
+}

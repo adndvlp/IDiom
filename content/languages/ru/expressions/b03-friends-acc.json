@@ -1,0 +1,47 @@
+{
+  "id": "b03-friends-acc",
+  "languageId": "ru",
+  "text": "друзей",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "druzej"
+    },
+    {
+      "system": "stress",
+      "value": "друзе́й"
+    },
+    {
+      "system": "ipa",
+      "value": "[drʊˈzʲej]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "друзей",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "acc",
+        "number": "pl",
+        "animacy": "anim",
+        "lemma": "друг"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-accusative-animacy",
+    "gramota-family-animacy",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-animate",
+    "mn-case-usage",
+    "mn-declension-charts"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

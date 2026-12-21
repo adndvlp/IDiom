@@ -1,0 +1,36 @@
+{
+  "expressionId": "b03-breakfast-morning",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "I have breakfast in the morning.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "I",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "have breakfast",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "in the morning",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ja ˈzaftrəkəjʊ ˈutrəm]",
+      "note": "Analytic word-by-word reading: connected-speech reduction, assimilation and intonation may vary. This is not reviewed audio."
+    }
+  ]
+}

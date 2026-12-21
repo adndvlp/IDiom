@@ -1,0 +1,46 @@
+{
+  "expressionId": "zero-article-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Soy profesor.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "yo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "soy/estoy",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "profesor",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɪç]",
+      "note": "Fricción sorda palatal, sin cierre de ch.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈleːʁɐ]",
+      "note": "Vocal central de r reducida.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

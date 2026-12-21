@@ -1,0 +1,25 @@
+{
+  "expressionId": "articles-dative-e03",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "no (dat.)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "no (dat.)",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈkaɪ̯nəm]",
+      "note": "Glide from a to i in one syllable.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

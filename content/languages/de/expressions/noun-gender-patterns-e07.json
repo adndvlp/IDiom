@@ -1,0 +1,76 @@
+{
+  "id": "noun-gender-patterns-e07",
+  "languageId": "de",
+  "text": "Das Mädchen spielt.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[das ˈmɛːtçən ʃpiːlt]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Das",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "neuter",
+        "number": "singular",
+        "case": "nominative",
+        "definiteness": "definite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Mädchen",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "singular",
+        "case": "nominative"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "spielt",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "verb-form": "finite",
+        "tense": "present",
+        "mood": "indicative"
+      }
+    },
+    {
+      "id": "s6",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-nouns",
+    "ids-b02-plural",
+    "ids-b03-gender",
+    "ids-b02-mass",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

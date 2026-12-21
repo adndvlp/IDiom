@@ -1,0 +1,16 @@
+{
+  "id": "compound-nouns-x02",
+  "expressionIds": [
+    "compound-nouns-e06"
+  ],
+  "prerequisiteIds": [
+    "word-formation-overview"
+  ],
+  "sourceIds": [
+    "ids-b03-formation",
+    "ids-b03-compound",
+    "ids-b03-gender",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

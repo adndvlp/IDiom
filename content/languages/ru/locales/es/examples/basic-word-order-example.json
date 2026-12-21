@@ -1,0 +1,8 @@
+{
+  "exampleId": "basic-word-order-example",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Ejemplo: Я читаю книгу. / Она читает книгу.",
+  "explanation": "Empieza por SVO para producir frases neutras; no concluyas que el primer sustantivo siempre es el sujeto."
+}

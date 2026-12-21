@@ -1,0 +1,30 @@
+{
+  "id": "ou-where",
+  "languageId": "fr",
+  "text": "où",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/u/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "où",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-diacritics",
+    "oqlf-uppercase",
+    "oqlf-cedilla",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

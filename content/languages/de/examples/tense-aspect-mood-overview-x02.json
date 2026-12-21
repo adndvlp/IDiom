@@ -1,0 +1,16 @@
+{
+  "id": "tense-aspect-mood-overview-x02",
+  "expressionIds": [
+    "tense-aspect-mood-overview-e02"
+  ],
+  "prerequisiteIds": [
+    "verb-present-regular"
+  ],
+  "sourceIds": [
+    "ids-b02-present",
+    "ids-b02-imperative",
+    "ids-b02-imperative-forms",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

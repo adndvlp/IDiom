@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-zamok-castle",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "castillo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "castillo",
+      "kind": "meaning"
+    }
+  ]
+}

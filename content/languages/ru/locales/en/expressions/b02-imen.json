@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-imen",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "given name",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "given name",
+      "kind": "meaning"
+    }
+  ]
+}

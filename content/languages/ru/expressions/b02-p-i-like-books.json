@@ -1,0 +1,110 @@
+{
+  "id": "b02-p-i-like-books",
+  "languageId": "ru",
+  "text": "Мне нравятся книги.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Mne nravjatsja knigi."
+    },
+    {
+      "system": "stress",
+      "value": "Мне нра́вятся кни́ги."
+    },
+    {
+      "system": "ipa",
+      "value": "[mnʲe ˈnravʲət͡sə ˈknʲiɡʲɪ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[mnʲe]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈnravʲət͡sə]",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈknʲiɡʲɪ]",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Мне",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "dat",
+        "person": "1",
+        "number": "sg",
+        "function": "experiencer"
+      },
+      "lemmaId": "first-person-singular"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "нравятся",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "3",
+        "number": "pl",
+        "lemma": "нравиться"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "книги",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "pl",
+        "animacy": "inan",
+        "function": "subject"
+      }
+    },
+    {
+      "id": "s6",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-like-government",
+    "jipa-russian",
+    "mn-conjugation",
+    "tufs-likes"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

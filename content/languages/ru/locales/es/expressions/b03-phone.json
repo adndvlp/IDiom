@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-phone",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "teléfono",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "teléfono",
+      "kind": "meaning"
+    }
+  ]
+}

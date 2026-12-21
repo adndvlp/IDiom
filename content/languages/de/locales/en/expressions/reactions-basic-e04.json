@@ -1,0 +1,32 @@
+{
+  "expressionId": "reactions-basic-e04",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Well...",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "well",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "yes",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[naː]",
+      "note": "Sustain the marked vowel; avoid turning it into two syllables.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

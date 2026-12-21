@@ -1,0 +1,35 @@
+{
+  "id": "age-numbers-example-4",
+  "expressionIds": [
+    "name-lea",
+    "b13-age-67",
+    "residence-lyon"
+  ],
+  "prerequisiteIds": [
+    "numbers-quantity-overview",
+    "numbers-21-69",
+    "give-age",
+    "have",
+    "give-name",
+    "give-residence"
+  ],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa",
+    "fei-a1",
+    "fei-a1-advice",
+    "tv5-greetings",
+    "tv5-repetition",
+    "utexas-age",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "tv5-places"
+  ],
+  "revision": 1
+}

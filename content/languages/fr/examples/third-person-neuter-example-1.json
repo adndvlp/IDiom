@@ -1,0 +1,23 @@
+{
+  "id": "third-person-neuter-example-1",
+  "expressionIds": [
+    "b12-cest-lea",
+    "b12-cest-bon"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview",
+    "third-person-masculine",
+    "elision"
+  ],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-pronouns",
+    "oqlf-ipa",
+    "utexas-cest",
+    "utexas-impersonal",
+    "utexas-etre",
+    "oqlf-on",
+    "utexas-aller"
+  ],
+  "revision": 1
+}

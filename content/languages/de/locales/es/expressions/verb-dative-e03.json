@@ -1,0 +1,25 @@
+{
+  "expressionId": "verb-dative-e03",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "gustar",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "gustar",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɡəˈfalən]",
+      "note": "Vocal central átona breve.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

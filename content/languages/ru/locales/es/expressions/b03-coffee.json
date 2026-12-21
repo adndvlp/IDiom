@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-coffee",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "café",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "café",
+      "kind": "meaning"
+    }
+  ]
+}

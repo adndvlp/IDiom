@@ -1,0 +1,53 @@
+{
+  "expressionId": "determiners-overview-e03",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Es una persona.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "eso, esto",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "es/está",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "una (fem.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "persona",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈaɪ̯nə]",
+      "note": "E átona central y corta, no e española plena.",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "text": "[pɛɐ̯ˈzoːn]",
+      "note": "Vocal central en una r reducida; no golpees la lengua como erre.",
+      "segmentIds": [
+        "s7"
+      ]
+    }
+  ]
+}

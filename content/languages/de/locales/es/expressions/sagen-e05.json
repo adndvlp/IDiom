@@ -1,0 +1,53 @@
+{
+  "expressionId": "sagen-e05",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Lea cuenta una historia.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Lea",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "cuenta(n)",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "una (fem.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "historia",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈleːa]",
+      "note": "Sostén la vocal marcada; evita convertirla en dos sílabas.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ɛɐ̯ˈt͡sɛːlt]",
+      "note": "Empieza con cierre t y suelta directamente en s, en un solo sonido.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

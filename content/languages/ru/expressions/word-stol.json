@@ -1,0 +1,41 @@
+{
+  "id": "word-stol",
+  "languageId": "ru",
+  "text": "стол",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "stol"
+    },
+    {
+      "system": "stress",
+      "value": "стол"
+    },
+    {
+      "system": "ipa",
+      "value": "[stol]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "стол",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

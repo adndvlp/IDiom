@@ -1,0 +1,83 @@
+{
+  "id": "b02-p-she-student",
+  "languageId": "ru",
+  "text": "Она студентка.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Ona studentka."
+    },
+    {
+      "system": "stress",
+      "value": "Она́ студе́нтка."
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐˈna stʊˈdʲentkə]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐˈna]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[stʊˈdʲentkə]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Она",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "3",
+        "number": "sg",
+        "gender": "fem",
+        "function": "subject"
+      },
+      "lemmaId": "third-person-feminine"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "студентка",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "anim",
+        "function": "nominal-predicate"
+      }
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "jipa-russian",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

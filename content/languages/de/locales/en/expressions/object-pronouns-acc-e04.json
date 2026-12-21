@@ -1,0 +1,25 @@
+{
+  "expressionId": "object-pronouns-acc-e04",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "him",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "him",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[iːn]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

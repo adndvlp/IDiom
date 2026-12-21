@@ -1,0 +1,32 @@
+{
+  "expressionId": "adjective-comparison-e12",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "largest",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "superlative marker",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "largest",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈɡʁøːstən]",
+      "note": "Close-mid front vowel with rounded lips.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "expressionId": "b03-speak-english",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Do you speak English?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "you (singular informal)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "speak",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "in English",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[tɨ ɡəvɐˈrʲiʂ pəɐnˈɡlʲijskʲɪ]",
+      "note": "Analytic word-by-word reading: connected-speech reduction, assimilation and intonation may vary. This is not reviewed audio."
+    }
+  ]
+}

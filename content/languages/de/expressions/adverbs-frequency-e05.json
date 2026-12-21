@@ -1,0 +1,29 @@
+{
+  "id": "adverbs-frequency-e05",
+  "languageId": "de",
+  "text": "nie",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[niː]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "nie",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-adverbs",
+    "ids-b02-adjectives",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

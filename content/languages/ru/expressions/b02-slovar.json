@@ -1,0 +1,45 @@
+{
+  "id": "b02-slovar",
+  "languageId": "ru",
+  "text": "словарь",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "slovarʹ"
+    },
+    {
+      "system": "stress",
+      "value": "слова́рь"
+    },
+    {
+      "system": "ipa",
+      "value": "[slɐˈvarʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "словарь",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inan"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-declension",
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

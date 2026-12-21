@@ -1,0 +1,111 @@
+{
+  "id": "b02-p-i-see-person",
+  "languageId": "ru",
+  "text": "Я вижу человека.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Ja vižu čeloveka."
+    },
+    {
+      "system": "stress",
+      "value": "Я ви́жу челове́ка."
+    },
+    {
+      "system": "ipa",
+      "value": "[ja ˈvʲiʐʊ tɕɪlɐˈvʲekə]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ja]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈvʲiʐʊ]",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[tɕɪlɐˈvʲekə]",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Я",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "1",
+        "number": "sg",
+        "function": "subject"
+      },
+      "lemmaId": "first-person-singular"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "вижу",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "1",
+        "number": "sg",
+        "lemma": "видеть"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "человека",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "acc",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "anim",
+        "function": "direct-object"
+      },
+      "lemmaId": "person"
+    },
+    {
+      "id": "s6",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-morphology-noun",
+    "gramota-person-count",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

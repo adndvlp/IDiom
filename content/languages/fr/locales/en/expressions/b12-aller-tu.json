@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-aller-tu",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "you go",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "you",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "go",
+      "kind": "meaning"
+    }
+  ]
+}

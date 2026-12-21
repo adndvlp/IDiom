@@ -1,0 +1,43 @@
+{
+  "expressionId": "b03-speak-well",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "I speak Russian well.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "I",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "well",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "speak",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "in Russian",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ja xərɐˈʂo ɡəvɐˈrʲu pɐˈruskʲɪ]",
+      "note": "Analytic word-by-word reading: connected-speech reduction, assimilation and intonation may vary. This is not reviewed audio."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "expressionId": "subject-pronouns-e10",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Aprendo alemán. Aprendemos alemán.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "yo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "aprendo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "alemán",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s8"
+      ],
+      "text": "nosotros/as",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s10"
+      ],
+      "text": "aprender",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s12"
+      ],
+      "text": "alemán",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɪç]",
+      "note": "Eleva la lengua hacia el paladar duro y deja salir aire sin voz; no es ch española.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈlɛʁnə]",
+      "note": "E átona central y corta, no e española plena.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

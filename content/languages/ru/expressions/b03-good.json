@@ -1,0 +1,50 @@
+{
+  "id": "b03-good",
+  "languageId": "ru",
+  "text": "хороший",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "xorošij"
+    },
+    {
+      "system": "stress",
+      "value": "хоро́ший"
+    },
+    {
+      "system": "ipa",
+      "value": "[xɐˈroʂɨj]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "хороший",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "хороший"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-accusative-animacy",
+    "gramota-morphology-noun",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-animate",
+    "mn-case-usage",
+    "mn-curricular-scope",
+    "mn-declension-charts",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

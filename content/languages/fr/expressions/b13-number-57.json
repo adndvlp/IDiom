@@ -1,0 +1,36 @@
+{
+  "id": "b13-number-57",
+  "languageId": "fr",
+  "text": "cinquante-sept",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/sɛ̃kɑ̃tsɛt/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "cinquante-sept",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "57"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

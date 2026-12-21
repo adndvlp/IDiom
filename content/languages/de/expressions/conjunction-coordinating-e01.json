@@ -1,0 +1,102 @@
+{
+  "id": "conjunction-coordinating-e01",
+  "languageId": "de",
+  "text": "Trinkst du Tee oder Kaffee?",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[tʁɪŋkst duː teː ˈoːdɐ ˈkafeː]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Trinkst",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "verb-form": "finite",
+        "tense": "present",
+        "mood": "indicative"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "du",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "case": "nominative",
+        "politeness": "informal"
+      },
+      "lemmaId": "second-person-singular"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "Tee",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "case": "accusative"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "oder",
+      "kind": "word",
+      "pos": "conjunction"
+    },
+    {
+      "id": "s8",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s9",
+      "text": "Kaffee",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "case": "accusative"
+      }
+    },
+    {
+      "id": "s10",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-coordination",
+    "rat-punctuation",
+    "goethe-pronunciation"
+  ],
+  "register": "informal",
+  "synthesis": null
+}

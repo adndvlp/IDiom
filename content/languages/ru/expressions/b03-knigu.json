@@ -1,0 +1,46 @@
+{
+  "id": "b03-knigu",
+  "languageId": "ru",
+  "text": "книгу",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "knigu"
+    },
+    {
+      "system": "stress",
+      "value": "кни́гу"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈknʲiɡʊ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "книгу",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "acc",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "inan"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-accusative-animacy",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-animate",
+    "mn-case-usage",
+    "mn-declension-charts"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

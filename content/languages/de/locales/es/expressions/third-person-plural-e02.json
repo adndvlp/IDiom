@@ -1,0 +1,81 @@
+{
+  "expressionId": "third-person-plural-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Lea y Samir aprenden alemán. Ellos aprenden alemán.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Lea",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "y",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "Samir",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "aprender",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s9"
+      ],
+      "text": "alemán",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s12"
+      ],
+      "text": "ellos/as",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s14"
+      ],
+      "text": "aprender",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s16"
+      ],
+      "text": "alemán",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈleːa]",
+      "note": "Sostén la vocal marcada; evita convertirla en dos sílabas.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[zaˈmiːɐ̯]",
+      "note": "Vocal central en una r reducida; no golpees la lengua como erre.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

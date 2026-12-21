@@ -1,0 +1,37 @@
+{
+  "expressionId": "residence-mexico-country",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Vivo en México.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "yo",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "vivo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "a/en + el",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s6"
+      ],
+      "text": "México",
+      "kind": "meaning"
+    }
+  ]
+}

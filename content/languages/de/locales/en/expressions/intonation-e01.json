@@ -1,0 +1,53 @@
+{
+  "expressionId": "intonation-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Do you live in Berlin?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "live",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "you (sg.)",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "in",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "Berlin",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[voːnst]",
+      "note": "Sustain the marked vowel; avoid turning it into two syllables.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[bɛɐ̯ˈliːn]",
+      "note": "Central vowel in a reduced r; do not force a consonantal r.",
+      "segmentIds": [
+        "s7"
+      ]
+    }
+  ]
+}

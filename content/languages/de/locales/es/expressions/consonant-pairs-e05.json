@@ -1,0 +1,25 @@
+{
+  "expressionId": "consonant-pairs-e05",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "día",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "día",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[taːk]",
+      "note": "Sostén la vocal marcada; evita convertirla en dos sílabas.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

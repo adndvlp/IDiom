@@ -1,0 +1,23 @@
+{
+  "id": "formal-vy-example",
+  "expressionIds": [
+    "ask-live-informal",
+    "ask-live-formal"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview",
+    "second-person-singular",
+    "second-person-plural"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "cornell-address",
+    "cornell-grammar",
+    "cornell-location",
+    "gramota-vy",
+    "jipa-russian",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1
+}

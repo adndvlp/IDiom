@@ -1,0 +1,25 @@
+{
+  "expressionId": "aspiration-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "park",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "park",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[pʰaʁk]",
+      "note": "Release a puff of air after the stop without adding a vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

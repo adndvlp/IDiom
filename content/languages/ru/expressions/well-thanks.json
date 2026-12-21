@@ -1,0 +1,61 @@
+{
+  "id": "well-thanks",
+  "languageId": "ru",
+  "text": "Хорошо, спасибо.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Xorošo, spasibo."
+    },
+    {
+      "system": "stress",
+      "value": "Хорошо́, спаси́бо."
+    },
+    {
+      "system": "ipa",
+      "value": "[xərɐˈʂo spɐˈsʲibə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Хорошо",
+      "kind": "word",
+      "pos": "adverb",
+      "features": {
+        "function": "predicative"
+      }
+    },
+    {
+      "id": "s2",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "спасибо",
+      "kind": "word",
+      "pos": "interjection"
+    },
+    {
+      "id": "s5",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

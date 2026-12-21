@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-aimer-tu",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "te gusta",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "tú",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "te gusta",
+      "kind": "meaning"
+    }
+  ]
+}

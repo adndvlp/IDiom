@@ -1,0 +1,29 @@
+{
+  "id": "vocab-weather-e09",
+  "languageId": "de",
+  "text": "bewölkt",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[bəˈvœlkt]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "bewölkt",
+      "kind": "word",
+      "pos": "adjective"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "ids-b03-dative",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

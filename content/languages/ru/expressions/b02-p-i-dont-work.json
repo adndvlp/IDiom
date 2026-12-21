@@ -1,0 +1,123 @@
+{
+  "id": "b02-p-i-dont-work",
+  "languageId": "ru",
+  "text": "Я не работаю сегодня.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Ja ne rabotaju segodnja."
+    },
+    {
+      "system": "stress",
+      "value": "Я не рабо́таю сего́дня."
+    },
+    {
+      "system": "ipa",
+      "value": "[ja nʲɪ rɐˈbotəjʊ sʲɪˈvodʲnʲə]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ja]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[nʲɪ]",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[rɐˈbotəjʊ]",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[sʲɪˈvodʲnʲə]",
+      "segmentIds": [
+        "s7"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Я",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "1",
+        "number": "sg",
+        "function": "subject"
+      },
+      "lemmaId": "first-person-singular"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "не",
+      "kind": "word",
+      "pos": "particle",
+      "features": {
+        "function": "negation"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "работаю",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "1",
+        "number": "sg",
+        "lemma": "работать"
+      },
+      "lemmaId": "live-study-work"
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "сегодня",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s8",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

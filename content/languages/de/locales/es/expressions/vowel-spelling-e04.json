@@ -1,0 +1,25 @@
+{
+  "expressionId": "vowel-spelling-e04",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "llenar",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "llenar",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈfʏlən]",
+      "note": "Vocal anterior breve con labios redondeados.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "b13-number-11",
+  "languageId": "fr",
+  "text": "onze",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ɔ̃z/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "onze",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "11"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

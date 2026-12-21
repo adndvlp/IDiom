@@ -1,0 +1,46 @@
+{
+  "expressionId": "adjective-mixed-e03",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "con un perro pequeño",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "con",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "un/una (dat.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "pequeño",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "perro",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈaɪ̯nəm]",
+      "note": "Desliza de a a i en una sílaba.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

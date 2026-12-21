@@ -1,0 +1,28 @@
+{
+  "id": "alphabet-e25",
+  "languageId": "de",
+  "text": "Y",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈʏpsilɔn]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Y",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

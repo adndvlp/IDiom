@@ -1,0 +1,39 @@
+{
+  "expressionId": "verb-present-stem-change-e21",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ustedes leen",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ustedes (informal)",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "leen (ihr)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[iːɐ̯]",
+      "note": "Vocal central de r reducida.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[leːst]",
+      "note": "Mantén la duración de la vocal.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

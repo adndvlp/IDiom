@@ -1,0 +1,51 @@
+{
+  "id": "noun-plural-e06",
+  "languageId": "de",
+  "text": "das Auto",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[das ˈaʊ̯to]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "das",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "neuter",
+        "number": "singular",
+        "case": "nominative",
+        "definiteness": "definite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Auto",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "singular",
+        "case": "nominative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-plural",
+    "ids-nouns",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

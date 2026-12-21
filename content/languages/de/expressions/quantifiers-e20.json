@@ -1,0 +1,105 @@
+{
+  "id": "quantifiers-e20",
+  "languageId": "de",
+  "text": "Ich spreche mit einigen Freunden.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ɪç ˈʃpʁɛçə mɪt ˈaɪ̯nɪɡən ˈfʁɔʏ̯ndən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Ich",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "case": "nominative"
+      },
+      "lemmaId": "first-person-singular"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "spreche",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "tense": "present",
+        "verb-form": "finite",
+        "mood": "indicative"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "mit",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "case": "dative"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "einigen",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "dative",
+        "number": "plural",
+        "function": "quantifier"
+      }
+    },
+    {
+      "id": "s8",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s9",
+      "text": "Freunden",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "plural",
+        "case": "dative"
+      }
+    },
+    {
+      "id": "s10",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-articles",
+    "ids-b03-dem-determiner",
+    "ids-b03-pronouns",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

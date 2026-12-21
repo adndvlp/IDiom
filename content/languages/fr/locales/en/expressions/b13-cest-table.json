@@ -1,0 +1,37 @@
+{
+  "expressionId": "b13-cest-table",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "It is a table.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "this / that",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "is",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "a",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s6"
+      ],
+      "text": "table",
+      "kind": "meaning"
+    }
+  ]
+}

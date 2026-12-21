@@ -1,0 +1,72 @@
+{
+  "id": "measures-e05",
+  "languageId": "de",
+  "text": "ein Komma fünf Liter",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[aɪ̯n ˈkɔma fʏnf ˈliːtɐ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ein",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Komma",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "fünf",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "Liter",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "function": "unit"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-cardinal",
+    "rat-orthography-2024",
+    "goethe-b03-a2",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

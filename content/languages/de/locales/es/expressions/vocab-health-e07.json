@@ -1,0 +1,39 @@
+{
+  "expressionId": "vocab-health-e07",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "las cabezas",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "los/las",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "cabezas",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[diː]",
+      "note": "Mantén la duración de la vocal.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈkœp͡fə]",
+      "note": "Une p y f sin vocal intermedia.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "expressionId": "b12-nous-habitons",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Vivimos en Lyon.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "nosotros / nosotras",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "vivimos",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "a / en",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "Lyon",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "El enlace /z/ se une a la vocal de habiter; no se pronuncia /h/."
+    }
+  ]
+}

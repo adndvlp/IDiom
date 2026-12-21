@@ -1,0 +1,26 @@
+{
+  "id": "noun-cases-overview-example-2",
+  "expressionIds": [
+    "b02-p-i-see-table",
+    "b03-see-student"
+  ],
+  "prerequisiteIds": [
+    "gender",
+    "plural-nominative",
+    "personal-nominative"
+  ],
+  "sourceIds": [
+    "gramota-accusative-animacy",
+    "gramota-family-animacy",
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-animate",
+    "mn-case-usage",
+    "mn-conjugation",
+    "mn-declension-charts",
+    "mn-gender",
+    "mn-index"
+  ],
+  "revision": 1
+}

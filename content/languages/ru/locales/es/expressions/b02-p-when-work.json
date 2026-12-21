@@ -1,0 +1,36 @@
+{
+  "expressionId": "b02-p-when-work",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¿Cuándo trabajas?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cuándo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "tú",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "trabajas",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[kɐɡˈda tɨ rɐˈbotəjɪʂ]",
+      "note": "Lectura analítica por palabras; las partículas átonas, la asimilación y la entonación pueden variar en habla ligada. No es una grabación revisada."
+    }
+  ]
+}

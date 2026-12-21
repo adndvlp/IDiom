@@ -1,0 +1,44 @@
+{
+  "id": "b02-rabotat",
+  "languageId": "ru",
+  "text": "работать",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "rabotatʹ"
+    },
+    {
+      "system": "stress",
+      "value": "рабо́тать"
+    },
+    {
+      "system": "ipa",
+      "value": "[rɐˈbotətʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "работать",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "inf",
+        "aspect": "impf",
+        "lemma": "работать"
+      },
+      "lemmaId": "live-study-work"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-location",
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

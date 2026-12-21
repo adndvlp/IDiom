@@ -1,0 +1,21 @@
+{
+  "expressionId": "peur",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "miedo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "miedo",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Redondea los labios; cambia la abertura de la lengua y mandíbula."
+    }
+  ]
+}

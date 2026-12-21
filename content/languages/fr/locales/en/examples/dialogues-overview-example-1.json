@@ -1,0 +1,8 @@
+{
+  "exampleId": "dialogues-overview-example-1",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Greeting turns",
+  "explanation": "A greets B and asks how they are; B answers and returns the question. A can close briefly."
+}

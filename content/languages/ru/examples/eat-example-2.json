@@ -1,0 +1,18 @@
+{
+  "id": "eat-example-2",
+  "expressionIds": [
+    "b02-p-i-eat-soup",
+    "b02-p-i-eat-apple"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview"
+  ],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-aspect",
+    "mn-conjugation"
+  ],
+  "revision": 1
+}

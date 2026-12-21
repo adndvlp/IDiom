@@ -1,0 +1,40 @@
+{
+  "id": "interjections-overview-e02",
+  "languageId": "de",
+  "text": "Entschuldigung!",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ɛntˈʃʊldɪɡʊŋ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Entschuldigung",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-interaction",
+    "goethe-a1-speaking",
+    "goethe-a1-formulas",
+    "goethe-pronunciation",
+    "goethe-exams"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

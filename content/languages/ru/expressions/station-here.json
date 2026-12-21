@@ -1,0 +1,58 @@
+{
+  "id": "station-here",
+  "languageId": "ru",
+  "text": "Вокзал здесь.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Vokzal zdesʹ."
+    },
+    {
+      "system": "stress",
+      "value": "Вокза́л здесь."
+    },
+    {
+      "system": "ipa",
+      "value": "[vɐɡˈzal zdʲesʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Вокзал",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "здесь",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

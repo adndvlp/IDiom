@@ -1,0 +1,45 @@
+{
+  "id": "b03-mother",
+  "languageId": "ru",
+  "text": "мать",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "matʹ"
+    },
+    {
+      "system": "stress",
+      "value": "мать"
+    },
+    {
+      "system": "ipa",
+      "value": "[matʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "мать",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "anim",
+        "lemma": "мать"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-family-animacy",
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

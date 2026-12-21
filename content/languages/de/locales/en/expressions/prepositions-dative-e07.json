@@ -1,0 +1,46 @@
+{
+  "expressionId": "prepositions-dative-e07",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "to the school",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "to",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "the (dat.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "school",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[t͡suː]",
+      "note": "Release t directly into s, without an intervening vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[deːɐ̯]",
+      "note": "Central vowel of vocalized r.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

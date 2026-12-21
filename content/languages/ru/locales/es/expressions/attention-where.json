@@ -1,0 +1,35 @@
+{
+  "expressionId": "attention-where",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Disculpe, ¿dónde está la estación de tren?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "disculpe",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "dónde",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s6"
+      ],
+      "text": "estación de tren",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "Cópula presente no expresada.",
+      "kind": "implicit"
+    }
+  ]
+}

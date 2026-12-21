@@ -1,0 +1,22 @@
+{
+  "expressionId": "letter-ts",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letra Ц / ц (nombre: цэ)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letra Ц / ц (nombre: цэ)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[tsɛ]",
+      "note": "AFI del nombre de la letra; consulta la ficha fonética para su valor contextual."
+    }
+  ]
+}

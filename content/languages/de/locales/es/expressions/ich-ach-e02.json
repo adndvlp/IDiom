@@ -1,0 +1,25 @@
+{
+  "expressionId": "ich-ach-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "libro",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "libro",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[buːx]",
+      "note": "Fricción posterior sin voz, parecida a una jota velar, no a ch.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "letter-f",
+  "languageId": "ru",
+  "text": "ф",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "f"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɛf]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ф",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-alphabet",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

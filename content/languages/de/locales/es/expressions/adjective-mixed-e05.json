@@ -1,0 +1,46 @@
+{
+  "expressionId": "adjective-mixed-e05",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "una lámpara pequeña",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "una (fem.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "pequeño",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "lámpara",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈaɪ̯nə]",
+      "note": "Desliza de a a i en una sílaba.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈlampə]",
+      "note": "Vocal central átona breve.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

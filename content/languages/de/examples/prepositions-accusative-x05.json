@@ -1,0 +1,16 @@
+{
+  "id": "prepositions-accusative-x05",
+  "expressionIds": [
+    "prepositions-accusative-e05"
+  ],
+  "prerequisiteIds": [
+    "adpositions-overview",
+    "articles-accusative"
+  ],
+  "sourceIds": [
+    "ids-b02-prepositions",
+    "ids-b02-acc",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

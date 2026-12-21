@@ -1,0 +1,29 @@
+{
+  "expressionId": "b03-help-please",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Please help me.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "help",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "please",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[pəməˈɡʲitʲɪ pɐˈʐalʊstə]",
+      "note": "Analytic word-by-word reading: connected-speech reduction, assimilation and intonation may vary. This is not reviewed audio."
+    }
+  ]
+}

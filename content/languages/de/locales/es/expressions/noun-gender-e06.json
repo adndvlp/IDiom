@@ -1,0 +1,53 @@
+{
+  "expressionId": "noun-gender-e06",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "El libro es rojo.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "el/la (neutro)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "libro",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "es/está",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "rojo",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[buːx]",
+      "note": "Fricción posterior sin voz, parecida a una jota velar, no a ch.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[ʁoːt]",
+      "note": "Sostén la vocal marcada; evita convertirla en dos sílabas.",
+      "segmentIds": [
+        "s7"
+      ]
+    }
+  ]
+}

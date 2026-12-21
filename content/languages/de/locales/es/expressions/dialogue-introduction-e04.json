@@ -1,0 +1,46 @@
+{
+  "expressionId": "dialogue-introduction-e04",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¡Gracias, Andrés! ¡Adiós!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "gracias",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "Andrés",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "adiós",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈdaŋkə]",
+      "note": "E átona central y corta, no e española plena.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[t͡ʃʏs]",
+      "note": "Mantén la lengua cerca de i breve y redondea los labios.",
+      "segmentIds": [
+        "s7"
+      ]
+    }
+  ]
+}

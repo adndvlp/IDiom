@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-kak",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "cómo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cómo",
+      "kind": "meaning"
+    }
+  ]
+}

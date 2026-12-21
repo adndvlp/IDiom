@@ -1,0 +1,29 @@
+{
+  "id": "adverbs-time-e04",
+  "languageId": "de",
+  "text": "jetzt",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[jɛt͡st]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "jetzt",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-adverbs",
+    "ids-b02-adjectives",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,22 @@
+{
+  "id": "cardinal-gender-example",
+  "expressionIds": [
+    "b03-one-table",
+    "b03-one-book",
+    "b03-one-window"
+  ],
+  "prerequisiteIds": [
+    "numbers-quantity-overview"
+  ],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal",
+    "mn-phone"
+  ],
+  "revision": 1
+}

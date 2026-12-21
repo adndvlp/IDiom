@@ -1,0 +1,25 @@
+{
+  "expressionId": "vowel-spelling-e02",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ask",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ask",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈbɪtən]",
+      "note": "Short unstressed central vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

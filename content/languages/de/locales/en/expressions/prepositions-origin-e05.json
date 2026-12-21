@@ -1,0 +1,47 @@
+{
+  "expressionId": "prepositions-origin-e05",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "at home",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "to",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "home",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s1",
+        "s3"
+      ],
+      "text": "at home",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[t͡suː]",
+      "note": "Release t directly into s, without an intervening vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈhaʊ̯zə]",
+      "note": "Glide from a to u in one syllable.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

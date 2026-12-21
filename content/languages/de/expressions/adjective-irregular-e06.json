@@ -1,0 +1,48 @@
+{
+  "id": "adjective-irregular-e06",
+  "languageId": "de",
+  "text": "am meisten",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[am ˈmaɪ̯stən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "am",
+      "kind": "word",
+      "pos": "particle",
+      "features": {
+        "function": "superlative"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "meisten",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "degree": "superlative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-adjective",
+    "ids-b03-weak-strong",
+    "ids-b03-mixed",
+    "ids-b03-comparison",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

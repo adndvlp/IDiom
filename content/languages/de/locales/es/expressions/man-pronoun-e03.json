@@ -1,0 +1,75 @@
+{
+  "expressionId": "man-pronoun-e03",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Aquí se puede pagar con tarjeta.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "uno/se",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "puedo/puede",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "aquí",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "con",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s9"
+      ],
+      "text": "tarjeta",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s11"
+      ],
+      "text": "pagar",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7",
+        "s9"
+      ],
+      "text": "con tarjeta",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[hiːɐ̯]",
+      "note": "Vocal central de r reducida.",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "text": "[ˈkaʁtə]",
+      "note": "Vocal central átona breve.",
+      "segmentIds": [
+        "s9"
+      ]
+    }
+  ]
+}

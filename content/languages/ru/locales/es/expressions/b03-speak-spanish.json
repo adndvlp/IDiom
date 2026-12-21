@@ -1,0 +1,36 @@
+{
+  "expressionId": "b03-speak-spanish",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Hablo español.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "yo",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "hablo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "en español",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ja ɡəvɐˈrʲu pəɪˈspanskʲɪ]",
+      "note": "Lectura analítica por palabras: la reducción, la asimilación y la entonación de habla ligada pueden variar. No es audio revisado."
+    }
+  ]
+}

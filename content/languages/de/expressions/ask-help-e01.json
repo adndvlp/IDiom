@@ -1,0 +1,75 @@
+{
+  "id": "ask-help-e01",
+  "languageId": "de",
+  "text": "Ich brauche Hilfe.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ɪç ˈbʁaʊ̯xə ˈhɪlfə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Ich",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "case": "nominative"
+      },
+      "lemmaId": "first-person-singular"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "brauche",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "verb-form": "finite",
+        "tense": "present",
+        "mood": "indicative"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "Hilfe",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular",
+        "case": "accusative"
+      }
+    },
+    {
+      "id": "s6",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b02-a1",
+    "goethe-b02-practice",
+    "ids-b02-modal",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

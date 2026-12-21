@@ -1,0 +1,76 @@
+{
+  "id": "b03-big-house",
+  "languageId": "ru",
+  "text": "Большой дом",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Bolʹšoj dom"
+    },
+    {
+      "system": "stress",
+      "value": "Большо́й дом"
+    },
+    {
+      "system": "ipa",
+      "value": "[bɐlʲˈʂoj dom]"
+    },
+    {
+      "system": "ipa",
+      "value": "[bɐlʲˈʂoj]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[dom]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Большой",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "большой"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "дом",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inan",
+        "lemma": "дом"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-accusative",
+    "mn-curricular-scope",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,25 @@
+{
+  "expressionId": "numbers-zero-twenty-e09",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ocho",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ocho",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[axt]",
+      "note": "Fricción posterior sin voz, parecida a una jota velar, no a ch.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

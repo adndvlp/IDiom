@@ -1,0 +1,40 @@
+{
+  "expressionId": "dialogue-directions-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¡Buenos días!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "buen",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "día",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s1",
+        "s3"
+      ],
+      "text": "saludo de día",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈɡuːtən]",
+      "note": "Mantén la duración de la vocal.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

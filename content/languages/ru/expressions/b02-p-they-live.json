@@ -1,0 +1,103 @@
+{
+  "id": "b02-p-they-live",
+  "languageId": "ru",
+  "text": "Они живут здесь.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Oni živut zdesʹ."
+    },
+    {
+      "system": "stress",
+      "value": "Они́ живу́т здесь."
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐˈnʲi ʐɨˈvut zdʲesʲ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐˈnʲi]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ʐɨˈvut]",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[zdʲesʲ]",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Они",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "3",
+        "number": "pl",
+        "function": "subject"
+      },
+      "lemmaId": "third-person-plural"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "живут",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "3",
+        "number": "pl",
+        "lemma": "жить"
+      },
+      "lemmaId": "live-study-work"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "здесь",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s6",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "jipa-russian",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

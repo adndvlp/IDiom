@@ -1,0 +1,25 @@
+{
+  "expressionId": "demonstrative-pronouns-e12",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "estos/estas",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "estos/estas",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈdiːzən]",
+      "note": "Mantén la duración de la vocal.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

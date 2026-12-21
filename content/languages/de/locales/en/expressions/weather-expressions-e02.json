@@ -1,0 +1,46 @@
+{
+  "expressionId": "weather-expressions-e02",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "The sun is shining.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "the (fem.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "sun",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "shines",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[diː]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈzɔnə]",
+      "note": "Short unstressed central vowel.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

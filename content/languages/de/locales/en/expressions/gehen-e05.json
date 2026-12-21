@@ -1,0 +1,53 @@
+{
+  "expressionId": "gehen-e05",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "I'm travelling to Berlin.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "I",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "travel by vehicle",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "to",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "Berlin",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɪç]",
+      "note": "Raise the tongue toward the hard palate and let air flow without voicing; not English ch or sh.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈfaːʁə]",
+      "note": "Short unstressed central vowel, like the first vowel of about.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "b03-january",
+  "languageId": "ru",
+  "text": "январь",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "janvarʹ"
+    },
+    {
+      "system": "stress",
+      "value": "янва́рь"
+    },
+    {
+      "system": "ipa",
+      "value": "[jɪnˈvarʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "январь",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "январь"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

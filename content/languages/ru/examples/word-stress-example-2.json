@@ -1,0 +1,18 @@
+{
+  "id": "word-stress-example-2",
+  "expressionIds": [
+    "word-muka-torment",
+    "word-muka-flour"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "vowel-letters"
+  ],
+  "sourceIds": [
+    "bucknell-pronunciation",
+    "gramota-homographs",
+    "jipa-russian",
+    "gramota-stress"
+  ],
+  "revision": 1
+}

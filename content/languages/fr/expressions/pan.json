@@ -1,0 +1,33 @@
+{
+  "id": "pan",
+  "languageId": "fr",
+  "text": "pan",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/pɑ̃/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "pan",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-i",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "letter I",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letter I",
+      "kind": "meaning"
+    }
+  ]
+}

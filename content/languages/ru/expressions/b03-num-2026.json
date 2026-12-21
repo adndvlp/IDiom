@@ -1,0 +1,119 @@
+{
+  "id": "b03-num-2026",
+  "languageId": "ru",
+  "text": "Две тысячи двадцать шесть",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Dve tysjači dvadcatʹ šestʹ"
+    },
+    {
+      "system": "stress",
+      "value": "Две ты́сячи два́дцать шесть"
+    },
+    {
+      "system": "ipa",
+      "value": "[dvʲe ˈtɨsʲɪtɕɪ ˈdvat͡sətʲ ʂesʲtʲ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[dvʲe]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈtɨsʲɪtɕɪ]",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈdvat͡sətʲ]",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ʂesʲtʲ]",
+      "segmentIds": [
+        "s7"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Две",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal",
+        "gender": "fem",
+        "case": "nom"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "тысячи",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal",
+        "gender": "fem",
+        "case": "gen",
+        "number": "sg",
+        "lemma": "тысяча",
+        "function": "counted-entity"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "двадцать",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "шесть",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

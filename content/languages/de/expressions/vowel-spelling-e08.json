@@ -1,0 +1,91 @@
+{
+  "id": "vowel-spelling-e08",
+  "languageId": "de",
+  "text": "Wir bitten um Hilfe.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[viːɐ̯ ˈbɪtən ʊm ˈhɪlfə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Wir",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "plural",
+        "case": "nominative"
+      },
+      "lemmaId": "first-person-plural"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "bitten",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "1",
+        "number": "plural",
+        "verb-form": "finite",
+        "tense": "present",
+        "mood": "indicative"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "um",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "case": "accusative"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "Hilfe",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular",
+        "case": "accusative"
+      }
+    },
+    {
+      "id": "s8",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-b03-long",
+    "rat-b03-short",
+    "rat-b03-ss",
+    "ids-b03-stress",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

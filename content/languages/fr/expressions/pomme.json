@@ -1,0 +1,33 @@
+{
+  "id": "pomme",
+  "languageId": "fr",
+  "text": "pomme",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/pɔm/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "pomme",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

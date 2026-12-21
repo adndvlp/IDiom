@@ -1,0 +1,85 @@
+{
+  "id": "ask-repeat-e04",
+  "languageId": "de",
+  "text": "Bitte wiederholen Sie das.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈbɪtə viːdɐˈhoːlən ziː das]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Bitte",
+      "kind": "word",
+      "pos": "particle"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "wiederholen",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verb-form": "finite",
+        "tense": "present",
+        "mood": "imperative",
+        "person": "3",
+        "number": "plural"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "Sie",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nominative",
+        "politeness": "formal"
+      },
+      "lemmaId": "second-person-singular"
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "das",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "accusative"
+      }
+    },
+    {
+      "id": "s8",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-a1-speaking",
+    "goethe-exams",
+    "ids-interaction",
+    "ids-negation",
+    "goethe-a1-formulas",
+    "goethe-pronunciation"
+  ],
+  "register": "formal",
+  "synthesis": null
+}

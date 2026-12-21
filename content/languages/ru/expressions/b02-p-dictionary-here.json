@@ -1,0 +1,74 @@
+{
+  "id": "b02-p-dictionary-here",
+  "languageId": "ru",
+  "text": "Словарь здесь.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Slovarʹ zdesʹ."
+    },
+    {
+      "system": "stress",
+      "value": "Слова́рь здесь."
+    },
+    {
+      "system": "ipa",
+      "value": "[slɐˈvarʲ zdʲesʲ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[slɐˈvarʲ]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[zdʲesʲ]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Словарь",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inan"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "здесь",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,68 @@
+{
+  "expressionId": "dialogue-cafe-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¡Buenos días! ¿Qué desea?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "buen",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "día",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s6"
+      ],
+      "text": "qué",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s8"
+      ],
+      "text": "quisieran/quisiéramos",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s10"
+      ],
+      "text": "usted/ustedes",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s1",
+        "s3"
+      ],
+      "text": "saludo de día",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈɡuːtən]",
+      "note": "Mantén la duración de la vocal.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈmœçtən]",
+      "note": "Fricción sorda palatal, sin cierre de ch.",
+      "segmentIds": [
+        "s8"
+      ]
+    }
+  ]
+}

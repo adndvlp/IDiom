@@ -1,0 +1,17 @@
+{
+  "id": "third-person-feminine-example-2",
+  "expressionIds": [
+    "b02-p-book-there",
+    "b02-p-she-there"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "jipa-russian",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1
+}

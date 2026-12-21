@@ -1,0 +1,18 @@
+{
+  "id": "dates-x02",
+  "expressionIds": [
+    "dates-e06"
+  ],
+  "prerequisiteIds": [
+    "numbers-quantity-overview",
+    "ordinals",
+    "clock-formal"
+  ],
+  "sourceIds": [
+    "rat-cardinal",
+    "rat-orthography-2024",
+    "goethe-b03-a2",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

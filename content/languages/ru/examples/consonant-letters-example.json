@@ -1,0 +1,16 @@
+{
+  "id": "consonant-letters-example",
+  "expressionIds": [
+    "word-dub",
+    "word-duby"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview"
+  ],
+  "sourceIds": [
+    "bucknell-pronunciation",
+    "cornell-alphabet",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

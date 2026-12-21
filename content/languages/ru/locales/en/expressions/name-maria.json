@@ -1,0 +1,35 @@
+{
+  "expressionId": "name-maria",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "My name is Maria.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "me",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "call",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "Maria",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "Unspecified human subject: “(they) call.”",
+      "kind": "implicit"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-sevenhundred",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "setecientos",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "setecientos",
+      "kind": "meaning"
+    }
+  ]
+}

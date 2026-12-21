@@ -1,0 +1,36 @@
+{
+  "expressionId": "b02-p-i-love-tea",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Me gusta mucho el té.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "yo",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "amo / me gusta",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "té",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ja lʲʊˈblʲu tɕaj]",
+      "note": "Lectura analítica por palabras; las partículas átonas, la asimilación y la entonación pueden variar en habla ligada. No es una grabación revisada."
+    }
+  ]
+}

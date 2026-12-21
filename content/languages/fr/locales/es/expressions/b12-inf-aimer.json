@@ -1,0 +1,16 @@
+{
+  "expressionId": "b12-inf-aimer",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "gustar / querer",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "gustar / querer",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "imperative-e11",
+  "languageId": "de",
+  "text": "Warten Sie bitte hier!",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈvaʁtən ziː ˈbɪtə hiːɐ̯]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Warten",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "function": "formal-directive",
+        "person": "3",
+        "number": "plural",
+        "verb-form": "finite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Sie",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nominative",
+        "politeness": "formal"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "bitte",
+      "kind": "word",
+      "pos": "particle"
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "hier",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s8",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-present",
+    "ids-b02-imperative",
+    "ids-b02-imperative-forms",
+    "goethe-pronunciation"
+  ],
+  "register": "formal",
+  "synthesis": null
+}

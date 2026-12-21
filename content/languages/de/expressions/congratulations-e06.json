@@ -1,0 +1,54 @@
+{
+  "id": "congratulations-e06",
+  "languageId": "de",
+  "text": "Vielen Dank!",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈfiːlən daŋk]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Vielen",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "accusative",
+        "gender": "masculine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Dank",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "case": "accusative"
+      }
+    },
+    {
+      "id": "s4",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

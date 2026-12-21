@@ -1,0 +1,79 @@
+{
+  "id": "intro-name-andres",
+  "languageId": "de",
+  "text": "Ich heiße Andrés.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ɪç ˈhaɪ̯sə anˈdɾes]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Ich",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "case": "nominative"
+      },
+      "lemmaId": "first-person-singular"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "heiße",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "tense": "present",
+        "verb-form": "finite",
+        "mood": "indicative"
+      },
+      "lemmaId": "heissen"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "Andrés",
+      "kind": "word",
+      "pos": "proper-noun"
+    },
+    {
+      "id": "s6",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-exams",
+    "goethe-a1-speaking",
+    "ids-grammar",
+    "ids-word-order",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation",
+    "ids-verb-inflection",
+    "rat-address",
+    "ids-valency",
+    "rat-s",
+    "cefr-cv-2020"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

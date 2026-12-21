@@ -1,0 +1,20 @@
+{
+  "id": "ipa-basics-example-1",
+  "expressionIds": [
+    "eau",
+    "cafe"
+  ],
+  "prerequisiteIds": [
+    "alphabet"
+  ],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation",
+    "oqlf-consonants",
+    "oqlf-diacritics",
+    "oqlf-uppercase",
+    "oqlf-cedilla"
+  ],
+  "revision": 1
+}

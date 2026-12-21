@@ -1,0 +1,45 @@
+{
+  "id": "b02-okna",
+  "languageId": "ru",
+  "text": "окна",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "okna"
+    },
+    {
+      "system": "stress",
+      "value": "о́кна"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈoknə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "окна",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "neut",
+        "number": "pl",
+        "animacy": "inan"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index",
+    "mn-noun-plural"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,105 @@
+{
+  "id": "b03-my-sister",
+  "languageId": "ru",
+  "text": "Это моя сестра.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Èto moja sestra."
+    },
+    {
+      "system": "stress",
+      "value": "Э́то моя́ сестра́."
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈɛtə mɐˈja sʲɪˈstra]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈɛtə]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[mɐˈja]",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[sʲɪˈstra]",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Это",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "function": "identification"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "моя",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "lemma": "мой"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "сестра",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "anim",
+        "lemma": "сестра",
+        "function": "nominal-predicate"
+      }
+    },
+    {
+      "id": "s6",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-family-animacy",
+    "jipa-russian",
+    "mn-animate",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

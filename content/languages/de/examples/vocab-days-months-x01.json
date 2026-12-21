@@ -1,0 +1,17 @@
+{
+  "id": "vocab-days-months-x01",
+  "expressionIds": [
+    "vocab-days-months-e24"
+  ],
+  "prerequisiteIds": [
+    "thematic-vocabulary-overview",
+    "clock-formal"
+  ],
+  "sourceIds": [
+    "goethe-b02-a1",
+    "goethe-b02-daily",
+    "ids-b02-plural",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

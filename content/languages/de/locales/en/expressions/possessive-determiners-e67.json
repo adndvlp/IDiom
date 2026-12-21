@@ -1,0 +1,53 @@
+{
+  "expressionId": "possessive-determiners-e67",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "That is her mother.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "that, this",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "is",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "her",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "mother",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈiːʁə]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "text": "[ˈmʊtɐ]",
+      "note": "Central vowel of vocalized r.",
+      "segmentIds": [
+        "s7"
+      ]
+    }
+  ]
+}

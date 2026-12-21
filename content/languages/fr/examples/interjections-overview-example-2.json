@@ -1,0 +1,22 @@
+{
+  "id": "interjections-overview-example-2",
+  "expressionIds": [
+    "bonjour",
+    "merci",
+    "b13-pardon"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "fei-a1",
+    "fei-a1-advice",
+    "tv5-greetings",
+    "tv5-repetition",
+    "oqlf-ipa",
+    "academy-merci",
+    "academy-pardon",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects"
+  ],
+  "revision": 1
+}

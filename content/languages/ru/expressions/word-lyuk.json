@@ -1,0 +1,41 @@
+{
+  "id": "word-lyuk",
+  "languageId": "ru",
+  "text": "люк",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ljuk"
+    },
+    {
+      "system": "stress",
+      "value": "люк"
+    },
+    {
+      "system": "ipa",
+      "value": "[lʲuk]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "люк",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

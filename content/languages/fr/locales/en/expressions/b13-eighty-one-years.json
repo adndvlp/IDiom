@@ -1,0 +1,23 @@
+{
+  "expressionId": "b13-eighty-one-years",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "eighty-one years",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "eighty-one",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "years",
+      "kind": "meaning"
+    }
+  ]
+}

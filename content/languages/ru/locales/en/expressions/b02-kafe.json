@@ -1,0 +1,22 @@
+{
+  "expressionId": "b02-kafe",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "café",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "café",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[kɐˈfɛ]",
+      "note": "Follow the stress and sound qualities shown; this is not reviewed audio."
+    }
+  ]
+}

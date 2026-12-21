@@ -1,0 +1,8 @@
+{
+  "exampleId": "days-months-example",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Example: Сегодня понедельник. / Завтра вторник.",
+  "explanation": "Сегодня понедельник. Завтра вторник. Recognize citation forms first; dates require other forms of month names."
+}

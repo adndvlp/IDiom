@@ -1,0 +1,46 @@
+{
+  "id": "reactions-basic-e04",
+  "languageId": "de",
+  "text": "Na ja!",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[naː jaː]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Na",
+      "kind": "word",
+      "pos": "interjection"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "ja",
+      "kind": "word",
+      "pos": "particle"
+    },
+    {
+      "id": "s4",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-interaction",
+    "goethe-a1-speaking",
+    "goethe-a1-formulas",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

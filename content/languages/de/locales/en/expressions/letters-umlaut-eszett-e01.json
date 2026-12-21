@@ -1,0 +1,25 @@
+{
+  "expressionId": "letters-umlaut-eszett-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "letter Ä",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letter Ä",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɛː]",
+      "note": "Sustain the marked vowel; avoid turning it into two syllables.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

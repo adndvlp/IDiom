@@ -1,0 +1,66 @@
+{
+  "id": "comma-address",
+  "languageId": "ru",
+  "text": "Привет, Анна!",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Privet, Anna!"
+    },
+    {
+      "system": "stress",
+      "value": "Приве́т, А́нна!"
+    },
+    {
+      "system": "ipa",
+      "value": "[prʲɪˈvʲet ˈanːə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Привет",
+      "kind": "word",
+      "pos": "interjection"
+    },
+    {
+      "id": "s2",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "Анна",
+      "kind": "word",
+      "pos": "proper-noun",
+      "features": {
+        "gender": "fem",
+        "number": "sg",
+        "function": "vocative-use",
+        "case": "nom"
+      }
+    },
+    {
+      "id": "s5",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian",
+    "cornell-address",
+    "gramota-vocative"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "informal"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "b02-p-people-here",
+  "languageId": "ru",
+  "text": "Люди здесь.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Ljudi zdesʹ."
+    },
+    {
+      "system": "stress",
+      "value": "Лю́ди здесь."
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈlʲudʲɪ zdʲesʲ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈlʲudʲɪ]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[zdʲesʲ]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Люди",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "number": "pl",
+        "animacy": "anim"
+      },
+      "lemmaId": "person"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "здесь",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-morphology-noun",
+    "gramota-person-count",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

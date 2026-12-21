@@ -1,0 +1,18 @@
+{
+  "id": "determiners-overview-example-2",
+  "expressionIds": [
+    "b03-which-book",
+    "b03-all-books"
+  ],
+  "prerequisiteIds": [
+    "gender",
+    "personal-nominative"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1
+}

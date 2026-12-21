@@ -1,0 +1,87 @@
+{
+  "id": "b12-nous-allons-parc",
+  "languageId": "fr",
+  "text": "Nous allons au parc.",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/nuzalɔ̃ o paʁk/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Nous",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "plural",
+        "role": "subject"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "allons",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "1",
+        "number": "plural",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "au",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "contraction": "a-le"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "parc",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s8",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-aller"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

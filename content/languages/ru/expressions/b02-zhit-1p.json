@@ -1,0 +1,48 @@
+{
+  "id": "b02-zhit-1p",
+  "languageId": "ru",
+  "text": "живём",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "živëm"
+    },
+    {
+      "system": "stress",
+      "value": "живём"
+    },
+    {
+      "system": "ipa",
+      "value": "[ʐɨˈvʲom]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "живём",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "1",
+        "number": "pl",
+        "lemma": "жить"
+      },
+      "lemmaId": "live-study-work"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-location",
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

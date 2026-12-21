@@ -1,0 +1,28 @@
+{
+  "id": "letter-f",
+  "languageId": "fr",
+  "text": "F",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ɛf/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "F",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-alphabet",
+    "alphabet-crosscheck",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

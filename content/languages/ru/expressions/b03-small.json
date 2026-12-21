@@ -1,0 +1,44 @@
+{
+  "id": "b03-small",
+  "languageId": "ru",
+  "text": "маленький",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "malenʹkij"
+    },
+    {
+      "system": "stress",
+      "value": "ма́ленький"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈmalʲɪnʲkʲɪj]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "маленький",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "маленький"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-accusative",
+    "mn-curricular-scope",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

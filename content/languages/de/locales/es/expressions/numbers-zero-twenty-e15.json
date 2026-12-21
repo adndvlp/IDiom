@@ -1,0 +1,25 @@
+{
+  "expressionId": "numbers-zero-twenty-e15",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "catorce",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "catorce",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈfiːɐ̯t͡seːn]",
+      "note": "Empieza con cierre t y suelta directamente en s, en un solo sonido.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

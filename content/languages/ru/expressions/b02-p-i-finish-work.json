@@ -1,0 +1,128 @@
+{
+  "id": "b02-p-i-finish-work",
+  "languageId": "ru",
+  "text": "Я сделаю работу завтра.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Ja sdelaju rabotu zavtra."
+    },
+    {
+      "system": "stress",
+      "value": "Я сде́лаю рабо́ту за́втра."
+    },
+    {
+      "system": "ipa",
+      "value": "[ja ˈzdʲeləjʊ rɐˈbotʊ ˈzaftrə]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ja]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈzdʲeləjʊ]",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[rɐˈbotʊ]",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈzaftrə]",
+      "segmentIds": [
+        "s7"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Я",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "1",
+        "number": "sg",
+        "function": "subject"
+      },
+      "lemmaId": "first-person-singular"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "сделаю",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "pf",
+        "tense": "future",
+        "person": "1",
+        "number": "sg",
+        "lemma": "сделать"
+      },
+      "lemmaId": "do-make"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "работу",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "acc",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "inan",
+        "function": "direct-object"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "завтра",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s8",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-aspect",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

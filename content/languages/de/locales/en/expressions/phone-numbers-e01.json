@@ -1,0 +1,53 @@
+{
+  "expressionId": "phone-numbers-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "zero, one, two, three",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "zero",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "one",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "two",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s10"
+      ],
+      "text": "three",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[aɪ̯ns]",
+      "note": "Glide from a toward i in one syllable.",
+      "segmentIds": [
+        "s4"
+      ]
+    },
+    {
+      "text": "[t͡svaɪ̯]",
+      "note": "Start with t and release directly into s, as one sound.",
+      "segmentIds": [
+        "s7"
+      ]
+    }
+  ]
+}

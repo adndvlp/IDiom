@@ -1,0 +1,29 @@
+{
+  "expressionId": "b03-my-table",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "mi mesa",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "mi",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "mesa",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[moj stol]",
+      "note": "Lectura analítica por palabras: la reducción, la asimilación y la entonación de habla ligada pueden variar. No es audio revisado."
+    }
+  ]
+}

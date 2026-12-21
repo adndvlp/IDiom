@@ -1,0 +1,18 @@
+{
+  "id": "appointments-x01",
+  "expressionIds": [
+    "appointments-e04"
+  ],
+  "prerequisiteIds": [
+    "daily-expressions-overview",
+    "dates",
+    "modal-verbs"
+  ],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "ids-b03-two-way",
+    "ids-b03-dative",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

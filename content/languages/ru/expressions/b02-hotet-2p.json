@@ -1,0 +1,47 @@
+{
+  "id": "b02-hotet-2p",
+  "languageId": "ru",
+  "text": "хотите",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "xotite"
+    },
+    {
+      "system": "stress",
+      "value": "хоти́те"
+    },
+    {
+      "system": "ipa",
+      "value": "[xɐˈtʲitʲɪ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "хотите",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "2",
+        "number": "pl",
+        "lemma": "хотеть"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

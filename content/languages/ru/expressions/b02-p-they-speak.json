@@ -1,0 +1,84 @@
+{
+  "id": "b02-p-they-speak",
+  "languageId": "ru",
+  "text": "Они говорят.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Oni govorjat."
+    },
+    {
+      "system": "stress",
+      "value": "Они́ говоря́т."
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐˈnʲi ɡəvɐˈrʲat]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐˈnʲi]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ɡəvɐˈrʲat]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Они",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "3",
+        "number": "pl",
+        "function": "subject"
+      },
+      "lemmaId": "third-person-plural"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "говорят",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "3",
+        "number": "pl",
+        "lemma": "говорить"
+      },
+      "lemmaId": "say"
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

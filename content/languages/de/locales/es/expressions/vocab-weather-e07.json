@@ -1,0 +1,25 @@
+{
+  "expressionId": "vocab-weather-e07",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "soleado",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "soleado",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈzɔnɪç]",
+      "note": "Fricción sorda palatal, sin cierre de ch.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

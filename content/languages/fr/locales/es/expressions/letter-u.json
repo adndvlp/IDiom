@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-u",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "letra U",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letra U",
+      "kind": "meaning"
+    }
+  ]
+}

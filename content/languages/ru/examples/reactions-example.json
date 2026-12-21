@@ -1,0 +1,19 @@
+{
+  "id": "reactions-example",
+  "expressionIds": [
+    "reaction-oy",
+    "sorry-informal",
+    "no-problem"
+  ],
+  "prerequisiteIds": [
+    "interjections-overview"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "cornell-address",
+    "cornell-grammar",
+    "gramota-apology",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

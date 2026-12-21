@@ -1,0 +1,39 @@
+{
+  "expressionId": "thanks-e03",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¡Con gusto!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "con gusto",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "ocurrido",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɡɛʁn]",
+      "note": "La referencia usa una r posterior; otras realizaciones estándar son posibles.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ɡəˈʃeːən]",
+      "note": "Fricción sorda como sh; no añadas t ni vocal inicial.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

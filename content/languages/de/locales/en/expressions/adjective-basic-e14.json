@@ -1,0 +1,53 @@
+{
+  "expressionId": "adjective-basic-e14",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "The house is big.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "the (neut.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "house",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "is",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "big",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[haʊ̯s]",
+      "note": "Glide from a to u in one syllable.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[ɡʁoːs]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s7"
+      ]
+    }
+  ]
+}

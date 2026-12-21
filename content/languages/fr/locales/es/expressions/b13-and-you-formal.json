@@ -1,0 +1,23 @@
+{
+  "expressionId": "b13-and-you-formal",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¿Y usted?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "y",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "usted / ustedes / vosotros",
+      "kind": "function"
+    }
+  ]
+}

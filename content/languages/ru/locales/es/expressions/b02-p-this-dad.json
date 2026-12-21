@@ -1,0 +1,34 @@
+{
+  "expressionId": "b02-p-this-dad",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Este es papá.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "esto / este / esta",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "papá",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "es (cópula cero)",
+      "kind": "implicit"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈɛtə ˈpapə]",
+      "note": "Lectura analítica por palabras; las partículas átonas, la asimilación y la entonación pueden variar en habla ligada. No es una grabación revisada."
+    }
+  ]
+}

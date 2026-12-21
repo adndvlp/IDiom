@@ -1,0 +1,42 @@
+{
+  "id": "b03-ten",
+  "languageId": "ru",
+  "text": "десять",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "desjatʹ"
+    },
+    {
+      "system": "stress",
+      "value": "де́сять"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈdʲesʲɪtʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "десять",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

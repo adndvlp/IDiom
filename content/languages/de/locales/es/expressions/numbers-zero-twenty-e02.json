@@ -1,0 +1,25 @@
+{
+  "expressionId": "numbers-zero-twenty-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "uno",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "uno",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[aɪ̯ns]",
+      "note": "Desliza de a hacia i en una sola sílaba.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

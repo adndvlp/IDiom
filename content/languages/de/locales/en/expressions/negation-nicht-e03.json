@@ -1,0 +1,53 @@
+{
+  "expressionId": "negation-nicht-e03",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "That is not expensive.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "that, this",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "is",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "not",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "expensive",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[nɪçt]",
+      "note": "Voiceless palatal friction, without the closure of English ch.",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "text": "[ˈtɔʏ̯ɐ]",
+      "note": "Short front vowel with rounded lips.",
+      "segmentIds": [
+        "s7"
+      ]
+    }
+  ]
+}

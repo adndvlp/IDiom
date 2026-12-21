@@ -1,0 +1,25 @@
+{
+  "expressionId": "vocab-weather-e09",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "nublado",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "nublado",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[bəˈvœlkt]",
+      "note": "Vocal anterior abierta con labios redondeados.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

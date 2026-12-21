@@ -1,0 +1,39 @@
+{
+  "expressionId": "vocab-identity-e12",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "los alemanes",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "los/las",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "alemanes",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[diː]",
+      "note": "Sostén la vocal marcada; evita convertirla en dos sílabas.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈdɔʏ̯t͡ʃən]",
+      "note": "Mantén la lengua cerca de i breve y redondea los labios.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

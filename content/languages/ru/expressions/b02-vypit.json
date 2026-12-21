@@ -1,0 +1,45 @@
+{
+  "id": "b02-vypit",
+  "languageId": "ru",
+  "text": "выпить",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "vypitʹ"
+    },
+    {
+      "system": "stress",
+      "value": "вы́пить"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈvɨpʲɪtʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "выпить",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "inf",
+        "aspect": "pf",
+        "lemma": "выпить"
+      },
+      "lemmaId": "drink"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-aspect",
+    "mn-conjugation",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

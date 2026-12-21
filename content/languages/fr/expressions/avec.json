@@ -1,0 +1,30 @@
+{
+  "id": "avec",
+  "languageId": "fr",
+  "text": "avec",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/avɛk/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "avec",
+      "kind": "word",
+      "pos": "adposition"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "tv5-final",
+    "tv5-verb-final",
+    "tv5-liaison",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

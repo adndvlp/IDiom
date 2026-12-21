@@ -1,0 +1,17 @@
+{
+  "id": "demonstrative-determiners-x01",
+  "expressionIds": [
+    "demonstrative-determiners-e27"
+  ],
+  "prerequisiteIds": [
+    "determiners-overview",
+    "articles-dative"
+  ],
+  "sourceIds": [
+    "ids-b02-articles",
+    "ids-b03-dem-determiner",
+    "ids-b03-pronouns",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

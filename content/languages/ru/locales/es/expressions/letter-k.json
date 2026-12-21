@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-k",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letra К / к (nombre: ка)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letra К / к (nombre: ка)",
+      "kind": "meaning"
+    }
+  ]
+}

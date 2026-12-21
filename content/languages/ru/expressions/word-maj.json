@@ -1,0 +1,41 @@
+{
+  "id": "word-maj",
+  "languageId": "ru",
+  "text": "май",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "maj"
+    },
+    {
+      "system": "stress",
+      "value": "май"
+    },
+    {
+      "system": "ipa",
+      "value": "[maj]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "май",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

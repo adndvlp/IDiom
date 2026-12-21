@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-uchitsja-1s",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "study",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "study",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "expressionId": "reflexive-pronouns-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "myself",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "myself",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[mɪç]",
+      "note": "Voiceless palatal friction, without the closure of English ch.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

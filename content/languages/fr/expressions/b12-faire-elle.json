@@ -1,0 +1,54 @@
+{
+  "id": "b12-faire-elle",
+  "languageId": "fr",
+  "text": "Elle fait",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ɛl fɛ/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Elle",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "role": "subject",
+        "gender": "feminine"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "fait",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-faire"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,25 @@
+{
+  "expressionId": "noun-suffixes-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "posibilidad",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "posibilidad",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈmøːklɪçkaɪ̯t]",
+      "note": "Fricción sorda palatal, sin cierre de ch.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

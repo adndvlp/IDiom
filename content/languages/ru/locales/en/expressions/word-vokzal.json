@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-vokzal",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "railway station",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "railway station",
+      "kind": "meaning"
+    }
+  ]
+}

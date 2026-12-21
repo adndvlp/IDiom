@@ -1,0 +1,131 @@
+{
+  "id": "demonstrative-determiners-e28",
+  "languageId": "de",
+  "text": "Mit diesem Auto fahre ich nach Berlin.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[mɪt ˈdiːzəm ˈaʊ̯to ˈfaːʁə ɪç naːx bɛɐ̯ˈliːn]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Mit",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "case": "dative"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "diesem",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "dative",
+        "number": "singular",
+        "gender": "neuter",
+        "function": "demonstrative"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "Auto",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "singular",
+        "case": "dative"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "fahre",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "tense": "present",
+        "verb-form": "finite",
+        "mood": "indicative"
+      }
+    },
+    {
+      "id": "s8",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s9",
+      "text": "ich",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "case": "nominative"
+      },
+      "lemmaId": "first-person-singular"
+    },
+    {
+      "id": "s10",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s11",
+      "text": "nach",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "case": "dative"
+      }
+    },
+    {
+      "id": "s12",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s13",
+      "text": "Berlin",
+      "kind": "word",
+      "pos": "proper-noun"
+    },
+    {
+      "id": "s14",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-articles",
+    "ids-b03-dem-determiner",
+    "ids-b03-pronouns",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

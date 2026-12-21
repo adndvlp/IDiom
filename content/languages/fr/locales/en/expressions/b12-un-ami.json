@@ -1,0 +1,28 @@
+{
+  "expressionId": "b12-un-ami",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "a friend",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "a",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "friend",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Keep the nasal quality of un; liaison adds /n/. A vowel close to /ɛ̃/ also occurs in some varieties."
+    }
+  ]
+}

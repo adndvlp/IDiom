@@ -1,0 +1,32 @@
+{
+  "id": "chou",
+  "languageId": "fr",
+  "text": "chou",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ʃu/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "chou",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-consonants"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

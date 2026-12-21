@@ -1,0 +1,109 @@
+{
+  "id": "b02-p-yes-i-read",
+  "languageId": "ru",
+  "text": "Да, я читаю.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Da, ja čitaju."
+    },
+    {
+      "system": "stress",
+      "value": "Да, я чита́ю."
+    },
+    {
+      "system": "ipa",
+      "value": "[da ja tɕɪˈtajʊ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[da]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ja]",
+      "segmentIds": [
+        "s4"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[tɕɪˈtajʊ]",
+      "segmentIds": [
+        "s6"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Да",
+      "kind": "word",
+      "pos": "particle"
+    },
+    {
+      "id": "s2",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "я",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "1",
+        "number": "sg",
+        "function": "subject"
+      },
+      "lemmaId": "first-person-singular"
+    },
+    {
+      "id": "s5",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s6",
+      "text": "читаю",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "1",
+        "number": "sg",
+        "lemma": "читать"
+      },
+      "lemmaId": "read-write"
+    },
+    {
+      "id": "s7",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

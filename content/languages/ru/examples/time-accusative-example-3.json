@@ -1,0 +1,16 @@
+{
+  "id": "time-accusative-example-3",
+  "expressionIds": [
+    "b03-work-tuesday",
+    "b03-work-wednesday"
+  ],
+  "prerequisiteIds": [
+    "adpositions-overview"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-case-usage",
+    "mn-direction"
+  ],
+  "revision": 1
+}

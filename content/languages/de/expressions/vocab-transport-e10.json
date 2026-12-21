@@ -1,0 +1,50 @@
+{
+  "id": "vocab-transport-e10",
+  "languageId": "de",
+  "text": "die Haltestellen",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[diː ˈhaltəˌʃtɛlən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "die",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "number": "plural",
+        "case": "nominative",
+        "definiteness": "definite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Haltestellen",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "plural",
+        "case": "nominative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "ids-b03-dative",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

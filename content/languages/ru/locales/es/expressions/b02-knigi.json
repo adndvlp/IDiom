@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-knigi",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "libros",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "libros",
+      "kind": "meaning"
+    }
+  ]
+}

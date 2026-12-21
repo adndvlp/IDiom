@@ -1,0 +1,39 @@
+{
+  "expressionId": "ask-residence-neutral",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¿Dónde vives?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "dónde",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3",
+        "s5",
+        "s7"
+      ],
+      "text": "marca de interrogación (sin traducción literal)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s9"
+      ],
+      "text": "tú",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s11"
+      ],
+      "text": "vives",
+      "kind": "meaning"
+    }
+  ]
+}

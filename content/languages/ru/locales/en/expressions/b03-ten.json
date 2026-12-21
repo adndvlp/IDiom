@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-ten",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ten",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ten",
+      "kind": "meaning"
+    }
+  ]
+}

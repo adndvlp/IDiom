@@ -1,0 +1,20 @@
+{
+  "id": "goodbye-x01",
+  "expressionIds": [
+    "goodbye-e04"
+  ],
+  "prerequisiteIds": [
+    "hello-world-overview",
+    "hello"
+  ],
+  "sourceIds": [
+    "goethe-exams",
+    "goethe-a1-speaking",
+    "ids-grammar",
+    "ids-word-order",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

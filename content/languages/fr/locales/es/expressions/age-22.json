@@ -1,0 +1,37 @@
+{
+  "expressionId": "age-22",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Tengo veintidós años.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "yo",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "tengo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "veintidós",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s6"
+      ],
+      "text": "años",
+      "kind": "meaning"
+    }
+  ]
+}

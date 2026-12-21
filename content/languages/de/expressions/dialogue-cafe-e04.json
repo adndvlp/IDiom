@@ -1,0 +1,61 @@
+{
+  "id": "dialogue-cafe-e04",
+  "languageId": "de",
+  "text": "Vier Euro fünfzig.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[fiːɐ̯ ˈɔʏ̯ʁo ˈfʏnft͡sɪç]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Vier",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Euro",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "fünfzig",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s6",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b02-a1",
+    "goethe-b02-daily",
+    "goethe-b02-practice",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

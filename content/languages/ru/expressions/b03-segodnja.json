@@ -1,0 +1,38 @@
+{
+  "id": "b03-segodnja",
+  "languageId": "ru",
+  "text": "сегодня",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "segodnja"
+    },
+    {
+      "system": "stress",
+      "value": "сего́дня"
+    },
+    {
+      "system": "ipa",
+      "value": "[sʲɪˈvodʲnʲə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "сегодня",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

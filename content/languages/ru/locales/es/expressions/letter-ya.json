@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-ya",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letra Я / я (nombre: я)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letra Я / я (nombre: я)",
+      "kind": "meaning"
+    }
+  ]
+}

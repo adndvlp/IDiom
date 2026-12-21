@@ -1,0 +1,39 @@
+{
+  "expressionId": "adverbs-degree-e04",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "warm enough",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "warm",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "enough",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[vaʁm]",
+      "note": "Reference back r; other standard realizations exist.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ɡəˈnuːk]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

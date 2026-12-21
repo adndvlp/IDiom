@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-u",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letra У / у (nombre: у)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letra У / у (nombre: у)",
+      "kind": "meaning"
+    }
+  ]
+}

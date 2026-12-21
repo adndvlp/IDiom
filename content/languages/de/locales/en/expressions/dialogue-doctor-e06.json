@@ -1,0 +1,74 @@
+{
+  "expressionId": "dialogue-doctor-e06",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Can I make an appointment for Friday?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "can",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "I",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "a (masc., acc.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "appointment",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s9"
+      ],
+      "text": "for",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s11"
+      ],
+      "text": "Friday",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s13"
+      ],
+      "text": "arrange",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɪç]",
+      "note": "Voiceless palatal friction, without the closure of English ch.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[ˈaɪ̯nən]",
+      "note": "Glide from a to i in one syllable.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-good",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "good",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "good",
+      "kind": "meaning"
+    }
+  ]
+}

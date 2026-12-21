@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-lightblue",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "light blue",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "light blue",
+      "kind": "meaning"
+    }
+  ]
+}

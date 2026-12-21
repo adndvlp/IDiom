@@ -1,0 +1,60 @@
+{
+  "id": "yes-please",
+  "languageId": "ru",
+  "text": "Да, пожалуйста.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Da, požalujsta."
+    },
+    {
+      "system": "stress",
+      "value": "Да, пожа́луйста."
+    },
+    {
+      "system": "ipa",
+      "value": "[da pɐˈʐalʊstə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Да",
+      "kind": "word",
+      "pos": "particle"
+    },
+    {
+      "id": "s2",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "пожалуйста",
+      "kind": "word",
+      "pos": "particle"
+    },
+    {
+      "id": "s5",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian",
+    "gramota-please",
+    "gramota-comma"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

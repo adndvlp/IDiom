@@ -1,0 +1,44 @@
+{
+  "id": "b02-brat",
+  "languageId": "ru",
+  "text": "брат",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "brat"
+    },
+    {
+      "system": "stress",
+      "value": "брат"
+    },
+    {
+      "system": "ipa",
+      "value": "[brat]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "брат",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "anim"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

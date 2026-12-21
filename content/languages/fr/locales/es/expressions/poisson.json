@@ -1,0 +1,16 @@
+{
+  "expressionId": "poisson",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "pez / pescado",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "pez / pescado",
+      "kind": "meaning"
+    }
+  ]
+}

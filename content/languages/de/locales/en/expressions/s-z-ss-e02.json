@@ -1,0 +1,25 @@
+{
+  "expressionId": "s-z-ss-e02",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "water",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "water",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈvasɐ]",
+      "note": "Central vowel in a reduced r; do not force a consonantal r.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

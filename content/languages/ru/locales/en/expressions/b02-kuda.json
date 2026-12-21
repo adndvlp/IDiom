@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-kuda",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "where to",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "where to",
+      "kind": "meaning"
+    }
+  ]
+}

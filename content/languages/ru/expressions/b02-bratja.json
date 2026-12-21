@@ -1,0 +1,44 @@
+{
+  "id": "b02-bratja",
+  "languageId": "ru",
+  "text": "братья",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "bratʹja"
+    },
+    {
+      "system": "stress",
+      "value": "бра́тья"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈbratʲjə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "братья",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "number": "pl",
+        "gender": "masc",
+        "animacy": "anim"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

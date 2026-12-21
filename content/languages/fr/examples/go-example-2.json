@@ -1,0 +1,23 @@
+{
+  "id": "go-example-2",
+  "expressionIds": [
+    "greet-formal",
+    "ca-va-question"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "subject-pronouns",
+    "greet-and-ask-wellbeing"
+  ],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-aller",
+    "oqlf-liaison-required",
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,25 @@
+{
+  "expressionId": "verb-dative-e05",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "quedar bien",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "quedar bien",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈpasən]",
+      "note": "Vocal central átona breve.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

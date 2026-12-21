@@ -1,0 +1,19 @@
+{
+  "id": "basic-word-order-example-2",
+  "expressionIds": [
+    "b02-p-i-write-letter",
+    "b02-p-we-read-book"
+  ],
+  "prerequisiteIds": [
+    "sentences-overview"
+  ],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1
+}

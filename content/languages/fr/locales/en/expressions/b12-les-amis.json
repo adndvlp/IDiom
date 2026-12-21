@@ -1,0 +1,28 @@
+{
+  "expressionId": "b12-les-amis",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "the friends",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "the",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "friends",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Link /z/ into the first vowel of amis; do not pronounce a separate s."
+    }
+  ]
+}

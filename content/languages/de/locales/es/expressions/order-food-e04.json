@@ -1,0 +1,46 @@
+{
+  "expressionId": "order-food-e04",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Un agua, por favor.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "un (neutro)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "agua",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s6"
+      ],
+      "text": "por favor",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[aɪ̯n]",
+      "note": "Desliza de a a i en una sílaba.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈvasɐ]",
+      "note": "Vocal central de r reducida.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

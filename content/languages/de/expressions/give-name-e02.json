@@ -1,0 +1,90 @@
+{
+  "id": "give-name-e02",
+  "languageId": "de",
+  "text": "Hallo! Ich bin Lea.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[haˈloː ɪç bɪn ˈleːa]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Hallo",
+      "kind": "word",
+      "pos": "interjection"
+    },
+    {
+      "id": "s2",
+      "text": "!",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "Ich",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "case": "nominative"
+      },
+      "lemmaId": "first-person-singular"
+    },
+    {
+      "id": "s5",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s6",
+      "text": "bin",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "tense": "present",
+        "verb-form": "finite",
+        "mood": "indicative"
+      },
+      "lemmaId": "sein"
+    },
+    {
+      "id": "s7",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s8",
+      "text": "Lea",
+      "kind": "word",
+      "pos": "proper-noun"
+    },
+    {
+      "id": "s9",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-exams",
+    "goethe-a1-speaking",
+    "ids-grammar",
+    "ids-word-order",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

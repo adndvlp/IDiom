@@ -1,0 +1,22 @@
+{
+  "expressionId": "letter-kh",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letter Х / х (name: ха)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letter Х / х (name: ха)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[xa]",
+      "note": "IPA of the letter name; see the sound card for its contextual value."
+    }
+  ]
+}

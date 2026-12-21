@@ -1,0 +1,18 @@
+{
+  "id": "greet-and-ask-wellbeing-example-2",
+  "expressionIds": [
+    "greet-informal",
+    "reply-ok"
+  ],
+  "prerequisiteIds": [
+    "hello-world-overview"
+  ],
+  "sourceIds": [
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "oqlf-ipa"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,107 @@
+{
+  "id": "noun-dative-plural-e06",
+  "languageId": "de",
+  "text": "Wir spielen mit den Kindern.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[viːɐ̯ ˈʃpiːlən mɪt deːn ˈkɪndɐn]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Wir",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "plural",
+        "case": "nominative"
+      },
+      "lemmaId": "first-person-plural"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "spielen",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verb-form": "finite",
+        "tense": "present",
+        "mood": "indicative",
+        "person": "1",
+        "number": "plural"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "mit",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "case": "dative"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "den",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "case": "dative",
+        "number": "plural",
+        "definiteness": "definite"
+      }
+    },
+    {
+      "id": "s8",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s9",
+      "text": "Kindern",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "plural",
+        "case": "dative"
+      }
+    },
+    {
+      "id": "s10",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-nouns",
+    "ids-b02-plural",
+    "ids-b03-gender",
+    "ids-b02-mass",
+    "goethe-pronunciation",
+    "ids-b03-dative-plural"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,28 @@
+{
+  "id": "adjective-basic-e02",
+  "languageId": "de",
+  "text": "klein",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[klaɪ̯n]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "klein",
+      "kind": "word",
+      "pos": "adjective"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-adjectives",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

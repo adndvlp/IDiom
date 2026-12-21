@@ -1,0 +1,60 @@
+{
+  "id": "good-night",
+  "languageId": "fr",
+  "text": "Bonne nuit !",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/bɔn nɥi/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Bonne",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "nuit",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,25 @@
+{
+  "expressionId": "word-formation-overview-e02",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "front door",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "front door",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈhaʊ̯sˌtyːɐ̯]",
+      "note": "Sustain an ee-like tongue position with rounded lips.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

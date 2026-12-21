@@ -1,0 +1,25 @@
+{
+  "expressionId": "numbers-tens-e07",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "noventa",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "noventa",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈnɔʏ̯nt͡sɪç]",
+      "note": "Eleva la lengua hacia el paladar duro y deja salir aire sin voz; no es ch española.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "expressionId": "articles-dative-e13",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "los/las (dat.)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "los/las (dat.)",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[deːn]",
+      "note": "Mantén la duración de la vocal.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

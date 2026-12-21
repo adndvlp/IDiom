@@ -1,0 +1,19 @@
+{
+  "id": "numbers-zero-twenty-x01",
+  "expressionIds": [
+    "give-age-e02"
+  ],
+  "prerequisiteIds": [
+    "numbers-quantity-overview"
+  ],
+  "sourceIds": [
+    "rat-cardinal",
+    "rat-orthography-2024",
+    "goethe-exams",
+    "goethe-a1-speaking",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

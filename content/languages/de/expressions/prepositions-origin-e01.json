@@ -1,0 +1,46 @@
+{
+  "id": "prepositions-origin-e01",
+  "languageId": "de",
+  "text": "aus Mexiko",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[aʊ̯s ˈmɛksiko]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "aus",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "case": "dative"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Mexiko",
+      "kind": "word",
+      "pos": "proper-noun"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-prepositions",
+    "ids-b03-two-way",
+    "ids-b03-contraction",
+    "ids-b03-ab",
+    "ids-b03-prep-fixed",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

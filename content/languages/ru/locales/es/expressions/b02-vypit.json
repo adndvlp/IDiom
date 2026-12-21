@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-vypit",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "beber (cantidad completa)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "beber (cantidad completa)",
+      "kind": "meaning"
+    }
+  ]
+}

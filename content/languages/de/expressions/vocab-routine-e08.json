@@ -1,0 +1,84 @@
+{
+  "id": "vocab-routine-e08",
+  "languageId": "de",
+  "text": "Wir kaufen oft ein.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[viːɐ̯ ˈkaʊ̯fən ɔft aɪ̯n]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Wir",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "plural",
+        "case": "nominative"
+      },
+      "lemmaId": "first-person-plural"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "kaufen",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verb-form": "finite",
+        "tense": "present",
+        "mood": "indicative",
+        "person": "1",
+        "number": "plural"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "oft",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "ein",
+      "kind": "word",
+      "pos": "particle",
+      "features": {
+        "separable": "true"
+      }
+    },
+    {
+      "id": "s8",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b02-a1",
+    "goethe-b02-daily",
+    "ids-b02-plural",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

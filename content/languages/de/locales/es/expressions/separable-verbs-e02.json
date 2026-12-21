@@ -1,0 +1,25 @@
+{
+  "expressionId": "separable-verbs-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "hacer compras",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hacer compras",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈaɪ̯nkaʊ̯fən]",
+      "note": "Desliza de a a i en una sílaba.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

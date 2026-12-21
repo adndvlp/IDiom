@@ -1,0 +1,25 @@
+{
+  "expressionId": "vowel-spelling-e03",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "sentir",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "sentir",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈfyːlən]",
+      "note": "Mantén i larga con labios redondeados.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

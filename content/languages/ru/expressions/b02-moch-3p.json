@@ -1,0 +1,47 @@
+{
+  "id": "b02-moch-3p",
+  "languageId": "ru",
+  "text": "могут",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "mogut"
+    },
+    {
+      "system": "stress",
+      "value": "мо́гут"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈmoɡʊt]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "могут",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "3",
+        "number": "pl",
+        "lemma": "мочь"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

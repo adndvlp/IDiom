@@ -1,0 +1,67 @@
+{
+  "id": "prepositions-two-way-e18",
+  "languageId": "de",
+  "text": "zwischen die Häuser",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈt͡svɪʃən diː ˈhɔʏ̯zɐ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "zwischen",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "case": "accusative"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "die",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "number": "plural",
+        "case": "accusative",
+        "definiteness": "definite"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "Häuser",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "plural",
+        "case": "accusative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-prepositions",
+    "ids-b03-two-way",
+    "ids-b03-contraction",
+    "ids-b03-ab",
+    "ids-b03-prep-fixed",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,25 @@
+{
+  "expressionId": "vowels-length-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "rent",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "rent",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈmiːtə]",
+      "note": "Short unstressed central vowel, like the first vowel of about.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "grapheme-clusters-example-3",
+  "expressionIds": [
+    "poisson",
+    "poison"
+  ],
+  "prerequisiteIds": [
+    "consonants"
+  ],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation",
+    "oqlf-consonants"
+  ],
+  "revision": 1
+}

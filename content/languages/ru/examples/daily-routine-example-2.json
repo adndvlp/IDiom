@@ -1,0 +1,15 @@
+{
+  "id": "daily-routine-example-2",
+  "expressionIds": [
+    "b03-sleep-evening"
+  ],
+  "prerequisiteIds": [
+    "thematic-vocabulary-overview"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1
+}

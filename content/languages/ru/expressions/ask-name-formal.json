@@ -1,0 +1,76 @@
+{
+  "id": "ask-name-formal",
+  "languageId": "ru",
+  "text": "Как вас зовут?",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Kak vas zovut?"
+    },
+    {
+      "system": "stress",
+      "value": "Как вас зову́т?"
+    },
+    {
+      "system": "ipa",
+      "value": "[kak vas zɐˈvut]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Как",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "вас",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "acc",
+        "person": "2",
+        "number": "pl"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "зовут",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "tense": "present",
+        "person": "3",
+        "number": "pl",
+        "aspect": "impf"
+      }
+    },
+    {
+      "id": "s6",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian",
+    "cornell-address"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "formal"
+}

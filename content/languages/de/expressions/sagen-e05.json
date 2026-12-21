@@ -1,0 +1,88 @@
+{
+  "id": "sagen-e05",
+  "languageId": "de",
+  "text": "Lea erzählt eine Geschichte.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈleːa ɛɐ̯ˈt͡sɛːlt ˈaɪ̯nə ɡəˈʃɪçtə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Lea",
+      "kind": "word",
+      "pos": "proper-noun"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "erzählt",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "tense": "present",
+        "verb-form": "finite",
+        "mood": "indicative",
+        "person": "3",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "eine",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "feminine",
+        "number": "singular",
+        "case": "accusative",
+        "definiteness": "indefinite"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "Geschichte",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular",
+        "case": "accusative"
+      }
+    },
+    {
+      "id": "s8",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-verb-inflection",
+    "ids-valency",
+    "ids-word-order",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

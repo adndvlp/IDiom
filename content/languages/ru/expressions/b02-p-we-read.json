@@ -1,0 +1,85 @@
+{
+  "id": "b02-p-we-read",
+  "languageId": "ru",
+  "text": "Мы читаем.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "My čitaem."
+    },
+    {
+      "system": "stress",
+      "value": "Мы чита́ем."
+    },
+    {
+      "system": "ipa",
+      "value": "[mɨ tɕɪˈtajɪm]"
+    },
+    {
+      "system": "ipa",
+      "value": "[mɨ]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[tɕɪˈtajɪm]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Мы",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "1",
+        "number": "pl",
+        "function": "subject"
+      },
+      "lemmaId": "first-person-plural"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "читаем",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "1",
+        "number": "pl",
+        "lemma": "читать"
+      },
+      "lemmaId": "read-write"
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "jipa-russian",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

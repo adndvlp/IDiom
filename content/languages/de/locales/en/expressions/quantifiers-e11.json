@@ -1,0 +1,25 @@
+{
+  "expressionId": "quantifiers-e11",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "every",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "every",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈjeːdən]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

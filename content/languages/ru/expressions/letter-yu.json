@@ -1,0 +1,30 @@
+{
+  "id": "letter-yu",
+  "languageId": "ru",
+  "text": "ю",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ju"
+    },
+    {
+      "system": "ipa",
+      "value": "[ju]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ю",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-alphabet",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

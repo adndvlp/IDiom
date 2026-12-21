@@ -1,0 +1,38 @@
+{
+  "expressionId": "greet-informal",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Hi! How are you?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hi",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "how",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s6"
+      ],
+      "text": "things",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4",
+        "s6"
+      ],
+      "text": "How are things?",
+      "kind": "meaning"
+    }
+  ]
+}

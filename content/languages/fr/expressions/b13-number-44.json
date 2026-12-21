@@ -1,0 +1,36 @@
+{
+  "id": "b13-number-44",
+  "languageId": "fr",
+  "text": "quarante-quatre",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/kaʁɑ̃tkatʁ/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "quarante-quatre",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "44"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

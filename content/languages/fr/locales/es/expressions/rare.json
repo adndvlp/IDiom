@@ -1,0 +1,21 @@
+{
+  "expressionId": "rare",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "raro",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "raro",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Acerca el dorso de la lengua a la úvula, sin vibrar la punta."
+    }
+  ]
+}

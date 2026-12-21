@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-elles-parlent",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Ellas hablan.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ellas",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "hablan",
+      "kind": "meaning"
+    }
+  ]
+}

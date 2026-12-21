@@ -1,0 +1,39 @@
+{
+  "expressionId": "haben-present-e07",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "you have (informal plural)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "you (informal pl.)",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "have (ihr)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[iːɐ̯]",
+      "note": "Central vowel in a reduced r; do not force a consonantal r.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[haːpt]",
+      "note": "Sustain the marked vowel; avoid turning it into two syllables.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

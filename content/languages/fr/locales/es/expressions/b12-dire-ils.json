@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-dire-ils",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ellos dicen",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ellos",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "dicen",
+      "kind": "meaning"
+    }
+  ]
+}

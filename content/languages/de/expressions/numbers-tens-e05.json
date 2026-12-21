@@ -1,0 +1,33 @@
+{
+  "id": "numbers-tens-e05",
+  "languageId": "de",
+  "text": "siebzig",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈziːpt͡sɪç]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "siebzig",
+      "kind": "word",
+      "pos": "numeral"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-cardinal",
+    "rat-orthography-2024",
+    "goethe-exams",
+    "goethe-a1-speaking",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

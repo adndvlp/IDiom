@@ -1,0 +1,34 @@
+{
+  "id": "word-stress-e02",
+  "languageId": "de",
+  "text": "Person",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[pɛɐ̯ˈzoːn]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Person",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      },
+      "lemmaId": "person"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,77 @@
+{
+  "id": "b03-his-book",
+  "languageId": "ru",
+  "text": "Его книга",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Ego kniga"
+    },
+    {
+      "system": "stress",
+      "value": "Его́ кни́га"
+    },
+    {
+      "system": "ipa",
+      "value": "[jɪˈvo ˈknʲiɡə]"
+    },
+    {
+      "system": "ipa",
+      "value": "[jɪˈvo]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈknʲiɡə]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Его",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "person": "3",
+        "possessorGender": "masc",
+        "indeclinable": "yes"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "книга",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "inan",
+        "lemma": "книга"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-vy",
+    "jipa-russian",
+    "mn-declension-charts",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

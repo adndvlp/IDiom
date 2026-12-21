@@ -1,0 +1,46 @@
+{
+  "expressionId": "ordinals-e12",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "en el día sexto",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "en el (an dem)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "sexto",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "día",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈzɛkstən]",
+      "note": "Vocal central átona breve.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[taːk]",
+      "note": "Mantén la duración de la vocal.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

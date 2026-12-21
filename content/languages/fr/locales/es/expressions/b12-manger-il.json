@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-manger-il",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "él come",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "él",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "come",
+      "kind": "meaning"
+    }
+  ]
+}

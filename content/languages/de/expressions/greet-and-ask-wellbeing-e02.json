@@ -1,0 +1,124 @@
+{
+  "id": "greet-and-ask-wellbeing-e02",
+  "languageId": "de",
+  "text": "Guten Tag! Wie geht es Ihnen?",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈɡuːtən taːk viː ɡeːt ɛs ˈiːnən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Guten",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "accusative",
+        "gender": "masculine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Tag",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s4",
+      "text": "!",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s5",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s6",
+      "text": "Wie",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s7",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s8",
+      "text": "geht",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "tense": "present",
+        "verb-form": "finite",
+        "mood": "indicative",
+        "person": "3",
+        "number": "singular"
+      },
+      "lemmaId": "gehen"
+    },
+    {
+      "id": "s9",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s10",
+      "text": "es",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "case": "nominative"
+      }
+    },
+    {
+      "id": "s11",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s12",
+      "text": "Ihnen",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "dative",
+        "politeness": "formal"
+      }
+    },
+    {
+      "id": "s13",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-exams",
+    "goethe-a1-speaking",
+    "ids-grammar",
+    "ids-word-order",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "register": "formal",
+  "synthesis": null
+}

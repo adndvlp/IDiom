@@ -1,0 +1,22 @@
+{
+  "id": "like-example-3",
+  "expressionIds": [
+    "b12-nous-aimons-musique",
+    "b12-jaime-manger"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "subject-pronouns",
+    "liaison-required"
+  ],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-regular-er",
+    "cnrtl-aimer",
+    "robert-adorer",
+    "utexas-infinitive"
+  ],
+  "revision": 1
+}

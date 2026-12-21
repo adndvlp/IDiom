@@ -1,0 +1,35 @@
+{
+  "id": "vowel-spelling-e01",
+  "languageId": "de",
+  "text": "bieten",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈbiːtən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "bieten",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verb-form": "infinitive"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-b03-long",
+    "rat-b03-short",
+    "rat-b03-ss",
+    "ids-b03-stress",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

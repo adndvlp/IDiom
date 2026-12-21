@@ -1,0 +1,34 @@
+{
+  "expressionId": "b02-p-book-interesting",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "El libro es interesante.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "libro",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "interesante",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "es (cópula cero)",
+      "kind": "implicit"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈknʲiɡə ɪntʲɪˈrʲesnəjə]",
+      "note": "Lectura analítica por palabras; las partículas átonas, la asimilación y la entonación pueden variar en habla ligada. No es una grabación revisada."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "expressionId": "prepositions-dative-e05",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "for a year",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "since/for",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "a (dat.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "year",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[zaɪ̯t]",
+      "note": "Glide from a to i in one syllable.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[jaːɐ̯]",
+      "note": "Central vowel of vocalized r.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

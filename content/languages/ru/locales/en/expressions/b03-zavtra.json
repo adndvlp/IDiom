@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-zavtra",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "tomorrow",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "tomorrow",
+      "kind": "meaning"
+    }
+  ]
+}

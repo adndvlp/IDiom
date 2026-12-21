@@ -1,0 +1,39 @@
+{
+  "expressionId": "sein-present-e06",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "nosotros/as somos/estamos",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "nosotros/as",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "somos/son/estamos/están",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[viːɐ̯]",
+      "note": "Vocal central en una r reducida; no golpees la lengua como erre.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[zɪnt]",
+      "note": "La s es sonora: siente vibración durante la fricción.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

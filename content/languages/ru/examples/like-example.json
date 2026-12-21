@@ -1,0 +1,18 @@
+{
+  "id": "like-example",
+  "expressionIds": [
+    "b02-p-i-like-tea",
+    "b02-p-i-like-books"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview"
+  ],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-like-government",
+    "jipa-russian",
+    "mn-conjugation",
+    "tufs-likes"
+  ],
+  "revision": 1
+}

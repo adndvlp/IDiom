@@ -1,0 +1,25 @@
+{
+  "expressionId": "articles-dative-e06",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "a (dat.)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "a (dat.)",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈaɪ̯nɐ]",
+      "note": "Central vowel of vocalized r.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

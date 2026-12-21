@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-thousand",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "one thousand",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "one thousand",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "vent",
+  "languageId": "fr",
+  "text": "vent",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/vɑ̃/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "vent",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-consonants",
+    "oqlf-vowels",
+    "oqlf-articulation"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

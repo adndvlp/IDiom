@@ -1,0 +1,46 @@
+{
+  "expressionId": "adverbs-time-e07",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Mañana trabajo.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "mañana (día siguiente)",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "trabajo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "yo",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈmɔʁɡən]",
+      "note": "Vocal central átona breve.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈaʁbaɪ̯tə]",
+      "note": "Desliza de a a i en una sílaba.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

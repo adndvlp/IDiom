@@ -1,0 +1,28 @@
+{
+  "id": "letter-w",
+  "languageId": "fr",
+  "text": "W",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/dublə ve/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "W",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-alphabet",
+    "alphabet-crosscheck",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

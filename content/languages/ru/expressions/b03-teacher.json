@@ -1,0 +1,44 @@
+{
+  "id": "b03-teacher",
+  "languageId": "ru",
+  "text": "учитель",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "učitelʹ"
+    },
+    {
+      "system": "stress",
+      "value": "учи́тель"
+    },
+    {
+      "system": "ipa",
+      "value": "[ʊˈtɕitʲɪlʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "учитель",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "anim",
+        "lemma": "учитель"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "definite-articles-example-3",
+  "expressionIds": [
+    "b12-jaime-the"
+  ],
+  "prerequisiteIds": [
+    "determiners-overview",
+    "noun-gender",
+    "elision",
+    "like"
+  ],
+  "sourceIds": [
+    "utexas-determiners",
+    "utexas-definite",
+    "utexas-indefinite",
+    "oqlf-elision",
+    "oqlf-liaison-required",
+    "oqlf-ipa",
+    "utexas-verbs",
+    "utexas-subjects",
+    "utexas-regular-er",
+    "cnrtl-aimer",
+    "robert-adorer",
+    "utexas-infinitive"
+  ],
+  "revision": 1
+}

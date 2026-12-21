@@ -1,0 +1,47 @@
+{
+  "id": "b02-hotet-1s",
+  "languageId": "ru",
+  "text": "хочу",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "xoču"
+    },
+    {
+      "system": "stress",
+      "value": "хочу́"
+    },
+    {
+      "system": "ipa",
+      "value": "[xɐˈtɕu]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "хочу",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "1",
+        "number": "sg",
+        "lemma": "хотеть"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

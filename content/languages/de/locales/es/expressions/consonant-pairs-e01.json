@@ -1,0 +1,25 @@
+{
+  "expressionId": "consonant-pairs-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "florero",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "florero",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈvaːzə]",
+      "note": "E átona central y corta, no e española plena.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

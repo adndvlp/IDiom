@@ -1,0 +1,8 @@
+{
+  "exampleId": "like-example",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Ejemplo: Мне нравится чай. / Мне нравятся книги.",
+  "explanation": "Нравится concuerda con чай; нравятся con книги. Люблю concuerda con я, no con el objeto."
+}

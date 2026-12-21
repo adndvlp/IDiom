@@ -1,0 +1,16 @@
+{
+  "expressionId": "b13-pardon-question",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Sorry?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "sorry",
+      "kind": "meaning"
+    }
+  ]
+}

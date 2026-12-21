@@ -1,0 +1,53 @@
+{
+  "id": "goodbye-e02",
+  "languageId": "de",
+  "text": "Auf Wiedersehen!",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[aʊ̯f ˈviːdɐzeːən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Auf",
+      "kind": "word",
+      "pos": "adposition"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Wiedersehen",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s4",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-exams",
+    "goethe-a1-speaking",
+    "ids-grammar",
+    "ids-word-order",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

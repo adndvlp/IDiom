@@ -1,0 +1,82 @@
+{
+  "id": "b02-p-they-students",
+  "languageId": "ru",
+  "text": "Они студенты.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Oni studenty."
+    },
+    {
+      "system": "stress",
+      "value": "Они́ студе́нты."
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐˈnʲi stʊˈdʲentɨ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐˈnʲi]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[stʊˈdʲentɨ]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Они",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "3",
+        "number": "pl",
+        "function": "subject"
+      },
+      "lemmaId": "third-person-plural"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "студенты",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "number": "pl",
+        "gender": "masc",
+        "animacy": "anim",
+        "function": "nominal-predicate"
+      }
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "jipa-russian",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

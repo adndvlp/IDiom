@@ -1,0 +1,19 @@
+{
+  "id": "formal-vy-example-3",
+  "expressionIds": [
+    "b02-p-vy-midcase"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview",
+    "second-person-singular",
+    "second-person-plural"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-vy",
+    "jipa-russian",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1
+}

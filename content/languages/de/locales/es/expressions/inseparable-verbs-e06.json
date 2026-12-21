@@ -1,0 +1,25 @@
+{
+  "expressionId": "inseparable-verbs-e06",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "romperse/romper",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "romper(se)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[t͡sɛɐ̯ˈbʁɛçən]",
+      "note": "Fricción sorda palatal, sin cierre de ch.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

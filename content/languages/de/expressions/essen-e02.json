@@ -1,0 +1,39 @@
+{
+  "id": "essen-e02",
+  "languageId": "de",
+  "text": "isst",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ɪst]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "isst",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "number": "singular",
+        "tense": "present",
+        "verb-form": "finite",
+        "mood": "indicative"
+      },
+      "lemmaId": "essen"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-verb-inflection",
+    "ids-valency",
+    "ids-word-order",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

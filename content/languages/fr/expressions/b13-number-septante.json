@@ -1,0 +1,37 @@
+{
+  "id": "b13-number-septante",
+  "languageId": "fr",
+  "text": "septante",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/sɛptɑ̃t/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "septante",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "70"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa",
+    "academy-regional-numbers"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-american-f",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "American woman",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "American woman",
+      "kind": "meaning"
+    }
+  ]
+}

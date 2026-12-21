@@ -1,0 +1,15 @@
+{
+  "id": "because-example",
+  "expressionIds": [
+    "b03-reason-read"
+  ],
+  "prerequisiteIds": [
+    "conjunctions-overview"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-conjunctions",
+    "mn-index"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "pardon",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Perdone.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "perdone",
+      "kind": "meaning"
+    }
+  ]
+}

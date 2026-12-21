@@ -1,0 +1,39 @@
+{
+  "expressionId": "verb-reflexive-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "darse prisa",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "se",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "darse prisa (con sich)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[zɪç]",
+      "note": "Fricción sorda palatal, sin cierre de ch.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[bəˈaɪ̯lən]",
+      "note": "Desliza de a a i en una sílaba.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

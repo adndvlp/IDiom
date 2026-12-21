@@ -1,0 +1,41 @@
+{
+  "id": "word-ugolsoft",
+  "languageId": "ru",
+  "text": "уголь",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ugolʹ"
+    },
+    {
+      "system": "stress",
+      "value": "у́голь"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈuɡəlʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "уголь",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

@@ -1,0 +1,22 @@
+{
+  "id": "say-example-1",
+  "expressionIds": [
+    "b12-elle-dit-bonjour",
+    "bonjour"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "subject-pronouns",
+    "greet-and-ask-wellbeing"
+  ],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-dire",
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction"
+  ],
+  "revision": 1
+}

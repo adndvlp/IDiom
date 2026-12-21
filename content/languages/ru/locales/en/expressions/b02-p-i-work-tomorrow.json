@@ -1,0 +1,36 @@
+{
+  "expressionId": "b02-p-i-work-tomorrow",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "I am working tomorrow.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "I",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "work",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "tomorrow",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ja rɐˈbotəjʊ ˈzaftrə]",
+      "note": "Analytic word-by-word reading; unstressed particles, assimilation and intonation may vary in connected speech. Not a reviewed recording."
+    }
+  ]
+}

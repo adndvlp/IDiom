@@ -1,0 +1,25 @@
+{
+  "expressionId": "vocab-health-e11",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "fiebre",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "fiebre",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈfiːbɐ]",
+      "note": "Vocal central de r reducida.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

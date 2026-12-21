@@ -1,0 +1,28 @@
+{
+  "id": "dialogue-family-x01",
+  "expressionIds": [
+    "dialogue-family-e01",
+    "dialogue-family-e02",
+    "dialogue-family-e03",
+    "vocab-family-e14",
+    "dialogue-family-e04",
+    "dialogue-family-e05",
+    "dialogue-family-e06",
+    "vocab-routine-e09"
+  ],
+  "prerequisiteIds": [
+    "dialogues-overview",
+    "vocab-family",
+    "preferences",
+    "vocab-routine",
+    "adverbs-frequency",
+    "possessive-determiners"
+  ],
+  "sourceIds": [
+    "goethe-b02-a1",
+    "goethe-b02-daily",
+    "goethe-b02-practice",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

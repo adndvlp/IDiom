@@ -1,0 +1,16 @@
+{
+  "expressionId": "fin",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "fin (sustantivo)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "fin (sustantivo)",
+      "kind": "meaning"
+    }
+  ]
+}

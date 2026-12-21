@@ -1,0 +1,22 @@
+{
+  "expressionId": "welcome",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¡De nada!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "de nada",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "pa-ZHÁ-lu-sta",
+      "note": "ZH representa [ʐ], fricativa sonora; no es la j española."
+    }
+  ]
+}

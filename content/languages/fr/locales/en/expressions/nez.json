@@ -1,0 +1,16 @@
+{
+  "expressionId": "nez",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "nose",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "nose",
+      "kind": "meaning"
+    }
+  ]
+}

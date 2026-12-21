@@ -1,0 +1,45 @@
+{
+  "id": "b03-voda",
+  "languageId": "ru",
+  "text": "вода",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "voda"
+    },
+    {
+      "system": "stress",
+      "value": "вода́"
+    },
+    {
+      "system": "ipa",
+      "value": "[vɐˈda]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "вода",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "inan",
+        "lemma": "вода"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-coffee",
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

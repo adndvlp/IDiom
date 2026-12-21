@@ -1,0 +1,95 @@
+{
+  "id": "numbers-tens-e14",
+  "languageId": "de",
+  "text": "Lea ist vierunddreißig Jahre alt.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈleːa ɪst ˈfiːɐ̯ʊntˌdʁaɪ̯sɪç ˈjaːʁə alt]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Lea",
+      "kind": "word",
+      "pos": "proper-noun"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "ist",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "tense": "present",
+        "verb-form": "finite",
+        "mood": "indicative"
+      },
+      "lemmaId": "sein"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "vierunddreißig",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "Jahre",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "plural",
+        "case": "accusative"
+      }
+    },
+    {
+      "id": "s8",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s9",
+      "text": "alt",
+      "kind": "word",
+      "pos": "adjective"
+    },
+    {
+      "id": "s10",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-cardinal",
+    "rat-orthography-2024",
+    "goethe-exams",
+    "goethe-a1-speaking",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

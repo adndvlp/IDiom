@@ -1,0 +1,16 @@
+{
+  "expressionId": "article-nom-def-n",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "the (neuter)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "the (neut.)",
+      "kind": "function"
+    }
+  ]
+}

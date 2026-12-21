@@ -1,0 +1,69 @@
+{
+  "id": "vocab-people-e19",
+  "languageId": "de",
+  "text": "Lea ist Ärztin.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈleːa ɪst ˈɛʁt͡stɪn]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Lea",
+      "kind": "word",
+      "pos": "proper-noun"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "ist",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "tense": "present",
+        "verb-form": "finite",
+        "mood": "indicative"
+      },
+      "lemmaId": "sein"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "Ärztin",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s6",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b02-a1",
+    "goethe-b02-daily",
+    "ids-b02-plural",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

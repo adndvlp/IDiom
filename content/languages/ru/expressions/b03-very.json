@@ -1,0 +1,38 @@
+{
+  "id": "b03-very",
+  "languageId": "ru",
+  "text": "очень",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "očenʹ"
+    },
+    {
+      "system": "stress",
+      "value": "о́чень"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈotɕɪnʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "очень",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

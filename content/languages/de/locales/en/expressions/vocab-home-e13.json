@@ -1,0 +1,39 @@
+{
+  "expressionId": "vocab-home-e13",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "the doors",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "the (pl.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "doors",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[diː]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈtyːʁən]",
+      "note": "Sustain an ee-like tongue position with rounded lips.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

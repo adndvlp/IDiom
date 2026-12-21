@@ -1,0 +1,46 @@
+{
+  "expressionId": "ask-directions-e05",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "hasta el semáforo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hasta",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "a la (zu der)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "semáforo",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[t͡suːɐ̯]",
+      "note": "Suelta t directamente en s, sin vocal intermedia.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[ˈampəl]",
+      "note": "Vocal central átona breve.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

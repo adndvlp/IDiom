@@ -1,0 +1,25 @@
+{
+  "expressionId": "vocab-identity-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Alemania",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Alemania",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈdɔʏ̯t͡ʃlant]",
+      "note": "Mantén la lengua cerca de i breve y redondea los labios.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

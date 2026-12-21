@@ -1,0 +1,37 @@
+{
+  "id": "articles-accusative-e06",
+  "languageId": "de",
+  "text": "die",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[diː]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "die",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "feminine",
+        "number": "singular",
+        "case": "accusative",
+        "definiteness": "definite"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-articles",
+    "ids-b02-possessive",
+    "ids-b02-zero",
+    "ids-b02-mass",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

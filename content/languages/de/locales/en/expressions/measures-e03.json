@@ -1,0 +1,39 @@
+{
+  "expressionId": "measures-e03",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "three kilometres",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "three",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "kilometre",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[dʁaɪ̯]",
+      "note": "Glide from a to i in one syllable.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[kiloˈmeːtɐ]",
+      "note": "Central vowel of vocalized r.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

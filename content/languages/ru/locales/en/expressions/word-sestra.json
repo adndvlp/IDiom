@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-sestra",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "sister",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "sister",
+      "kind": "meaning"
+    }
+  ]
+}

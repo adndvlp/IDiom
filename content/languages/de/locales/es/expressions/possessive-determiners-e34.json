@@ -1,0 +1,25 @@
+{
+  "expressionId": "possessive-determiners-e34",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "nuestra",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "nuestra",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈʊnzəʁə]",
+      "note": "Vocal central átona breve.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

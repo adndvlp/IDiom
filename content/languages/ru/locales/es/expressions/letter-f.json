@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-f",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letra Ф / ф (nombre: эф)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letra Ф / ф (nombre: эф)",
+      "kind": "meaning"
+    }
+  ]
+}

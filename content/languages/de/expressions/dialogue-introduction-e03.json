@@ -1,0 +1,91 @@
+{
+  "id": "dialogue-introduction-e03",
+  "languageId": "de",
+  "text": "Ja, ich lerne Deutsch.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[jaː ɪç ˈlɛʁnə dɔʏ̯t͡ʃ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Ja",
+      "kind": "word",
+      "pos": "particle"
+    },
+    {
+      "id": "s2",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "ich",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "case": "nominative"
+      },
+      "lemmaId": "first-person-singular"
+    },
+    {
+      "id": "s5",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s6",
+      "text": "lerne",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "tense": "present",
+        "verb-form": "finite",
+        "mood": "indicative"
+      }
+    },
+    {
+      "id": "s7",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s8",
+      "text": "Deutsch",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s9",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-a1-speaking",
+    "goethe-exams",
+    "cefr-cv-2020",
+    "goethe-a1-formulas",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,39 @@
+{
+  "expressionId": "wh-questions-e05",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "When are you coming?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "when",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "come",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "you (sg.)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[duː]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

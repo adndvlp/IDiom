@@ -1,0 +1,22 @@
+{
+  "expressionId": "b02-vy",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ustedes / vosotros / usted",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ustedes / vosotros / usted",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[vɨ]",
+      "note": "Mantén [ɨ] y distingue [v] de [b]."
+    }
+  ]
+}

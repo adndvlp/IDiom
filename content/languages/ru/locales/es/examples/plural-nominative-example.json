@@ -1,0 +1,8 @@
+{
+  "exampleId": "plural-nominative-example",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Ejemplo: Это стол. / Это столы.",
+  "explanation": "Стол → столы, книга → книги, окно → окна. El acento puede moverse y el tema puede cambiar."
+}

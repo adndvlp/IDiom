@@ -1,0 +1,38 @@
+{
+  "id": "b03-horosho",
+  "languageId": "ru",
+  "text": "хорошо",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "xorošo"
+    },
+    {
+      "system": "stress",
+      "value": "хорошо́"
+    },
+    {
+      "system": "ipa",
+      "value": "[xərɐˈʂo]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "хорошо",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

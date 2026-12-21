@@ -1,0 +1,45 @@
+{
+  "id": "b03-russian-person-f",
+  "languageId": "ru",
+  "text": "русская",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "russkaja"
+    },
+    {
+      "system": "stress",
+      "value": "ру́сская"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈruskəjə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "русская",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "anim",
+        "lemma": "русская"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

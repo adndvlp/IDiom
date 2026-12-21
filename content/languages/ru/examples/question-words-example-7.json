@@ -1,0 +1,17 @@
+{
+  "id": "question-words-example-7",
+  "expressionIds": [
+    "b02-p-why-no-work",
+    "b02-p-because-study"
+  ],
+  "prerequisiteIds": [
+    "polarity-questions-overview"
+  ],
+  "sourceIds": [
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1
+}

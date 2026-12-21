@@ -1,0 +1,88 @@
+{
+  "id": "subject-agreement-e03",
+  "languageId": "de",
+  "text": "Heute lernt ihr Deutsch.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈhɔʏ̯tə lɛʁnt iːɐ̯ dɔʏ̯t͡ʃ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Heute",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "lernt",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "tense": "present",
+        "verb-form": "finite",
+        "mood": "indicative",
+        "person": "2",
+        "number": "plural"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "ihr",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "2",
+        "number": "plural",
+        "case": "nominative",
+        "politeness": "informal"
+      },
+      "lemmaId": "second-person-plural"
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "Deutsch",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s8",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-word-order",
+    "ids-subject",
+    "ids-verb-inflection",
+    "ids-predicative",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "register": "informal",
+  "synthesis": null
+}

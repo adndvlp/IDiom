@@ -1,0 +1,46 @@
+{
+  "expressionId": "measures-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "a kilo of apples",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "a (neut.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "kilo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "apples",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[aɪ̯n]",
+      "note": "Glide from a to i in one syllable.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈkiːlo]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "expressionId": "b02-vy",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "you (plural or polite singular)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "you (plural or polite singular)",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[vɨ]",
+      "note": "Keep [ɨ] and distinguish [v] from [b]."
+    }
+  ]
+}

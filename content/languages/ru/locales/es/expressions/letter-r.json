@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-r",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letra Р / р (nombre: эр)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letra Р / р (nombre: эр)",
+      "kind": "meaning"
+    }
+  ]
+}

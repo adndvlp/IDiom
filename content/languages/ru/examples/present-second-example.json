@@ -1,0 +1,18 @@
+{
+  "id": "present-second-example",
+  "expressionIds": [
+    "b02-p-i-speak",
+    "b02-p-we-speak"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "infinitives"
+  ],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-aspect",
+    "mn-conjugation"
+  ],
+  "revision": 1
+}

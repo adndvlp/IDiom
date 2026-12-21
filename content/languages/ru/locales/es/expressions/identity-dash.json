@@ -1,0 +1,28 @@
+{
+  "expressionId": "identity-dash",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Anna es estudiante.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Anna",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "estudiante",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "Cópula presente no expresada.",
+      "kind": "implicit"
+    }
+  ]
+}

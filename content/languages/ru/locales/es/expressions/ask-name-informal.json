@@ -1,0 +1,35 @@
+{
+  "expressionId": "ask-name-informal",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¿Cómo te llamas?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cómo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "a ti",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "llaman",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "Sujeto humano inespecífico no expreso: «(ellos) llaman».",
+      "kind": "implicit"
+    }
+  ]
+}

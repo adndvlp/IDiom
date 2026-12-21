@@ -1,0 +1,8 @@
+{
+  "exampleId": "sentence-stress-x01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Are you travelling to Berlin today? / No, I am travelling to Berlin tomorrow.",
+  "explanation": "In Ich fahre morgen nach Berlin, stress morgen to correct the day and Berlin to correct the destination. Not every word is equally prominent. Segmental readings do not encode a full pitch contour."
+}

@@ -1,0 +1,25 @@
+{
+  "expressionId": "diphthongs-e02",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "house",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "house",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[haʊ̯s]",
+      "note": "Glide from a toward u in one syllable.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

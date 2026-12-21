@@ -1,0 +1,118 @@
+{
+  "id": "ask-residence-neutral",
+  "languageId": "fr",
+  "text": "Où est-ce que tu habites ?",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/u ɛskə ty abit/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Où",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "est",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      }
+    },
+    {
+      "id": "s4",
+      "text": "-",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s5",
+      "text": "ce",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "role": "subject"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "que",
+      "kind": "word",
+      "pos": "conjunction"
+    },
+    {
+      "id": "s8",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s9",
+      "text": "tu",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "role": "subject"
+      }
+    },
+    {
+      "id": "s10",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s11",
+      "text": "habites",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      }
+    },
+    {
+      "id": "s12",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s13",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "informal",
+  "synthesis": null
+}

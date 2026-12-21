@@ -1,0 +1,25 @@
+{
+  "expressionId": "script-sounds-overview-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "German",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "German",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[dɔʏ̯t͡ʃ]",
+      "note": "Use a short, relaxed front vowel with rounded lips.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

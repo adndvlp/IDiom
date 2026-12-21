@@ -1,0 +1,8 @@
+{
+  "exampleId": "intro-dialogue-example-2",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "First meeting: familiar address",
+  "explanation": "A greets (1); B answers (2); A replies (3) and asks the name (4); B introduces themself (5); A asks age (6); B answers (7); A asks where they live (8); B answers (9); A says goodbye (10). Tu is maintained throughout."
+}

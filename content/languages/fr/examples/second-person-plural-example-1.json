@@ -1,0 +1,20 @@
+{
+  "id": "second-person-plural-example-1",
+  "expressionIds": [
+    "b12-vous-habitez",
+    "b12-vous-parlez"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview",
+    "subject-pronouns",
+    "give-residence"
+  ],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-pronouns",
+    "oqlf-ipa",
+    "utexas-regular-er",
+    "oqlf-liaison-required"
+  ],
+  "revision": 1
+}

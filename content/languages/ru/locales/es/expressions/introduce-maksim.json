@@ -1,0 +1,28 @@
+{
+  "expressionId": "introduce-maksim",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Él es Maksim.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "esto / esta persona",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "Maksim",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "Cópula presente no expresada.",
+      "kind": "implicit"
+    }
+  ]
+}

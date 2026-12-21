@@ -1,0 +1,25 @@
+{
+  "expressionId": "adverbs-direction-e07",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "hacia arriba",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hacia arriba (alejándose)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[hɪˈnaʊ̯f]",
+      "note": "Desliza de a a u en una sílaba.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

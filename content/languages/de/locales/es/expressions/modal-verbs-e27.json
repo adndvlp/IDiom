@@ -1,0 +1,32 @@
+{
+  "expressionId": "modal-verbs-e27",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ello tiene permiso",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ello (neutro)",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "puedo/puede (permiso)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[daʁf]",
+      "note": "R posterior de referencia; hay otras realizaciones estándar.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

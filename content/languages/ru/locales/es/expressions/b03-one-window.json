@@ -1,0 +1,29 @@
+{
+  "expressionId": "b03-one-window",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "una ventana",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "uno",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "ventana",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɐdˈno ɐkˈno]",
+      "note": "Lectura analítica por palabras: la reducción, la asimilación y la entonación de habla ligada pueden variar. No es audio revisado."
+    }
+  ]
+}

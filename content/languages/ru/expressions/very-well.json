@@ -1,0 +1,56 @@
+{
+  "id": "very-well",
+  "languageId": "ru",
+  "text": "Очень хорошо.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Očenʹ xorošo."
+    },
+    {
+      "system": "stress",
+      "value": "О́чень хорошо́."
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈotɕɪnʲ xərɐˈʂo]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Очень",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "хорошо",
+      "kind": "word",
+      "pos": "adverb",
+      "features": {
+        "function": "predicative"
+      }
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

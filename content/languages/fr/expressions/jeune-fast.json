@@ -1,0 +1,33 @@
+{
+  "id": "jeune-fast",
+  "languageId": "fr",
+  "text": "jeûne",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ʒøn/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "jeûne",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

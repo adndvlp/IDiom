@@ -1,0 +1,79 @@
+{
+  "id": "ask-name-e01",
+  "languageId": "de",
+  "text": "Wie heißt du?",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[viː haɪ̯st duː]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Wie",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "heißt",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "tense": "present",
+        "verb-form": "finite",
+        "mood": "indicative",
+        "person": "2",
+        "number": "singular"
+      },
+      "lemmaId": "heissen"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "du",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "case": "nominative",
+        "politeness": "informal"
+      },
+      "lemmaId": "second-person-singular"
+    },
+    {
+      "id": "s6",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-exams",
+    "goethe-a1-speaking",
+    "ids-grammar",
+    "ids-word-order",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation",
+    "ids-verb-inflection",
+    "ids-valency",
+    "rat-s",
+    "cefr-cv-2020"
+  ],
+  "register": "informal",
+  "synthesis": null
+}

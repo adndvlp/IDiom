@@ -1,0 +1,24 @@
+{
+  "id": "be-identity-example-3",
+  "expressionIds": [
+    "b12-on-est-prets",
+    "b12-nous-sommes-prets"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "subject-pronouns",
+    "first-person-plural"
+  ],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-etre",
+    "utexas-cest",
+    "utexas-pronouns",
+    "utexas-impersonal",
+    "oqlf-on",
+    "utexas-aller"
+  ],
+  "revision": 1
+}

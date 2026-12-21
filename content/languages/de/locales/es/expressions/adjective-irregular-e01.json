@@ -1,0 +1,25 @@
+{
+  "expressionId": "adjective-irregular-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "bueno",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "bueno",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɡuːt]",
+      "note": "Mantén la duración de la vocal.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "b03-whole-n",
+  "languageId": "ru",
+  "text": "всё",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "vsë"
+    },
+    {
+      "system": "stress",
+      "value": "всё"
+    },
+    {
+      "system": "ipa",
+      "value": "[fsʲo]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "всё",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nom",
+        "gender": "neut",
+        "number": "sg",
+        "lemma": "весь"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

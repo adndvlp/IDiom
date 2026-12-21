@@ -1,0 +1,20 @@
+{
+  "id": "interjections-overview-example-2",
+  "expressionIds": [
+    "attention-question",
+    "yes-please"
+  ],
+  "prerequisiteIds": [
+    "hello-world-overview"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "cornell-address",
+    "cornell-grammar",
+    "gramota-apology",
+    "gramota-comma",
+    "gramota-please",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

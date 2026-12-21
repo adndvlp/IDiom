@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-zhuk",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "beetle",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "beetle",
+      "kind": "meaning"
+    }
+  ]
+}

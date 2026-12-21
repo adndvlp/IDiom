@@ -1,0 +1,23 @@
+{
+  "expressionId": "see-tomorrow",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¡Hasta mañana!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "a/en",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "mañana",
+      "kind": "meaning"
+    }
+  ]
+}

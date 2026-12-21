@@ -1,0 +1,22 @@
+{
+  "id": "pronouns-overview-example",
+  "expressionIds": [
+    "name-short",
+    "b02-p-i-studentka"
+  ],
+  "prerequisiteIds": [
+    "hello-world-overview"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "cornell-address",
+    "cornell-grammar",
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-gender",
+    "mn-nominal",
+    "mn-pronouns"
+  ],
+  "revision": 1
+}

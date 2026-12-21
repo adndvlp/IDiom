@@ -1,0 +1,17 @@
+{
+  "id": "existential-sentences-example",
+  "expressionIds": [
+    "b02-p-here-book",
+    "b02-p-no-book-here"
+  ],
+  "prerequisiteIds": [
+    "sentences-overview"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-index",
+    "mn-negative-possession",
+    "mn-nominal"
+  ],
+  "revision": 1
+}

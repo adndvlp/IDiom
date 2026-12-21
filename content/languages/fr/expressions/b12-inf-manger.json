@@ -1,0 +1,33 @@
+{
+  "id": "b12-inf-manger",
+  "languageId": "fr",
+  "text": "manger",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/mɑ̃ʒe/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "manger",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "infinitive"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-spelling-er"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

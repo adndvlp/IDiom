@@ -1,0 +1,45 @@
+{
+  "id": "b03-daughter",
+  "languageId": "ru",
+  "text": "дочь",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "dočʹ"
+    },
+    {
+      "system": "stress",
+      "value": "дочь"
+    },
+    {
+      "system": "ipa",
+      "value": "[dotɕ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "дочь",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "anim",
+        "lemma": "дочь"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-family-animacy",
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

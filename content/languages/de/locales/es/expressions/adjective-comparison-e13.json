@@ -1,0 +1,25 @@
+{
+  "expressionId": "adjective-comparison-e13",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ruidoso",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ruidoso",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[laʊ̯t]",
+      "note": "Desliza de a a u en una sílaba.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "expressionId": "b03-whole-day",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "todo el día",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "todo",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "día",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[vʲesʲ dʲenʲ]",
+      "note": "Lectura analítica por palabras: la reducción, la asimilación y la entonación de habla ligada pueden variar. No es audio revisado."
+    }
+  ]
+}

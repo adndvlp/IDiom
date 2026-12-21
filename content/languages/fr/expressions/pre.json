@@ -1,0 +1,33 @@
+{
+  "id": "pre",
+  "languageId": "fr",
+  "text": "pré",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/pʁe/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "pré",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

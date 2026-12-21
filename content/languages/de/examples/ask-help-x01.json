@@ -1,0 +1,17 @@
+{
+  "id": "ask-help-x01",
+  "expressionIds": [
+    "ask-help-e02"
+  ],
+  "prerequisiteIds": [
+    "daily-expressions-overview",
+    "modal-verbs"
+  ],
+  "sourceIds": [
+    "goethe-b02-a1",
+    "goethe-b02-practice",
+    "ids-b02-modal",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

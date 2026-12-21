@@ -1,0 +1,16 @@
+{
+  "id": "vowel-reduction-example-2",
+  "expressionIds": [
+    "word-vesna",
+    "word-sestra"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "word-stress"
+  ],
+  "sourceIds": [
+    "bucknell-pronunciation",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

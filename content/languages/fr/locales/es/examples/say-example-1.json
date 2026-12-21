@@ -1,0 +1,8 @@
+{
+  "exampleId": "say-example-1",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Decir un saludo",
+  "explanation": "Elle dit bonjour retoma el saludo de B1.1; dire indica qué se dice."
+}

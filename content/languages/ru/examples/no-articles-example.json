@@ -1,0 +1,18 @@
+{
+  "id": "no-articles-example",
+  "expressionIds": [
+    "b02-p-i-read-book"
+  ],
+  "prerequisiteIds": [
+    "determiners-overview"
+  ],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1
+}

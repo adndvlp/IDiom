@@ -1,0 +1,130 @@
+{
+  "id": "b02-p-vy-have-dictionary",
+  "languageId": "ru",
+  "text": "У вас есть словарь?",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "U vas estʹ slovarʹ?"
+    },
+    {
+      "system": "stress",
+      "value": "У вас есть слова́рь?"
+    },
+    {
+      "system": "ipa",
+      "value": "[ʊ vas jesʲtʲ slɐˈvarʲ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ʊ]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[vas]",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[jesʲtʲ]",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[slɐˈvarʲ]",
+      "segmentIds": [
+        "s7"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "У",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "government": "gen"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "вас",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "gen",
+        "person": "2",
+        "number": "pl",
+        "function": "possessor"
+      },
+      "lemmaId": "second-person-plural"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "есть",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "lemma": "быть",
+        "tense": "present",
+        "function": "existential"
+      },
+      "lemmaId": "byt"
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "словарь",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inan",
+        "function": "existent-entity"
+      }
+    },
+    {
+      "id": "s8",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-gender",
+    "mn-index",
+    "mn-negative-possession"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "formal"
+}

@@ -1,0 +1,25 @@
+{
+  "expressionId": "vocab-clothes-e12",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "white",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "white",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[vaɪ̯s]",
+      "note": "Glide from a to i in one syllable.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

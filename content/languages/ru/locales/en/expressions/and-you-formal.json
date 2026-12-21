@@ -1,0 +1,35 @@
+{
+  "expressionId": "and-you-formal",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "And you?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "and / but",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "at / with (+ genitive)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "you (genitive)",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "The preceding question is recovered from context.",
+      "kind": "implicit"
+    }
+  ]
+}

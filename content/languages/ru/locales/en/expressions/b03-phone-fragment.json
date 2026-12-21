@@ -1,0 +1,57 @@
+{
+  "expressionId": "b03-phone-fragment",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Zero three seven, two five eight (fictional fragment).",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "zero",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "three",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "seven",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s9"
+      ],
+      "text": "two",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s11"
+      ],
+      "text": "five",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s13"
+      ],
+      "text": "eight",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[nolʲ trʲi sʲemʲ dva pʲatʲ ˈvosʲɪmʲ]",
+      "note": "Analytic word-by-word reading: connected-speech reduction, assimilation and intonation may vary. This is not reviewed audio."
+    }
+  ]
+}

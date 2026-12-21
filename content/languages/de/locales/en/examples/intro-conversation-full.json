@@ -1,0 +1,8 @@
+{
+  "exampleId": "intro-conversation-full",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Introduce yourself and ask for repetition",
+  "explanation": "Turns 1, 3, 5, 7, 9, 11, 13 and 15: Lea; 2, 4, 6, 8, 10, 12, 14 and 16: Andrés. Turn 13 repeats turn 11 with its own occurrence ID. Check: Andrés, 22, from Mexico, lives in Mexico. Rephrase with different fictional details."
+}

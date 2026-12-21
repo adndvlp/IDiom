@@ -1,0 +1,18 @@
+{
+  "id": "preferences-x03",
+  "expressionIds": [
+    "preferences-e03"
+  ],
+  "prerequisiteIds": [
+    "daily-expressions-overview",
+    "moegen",
+    "adverbs-manner"
+  ],
+  "sourceIds": [
+    "goethe-b02-a1",
+    "goethe-b02-practice",
+    "ids-b02-modal",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

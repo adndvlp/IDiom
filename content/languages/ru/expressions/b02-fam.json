@@ -1,0 +1,45 @@
+{
+  "id": "b02-fam",
+  "languageId": "ru",
+  "text": "фамилия",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "familija"
+    },
+    {
+      "system": "stress",
+      "value": "фами́лия"
+    },
+    {
+      "system": "ipa",
+      "value": "[fɐˈmʲilʲɪjə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "фамилия",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "inan"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-patronymics",
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

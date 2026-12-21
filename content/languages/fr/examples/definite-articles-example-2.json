@@ -1,0 +1,26 @@
+{
+  "id": "definite-articles-example-2",
+  "expressionIds": [
+    "b12-la-ecole",
+    "b12-le-hotel",
+    "b12-les-amis"
+  ],
+  "prerequisiteIds": [
+    "determiners-overview",
+    "noun-gender",
+    "elision",
+    "liaison-required"
+  ],
+  "sourceIds": [
+    "utexas-determiners",
+    "utexas-definite",
+    "utexas-indefinite",
+    "oqlf-elision",
+    "oqlf-liaison-required",
+    "oqlf-ipa",
+    "oqlf-h-muet",
+    "oqlf-h-aspire",
+    "oqlf-liaison-forbidden"
+  ],
+  "revision": 1
+}

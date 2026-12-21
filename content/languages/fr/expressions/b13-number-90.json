@@ -1,0 +1,36 @@
+{
+  "id": "b13-number-90",
+  "languageId": "fr",
+  "text": "quatre-vingt-dix",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/katʁəvɛ̃dis/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "quatre-vingt-dix",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "90"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

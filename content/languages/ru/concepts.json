@@ -1,0 +1,1034 @@
+[
+  {
+    "id": "hello",
+    "groupId": "hello-world",
+    "prerequisites": [],
+    "order": 1,
+    "kind": "expression",
+    "intent": "Hola y saludos según hora"
+  },
+  {
+    "id": "goodbye",
+    "groupId": "hello-world",
+    "prerequisites": [],
+    "order": 2,
+    "kind": "expression",
+    "intent": "Despedirse"
+  },
+  {
+    "id": "thanks",
+    "groupId": "hello-world",
+    "prerequisites": [],
+    "order": 3,
+    "kind": "expression",
+    "intent": "Agradecer"
+  },
+  {
+    "id": "introduce-others",
+    "groupId": "hello-world",
+    "prerequisites": [
+      "hello-world/give-name"
+    ],
+    "order": 4,
+    "kind": "expression",
+    "intent": "Presentar a otra persona"
+  },
+  {
+    "id": "cyrillic-alphabet",
+    "groupId": "script-sounds",
+    "prerequisites": [],
+    "order": 1,
+    "kind": "script",
+    "intent": "Las 33 letras"
+  },
+  {
+    "id": "lookalikes",
+    "groupId": "script-sounds",
+    "prerequisites": [],
+    "order": 2,
+    "kind": "script",
+    "intent": "Letras parecidas a las latinas"
+  },
+  {
+    "id": "vowel-letters",
+    "groupId": "script-sounds",
+    "prerequisites": [],
+    "order": 3,
+    "kind": "script",
+    "intent": "Diez grafías vocálicas"
+  },
+  {
+    "id": "consonant-letters",
+    "groupId": "script-sounds",
+    "prerequisites": [],
+    "order": 4,
+    "kind": "script",
+    "intent": "Veintiuna grafías consonánticas"
+  },
+  {
+    "id": "soft-hard-sign",
+    "groupId": "script-sounds",
+    "prerequisites": [],
+    "order": 5,
+    "kind": "script",
+    "intent": "Ь y Ъ"
+  },
+  {
+    "id": "yo-letter",
+    "groupId": "script-sounds",
+    "prerequisites": [],
+    "order": 6,
+    "kind": "script",
+    "intent": "Е y Ё"
+  },
+  {
+    "id": "word-stress",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "ru/script-sounds/vowel-letters"
+    ],
+    "order": 7,
+    "kind": "sound",
+    "intent": "Acento léxico"
+  },
+  {
+    "id": "syllables",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "ru/script-sounds/vowel-letters"
+    ],
+    "order": 8,
+    "kind": "sound",
+    "intent": "Sílabas y división"
+  },
+  {
+    "id": "palatalization",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "ru/script-sounds/consonant-letters"
+    ],
+    "order": 9,
+    "kind": "sound",
+    "intent": "Consonantes duras y blandas"
+  },
+  {
+    "id": "vowel-y-i",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "ru/script-sounds/palatalization",
+      "ru/script-sounds/vowel-letters"
+    ],
+    "order": 10,
+    "kind": "sound",
+    "intent": "Ы e И"
+  },
+  {
+    "id": "vowel-reduction",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "ru/script-sounds/word-stress"
+    ],
+    "order": 11,
+    "kind": "sound",
+    "intent": "Reducción vocálica"
+  },
+  {
+    "id": "hushing-sounds",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "ru/script-sounds/consonant-letters"
+    ],
+    "order": 12,
+    "kind": "sound",
+    "intent": "Ж Ш Ч Щ"
+  },
+  {
+    "id": "affricates",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "ru/script-sounds/consonant-letters"
+    ],
+    "order": 13,
+    "kind": "sound",
+    "intent": "Ц y Ч"
+  },
+  {
+    "id": "velar-and-r",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "ru/script-sounds/consonant-letters"
+    ],
+    "order": 14,
+    "kind": "sound",
+    "intent": "Х y Р"
+  },
+  {
+    "id": "final-devoicing",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "ru/script-sounds/consonant-letters"
+    ],
+    "order": 15,
+    "kind": "sound",
+    "intent": "Ensordecimiento final"
+  },
+  {
+    "id": "voicing-assimilation",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "ru/script-sounds/final-devoicing"
+    ],
+    "order": 16,
+    "kind": "sound",
+    "intent": "Asimilación de sonoridad"
+  },
+  {
+    "id": "basic-intonation",
+    "groupId": "script-sounds",
+    "prerequisites": [],
+    "order": 17,
+    "kind": "sound",
+    "intent": "Entonación declarativa e interrogativa"
+  },
+  {
+    "id": "romanization",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "ru/script-sounds/cyrillic-alphabet"
+    ],
+    "order": 18,
+    "kind": "script",
+    "intent": "Transliteración científica"
+  },
+  {
+    "id": "keyboard-handwriting",
+    "groupId": "script-sounds",
+    "prerequisites": [],
+    "order": 19,
+    "kind": "script",
+    "intent": "Teclado y cursiva"
+  },
+  {
+    "id": "punctuation-basic",
+    "groupId": "script-sounds",
+    "prerequisites": [],
+    "order": 20,
+    "kind": "script",
+    "intent": "Puntuación básica"
+  },
+  {
+    "id": "apology",
+    "groupId": "interjections",
+    "prerequisites": [],
+    "order": 1,
+    "kind": "expression",
+    "intent": "Извините / извини"
+  },
+  {
+    "id": "please",
+    "groupId": "interjections",
+    "prerequisites": [],
+    "order": 2,
+    "kind": "expression",
+    "intent": "Пожалуйста"
+  },
+  {
+    "id": "reactions",
+    "groupId": "interjections",
+    "prerequisites": [],
+    "order": 3,
+    "kind": "expression",
+    "intent": "Ой, ах, ура"
+  },
+  {
+    "id": "attention",
+    "groupId": "interjections",
+    "prerequisites": [],
+    "order": 4,
+    "kind": "expression",
+    "intent": "Простите, можно?"
+  },
+  {
+    "id": "intro-dialogue",
+    "groupId": "dialogues",
+    "prerequisites": [
+      "hello-world/greet-and-ask-wellbeing",
+      "hello-world/reply-wellbeing",
+      "hello-world/ask-name",
+      "hello-world/give-name",
+      "hello-world/ask-age",
+      "hello-world/give-age",
+      "hello-world/ask-residence",
+      "hello-world/give-residence",
+      "ru/hello-world/hello"
+    ],
+    "order": 1,
+    "kind": "dialogue",
+    "intent": "Presentación completa"
+  },
+  {
+    "id": "personal-nominative",
+    "groupId": "pronouns",
+    "prerequisites": [
+      "pronouns/first-person-singular",
+      "pronouns/second-person-singular",
+      "pronouns/third-person-masculine",
+      "pronouns/third-person-feminine",
+      "pronouns/third-person-neuter",
+      "pronouns/first-person-plural",
+      "pronouns/second-person-plural",
+      "pronouns/third-person-plural"
+    ],
+    "order": 1,
+    "kind": "paradigm",
+    "intent": "Paradigma de sujeto"
+  },
+  {
+    "id": "formal-vy",
+    "groupId": "pronouns",
+    "prerequisites": [
+      "pronouns/second-person-singular",
+      "pronouns/second-person-plural"
+    ],
+    "order": 2,
+    "kind": "rule",
+    "intent": "Ты, вы y Вы"
+  },
+  {
+    "id": "byt",
+    "groupId": "verbs",
+    "prerequisites": [
+      "verbs/be-identity"
+    ],
+    "order": 1,
+    "kind": "lexeme",
+    "intent": "Быть"
+  },
+  {
+    "id": "infinitives",
+    "groupId": "verbs",
+    "prerequisites": [],
+    "order": 2,
+    "kind": "rule",
+    "intent": "Infinitivos -ть, -ти, -чь"
+  },
+  {
+    "id": "present-first",
+    "groupId": "verbs",
+    "prerequisites": [
+      "ru/verbs/infinitives"
+    ],
+    "order": 3,
+    "kind": "paradigm",
+    "intent": "Primera conjugación"
+  },
+  {
+    "id": "present-second",
+    "groupId": "verbs",
+    "prerequisites": [
+      "ru/verbs/infinitives"
+    ],
+    "order": 4,
+    "kind": "paradigm",
+    "intent": "Segunda conjugación"
+  },
+  {
+    "id": "present-irregular",
+    "groupId": "verbs",
+    "prerequisites": [
+      "ru/verbs/present-first",
+      "ru/verbs/present-second"
+    ],
+    "order": 5,
+    "kind": "paradigm",
+    "intent": "Хотеть, мочь, есть, дать"
+  },
+  {
+    "id": "present-stem-changes",
+    "groupId": "verbs",
+    "prerequisites": [
+      "ru/verbs/present-first",
+      "ru/verbs/present-second"
+    ],
+    "order": 6,
+    "kind": "rule",
+    "intent": "Alternancias de raíz"
+  },
+  {
+    "id": "live-study-work",
+    "groupId": "verbs",
+    "prerequisites": [
+      "ru/verbs/present-first",
+      "ru/verbs/present-second"
+    ],
+    "order": 7,
+    "kind": "lexeme",
+    "intent": "Жить, учиться, работать"
+  },
+  {
+    "id": "know-understand",
+    "groupId": "verbs",
+    "prerequisites": [],
+    "order": 8,
+    "kind": "lexeme",
+    "intent": "Знать, понимать"
+  },
+  {
+    "id": "read-write",
+    "groupId": "verbs",
+    "prerequisites": [],
+    "order": 9,
+    "kind": "lexeme",
+    "intent": "Читать, писать"
+  },
+  {
+    "id": "verb-negation",
+    "groupId": "verbs",
+    "prerequisites": [],
+    "order": 10,
+    "kind": "rule",
+    "intent": "Не con verbos"
+  },
+  {
+    "id": "gender",
+    "groupId": "nouns",
+    "prerequisites": [],
+    "order": 1,
+    "kind": "rule",
+    "intent": "Masculino, femenino y neutro"
+  },
+  {
+    "id": "gender-soft-sign",
+    "groupId": "nouns",
+    "prerequisites": [
+      "ru/nouns/gender"
+    ],
+    "order": 2,
+    "kind": "rule",
+    "intent": "Género de nombres en Ь"
+  },
+  {
+    "id": "plural-nominative",
+    "groupId": "nouns",
+    "prerequisites": [
+      "ru/nouns/gender"
+    ],
+    "order": 3,
+    "kind": "paradigm",
+    "intent": "Plural regular"
+  },
+  {
+    "id": "plural-irregular",
+    "groupId": "nouns",
+    "prerequisites": [
+      "ru/nouns/plural-nominative"
+    ],
+    "order": 4,
+    "kind": "paradigm",
+    "intent": "Люди, дети y otros plurales"
+  },
+  {
+    "id": "animate-inanimate",
+    "groupId": "nouns",
+    "prerequisites": [],
+    "order": 5,
+    "kind": "rule",
+    "intent": "Animacidad"
+  },
+  {
+    "id": "names-patronymics",
+    "groupId": "nouns",
+    "prerequisites": [],
+    "order": 6,
+    "kind": "rule",
+    "intent": "Nombre y patronímico"
+  },
+  {
+    "id": "noun-classes",
+    "groupId": "nouns",
+    "prerequisites": [
+      "ru/nouns/gender"
+    ],
+    "order": 7,
+    "kind": "rule",
+    "intent": "Clases de declinación"
+  },
+  {
+    "id": "indeclinable-nouns",
+    "groupId": "nouns",
+    "prerequisites": [],
+    "order": 8,
+    "kind": "rule",
+    "intent": "Кафе, метро, такси"
+  },
+  {
+    "id": "singular-plural-only",
+    "groupId": "nouns",
+    "prerequisites": [],
+    "order": 9,
+    "kind": "rule",
+    "intent": "Nombres sin un número usual"
+  },
+  {
+    "id": "basic-word-order",
+    "groupId": "sentences",
+    "prerequisites": [],
+    "order": 1,
+    "kind": "rule",
+    "intent": "Orden SVO neutral"
+  },
+  {
+    "id": "zero-copula",
+    "groupId": "sentences",
+    "prerequisites": [],
+    "order": 2,
+    "kind": "rule",
+    "intent": "Predicado nominal y adjetival sin cópula"
+  },
+  {
+    "id": "subject-omission",
+    "groupId": "sentences",
+    "prerequisites": [],
+    "order": 3,
+    "kind": "rule",
+    "intent": "Sujeto explícito y omisión contextual"
+  },
+  {
+    "id": "existential-sentences",
+    "groupId": "sentences",
+    "prerequisites": [],
+    "order": 4,
+    "kind": "rule",
+    "intent": "Existencia y posesión"
+  },
+  {
+    "id": "predication",
+    "groupId": "sentences",
+    "prerequisites": [],
+    "order": 5,
+    "kind": "rule",
+    "intent": "Predicado y complemento"
+  },
+  {
+    "id": "yes-no",
+    "groupId": "polarity-questions",
+    "prerequisites": [],
+    "order": 1,
+    "kind": "expression",
+    "intent": "Да y нет"
+  },
+  {
+    "id": "questions-intonation",
+    "groupId": "polarity-questions",
+    "prerequisites": [],
+    "order": 2,
+    "kind": "rule",
+    "intent": "Preguntas cerradas por entonación"
+  },
+  {
+    "id": "question-words",
+    "groupId": "polarity-questions",
+    "prerequisites": [],
+    "order": 3,
+    "kind": "lexeme",
+    "intent": "Кто, что, где, куда, когда, почему, как"
+  },
+  {
+    "id": "negation-ne",
+    "groupId": "polarity-questions",
+    "prerequisites": [],
+    "order": 4,
+    "kind": "rule",
+    "intent": "Не"
+  },
+  {
+    "id": "short-answers",
+    "groupId": "polarity-questions",
+    "prerequisites": [],
+    "order": 5,
+    "kind": "expression",
+    "intent": "Respuestas breves y aclaración"
+  },
+  {
+    "id": "personal-accusative",
+    "groupId": "pronouns",
+    "prerequisites": [
+      "ru/pronouns/personal-nominative",
+      "ru/noun-cases/accusative-case"
+    ],
+    "order": 3,
+    "kind": "paradigm",
+    "intent": "Pronombres personales en acusativo"
+  },
+  {
+    "id": "transitive-intransitive",
+    "groupId": "verbs",
+    "prerequisites": [
+      "ru/verbs/present-first",
+      "ru/verbs/present-second",
+      "ru/noun-cases/accusative-case"
+    ],
+    "order": 11,
+    "kind": "rule",
+    "intent": "Transitividad y objeto"
+  },
+  {
+    "id": "verb-government",
+    "groupId": "verbs",
+    "prerequisites": [
+      "ru/verbs/present-first",
+      "ru/verbs/present-second",
+      "ru/noun-cases/accusative-case"
+    ],
+    "order": 12,
+    "kind": "rule",
+    "intent": "Régimen verbal inicial"
+  },
+  {
+    "id": "nominative-case",
+    "groupId": "noun-cases",
+    "prerequisites": [],
+    "order": 1,
+    "kind": "rule",
+    "intent": "Nominativo: sujeto e identificación"
+  },
+  {
+    "id": "accusative-case",
+    "groupId": "noun-cases",
+    "prerequisites": [
+      "ru/noun-cases/nominative-case"
+    ],
+    "order": 2,
+    "kind": "rule",
+    "intent": "Acusativo: objeto directo"
+  },
+  {
+    "id": "accusative-singular",
+    "groupId": "noun-cases",
+    "prerequisites": [
+      "ru/noun-cases/accusative-case"
+    ],
+    "order": 3,
+    "kind": "paradigm",
+    "intent": "Acusativo singular"
+  },
+  {
+    "id": "accusative-animacy",
+    "groupId": "noun-cases",
+    "prerequisites": [
+      "ru/noun-cases/accusative-singular",
+      "ru/nouns/animate-inanimate"
+    ],
+    "order": 4,
+    "kind": "rule",
+    "intent": "Acusativo y animacidad"
+  },
+  {
+    "id": "accusative-plural",
+    "groupId": "noun-cases",
+    "prerequisites": [
+      "ru/noun-cases/accusative-animacy",
+      "ru/nouns/plural-nominative"
+    ],
+    "order": 5,
+    "kind": "paradigm",
+    "intent": "Acusativo plural"
+  },
+  {
+    "id": "case-spelling",
+    "groupId": "noun-cases",
+    "prerequisites": [],
+    "order": 6,
+    "kind": "rule",
+    "intent": "Reglas ortográficas de desinencias"
+  },
+  {
+    "id": "adjective-gender",
+    "groupId": "adjectives",
+    "prerequisites": [],
+    "order": 1,
+    "kind": "paradigm",
+    "intent": "Concordancia de género y número"
+  },
+  {
+    "id": "adjective-hard-soft",
+    "groupId": "adjectives",
+    "prerequisites": [
+      "ru/adjectives/adjective-gender"
+    ],
+    "order": 2,
+    "kind": "paradigm",
+    "intent": "Terminaciones duras y blandas"
+  },
+  {
+    "id": "colors",
+    "groupId": "adjectives",
+    "prerequisites": [],
+    "order": 3,
+    "kind": "lexeme",
+    "intent": "Colores"
+  },
+  {
+    "id": "size",
+    "groupId": "adjectives",
+    "prerequisites": [],
+    "order": 4,
+    "kind": "lexeme",
+    "intent": "Tamaño"
+  },
+  {
+    "id": "qualities",
+    "groupId": "adjectives",
+    "prerequisites": [],
+    "order": 5,
+    "kind": "lexeme",
+    "intent": "Cualidades"
+  },
+  {
+    "id": "adjective-accusative",
+    "groupId": "adjectives",
+    "prerequisites": [
+      "ru/adjectives/adjective-gender",
+      "ru/noun-cases/accusative-animacy",
+      "ru/noun-cases/accusative-plural"
+    ],
+    "order": 6,
+    "kind": "paradigm",
+    "intent": "Acusativo de adjetivos"
+  },
+  {
+    "id": "time-adverbs",
+    "groupId": "adverbs",
+    "prerequisites": [],
+    "order": 1,
+    "kind": "lexeme",
+    "intent": "Сегодня, завтра, вчера"
+  },
+  {
+    "id": "frequency-adverbs",
+    "groupId": "adverbs",
+    "prerequisites": [],
+    "order": 2,
+    "kind": "lexeme",
+    "intent": "Часто, редко, всегда"
+  },
+  {
+    "id": "manner-adverbs",
+    "groupId": "adverbs",
+    "prerequisites": [],
+    "order": 3,
+    "kind": "lexeme",
+    "intent": "Хорошо, плохо, быстро"
+  },
+  {
+    "id": "degree-adverbs",
+    "groupId": "adverbs",
+    "prerequisites": [],
+    "order": 4,
+    "kind": "lexeme",
+    "intent": "Очень, слишком, немного"
+  },
+  {
+    "id": "place-adverbs",
+    "groupId": "adverbs",
+    "prerequisites": [],
+    "order": 5,
+    "kind": "lexeme",
+    "intent": "Здесь, там, дома"
+  },
+  {
+    "id": "no-articles",
+    "groupId": "determiners",
+    "prerequisites": [],
+    "order": 1,
+    "kind": "rule",
+    "intent": "Referencia sin artículos"
+  },
+  {
+    "id": "demonstratives",
+    "groupId": "determiners",
+    "prerequisites": [
+      "ru/adjectives/adjective-gender"
+    ],
+    "order": 2,
+    "kind": "paradigm",
+    "intent": "Этот, тот"
+  },
+  {
+    "id": "possessives",
+    "groupId": "determiners",
+    "prerequisites": [
+      "ru/adjectives/adjective-gender"
+    ],
+    "order": 3,
+    "kind": "paradigm",
+    "intent": "Мой, твой, наш, ваш, его, её, их"
+  },
+  {
+    "id": "which-what",
+    "groupId": "determiners",
+    "prerequisites": [],
+    "order": 4,
+    "kind": "rule",
+    "intent": "Какой y который"
+  },
+  {
+    "id": "all-every",
+    "groupId": "determiners",
+    "prerequisites": [],
+    "order": 5,
+    "kind": "rule",
+    "intent": "Весь, каждый"
+  },
+  {
+    "id": "direction-v-na",
+    "groupId": "adpositions",
+    "prerequisites": [
+      "ru/noun-cases/accusative-case"
+    ],
+    "order": 1,
+    "kind": "rule",
+    "intent": "В/на + acusativo: destino"
+  },
+  {
+    "id": "time-accusative",
+    "groupId": "adpositions",
+    "prerequisites": [],
+    "order": 2,
+    "kind": "rule",
+    "intent": "В + día y duración"
+  },
+  {
+    "id": "and-i",
+    "groupId": "conjunctions",
+    "prerequisites": [],
+    "order": 1,
+    "kind": "rule",
+    "intent": "И"
+  },
+  {
+    "id": "and-but-a",
+    "groupId": "conjunctions",
+    "prerequisites": [],
+    "order": 2,
+    "kind": "rule",
+    "intent": "А y но"
+  },
+  {
+    "id": "or-ili",
+    "groupId": "conjunctions",
+    "prerequisites": [],
+    "order": 3,
+    "kind": "rule",
+    "intent": "Или"
+  },
+  {
+    "id": "because",
+    "groupId": "conjunctions",
+    "prerequisites": [],
+    "order": 4,
+    "kind": "rule",
+    "intent": "Потому что"
+  },
+  {
+    "id": "numbers-zero-ten",
+    "groupId": "numbers-quantity",
+    "prerequisites": [],
+    "order": 1,
+    "kind": "lexeme",
+    "intent": "0–10"
+  },
+  {
+    "id": "numbers-eleven-nineteen",
+    "groupId": "numbers-quantity",
+    "prerequisites": [],
+    "order": 2,
+    "kind": "lexeme",
+    "intent": "11–19"
+  },
+  {
+    "id": "numbers-tens",
+    "groupId": "numbers-quantity",
+    "prerequisites": [],
+    "order": 3,
+    "kind": "lexeme",
+    "intent": "Decenas"
+  },
+  {
+    "id": "numbers-hundreds",
+    "groupId": "numbers-quantity",
+    "prerequisites": [],
+    "order": 4,
+    "kind": "lexeme",
+    "intent": "Centenas y millares"
+  },
+  {
+    "id": "phone-numbers",
+    "groupId": "numbers-quantity",
+    "prerequisites": [],
+    "order": 5,
+    "kind": "expression",
+    "intent": "Teléfonos y números de habitación"
+  },
+  {
+    "id": "cardinal-gender",
+    "groupId": "numbers-quantity",
+    "prerequisites": [],
+    "order": 6,
+    "kind": "rule",
+    "intent": "Один, одна, одно, два, две"
+  },
+  {
+    "id": "family",
+    "groupId": "thematic-vocabulary",
+    "prerequisites": [],
+    "order": 1,
+    "kind": "lexeme",
+    "intent": "Familia"
+  },
+  {
+    "id": "professions",
+    "groupId": "thematic-vocabulary",
+    "prerequisites": [],
+    "order": 2,
+    "kind": "lexeme",
+    "intent": "Profesiones y estudio"
+  },
+  {
+    "id": "countries-languages",
+    "groupId": "thematic-vocabulary",
+    "prerequisites": [],
+    "order": 3,
+    "kind": "lexeme",
+    "intent": "Países, nacionalidades e idiomas"
+  },
+  {
+    "id": "food-drinks",
+    "groupId": "thematic-vocabulary",
+    "prerequisites": [],
+    "order": 4,
+    "kind": "lexeme",
+    "intent": "Comida y bebidas"
+  },
+  {
+    "id": "home",
+    "groupId": "thematic-vocabulary",
+    "prerequisites": [],
+    "order": 5,
+    "kind": "lexeme",
+    "intent": "Casa y objetos"
+  },
+  {
+    "id": "city",
+    "groupId": "thematic-vocabulary",
+    "prerequisites": [],
+    "order": 6,
+    "kind": "lexeme",
+    "intent": "Lugares de la ciudad"
+  },
+  {
+    "id": "daily-routine",
+    "groupId": "thematic-vocabulary",
+    "prerequisites": [],
+    "order": 7,
+    "kind": "lexeme",
+    "intent": "Rutina diaria"
+  },
+  {
+    "id": "days-months",
+    "groupId": "thematic-vocabulary",
+    "prerequisites": [],
+    "order": 8,
+    "kind": "lexeme",
+    "intent": "Días y meses"
+  },
+  {
+    "id": "request-repeat",
+    "groupId": "daily-expressions",
+    "prerequisites": [],
+    "order": 1,
+    "kind": "expression",
+    "intent": "No entiendo, repita por favor"
+  },
+  {
+    "id": "ask-help",
+    "groupId": "daily-expressions",
+    "prerequisites": [],
+    "order": 2,
+    "kind": "expression",
+    "intent": "Pedir ayuda"
+  },
+  {
+    "id": "order-food",
+    "groupId": "daily-expressions",
+    "prerequisites": [
+      "ru/thematic-vocabulary/food-drinks"
+    ],
+    "order": 3,
+    "kind": "expression",
+    "intent": "Pedir comida"
+  },
+  {
+    "id": "ask-price",
+    "groupId": "daily-expressions",
+    "prerequisites": [
+      "ru/numbers-quantity/numbers-zero-ten"
+    ],
+    "order": 4,
+    "kind": "expression",
+    "intent": "Preguntar precio (bloque léxico)"
+  },
+  {
+    "id": "preferences",
+    "groupId": "daily-expressions",
+    "prerequisites": [],
+    "order": 5,
+    "kind": "expression",
+    "intent": "Preferencias"
+  },
+  {
+    "id": "contact-details",
+    "groupId": "daily-expressions",
+    "prerequisites": [],
+    "order": 6,
+    "kind": "expression",
+    "intent": "Intercambiar contacto"
+  },
+  {
+    "id": "cafe-dialogue",
+    "groupId": "dialogues",
+    "prerequisites": [
+      "ru/daily-expressions/order-food",
+      "ru/daily-expressions/preferences",
+      "ru/daily-expressions/ask-price"
+    ],
+    "order": 2,
+    "kind": "dialogue",
+    "intent": "En una cafetería"
+  },
+  {
+    "id": "classroom-dialogue",
+    "groupId": "dialogues",
+    "prerequisites": [
+      "ru/daily-expressions/order-food",
+      "ru/daily-expressions/preferences",
+      "ru/daily-expressions/ask-price"
+    ],
+    "order": 3,
+    "kind": "dialogue",
+    "intent": "En clase"
+  },
+  {
+    "id": "family-intro",
+    "groupId": "dialogues",
+    "prerequisites": [
+      "ru/daily-expressions/order-food",
+      "ru/daily-expressions/preferences",
+      "ru/daily-expressions/ask-price",
+      "ru/thematic-vocabulary/family"
+    ],
+    "order": 4,
+    "kind": "dialogue",
+    "intent": "Presentar a la familia"
+  }
+]

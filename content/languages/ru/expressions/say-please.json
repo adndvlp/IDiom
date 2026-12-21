@@ -1,0 +1,67 @@
+{
+  "id": "say-please",
+  "languageId": "ru",
+  "text": "Скажите, пожалуйста.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Skažite, požalujsta."
+    },
+    {
+      "system": "stress",
+      "value": "Скажи́те, пожа́луйста."
+    },
+    {
+      "system": "ipa",
+      "value": "[skɐˈʐɨtʲɪ pɐˈʐalʊstə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Скажите",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "mood": "imperative",
+        "person": "2",
+        "number": "pl",
+        "aspect": "pf"
+      }
+    },
+    {
+      "id": "s2",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "пожалуйста",
+      "kind": "word",
+      "pos": "particle"
+    },
+    {
+      "id": "s5",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian",
+    "cornell-address",
+    "gramota-please",
+    "gramota-comma"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "formal"
+}

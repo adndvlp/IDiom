@@ -1,0 +1,17 @@
+{
+  "id": "degree-adverbs-example",
+  "expressionIds": [
+    "b03-very-good",
+    "b03-too-fast"
+  ],
+  "prerequisiteIds": [
+    "adverbs-overview"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index"
+  ],
+  "revision": 1
+}

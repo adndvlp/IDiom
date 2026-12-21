@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-store",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "shop",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "shop",
+      "kind": "meaning"
+    }
+  ]
+}

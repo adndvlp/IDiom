@@ -1,0 +1,22 @@
+{
+  "expressionId": "b02-ezdit",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "travel by vehicle habitually",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "travel by vehicle habitually",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈjezʲdʲɪtʲ]",
+      "note": "Follow the stress and sound qualities shown; this is not reviewed audio."
+    }
+  ]
+}

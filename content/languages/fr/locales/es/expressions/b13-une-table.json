@@ -1,0 +1,23 @@
+{
+  "expressionId": "b13-une-table",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "una mesa",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "una",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "mesa",
+      "kind": "meaning"
+    }
+  ]
+}

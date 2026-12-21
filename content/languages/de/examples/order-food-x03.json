@@ -1,0 +1,18 @@
+{
+  "id": "order-food-x03",
+  "expressionIds": [
+    "order-food-e05"
+  ],
+  "prerequisiteIds": [
+    "daily-expressions-overview",
+    "vocab-food",
+    "moechten"
+  ],
+  "sourceIds": [
+    "goethe-b02-a1",
+    "goethe-b02-practice",
+    "ids-b02-modal",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

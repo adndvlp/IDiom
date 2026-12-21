@@ -1,0 +1,74 @@
+{
+  "id": "b02-p-milk-here",
+  "languageId": "ru",
+  "text": "Молоко здесь.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Moloko zdesʹ."
+    },
+    {
+      "system": "stress",
+      "value": "Молоко́ здесь."
+    },
+    {
+      "system": "ipa",
+      "value": "[məlɐˈko zdʲesʲ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[məlɐˈko]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[zdʲesʲ]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Молоко",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "neut",
+        "number": "sg",
+        "animacy": "inan"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "здесь",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

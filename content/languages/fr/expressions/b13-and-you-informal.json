@@ -1,0 +1,57 @@
+{
+  "id": "b13-and-you-informal",
+  "languageId": "fr",
+  "text": "Et toi ?",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/e twa/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Et",
+      "kind": "word",
+      "pos": "conjunction"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "toi",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "role": "stressed"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "fei-a1",
+    "fei-a1-advice",
+    "tv5-greetings",
+    "tv5-repetition",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "informal",
+  "synthesis": null
+}

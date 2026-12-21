@@ -1,0 +1,21 @@
+{
+  "expressionId": "pont",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "puente",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "puente",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Deja salir parte del aire por la nariz sin añadir una n al final."
+    }
+  ]
+}

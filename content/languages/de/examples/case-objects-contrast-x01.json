@@ -1,0 +1,17 @@
+{
+  "id": "case-objects-contrast-x01",
+  "expressionIds": [
+    "case-objects-contrast-e01"
+  ],
+  "prerequisiteIds": [
+    "cases-overview",
+    "case-dative",
+    "object-pronouns-dat"
+  ],
+  "sourceIds": [
+    "ids-b03-dative",
+    "ids-b03-object",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

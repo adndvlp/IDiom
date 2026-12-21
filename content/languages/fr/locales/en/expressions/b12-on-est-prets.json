@@ -1,0 +1,30 @@
+{
+  "expressionId": "b12-on-est-prets",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "We’re ready.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "we (on, 3rd singular)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "is (3SG)",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "ready",
+      "kind": "meaning"
+    }
+  ]
+}

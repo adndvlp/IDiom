@@ -1,0 +1,110 @@
+{
+  "id": "b13-samir-personne",
+  "languageId": "fr",
+  "text": "Samir est une personne sympathique.",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/samiʁ ɛ yn pɛʁsɔn sɛ̃patik/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Samir",
+      "kind": "word",
+      "pos": "proper-noun"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "est",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "mood": "indicative",
+        "tense": "present",
+        "verbForm": "finite"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "une",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "feminine",
+        "number": "singular",
+        "definiteness": "indefinite"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "personne",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      },
+      "lemmaId": "person",
+      "conceptIds": [
+        "nouns/person"
+      ]
+    },
+    {
+      "id": "s8",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s9",
+      "text": "sympathique",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s10",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-nouns",
+    "utexas-gender",
+    "academy-personne",
+    "oqlf-ipa",
+    "utexas-determiners",
+    "utexas-definite",
+    "utexas-indefinite",
+    "oqlf-elision",
+    "oqlf-liaison-required",
+    "utexas-subjects",
+    "utexas-verbs",
+    "utexas-cest"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

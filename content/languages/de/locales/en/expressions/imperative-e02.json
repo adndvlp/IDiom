@@ -1,0 +1,16 @@
+{
+  "expressionId": "imperative-e02",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Come! (informal plural)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "come",
+      "kind": "meaning"
+    }
+  ]
+}

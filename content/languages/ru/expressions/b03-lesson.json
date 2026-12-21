@@ -1,0 +1,43 @@
+{
+  "id": "b03-lesson",
+  "languageId": "ru",
+  "text": "урок",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "urok"
+    },
+    {
+      "system": "stress",
+      "value": "уро́к"
+    },
+    {
+      "system": "ipa",
+      "value": "[ʊˈrok]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "урок",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "урок"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

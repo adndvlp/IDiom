@@ -1,0 +1,28 @@
+{
+  "id": "adjective-basic-e09",
+  "languageId": "de",
+  "text": "blau",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[blaʊ̯]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "blau",
+      "kind": "word",
+      "pos": "adjective"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-adjectives",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

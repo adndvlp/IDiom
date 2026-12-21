@@ -1,0 +1,18 @@
+{
+  "id": "imperative-x01",
+  "expressionIds": [
+    "imperative-e10"
+  ],
+  "prerequisiteIds": [
+    "tense-aspect-mood-overview",
+    "verb-first",
+    "verb-present-stem-change"
+  ],
+  "sourceIds": [
+    "ids-b02-present",
+    "ids-b02-imperative",
+    "ids-b02-imperative-forms",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

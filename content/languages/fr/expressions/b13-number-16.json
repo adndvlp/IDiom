@@ -1,0 +1,36 @@
+{
+  "id": "b13-number-16",
+  "languageId": "fr",
+  "text": "seize",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/sɛz/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "seize",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "16"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

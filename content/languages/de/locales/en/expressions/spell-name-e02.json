@@ -1,0 +1,46 @@
+{
+  "expressionId": "spell-name-e02",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Please spell it out. (formal)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "please",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "spell",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "you (formal)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈbɪtə]",
+      "note": "Short unstressed central vowel, like the first vowel of about.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[buːxʃtaˈbiːʁən]",
+      "note": "Use the sh sound; do not insert a t or a vowel.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

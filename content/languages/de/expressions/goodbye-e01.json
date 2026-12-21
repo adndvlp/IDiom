@@ -1,0 +1,38 @@
+{
+  "id": "goodbye-e01",
+  "languageId": "de",
+  "text": "Tschüss!",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[t͡ʃʏs]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Tschüss",
+      "kind": "word",
+      "pos": "interjection"
+    },
+    {
+      "id": "s2",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-exams",
+    "goethe-a1-speaking",
+    "ids-grammar",
+    "ids-word-order",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "register": "informal",
+  "synthesis": null
+}

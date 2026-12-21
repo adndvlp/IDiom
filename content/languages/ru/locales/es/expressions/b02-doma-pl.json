@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-doma-pl",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "casas",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "casas",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "parler",
+  "languageId": "fr",
+  "text": "parler",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/paʁle/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "parler",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "infinitive"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "tv5-final",
+    "tv5-verb-final",
+    "tv5-liaison",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

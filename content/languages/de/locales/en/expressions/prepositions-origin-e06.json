@@ -1,0 +1,47 @@
+{
+  "expressionId": "prepositions-origin-e06",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "home (destination)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "to",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "home",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s1",
+        "s3"
+      ],
+      "text": "homewards",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[naːx]",
+      "note": "Voiceless velar friction, like Scottish loch.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈhaʊ̯zə]",
+      "note": "Glide from a to u in one syllable.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

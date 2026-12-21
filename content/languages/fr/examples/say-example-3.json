@@ -1,0 +1,21 @@
+{
+  "id": "say-example-3",
+  "expressionIds": [
+    "b12-dire-je",
+    "speak-i"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "subject-pronouns"
+  ],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-dire",
+    "tv5-final",
+    "tv5-verb-final",
+    "tv5-liaison"
+  ],
+  "revision": 1
+}

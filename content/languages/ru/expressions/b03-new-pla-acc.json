@@ -1,0 +1,46 @@
+{
+  "id": "b03-new-pla-acc",
+  "languageId": "ru",
+  "text": "новых",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "novyx"
+    },
+    {
+      "system": "stress",
+      "value": "но́вых"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈnovɨx]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "новых",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "acc",
+        "number": "pl",
+        "animacy": "anim",
+        "lemma": "новый"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-accusative",
+    "mn-curricular-scope",
+    "mn-declension-charts",
+    "mn-index",
+    "mn-phone-noun"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

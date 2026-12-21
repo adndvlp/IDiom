@@ -1,0 +1,25 @@
+{
+  "expressionId": "vocab-clothes-e12",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "blanco",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "blanco",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[vaɪ̯s]",
+      "note": "Desliza de a a i en una sílaba.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

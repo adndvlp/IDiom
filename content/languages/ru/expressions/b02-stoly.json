@@ -1,0 +1,45 @@
+{
+  "id": "b02-stoly",
+  "languageId": "ru",
+  "text": "столы",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "stoly"
+    },
+    {
+      "system": "stress",
+      "value": "столы́"
+    },
+    {
+      "system": "ipa",
+      "value": "[stɐˈlɨ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "столы",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "pl",
+        "animacy": "inan"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index",
+    "mn-noun-plural"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

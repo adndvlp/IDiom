@@ -1,0 +1,24 @@
+{
+  "id": "french-r-example-3",
+  "expressionIds": [
+    "bonjour",
+    "reply-formal",
+    "farewell"
+  ],
+  "prerequisiteIds": [
+    "greet-and-ask-wellbeing",
+    "reply-wellbeing",
+    "farewells",
+    "consonants"
+  ],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-consonants",
+    "pfc-pronunciation",
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects"
+  ],
+  "revision": 1
+}

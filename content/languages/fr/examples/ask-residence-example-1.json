@@ -1,0 +1,18 @@
+{
+  "id": "ask-residence-example-1",
+  "expressionIds": [
+    "greet-formal",
+    "ask-residence-formal"
+  ],
+  "prerequisiteIds": [
+    "greet-and-ask-wellbeing"
+  ],
+  "sourceIds": [
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "oqlf-ipa"
+  ],
+  "revision": 1
+}

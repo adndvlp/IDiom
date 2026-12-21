@@ -1,0 +1,44 @@
+{
+  "id": "b03-fish",
+  "languageId": "ru",
+  "text": "рыба",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ryba"
+    },
+    {
+      "system": "stress",
+      "value": "ры́ба"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈrɨbə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "рыба",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "lemma": "рыба"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-coffee",
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,46 @@
+{
+  "expressionId": "measures-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "dos litros de agua",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "dos",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "litro",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "agua",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[t͡svaɪ̯]",
+      "note": "Suelta t directamente en s, sin vocal intermedia.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈliːtɐ]",
+      "note": "Vocal central de r reducida.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

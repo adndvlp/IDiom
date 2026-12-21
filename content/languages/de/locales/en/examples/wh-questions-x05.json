@@ -1,0 +1,8 @@
+{
+  "exampleId": "wh-questions-x05",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "When are you coming?",
+  "explanation": "Do not translate all interrogatives as what. Wer kommt? already contains the subject; Wen siehst du? retains du as subject. Woher asks origin and wohin destination."
+}

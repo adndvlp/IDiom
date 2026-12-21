@@ -1,0 +1,76 @@
+{
+  "id": "b02-p-person-here",
+  "languageId": "ru",
+  "text": "Человек здесь.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Čelovek zdesʹ."
+    },
+    {
+      "system": "stress",
+      "value": "Челове́к здесь."
+    },
+    {
+      "system": "ipa",
+      "value": "[tɕɪlɐˈvʲek zdʲesʲ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[tɕɪlɐˈvʲek]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[zdʲesʲ]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Человек",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "anim"
+      },
+      "lemmaId": "person"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "здесь",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-morphology-noun",
+    "gramota-person-count",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

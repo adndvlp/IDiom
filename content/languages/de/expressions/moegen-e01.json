@@ -1,0 +1,36 @@
+{
+  "id": "moegen-e01",
+  "languageId": "de",
+  "text": "mögen",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈmøːɡən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "mögen",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verb-form": "infinitive"
+      },
+      "lemmaId": "moegen"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-verb-inflection",
+    "ids-valency",
+    "ids-word-order",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "man-pronoun-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "uno/se",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "uno/se",
+      "kind": "meaning"
+    }
+  ]
+}

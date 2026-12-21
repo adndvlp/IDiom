@@ -1,0 +1,22 @@
+{
+  "expressionId": "b02-ezdit",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ir en transporte habitualmente",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ir en transporte habitualmente",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈjezʲdʲɪtʲ]",
+      "note": "Sigue el acento de la lectura y la cualidad de los sonidos; no es audio validado."
+    }
+  ]
+}

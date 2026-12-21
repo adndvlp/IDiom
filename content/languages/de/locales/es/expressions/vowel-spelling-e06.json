@@ -1,0 +1,16 @@
+{
+  "expressionId": "vowel-spelling-e06",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "prohibición",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "prohibición",
+      "kind": "meaning"
+    }
+  ]
+}

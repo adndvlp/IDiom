@@ -1,0 +1,28 @@
+{
+  "id": "adjective-basic-e08",
+  "languageId": "de",
+  "text": "kalt",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[kalt]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "kalt",
+      "kind": "word",
+      "pos": "adjective"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-adjectives",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

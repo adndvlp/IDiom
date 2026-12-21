@@ -1,0 +1,25 @@
+{
+  "expressionId": "congratulations-e07",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¡Gracias!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "gracias",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈdaŋkə]",
+      "note": "Nasal velar: no añadas g al final.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

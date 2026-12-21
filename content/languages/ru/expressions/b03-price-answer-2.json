@@ -1,0 +1,83 @@
+{
+  "id": "b03-price-answer-2",
+  "languageId": "ru",
+  "text": "Двести рублей.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Dvesti rublej."
+    },
+    {
+      "system": "stress",
+      "value": "Две́сти рубле́й."
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈdvʲesʲtʲɪ rʊˈblʲej]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈdvʲesʲtʲɪ]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[rʊˈblʲej]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Двести",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "рублей",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "gen",
+        "number": "pl",
+        "gender": "masc",
+        "lemma": "рубль",
+        "function": "counted-entity"
+      }
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-animate",
+    "mn-curricular-scope",
+    "mn-direction",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

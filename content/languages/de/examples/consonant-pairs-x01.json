@@ -1,0 +1,16 @@
+{
+  "id": "consonant-pairs-x01",
+  "expressionIds": [
+    "consonant-pairs-e08"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "alphabet"
+  ],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

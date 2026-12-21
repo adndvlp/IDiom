@@ -1,0 +1,33 @@
+{
+  "id": "vowels-schwa-e03",
+  "languageId": "de",
+  "text": "Vater",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈfaːtɐ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Vater",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

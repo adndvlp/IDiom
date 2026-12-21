@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-get-up",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "get up",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "get up",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "expressionId": "person-e03",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Son dos personas.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "eso, esto",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "somos/son/estamos/están",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "dos",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "personas",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[zɪnt]",
+      "note": "La s es sonora: siente vibración durante la fricción.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[t͡svaɪ̯]",
+      "note": "Empieza con cierre t y suelta directamente en s, en un solo sonido.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

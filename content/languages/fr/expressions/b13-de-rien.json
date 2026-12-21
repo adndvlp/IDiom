@@ -1,0 +1,52 @@
+{
+  "id": "b13-de-rien",
+  "languageId": "fr",
+  "text": "De rien.",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/də ʁjɛ̃/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "De",
+      "kind": "word",
+      "pos": "adposition"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "rien",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "role": "indefinite"
+      }
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "fei-a1",
+    "fei-a1-advice",
+    "tv5-greetings",
+    "tv5-repetition",
+    "oqlf-ipa",
+    "academy-merci",
+    "academy-pardon"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

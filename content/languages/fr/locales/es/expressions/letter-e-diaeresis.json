@@ -1,0 +1,23 @@
+{
+  "expressionId": "letter-e-diaeresis",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "E con diéresis",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letra E",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "diéresis",
+      "kind": "meaning"
+    }
+  ]
+}

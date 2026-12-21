@@ -1,0 +1,22 @@
+{
+  "expressionId": "b02-idti",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "go on foot (one direction)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "go on foot (one direction)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɪˈtʲːi]",
+      "note": "Follow the stress and sound qualities shown; this is not reviewed audio."
+    }
+  ]
+}

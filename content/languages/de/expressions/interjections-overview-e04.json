@@ -1,0 +1,51 @@
+{
+  "id": "interjections-overview-e04",
+  "languageId": "de",
+  "text": "Hallo! Danke!",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[haˈloː ˈdaŋkə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Hallo",
+      "kind": "word",
+      "pos": "interjection"
+    },
+    {
+      "id": "s2",
+      "text": "!",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "Danke",
+      "kind": "word",
+      "pos": "interjection"
+    },
+    {
+      "id": "s5",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-interaction",
+    "goethe-a1-speaking",
+    "goethe-a1-formulas",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

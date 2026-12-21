@@ -1,0 +1,106 @@
+{
+  "id": "b03-price-salad",
+  "languageId": "ru",
+  "text": "Сколько стоит салат?",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Skolʹko stoit salat?"
+    },
+    {
+      "system": "stress",
+      "value": "Ско́лько сто́ит сала́т?"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈskolʲkə ˈstoɪt sɐˈlat]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈskolʲkə]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈstoɪt]",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[sɐˈlat]",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Сколько",
+      "kind": "word",
+      "pos": "adverb",
+      "features": {
+        "function": "interrogative"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "стоит",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "aspect": "ipf",
+        "tense": "present",
+        "person": "3",
+        "number": "sg",
+        "lemma": "стоить"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "салат",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "салат",
+        "function": "subject"
+      }
+    },
+    {
+      "id": "s6",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-numerals",
+    "jipa-russian",
+    "mn-animate",
+    "mn-curricular-scope",
+    "mn-direction"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

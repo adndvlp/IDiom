@@ -1,0 +1,39 @@
+{
+  "id": "word-mi",
+  "languageId": "ru",
+  "text": "ми",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "mi"
+    },
+    {
+      "system": "stress",
+      "value": "ми"
+    },
+    {
+      "system": "ipa",
+      "value": "[mʲi]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ми",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neut",
+        "number": "sg"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

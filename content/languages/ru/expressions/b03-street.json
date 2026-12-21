@@ -1,0 +1,43 @@
+{
+  "id": "b03-street",
+  "languageId": "ru",
+  "text": "улица",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ulica"
+    },
+    {
+      "system": "stress",
+      "value": "у́лица"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈulʲɪt͡sə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "улица",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "lemma": "улица"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

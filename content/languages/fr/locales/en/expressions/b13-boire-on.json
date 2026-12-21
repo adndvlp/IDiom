@@ -1,0 +1,23 @@
+{
+  "expressionId": "b13-boire-on",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "one drinks / we drink",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "one / we",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "drinks",
+      "kind": "meaning"
+    }
+  ]
+}

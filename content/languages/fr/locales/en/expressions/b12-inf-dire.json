@@ -1,0 +1,16 @@
+{
+  "expressionId": "b12-inf-dire",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "say / tell",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "say / tell",
+      "kind": "meaning"
+    }
+  ]
+}

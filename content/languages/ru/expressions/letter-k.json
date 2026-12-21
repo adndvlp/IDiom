@@ -1,0 +1,30 @@
+{
+  "id": "letter-k",
+  "languageId": "ru",
+  "text": "к",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "k"
+    },
+    {
+      "system": "ipa",
+      "value": "[ka]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "к",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-alphabet",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

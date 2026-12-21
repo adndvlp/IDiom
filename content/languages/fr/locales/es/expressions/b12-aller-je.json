@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-aller-je",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "voy",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "yo",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "voy",
+      "kind": "meaning"
+    }
+  ]
+}

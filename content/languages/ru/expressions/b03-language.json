@@ -1,0 +1,44 @@
+{
+  "id": "b03-language",
+  "languageId": "ru",
+  "text": "язык",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "jazyk"
+    },
+    {
+      "system": "stress",
+      "value": "язы́к"
+    },
+    {
+      "system": "ipa",
+      "value": "[jɪˈzɨk]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "язык",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "язык"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

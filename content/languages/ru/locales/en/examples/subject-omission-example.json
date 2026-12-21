@@ -1,0 +1,8 @@
+{
+  "exampleId": "subject-omission-example",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Example: Что ты делаешь сейчас? / Читаю книгу.",
+  "explanation": "Что ты делаешь сейчас? — Читаю книгу. Context supplies я. In an isolated statement, an overt subject is often clearer."
+}

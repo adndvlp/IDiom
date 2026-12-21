@@ -1,0 +1,53 @@
+{
+  "expressionId": "verb-preposition-e02",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "think about the holiday",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "think",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "about/in (governed)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "the (masc., acc.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "holiday",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈdɛŋkən]",
+      "note": "Velar nasal: do not add a final g.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[deːn]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

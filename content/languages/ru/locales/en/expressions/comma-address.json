@@ -1,0 +1,23 @@
+{
+  "expressionId": "comma-address",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Hi, Anna!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hi",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "Anna",
+      "kind": "meaning"
+    }
+  ]
+}

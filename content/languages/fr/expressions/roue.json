@@ -1,0 +1,32 @@
+{
+  "id": "roue",
+  "languageId": "fr",
+  "text": "roue",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ʁu/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "roue",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-consonants"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

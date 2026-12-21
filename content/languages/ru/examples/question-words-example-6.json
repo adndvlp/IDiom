@@ -1,0 +1,17 @@
+{
+  "id": "question-words-example-6",
+  "expressionIds": [
+    "b02-p-when-work",
+    "b02-p-i-work-tomorrow"
+  ],
+  "prerequisiteIds": [
+    "polarity-questions-overview"
+  ],
+  "sourceIds": [
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1
+}

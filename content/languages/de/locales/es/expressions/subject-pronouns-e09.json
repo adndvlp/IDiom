@@ -1,0 +1,25 @@
+{
+  "expressionId": "subject-pronouns-e09",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "usted/ustedes",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "usted",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ziː]",
+      "note": "Sostén la vocal marcada; evita convertirla en dos sílabas.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "expressionId": "prepositions-contractions-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "en la casa",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "en (in dem)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "casa",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[haʊ̯s]",
+      "note": "Desliza de a a u en una sílaba.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

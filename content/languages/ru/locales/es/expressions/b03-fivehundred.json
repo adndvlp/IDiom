@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-fivehundred",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "quinientos",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "quinientos",
+      "kind": "meaning"
+    }
+  ]
+}

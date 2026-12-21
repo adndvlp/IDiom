@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-manger-vous",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "usted come / ustedes comen / vosotros coméis",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "usted / ustedes / vosotros",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "comen / coméis",
+      "kind": "meaning"
+    }
+  ]
+}

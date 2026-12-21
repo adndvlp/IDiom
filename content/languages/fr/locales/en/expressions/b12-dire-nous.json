@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-dire-nous",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "we say",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "we",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "say",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-son",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "son",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "son",
+      "kind": "meaning"
+    }
+  ]
+}

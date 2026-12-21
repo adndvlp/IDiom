@@ -1,0 +1,30 @@
+{
+  "id": "letter-soft",
+  "languageId": "ru",
+  "text": "ь",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ʹ"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈmʲæxʲkʲɪj znak]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ь",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-alphabet",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

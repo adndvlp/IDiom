@@ -1,0 +1,38 @@
+{
+  "expressionId": "greet-informal",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¡Hola! ¿Cómo estás?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hola",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "cómo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s6"
+      ],
+      "text": "asuntos",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4",
+        "s6"
+      ],
+      "text": "¿Cómo va todo?",
+      "kind": "meaning"
+    }
+  ]
+}

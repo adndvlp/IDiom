@@ -1,0 +1,58 @@
+{
+  "id": "verb-present-endings-e01",
+  "languageId": "de",
+  "text": "du arbeitest",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[duː ˈaʁbaɪ̯təst]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "du",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "case": "nominative",
+        "politeness": "informal"
+      },
+      "lemmaId": "second-person-singular"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "arbeitest",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "verb-form": "finite",
+        "tense": "present",
+        "mood": "indicative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-verb-inflection",
+    "ids-b02-valency",
+    "ids-b02-modal",
+    "ids-b02-modal-flexion",
+    "ids-b02-bracket",
+    "ids-b02-separable",
+    "goethe-pronunciation"
+  ],
+  "register": "informal",
+  "synthesis": null
+}

@@ -1,0 +1,57 @@
+{
+  "id": "modal-verbs-e43",
+  "languageId": "de",
+  "text": "sie können",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ziː ˈkœnən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "sie",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "3",
+        "number": "plural",
+        "case": "nominative"
+      },
+      "lemmaId": "third-person-plural"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "können",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verb-form": "finite",
+        "tense": "present",
+        "mood": "indicative",
+        "person": "3",
+        "number": "plural"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-verb-inflection",
+    "ids-b02-valency",
+    "ids-b02-modal",
+    "ids-b02-modal-flexion",
+    "ids-b02-bracket",
+    "ids-b02-separable",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": "consonant-pairs-e02",
+  "languageId": "de",
+  "text": "ja",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[jaː]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ja",
+      "kind": "word",
+      "pos": "particle"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation",
+    "ids-negation",
+    "ids-word-order",
+    "ids-interaction"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

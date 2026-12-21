@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-lyuk",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "escotilla",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "escotilla",
+      "kind": "meaning"
+    }
+  ]
+}

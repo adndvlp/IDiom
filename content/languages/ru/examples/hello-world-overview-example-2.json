@@ -1,0 +1,17 @@
+{
+  "id": "hello-world-overview-example-2",
+  "expressionIds": [
+    "greet-formal",
+    "well-thanks",
+    "and-you-formal"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "bucknell-grammar",
+    "cornell-address",
+    "cornell-grammar",
+    "gramota-greeting",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

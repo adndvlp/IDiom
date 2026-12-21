@@ -1,0 +1,22 @@
+{
+  "id": "phone-numbers-example",
+  "expressionIds": [
+    "b03-phone-question",
+    "b03-phone-fragment"
+  ],
+  "prerequisiteIds": [
+    "numbers-quantity-overview"
+  ],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-animate",
+    "mn-curricular-scope",
+    "mn-direction",
+    "mn-phone",
+    "mn-phone-noun"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,25 @@
+{
+  "expressionId": "adjective-basic-e10",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "de precio favorable",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "de precio favorable",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈɡʏnstɪç]",
+      "note": "Fricción sorda palatal, sin cierre de ch.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

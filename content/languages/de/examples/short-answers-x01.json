@@ -1,0 +1,21 @@
+{
+  "id": "short-answers-x01",
+  "expressionIds": [
+    "short-answers-e01",
+    "short-answers-e02"
+  ],
+  "prerequisiteIds": [
+    "polarity-questions-overview",
+    "yes-no-questions",
+    "negation-nicht",
+    "yes-no-answers"
+  ],
+  "sourceIds": [
+    "ids-negation",
+    "ids-b02-negation",
+    "ids-b02-questions",
+    "ids-word-order",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

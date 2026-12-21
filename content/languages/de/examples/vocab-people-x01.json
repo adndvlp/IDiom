@@ -1,0 +1,18 @@
+{
+  "id": "vocab-people-x01",
+  "expressionIds": [
+    "vocab-people-e19"
+  ],
+  "prerequisiteIds": [
+    "thematic-vocabulary-overview",
+    "person",
+    "adjective-basic"
+  ],
+  "sourceIds": [
+    "goethe-b02-a1",
+    "goethe-b02-daily",
+    "ids-b02-plural",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

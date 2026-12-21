@@ -1,0 +1,87 @@
+{
+  "id": "b02-p-they-read",
+  "languageId": "ru",
+  "text": "Они читают.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Oni čitajut."
+    },
+    {
+      "system": "stress",
+      "value": "Они́ чита́ют."
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐˈnʲi tɕɪˈtajʊt]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐˈnʲi]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[tɕɪˈtajʊt]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Они",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "3",
+        "number": "pl",
+        "function": "subject"
+      },
+      "lemmaId": "third-person-plural"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "читают",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "3",
+        "number": "pl",
+        "lemma": "читать"
+      },
+      "lemmaId": "read-write"
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

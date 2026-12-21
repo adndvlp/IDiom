@@ -1,0 +1,18 @@
+{
+  "id": "welcher-determiner-x01",
+  "expressionIds": [
+    "welcher-determiner-e04"
+  ],
+  "prerequisiteIds": [
+    "determiners-overview",
+    "articles-dative",
+    "wh-questions"
+  ],
+  "sourceIds": [
+    "ids-b02-articles",
+    "ids-b03-dem-determiner",
+    "ids-b03-pronouns",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

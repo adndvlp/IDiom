@@ -1,0 +1,25 @@
+{
+  "expressionId": "adjective-irregular-e10",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "alto",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "alto",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[hoːx]",
+      "note": "Fricción velar sorda, como jota posterior.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "expressionId": "ask-directions-e06",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Disculpe, ¿cómo llego a la estación?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "disculpa",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "cómo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s6"
+      ],
+      "text": "vengo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s8"
+      ],
+      "text": "yo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s10"
+      ],
+      "text": "al (zu dem)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s12"
+      ],
+      "text": "estación de tren",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɛntˈʃʊldɪɡʊŋ]",
+      "note": "Nasal velar: no añadas g al final.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[viː]",
+      "note": "Mantén la duración de la vocal.",
+      "segmentIds": [
+        "s4"
+      ]
+    }
+  ]
+}

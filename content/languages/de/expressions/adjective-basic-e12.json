@@ -1,0 +1,66 @@
+{
+  "id": "adjective-basic-e12",
+  "languageId": "de",
+  "text": "Das ist günstig.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[das ɪst ˈɡʏnstɪç]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Das",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nominative"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "ist",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "tense": "present",
+        "verb-form": "finite",
+        "mood": "indicative"
+      },
+      "lemmaId": "sein"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "günstig",
+      "kind": "word",
+      "pos": "adjective"
+    },
+    {
+      "id": "s6",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-adjectives",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

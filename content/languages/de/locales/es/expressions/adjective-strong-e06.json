@@ -1,0 +1,46 @@
+{
+  "expressionId": "adjective-strong-e06",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "con leche fresca",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "con",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "fresco",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "leche",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈfʁɪʃɐ]",
+      "note": "Fricción sorda como sh.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[mɪlç]",
+      "note": "Fricción sorda palatal, sin cierre de ch.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

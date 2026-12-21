@@ -1,0 +1,39 @@
+{
+  "expressionId": "vocab-days-months-e22",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "el otoño",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "el (masc.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "otoño",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[deːɐ̯]",
+      "note": "Vocal central de r reducida.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[hɛʁpst]",
+      "note": "R posterior de referencia; hay otras realizaciones estándar.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

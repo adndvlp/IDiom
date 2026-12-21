@@ -1,0 +1,39 @@
+{
+  "expressionId": "verb-present-endings-e04",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "your name is",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "you (sg.)",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "are/is called",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[duː]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[haɪ̯st]",
+      "note": "Glide from a to i in one syllable.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

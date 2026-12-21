@@ -1,0 +1,47 @@
+{
+  "id": "b12-le-hiver",
+  "languageId": "fr",
+  "text": "l’hiver",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/livɛʁ/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "l’",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "number": "singular",
+        "definiteness": "definite",
+        "gender": "masculine"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "hiver",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-elision",
+    "oqlf-h-muet",
+    "oqlf-h-aspire",
+    "oqlf-liaison-required",
+    "oqlf-liaison-forbidden"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

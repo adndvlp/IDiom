@@ -1,0 +1,22 @@
+{
+  "id": "alphabet-example-1",
+  "expressionIds": [
+    "letter-a",
+    "letter-n",
+    "letter-d",
+    "letter-r",
+    "letter-e-acute"
+  ],
+  "prerequisiteIds": [
+    "give-name"
+  ],
+  "sourceIds": [
+    "utexas-alphabet",
+    "alphabet-crosscheck",
+    "oqlf-ipa",
+    "oqlf-diacritics",
+    "oqlf-uppercase",
+    "oqlf-cedilla"
+  ],
+  "revision": 1
+}

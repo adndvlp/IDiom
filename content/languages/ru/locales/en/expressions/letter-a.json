@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-a",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letter А / а (name: а)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letter А / а (name: а)",
+      "kind": "meaning"
+    }
+  ]
+}

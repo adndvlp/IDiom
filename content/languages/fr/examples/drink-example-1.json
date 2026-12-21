@@ -1,0 +1,20 @@
+{
+  "id": "drink-example-1",
+  "expressionIds": [
+    "b13-boire-je",
+    "b13-boire-il",
+    "b13-boire-nous",
+    "b13-boire-ils"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "subject-pronouns"
+  ],
+  "sourceIds": [
+    "utexas-boire",
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa"
+  ],
+  "revision": 1
+}

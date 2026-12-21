@@ -1,0 +1,53 @@
+{
+  "id": "daily-expressions-overview-e02",
+  "languageId": "de",
+  "text": "Langsam, bitte.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈlaŋzaːm ˈbɪtə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Langsam",
+      "kind": "word",
+      "pos": "adjective"
+    },
+    {
+      "id": "s2",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "bitte",
+      "kind": "word",
+      "pos": "particle"
+    },
+    {
+      "id": "s5",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-a1-speaking",
+    "goethe-exams",
+    "ids-interaction",
+    "goethe-a1-formulas",
+    "goethe-pronunciation",
+    "ids-negation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

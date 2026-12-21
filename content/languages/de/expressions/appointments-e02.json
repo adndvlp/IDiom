@@ -1,0 +1,66 @@
+{
+  "id": "appointments-e02",
+  "languageId": "de",
+  "text": "einen Termin verschieben",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈaɪ̯nən tɛʁˈmiːn fɛɐ̯ˈʃiːbən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "einen",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "case": "accusative",
+        "definiteness": "indefinite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Termin",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "case": "accusative"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "verschieben",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verb-form": "infinitive"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "ids-b03-two-way",
+    "ids-b03-dative",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

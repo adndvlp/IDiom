@@ -1,0 +1,77 @@
+{
+  "id": "b03-your-books",
+  "languageId": "ru",
+  "text": "Ваши книги",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Vaši knigi"
+    },
+    {
+      "system": "stress",
+      "value": "Ва́ши кни́ги"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈvaʂɨ ˈknʲiɡʲɪ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈvaʂɨ]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈknʲiɡʲɪ]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Ваши",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nom",
+        "number": "pl",
+        "lemma": "ваш"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "книги",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "pl",
+        "animacy": "inan",
+        "lemma": "книги"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-vy",
+    "jipa-russian",
+    "mn-declension-charts",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

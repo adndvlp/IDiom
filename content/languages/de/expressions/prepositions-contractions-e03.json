@@ -1,0 +1,51 @@
+{
+  "id": "prepositions-contractions-e03",
+  "languageId": "de",
+  "text": "am Fenster",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[am ˈfɛnstɐ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "am",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "case": "dative"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Fenster",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "singular",
+        "case": "dative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-prepositions",
+    "ids-b03-two-way",
+    "ids-b03-contraction",
+    "ids-b03-ab",
+    "ids-b03-prep-fixed",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

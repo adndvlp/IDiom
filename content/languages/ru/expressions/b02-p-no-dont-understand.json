@@ -1,0 +1,105 @@
+{
+  "id": "b02-p-no-dont-understand",
+  "languageId": "ru",
+  "text": "Нет, не понимаю.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Net, ne ponimaju."
+    },
+    {
+      "system": "stress",
+      "value": "Нет, не понима́ю."
+    },
+    {
+      "system": "ipa",
+      "value": "[nʲet nʲɪ pənʲɪˈmajʊ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[nʲet]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[nʲɪ]",
+      "segmentIds": [
+        "s4"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[pənʲɪˈmajʊ]",
+      "segmentIds": [
+        "s6"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Нет",
+      "kind": "word",
+      "pos": "particle"
+    },
+    {
+      "id": "s2",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "не",
+      "kind": "word",
+      "pos": "particle",
+      "features": {
+        "function": "negation"
+      }
+    },
+    {
+      "id": "s5",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s6",
+      "text": "понимаю",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "1",
+        "number": "sg",
+        "lemma": "понимать"
+      },
+      "lemmaId": "know-understand"
+    },
+    {
+      "id": "s7",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

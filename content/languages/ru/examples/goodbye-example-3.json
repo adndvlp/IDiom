@@ -1,0 +1,18 @@
+{
+  "id": "goodbye-example-3",
+  "expressionIds": [
+    "good-evening",
+    "good-night"
+  ],
+  "prerequisiteIds": [
+    "hello-world-overview"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "cornell-address",
+    "cornell-grammar",
+    "gramota-greeting",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

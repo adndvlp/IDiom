@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-doma",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "en casa",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "en casa",
+      "kind": "meaning"
+    }
+  ]
+}

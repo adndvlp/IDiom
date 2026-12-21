@@ -1,0 +1,21 @@
+{
+  "id": "daily-expressions-overview-example-2",
+  "expressionIds": [
+    "b13-not-understand",
+    "b13-repeat-formal"
+  ],
+  "prerequisiteIds": [
+    "thanks-please"
+  ],
+  "sourceIds": [
+    "fei-a1",
+    "fei-a1-advice",
+    "tv5-greetings",
+    "tv5-repetition",
+    "oqlf-ipa",
+    "academy-merci",
+    "academy-pardon",
+    "academy-plaire"
+  ],
+  "revision": 1
+}

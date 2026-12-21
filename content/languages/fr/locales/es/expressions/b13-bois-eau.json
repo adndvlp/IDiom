@@ -1,0 +1,38 @@
+{
+  "expressionId": "b13-bois-eau",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Bebo agua.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "yo",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "bebo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5",
+        "s7"
+      ],
+      "text": "cantidad no especificada (partitivo)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s8"
+      ],
+      "text": "agua",
+      "kind": "meaning"
+    }
+  ]
+}

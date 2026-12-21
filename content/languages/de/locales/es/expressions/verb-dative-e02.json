@@ -1,0 +1,25 @@
+{
+  "expressionId": "verb-dative-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "dar las gracias",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "agradecer",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈdaŋkən]",
+      "note": "Nasal velar: no añadas g al final.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

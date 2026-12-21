@@ -1,0 +1,39 @@
+{
+  "id": "possessive-determiners-e22",
+  "languageId": "de",
+  "text": "seine",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈzaɪ̯nə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "seine",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "accusative",
+        "number": "singular",
+        "possessor-person": "3",
+        "possessor-number": "singular",
+        "gender": "feminine",
+        "possessor-gender": "masculine-or-neuter"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-articles",
+    "ids-b02-possessive",
+    "ids-b02-zero",
+    "ids-b02-mass",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

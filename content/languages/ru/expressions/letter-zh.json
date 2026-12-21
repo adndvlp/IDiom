@@ -1,0 +1,30 @@
+{
+  "id": "letter-zh",
+  "languageId": "ru",
+  "text": "ж",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ž"
+    },
+    {
+      "system": "ipa",
+      "value": "[ʐɛ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ж",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-alphabet",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

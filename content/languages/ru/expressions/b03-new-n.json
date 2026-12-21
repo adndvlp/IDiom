@@ -1,0 +1,44 @@
+{
+  "id": "b03-new-n",
+  "languageId": "ru",
+  "text": "новое",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "novoe"
+    },
+    {
+      "system": "stress",
+      "value": "но́вое"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈnovəjə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "новое",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nom",
+        "gender": "neut",
+        "number": "sg",
+        "lemma": "новый"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-accusative",
+    "mn-curricular-scope",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

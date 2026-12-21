@@ -1,0 +1,17 @@
+{
+  "id": "object-pronouns-acc-x01",
+  "expressionIds": [
+    "object-pronouns-acc-e14"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview",
+    "subject-pronouns",
+    "case-accusative"
+  ],
+  "sourceIds": [
+    "ids-grammar",
+    "ids-b02-acc",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

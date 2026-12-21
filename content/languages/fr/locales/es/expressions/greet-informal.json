@@ -1,0 +1,24 @@
+{
+  "expressionId": "greet-informal",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Hola, ¿cómo estás?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hola",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4",
+        "s6"
+      ],
+      "text": "fórmula de bienestar: literalmente «eso va»",
+      "kind": "function"
+    }
+  ]
+}

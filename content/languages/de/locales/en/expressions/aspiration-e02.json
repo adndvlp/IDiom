@@ -1,0 +1,25 @@
+{
+  "expressionId": "aspiration-e02",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "child",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "child",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[kʰɪnt]",
+      "note": "Release a puff of air after the stop without adding a vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

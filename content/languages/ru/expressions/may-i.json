@@ -1,0 +1,45 @@
+{
+  "id": "may-i",
+  "languageId": "ru",
+  "text": "Можно?",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Možno?"
+    },
+    {
+      "system": "stress",
+      "value": "Мо́жно?"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈmoʐnə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Можно",
+      "kind": "word",
+      "pos": "adverb",
+      "features": {
+        "function": "predicative"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

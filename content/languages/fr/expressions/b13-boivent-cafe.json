@@ -1,0 +1,94 @@
+{
+  "id": "b13-boivent-cafe",
+  "languageId": "fr",
+  "text": "Elles boivent du café.",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ɛl bwav dy kafe/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Elles",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "3",
+        "number": "plural",
+        "role": "subject",
+        "gender": "feminine"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "boivent",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "3",
+        "number": "plural",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      },
+      "conceptIds": [
+        "verbs/drink"
+      ]
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "du",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "definiteness": "partitive"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "café",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s8",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-boire",
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-partitive"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

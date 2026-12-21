@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-february",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "febrero",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "febrero",
+      "kind": "meaning"
+    }
+  ]
+}

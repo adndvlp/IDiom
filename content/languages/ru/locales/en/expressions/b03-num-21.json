@@ -1,0 +1,29 @@
+{
+  "expressionId": "b03-num-21",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "twenty-one",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "twenty",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "one",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈdvat͡sətʲ ɐˈdʲin]",
+      "note": "Analytic word-by-word reading: connected-speech reduction, assimilation and intonation may vary. This is not reviewed audio."
+    }
+  ]
+}

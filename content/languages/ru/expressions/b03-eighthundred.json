@@ -1,0 +1,42 @@
+{
+  "id": "b03-eighthundred",
+  "languageId": "ru",
+  "text": "восемьсот",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "vosemʹsot"
+    },
+    {
+      "system": "stress",
+      "value": "восемьсо́т"
+    },
+    {
+      "system": "ipa",
+      "value": "[vəsʲɪmʲˈsot]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "восемьсот",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "b02-delat",
+  "languageId": "ru",
+  "text": "делать",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "delatʹ"
+    },
+    {
+      "system": "stress",
+      "value": "де́лать"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈdʲelətʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "делать",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "inf",
+        "aspect": "impf",
+        "lemma": "делать"
+      },
+      "lemmaId": "do-make"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-aspect",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "have-example-1",
+  "expressionIds": [
+    "age-22",
+    "b12-tu-as-vingt-ans"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "subject-pronouns",
+    "give-age"
+  ],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-age",
+    "oqlf-liaison-required",
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction"
+  ],
+  "revision": 1
+}

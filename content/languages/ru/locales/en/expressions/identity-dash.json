@@ -1,0 +1,28 @@
+{
+  "expressionId": "identity-dash",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Anna is a student.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Anna",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "student",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "Present-tense copula not overtly expressed.",
+      "kind": "implicit"
+    }
+  ]
+}

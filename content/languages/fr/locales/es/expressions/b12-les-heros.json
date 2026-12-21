@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-les-heros",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "los héroes",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "los",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "héroes",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "exampleId": "nasal-vowels-example-2",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Tres timbres nasales",
+  "explanation": "Reconoce /ɛ̃/, /ɑ̃/ y /ɔ̃/ sin añadir automáticamente una consonante final."
+}

@@ -1,0 +1,44 @@
+{
+  "id": "b03-whole-f",
+  "languageId": "ru",
+  "text": "вся",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "vsja"
+    },
+    {
+      "system": "stress",
+      "value": "вся"
+    },
+    {
+      "system": "ipa",
+      "value": "[fsʲa]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "вся",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "lemma": "весь"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

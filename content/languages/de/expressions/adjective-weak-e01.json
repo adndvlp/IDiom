@@ -1,0 +1,72 @@
+{
+  "id": "adjective-weak-e01",
+  "languageId": "de",
+  "text": "der kleine Hund",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[deːɐ̯ ˈklaɪ̯nə hʊnt]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "der",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "case": "nominative",
+        "definiteness": "definite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "kleine",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nominative",
+        "number": "singular",
+        "gender": "masculine",
+        "degree": "positive",
+        "declension": "weak",
+        "function": "attributive"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "Hund",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "case": "nominative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-adjective",
+    "ids-b03-weak-strong",
+    "ids-b03-mixed",
+    "ids-b03-comparison",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

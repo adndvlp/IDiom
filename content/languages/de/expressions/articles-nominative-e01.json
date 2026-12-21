@@ -1,0 +1,73 @@
+{
+  "id": "articles-nominative-e01",
+  "languageId": "de",
+  "text": "Das sind Personen.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[das zɪnt pɛɐ̯ˈzoːnən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Das",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nominative"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "sind",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "number": "plural",
+        "tense": "present",
+        "verb-form": "finite",
+        "mood": "indicative",
+        "person": "3"
+      },
+      "lemmaId": "sein"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "Personen",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "plural"
+      },
+      "lemmaId": "person"
+    },
+    {
+      "id": "s6",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-articles",
+    "ids-case-inflection",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

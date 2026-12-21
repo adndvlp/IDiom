@@ -1,0 +1,126 @@
+{
+  "id": "verb-reflexive-e05",
+  "languageId": "de",
+  "text": "Wir freuen uns auf den Urlaub.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[viːɐ̯ ˈfʁɔʏ̯ən ʊns aʊ̯f deːn ˈuːɐ̯laʊ̯p]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Wir",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "plural",
+        "case": "nominative"
+      },
+      "lemmaId": "first-person-plural"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "freuen",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "1",
+        "number": "plural",
+        "verb-form": "finite",
+        "tense": "present",
+        "mood": "indicative"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "uns",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "plural",
+        "case": "accusative",
+        "function": "reflexive"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "auf",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "case": "accusative",
+        "function": "verb-complement"
+      }
+    },
+    {
+      "id": "s8",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s9",
+      "text": "den",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "case": "accusative",
+        "definiteness": "definite"
+      }
+    },
+    {
+      "id": "s10",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s11",
+      "text": "Urlaub",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "case": "accusative"
+      }
+    },
+    {
+      "id": "s12",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-object",
+    "ids-b03-dative",
+    "ids-b03-prefix",
+    "ids-b03-prep-fixed",
+    "ids-b03-reflexive",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

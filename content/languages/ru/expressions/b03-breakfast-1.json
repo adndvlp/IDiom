@@ -1,0 +1,45 @@
+{
+  "id": "b03-breakfast-1",
+  "languageId": "ru",
+  "text": "завтракаю",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "zavtrakaju"
+    },
+    {
+      "system": "stress",
+      "value": "за́втракаю"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈzaftrəkəjʊ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "завтракаю",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "aspect": "ipf",
+        "tense": "present",
+        "person": "1",
+        "number": "sg",
+        "lemma": "завтракать"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

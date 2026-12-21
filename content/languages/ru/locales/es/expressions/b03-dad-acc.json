@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-dad-acc",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "a papá",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "a papá",
+      "kind": "meaning"
+    }
+  ]
+}

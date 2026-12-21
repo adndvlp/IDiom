@@ -1,0 +1,34 @@
+{
+  "id": "b12-pron-vous",
+  "languageId": "fr",
+  "text": "vous",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/vu/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "vous",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "2",
+        "number": "plural",
+        "role": "subject"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-pronouns",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

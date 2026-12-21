@@ -1,0 +1,25 @@
+{
+  "expressionId": "letters-umlaut-eszett-e07",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "beautiful",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "beautiful",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ʃøːn]",
+      "note": "Keep a close-mid front vowel and round the lips; sustain it.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

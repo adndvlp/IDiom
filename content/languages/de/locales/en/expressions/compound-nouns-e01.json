@@ -1,0 +1,39 @@
+{
+  "expressionId": "compound-nouns-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "the front door",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "the (fem.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "front door",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[diː]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈhaʊ̯sˌtyːɐ̯]",
+      "note": "Sustain an ee-like tongue position with rounded lips.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

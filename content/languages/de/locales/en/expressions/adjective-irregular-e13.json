@@ -1,0 +1,25 @@
+{
+  "expressionId": "adjective-irregular-e13",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "near",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "near",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[naː]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

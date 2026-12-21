@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-kniga",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "libro",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "libro",
+      "kind": "meaning"
+    }
+  ]
+}

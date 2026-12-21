@@ -1,0 +1,18 @@
+{
+  "id": "order-food-example-3",
+  "expressionIds": [
+    "b03-order-water",
+    "b03-order-coffee"
+  ],
+  "prerequisiteIds": [
+    "daily-expressions-overview",
+    "food-drinks"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-animate",
+    "mn-curricular-scope",
+    "mn-direction"
+  ],
+  "revision": 1
+}

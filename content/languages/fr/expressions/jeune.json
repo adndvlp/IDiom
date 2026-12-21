@@ -1,0 +1,32 @@
+{
+  "id": "jeune",
+  "languageId": "fr",
+  "text": "jeune",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ʒœn/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "jeune",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

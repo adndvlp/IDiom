@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-on-time",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "on (day)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "on (day)",
+      "kind": "function"
+    }
+  ]
+}

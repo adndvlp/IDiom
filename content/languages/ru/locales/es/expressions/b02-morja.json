@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-morja",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "mares",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "mares",
+      "kind": "meaning"
+    }
+  ]
+}

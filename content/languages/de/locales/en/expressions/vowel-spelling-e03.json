@@ -1,0 +1,25 @@
+{
+  "expressionId": "vowel-spelling-e03",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "feel",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "feel",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈfyːlən]",
+      "note": "Sustain an ee-like tongue position with rounded lips.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "b02-on",
+  "languageId": "ru",
+  "text": "он",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "on"
+    },
+    {
+      "system": "stress",
+      "value": "он"
+    },
+    {
+      "system": "ipa",
+      "value": "[on]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "он",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "3",
+        "number": "sg",
+        "gender": "masc"
+      },
+      "lemmaId": "third-person-masculine"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "jipa-russian",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

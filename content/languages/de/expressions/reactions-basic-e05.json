@@ -1,0 +1,84 @@
+{
+  "id": "reactions-basic-e05",
+  "languageId": "de",
+  "text": "Na ja, nicht so gut.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[naː jaː nɪçt zoː ɡuːt]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Na",
+      "kind": "word",
+      "pos": "interjection"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "ja",
+      "kind": "word",
+      "pos": "particle"
+    },
+    {
+      "id": "s4",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s5",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s6",
+      "text": "nicht",
+      "kind": "word",
+      "pos": "particle"
+    },
+    {
+      "id": "s7",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s8",
+      "text": "so",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s9",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s10",
+      "text": "gut",
+      "kind": "word",
+      "pos": "adjective"
+    },
+    {
+      "id": "s11",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-interaction",
+    "goethe-a1-speaking",
+    "goethe-a1-formulas",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

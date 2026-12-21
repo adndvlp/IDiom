@@ -1,0 +1,19 @@
+{
+  "id": "nasal-vowels-example-1",
+  "expressionIds": [
+    "beau",
+    "bon",
+    "bonne"
+  ],
+  "prerequisiteIds": [
+    "ipa-basics"
+  ],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation",
+    "pfc-pronunciation",
+    "utexas-nasal"
+  ],
+  "revision": 1
+}

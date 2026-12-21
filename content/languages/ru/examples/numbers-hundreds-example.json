@@ -1,0 +1,19 @@
+{
+  "id": "numbers-hundreds-example",
+  "expressionIds": [
+    "b03-num-105",
+    "b03-num-2026",
+    "b03-num-5000"
+  ],
+  "prerequisiteIds": [
+    "numbers-quantity-overview"
+  ],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,38 @@
+{
+  "id": "b03-zdravstvujte",
+  "languageId": "ru",
+  "text": "здравствуйте",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "zdravstvujte"
+    },
+    {
+      "system": "stress",
+      "value": "здра́вствуйте"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈzdrastvʊjtʲɪ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "здравствуйте",
+      "kind": "word",
+      "pos": "interjection"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "jipa-russian",
+    "mn-animate",
+    "mn-curricular-scope"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

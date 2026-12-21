@@ -1,0 +1,45 @@
+{
+  "id": "b03-mexican",
+  "languageId": "ru",
+  "text": "мексиканец",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "meksikanec"
+    },
+    {
+      "system": "stress",
+      "value": "мексика́нец"
+    },
+    {
+      "system": "ipa",
+      "value": "[mʲɪksʲɪˈkanʲɪt͡s]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "мексиканец",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "anim",
+        "lemma": "мексиканец"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

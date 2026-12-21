@@ -1,0 +1,69 @@
+{
+  "id": "ask-directions-e07",
+  "languageId": "de",
+  "text": "Gehen Sie geradeaus.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈɡeːən ziː ɡəˌʁaːdəˈaʊ̯s]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Gehen",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verb-form": "finite",
+        "function": "formal-directive",
+        "person": "3",
+        "number": "plural",
+        "tense": "present",
+        "mood": "indicative"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Sie",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nominative",
+        "politeness": "formal"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "geradeaus",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s6",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "ids-b03-two-way",
+    "ids-b03-dative",
+    "goethe-pronunciation"
+  ],
+  "register": "formal",
+  "synthesis": null
+}

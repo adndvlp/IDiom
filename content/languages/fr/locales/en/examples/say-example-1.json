@@ -1,0 +1,8 @@
+{
+  "exampleId": "say-example-1",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Say a greeting",
+  "explanation": "Elle dit bonjour reuses the B1.1 greeting; dire identifies what is said."
+}

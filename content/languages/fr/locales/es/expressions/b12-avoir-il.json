@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-avoir-il",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "él tiene",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "él",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "tiene",
+      "kind": "meaning"
+    }
+  ]
+}

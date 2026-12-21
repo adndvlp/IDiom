@@ -1,0 +1,25 @@
+{
+  "expressionId": "numbers-zero-twenty-e03",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "dos",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "dos",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[t͡svaɪ̯]",
+      "note": "Empieza con cierre t y suelta directamente en s, en un solo sonido.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

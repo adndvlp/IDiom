@@ -1,0 +1,25 @@
+{
+  "expressionId": "vocab-identity-e03",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Spain",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Spain",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈʃpaːni̯ən]",
+      "note": "Use the sh sound; do not insert a t or a vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

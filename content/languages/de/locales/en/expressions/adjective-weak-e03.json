@@ -1,0 +1,53 @@
+{
+  "expressionId": "adjective-weak-e03",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "with the little dog",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "with",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "the (dat.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "small",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "dog",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[deːm]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[ˈklaɪ̯nən]",
+      "note": "Glide from a to i in one syllable.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

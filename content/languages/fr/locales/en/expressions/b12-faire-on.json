@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-faire-on",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "one does / we do",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "one / we",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "does / makes",
+      "kind": "meaning"
+    }
+  ]
+}

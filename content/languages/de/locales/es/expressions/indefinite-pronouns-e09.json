@@ -1,0 +1,16 @@
+{
+  "expressionId": "indefinite-pronouns-e09",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "algo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "algo",
+      "kind": "meaning"
+    }
+  ]
+}

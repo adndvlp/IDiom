@@ -1,0 +1,42 @@
+{
+  "id": "clock-colloquial-e04",
+  "languageId": "de",
+  "text": "viertel acht",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈfɪʁtəl axt]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "viertel",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "acht",
+      "kind": "word",
+      "pos": "numeral"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-cardinal",
+    "rat-orthography-2024",
+    "goethe-b03-a2",
+    "goethe-pronunciation",
+    "atlas-b03-clock"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,17 @@
+{
+  "id": "vowels-front-rounded-x02",
+  "expressionIds": [
+    "letters-umlaut-eszett-e07"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "letters-umlaut-eszett",
+    "vowels-length"
+  ],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

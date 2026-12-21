@@ -1,0 +1,25 @@
+{
+  "expressionId": "vocab-transport-e11",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "get on",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "get on",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈaɪ̯nˌʃtaɪ̯ɡən]",
+      "note": "Voiceless sh sound.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

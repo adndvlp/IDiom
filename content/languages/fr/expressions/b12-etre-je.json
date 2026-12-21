@@ -1,0 +1,53 @@
+{
+  "id": "b12-etre-je",
+  "languageId": "fr",
+  "text": "Je suis",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ʒə sɥi/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Je",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "role": "subject"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "suis",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-etre"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

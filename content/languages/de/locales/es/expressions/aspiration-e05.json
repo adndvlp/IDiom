@@ -1,0 +1,46 @@
+{
+  "expressionId": "aspiration-e05",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "El niño juega.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "el/la (neutro)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "niño/a",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "juega",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[kʰɪnt]",
+      "note": "Suelta el aire tras el cierre sin añadir una vocal.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[ʃpiːlt]",
+      "note": "Fricción sorda como sh.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

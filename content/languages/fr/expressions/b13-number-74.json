@@ -1,0 +1,36 @@
+{
+  "id": "b13-number-74",
+  "languageId": "fr",
+  "text": "soixante-quatorze",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/swasɑ̃tkatɔʁz/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "soixante-quatorze",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "74"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,58 @@
+{
+  "id": "goodbye-formal",
+  "languageId": "ru",
+  "text": "До свидания!",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Do svidanija!"
+    },
+    {
+      "system": "stress",
+      "value": "До свида́ния!"
+    },
+    {
+      "system": "ipa",
+      "value": "[də svʲɪˈdanʲɪjə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "До",
+      "kind": "word",
+      "pos": "adposition"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "свидания",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "gen",
+        "gender": "neut",
+        "number": "sg"
+      }
+    },
+    {
+      "id": "s4",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

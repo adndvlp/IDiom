@@ -1,0 +1,137 @@
+{
+  "id": "health-visit-e03",
+  "languageId": "de",
+  "text": "Ich möchte einen Termin beim Arzt vereinbaren.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ɪç ˈmœçtə ˈaɪ̯nən tɛʁˈmiːn baɪ̯m aʁt͡st fɛɐ̯ˈaɪ̯nbaːʁən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Ich",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "case": "nominative"
+      },
+      "lemmaId": "first-person-singular"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "möchte",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "mood": "subjunctive-ii",
+        "verb-form": "finite",
+        "tense": "present",
+        "person": "1",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "einen",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "case": "accusative",
+        "definiteness": "indefinite"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "Termin",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "case": "accusative"
+      }
+    },
+    {
+      "id": "s8",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s9",
+      "text": "beim",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "case": "dative",
+        "contraction": "bei-dem"
+      }
+    },
+    {
+      "id": "s10",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s11",
+      "text": "Arzt",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "case": "dative"
+      }
+    },
+    {
+      "id": "s12",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s13",
+      "text": "vereinbaren",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verb-form": "infinitive"
+      }
+    },
+    {
+      "id": "s14",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "ids-b03-two-way",
+    "ids-b03-dative",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,60 @@
+{
+  "id": "b12-elles-parlent",
+  "languageId": "fr",
+  "text": "Elles parlent.",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ɛl paʁl/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Elles",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "3",
+        "number": "plural",
+        "role": "subject",
+        "gender": "feminine"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "parlent",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "3",
+        "number": "plural",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      }
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-pronouns",
+    "oqlf-ipa",
+    "utexas-regular-er",
+    "oqlf-liaison-required"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

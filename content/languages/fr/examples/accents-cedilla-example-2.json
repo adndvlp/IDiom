@@ -1,0 +1,19 @@
+{
+  "id": "accents-cedilla-example-2",
+  "expressionIds": [
+    "a-verb",
+    "a-prep",
+    "ou-or",
+    "ou-where"
+  ],
+  "prerequisiteIds": [
+    "alphabet"
+  ],
+  "sourceIds": [
+    "oqlf-diacritics",
+    "oqlf-uppercase",
+    "oqlf-cedilla",
+    "oqlf-ipa"
+  ],
+  "revision": 1
+}

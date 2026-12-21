@@ -1,0 +1,75 @@
+{
+  "id": "b03-all-books",
+  "languageId": "ru",
+  "text": "Все книги",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Vse knigi"
+    },
+    {
+      "system": "stress",
+      "value": "Все кни́ги"
+    },
+    {
+      "system": "ipa",
+      "value": "[fsʲe ˈknʲiɡʲɪ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[fsʲe]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈknʲiɡʲɪ]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Все",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nom",
+        "number": "pl",
+        "lemma": "весь"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "книги",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "pl",
+        "animacy": "inan",
+        "lemma": "книги"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

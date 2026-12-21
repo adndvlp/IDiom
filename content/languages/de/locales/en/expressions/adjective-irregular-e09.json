@@ -1,0 +1,32 @@
+{
+  "expressionId": "adjective-irregular-e09",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "best",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "superlative marker",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "best",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈliːpstən]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

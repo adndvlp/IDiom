@@ -1,0 +1,45 @@
+{
+  "id": "b02-byt",
+  "languageId": "ru",
+  "text": "быть",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "bytʹ"
+    },
+    {
+      "system": "stress",
+      "value": "быть"
+    },
+    {
+      "system": "ipa",
+      "value": "[bɨtʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "быть",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "inf",
+        "aspect": "impf",
+        "lemma": "быть"
+      },
+      "lemmaId": "byt"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "b12-aimer-ils",
+  "languageId": "fr",
+  "text": "Ils aiment",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ilzɛm/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Ils",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "3",
+        "number": "plural",
+        "role": "subject",
+        "gender": "masculine"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "aiment",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "3",
+        "number": "plural",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-regular-er"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

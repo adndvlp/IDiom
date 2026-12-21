@@ -1,0 +1,29 @@
+{
+  "id": "numbers-21-69-example-2",
+  "expressionIds": [
+    "b13-number-21",
+    "b13-number-31",
+    "b13-number-41",
+    "b13-number-51",
+    "b13-number-61",
+    "b13-twenty-one-persons",
+    "b13-twenty-one-books"
+  ],
+  "prerequisiteIds": [
+    "numbers-quantity-overview",
+    "numbers-0-20"
+  ],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa",
+    "utexas-nouns",
+    "utexas-gender",
+    "academy-personne"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,8 @@
+{
+  "exampleId": "dialogues-overview-example-1",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Turnos de saludo",
+  "explanation": "A saluda y pregunta cómo está B; B responde y devuelve la pregunta. A puede cerrar brevemente."
+}

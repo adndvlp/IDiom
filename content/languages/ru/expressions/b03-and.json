@@ -1,0 +1,37 @@
+{
+  "id": "b03-and",
+  "languageId": "ru",
+  "text": "и",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "i"
+    },
+    {
+      "system": "stress",
+      "value": "и"
+    },
+    {
+      "system": "ipa",
+      "value": "[i]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "и",
+      "kind": "word",
+      "pos": "conjunction"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-conjunctions",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "lookalikes-example",
+  "expressionIds": [
+    "word-sok",
+    "word-nos",
+    "word-stol"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview"
+  ],
+  "sourceIds": [
+    "bucknell-pronunciation",
+    "cornell-alphabet",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

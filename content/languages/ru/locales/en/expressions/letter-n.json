@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-n",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letter Н / н (name: эн)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letter Н / н (name: эн)",
+      "kind": "meaning"
+    }
+  ]
+}

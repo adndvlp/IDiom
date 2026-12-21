@@ -1,0 +1,25 @@
+{
+  "expressionId": "vowels-front-rounded-e05",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "already",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "already",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ʃoːn]",
+      "note": "Use the sh sound; do not insert a t or a vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

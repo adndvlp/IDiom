@@ -1,0 +1,19 @@
+{
+  "id": "prepositions-two-way-x02",
+  "expressionIds": [
+    "prepositions-two-way-e20"
+  ],
+  "prerequisiteIds": [
+    "adpositions-overview",
+    "prepositions-location"
+  ],
+  "sourceIds": [
+    "ids-b03-prepositions",
+    "ids-b03-two-way",
+    "ids-b03-contraction",
+    "ids-b03-ab",
+    "ids-b03-prep-fixed",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

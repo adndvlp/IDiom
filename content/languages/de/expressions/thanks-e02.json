@@ -1,0 +1,35 @@
+{
+  "id": "thanks-e02",
+  "languageId": "de",
+  "text": "Bitte!",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈbɪtə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Bitte",
+      "kind": "word",
+      "pos": "interjection"
+    },
+    {
+      "id": "s2",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-interaction",
+    "goethe-a1-speaking",
+    "goethe-a1-formulas",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

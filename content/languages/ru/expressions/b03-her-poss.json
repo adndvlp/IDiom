@@ -1,0 +1,45 @@
+{
+  "id": "b03-her-poss",
+  "languageId": "ru",
+  "text": "её",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "eë"
+    },
+    {
+      "system": "stress",
+      "value": "её"
+    },
+    {
+      "system": "ipa",
+      "value": "[jɪˈjo]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "её",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "person": "3",
+        "possessorGender": "fem",
+        "indeclinable": "yes"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-vy",
+    "jipa-russian",
+    "mn-declension-charts",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

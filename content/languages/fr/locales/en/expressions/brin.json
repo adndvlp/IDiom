@@ -1,0 +1,21 @@
+{
+  "expressionId": "brin",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "blade (of grass)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "blade (of grass)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Let air pass through the nose without adding a final n."
+    }
+  ]
+}

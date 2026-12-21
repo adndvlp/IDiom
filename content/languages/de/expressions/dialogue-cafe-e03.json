@@ -1,0 +1,35 @@
+{
+  "id": "dialogue-cafe-e03",
+  "languageId": "de",
+  "text": "Gern.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ɡɛʁn]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Gern",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s2",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b02-a1",
+    "goethe-b02-daily",
+    "goethe-b02-practice",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

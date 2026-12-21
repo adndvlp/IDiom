@@ -1,0 +1,44 @@
+{
+  "id": "b02-studentov",
+  "languageId": "ru",
+  "text": "студентов",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "studentov"
+    },
+    {
+      "system": "stress",
+      "value": "студе́нтов"
+    },
+    {
+      "system": "ipa",
+      "value": "[stʊˈdʲentəf]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "студентов",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "acc",
+        "number": "pl",
+        "gender": "masc",
+        "animacy": "anim"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "subject-omission-x02",
+  "expressionIds": [
+    "subject-omission-e02"
+  ],
+  "prerequisiteIds": [
+    "sentences-overview",
+    "subject-agreement",
+    "imperative"
+  ],
+  "sourceIds": [
+    "ids-b03-order",
+    "ids-word-order",
+    "ids-b02-imperative",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

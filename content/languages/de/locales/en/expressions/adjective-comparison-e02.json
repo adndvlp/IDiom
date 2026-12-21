@@ -1,0 +1,25 @@
+{
+  "expressionId": "adjective-comparison-e02",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "smaller",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "smaller",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈklaɪ̯nɐ]",
+      "note": "Central vowel of vocalized r.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

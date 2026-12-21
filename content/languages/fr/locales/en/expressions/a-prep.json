@@ -1,0 +1,16 @@
+{
+  "expressionId": "a-prep",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "to / in",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "to / in",
+      "kind": "function"
+    }
+  ]
+}

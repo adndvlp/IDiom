@@ -1,0 +1,46 @@
+{
+  "id": "b03-my-m",
+  "languageId": "ru",
+  "text": "мой",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "moj"
+    },
+    {
+      "system": "stress",
+      "value": "мой"
+    },
+    {
+      "system": "ipa",
+      "value": "[moj]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "мой",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "мой"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-vy",
+    "jipa-russian",
+    "mn-declension-charts",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "thanks-please-example-3",
+  "expressionIds": [
+    "b13-stp",
+    "merci",
+    "b13-de-rien"
+  ],
+  "prerequisiteIds": [
+    "interjections-overview",
+    "greet-and-ask-wellbeing",
+    "second-person-singular"
+  ],
+  "sourceIds": [
+    "fei-a1",
+    "fei-a1-advice",
+    "tv5-greetings",
+    "tv5-repetition",
+    "oqlf-ipa",
+    "academy-merci",
+    "academy-pardon",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "academy-plaire"
+  ],
+  "revision": 1
+}

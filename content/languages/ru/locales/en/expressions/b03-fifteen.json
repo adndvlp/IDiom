@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-fifteen",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "fifteen",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "fifteen",
+      "kind": "meaning"
+    }
+  ]
+}

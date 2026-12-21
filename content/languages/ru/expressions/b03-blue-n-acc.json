@@ -1,0 +1,47 @@
+{
+  "id": "b03-blue-n-acc",
+  "languageId": "ru",
+  "text": "синее",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "sinee"
+    },
+    {
+      "system": "stress",
+      "value": "си́нее"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈsʲinʲɪjə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "синее",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "acc",
+        "gender": "neut",
+        "number": "sg",
+        "animacy": "inan",
+        "lemma": "синий"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-accusative",
+    "mn-curricular-scope",
+    "mn-declension-charts",
+    "mn-index",
+    "mn-phone-noun"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

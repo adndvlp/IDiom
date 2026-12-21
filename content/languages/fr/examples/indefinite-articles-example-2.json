@@ -1,0 +1,23 @@
+{
+  "id": "indefinite-articles-example-2",
+  "expressionIds": [
+    "b13-des-livres",
+    "b13-des-tables"
+  ],
+  "prerequisiteIds": [
+    "determiners-overview",
+    "noun-gender"
+  ],
+  "sourceIds": [
+    "utexas-determiners",
+    "utexas-definite",
+    "utexas-indefinite",
+    "oqlf-elision",
+    "oqlf-liaison-required",
+    "oqlf-ipa",
+    "utexas-nouns",
+    "utexas-gender",
+    "academy-personne"
+  ],
+  "revision": 1
+}

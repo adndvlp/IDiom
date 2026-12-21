@@ -1,0 +1,25 @@
+{
+  "expressionId": "verbs-overview-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "to learn",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "learn",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈlɛʁnən]",
+      "note": "Short unstressed central vowel, like the first vowel of about.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

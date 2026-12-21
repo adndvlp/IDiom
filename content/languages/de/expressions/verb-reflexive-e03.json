@@ -1,0 +1,50 @@
+{
+  "id": "verb-reflexive-e03",
+  "languageId": "de",
+  "text": "sich interessieren",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[zɪç ɪntəʁɛˈsiːʁən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "sich",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "accusative",
+        "function": "reflexive"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "interessieren",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verb-form": "infinitive"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-object",
+    "ids-b03-dative",
+    "ids-b03-prefix",
+    "ids-b03-prep-fixed",
+    "ids-b03-reflexive",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

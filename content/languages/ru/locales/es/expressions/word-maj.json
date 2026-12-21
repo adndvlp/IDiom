@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-maj",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "mayo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "mayo",
+      "kind": "meaning"
+    }
+  ]
+}

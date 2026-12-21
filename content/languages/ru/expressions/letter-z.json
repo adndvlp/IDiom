@@ -1,0 +1,30 @@
+{
+  "id": "letter-z",
+  "languageId": "ru",
+  "text": "з",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "z"
+    },
+    {
+      "system": "ipa",
+      "value": "[zɛ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "з",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-alphabet",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

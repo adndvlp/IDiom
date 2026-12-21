@@ -1,0 +1,39 @@
+{
+  "expressionId": "compound-nouns-e04",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "la ambulancia",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "el (masc.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "ambulancia",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[deːɐ̯]",
+      "note": "Vocal central de r reducida.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈkʁaŋkənˌvaːɡən]",
+      "note": "Nasal velar: no añadas g al final.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

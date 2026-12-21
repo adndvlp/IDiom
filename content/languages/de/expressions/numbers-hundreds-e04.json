@@ -1,0 +1,30 @@
+{
+  "id": "numbers-hundreds-e04",
+  "languageId": "de",
+  "text": "zweihundertfünf",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈt͡svaɪ̯hʊndɐtˌfʏnf]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "zweihundertfünf",
+      "kind": "word",
+      "pos": "numeral"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-cardinal",
+    "rat-orthography-2024",
+    "goethe-b02-practice",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

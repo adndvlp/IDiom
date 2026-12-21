@@ -1,0 +1,41 @@
+{
+  "id": "word-kot",
+  "languageId": "ru",
+  "text": "кот",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "kot"
+    },
+    {
+      "system": "stress",
+      "value": "кот"
+    },
+    {
+      "system": "ipa",
+      "value": "[kot]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "кот",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "animate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

@@ -1,0 +1,110 @@
+{
+  "id": "b03-order-tea",
+  "languageId": "ru",
+  "text": "Мне чай, пожалуйста.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Mne čaj, požalujsta."
+    },
+    {
+      "system": "stress",
+      "value": "Мне чай, пожа́луйста."
+    },
+    {
+      "system": "ipa",
+      "value": "[mnʲe tɕaj pɐˈʐalʊstə]"
+    },
+    {
+      "system": "ipa",
+      "value": "[mnʲe]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[tɕaj]",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[pɐˈʐalʊstə]",
+      "segmentIds": [
+        "s6"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Мне",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "dat",
+        "person": "1",
+        "number": "sg",
+        "function": "recipient"
+      },
+      "lemmaId": "first-person-singular"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "чай",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "acc",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inan",
+        "function": "direct-object"
+      }
+    },
+    {
+      "id": "s4",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s5",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s6",
+      "text": "пожалуйста",
+      "kind": "word",
+      "pos": "particle"
+    },
+    {
+      "id": "s7",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-coffee",
+    "jipa-russian",
+    "mn-animate",
+    "mn-conjunctions",
+    "mn-curricular-scope",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "formal"
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-hotet-2p",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "quieren / quiere (usted)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "quieren / quiere (usted)",
+      "kind": "meaning"
+    }
+  ]
+}

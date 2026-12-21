@@ -1,0 +1,25 @@
+{
+  "expressionId": "consonant-pairs-e06",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "fork",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "fork",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈɡaːbəl]",
+      "note": "Short unstressed central vowel, like the first vowel of about.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

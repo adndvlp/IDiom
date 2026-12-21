@@ -1,0 +1,37 @@
+{
+  "id": "heissen-e01",
+  "languageId": "de",
+  "text": "heißen",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈhaɪ̯sən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "heißen",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verb-form": "infinitive"
+      },
+      "lemmaId": "heissen"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-verb-inflection",
+    "ids-valency",
+    "ids-word-order",
+    "rat-s",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

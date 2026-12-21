@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-z",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letra З / з (nombre: зэ)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letra З / з (nombre: зэ)",
+      "kind": "meaning"
+    }
+  ]
+}

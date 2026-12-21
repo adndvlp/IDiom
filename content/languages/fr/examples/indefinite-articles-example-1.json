@@ -1,0 +1,27 @@
+{
+  "id": "indefinite-articles-example-1",
+  "expressionIds": [
+    "b13-cest-livre",
+    "b13-cest-table"
+  ],
+  "prerequisiteIds": [
+    "determiners-overview",
+    "noun-gender",
+    "be-identity"
+  ],
+  "sourceIds": [
+    "utexas-determiners",
+    "utexas-definite",
+    "utexas-indefinite",
+    "oqlf-elision",
+    "oqlf-liaison-required",
+    "oqlf-ipa",
+    "utexas-nouns",
+    "utexas-gender",
+    "academy-personne",
+    "utexas-subjects",
+    "utexas-verbs",
+    "utexas-cest"
+  ],
+  "revision": 1
+}

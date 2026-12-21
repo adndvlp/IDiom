@@ -1,0 +1,25 @@
+{
+  "expressionId": "adjective-irregular-e11",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "higher",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "higher",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈhøːɐ̯]",
+      "note": "Close-mid front vowel with rounded lips.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "sorry-informal",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Sorry.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "excuse (me)",
+      "kind": "meaning"
+    }
+  ]
+}

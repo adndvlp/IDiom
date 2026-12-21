@@ -1,0 +1,25 @@
+{
+  "expressionId": "inseparable-verbs-e03",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "explain",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "explain",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɛɐ̯ˈklɛːʁən]",
+      "note": "Central vowel of vocalized r.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

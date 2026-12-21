@@ -1,0 +1,43 @@
+{
+  "id": "b03-youpl-acc",
+  "languageId": "ru",
+  "text": "вас",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "vas"
+    },
+    {
+      "system": "stress",
+      "value": "вас"
+    },
+    {
+      "system": "ipa",
+      "value": "[vas]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "вас",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "acc",
+        "person": "2",
+        "number": "pl"
+      },
+      "lemmaId": "second-person-plural"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-case-usage",
+    "mn-phone-noun"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

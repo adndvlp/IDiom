@@ -1,0 +1,23 @@
+{
+  "expressionId": "dialogue-directions-e03",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "And then?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "and",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "then",
+      "kind": "meaning"
+    }
+  ]
+}

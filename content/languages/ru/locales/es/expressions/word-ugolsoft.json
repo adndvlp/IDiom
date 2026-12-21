@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-ugolsoft",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "carbón",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "carbón",
+      "kind": "meaning"
+    }
+  ]
+}

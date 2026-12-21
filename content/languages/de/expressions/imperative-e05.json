@@ -1,0 +1,41 @@
+{
+  "id": "imperative-e05",
+  "languageId": "de",
+  "text": "Esst!",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ɛst]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Esst",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "2",
+        "number": "plural",
+        "mood": "imperative",
+        "verb-form": "finite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-present",
+    "ids-b02-imperative",
+    "ids-b02-imperative-forms",
+    "goethe-pronunciation"
+  ],
+  "register": "informal",
+  "synthesis": null
+}

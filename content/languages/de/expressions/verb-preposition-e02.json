@@ -1,0 +1,82 @@
+{
+  "id": "verb-preposition-e02",
+  "languageId": "de",
+  "text": "denken an den Urlaub",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈdɛŋkən an deːn ˈuːɐ̯laʊ̯p]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "denken",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verb-form": "infinitive"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "an",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "function": "verb-complement"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "den",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "case": "accusative",
+        "definiteness": "definite"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "Urlaub",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "case": "accusative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-object",
+    "ids-b03-dative",
+    "ids-b03-prefix",
+    "ids-b03-prep-fixed",
+    "ids-b03-reflexive",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

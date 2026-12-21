@@ -1,0 +1,32 @@
+{
+  "expressionId": "vocab-clothes-e05",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "the dress",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "the (neut.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "dress",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[klaɪ̯t]",
+      "note": "Glide from a to i in one syllable.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

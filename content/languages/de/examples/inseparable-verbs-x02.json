@@ -1,0 +1,20 @@
+{
+  "id": "inseparable-verbs-x02",
+  "expressionIds": [
+    "inseparable-verbs-e08"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "separable-verbs",
+    "word-stress"
+  ],
+  "sourceIds": [
+    "ids-b03-object",
+    "ids-b03-dative",
+    "ids-b03-prefix",
+    "ids-b03-prep-fixed",
+    "ids-b03-reflexive",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

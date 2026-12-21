@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-mil",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "es encantador",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "es encantador",
+      "kind": "meaning"
+    }
+  ]
+}

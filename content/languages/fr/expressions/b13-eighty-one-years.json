@@ -1,0 +1,54 @@
+{
+  "id": "b13-eighty-one-years",
+  "languageId": "fr",
+  "text": "quatre-vingt-un ans",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/katʁəvɛ̃œ̃nɑ̃/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "quatre-vingt-un",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "81"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "ans",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "plural"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa",
+    "utexas-nouns",
+    "utexas-gender",
+    "academy-personne"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

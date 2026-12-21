@@ -1,0 +1,88 @@
+{
+  "id": "reply-wellbeing-e01",
+  "languageId": "de",
+  "text": "Gut, danke. Und dir?",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ɡuːt ˈdaŋkə ʊnt diːɐ̯]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Gut",
+      "kind": "word",
+      "pos": "adjective"
+    },
+    {
+      "id": "s2",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "danke",
+      "kind": "word",
+      "pos": "interjection"
+    },
+    {
+      "id": "s5",
+      "text": ".",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "Und",
+      "kind": "word",
+      "pos": "conjunction"
+    },
+    {
+      "id": "s8",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s9",
+      "text": "dir",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "case": "dative",
+        "politeness": "informal"
+      }
+    },
+    {
+      "id": "s10",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-exams",
+    "goethe-a1-speaking",
+    "ids-grammar",
+    "ids-word-order",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation",
+    "cefr-cv-2020"
+  ],
+  "register": "informal",
+  "synthesis": null
+}

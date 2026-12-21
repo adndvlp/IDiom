@@ -1,0 +1,43 @@
+{
+  "id": "b03-wednesday",
+  "languageId": "ru",
+  "text": "среда",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "sreda"
+    },
+    {
+      "system": "stress",
+      "value": "среда́"
+    },
+    {
+      "system": "ipa",
+      "value": "[srʲɪˈda]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "среда",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "lemma": "среда"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

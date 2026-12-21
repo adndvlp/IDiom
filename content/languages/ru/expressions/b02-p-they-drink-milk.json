@@ -1,0 +1,114 @@
+{
+  "id": "b02-p-they-drink-milk",
+  "languageId": "ru",
+  "text": "Они пьют молоко.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Oni pʹjut moloko."
+    },
+    {
+      "system": "stress",
+      "value": "Они́ пьют молоко́."
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐˈnʲi pʲjut məlɐˈko]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐˈnʲi]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[pʲjut]",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[məlɐˈko]",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Они",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "3",
+        "number": "pl",
+        "function": "subject"
+      },
+      "lemmaId": "third-person-plural"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "пьют",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "3",
+        "number": "pl",
+        "lemma": "пить"
+      },
+      "lemmaId": "drink"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "молоко",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "acc",
+        "gender": "neut",
+        "number": "sg",
+        "animacy": "inan",
+        "function": "direct-object"
+      }
+    },
+    {
+      "id": "s6",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-aspect",
+    "mn-conjugation",
+    "mn-gender",
+    "mn-index",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

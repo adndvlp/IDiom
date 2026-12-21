@@ -1,0 +1,22 @@
+{
+  "expressionId": "letter-sh",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letter Ш / ш (name: ша)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letter Ш / ш (name: ша)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ʂa]",
+      "note": "IPA of the letter name; see the sound card for its contextual value."
+    }
+  ]
+}

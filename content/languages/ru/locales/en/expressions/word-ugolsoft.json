@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-ugolsoft",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "coal",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "coal",
+      "kind": "meaning"
+    }
+  ]
+}

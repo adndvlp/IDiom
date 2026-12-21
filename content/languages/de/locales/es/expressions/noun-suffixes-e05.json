@@ -1,0 +1,25 @@
+{
+  "expressionId": "noun-suffixes-e05",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "profesora",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "profesora",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈleːʁəʁɪn]",
+      "note": "Mantén la duración de la vocal.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

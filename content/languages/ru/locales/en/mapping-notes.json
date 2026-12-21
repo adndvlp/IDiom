@@ -1,0 +1,13 @@
+{
+  "ru.mapping.second-person-singular": "Ты is familiar singular, while вы can also address one person politely. English you does not encode this choice.",
+  "ru.mapping.third-person-neuter": "Оно refers to a singular neuter antecedent. English it may also correspond to он or она; nonreferential it need not be translated.",
+  "ru.mapping.second-person-plural": "Вы can address a group or one person politely; the verb uses second-person plural agreement.",
+  "ru.mapping.be-identity": "Neutral present identity normally has a zero copula; быть has overt past/future forms and есть has existential uses.",
+  "ru.mapping.have": "Possession commonly uses у + genitive possessor and есть + nominative possessed entity; negative possession uses нет + genitive. Иметь is not universally interchangeable.",
+  "ru.mapping.do-make": "Делать and сделать contrast in aspect and collocation. English do and make can also require other Russian verbs.",
+  "ru.mapping.say": "Говорить and сказать distinguish speaking/saying and aspect; neither covers every use of English speak or say.",
+  "ru.mapping.like": "Нравиться uses a dative experiencer and nominative subject; любить uses a nominative subject and accusative object.",
+  "ru.mapping.go": "Идти/ходить and ехать/ездить distinguish means and directionality; all four are imperfective.",
+  "ru.mapping.eat": "Есть and съесть differ in aspect. Existential есть is a distinct use; the perfective has no actual present.",
+  "ru.mapping.drink": "Пить and выпить distinguish activity from bounded consumption; they are not mechanical equivalents for every meaning of drink."
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-tsirk",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "circo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "circo",
+      "kind": "meaning"
+    }
+  ]
+}

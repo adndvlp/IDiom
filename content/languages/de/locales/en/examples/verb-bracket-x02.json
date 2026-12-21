@@ -1,0 +1,8 @@
+{
+  "exampleId": "verb-bracket-x02",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Today I get up early.",
+  "explanation": "Ich kann heute arbeiten: kann opens the bracket and arbeiten closes it. Ich stehe früh auf: auf closes it. This is not a second-word rule, nor does it forbid material after the bracket. Participles are introduced later."
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-zdravstvujte",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "hola (cortés)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hola (cortés)",
+      "kind": "meaning"
+    }
+  ]
+}

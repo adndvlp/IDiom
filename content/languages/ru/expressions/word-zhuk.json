@@ -1,0 +1,41 @@
+{
+  "id": "word-zhuk",
+  "languageId": "ru",
+  "text": "жук",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "žuk"
+    },
+    {
+      "system": "stress",
+      "value": "жук"
+    },
+    {
+      "system": "ipa",
+      "value": "[ʐuk]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "жук",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "animate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

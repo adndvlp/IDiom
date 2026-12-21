@@ -1,0 +1,46 @@
+{
+  "expressionId": "dates-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "on the third of May",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "in the (an dem)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "third",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "May",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈdʁɪtən]",
+      "note": "Short unstressed central vowel.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[maɪ̯]",
+      "note": "Glide from a to i in one syllable.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "first-person-plural-example-1",
+  "expressionIds": [
+    "b12-nous-habitons",
+    "b12-on-habite"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview",
+    "subject-pronouns",
+    "give-residence"
+  ],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-pronouns",
+    "oqlf-ipa",
+    "oqlf-on",
+    "utexas-etre",
+    "utexas-regular-er",
+    "oqlf-liaison-required"
+  ],
+  "revision": 1
+}

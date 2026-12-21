@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-evening",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "in the evening",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "in the evening",
+      "kind": "meaning"
+    }
+  ]
+}

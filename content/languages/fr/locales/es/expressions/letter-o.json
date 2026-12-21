@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-o",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "letra O",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letra O",
+      "kind": "meaning"
+    }
+  ]
+}

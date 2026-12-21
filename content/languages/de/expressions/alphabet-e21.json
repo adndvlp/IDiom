@@ -1,0 +1,28 @@
+{
+  "id": "alphabet-e21",
+  "languageId": "de",
+  "text": "U",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[uː]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "U",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

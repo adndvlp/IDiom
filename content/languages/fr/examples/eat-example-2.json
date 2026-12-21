@@ -1,0 +1,21 @@
+{
+  "id": "eat-example-2",
+  "expressionIds": [
+    "b12-nous-mangeons-pommes",
+    "b12-ils-mangent-ici"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "subject-pronouns",
+    "silent-endings"
+  ],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-spelling-er",
+    "utexas-regular-er",
+    "utexas-infinitive"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,17 @@
+{
+  "id": "s-z-ss-x02",
+  "expressionIds": [
+    "s-z-ss-e04"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "letters-umlaut-eszett"
+  ],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation",
+    "rat-s"
+  ],
+  "revision": 1
+}

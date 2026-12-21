@@ -1,0 +1,46 @@
+{
+  "expressionId": "ordinals-e24",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "on the twelfth day",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "in the (an dem)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "twelfth",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "day",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈt͡svœlftən]",
+      "note": "Open-mid front vowel with rounded lips.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[taːk]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

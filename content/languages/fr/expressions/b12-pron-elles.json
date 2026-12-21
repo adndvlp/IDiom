@@ -1,0 +1,35 @@
+{
+  "id": "b12-pron-elles",
+  "languageId": "fr",
+  "text": "elles",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ɛl/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "elles",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "3",
+        "number": "plural",
+        "role": "subject",
+        "gender": "feminine"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-pronouns",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

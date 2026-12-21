@@ -1,0 +1,25 @@
+{
+  "expressionId": "alphabet-e18",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "letra R",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letra R",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɛʁ]",
+      "note": "La referencia usa una r posterior; otras realizaciones estándar son posibles.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

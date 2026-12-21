@@ -1,0 +1,8 @@
+{
+  "exampleId": "short-answers-example",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Example: Вы понимаете? / Нет, не понимаю. / Повторите, пожалуйста. / Понятно.",
+  "explanation": "Turns A, B, B, B (after A repeats). The polite second person is used to request clarification."
+}

@@ -1,0 +1,26 @@
+{
+  "id": "silent-endings-example-4",
+  "expressionIds": [
+    "salut",
+    "age-22",
+    "ask-name-formal"
+  ],
+  "prerequisiteIds": [
+    "greet-and-ask-wellbeing",
+    "give-age",
+    "ask-name",
+    "grapheme-clusters"
+  ],
+  "sourceIds": [
+    "tv5-final",
+    "tv5-verb-final",
+    "tv5-liaison",
+    "oqlf-ipa",
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "utexas-age"
+  ],
+  "revision": 1
+}

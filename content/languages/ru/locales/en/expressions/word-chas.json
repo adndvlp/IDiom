@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-chas",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "hour",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hour",
+      "kind": "meaning"
+    }
+  ]
+}

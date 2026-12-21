@@ -1,0 +1,25 @@
+{
+  "expressionId": "sch-sp-st-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "escuela",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "escuela",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈʃuːlə]",
+      "note": "Fricción sorda como sh; no añadas t ni vocal inicial.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

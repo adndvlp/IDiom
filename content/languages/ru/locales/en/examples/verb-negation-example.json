@@ -1,0 +1,8 @@
+{
+  "exampleId": "verb-negation-example",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Example: Я понимаю. / Я не понимаю.",
+  "explanation": "Я понимаю → Я не понимаю. Adding не does not change the finite verb form."
+}

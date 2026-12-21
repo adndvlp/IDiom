@@ -1,0 +1,42 @@
+{
+  "id": "b03-sixhundred",
+  "languageId": "ru",
+  "text": "шестьсот",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "šestʹsot"
+    },
+    {
+      "system": "stress",
+      "value": "шестьсо́т"
+    },
+    {
+      "system": "ipa",
+      "value": "[ʂɨsˈsot]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "шестьсот",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

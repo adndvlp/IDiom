@@ -1,0 +1,42 @@
+{
+  "id": "b03-thirty",
+  "languageId": "ru",
+  "text": "тридцать",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "tridcatʹ"
+    },
+    {
+      "system": "stress",
+      "value": "три́дцать"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈtrʲit͡sətʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "тридцать",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

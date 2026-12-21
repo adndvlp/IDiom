@@ -1,0 +1,35 @@
+{
+  "expressionId": "ask-name-formal",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¿Cómo se llama usted?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cómo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "a usted / a ustedes",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "llaman",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "Sujeto humano inespecífico no expreso: «(ellos) llaman».",
+      "kind": "implicit"
+    }
+  ]
+}

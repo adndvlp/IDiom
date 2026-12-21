@@ -1,0 +1,29 @@
+{
+  "id": "adverbs-place-e04",
+  "languageId": "de",
+  "text": "draußen",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈdʁaʊ̯sən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "draußen",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-adverbs",
+    "ids-b02-adjectives",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

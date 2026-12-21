@@ -1,0 +1,45 @@
+{
+  "id": "b03-one-n",
+  "languageId": "ru",
+  "text": "одно",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "odno"
+    },
+    {
+      "system": "stress",
+      "value": "одно́"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐdˈno]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "одно",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal",
+        "gender": "neut",
+        "case": "nom",
+        "number": "sg"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

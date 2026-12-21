@@ -1,0 +1,22 @@
+{
+  "id": "accents-cedilla-example-4",
+  "expressionIds": [
+    "letter-e-acute",
+    "letter-e-grave",
+    "letter-e-circumflex",
+    "letter-e-diaeresis",
+    "letter-c-cedilla"
+  ],
+  "prerequisiteIds": [
+    "alphabet"
+  ],
+  "sourceIds": [
+    "oqlf-diacritics",
+    "oqlf-uppercase",
+    "oqlf-cedilla",
+    "oqlf-ipa",
+    "utexas-alphabet",
+    "alphabet-crosscheck"
+  ],
+  "revision": 1
+}

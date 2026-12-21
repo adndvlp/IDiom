@@ -1,0 +1,80 @@
+{
+  "id": "b03-which-lesson",
+  "languageId": "ru",
+  "text": "Который урок?",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Kotoryj urok?"
+    },
+    {
+      "system": "stress",
+      "value": "Кото́рый уро́к?"
+    },
+    {
+      "system": "ipa",
+      "value": "[kɐˈtorɨj ʊˈrok]"
+    },
+    {
+      "system": "ipa",
+      "value": "[kɐˈtorɨj]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ʊˈrok]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Который",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "который"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "урок",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "урок"
+      }
+    },
+    {
+      "id": "s4",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

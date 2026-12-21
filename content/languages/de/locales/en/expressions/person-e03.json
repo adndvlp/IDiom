@@ -1,0 +1,53 @@
+{
+  "expressionId": "person-e03",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Those are two people.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "that, this",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "are",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "two",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "people",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[zɪnt]",
+      "note": "Voiced s: feel vibration during the friction.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[t͡svaɪ̯]",
+      "note": "Start with t and release directly into s, as one sound.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

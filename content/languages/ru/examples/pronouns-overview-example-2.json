@@ -1,0 +1,17 @@
+{
+  "id": "pronouns-overview-example-2",
+  "expressionIds": [
+    "b02-p-we-live",
+    "b02-p-they-live"
+  ],
+  "prerequisiteIds": [
+    "hello-world-overview"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "jipa-russian",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1
+}

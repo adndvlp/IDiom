@@ -1,0 +1,25 @@
+{
+  "expressionId": "diphthongs-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "mi",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "mi",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[maɪ̯n]",
+      "note": "Desliza de a hacia i en una sola sílaba.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

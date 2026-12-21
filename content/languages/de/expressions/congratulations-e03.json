@@ -1,0 +1,54 @@
+{
+  "id": "congratulations-e03",
+  "languageId": "de",
+  "text": "Gute Besserung!",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈɡuːtə ˈbɛsəʁʊŋ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Gute",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "accusative",
+        "gender": "feminine",
+        "number": "singular",
+        "declension": "strong"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Besserung",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s4",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

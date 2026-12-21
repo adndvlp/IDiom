@@ -1,0 +1,96 @@
+{
+  "id": "b13-spell-lea",
+  "languageId": "fr",
+  "text": "L, E accent aigu, A.",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ɛl ə aksɑ̃ eɡy a/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "L",
+      "kind": "other"
+    },
+    {
+      "id": "s2",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "E",
+      "kind": "other"
+    },
+    {
+      "id": "s5",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s6",
+      "text": "accent",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s7",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s8",
+      "text": "aigu",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s9",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s10",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s11",
+      "text": "A",
+      "kind": "other"
+    },
+    {
+      "id": "s12",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "fei-a1",
+    "fei-a1-advice",
+    "tv5-greetings",
+    "tv5-repetition",
+    "oqlf-ipa",
+    "utexas-alphabet"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

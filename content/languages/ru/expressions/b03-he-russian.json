@@ -1,0 +1,84 @@
+{
+  "id": "b03-he-russian",
+  "languageId": "ru",
+  "text": "Он русский.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "On russkij."
+    },
+    {
+      "system": "stress",
+      "value": "Он ру́сский."
+    },
+    {
+      "system": "ipa",
+      "value": "[on ˈruskʲɪj]"
+    },
+    {
+      "system": "ipa",
+      "value": "[on]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈruskʲɪj]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Он",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "3",
+        "number": "sg",
+        "gender": "masc",
+        "function": "subject"
+      },
+      "lemmaId": "third-person-masculine"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "русский",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "anim",
+        "lemma": "русский",
+        "function": "nominal-predicate"
+      }
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

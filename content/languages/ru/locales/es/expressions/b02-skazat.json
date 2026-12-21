@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-skazat",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "decir",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "decir",
+      "kind": "meaning"
+    }
+  ]
+}

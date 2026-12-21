@@ -1,0 +1,19 @@
+{
+  "id": "present-irregular-example",
+  "expressionIds": [
+    "b02-p-you-want-tea",
+    "b02-p-i-want-read"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "present-first",
+    "present-second"
+  ],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1
+}

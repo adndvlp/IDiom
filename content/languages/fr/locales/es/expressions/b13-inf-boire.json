@@ -1,0 +1,21 @@
+{
+  "expressionId": "b13-inf-boire",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "beber",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "beber",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "La grafía oi se realiza /wa/."
+    }
+  ]
+}

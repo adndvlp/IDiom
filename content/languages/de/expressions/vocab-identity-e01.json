@@ -1,0 +1,30 @@
+{
+  "id": "vocab-identity-e01",
+  "languageId": "de",
+  "text": "Mexiko",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈmɛksiko]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Mexiko",
+      "kind": "word",
+      "pos": "proper-noun"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-exams",
+    "ids-nouns",
+    "rat-capitals",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

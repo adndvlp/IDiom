@@ -1,0 +1,28 @@
+{
+  "id": "alphabet-e03",
+  "languageId": "de",
+  "text": "C",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[t͡seː]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "C",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,43 @@
+{
+  "id": "b03-thursday",
+  "languageId": "ru",
+  "text": "четверг",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "četverg"
+    },
+    {
+      "system": "stress",
+      "value": "четве́рг"
+    },
+    {
+      "system": "ipa",
+      "value": "[tɕɪtˈvʲerk]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "четверг",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "четверг"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

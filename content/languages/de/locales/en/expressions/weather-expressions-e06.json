@@ -1,0 +1,88 @@
+{
+  "expressionId": "weather-expressions-e06",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "It is cold today, but it will be warm tomorrow.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "today",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "is",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "dummy subject",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "cold",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s10"
+      ],
+      "text": "but",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s12"
+      ],
+      "text": "tomorrow",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s14"
+      ],
+      "text": "is",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s16"
+      ],
+      "text": "dummy subject",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s18"
+      ],
+      "text": "warm",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈhɔʏ̯tə]",
+      "note": "Short front vowel with rounded lips.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈaːbɐ]",
+      "note": "Central vowel of vocalized r.",
+      "segmentIds": [
+        "s10"
+      ]
+    }
+  ]
+}

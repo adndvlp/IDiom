@@ -1,0 +1,16 @@
+{
+  "id": "home-example",
+  "expressionIds": [
+    "b03-this-room",
+    "b03-our-apartment"
+  ],
+  "prerequisiteIds": [
+    "thematic-vocabulary-overview"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1
+}

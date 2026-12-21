@@ -1,0 +1,85 @@
+{
+  "id": "b02-p-we-work",
+  "languageId": "ru",
+  "text": "Мы работаем.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "My rabotaem."
+    },
+    {
+      "system": "stress",
+      "value": "Мы рабо́таем."
+    },
+    {
+      "system": "ipa",
+      "value": "[mɨ rɐˈbotəjɪm]"
+    },
+    {
+      "system": "ipa",
+      "value": "[mɨ]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[rɐˈbotəjɪm]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Мы",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "1",
+        "number": "pl",
+        "function": "subject"
+      },
+      "lemmaId": "first-person-plural"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "работаем",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "1",
+        "number": "pl",
+        "lemma": "работать"
+      },
+      "lemmaId": "live-study-work"
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-location",
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

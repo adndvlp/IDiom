@@ -1,0 +1,42 @@
+{
+  "id": "reaction-ah",
+  "languageId": "ru",
+  "text": "Ах!",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Ax!"
+    },
+    {
+      "system": "stress",
+      "value": "Ах!"
+    },
+    {
+      "system": "ipa",
+      "value": "[ax]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Ах",
+      "kind": "word",
+      "pos": "interjection"
+    },
+    {
+      "id": "s2",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

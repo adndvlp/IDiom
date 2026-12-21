@@ -1,0 +1,16 @@
+{
+  "id": "velar-and-r-example",
+  "expressionIds": [
+    "word-khor",
+    "word-khleb"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "consonant-letters"
+  ],
+  "sourceIds": [
+    "bucknell-pronunciation",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

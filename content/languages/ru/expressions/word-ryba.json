@@ -1,0 +1,41 @@
+{
+  "id": "word-ryba",
+  "languageId": "ru",
+  "text": "рыба",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ryba"
+    },
+    {
+      "system": "stress",
+      "value": "ры́ба"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈrɨbə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "рыба",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "animate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

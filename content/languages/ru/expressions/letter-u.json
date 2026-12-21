@@ -1,0 +1,30 @@
+{
+  "id": "letter-u",
+  "languageId": "ru",
+  "text": "у",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "u"
+    },
+    {
+      "system": "ipa",
+      "value": "[u]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "у",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-alphabet",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

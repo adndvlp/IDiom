@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-sok",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "juice",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "juice",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "expressionId": "diphthongs-e03",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "houses",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "houses",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈhɔʏ̯zɐ]",
+      "note": "Use a short, relaxed front vowel with rounded lips.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

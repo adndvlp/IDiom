@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-adorer-il",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "he loves",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "he",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "loves",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "b02-byl",
+  "languageId": "ru",
+  "text": "был",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "byl"
+    },
+    {
+      "system": "stress",
+      "value": "был"
+    },
+    {
+      "system": "ipa",
+      "value": "[bɨl]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "был",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "tense": "past",
+        "gender": "masc",
+        "number": "sg",
+        "aspect": "impf",
+        "lemma": "быть"
+      },
+      "lemmaId": "byt"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

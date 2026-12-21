@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-sleep",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "dormir",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "dormir",
+      "kind": "meaning"
+    }
+  ]
+}

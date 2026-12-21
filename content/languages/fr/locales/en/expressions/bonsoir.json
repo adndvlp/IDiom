@@ -1,0 +1,16 @@
+{
+  "expressionId": "bonsoir",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Good evening!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "good evening",
+      "kind": "meaning"
+    }
+  ]
+}

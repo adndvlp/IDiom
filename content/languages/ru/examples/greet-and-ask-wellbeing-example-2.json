@@ -1,0 +1,18 @@
+{
+  "id": "greet-and-ask-wellbeing-example-2",
+  "expressionIds": [
+    "greet-formal",
+    "well-thanks"
+  ],
+  "prerequisiteIds": [
+    "hello-world-overview"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "cornell-address",
+    "cornell-grammar",
+    "gramota-greeting",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

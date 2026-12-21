@@ -1,0 +1,48 @@
+{
+  "id": "b02-pisat-2s",
+  "languageId": "ru",
+  "text": "пишешь",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "pišešʹ"
+    },
+    {
+      "system": "stress",
+      "value": "пи́шешь"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈpʲiʂɨʂ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "пишешь",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "2",
+        "number": "sg",
+        "lemma": "писать"
+      },
+      "lemmaId": "read-write"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

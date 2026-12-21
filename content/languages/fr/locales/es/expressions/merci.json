@@ -1,0 +1,16 @@
+{
+  "expressionId": "merci",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¡Gracias!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "gracias",
+      "kind": "meaning"
+    }
+  ]
+}

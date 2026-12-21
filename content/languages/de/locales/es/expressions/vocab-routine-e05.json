@@ -1,0 +1,25 @@
+{
+  "expressionId": "vocab-routine-e05",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "dormir",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "dormir",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈʃlaːfən]",
+      "note": "Fricción sorda como sh.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

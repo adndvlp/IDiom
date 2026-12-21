@@ -1,0 +1,47 @@
+{
+  "id": "b02-chitat-2p",
+  "languageId": "ru",
+  "text": "читаете",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "čitaete"
+    },
+    {
+      "system": "stress",
+      "value": "чита́ете"
+    },
+    {
+      "system": "ipa",
+      "value": "[tɕɪˈtajɪtʲɪ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "читаете",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "2",
+        "number": "pl",
+        "lemma": "читать"
+      },
+      "lemmaId": "read-write"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-get-up",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "levantarse",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "levantarse",
+      "kind": "meaning"
+    }
+  ]
+}

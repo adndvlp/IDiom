@@ -1,0 +1,25 @@
+{
+  "expressionId": "adjective-irregular-e10",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "high",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "high",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[hoːx]",
+      "note": "Voiceless velar friction, like Scottish loch.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

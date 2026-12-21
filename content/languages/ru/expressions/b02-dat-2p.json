@@ -1,0 +1,47 @@
+{
+  "id": "b02-dat-2p",
+  "languageId": "ru",
+  "text": "дадите",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "dadite"
+    },
+    {
+      "system": "stress",
+      "value": "дади́те"
+    },
+    {
+      "system": "ipa",
+      "value": "[dɐˈdʲitʲɪ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "дадите",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "pf",
+        "tense": "future",
+        "person": "2",
+        "number": "pl",
+        "lemma": "дать"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

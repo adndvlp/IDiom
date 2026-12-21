@@ -1,0 +1,25 @@
+{
+  "expressionId": "script-sounds-overview-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "alemán",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "alemán",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[dɔʏ̯t͡ʃ]",
+      "note": "Mantén la lengua cerca de i breve y redondea los labios.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

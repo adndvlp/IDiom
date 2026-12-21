@@ -1,0 +1,23 @@
+{
+  "expressionId": "attention-question",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Excuse me, may I?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "forgive (me)",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "it is permitted",
+      "kind": "meaning"
+    }
+  ]
+}

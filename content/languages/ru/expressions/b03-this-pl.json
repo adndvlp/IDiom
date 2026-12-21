@@ -1,0 +1,43 @@
+{
+  "id": "b03-this-pl",
+  "languageId": "ru",
+  "text": "эти",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "èti"
+    },
+    {
+      "system": "stress",
+      "value": "э́ти"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈɛtʲɪ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "эти",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nom",
+        "number": "pl",
+        "lemma": "этот"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,22 @@
+{
+  "expressionId": "b02-my",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "nosotros/as",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "nosotros/as",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[mɨ]",
+      "note": "Mantén [ɨ], no una i española."
+    }
+  ]
+}

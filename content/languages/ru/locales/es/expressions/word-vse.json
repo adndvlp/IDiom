@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-vse",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "todos",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "todos",
+      "kind": "meaning"
+    }
+  ]
+}

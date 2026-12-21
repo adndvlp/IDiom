@@ -1,0 +1,41 @@
+{
+  "expressionId": "b02-p-name-ivan",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "This is Ivan Sergeyevich.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "this",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "Ivan",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "Sergeyevich (patronymic)",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "is (zero copula)",
+      "kind": "implicit"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈɛtə ɪˈvan sʲɪrˈɡʲejɪvʲɪtɕ]",
+      "note": "Analytic word-by-word reading; unstressed particles, assimilation and intonation may vary in connected speech. Not a reviewed recording."
+    }
+  ]
+}

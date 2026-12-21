@@ -1,0 +1,30 @@
+{
+  "id": "letter-a",
+  "languageId": "ru",
+  "text": "а",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "a"
+    },
+    {
+      "system": "ipa",
+      "value": "[a]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "а",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-alphabet",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

@@ -1,0 +1,74 @@
+{
+  "id": "b03-now-january",
+  "languageId": "ru",
+  "text": "Сейчас январь.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Sejčas janvarʹ."
+    },
+    {
+      "system": "stress",
+      "value": "Сейча́с янва́рь."
+    },
+    {
+      "system": "ipa",
+      "value": "[sʲɪjˈtɕas jɪnˈvarʲ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[sʲɪjˈtɕas]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[jɪnˈvarʲ]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Сейчас",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "январь",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "январь",
+        "function": "nominal-predicate"
+      }
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

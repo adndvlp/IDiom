@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-nozhnicy",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "scissors",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "scissors",
+      "kind": "meaning"
+    }
+  ]
+}

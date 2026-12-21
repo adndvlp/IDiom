@@ -1,0 +1,38 @@
+{
+  "id": "b03-badly",
+  "languageId": "ru",
+  "text": "плохо",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ploxo"
+    },
+    {
+      "system": "stress",
+      "value": "пло́хо"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈploxə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "плохо",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

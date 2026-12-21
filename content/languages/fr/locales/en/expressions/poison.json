@@ -1,0 +1,16 @@
+{
+  "expressionId": "poison",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "poison",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "poison",
+      "kind": "meaning"
+    }
+  ]
+}

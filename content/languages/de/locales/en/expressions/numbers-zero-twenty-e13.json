@@ -1,0 +1,25 @@
+{
+  "expressionId": "numbers-zero-twenty-e13",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "twelve",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "twelve",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[t͡svœlf]",
+      "note": "Use an open-mid front vowel with rounded lips.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

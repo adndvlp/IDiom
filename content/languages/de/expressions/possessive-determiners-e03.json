@@ -1,0 +1,38 @@
+{
+  "id": "possessive-determiners-e03",
+  "languageId": "de",
+  "text": "mein",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[maɪ̯n]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "mein",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nominative",
+        "number": "singular",
+        "possessor-person": "1",
+        "possessor-number": "singular",
+        "gender": "neuter"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-articles",
+    "ids-b02-possessive",
+    "ids-b02-zero",
+    "ids-b02-mass",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

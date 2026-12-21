@@ -1,0 +1,13 @@
+{
+  "id": "script-sounds-overview-x01",
+  "expressionIds": [
+    "script-sounds-overview-e02"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

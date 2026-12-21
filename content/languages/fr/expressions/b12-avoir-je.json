@@ -1,0 +1,48 @@
+{
+  "id": "b12-avoir-je",
+  "languageId": "fr",
+  "text": "J’ai",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ʒe/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "J’",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "role": "subject"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "ai",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-age"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

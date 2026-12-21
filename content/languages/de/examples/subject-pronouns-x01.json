@@ -1,0 +1,26 @@
+{
+  "id": "subject-pronouns-x01",
+  "expressionIds": [
+    "subject-pronouns-e10"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview",
+    "first-person-singular",
+    "second-person-singular",
+    "third-person-masculine",
+    "third-person-feminine",
+    "third-person-neuter",
+    "first-person-plural",
+    "second-person-plural",
+    "third-person-plural"
+  ],
+  "sourceIds": [
+    "ids-grammar",
+    "ids-verb-inflection",
+    "rat-address",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

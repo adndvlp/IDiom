@@ -1,0 +1,16 @@
+{
+  "expressionId": "batte",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "bat",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "bat",
+      "kind": "meaning"
+    }
+  ]
+}

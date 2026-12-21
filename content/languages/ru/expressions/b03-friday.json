@@ -1,0 +1,43 @@
+{
+  "id": "b03-friday",
+  "languageId": "ru",
+  "text": "пятница",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "pjatnica"
+    },
+    {
+      "system": "stress",
+      "value": "пя́тница"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈpʲatnʲɪt͡sə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "пятница",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "lemma": "пятница"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

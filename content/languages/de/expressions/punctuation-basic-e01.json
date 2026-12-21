@@ -1,0 +1,51 @@
+{
+  "id": "punctuation-basic-e01",
+  "languageId": "de",
+  "text": "Hallo, Lea!",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[haˈloː ˈleːa]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Hallo",
+      "kind": "word",
+      "pos": "interjection"
+    },
+    {
+      "id": "s2",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "Lea",
+      "kind": "word",
+      "pos": "proper-noun"
+    },
+    {
+      "id": "s5",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation",
+    "rat-punctuation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

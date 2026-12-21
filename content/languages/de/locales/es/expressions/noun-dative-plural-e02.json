@@ -1,0 +1,46 @@
+{
+  "expressionId": "noun-dative-plural-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "con los amigos",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "con",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "los/las (dat.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "amigos",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[deːn]",
+      "note": "Mantén la duración de la vocal.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[ˈfʁɔʏ̯ndən]",
+      "note": "Vocal anterior breve con labios redondeados.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

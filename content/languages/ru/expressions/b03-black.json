@@ -1,0 +1,44 @@
+{
+  "id": "b03-black",
+  "languageId": "ru",
+  "text": "чёрный",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "čërnyj"
+    },
+    {
+      "system": "stress",
+      "value": "чёрный"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈtɕɵrnɨj]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "чёрный",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "чёрный"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-accusative",
+    "mn-curricular-scope",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

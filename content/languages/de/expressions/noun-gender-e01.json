@@ -1,0 +1,56 @@
+{
+  "id": "noun-gender-e01",
+  "languageId": "de",
+  "text": "der Tisch",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[deːɐ̯ tɪʃ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "der",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "case": "nominative",
+        "definiteness": "definite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Tisch",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "case": "nominative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-nouns",
+    "ids-case-inflection",
+    "ids-articles",
+    "rat-capitals",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation",
+    "ids-subject",
+    "ids-predicative"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

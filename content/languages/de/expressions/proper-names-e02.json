@@ -1,0 +1,52 @@
+{
+  "id": "proper-names-e02",
+  "languageId": "de",
+  "text": "die Türkei",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[diː tʏʁˈkaɪ̯]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "die",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "feminine",
+        "number": "singular",
+        "case": "nominative",
+        "definiteness": "definite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Türkei",
+      "kind": "word",
+      "pos": "proper-noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-nouns",
+    "ids-b02-plural",
+    "ids-b03-gender",
+    "ids-b02-mass",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

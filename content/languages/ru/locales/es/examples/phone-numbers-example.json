@@ -1,0 +1,8 @@
+{
+  "exampleId": "phone-numbers-example",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Ejemplo: Какой у вас номер телефона? / Ноль три семь — два пять восемь.",
+  "explanation": "Confirma el número repitiéndolo; los ceros iniciales se conservan. Номер комнаты — двадцать три."
+}

@@ -1,0 +1,43 @@
+{
+  "id": "b03-store",
+  "languageId": "ru",
+  "text": "магазин",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "magazin"
+    },
+    {
+      "system": "stress",
+      "value": "магази́н"
+    },
+    {
+      "system": "ipa",
+      "value": "[məɡɐˈzʲin]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "магазин",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "магазин"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "b03-but",
+  "languageId": "ru",
+  "text": "но",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "no"
+    },
+    {
+      "system": "stress",
+      "value": "но"
+    },
+    {
+      "system": "ipa",
+      "value": "[no]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "но",
+      "kind": "word",
+      "pos": "conjunction"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-conjunctions",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

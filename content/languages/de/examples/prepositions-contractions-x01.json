@@ -1,0 +1,20 @@
+{
+  "id": "prepositions-contractions-x01",
+  "expressionIds": [
+    "prepositions-contractions-e09"
+  ],
+  "prerequisiteIds": [
+    "adpositions-overview",
+    "prepositions-two-way",
+    "articles-dative"
+  ],
+  "sourceIds": [
+    "ids-b03-prepositions",
+    "ids-b03-two-way",
+    "ids-b03-contraction",
+    "ids-b03-ab",
+    "ids-b03-prep-fixed",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

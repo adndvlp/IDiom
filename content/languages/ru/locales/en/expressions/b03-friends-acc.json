@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-friends-acc",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "friends (object)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "friends (object)",
+      "kind": "meaning"
+    }
+  ]
+}

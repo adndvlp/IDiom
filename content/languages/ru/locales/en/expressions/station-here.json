@@ -1,0 +1,28 @@
+{
+  "expressionId": "station-here",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "The railway station is here.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "railway station",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "here",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "Present-tense copula not overtly expressed.",
+      "kind": "implicit"
+    }
+  ]
+}

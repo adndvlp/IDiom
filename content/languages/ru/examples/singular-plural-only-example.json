@@ -1,0 +1,21 @@
+{
+  "id": "singular-plural-only-example",
+  "expressionIds": [
+    "b02-p-milk-here",
+    "b02-p-they-drink-milk"
+  ],
+  "prerequisiteIds": [
+    "nouns-overview"
+  ],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-aspect",
+    "mn-conjugation",
+    "mn-gender",
+    "mn-index",
+    "mn-questions"
+  ],
+  "revision": 1
+}

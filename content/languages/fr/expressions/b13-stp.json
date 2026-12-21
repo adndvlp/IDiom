@@ -1,0 +1,84 @@
+{
+  "id": "b13-stp",
+  "languageId": "fr",
+  "text": "S’il te plaît.",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/sil tə plɛ/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "S’",
+      "kind": "word",
+      "pos": "conjunction"
+    },
+    {
+      "id": "s2",
+      "text": "il",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "role": "impersonal"
+      }
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "te",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "role": "object"
+      }
+    },
+    {
+      "id": "s5",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s6",
+      "text": "plaît",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "mood": "indicative",
+        "tense": "present",
+        "verbForm": "finite"
+      }
+    },
+    {
+      "id": "s7",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "fei-a1",
+    "fei-a1-advice",
+    "tv5-greetings",
+    "tv5-repetition",
+    "oqlf-ipa",
+    "academy-merci",
+    "academy-pardon",
+    "academy-plaire"
+  ],
+  "revision": 1,
+  "register": "informal",
+  "synthesis": null
+}

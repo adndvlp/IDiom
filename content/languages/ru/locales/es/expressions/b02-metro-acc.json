@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-metro-acc",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "metro",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "metro",
+      "kind": "meaning"
+    }
+  ]
+}

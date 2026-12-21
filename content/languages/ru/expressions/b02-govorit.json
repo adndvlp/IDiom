@@ -1,0 +1,44 @@
+{
+  "id": "b02-govorit",
+  "languageId": "ru",
+  "text": "говорить",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "govoritʹ"
+    },
+    {
+      "system": "stress",
+      "value": "говори́ть"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɡəvɐˈrʲitʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "говорить",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "inf",
+        "aspect": "impf",
+        "lemma": "говорить"
+      },
+      "lemmaId": "say"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-aspect",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

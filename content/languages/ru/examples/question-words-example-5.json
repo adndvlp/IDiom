@@ -1,0 +1,21 @@
+{
+  "id": "question-words-example-5",
+  "expressionIds": [
+    "b02-p-where-go",
+    "b02-p-i-walk-park"
+  ],
+  "prerequisiteIds": [
+    "polarity-questions-overview"
+  ],
+  "sourceIds": [
+    "cornell-location",
+    "cornell-motion",
+    "gramota-conjugation",
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1
+}

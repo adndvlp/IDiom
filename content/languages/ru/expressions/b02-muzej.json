@@ -1,0 +1,46 @@
+{
+  "id": "b02-muzej",
+  "languageId": "ru",
+  "text": "музей",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "muzej"
+    },
+    {
+      "system": "stress",
+      "value": "музе́й"
+    },
+    {
+      "system": "ipa",
+      "value": "[mʊˈzʲej]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "музей",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inan"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-declension",
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index",
+    "mn-noun-plural"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

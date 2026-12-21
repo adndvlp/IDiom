@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-september",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "septiembre",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "septiembre",
+      "kind": "meaning"
+    }
+  ]
+}

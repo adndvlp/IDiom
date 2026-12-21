@@ -1,0 +1,30 @@
+{
+  "id": "vocab-people-e17",
+  "languageId": "de",
+  "text": "nett",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[nɛt]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "nett",
+      "kind": "word",
+      "pos": "adjective"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b02-a1",
+    "goethe-b02-daily",
+    "ids-b02-plural",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

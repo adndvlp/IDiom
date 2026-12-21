@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-ris",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "rice",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "rice",
+      "kind": "meaning"
+    }
+  ]
+}

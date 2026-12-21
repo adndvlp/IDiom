@@ -1,0 +1,21 @@
+{
+  "expressionId": "jeune-fast",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ayuno",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ayuno",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Redondea los labios; cambia la abertura de la lengua y mandíbula."
+    }
+  ]
+}

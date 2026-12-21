@@ -1,0 +1,34 @@
+{
+  "id": "lit",
+  "languageId": "fr",
+  "text": "lit",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/li/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "lit",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation",
+    "oqlf-i-u"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

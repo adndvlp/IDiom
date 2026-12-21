@@ -1,0 +1,18 @@
+{
+  "id": "give-name-example-2",
+  "expressionIds": [
+    "ask-name-formal",
+    "name-maksim"
+  ],
+  "prerequisiteIds": [
+    "hello-world-overview",
+    "ask-name"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "cornell-address",
+    "cornell-grammar",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,17 @@
+{
+  "id": "french-r-example-2",
+  "expressionIds": [
+    "rare",
+    "train",
+    "rouge"
+  ],
+  "prerequisiteIds": [
+    "consonants"
+  ],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-consonants",
+    "pfc-pronunciation"
+  ],
+  "revision": 1
+}

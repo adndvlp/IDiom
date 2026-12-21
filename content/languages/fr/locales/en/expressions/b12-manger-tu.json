@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-manger-tu",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "you eat",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "you",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "eat",
+      "kind": "meaning"
+    }
+  ]
+}

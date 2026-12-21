@@ -1,0 +1,45 @@
+{
+  "id": "b02-pit",
+  "languageId": "ru",
+  "text": "пить",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "pitʹ"
+    },
+    {
+      "system": "stress",
+      "value": "пить"
+    },
+    {
+      "system": "ipa",
+      "value": "[pʲitʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "пить",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "inf",
+        "aspect": "impf",
+        "lemma": "пить"
+      },
+      "lemmaId": "drink"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-aspect",
+    "mn-conjugation",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-lightblue",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "azul claro",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "azul claro",
+      "kind": "meaning"
+    }
+  ]
+}

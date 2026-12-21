@@ -1,0 +1,34 @@
+{
+  "id": "object-pronouns-acc-e10",
+  "languageId": "de",
+  "text": "euch",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ɔʏ̯ç]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "euch",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "2",
+        "number": "plural",
+        "case": "accusative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-grammar",
+    "ids-b02-acc",
+    "goethe-pronunciation"
+  ],
+  "register": "informal",
+  "synthesis": null
+}

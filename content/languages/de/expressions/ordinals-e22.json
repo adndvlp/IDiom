@@ -1,0 +1,66 @@
+{
+  "id": "ordinals-e22",
+  "languageId": "de",
+  "text": "am elften Tag",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[am ˈɛlftən taːk]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "am",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "case": "dative"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "elften",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "case": "dative",
+        "number": "singular",
+        "gender": "masculine",
+        "function": "ordinal",
+        "declension": "weak"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "Tag",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-cardinal",
+    "rat-orthography-2024",
+    "goethe-b03-a2",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

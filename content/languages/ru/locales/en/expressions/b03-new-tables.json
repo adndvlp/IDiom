@@ -1,0 +1,29 @@
+{
+  "expressionId": "b03-new-tables",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "new tables",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "new",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "tables",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈnovɨjɪ stɐˈlɨ]",
+      "note": "Analytic word-by-word reading: connected-speech reduction, assimilation and intonation may vary. This is not reviewed audio."
+    }
+  ]
+}

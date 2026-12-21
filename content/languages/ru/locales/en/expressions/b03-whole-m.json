@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-whole-m",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "all / whole",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "all / whole",
+      "kind": "function"
+    }
+  ]
+}

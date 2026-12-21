@@ -1,0 +1,23 @@
+{
+  "id": "negation-ne-example",
+  "expressionIds": [
+    "b02-p-i-student",
+    "b02-p-no-student"
+  ],
+  "prerequisiteIds": [
+    "polarity-questions-overview"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-conjugation",
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-gender",
+    "mn-index",
+    "mn-nominal",
+    "mn-pronouns",
+    "mn-questions"
+  ],
+  "revision": 1
+}

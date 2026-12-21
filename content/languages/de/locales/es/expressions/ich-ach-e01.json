@@ -1,0 +1,25 @@
+{
+  "expressionId": "ich-ach-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "luz",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "luz",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[lɪçt]",
+      "note": "Eleva la lengua hacia el paladar duro y deja salir aire sin voz; no es ch española.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

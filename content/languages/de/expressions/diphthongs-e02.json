@@ -1,0 +1,33 @@
+{
+  "id": "diphthongs-e02",
+  "languageId": "de",
+  "text": "Haus",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[haʊ̯s]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Haus",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

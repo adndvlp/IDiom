@@ -1,0 +1,25 @@
+{
+  "expressionId": "adverbs-frequency-e05",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "never",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "never",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[niː]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

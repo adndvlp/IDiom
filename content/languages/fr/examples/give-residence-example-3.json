@@ -1,0 +1,20 @@
+{
+  "id": "give-residence-example-3",
+  "expressionIds": [
+    "residence-lyon",
+    "residence-france",
+    "residence-here"
+  ],
+  "prerequisiteIds": [
+    "ask-residence"
+  ],
+  "sourceIds": [
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "tv5-places"
+  ],
+  "revision": 1
+}

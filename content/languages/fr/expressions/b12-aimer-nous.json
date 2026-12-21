@@ -1,0 +1,53 @@
+{
+  "id": "b12-aimer-nous",
+  "languageId": "fr",
+  "text": "Nous aimons",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/nuzemɔ̃/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Nous",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "plural",
+        "role": "subject"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "aimons",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "1",
+        "number": "plural",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-regular-er"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

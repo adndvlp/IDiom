@@ -1,0 +1,33 @@
+{
+  "id": "beau",
+  "languageId": "fr",
+  "text": "beau",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/bo/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "beau",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

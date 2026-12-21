@@ -1,0 +1,58 @@
+{
+  "id": "introduce-maksim",
+  "languageId": "ru",
+  "text": "Это Максим.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Èto Maksim."
+    },
+    {
+      "system": "stress",
+      "value": "Э́то Макси́м."
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈɛtə mɐkˈsʲim]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Это",
+      "kind": "word",
+      "pos": "pronoun"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Максим",
+      "kind": "word",
+      "pos": "proper-noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg"
+      }
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

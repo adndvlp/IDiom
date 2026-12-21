@@ -1,0 +1,23 @@
+{
+  "expressionId": "good-day",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Have a nice day!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "good",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "day",
+      "kind": "meaning"
+    }
+  ]
+}

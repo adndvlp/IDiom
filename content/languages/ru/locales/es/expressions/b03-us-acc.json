@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-us-acc",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "nos",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "nos",
+      "kind": "function"
+    }
+  ]
+}

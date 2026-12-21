@@ -1,0 +1,22 @@
+{
+  "id": "third-person-plural-example-2",
+  "expressionIds": [
+    "b12-ils-habitent",
+    "b12-elles-habitent"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview",
+    "subject-pronouns",
+    "liaison-required",
+    "give-residence"
+  ],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-pronouns",
+    "oqlf-ipa",
+    "oqlf-liaison-required",
+    "oqlf-liaison-forbidden",
+    "utexas-regular-er"
+  ],
+  "revision": 1
+}

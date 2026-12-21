@@ -1,0 +1,63 @@
+{
+  "expressionId": "ask-time-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "What time is it?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "how",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "late",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "is",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "dummy subject",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s1",
+        "s3",
+        "s5",
+        "s7"
+      ],
+      "text": "what time is it",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[viː]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ʃpɛːt]",
+      "note": "Voiceless sh sound.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "quoted-word",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "“Hi”",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "hi",
+      "kind": "meaning"
+    }
+  ]
+}

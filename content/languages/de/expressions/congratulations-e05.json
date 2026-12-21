@@ -1,0 +1,86 @@
+{
+  "id": "congratulations-e05",
+  "languageId": "de",
+  "text": "Alles Gute zum Geburtstag!",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈaləs ˈɡuːtə t͡sʊm ɡəˈbuːɐ̯t͡sˌtaːk]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Alles",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "accusative",
+        "number": "singular",
+        "gender": "neuter"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Gute",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "function": "nominalized",
+        "case": "accusative",
+        "gender": "neuter",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "zum",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "case": "dative",
+        "contraction": "zu-dem"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "Geburtstag",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "case": "dative"
+      }
+    },
+    {
+      "id": "s8",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,32 @@
+{
+  "expressionId": "verb-present-regular-e10",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "it does/makes",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "it",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "do(es), make(s)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[maxt]",
+      "note": "Use voiceless velar friction, as in Scottish loch, not English ch.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

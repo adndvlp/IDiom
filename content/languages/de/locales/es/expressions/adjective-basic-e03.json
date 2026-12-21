@@ -1,0 +1,16 @@
+{
+  "expressionId": "adjective-basic-e03",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "viejo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "viejo, de edad",
+      "kind": "meaning"
+    }
+  ]
+}

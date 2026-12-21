@@ -1,0 +1,30 @@
+{
+  "expressionId": "b12-jaime-lea",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Quiero / amo a Léa.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "yo (sujeto experimentante)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "amo / quiero",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "Léa",
+      "kind": "meaning"
+    }
+  ]
+}

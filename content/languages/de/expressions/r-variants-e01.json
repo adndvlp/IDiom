@@ -1,0 +1,29 @@
+{
+  "id": "r-variants-e01",
+  "languageId": "de",
+  "text": "rot",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ʁoːt]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "rot",
+      "kind": "word",
+      "pos": "adjective"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

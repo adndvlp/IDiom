@@ -1,0 +1,28 @@
+{
+  "id": "letter-e",
+  "languageId": "fr",
+  "text": "E",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ə/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "E",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-alphabet",
+    "alphabet-crosscheck",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

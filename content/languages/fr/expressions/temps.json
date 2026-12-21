@@ -1,0 +1,34 @@
+{
+  "id": "temps",
+  "languageId": "fr",
+  "text": "temps",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/tɑ̃/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "temps",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "tv5-final",
+    "tv5-verb-final",
+    "tv5-liaison",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

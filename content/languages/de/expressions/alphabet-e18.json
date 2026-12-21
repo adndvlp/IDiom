@@ -1,0 +1,28 @@
+{
+  "id": "alphabet-e18",
+  "languageId": "de",
+  "text": "R",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ɛʁ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "R",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

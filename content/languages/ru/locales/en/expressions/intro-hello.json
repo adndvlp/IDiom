@@ -1,0 +1,42 @@
+{
+  "expressionId": "intro-hello",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Hi! What's your name?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hi",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "how",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s6"
+      ],
+      "text": "you (object)",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s8"
+      ],
+      "text": "call",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "Unspecified human subject: “(they) call.”",
+      "kind": "implicit"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "b03-sixty",
+  "languageId": "ru",
+  "text": "шестьдесят",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "šestʹdesjat"
+    },
+    {
+      "system": "stress",
+      "value": "шестьдеся́т"
+    },
+    {
+      "system": "ipa",
+      "value": "[ʂɨzʲdʲɪˈsʲat]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "шестьдесят",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

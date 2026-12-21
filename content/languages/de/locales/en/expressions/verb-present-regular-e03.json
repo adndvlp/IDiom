@@ -1,0 +1,39 @@
+{
+  "expressionId": "verb-present-regular-e03",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "you (informal sg.) learn",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "you (sg.)",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "learn",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[duː]",
+      "note": "Sustain the marked vowel; avoid turning it into two syllables.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[lɛʁnst]",
+      "note": "The reference uses a back r; other standard realizations are possible.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

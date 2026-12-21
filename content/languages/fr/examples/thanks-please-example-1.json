@@ -1,0 +1,21 @@
+{
+  "id": "thanks-please-example-1",
+  "expressionIds": [
+    "b13-merci-beaucoup",
+    "b13-de-rien"
+  ],
+  "prerequisiteIds": [
+    "interjections-overview",
+    "greet-and-ask-wellbeing"
+  ],
+  "sourceIds": [
+    "fei-a1",
+    "fei-a1-advice",
+    "tv5-greetings",
+    "tv5-repetition",
+    "oqlf-ipa",
+    "academy-merci",
+    "academy-pardon"
+  ],
+  "revision": 1
+}

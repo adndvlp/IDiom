@@ -1,0 +1,23 @@
+{
+  "id": "noun-classes-example",
+  "expressionIds": [
+    "b02-p-this-dad",
+    "b02-p-this-book"
+  ],
+  "prerequisiteIds": [
+    "nouns-overview",
+    "gender"
+  ],
+  "sourceIds": [
+    "cornell-declension",
+    "gramota-morphology-noun",
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index",
+    "mn-nominal",
+    "mn-noun-plural",
+    "mn-questions"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "reflexive-pronouns-e08",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "nos",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "nos",
+      "kind": "meaning"
+    }
+  ]
+}

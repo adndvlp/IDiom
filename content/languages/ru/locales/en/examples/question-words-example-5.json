@@ -1,0 +1,8 @@
+{
+  "exampleId": "question-words-example-5",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Example: Куда ты идёшь? / Я иду в парк.",
+  "explanation": "Ask for destination, not static location; в парк gives the destination."
+}

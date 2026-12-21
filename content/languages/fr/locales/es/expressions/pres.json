@@ -1,0 +1,16 @@
+{
+  "expressionId": "pres",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "cerca",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cerca",
+      "kind": "meaning"
+    }
+  ]
+}

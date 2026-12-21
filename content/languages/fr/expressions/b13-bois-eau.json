@@ -1,0 +1,102 @@
+{
+  "id": "b13-bois-eau",
+  "languageId": "fr",
+  "text": "Je bois de l’eau.",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ʒə bwa də lo/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Je",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "role": "subject"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "bois",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      },
+      "conceptIds": [
+        "verbs/drink"
+      ]
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "de",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "definiteness": "partitive",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "l’",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "definiteness": "partitive",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s8",
+      "text": "eau",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s9",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-boire",
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-partitive"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

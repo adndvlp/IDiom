@@ -1,0 +1,16 @@
+{
+  "expressionId": "object-pronouns-dat-e06",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "to us",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "to us",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "expressionId": "reply-ok",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Estoy bien. / Ahí voy.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1",
+        "s3"
+      ],
+      "text": "fórmula de bienestar: literalmente «eso va»",
+      "kind": "function"
+    }
+  ]
+}

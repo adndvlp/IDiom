@@ -1,0 +1,76 @@
+{
+  "id": "live-here",
+  "languageId": "ru",
+  "text": "Я живу здесь.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Ja živu zdesʹ."
+    },
+    {
+      "system": "stress",
+      "value": "Я живу́ здесь."
+    },
+    {
+      "system": "ipa",
+      "value": "[ja ʐɨˈvu zdʲesʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Я",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "1",
+        "number": "sg"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "живу",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "tense": "present",
+        "person": "1",
+        "number": "sg",
+        "aspect": "impf"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "здесь",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s6",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian",
+    "cornell-location"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

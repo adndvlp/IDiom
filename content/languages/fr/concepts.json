@@ -1,0 +1,280 @@
+[
+  {
+    "id": "farewells",
+    "groupId": "hello-world",
+    "prerequisites": [
+      "hello-world/greet-and-ask-wellbeing"
+    ],
+    "order": 9,
+    "kind": "expression",
+    "intent": "Despedidas y hasta pronto"
+  },
+  {
+    "id": "alphabet",
+    "groupId": "script-sounds",
+    "prerequisites": [],
+    "order": 1,
+    "kind": "script",
+    "intent": "Alfabeto y deletreo"
+  },
+  {
+    "id": "accents-cedilla",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "fr/script-sounds/alphabet"
+    ],
+    "order": 2,
+    "kind": "script",
+    "intent": "Acentos, diéresis y cedilla"
+  },
+  {
+    "id": "ipa-basics",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "fr/script-sounds/alphabet"
+    ],
+    "order": 3,
+    "kind": "sound",
+    "intent": "Lectura del AFI"
+  },
+  {
+    "id": "vowels-i-u-ou",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "fr/script-sounds/ipa-basics"
+    ],
+    "order": 4,
+    "kind": "sound",
+    "intent": "i, u y ou: /i y u/"
+  },
+  {
+    "id": "mid-vowels",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "fr/script-sounds/ipa-basics"
+    ],
+    "order": 5,
+    "kind": "sound",
+    "intent": "Vocales medias /e ɛ o ɔ ø œ/"
+  },
+  {
+    "id": "nasal-vowels",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "fr/script-sounds/ipa-basics"
+    ],
+    "order": 6,
+    "kind": "sound",
+    "intent": "Vocales nasales y contrastes orales"
+  },
+  {
+    "id": "consonants",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "fr/script-sounds/ipa-basics"
+    ],
+    "order": 7,
+    "kind": "sound",
+    "intent": "Consonantes y sonoridad"
+  },
+  {
+    "id": "french-r",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "fr/script-sounds/consonants"
+    ],
+    "order": 8,
+    "kind": "sound",
+    "intent": "La r francesa"
+  },
+  {
+    "id": "grapheme-clusters",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "fr/script-sounds/alphabet",
+      "fr/script-sounds/consonants"
+    ],
+    "order": 9,
+    "kind": "script",
+    "intent": "Grafías ou, eau, ai, ch, gn, ill"
+  },
+  {
+    "id": "silent-endings",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "fr/script-sounds/grapheme-clusters"
+    ],
+    "order": 10,
+    "kind": "sound",
+    "intent": "Letras finales y terminaciones mudas"
+  },
+  {
+    "id": "elision",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "fr/script-sounds/alphabet"
+    ],
+    "order": 11,
+    "kind": "rule",
+    "intent": "Elisión y apóstrofo"
+  },
+  {
+    "id": "h-muet-aspire",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "fr/script-sounds/elision"
+    ],
+    "order": 12,
+    "kind": "sound",
+    "intent": "H muda y h aspirada"
+  },
+  {
+    "id": "liaison-required",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "fr/script-sounds/h-muet-aspire",
+      "fr/script-sounds/silent-endings"
+    ],
+    "order": 13,
+    "kind": "sound",
+    "intent": "Liaison obligatoria"
+  },
+  {
+    "id": "subject-pronouns",
+    "groupId": "pronouns",
+    "prerequisites": [],
+    "order": 9,
+    "kind": "paradigm",
+    "intent": "Paradigma de pronombres sujeto"
+  },
+  {
+    "id": "noun-gender",
+    "groupId": "nouns",
+    "prerequisites": [
+      "nouns/person"
+    ],
+    "order": 1,
+    "kind": "rule",
+    "intent": "Género léxico y artículo"
+  },
+  {
+    "id": "indefinite-articles",
+    "groupId": "determiners",
+    "prerequisites": [
+      "fr/nouns/noun-gender"
+    ],
+    "order": 1,
+    "kind": "paradigm",
+    "intent": "Un, une, des"
+  },
+  {
+    "id": "definite-articles",
+    "groupId": "determiners",
+    "prerequisites": [
+      "fr/nouns/noun-gender",
+      "fr/script-sounds/elision"
+    ],
+    "order": 2,
+    "kind": "paradigm",
+    "intent": "Le, la, l’, les"
+  },
+  {
+    "id": "numbers-0-20",
+    "groupId": "numbers-quantity",
+    "prerequisites": [],
+    "order": 1,
+    "kind": "lexeme",
+    "intent": "Números de 0 a 20"
+  },
+  {
+    "id": "numbers-21-69",
+    "groupId": "numbers-quantity",
+    "prerequisites": [
+      "fr/numbers-quantity/numbers-0-20"
+    ],
+    "order": 2,
+    "kind": "rule",
+    "intent": "Decenas hasta 69"
+  },
+  {
+    "id": "numbers-70-99",
+    "groupId": "numbers-quantity",
+    "prerequisites": [
+      "fr/numbers-quantity/numbers-21-69"
+    ],
+    "order": 3,
+    "kind": "rule",
+    "intent": "Soixante-dix, quatre-vingts y variantes"
+  },
+  {
+    "id": "age-numbers",
+    "groupId": "numbers-quantity",
+    "prerequisites": [
+      "fr/numbers-quantity/numbers-21-69",
+      "hello-world/give-age",
+      "verbs/have"
+    ],
+    "order": 4,
+    "kind": "expression",
+    "intent": "Edad, teléfono y datos personales"
+  },
+  {
+    "id": "basic-svo",
+    "groupId": "sentences",
+    "prerequisites": [
+      "verbs/be-identity",
+      "nouns/person"
+    ],
+    "order": 1,
+    "kind": "rule",
+    "intent": "Sujeto, verbo y complemento"
+  },
+  {
+    "id": "thanks-please",
+    "groupId": "interjections",
+    "prerequisites": [
+      "hello-world/greet-and-ask-wellbeing"
+    ],
+    "order": 1,
+    "kind": "expression",
+    "intent": "Merci, s’il vous plaît y de rien"
+  },
+  {
+    "id": "apologies",
+    "groupId": "interjections",
+    "prerequisites": [
+      "hello-world/greet-and-ask-wellbeing"
+    ],
+    "order": 2,
+    "kind": "expression",
+    "intent": "Pardon, excusez-moi, désolé"
+  },
+  {
+    "id": "repair-communication",
+    "groupId": "daily-expressions",
+    "prerequisites": [
+      "hello-world/greet-and-ask-wellbeing",
+      "fr/script-sounds/alphabet"
+    ],
+    "order": 1,
+    "kind": "expression",
+    "intent": "No entiendo, repita y deletree"
+  },
+  {
+    "id": "intro-dialogue",
+    "groupId": "dialogues",
+    "prerequisites": [
+      "hello-world/greet-and-ask-wellbeing",
+      "hello-world/reply-wellbeing",
+      "hello-world/ask-name",
+      "hello-world/give-name",
+      "hello-world/ask-age",
+      "hello-world/give-age",
+      "hello-world/ask-residence",
+      "hello-world/give-residence"
+    ],
+    "order": 1,
+    "kind": "dialogue",
+    "intent": "Primer encuentro"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "exampleId": "predication-example",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Example: Я студент. / Я читаю книгу.",
+  "explanation": "Distinguish function from word class: nouns can be predicates or objects. The verb and case help identify the role."
+}

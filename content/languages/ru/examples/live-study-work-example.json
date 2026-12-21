@@ -1,0 +1,22 @@
+{
+  "id": "live-study-work-example",
+  "expressionIds": [
+    "ask-live-informal",
+    "live-here"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "present-first",
+    "present-second"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "cornell-address",
+    "cornell-grammar",
+    "cornell-location",
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1
+}

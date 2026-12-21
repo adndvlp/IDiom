@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-b",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "letra B",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letra B",
+      "kind": "meaning"
+    }
+  ]
+}

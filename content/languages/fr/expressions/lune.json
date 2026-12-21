@@ -1,0 +1,34 @@
+{
+  "id": "lune",
+  "languageId": "fr",
+  "text": "lune",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/lyn/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "lune",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation",
+    "oqlf-i-u"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

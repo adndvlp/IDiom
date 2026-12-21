@@ -1,0 +1,16 @@
+{
+  "expressionId": "gare",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "estación",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "estación",
+      "kind": "meaning"
+    }
+  ]
+}

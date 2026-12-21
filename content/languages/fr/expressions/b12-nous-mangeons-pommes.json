@@ -1,0 +1,88 @@
+{
+  "id": "b12-nous-mangeons-pommes",
+  "languageId": "fr",
+  "text": "Nous mangeons des pommes.",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/nu mɑ̃ʒɔ̃ de pɔm/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Nous",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "plural",
+        "role": "subject"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "mangeons",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "1",
+        "number": "plural",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "des",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "number": "plural",
+        "definiteness": "indefinite"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "pommes",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "plural"
+      }
+    },
+    {
+      "id": "s8",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-spelling-er"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

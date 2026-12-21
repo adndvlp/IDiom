@@ -1,0 +1,16 @@
+{
+  "expressionId": "sein-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "es, está",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "es/está",
+      "kind": "meaning"
+    }
+  ]
+}

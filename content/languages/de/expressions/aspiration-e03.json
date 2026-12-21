@@ -1,0 +1,38 @@
+{
+  "id": "aspiration-e03",
+  "languageId": "de",
+  "text": "Sport",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ʃpɔʁt]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Sport",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-b03-long",
+    "rat-b03-short",
+    "rat-b03-ss",
+    "ids-b03-stress",
+    "goethe-pronunciation",
+    "goethe-b03-phonetics",
+    "jessen-ringen-2002"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

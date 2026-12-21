@@ -1,0 +1,16 @@
+{
+  "expressionId": "imperative-e05",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Eat! (informal plural)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "eat",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "petit",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "pequeño",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "pequeño",
+      "kind": "meaning"
+    }
+  ]
+}

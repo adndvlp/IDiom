@@ -1,0 +1,38 @@
+{
+  "id": "object-pronouns-dat-e03",
+  "languageId": "de",
+  "text": "ihm",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[iːm]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ihm",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "dative",
+        "person": "3",
+        "number": "singular",
+        "gender": "masculine"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-pronouns",
+    "ids-b03-personal",
+    "ids-b03-reflexive",
+    "ids-b03-indefinite",
+    "ids-b03-dem-pronoun",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

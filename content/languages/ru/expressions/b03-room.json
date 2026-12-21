@@ -1,0 +1,43 @@
+{
+  "id": "b03-room",
+  "languageId": "ru",
+  "text": "комната",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "komnata"
+    },
+    {
+      "system": "stress",
+      "value": "ко́мната"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈkomnətə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "комната",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "lemma": "комната"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

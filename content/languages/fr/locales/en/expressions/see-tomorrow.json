@@ -1,0 +1,23 @@
+{
+  "expressionId": "see-tomorrow",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "See you tomorrow!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "to/in",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "tomorrow",
+      "kind": "meaning"
+    }
+  ]
+}

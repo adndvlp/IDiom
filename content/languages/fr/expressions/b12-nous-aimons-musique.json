@@ -1,0 +1,92 @@
+{
+  "id": "b12-nous-aimons-musique",
+  "languageId": "fr",
+  "text": "Nous aimons la musique.",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/nuzemɔ̃ la myzik/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Nous",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "plural",
+        "role": "subject"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "aimons",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "1",
+        "number": "plural",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "la",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "feminine",
+        "number": "singular",
+        "definiteness": "definite"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "musique",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s8",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-regular-er",
+    "cnrtl-aimer",
+    "robert-adorer",
+    "utexas-infinitive"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

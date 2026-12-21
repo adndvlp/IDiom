@@ -1,0 +1,25 @@
+{
+  "expressionId": "moegen-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "gustar",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "gustar",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈmøːɡən]",
+      "note": "Posición anterior de e cerrada con labios redondeados; mantén la vocal.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

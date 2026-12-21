@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-le-ami",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "el amigo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "el",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "amigo",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "read-write-example-2",
+  "expressionIds": [
+    "b02-p-they-read",
+    "b02-p-they-write"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1
+}

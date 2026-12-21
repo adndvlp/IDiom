@@ -1,0 +1,32 @@
+{
+  "id": "vowels-front-rounded-e02",
+  "languageId": "de",
+  "text": "füllen",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈfʏlən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "füllen",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verb-form": "infinitive"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

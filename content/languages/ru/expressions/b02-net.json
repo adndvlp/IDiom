@@ -1,0 +1,38 @@
+{
+  "id": "b02-net",
+  "languageId": "ru",
+  "text": "нет",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "net"
+    },
+    {
+      "system": "stress",
+      "value": "нет"
+    },
+    {
+      "system": "ipa",
+      "value": "[nʲet]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "нет",
+      "kind": "word",
+      "pos": "particle"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

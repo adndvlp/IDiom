@@ -1,0 +1,16 @@
+{
+  "id": "vowels-schwa-x02",
+  "expressionIds": [
+    "vowels-schwa-e04"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "vowels-length"
+  ],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,43 @@
+{
+  "id": "b03-chair",
+  "languageId": "ru",
+  "text": "стул",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "stul"
+    },
+    {
+      "system": "stress",
+      "value": "стул"
+    },
+    {
+      "system": "ipa",
+      "value": "[stul]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "стул",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "стул"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

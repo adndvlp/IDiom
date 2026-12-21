@@ -1,0 +1,19 @@
+{
+  "id": "time-accusative-example-2",
+  "expressionIds": [
+    "b03-read-hour",
+    "b03-read-every-day"
+  ],
+  "prerequisiteIds": [
+    "adpositions-overview"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-case-usage",
+    "mn-demonstrative",
+    "mn-direction",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1
+}

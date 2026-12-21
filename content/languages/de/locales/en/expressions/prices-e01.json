@@ -1,0 +1,53 @@
+{
+  "expressionId": "prices-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "two euros and fifty cents",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "two",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "euro",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "fifty",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "cent",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[t͡svaɪ̯]",
+      "note": "Release t directly into s, without an intervening vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈɔʏ̯ʁo]",
+      "note": "Short front vowel with rounded lips.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

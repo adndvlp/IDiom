@@ -1,0 +1,22 @@
+{
+  "expressionId": "b02-sest",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "eat up",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "eat up",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[sjesʲtʲ]",
+      "note": "The hard sign separates the consonant from [j]; it has no sound of its own."
+    }
+  ]
+}

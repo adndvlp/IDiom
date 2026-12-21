@@ -1,0 +1,23 @@
+{
+  "expressionId": "b13-boire-ils",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "they drink",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "they",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "drink",
+      "kind": "meaning"
+    }
+  ]
+}

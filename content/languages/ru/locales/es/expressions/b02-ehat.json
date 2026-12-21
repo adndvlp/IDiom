@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-ehat",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ir en transporte (en una dirección)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ir en transporte (en una dirección)",
+      "kind": "meaning"
+    }
+  ]
+}

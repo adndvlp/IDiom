@@ -1,0 +1,42 @@
+{
+  "id": "reaction-oy",
+  "languageId": "ru",
+  "text": "Ой!",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Oj!"
+    },
+    {
+      "system": "stress",
+      "value": "Ой!"
+    },
+    {
+      "system": "ipa",
+      "value": "[oj]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Ой",
+      "kind": "word",
+      "pos": "interjection"
+    },
+    {
+      "id": "s2",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

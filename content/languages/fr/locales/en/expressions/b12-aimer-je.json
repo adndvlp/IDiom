@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-aimer-je",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "I like",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "I",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "like",
+      "kind": "meaning"
+    }
+  ]
+}

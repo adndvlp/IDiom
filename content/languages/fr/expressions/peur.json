@@ -1,0 +1,33 @@
+{
+  "id": "peur",
+  "languageId": "fr",
+  "text": "peur",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/pœʁ/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "peur",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

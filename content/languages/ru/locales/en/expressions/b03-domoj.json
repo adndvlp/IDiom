@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-domoj",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "homeward",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "homeward",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "b02-p-book-interesting",
+  "languageId": "ru",
+  "text": "Книга интересная.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Kniga interesnaja."
+    },
+    {
+      "system": "stress",
+      "value": "Кни́га интере́сная."
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈknʲiɡə ɪntʲɪˈrʲesnəjə]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈknʲiɡə]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ɪntʲɪˈrʲesnəjə]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Книга",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "inan"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "интересная",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nom",
+        "number": "sg",
+        "gender": "fem"
+      }
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

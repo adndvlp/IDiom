@@ -1,0 +1,33 @@
+{
+  "id": "diphthongs-e03",
+  "languageId": "de",
+  "text": "Häuser",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈhɔʏ̯zɐ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Häuser",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "plural"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

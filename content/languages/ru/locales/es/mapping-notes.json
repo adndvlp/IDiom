@@ -1,0 +1,13 @@
+{
+  "ru.mapping.second-person-singular": "Ты se usa para un interlocutor en trato familiar; вы también puede referirse a una sola persona con cortesía. Tú y usted no determinan por sí solos la flexión rusa.",
+  "ru.mapping.third-person-neuter": "Оно retoma un referente singular de género neutro. No equivale sistemáticamente a esto/eso ni a cualquier «ello»; para identificación se usa a menudo это.",
+  "ru.mapping.second-person-plural": "Вы corresponde a ustedes/vosotros y, en trato cortés singular, a usted. Su concordancia verbal es de segunda persona plural.",
+  "ru.mapping.be-identity": "En identidad neutral de presente se usa cópula cero; быть se realiza en pasado y futuro y есть tiene funciones existenciales.",
+  "ru.mapping.have": "У + genitivo del poseedor y есть + nominativo de lo poseído; el negativo usa нет + genitivo. Иметь no sustituye la construcción en todo contexto.",
+  "ru.mapping.do-make": "Делать y сделать se distinguen por aspecto y colocación. Hacer cubre intenciones que pueden requerir otros verbos rusos.",
+  "ru.mapping.say": "Говорить y сказать no son equivalentes universales de hablar/decir; la selección depende de aspecto y significado.",
+  "ru.mapping.like": "Нравиться usa experimentante dativo y sujeto nominativo; любить usa sujeto nominativo y objeto acusativo.",
+  "ru.mapping.go": "Идти/ходить y ехать/ездить distinguen medio y direccionalidad; los cuatro son imperfectivos.",
+  "ru.mapping.eat": "Есть y съесть contrastan aspecto. Есть existencial es una realización distinta, y los perfectivos no expresan presente actual.",
+  "ru.mapping.drink": "Пить y выпить distinguen actividad de consumo delimitado; no equivalen mecánicamente a todas las acepciones de beber."
+}

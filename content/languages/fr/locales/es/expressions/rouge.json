@@ -1,0 +1,21 @@
+{
+  "expressionId": "rouge",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "rojo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "rojo",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Acerca el dorso de la lengua a la úvula, sin vibrar la punta."
+    }
+  ]
+}

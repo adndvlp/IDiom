@@ -1,0 +1,16 @@
+{
+  "id": "palatalization-example-2",
+  "expressionIds": [
+    "word-ugol",
+    "word-ugolsoft"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "consonant-letters"
+  ],
+  "sourceIds": [
+    "bucknell-pronunciation",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

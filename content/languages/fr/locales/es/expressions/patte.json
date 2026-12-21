@@ -1,0 +1,16 @@
+{
+  "expressionId": "patte",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "pata",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "pata",
+      "kind": "meaning"
+    }
+  ]
+}

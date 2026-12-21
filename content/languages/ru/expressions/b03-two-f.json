@@ -1,0 +1,44 @@
+{
+  "id": "b03-two-f",
+  "languageId": "ru",
+  "text": "две",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "dve"
+    },
+    {
+      "system": "stress",
+      "value": "две"
+    },
+    {
+      "system": "ipa",
+      "value": "[dvʲe]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "две",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal",
+        "gender": "fem",
+        "case": "nom"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

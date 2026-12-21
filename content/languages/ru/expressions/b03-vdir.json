@@ -1,0 +1,40 @@
+{
+  "id": "b03-vdir",
+  "languageId": "ru",
+  "text": "в",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "v"
+    },
+    {
+      "system": "stress",
+      "value": "в"
+    },
+    {
+      "system": "ipa",
+      "value": "[v]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "в",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "government": "acc"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-case-usage",
+    "mn-direction"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

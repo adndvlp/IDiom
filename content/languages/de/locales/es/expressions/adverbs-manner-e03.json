@@ -1,0 +1,25 @@
+{
+  "expressionId": "adverbs-manner-e03",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "rápido",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "rápido",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ʃnɛl]",
+      "note": "Fricción sorda como sh.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

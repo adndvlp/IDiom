@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-youpl-acc",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "you (plural or polite)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "you (plural or polite)",
+      "kind": "function"
+    }
+  ]
+}

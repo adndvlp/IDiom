@@ -1,0 +1,18 @@
+{
+  "id": "capitalization-x02",
+  "expressionIds": [
+    "capitalization-e02"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "alphabet"
+  ],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation",
+    "rat-address",
+    "rat-capitals"
+  ],
+  "revision": 1
+}

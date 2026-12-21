@@ -1,0 +1,8 @@
+{
+  "exampleId": "sentence-stress-x01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "¿Vas hoy a Berlín? / No, voy mañana a Berlín.",
+  "explanation": "En Ich fahre morgen nach Berlin, destaca morgen si corriges el día y Berlin si corriges el destino. No todas las palabras llevan igual prominencia. Las lecturas segmentales no codifican un contorno melódico completo."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "liaison-required-example-3",
+  "expressionIds": [
+    "b12-les-haricots",
+    "b12-les-livres",
+    "age-20",
+    "age-22"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "h-muet-aspire",
+    "silent-endings",
+    "give-age"
+  ],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-elision",
+    "oqlf-h-muet",
+    "oqlf-h-aspire",
+    "oqlf-liaison-required",
+    "oqlf-liaison-forbidden",
+    "utexas-subjects",
+    "utexas-pronouns",
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-age"
+  ],
+  "revision": 1
+}

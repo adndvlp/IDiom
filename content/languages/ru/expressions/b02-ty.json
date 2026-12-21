@@ -1,0 +1,45 @@
+{
+  "id": "b02-ty",
+  "languageId": "ru",
+  "text": "ты",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ty"
+    },
+    {
+      "system": "stress",
+      "value": "ты"
+    },
+    {
+      "system": "ipa",
+      "value": "[tɨ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ты",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "2",
+        "number": "sg"
+      },
+      "lemmaId": "second-person-singular"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-vy",
+    "jipa-russian",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "informal"
+}

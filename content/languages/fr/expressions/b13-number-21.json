@@ -1,0 +1,61 @@
+{
+  "id": "b13-number-21",
+  "languageId": "fr",
+  "text": "vingt et un",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/vɛ̃t e œ̃/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "vingt",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "20"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "et",
+      "kind": "word",
+      "pos": "conjunction"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "un",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "1"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

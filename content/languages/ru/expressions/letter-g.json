@@ -1,0 +1,30 @@
+{
+  "id": "letter-g",
+  "languageId": "ru",
+  "text": "г",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "g"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɡɛ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "г",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-alphabet",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

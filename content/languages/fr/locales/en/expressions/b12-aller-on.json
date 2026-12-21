@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-aller-on",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "one goes / we go",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "one / we",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "goes",
+      "kind": "meaning"
+    }
+  ]
+}

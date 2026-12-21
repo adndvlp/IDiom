@@ -1,0 +1,30 @@
+{
+  "id": "numbers-hundreds-e05",
+  "languageId": "de",
+  "text": "tausend",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈtaʊ̯zənt]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "tausend",
+      "kind": "word",
+      "pos": "numeral"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-cardinal",
+    "rat-orthography-2024",
+    "goethe-b02-practice",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

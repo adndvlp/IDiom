@@ -1,0 +1,54 @@
+{
+  "id": "b12-dire-on",
+  "languageId": "fr",
+  "text": "On dit",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ɔ̃ di/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "On",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "role": "subject",
+        "referent": "first-person-plural"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "dit",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-dire"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

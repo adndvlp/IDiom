@@ -1,0 +1,22 @@
+{
+  "id": "noun-classes-example-2",
+  "expressionIds": [
+    "b02-p-this-table",
+    "b02-p-this-window"
+  ],
+  "prerequisiteIds": [
+    "nouns-overview",
+    "gender"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "cornell-declension",
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index",
+    "mn-noun-plural",
+    "mn-pronouns"
+  ],
+  "revision": 1
+}

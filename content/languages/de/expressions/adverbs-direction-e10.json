@@ -1,0 +1,32 @@
+{
+  "id": "adverbs-direction-e10",
+  "languageId": "de",
+  "text": "raus",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ʁaʊ̯s]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "raus",
+      "kind": "word",
+      "pos": "adverb",
+      "features": {
+        "function": "direction"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-adverbs",
+    "ids-b03-comparison",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

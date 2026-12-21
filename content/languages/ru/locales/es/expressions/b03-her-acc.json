@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-her-acc",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "la / a ella",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "la / a ella",
+      "kind": "function"
+    }
+  ]
+}

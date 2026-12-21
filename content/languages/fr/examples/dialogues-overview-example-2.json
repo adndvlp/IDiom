@@ -1,0 +1,27 @@
+{
+  "id": "dialogues-overview-example-2",
+  "expressionIds": [
+    "ask-name-formal",
+    "name-lea",
+    "b13-repeat-formal"
+  ],
+  "prerequisiteIds": [
+    "ask-name",
+    "give-name",
+    "repair-communication"
+  ],
+  "sourceIds": [
+    "fei-a1",
+    "fei-a1-advice",
+    "tv5-greetings",
+    "tv5-repetition",
+    "oqlf-ipa",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "academy-merci",
+    "academy-pardon",
+    "academy-plaire"
+  ],
+  "revision": 1
+}

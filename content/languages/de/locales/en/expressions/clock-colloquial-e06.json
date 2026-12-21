@@ -1,0 +1,54 @@
+{
+  "expressionId": "clock-colloquial-e06",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "It is half past seven.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "dummy subject",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "is",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "half",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "eight",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5",
+        "s7"
+      ],
+      "text": "half past seven",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[axt]",
+      "note": "Voiceless velar friction, like Scottish loch.",
+      "segmentIds": [
+        "s7"
+      ]
+    }
+  ]
+}

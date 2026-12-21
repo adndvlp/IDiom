@@ -1,0 +1,34 @@
+{
+  "id": "adjective-irregular-e08",
+  "languageId": "de",
+  "text": "lieber",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈliːbɐ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "lieber",
+      "kind": "word",
+      "pos": "adverb",
+      "features": {
+        "degree": "comparative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-adjective",
+    "ids-b03-weak-strong",
+    "ids-b03-mixed",
+    "ids-b03-comparison",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

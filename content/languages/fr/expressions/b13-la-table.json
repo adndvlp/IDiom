@@ -1,0 +1,55 @@
+{
+  "id": "b13-la-table",
+  "languageId": "fr",
+  "text": "la table",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/la tabl/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "la",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "feminine",
+        "number": "singular",
+        "definiteness": "definite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "table",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-nouns",
+    "utexas-gender",
+    "academy-personne",
+    "oqlf-ipa",
+    "utexas-determiners",
+    "utexas-definite",
+    "utexas-indefinite",
+    "oqlf-elision",
+    "oqlf-liaison-required"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

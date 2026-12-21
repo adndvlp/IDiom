@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-new-pl",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "nuevos / nuevas",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "nuevos / nuevas",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "subject-pronouns-e05",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ello",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ello (neutro)",
+      "kind": "meaning"
+    }
+  ]
+}

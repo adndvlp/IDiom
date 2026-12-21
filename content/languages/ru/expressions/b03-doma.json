@@ -1,0 +1,38 @@
+{
+  "id": "b03-doma",
+  "languageId": "ru",
+  "text": "дома",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "doma"
+    },
+    {
+      "system": "stress",
+      "value": "до́ма"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈdomə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "дома",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

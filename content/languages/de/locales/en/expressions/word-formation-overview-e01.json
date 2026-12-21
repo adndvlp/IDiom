@@ -1,0 +1,25 @@
+{
+  "expressionId": "word-formation-overview-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "door",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "door",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[tyːɐ̯]",
+      "note": "Sustain an ee-like tongue position with rounded lips.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

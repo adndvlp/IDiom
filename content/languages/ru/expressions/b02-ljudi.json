@@ -1,0 +1,45 @@
+{
+  "id": "b02-ljudi",
+  "languageId": "ru",
+  "text": "люди",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ljudi"
+    },
+    {
+      "system": "stress",
+      "value": "лю́ди"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈlʲudʲɪ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "люди",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "number": "pl",
+        "animacy": "anim"
+      },
+      "lemmaId": "person"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-morphology-noun",
+    "gramota-person-count",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

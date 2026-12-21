@@ -1,0 +1,102 @@
+{
+  "id": "b13-slowly",
+  "languageId": "fr",
+  "text": "Pouvez-vous parler plus lentement ?",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/puve vu paʁle ply lɑ̃tmɑ̃/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1-a",
+      "text": "Pouvez",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "2",
+        "number": "plural",
+        "mood": "indicative",
+        "verbForm": "finite",
+        "tense": "present"
+      }
+    },
+    {
+      "id": "s1-h",
+      "text": "-",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s1-b",
+      "text": "vous",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "2",
+        "number": "plural",
+        "role": "subject"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "parler",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "infinitive"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "plus",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "lentement",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s8",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s9",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "fei-a1",
+    "fei-a1-advice",
+    "tv5-greetings",
+    "tv5-repetition",
+    "oqlf-ipa",
+    "academy-merci",
+    "academy-pardon"
+  ],
+  "revision": 1,
+  "register": "formal",
+  "synthesis": null
+}

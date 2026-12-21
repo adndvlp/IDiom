@@ -1,0 +1,42 @@
+{
+  "id": "b02-kogda",
+  "languageId": "ru",
+  "text": "когда",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "kogda"
+    },
+    {
+      "system": "stress",
+      "value": "когда́"
+    },
+    {
+      "system": "ipa",
+      "value": "[kɐɡˈda]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "когда",
+      "kind": "word",
+      "pos": "adverb",
+      "features": {
+        "interrogative": "yes"
+      },
+      "lemmaId": "question-words"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

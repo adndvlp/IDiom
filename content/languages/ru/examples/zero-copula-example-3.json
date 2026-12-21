@@ -1,0 +1,20 @@
+{
+  "id": "zero-copula-example-3",
+  "expressionIds": [
+    "b02-p-book-interesting",
+    "b02-p-new-cafe"
+  ],
+  "prerequisiteIds": [
+    "sentences-overview"
+  ],
+  "sourceIds": [
+    "gramota-coffee",
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index",
+    "mn-nominal",
+    "mn-noun-plural"
+  ],
+  "revision": 1
+}

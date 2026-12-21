@@ -1,0 +1,22 @@
+{
+  "expressionId": "b02-ja",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "yo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "yo",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ja]",
+      "note": "Sigue el acento de la lectura y la cualidad de los sonidos; no es audio validado."
+    }
+  ]
+}

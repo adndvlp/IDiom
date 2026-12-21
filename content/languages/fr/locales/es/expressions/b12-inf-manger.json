@@ -1,0 +1,16 @@
+{
+  "expressionId": "b12-inf-manger",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "comer",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "comer",
+      "kind": "meaning"
+    }
+  ]
+}

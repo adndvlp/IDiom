@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-moch-2p",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "pueden / puede (usted)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "pueden / puede (usted)",
+      "kind": "meaning"
+    }
+  ]
+}

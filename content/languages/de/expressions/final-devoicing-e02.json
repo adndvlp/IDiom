@@ -1,0 +1,34 @@
+{
+  "id": "final-devoicing-e02",
+  "languageId": "de",
+  "text": "Hund",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[hʊnt]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Hund",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation",
+    "rat-final-devoicing"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

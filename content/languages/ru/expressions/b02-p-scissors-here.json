@@ -1,0 +1,73 @@
+{
+  "id": "b02-p-scissors-here",
+  "languageId": "ru",
+  "text": "Ножницы здесь.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Nožnicy zdesʹ."
+    },
+    {
+      "system": "stress",
+      "value": "Но́жницы здесь."
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈnoʐnʲɪtsɨ zdʲesʲ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈnoʐnʲɪtsɨ]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[zdʲesʲ]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Ножницы",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "number": "pl",
+        "animacy": "inan"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "здесь",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "go-example-2",
+  "expressionIds": [
+    "b02-p-i-ride",
+    "b02-p-i-travel"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview"
+  ],
+  "sourceIds": [
+    "cornell-location",
+    "cornell-motion",
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1
+}

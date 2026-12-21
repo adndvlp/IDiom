@@ -1,0 +1,27 @@
+{
+  "id": "sentences-overview-example",
+  "expressionIds": [
+    "b02-p-i-student",
+    "live-here"
+  ],
+  "prerequisiteIds": [
+    "be-identity",
+    "personal-nominative"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "cornell-address",
+    "cornell-grammar",
+    "cornell-location",
+    "gramota-conjugation",
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-gender",
+    "mn-index",
+    "mn-nominal",
+    "mn-pronouns",
+    "mn-questions"
+  ],
+  "revision": 1
+}

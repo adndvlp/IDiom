@@ -1,0 +1,129 @@
+{
+  "id": "b02-p-no-i-dont-read",
+  "languageId": "ru",
+  "text": "Нет, я не читаю.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Net, ja ne čitaju."
+    },
+    {
+      "system": "stress",
+      "value": "Нет, я не чита́ю."
+    },
+    {
+      "system": "ipa",
+      "value": "[nʲet ja nʲɪ tɕɪˈtajʊ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[nʲet]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ja]",
+      "segmentIds": [
+        "s4"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[nʲɪ]",
+      "segmentIds": [
+        "s6"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[tɕɪˈtajʊ]",
+      "segmentIds": [
+        "s8"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Нет",
+      "kind": "word",
+      "pos": "particle"
+    },
+    {
+      "id": "s2",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "я",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "1",
+        "number": "sg",
+        "function": "subject"
+      },
+      "lemmaId": "first-person-singular"
+    },
+    {
+      "id": "s5",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s6",
+      "text": "не",
+      "kind": "word",
+      "pos": "particle",
+      "features": {
+        "function": "negation"
+      }
+    },
+    {
+      "id": "s7",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s8",
+      "text": "читаю",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "1",
+        "number": "sg",
+        "lemma": "читать"
+      },
+      "lemmaId": "read-write"
+    },
+    {
+      "id": "s9",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

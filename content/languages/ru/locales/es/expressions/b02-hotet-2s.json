@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-hotet-2s",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "quieres",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "quieres",
+      "kind": "meaning"
+    }
+  ]
+}

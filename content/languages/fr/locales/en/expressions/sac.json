@@ -1,0 +1,16 @@
+{
+  "expressionId": "sac",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "bag",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "bag",
+      "kind": "meaning"
+    }
+  ]
+}

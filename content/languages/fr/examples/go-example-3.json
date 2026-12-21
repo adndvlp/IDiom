@@ -1,0 +1,18 @@
+{
+  "id": "go-example-3",
+  "expressionIds": [
+    "b12-je-vais-manger"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "subject-pronouns"
+  ],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-aller",
+    "oqlf-liaison-required"
+  ],
+  "revision": 1
+}

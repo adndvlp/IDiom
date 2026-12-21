@@ -1,0 +1,8 @@
+{
+  "exampleId": "repair-communication-example-3",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Pedir deletreo",
+  "explanation": "Tras preguntar por el nombre, solicita que lo deletreen. Usa las letras aprendidas para comprobar la respuesta."
+}

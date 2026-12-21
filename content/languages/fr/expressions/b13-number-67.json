@@ -1,0 +1,36 @@
+{
+  "id": "b13-number-67",
+  "languageId": "fr",
+  "text": "soixante-sept",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/swasɑ̃tsɛt/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "soixante-sept",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "67"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

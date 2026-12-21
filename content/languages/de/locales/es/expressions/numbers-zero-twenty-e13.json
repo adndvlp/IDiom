@@ -1,0 +1,25 @@
+{
+  "expressionId": "numbers-zero-twenty-e13",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "doce",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "doce",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[t͡svœlf]",
+      "note": "Abre un poco más que en [øː], con labios redondeados.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-avoir-on",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "one has / we have",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "one / we",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "has",
+      "kind": "meaning"
+    }
+  ]
+}

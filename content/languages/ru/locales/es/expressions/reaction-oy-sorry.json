@@ -1,0 +1,23 @@
+{
+  "expressionId": "reaction-oy-sorry",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¡Ay, disculpe!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ay",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "disculpe",
+      "kind": "meaning"
+    }
+  ]
+}

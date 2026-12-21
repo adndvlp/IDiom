@@ -1,0 +1,36 @@
+{
+  "id": "b13-number-86",
+  "languageId": "fr",
+  "text": "quatre-vingt-six",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/katʁəvɛ̃sis/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "quatre-vingt-six",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "86"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

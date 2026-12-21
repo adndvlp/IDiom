@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-sdelat",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "do / make to completion",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "do / make to completion",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-sahar",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "sugar",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "sugar",
+      "kind": "meaning"
+    }
+  ]
+}

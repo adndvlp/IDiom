@@ -1,0 +1,43 @@
+{
+  "id": "bye",
+  "languageId": "ru",
+  "text": "Пока!",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Poka!"
+    },
+    {
+      "system": "stress",
+      "value": "Пока́!"
+    },
+    {
+      "system": "ipa",
+      "value": "[pɐˈka]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Пока",
+      "kind": "word",
+      "pos": "interjection"
+    },
+    {
+      "id": "s2",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian",
+    "cornell-address"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "informal"
+}

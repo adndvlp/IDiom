@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-quickly",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "rápidamente",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "rápidamente",
+      "kind": "meaning"
+    }
+  ]
+}

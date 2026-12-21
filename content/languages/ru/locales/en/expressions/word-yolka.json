@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-yolka",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "fir tree (Christmas tree)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "fir tree (Christmas tree)",
+      "kind": "meaning"
+    }
+  ]
+}

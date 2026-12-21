@@ -1,0 +1,38 @@
+{
+  "id": "possessive-determiners-e42",
+  "languageId": "de",
+  "text": "eure",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈɔʏ̯ʁə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "eure",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nominative",
+        "number": "singular",
+        "possessor-person": "2",
+        "possessor-number": "plural",
+        "gender": "feminine"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-articles",
+    "ids-b02-possessive",
+    "ids-b02-zero",
+    "ids-b02-mass",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

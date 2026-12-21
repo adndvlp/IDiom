@@ -1,0 +1,38 @@
+{
+  "id": "demonstrative-pronouns-e07",
+  "languageId": "de",
+  "text": "dieses",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈdiːzəs]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "dieses",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nominative",
+        "number": "singular",
+        "gender": "neuter",
+        "function": "demonstrative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-pronouns",
+    "ids-b03-personal",
+    "ids-b03-reflexive",
+    "ids-b03-indefinite",
+    "ids-b03-dem-pronoun",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

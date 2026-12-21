@@ -1,0 +1,21 @@
+{
+  "id": "h-muet-aspire-example-2",
+  "expressionIds": [
+    "b12-le-hiver",
+    "b12-le-homme",
+    "b12-les-hommes"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "elision"
+  ],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-elision",
+    "oqlf-h-muet",
+    "oqlf-h-aspire",
+    "oqlf-liaison-required",
+    "oqlf-liaison-forbidden"
+  ],
+  "revision": 1
+}

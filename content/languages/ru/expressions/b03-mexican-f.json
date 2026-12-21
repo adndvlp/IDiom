@@ -1,0 +1,45 @@
+{
+  "id": "b03-mexican-f",
+  "languageId": "ru",
+  "text": "мексиканка",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "meksikanka"
+    },
+    {
+      "system": "stress",
+      "value": "мексика́нка"
+    },
+    {
+      "system": "ipa",
+      "value": "[mʲɪksʲɪˈkankə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "мексиканка",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "anim",
+        "lemma": "мексиканка"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

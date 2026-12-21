@@ -1,0 +1,22 @@
+{
+  "expressionId": "word-moloko",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "leche",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "leche",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "mə-la-KÓ",
+      "note": "La primera vocal es central y reducida; no tres o plenas."
+    }
+  ]
+}

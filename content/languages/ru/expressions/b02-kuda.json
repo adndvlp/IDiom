@@ -1,0 +1,42 @@
+{
+  "id": "b02-kuda",
+  "languageId": "ru",
+  "text": "куда",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "kuda"
+    },
+    {
+      "system": "stress",
+      "value": "куда́"
+    },
+    {
+      "system": "ipa",
+      "value": "[kʊˈda]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "куда",
+      "kind": "word",
+      "pos": "adverb",
+      "features": {
+        "interrogative": "yes"
+      },
+      "lemmaId": "question-words"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

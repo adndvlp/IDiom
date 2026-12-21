@@ -1,0 +1,21 @@
+{
+  "expressionId": "b12-pron-elle",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "she",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "she",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Citation form; normally occurs with a verb."
+    }
+  ]
+}

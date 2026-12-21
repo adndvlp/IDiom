@@ -1,0 +1,19 @@
+{
+  "id": "cyrillic-alphabet-example",
+  "expressionIds": [
+    "word-mama",
+    "word-dom",
+    "word-kot",
+    "word-kit"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview"
+  ],
+  "sourceIds": [
+    "bucknell-pronunciation",
+    "cornell-alphabet",
+    "gramota-yo",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

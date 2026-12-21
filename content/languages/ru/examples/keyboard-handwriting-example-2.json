@@ -1,0 +1,19 @@
+{
+  "id": "keyboard-handwriting-example-2",
+  "expressionIds": [
+    "word-mir",
+    "hi"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "bucknell-pronunciation",
+    "cornell-address",
+    "cornell-grammar",
+    "jipa-russian",
+    "omniglot-cursive"
+  ],
+  "revision": 1
+}

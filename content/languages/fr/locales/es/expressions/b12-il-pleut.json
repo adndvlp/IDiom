@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-il-pleut",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Llueve.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "sujeto impersonal",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "llueve",
+      "kind": "meaning"
+    }
+  ]
+}

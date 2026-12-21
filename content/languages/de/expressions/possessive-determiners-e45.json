@@ -1,0 +1,38 @@
+{
+  "id": "possessive-determiners-e45",
+  "languageId": "de",
+  "text": "euren",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈɔʏ̯ʁən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "euren",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "accusative",
+        "number": "singular",
+        "possessor-person": "2",
+        "possessor-number": "plural",
+        "gender": "masculine"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-articles",
+    "ids-b02-possessive",
+    "ids-b02-zero",
+    "ids-b02-mass",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

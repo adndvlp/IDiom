@@ -1,0 +1,43 @@
+{
+  "id": "b03-new-pl",
+  "languageId": "ru",
+  "text": "новые",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "novye"
+    },
+    {
+      "system": "stress",
+      "value": "но́вые"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈnovɨjɪ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "новые",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nom",
+        "number": "pl",
+        "lemma": "новый"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-accusative",
+    "mn-curricular-scope",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

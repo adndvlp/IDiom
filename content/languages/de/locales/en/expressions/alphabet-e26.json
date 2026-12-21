@@ -1,0 +1,25 @@
+{
+  "expressionId": "alphabet-e26",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "letter Z",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letter Z",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[t͡sɛt]",
+      "note": "Start with t and release directly into s, as one sound.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

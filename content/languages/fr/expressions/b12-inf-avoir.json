@@ -1,0 +1,33 @@
+{
+  "id": "b12-inf-avoir",
+  "languageId": "fr",
+  "text": "avoir",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/avwaʁ/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "avoir",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "infinitive"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-age"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

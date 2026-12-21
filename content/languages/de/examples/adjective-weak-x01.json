@@ -1,0 +1,19 @@
+{
+  "id": "adjective-weak-x01",
+  "expressionIds": [
+    "adjective-weak-e13"
+  ],
+  "prerequisiteIds": [
+    "adjectives-overview",
+    "articles-dative",
+    "adjective-basic"
+  ],
+  "sourceIds": [
+    "ids-b03-adjective",
+    "ids-b03-weak-strong",
+    "ids-b03-mixed",
+    "ids-b03-comparison",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

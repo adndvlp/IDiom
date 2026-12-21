@@ -1,0 +1,65 @@
+{
+  "id": "ask-directions-e05",
+  "languageId": "de",
+  "text": "bis zur Ampel",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[bɪs t͡suːɐ̯ ˈampəl]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "bis",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "case": "accusative"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "zur",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "case": "dative",
+        "gender": "feminine",
+        "contraction": "zu-der"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "Ampel",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular",
+        "case": "dative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "ids-b03-two-way",
+    "ids-b03-dative",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

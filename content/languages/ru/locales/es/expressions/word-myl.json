@@ -1,0 +1,22 @@
+{
+  "expressionId": "word-myl",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "lavaba / lavó (él)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "lavaba / lavó (él)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[mɨl]",
+      "note": "Retrae la lengua respecto a i sin redondear los labios."
+    }
+  ]
+}

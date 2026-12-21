@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-duby",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "robles",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "robles",
+      "kind": "meaning"
+    }
+  ]
+}

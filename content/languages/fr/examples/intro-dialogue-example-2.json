@@ -1,0 +1,40 @@
+{
+  "id": "intro-dialogue-example-2",
+  "expressionIds": [
+    "greet-informal",
+    "reply-informal",
+    "b13-well-answer",
+    "ask-name-informal",
+    "name-camille",
+    "ask-age-informal",
+    "age-18",
+    "ask-residence-informal",
+    "residence-mexico-city",
+    "see-soon"
+  ],
+  "prerequisiteIds": [
+    "dialogues-overview",
+    "greet-and-ask-wellbeing",
+    "reply-wellbeing",
+    "ask-name",
+    "give-name",
+    "ask-age",
+    "give-age",
+    "ask-residence",
+    "give-residence",
+    "farewells"
+  ],
+  "sourceIds": [
+    "fei-a1",
+    "fei-a1-advice",
+    "tv5-greetings",
+    "tv5-repetition",
+    "oqlf-ipa",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "utexas-age",
+    "tv5-places"
+  ],
+  "revision": 1
+}

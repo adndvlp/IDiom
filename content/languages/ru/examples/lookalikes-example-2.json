@@ -1,0 +1,16 @@
+{
+  "id": "lookalikes-example-2",
+  "expressionIds": [
+    "word-ruka",
+    "word-khor"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview"
+  ],
+  "sourceIds": [
+    "bucknell-pronunciation",
+    "cornell-alphabet",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

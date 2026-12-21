@@ -1,0 +1,80 @@
+{
+  "id": "residence-mexico-country",
+  "languageId": "fr",
+  "text": "J’habite au Mexique.",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ʒabit o mɛksik/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "J’",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "role": "subject"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "habite",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      }
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "au",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "contraction": "a-le"
+      }
+    },
+    {
+      "id": "s5",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s6",
+      "text": "Mexique",
+      "kind": "word",
+      "pos": "proper-noun"
+    },
+    {
+      "id": "s7",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "tv5-places"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,17 @@
+{
+  "id": "yo-letter-example-2",
+  "expressionIds": [
+    "word-vse",
+    "word-vsyo"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview"
+  ],
+  "sourceIds": [
+    "bucknell-pronunciation",
+    "cornell-alphabet",
+    "gramota-yo",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

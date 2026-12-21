@@ -1,0 +1,25 @@
+{
+  "expressionId": "inseparable-verbs-e04",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "recommend",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "recommend",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɛmˈp͡feːlən]",
+      "note": "Release p directly into f, without an intervening vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

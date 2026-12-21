@@ -1,0 +1,25 @@
+{
+  "expressionId": "verbs-overview-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "aprender",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "aprender",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈlɛʁnən]",
+      "note": "E átona central y corta, no e española plena.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

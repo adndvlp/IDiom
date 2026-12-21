@@ -1,0 +1,8 @@
+{
+  "exampleId": "text-a1-notice-x01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Leer un aviso de curso",
+  "explanation": "Lee el aviso ficticio como una unidad: identifica el día (sábado), la hora (diez), el precio (veinte euros) y la instrucción (traer un libro). El imperativo formal es una petición pública. El vocabulario del aviso se explica con glosas."
+}

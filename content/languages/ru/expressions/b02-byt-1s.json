@@ -1,0 +1,49 @@
+{
+  "id": "b02-byt-1s",
+  "languageId": "ru",
+  "text": "буду",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "budu"
+    },
+    {
+      "system": "stress",
+      "value": "бу́ду"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈbudʊ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "буду",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "future",
+        "person": "1",
+        "number": "sg",
+        "lemma": "быть"
+      },
+      "lemmaId": "byt"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

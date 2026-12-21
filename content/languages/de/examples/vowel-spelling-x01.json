@@ -1,0 +1,19 @@
+{
+  "id": "vowel-spelling-x01",
+  "expressionIds": [
+    "vowel-spelling-e07"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "vowels-length"
+  ],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-b03-long",
+    "rat-b03-short",
+    "rat-b03-ss",
+    "ids-b03-stress",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

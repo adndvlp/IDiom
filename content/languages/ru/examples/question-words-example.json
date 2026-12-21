@@ -1,0 +1,21 @@
+{
+  "id": "question-words-example",
+  "expressionIds": [
+    "b02-p-who-this",
+    "b02-p-name-anna"
+  ],
+  "prerequisiteIds": [
+    "polarity-questions-overview"
+  ],
+  "sourceIds": [
+    "cornell-patronymics",
+    "gramota-morphology-noun",
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1
+}

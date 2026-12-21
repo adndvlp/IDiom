@@ -1,0 +1,21 @@
+{
+  "id": "second-person-plural-example-2",
+  "expressionIds": [
+    "b02-p-vy-read",
+    "b02-p-vy-work"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-vy",
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-gender",
+    "mn-nominal",
+    "mn-pronouns",
+    "mn-questions"
+  ],
+  "revision": 1
+}

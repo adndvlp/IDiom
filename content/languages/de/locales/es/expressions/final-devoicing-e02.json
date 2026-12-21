@@ -1,0 +1,16 @@
+{
+  "expressionId": "final-devoicing-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "perro",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "perro",
+      "kind": "meaning"
+    }
+  ]
+}

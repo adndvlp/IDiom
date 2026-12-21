@@ -1,0 +1,25 @@
+{
+  "expressionId": "numbers-zero-twenty-e07",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "six",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "six",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[zɛks]",
+      "note": "Voiced s: feel vibration during the friction.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "expressionId": "quantifiers-e09",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "algunos/as",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "algunos/as",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈaɪ̯nɪɡən]",
+      "note": "Desliza de a a i en una sílaba.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

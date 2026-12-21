@@ -1,0 +1,28 @@
+{
+  "id": "sentences-overview-example-1",
+  "expressionIds": [
+    "speak-i",
+    "name-samir",
+    "residence-lyon"
+  ],
+  "prerequisiteIds": [
+    "subject-pronouns",
+    "give-name",
+    "give-residence"
+  ],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-verbs",
+    "utexas-nouns",
+    "utexas-cest",
+    "oqlf-ipa",
+    "tv5-final",
+    "tv5-verb-final",
+    "tv5-liaison",
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "tv5-places"
+  ],
+  "revision": 1
+}

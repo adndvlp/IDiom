@@ -1,0 +1,42 @@
+{
+  "id": "word-zamok-castle",
+  "languageId": "ru",
+  "text": "замок",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "zamok"
+    },
+    {
+      "system": "stress",
+      "value": "за́мок"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈzamək]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "замок",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation",
+    "gramota-homographs"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

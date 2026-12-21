@@ -1,0 +1,81 @@
+{
+  "id": "b02-p-it-big",
+  "languageId": "ru",
+  "text": "Оно большое.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Ono bolʹšoe."
+    },
+    {
+      "system": "stress",
+      "value": "Оно́ большо́е."
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐˈno bɐlʲˈʂojə]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐˈno]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[bɐlʲˈʂojə]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Оно",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "3",
+        "number": "sg",
+        "gender": "neut",
+        "function": "subject"
+      },
+      "lemmaId": "third-person-neuter"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "большое",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nom",
+        "number": "sg",
+        "gender": "neut"
+      }
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "jipa-russian",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

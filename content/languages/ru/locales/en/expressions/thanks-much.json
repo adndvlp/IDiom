@@ -1,0 +1,23 @@
+{
+  "expressionId": "thanks-much",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Thank you very much!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "big",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "thanks",
+      "kind": "meaning"
+    }
+  ]
+}

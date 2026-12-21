@@ -1,0 +1,18 @@
+{
+  "id": "adjective-comparison-x02",
+  "expressionIds": [
+    "adjective-comparison-e17"
+  ],
+  "prerequisiteIds": [
+    "adjectives-overview",
+    "adjective-predicative"
+  ],
+  "sourceIds": [
+    "ids-b03-adjective",
+    "ids-b03-weak-strong",
+    "ids-b03-mixed",
+    "ids-b03-comparison",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

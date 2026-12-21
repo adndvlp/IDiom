@@ -1,0 +1,34 @@
+{
+  "expressionId": "b03-where-pharmacy",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Where is the pharmacy?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "where",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "pharmacy",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "is (zero copula)",
+      "kind": "implicit"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɡdʲe ɐpˈtʲekə]",
+      "note": "Analytic word-by-word reading: connected-speech reduction, assimilation and intonation may vary. This is not reviewed audio."
+    }
+  ]
+}

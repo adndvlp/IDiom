@@ -1,0 +1,21 @@
+{
+  "id": "age-numbers-x02",
+  "expressionIds": [
+    "age-numbers-e03"
+  ],
+  "prerequisiteIds": [
+    "numbers-quantity-overview",
+    "give-age",
+    "numbers-tens"
+  ],
+  "sourceIds": [
+    "rat-cardinal",
+    "rat-orthography-2024",
+    "goethe-exams",
+    "goethe-a1-speaking",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

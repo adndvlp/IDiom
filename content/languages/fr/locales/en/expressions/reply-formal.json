@@ -1,0 +1,45 @@
+{
+  "expressionId": "reply-formal",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "I’m fine, thanks. And you?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1",
+        "s3"
+      ],
+      "text": "well-being formula: literally “that goes”",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "well",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s8"
+      ],
+      "text": "thanks",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s11"
+      ],
+      "text": "and",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s13"
+      ],
+      "text": "you",
+      "kind": "function"
+    }
+  ]
+}

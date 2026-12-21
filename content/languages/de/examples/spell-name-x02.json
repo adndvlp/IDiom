@@ -1,0 +1,17 @@
+{
+  "id": "spell-name-x02",
+  "expressionIds": [
+    "alphabet-e27"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "alphabet",
+    "give-name"
+  ],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

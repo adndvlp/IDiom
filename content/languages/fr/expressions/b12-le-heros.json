@@ -1,0 +1,52 @@
+{
+  "id": "b12-le-heros",
+  "languageId": "fr",
+  "text": "le héros",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/lə eʁo/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "le",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "definiteness": "definite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "héros",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-elision",
+    "oqlf-h-muet",
+    "oqlf-h-aspire",
+    "oqlf-liaison-required",
+    "oqlf-liaison-forbidden"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

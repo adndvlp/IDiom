@@ -1,0 +1,17 @@
+{
+  "id": "intonation-x02",
+  "expressionIds": [
+    "intonation-e03"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "word-stress"
+  ],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation",
+    "ids-word-order"
+  ],
+  "revision": 1
+}

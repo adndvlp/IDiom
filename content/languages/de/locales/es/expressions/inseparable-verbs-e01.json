@@ -1,0 +1,25 @@
+{
+  "expressionId": "inseparable-verbs-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "visitar",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "visitar",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[bəˈzuːxən]",
+      "note": "Fricción velar sorda, como jota posterior.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

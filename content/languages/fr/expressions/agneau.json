@@ -1,0 +1,32 @@
+{
+  "id": "agneau",
+  "languageId": "fr",
+  "text": "agneau",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/aɲo/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "agneau",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-consonants"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

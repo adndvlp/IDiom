@@ -1,0 +1,21 @@
+{
+  "expressionId": "sous",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "under",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "under",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Round the lips with the tongue raised towards the back."
+    }
+  ]
+}

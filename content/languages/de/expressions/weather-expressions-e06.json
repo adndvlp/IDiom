@@ -1,0 +1,154 @@
+{
+  "id": "weather-expressions-e06",
+  "languageId": "de",
+  "text": "Heute ist es kalt, aber morgen ist es warm.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈhɔʏ̯tə ɪst ɛs kalt ˈaːbɐ ˈmɔʁɡən ɪst ɛs vaʁm]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Heute",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "ist",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "tense": "present",
+        "verb-form": "finite",
+        "mood": "indicative"
+      },
+      "lemmaId": "sein"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "es",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "case": "nominative"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "kalt",
+      "kind": "word",
+      "pos": "adjective"
+    },
+    {
+      "id": "s8",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s9",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s10",
+      "text": "aber",
+      "kind": "word",
+      "pos": "conjunction"
+    },
+    {
+      "id": "s11",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s12",
+      "text": "morgen",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s13",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s14",
+      "text": "ist",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "tense": "present",
+        "verb-form": "finite",
+        "mood": "indicative"
+      },
+      "lemmaId": "sein"
+    },
+    {
+      "id": "s15",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s16",
+      "text": "es",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "case": "nominative"
+      }
+    },
+    {
+      "id": "s17",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s18",
+      "text": "warm",
+      "kind": "word",
+      "pos": "adjective"
+    },
+    {
+      "id": "s19",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "ids-b03-two-way",
+    "ids-b03-dative",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

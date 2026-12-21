@@ -1,0 +1,33 @@
+{
+  "id": "vocab-health-e12",
+  "languageId": "de",
+  "text": "Husten",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈhuːstən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Husten",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "ids-b03-dative",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

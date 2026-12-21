@@ -1,0 +1,8 @@
+{
+  "exampleId": "case-spelling-example",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Example: Синие книги / Новые столы",
+  "explanation": "Книга → книги; русский, хороший, but новый. Большое (stressed о) versus хорошее (unstressed е). Do not infer a palatalized sound from и after an inherently hard consonant."
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-april",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "abril",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "abril",
+      "kind": "meaning"
+    }
+  ]
+}

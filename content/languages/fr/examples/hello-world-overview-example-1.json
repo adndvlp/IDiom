@@ -1,0 +1,16 @@
+{
+  "id": "hello-world-overview-example-1",
+  "expressionIds": [
+    "bonjour",
+    "farewell"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "oqlf-ipa"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,15 @@
+{
+  "id": "adverbs-place-x02",
+  "expressionIds": [
+    "adverbs-place-e06"
+  ],
+  "prerequisiteIds": [
+    "adverbs-overview"
+  ],
+  "sourceIds": [
+    "ids-b02-adverbs",
+    "ids-b02-adjectives",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

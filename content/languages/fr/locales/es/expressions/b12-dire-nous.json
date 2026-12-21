@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-dire-nous",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "decimos",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "nosotros / nosotras",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "decimos",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "expressionId": "adverbs-direction-e02",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "towards here",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "towards here",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[heːɐ̯]",
+      "note": "Central vowel of vocalized r.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

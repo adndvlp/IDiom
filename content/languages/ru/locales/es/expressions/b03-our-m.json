@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-our-m",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "nuestro",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "nuestro",
+      "kind": "function"
+    }
+  ]
+}

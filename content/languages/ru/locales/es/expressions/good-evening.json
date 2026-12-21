@@ -1,0 +1,23 @@
+{
+  "expressionId": "good-evening",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¡Buenas tardes/noches! (al llegar)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "bueno",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "tarde/noche",
+      "kind": "meaning"
+    }
+  ]
+}

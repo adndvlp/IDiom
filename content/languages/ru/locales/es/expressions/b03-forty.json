@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-forty",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "cuarenta",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cuarenta",
+      "kind": "meaning"
+    }
+  ]
+}

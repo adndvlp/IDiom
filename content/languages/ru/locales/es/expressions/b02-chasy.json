@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-chasy",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "reloj",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "reloj",
+      "kind": "meaning"
+    }
+  ]
+}

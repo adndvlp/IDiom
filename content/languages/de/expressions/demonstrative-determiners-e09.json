@@ -1,0 +1,36 @@
+{
+  "id": "demonstrative-determiners-e09",
+  "languageId": "de",
+  "text": "diesem",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈdiːzəm]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "diesem",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "dative",
+        "number": "singular",
+        "gender": "neuter",
+        "function": "demonstrative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-articles",
+    "ids-b03-dem-determiner",
+    "ids-b03-pronouns",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,156 @@
+{
+  "id": "b03-phone-question",
+  "languageId": "ru",
+  "text": "Какой у вас номер телефона?",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Kakoj u vas nomer telefona?"
+    },
+    {
+      "system": "stress",
+      "value": "Како́й у вас но́мер телефо́на?"
+    },
+    {
+      "system": "ipa",
+      "value": "[kɐˈkoj ʊ vas ˈnomʲɪr tʲɪlʲɪˈfonə]"
+    },
+    {
+      "system": "ipa",
+      "value": "[kɐˈkoj]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ʊ]",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[vas]",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈnomʲɪr]",
+      "segmentIds": [
+        "s7"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[tʲɪlʲɪˈfonə]",
+      "segmentIds": [
+        "s9"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Какой",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "какой"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "у",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "government": "gen"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "вас",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "gen",
+        "person": "2",
+        "number": "pl",
+        "function": "possessor"
+      },
+      "lemmaId": "second-person-plural"
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "номер",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "номер"
+      }
+    },
+    {
+      "id": "s8",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s9",
+      "text": "телефона",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "gen",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "телефон",
+        "function": "adnominal-complement"
+      }
+    },
+    {
+      "id": "s10",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-animate",
+    "mn-curricular-scope",
+    "mn-direction",
+    "mn-phone",
+    "mn-phone-noun"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "formal"
+}

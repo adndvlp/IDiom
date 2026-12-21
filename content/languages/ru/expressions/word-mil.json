@@ -1,0 +1,40 @@
+{
+  "id": "word-mil",
+  "languageId": "ru",
+  "text": "мил",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "mil"
+    },
+    {
+      "system": "stress",
+      "value": "мил"
+    },
+    {
+      "system": "ipa",
+      "value": "[mʲil]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "мил",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "gender": "masc",
+        "number": "sg",
+        "form": "short"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

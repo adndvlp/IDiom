@@ -1,0 +1,8 @@
+{
+  "exampleId": "attention-example",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Exchange: Простите, можно? / Да, пожалуйста.",
+  "explanation": "Можно? does not identify the action by itself: context must make it clear. For location questions use где."
+}

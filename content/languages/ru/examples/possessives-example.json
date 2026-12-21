@@ -1,0 +1,22 @@
+{
+  "id": "possessives-example",
+  "expressionIds": [
+    "b03-my-book",
+    "b03-my-table",
+    "b03-our-home",
+    "b03-your-books"
+  ],
+  "prerequisiteIds": [
+    "determiners-overview",
+    "adjective-gender"
+  ],
+  "sourceIds": [
+    "gramota-vy",
+    "jipa-russian",
+    "mn-declension-charts",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1
+}

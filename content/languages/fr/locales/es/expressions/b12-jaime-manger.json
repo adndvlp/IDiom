@@ -1,0 +1,30 @@
+{
+  "expressionId": "b12-jaime-manger",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Me gusta comer.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "yo (sujeto experimentante)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "aprecio / me gusta",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "comer",
+      "kind": "meaning"
+    }
+  ]
+}

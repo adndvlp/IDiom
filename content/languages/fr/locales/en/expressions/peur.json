@@ -1,0 +1,21 @@
+{
+  "expressionId": "peur",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "fear",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "fear",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Round the lips; adjust tongue height and jaw opening."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "expressionId": "b13-spell",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Could you spell it, please?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1-a"
+      ],
+      "text": "can",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s1-b"
+      ],
+      "text": "you",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "spell",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s6"
+      ],
+      "text": "if",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "dummy subject",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s9"
+      ],
+      "text": "you",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s11"
+      ],
+      "text": "pleases",
+      "kind": "meaning"
+    }
+  ]
+}

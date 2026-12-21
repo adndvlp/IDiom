@@ -1,0 +1,42 @@
+{
+  "id": "b03-eight",
+  "languageId": "ru",
+  "text": "восемь",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "vosemʹ"
+    },
+    {
+      "system": "stress",
+      "value": "во́семь"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈvosʲɪmʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "восемь",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,8 @@
+{
+  "exampleId": "intro-dialogue-example-2",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Primer encuentro: trato familiar",
+  "explanation": "A saluda (1); B responde (2); A contesta (3) y pregunta nombre (4); B se presenta (5); A pregunta edad (6); B responde (7); A pregunta dónde vive (8); B responde (9); A se despide (10). Se conserva tu en toda la conversación."
+}

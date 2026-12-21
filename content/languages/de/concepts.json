@@ -1,0 +1,2000 @@
+[
+  {
+    "id": "hello-world-overview",
+    "groupId": "hello-world",
+    "prerequisites": [],
+    "order": 26,
+    "kind": "overview",
+    "intent": "Las fórmulas iniciales permiten saludar, identificarse y pedir datos personales. Se aprenden como unidades antes de analizar toda su gramática."
+  },
+  {
+    "id": "hello",
+    "groupId": "hello-world",
+    "prerequisites": [
+      "de/hello-world/hello-world-overview",
+      "hello-world/greet-and-ask-wellbeing"
+    ],
+    "order": 35,
+    "kind": "expression",
+    "intent": "Hallo es frecuente en situaciones informales y muchas neutras. Guten Morgen, Guten Tag y Guten Abend son saludos según el momento; no existen horas universales de corte."
+  },
+  {
+    "id": "goodbye",
+    "groupId": "hello-world",
+    "prerequisites": [
+      "de/hello-world/hello-world-overview",
+      "de/hello-world/hello"
+    ],
+    "order": 36,
+    "kind": "expression",
+    "intent": "Tschüss es una despedida frecuente, sobre todo informal. Auf Wiedersehen es una despedida convencional más formal; Bis später anticipa volver a verse después."
+  },
+  {
+    "id": "ask-origin",
+    "groupId": "hello-world",
+    "prerequisites": [
+      "de/hello-world/hello-world-overview",
+      "hello-world/ask-residence"
+    ],
+    "order": 37,
+    "kind": "expression",
+    "intent": "Woher kommst du? pregunta por el origen o la procedencia contextual. En trato formal se dice Woher kommen Sie?"
+  },
+  {
+    "id": "reply-origin",
+    "groupId": "hello-world",
+    "prerequisites": [
+      "de/hello-world/hello-world-overview",
+      "de/hello-world/ask-origin"
+    ],
+    "order": 38,
+    "kind": "expression",
+    "intent": "Ich komme aus ... expresa procedencia. Aus rige dativo, aunque muchos nombres propios de lugar no muestran ninguna terminación visible."
+  },
+  {
+    "id": "introduce-others",
+    "groupId": "hello-world",
+    "prerequisites": [
+      "de/hello-world/hello-world-overview",
+      "hello-world/give-name"
+    ],
+    "order": 39,
+    "kind": "expression",
+    "intent": "Das ist ... presenta una persona que se señala o identifica. Er heißt ... y Sie heißt ... dan su nombre si el referente ya se conoce."
+  },
+  {
+    "id": "script-sounds-overview",
+    "groupId": "script-sounds",
+    "prerequisites": [],
+    "order": 26,
+    "kind": "overview",
+    "intent": "El alemán usa escritura latina. Se distinguen letras, grafías y sonidos; el IPA representa la pronunciación y no sustituye la ortografía."
+  },
+  {
+    "id": "alphabet",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "de/script-sounds/script-sounds-overview"
+    ],
+    "order": 27,
+    "kind": "script",
+    "intent": "Las 26 letras básicas se nombran de forma diferente al español y al inglés. Ä, Ö, Ü y ß tienen usos propios; la tabla de letras presenta nombres y no todos sus valores fonéticos."
+  },
+  {
+    "id": "letters-umlaut-eszett",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "de/script-sounds/script-sounds-overview",
+      "de/script-sounds/alphabet"
+    ],
+    "order": 28,
+    "kind": "script",
+    "intent": "Ä, Ö y Ü son letras con diéresis (Umlaut); también pueden señalar cambios de vocal en formas relacionadas. ß representa un sonido s sordo en contextos regulados por la ortografía."
+  },
+  {
+    "id": "spell-name",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "de/script-sounds/script-sounds-overview",
+      "de/script-sounds/alphabet",
+      "hello-world/give-name"
+    ],
+    "order": 29,
+    "kind": "expression",
+    "intent": "Wie schreibt man das? solicita la ortografía. Para deletrear se dicen los nombres de las letras en orden, no sus sonidos dentro de la palabra."
+  },
+  {
+    "id": "vowels-length",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "de/script-sounds/script-sounds-overview",
+      "de/script-sounds/alphabet"
+    ],
+    "order": 30,
+    "kind": "sound",
+    "intent": "La cantidad y la calidad vocálica pueden distinguir palabras. En alemán estándar [iː] suele ser larga y cerrada, mientras [ɪ] es breve y más abierta; no todas las vocales largas y breves difieren de la misma manera."
+  },
+  {
+    "id": "vowels-front-rounded",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "de/script-sounds/script-sounds-overview",
+      "de/script-sounds/letters-umlaut-eszett",
+      "de/script-sounds/vowels-length"
+    ],
+    "order": 31,
+    "kind": "sound",
+    "intent": "Las vocales anteriores redondeadas combinan una lengua adelantada con labios redondeados: [yː]/[ʏ] para ü y [øː]/[œ] para ö. No son secuencias u+i ni o+e."
+  },
+  {
+    "id": "diphthongs",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "de/script-sounds/script-sounds-overview",
+      "de/script-sounds/vowels-length"
+    ],
+    "order": 32,
+    "kind": "sound",
+    "intent": "Ei/ai suelen representar [aɪ̯], au [aʊ̯] y eu/äu [ɔʏ̯]. Se desliza de una vocal a otra dentro de una sílaba."
+  },
+  {
+    "id": "vowels-schwa",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "de/script-sounds/script-sounds-overview",
+      "de/script-sounds/vowels-length"
+    ],
+    "order": 33,
+    "kind": "sound",
+    "intent": "La e sin acento se pronuncia a menudo [ə], vocal central breve. La terminación átona -er se realiza frecuentemente [ɐ]; también hay reducciones con consonante silábica."
+  },
+  {
+    "id": "ich-ach",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "de/script-sounds/script-sounds-overview",
+      "de/script-sounds/vowels-length"
+    ],
+    "order": 34,
+    "kind": "sound",
+    "intent": "La grafía ch representa típicamente [ç] después de vocales anteriores y [x] después de vocales posteriores como a, o, u y au. Hay otros contextos y excepciones, por ejemplo préstamos."
+  },
+  {
+    "id": "s-z-ss",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "de/script-sounds/script-sounds-overview",
+      "de/script-sounds/letters-umlaut-eszett"
+    ],
+    "order": 35,
+    "kind": "sound",
+    "intent": "S inicial ante vocal suele ser [z] en la pronunciación estándar de Alemania; ss y ß representan [s]. Z normalmente es la africada [t͡s]."
+  },
+  {
+    "id": "sch-sp-st",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "de/script-sounds/script-sounds-overview",
+      "de/script-sounds/alphabet"
+    ],
+    "order": 36,
+    "kind": "sound",
+    "intent": "Sch representa habitualmente [ʃ]. Sp y st al inicio de palabra o raíz suelen empezar con [ʃp] y [ʃt]; dentro de otras posiciones no se aplica sin excepción."
+  },
+  {
+    "id": "consonant-pairs",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "de/script-sounds/script-sounds-overview",
+      "de/script-sounds/alphabet"
+    ],
+    "order": 37,
+    "kind": "sound",
+    "intent": "W suele ser [v], f [f] y j [j]. V puede ser [f] en palabras como Vater y [v] en préstamos como Vase; b/p, d/t y g/k contrastan en contextos como el inicio de sílaba."
+  },
+  {
+    "id": "final-devoicing",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "de/script-sounds/script-sounds-overview",
+      "de/script-sounds/consonant-pairs"
+    ],
+    "order": 38,
+    "kind": "sound",
+    "intent": "Las obstruyentes sonoras como /b d ɡ/ se realizan sordas al final de sílaba en alemán estándar: [p t k]. La ortografía suele conservar la consonante de la familia morfológica."
+  },
+  {
+    "id": "r-variants",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "de/script-sounds/script-sounds-overview",
+      "de/script-sounds/vowels-schwa"
+    ],
+    "order": 39,
+    "kind": "sound",
+    "intent": "La r alemana admite realizaciones consonánticas, incluida la uvular [ʁ], y vocalizadas como [ɐ̯] tras vocal o [ɐ] en -er átono. La realización depende de posición y variedad."
+  },
+  {
+    "id": "word-stress",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "de/script-sounds/script-sounds-overview",
+      "de/script-sounds/vowels-length"
+    ],
+    "order": 40,
+    "kind": "sound",
+    "intent": "El acento léxico destaca una sílaba; el IPA coloca ˈ antes de la sílaba acentuada. Muchas raíces germánicas llevan acento inicial, pero préstamos y palabras derivadas pueden diferir."
+  },
+  {
+    "id": "intonation",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "de/script-sounds/script-sounds-overview",
+      "de/script-sounds/word-stress"
+    ],
+    "order": 41,
+    "kind": "sound",
+    "intent": "Una declarativa neutra suele terminar con descenso melódico; una pregunta cerrada admite ascenso. Las preguntas con palabra interrogativa frecuentemente descienden. La intención y el foco modifican estos patrones."
+  },
+  {
+    "id": "capitalization",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "de/script-sounds/script-sounds-overview",
+      "de/script-sounds/alphabet"
+    ],
+    "order": 42,
+    "kind": "script",
+    "intent": "Los sustantivos se escriben con mayúscula, así como los nombres propios y el inicio de oración. Sie e Ihnen de trato formal llevan mayúscula; du e ihr suelen ir en minúscula, con excepciones en correspondencia."
+  },
+  {
+    "id": "punctuation-basic",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "de/script-sounds/script-sounds-overview",
+      "de/script-sounds/alphabet"
+    ],
+    "order": 43,
+    "kind": "script",
+    "intent": "Las afirmaciones completas suelen terminar con punto; las preguntas directas con ?, las exclamaciones con !. Se usan comas en vocativos y otras estructuras regladas; el alemán no usa ¿ ni ¡ iniciales."
+  },
+  {
+    "id": "pronouns-overview",
+    "groupId": "pronouns",
+    "prerequisites": [],
+    "order": 26,
+    "kind": "overview",
+    "intent": "Los pronombres personales de sujeto identifican a quien habla, a quien escucha o a un referente. Se distinguen persona y número, y género en tercera persona singular."
+  },
+  {
+    "id": "subject-pronouns",
+    "groupId": "pronouns",
+    "prerequisites": [
+      "de/pronouns/pronouns-overview",
+      "pronouns/first-person-singular",
+      "pronouns/second-person-singular",
+      "pronouns/third-person-masculine",
+      "pronouns/third-person-feminine",
+      "pronouns/third-person-neuter",
+      "pronouns/first-person-plural",
+      "pronouns/second-person-plural",
+      "pronouns/third-person-plural"
+    ],
+    "order": 35,
+    "kind": "paradigm",
+    "intent": "El paradigma de nominativo reúne las formas que ocupan habitualmente la función de sujeto. El trato formal Sie emplea concordancia de tercera persona plural aunque se hable a una sola persona."
+  },
+  {
+    "id": "pronoun-sie-contrast",
+    "groupId": "pronouns",
+    "prerequisites": [
+      "de/pronouns/pronouns-overview",
+      "de/pronouns/subject-pronouns"
+    ],
+    "order": 36,
+    "kind": "rule",
+    "intent": "La forma sie puede ser femenina singular o tercera persona plural; Sie de cortesía es siempre mayúscula. Sie al principio de oración puede representar cualquiera de las tres."
+  },
+  {
+    "id": "verbs-overview",
+    "groupId": "verbs",
+    "prerequisites": [
+      "de/pronouns/subject-pronouns"
+    ],
+    "order": 26,
+    "kind": "overview",
+    "intent": "Un verbo expresa acción, estado o proceso. El infinitivo alemán suele terminar en -en o -n; las formas finitas expresan persona, número, tiempo y modo."
+  },
+  {
+    "id": "sein-present",
+    "groupId": "verbs",
+    "prerequisites": [
+      "de/verbs/verbs-overview",
+      "verbs/be-identity"
+    ],
+    "order": 28,
+    "kind": "paradigm",
+    "intent": "Sein tiene formas de presente que no se deducen de la conjugación regular: bin, bist, ist, sind, seid, sind. Sie formal usa sind."
+  },
+  {
+    "id": "haben-present",
+    "groupId": "verbs",
+    "prerequisites": [
+      "de/verbs/verbs-overview",
+      "verbs/have"
+    ],
+    "order": 30,
+    "kind": "paradigm",
+    "intent": "El presente de haben es habe, hast, hat, haben, habt, haben. Hast y hat pierden la b del infinitivo."
+  },
+  {
+    "id": "verb-present-regular",
+    "groupId": "verbs",
+    "prerequisites": [
+      "de/verbs/verbs-overview",
+      "de/pronouns/subject-pronouns"
+    ],
+    "order": 31,
+    "kind": "paradigm",
+    "intent": "En verbos como lernen y machen, se retira -en y se añade -e, -st, -t, -en, -t, -en según la persona. Las raíces especiales se explicarán después."
+  },
+  {
+    "id": "heissen",
+    "groupId": "verbs",
+    "prerequisites": [
+      "de/verbs/verbs-overview",
+      "de/verbs/verb-present-regular",
+      "hello-world/give-name"
+    ],
+    "order": 38,
+    "kind": "lexeme",
+    "intent": "Heißen significa llamarse cuando se indica el nombre. En presente tiene heiße, heißt, heißt, heißen, heißt, heißen; el final de raíz ß evita añadir otra s en du heißt."
+  },
+  {
+    "id": "wohnen",
+    "groupId": "verbs",
+    "prerequisites": [
+      "de/verbs/verbs-overview",
+      "de/verbs/verb-present-regular",
+      "hello-world/give-residence"
+    ],
+    "order": 39,
+    "kind": "lexeme",
+    "intent": "Wohnen indica residencia o alojamiento; leben es vivir en sentido más amplio y también puede indicar residencia. Ambos tienen presente regular (er wohnt, er lebt)."
+  },
+  {
+    "id": "nouns-overview",
+    "groupId": "nouns",
+    "prerequisites": [
+      "de/verbs/sein-present"
+    ],
+    "order": 26,
+    "kind": "overview",
+    "intent": "Los sustantivos nombran personas, seres, cosas y conceptos. Tienen género gramatical y formas de número; el grupo nominal puede mostrar caso mediante artículo y otras terminaciones."
+  },
+  {
+    "id": "noun-gender",
+    "groupId": "nouns",
+    "prerequisites": [
+      "de/nouns/nouns-overview",
+      "nouns/person"
+    ],
+    "order": 28,
+    "kind": "rule",
+    "intent": "Los tres géneros del singular alemán son masculino, femenino y neutro. Los artículos nominativos der, die y das los distinguen; el plural usa die. El género gramatical no equivale al sexo del referente ni al género del sustantivo español."
+  },
+  {
+    "id": "determiners-overview",
+    "groupId": "determiners",
+    "prerequisites": [
+      "de/nouns/noun-gender"
+    ],
+    "order": 26,
+    "kind": "overview",
+    "intent": "Los determinantes acompañan al sustantivo y aportan referencia, posesión o cantidad. En esta etapa se usan los artículos definidos e indefinidos en nominativo."
+  },
+  {
+    "id": "articles-nominative",
+    "groupId": "determiners",
+    "prerequisites": [
+      "de/determiners/determiners-overview",
+      "de/nouns/noun-gender"
+    ],
+    "order": 27,
+    "kind": "paradigm",
+    "intent": "Der/die/das/die son los artículos definidos de nominativo masculino, femenino, neutro y plural. Ein/eine/ein son los indefinidos del singular; no hay artículo indefinido plural equivalente."
+  },
+  {
+    "id": "cases-overview",
+    "groupId": "cases",
+    "prerequisites": [
+      "de/nouns/noun-gender"
+    ],
+    "order": 26,
+    "kind": "overview",
+    "intent": "El alemán distingue nominativo, acusativo, dativo y genitivo. El caso se asigna por función sintáctica y régimen de verbos o preposiciones; no todas las formas cambian visiblemente."
+  },
+  {
+    "id": "case-nominative",
+    "groupId": "cases",
+    "prerequisites": [
+      "de/cases/cases-overview",
+      "de/verbs/sein-present",
+      "de/determiners/articles-nominative"
+    ],
+    "order": 27,
+    "kind": "rule",
+    "intent": "El nominativo es el caso típico del sujeto de una oración finita. También se emplea en un predicativo nominal con sein, cuando identifica o clasifica al sujeto."
+  },
+  {
+    "id": "sentences-overview",
+    "groupId": "sentences",
+    "prerequisites": [
+      "de/verbs/sein-present"
+    ],
+    "order": 26,
+    "kind": "overview",
+    "intent": "Una oración declarativa típica tiene un verbo finito, sujeto y los complementos que exige el verbo. El orden organiza la información; el alemán no exige que el sujeto ocupe siempre la primera posición."
+  },
+  {
+    "id": "basic-sentence",
+    "groupId": "sentences",
+    "prerequisites": [
+      "de/sentences/sentences-overview",
+      "de/verbs/sein-present",
+      "de/pronouns/subject-pronouns"
+    ],
+    "order": 27,
+    "kind": "rule",
+    "intent": "El sujeto identifica el referente del que se predica algo; el predicado contiene el verbo y, según la construcción, otros elementos. En Ich lerne Deutsch, ich es sujeto y lerne Deutsch predica la actividad."
+  },
+  {
+    "id": "verb-second",
+    "groupId": "sentences",
+    "prerequisites": [
+      "de/sentences/sentences-overview",
+      "de/sentences/basic-sentence"
+    ],
+    "order": 28,
+    "kind": "rule",
+    "intent": "En una declarativa principal neutra, el verbo finito ocupa la segunda posición sintáctica (V2). El primer elemento puede ser el sujeto, una expresión temporal u otro constituyente, incluso de varias palabras."
+  },
+  {
+    "id": "subject-agreement",
+    "groupId": "sentences",
+    "prerequisites": [
+      "de/sentences/sentences-overview",
+      "de/sentences/basic-sentence",
+      "de/verbs/verb-present-regular"
+    ],
+    "order": 29,
+    "kind": "rule",
+    "intent": "El verbo finito concuerda con el sujeto en persona y número. En el presente regular du suele exigir -st y ihr -t; la forma de Sie formal coincide con tercera plural."
+  },
+  {
+    "id": "predicate-adjective",
+    "groupId": "sentences",
+    "prerequisites": [
+      "de/sentences/sentences-overview",
+      "de/sentences/basic-sentence",
+      "de/cases/case-nominative"
+    ],
+    "order": 30,
+    "kind": "rule",
+    "intent": "Con sein, un nombre predicativo identifica o clasifica al sujeto y un adjetivo predicativo atribuye una propiedad. El nombre predicativo se usa en nominativo; el adjetivo predicativo no recibe terminación de género o número."
+  },
+  {
+    "id": "polarity-questions-overview",
+    "groupId": "polarity-questions",
+    "prerequisites": [
+      "de/sentences/verb-second"
+    ],
+    "order": 26,
+    "kind": "overview",
+    "intent": "Una afirmación presenta un contenido; una pregunta solicita información y una negación rechaza una proposición o parte de ella. Las preguntas cerradas suelen empezar por el verbo finito, las abiertas por un interrogativo."
+  },
+  {
+    "id": "yes-no-answers",
+    "groupId": "polarity-questions",
+    "prerequisites": [
+      "de/polarity-questions/polarity-questions-overview",
+      "de/sentences/basic-sentence"
+    ],
+    "order": 27,
+    "kind": "expression",
+    "intent": "Ja confirma una pregunta positiva, nein la rechaza. Doch contradice una afirmación o pregunta negativa: Wohnst du nicht in Berlin? — Doch. En otros contextos doch tiene otros usos."
+  },
+  {
+    "id": "numbers-quantity-overview",
+    "groupId": "numbers-quantity",
+    "prerequisites": [],
+    "order": 26,
+    "kind": "overview",
+    "intent": "Los cardinales expresan cantidad o identifican códigos. Se escriben normalmente con minúscula como palabras de cantidad; la forma eins aislada se distingue de ein ante un sustantivo."
+  },
+  {
+    "id": "numbers-zero-twenty",
+    "groupId": "numbers-quantity",
+    "prerequisites": [
+      "de/numbers-quantity/numbers-quantity-overview"
+    ],
+    "order": 27,
+    "kind": "paradigm",
+    "intent": "Los cardinales 0–12 se aprenden como unidades. De 13 a 19 suelen combinar unidad y zehn, con formas especiales sechzehn y siebzehn; veinte es zwanzig."
+  },
+  {
+    "id": "numbers-tens",
+    "groupId": "numbers-quantity",
+    "prerequisites": [
+      "de/numbers-quantity/numbers-quantity-overview",
+      "de/numbers-quantity/numbers-zero-twenty"
+    ],
+    "order": 28,
+    "kind": "paradigm",
+    "intent": "De 21 a 99, si hay unidad, se dice unidad + und + decena y se escribe una sola palabra. Las decenas tienen formas especiales: zwanzig, dreißig, sechzig y siebzig."
+  },
+  {
+    "id": "age-numbers",
+    "groupId": "numbers-quantity",
+    "prerequisites": [
+      "de/numbers-quantity/numbers-quantity-overview",
+      "hello-world/give-age",
+      "de/numbers-quantity/numbers-tens"
+    ],
+    "order": 29,
+    "kind": "expression",
+    "intent": "La fórmula de edad combina sein con un cardinal y Jahre alt. Jahr es singular; Jahre es plural. Para una edad de un año se usa ein Jahr alt."
+  },
+  {
+    "id": "phone-numbers",
+    "groupId": "numbers-quantity",
+    "prerequisites": [
+      "de/numbers-quantity/numbers-quantity-overview",
+      "de/numbers-quantity/numbers-zero-twenty"
+    ],
+    "order": 30,
+    "kind": "expression",
+    "intent": "En teléfonos y códigos pueden leerse los dígitos individualmente, preservando los ceros iniciales. Un número de habitación se puede leer como cardinal completo o dígito por dígito según el contexto."
+  },
+  {
+    "id": "interjections-overview",
+    "groupId": "interjections",
+    "prerequisites": [
+      "de/hello-world/hello"
+    ],
+    "order": 26,
+    "kind": "overview",
+    "intent": "Las fórmulas de interacción pueden funcionar como enunciados independientes: saludo, agradecimiento, disculpa o reacción. No todas pertenecen a una única clase gramatical."
+  },
+  {
+    "id": "thanks",
+    "groupId": "interjections",
+    "prerequisites": [
+      "de/interjections/interjections-overview"
+    ],
+    "order": 27,
+    "kind": "expression",
+    "intent": "Danke y Vielen Dank expresan agradecimiento. Bitte puede responder a gracias o acompañar una petición; Gern geschehen es otra respuesta al agradecimiento."
+  },
+  {
+    "id": "apology",
+    "groupId": "interjections",
+    "prerequisites": [
+      "de/interjections/interjections-overview"
+    ],
+    "order": 28,
+    "kind": "expression",
+    "intent": "Entschuldigung sirve para llamar la atención educadamente o disculparse. Es tut mir leid expresa pesar por algo; mir es dativo y es es sujeto de la fórmula."
+  },
+  {
+    "id": "reactions-basic",
+    "groupId": "interjections",
+    "prerequisites": [
+      "de/interjections/interjections-overview"
+    ],
+    "order": 29,
+    "kind": "expression",
+    "intent": "Ach y oh pueden expresar sorpresa, comprensión o emoción; aha señala que se ha comprendido o reconocido algo. Na ja puede expresar reserva, resignación o vacilación."
+  },
+  {
+    "id": "thematic-vocabulary-overview",
+    "groupId": "thematic-vocabulary",
+    "prerequisites": [
+      "nouns/person"
+    ],
+    "order": 26,
+    "kind": "overview",
+    "intent": "El vocabulario temático agrupa palabras y expresiones que se necesitan en una situación, no solo listas aisladas. En el primer bloque se relacionan identidad, procedencia y lenguas."
+  },
+  {
+    "id": "vocab-identity",
+    "groupId": "thematic-vocabulary",
+    "prerequisites": [
+      "de/thematic-vocabulary/thematic-vocabulary-overview",
+      "hello-world/give-residence",
+      "de/hello-world/reply-origin"
+    ],
+    "order": 27,
+    "kind": "expression",
+    "intent": "Para presentarte combina nombre, país, ciudad, lengua y nacionalidad. Deutschland, Mexiko y Spanien normalmente no llevan artículo; Deutsch, Spanisch y Englisch nombran lenguas con mayúscula. Las nacionalidades adjetivales van en minúscula salvo inicio."
+  },
+  {
+    "id": "daily-expressions-overview",
+    "groupId": "daily-expressions",
+    "prerequisites": [
+      "hello-world/greet-and-ask-wellbeing"
+    ],
+    "order": 26,
+    "kind": "overview",
+    "intent": "Las expresiones cotidianas permiten mantener el intercambio cuando falta vocabulario: pedir ayuda, repetición o hablar más despacio. En B01 se aprenden fórmulas completas de trato."
+  },
+  {
+    "id": "ask-repeat",
+    "groupId": "daily-expressions",
+    "prerequisites": [
+      "de/daily-expressions/daily-expressions-overview",
+      "de/interjections/thanks",
+      "de/interjections/apology"
+    ],
+    "order": 27,
+    "kind": "expression",
+    "intent": "Noch einmal, bitte solicita repetición; Langsam, bitte pide menor velocidad. Wie bitte? pide aclaración o repetición breve; Ich verstehe das nicht indica que no se entiende algo."
+  },
+  {
+    "id": "dialogues-overview",
+    "groupId": "dialogues",
+    "prerequisites": [
+      "hello-world/give-name",
+      "hello-world/give-age",
+      "hello-world/give-residence"
+    ],
+    "order": 26,
+    "kind": "overview",
+    "intent": "Un diálogo combina turnos con funciones diferentes: saludar, preguntar, responder y cerrar. Se puede seguir el sentido global aun sin conocer todas las reglas que aparecen."
+  },
+  {
+    "id": "dialogue-introduction",
+    "groupId": "dialogues",
+    "prerequisites": [
+      "de/dialogues/dialogues-overview",
+      "hello-world/reply-wellbeing",
+      "hello-world/give-name",
+      "hello-world/give-age",
+      "hello-world/give-residence"
+    ],
+    "order": 27,
+    "kind": "dialogue",
+    "intent": "Lea y Andrés se conocen en una clase de alemán y usan du. Practican saludo, bienestar, nombre, edad, origen, residencia, lenguas, reparación y despedida."
+  },
+  {
+    "id": "object-pronouns-acc",
+    "groupId": "pronouns",
+    "prerequisites": [
+      "de/pronouns/pronouns-overview",
+      "de/pronouns/subject-pronouns",
+      "de/cases/case-accusative"
+    ],
+    "order": 37,
+    "kind": "paradigm",
+    "intent": "Los pronombres personales de acusativo sustituyen un objeto nominal o siguen una preposición que exige acusativo. Las formas distinguen persona, número y, en tercera singular, género."
+  },
+  {
+    "id": "verb-present-stem-change",
+    "groupId": "verbs",
+    "prerequisites": [
+      "de/verbs/verbs-overview",
+      "de/verbs/verb-present-regular",
+      "verbs/eat"
+    ],
+    "order": 40,
+    "kind": "paradigm",
+    "intent": "Algunos verbos fuertes cambian la vocal de la raíz en segunda y tercera persona singular del presente: a → ä, e → i o ie. No todos los fuertes tienen el cambio."
+  },
+  {
+    "id": "verb-present-endings",
+    "groupId": "verbs",
+    "prerequisites": [
+      "de/verbs/verbs-overview",
+      "de/verbs/verb-present-regular"
+    ],
+    "order": 41,
+    "kind": "rule",
+    "intent": "La terminación del presente se adapta a la raíz: una e facilita algunas secuencias consonánticas; las sibilantes simplifican -st; -eln permite perder la e de la raíz en primera singular."
+  },
+  {
+    "id": "verb-valency",
+    "groupId": "verbs",
+    "prerequisites": [
+      "de/verbs/verbs-overview",
+      "de/cases/case-accusative",
+      "verbs/have",
+      "de/determiners/articles-accusative"
+    ],
+    "order": 42,
+    "kind": "rule",
+    "intent": "La valencia describe qué complementos admite o exige un verbo en una acepción. Algunos verbos se construyen con sujeto solo, otros con un objeto en acusativo u otro complemento."
+  },
+  {
+    "id": "modal-verbs",
+    "groupId": "verbs",
+    "prerequisites": [
+      "de/verbs/verbs-overview",
+      "de/verbs/verb-present-regular",
+      "verbs/like",
+      "de/sentences/verb-bracket"
+    ],
+    "order": 43,
+    "kind": "paradigm",
+    "intent": "Los modales modifican el sentido del infinitivo: können (capacidad/posibilidad), müssen (necesidad), dürfen (permiso), wollen (voluntad), sollen (encargo o expectativa) y mögen (gusto, sobre todo con objeto nominal en A1)."
+  },
+  {
+    "id": "moechten",
+    "groupId": "verbs",
+    "prerequisites": [
+      "de/verbs/verbs-overview",
+      "de/verbs/modal-verbs"
+    ],
+    "order": 44,
+    "kind": "expression",
+    "intent": "Möchte es una forma de Konjunktiv II de mögen que se usa convencionalmente para expresar un deseo o hacer una petición cortés."
+  },
+  {
+    "id": "separable-verbs",
+    "groupId": "verbs",
+    "prerequisites": [
+      "de/verbs/verbs-overview",
+      "de/sentences/verb-bracket",
+      "de/verbs/verb-present-regular"
+    ],
+    "order": 45,
+    "kind": "rule",
+    "intent": "En los verbos separables, la partícula acentuada puede ocupar la parte derecha del marco verbal cuando el verbo finito está en V1 o V2. El infinitivo se escribe unido."
+  },
+  {
+    "id": "noun-plural",
+    "groupId": "nouns",
+    "prerequisites": [
+      "de/nouns/nouns-overview",
+      "de/nouns/noun-gender"
+    ],
+    "order": 29,
+    "kind": "paradigm",
+    "intent": "El plural alemán puede añadir -e, -er, -(e)n, -s o ninguna terminación; también puede cambiar una vocal mediante Umlaut. El artículo definido de plural en nominativo y acusativo es die."
+  },
+  {
+    "id": "articles-accusative",
+    "groupId": "determiners",
+    "prerequisites": [
+      "de/determiners/determiners-overview",
+      "de/determiners/articles-nominative",
+      "de/cases/case-accusative"
+    ],
+    "order": 28,
+    "kind": "paradigm",
+    "intent": "El artículo marca el caso del grupo nominal. En acusativo singular masculino cambian der → den y ein → einen; femenino, neutro y plural coinciden con nominativo."
+  },
+  {
+    "id": "zero-article",
+    "groupId": "determiners",
+    "prerequisites": [
+      "de/determiners/determiners-overview",
+      "de/determiners/articles-nominative",
+      "de/nouns/noun-plural"
+    ],
+    "order": 29,
+    "kind": "rule",
+    "intent": "El alemán omite el artículo en varios contextos: plurales indefinidos, sustancias en sentido no específico, ciertos nombres propios y profesiones o nacionalidades como predicativo sin modificación."
+  },
+  {
+    "id": "kein-determiner",
+    "groupId": "determiners",
+    "prerequisites": [
+      "de/determiners/determiners-overview",
+      "de/determiners/articles-accusative",
+      "de/determiners/zero-article"
+    ],
+    "order": 30,
+    "kind": "paradigm",
+    "intent": "Kein niega la existencia o pertenencia de una entidad expresada por un grupo nominal que admitiría ein o ausencia de artículo. Se flexiona como ein, con formas plurales adicionales."
+  },
+  {
+    "id": "possessive-determiners",
+    "groupId": "determiners",
+    "prerequisites": [
+      "de/determiners/determiners-overview",
+      "de/determiners/articles-accusative",
+      "de/pronouns/subject-pronouns"
+    ],
+    "order": 31,
+    "kind": "paradigm",
+    "intent": "Los determinantes posesivos indican relación con una persona o grupo. La raíz depende del poseedor y la terminación del género, número y caso de lo poseído."
+  },
+  {
+    "id": "case-accusative",
+    "groupId": "cases",
+    "prerequisites": [
+      "de/cases/cases-overview",
+      "de/cases/case-nominative",
+      "de/sentences/basic-sentence"
+    ],
+    "order": 28,
+    "kind": "rule",
+    "intent": "El acusativo identifica, entre otras funciones, el objeto de muchos verbos y el término de ciertas preposiciones. La forma se observa especialmente en artículos y pronombres masculinos."
+  },
+  {
+    "id": "verb-first",
+    "groupId": "sentences",
+    "prerequisites": [
+      "de/sentences/sentences-overview",
+      "de/sentences/verb-second"
+    ],
+    "order": 31,
+    "kind": "rule",
+    "intent": "En preguntas cerradas y muchas órdenes el verbo finito ocupa la primera posición. El sujeto, si aparece, suele ir después."
+  },
+  {
+    "id": "verb-bracket",
+    "groupId": "sentences",
+    "prerequisites": [
+      "de/sentences/sentences-overview",
+      "de/sentences/verb-second"
+    ],
+    "order": 32,
+    "kind": "rule",
+    "intent": "El marco verbal (Satzklammer) separa el verbo finito de otros componentes del predicado: infinitivo, participio o partícula separable. En V2 el verbo finito está en la segunda unidad; el otro componente suele cerrar el núcleo de la oración."
+  },
+  {
+    "id": "fronting",
+    "groupId": "sentences",
+    "prerequisites": [
+      "de/sentences/sentences-overview",
+      "de/sentences/verb-second",
+      "de/cases/case-accusative"
+    ],
+    "order": 33,
+    "kind": "rule",
+    "intent": "Una unidad distinta del sujeto puede ocupar el campo inicial de una declarativa alemana. El verbo finito sigue en segunda posición; el sujeto se desplaza detrás."
+  },
+  {
+    "id": "yes-no-questions",
+    "groupId": "polarity-questions",
+    "prerequisites": [
+      "de/polarity-questions/polarity-questions-overview",
+      "de/sentences/verb-first",
+      "de/polarity-questions/yes-no-answers"
+    ],
+    "order": 28,
+    "kind": "rule",
+    "intent": "Una pregunta cerrada pide confirmar o negar una proposición. En el patrón básico alemán, el verbo finito aparece primero, sin auxiliar equivalente al do inglés."
+  },
+  {
+    "id": "wh-questions",
+    "groupId": "polarity-questions",
+    "prerequisites": [
+      "de/polarity-questions/polarity-questions-overview",
+      "de/sentences/verb-second",
+      "de/polarity-questions/yes-no-questions"
+    ],
+    "order": 29,
+    "kind": "rule",
+    "intent": "Las preguntas abiertas empiezan normalmente con una palabra interrogativa seguida del verbo finito. Wer pregunta por persona sujeto; wen por objeto de acusativo; was por cosa; wo por lugar; wie por manera; wann por tiempo; warum por razón."
+  },
+  {
+    "id": "negation-nicht",
+    "groupId": "polarity-questions",
+    "prerequisites": [
+      "de/polarity-questions/polarity-questions-overview",
+      "de/sentences/verb-bracket"
+    ],
+    "order": 30,
+    "kind": "rule",
+    "intent": "Nicht niega una oración o un elemento determinado. Su posición depende del alcance y del tipo de predicado; no tiene una posición final universal."
+  },
+  {
+    "id": "negation-kein",
+    "groupId": "polarity-questions",
+    "prerequisites": [
+      "de/polarity-questions/polarity-questions-overview",
+      "de/determiners/kein-determiner",
+      "de/polarity-questions/negation-nicht"
+    ],
+    "order": 31,
+    "kind": "rule",
+    "intent": "Kein niega un grupo nominal indefinido o sin artículo; nicht niega el predicado u otro elemento, incluido un grupo nominal definido en contextos apropiados."
+  },
+  {
+    "id": "short-answers",
+    "groupId": "polarity-questions",
+    "prerequisites": [
+      "de/polarity-questions/polarity-questions-overview",
+      "de/polarity-questions/yes-no-questions",
+      "de/polarity-questions/negation-nicht"
+    ],
+    "order": 32,
+    "kind": "expression",
+    "intent": "Ja confirma una afirmación o pregunta positiva; nein la rechaza. Doch contradice una pregunta o afirmación negativa. Se puede repetir el verbo para aclarar la respuesta."
+  },
+  {
+    "id": "numbers-hundreds",
+    "groupId": "numbers-quantity",
+    "prerequisites": [
+      "de/numbers-quantity/numbers-quantity-overview",
+      "de/numbers-quantity/numbers-tens"
+    ],
+    "order": 31,
+    "kind": "rule",
+    "intent": "Los cardinales se forman por centenas y millares, con el patrón unidad-und-decena en las últimas dos cifras. Million es un sustantivo y se escribe separado y con mayúscula."
+  },
+  {
+    "id": "prices",
+    "groupId": "numbers-quantity",
+    "prerequisites": [
+      "de/numbers-quantity/numbers-quantity-overview",
+      "de/numbers-quantity/numbers-hundreds"
+    ],
+    "order": 32,
+    "kind": "expression",
+    "intent": "Para preguntar precios se usa Was kostet …? o Wie viel kostet …? Los importes se expresan en Euro y Cent; la escritura alemana usa coma decimal."
+  },
+  {
+    "id": "clock-formal",
+    "groupId": "numbers-quantity",
+    "prerequisites": [
+      "de/numbers-quantity/numbers-quantity-overview",
+      "de/numbers-quantity/numbers-tens"
+    ],
+    "order": 33,
+    "kind": "expression",
+    "intent": "La hora oficial utiliza el sistema de 24 horas. Se dice número de hora + Uhr + minutos; um introduce la hora de un acontecimiento."
+  },
+  {
+    "id": "adjectives-overview",
+    "groupId": "adjectives",
+    "prerequisites": [
+      "de/nouns/noun-gender",
+      "de/sentences/predicate-adjective"
+    ],
+    "order": 26,
+    "kind": "overview",
+    "intent": "Los adjetivos describen propiedades, como tamaño, color o estado. En posición predicativa y en uso adverbial no se flexionan; delante de un sustantivo suelen llevar terminación."
+  },
+  {
+    "id": "adjective-basic",
+    "groupId": "adjectives",
+    "prerequisites": [
+      "de/adjectives/adjectives-overview",
+      "de/sentences/predicate-adjective"
+    ],
+    "order": 27,
+    "kind": "rule",
+    "intent": "Los adjetivos básicos permiten describir cosas y personas sin necesidad de declinación cuando se usan después de sein. Se aprenden por contrastes de significado."
+  },
+  {
+    "id": "adjective-predicative",
+    "groupId": "adjectives",
+    "prerequisites": [
+      "de/adjectives/adjectives-overview",
+      "de/adjectives/adjective-basic"
+    ],
+    "order": 28,
+    "kind": "rule",
+    "intent": "Un adjetivo predicativo atribuye una propiedad al sujeto mediante un verbo como sein. No concuerda en género, número ni caso en alemán."
+  },
+  {
+    "id": "adverbs-overview",
+    "groupId": "adverbs",
+    "prerequisites": [
+      "de/sentences/basic-sentence"
+    ],
+    "order": 26,
+    "kind": "overview",
+    "intent": "Los adverbios pueden indicar tiempo, frecuencia, lugar o manera; generalmente son invariables. Un adjetivo usado adverbialmente también puede expresar manera."
+  },
+  {
+    "id": "adverbs-time",
+    "groupId": "adverbs",
+    "prerequisites": [
+      "de/adverbs/adverbs-overview"
+    ],
+    "order": 27,
+    "kind": "expression",
+    "intent": "Heute (hoy), morgen (mañana), gestern (ayer) y jetzt (ahora) sitúan una acción temporalmente."
+  },
+  {
+    "id": "adverbs-frequency",
+    "groupId": "adverbs",
+    "prerequisites": [
+      "de/adverbs/adverbs-overview",
+      "de/adverbs/adverbs-time"
+    ],
+    "order": 28,
+    "kind": "expression",
+    "intent": "Immer, oft, manchmal, selten y nie indican con qué frecuencia ocurre algo. No representan porcentajes exactos."
+  },
+  {
+    "id": "adverbs-place",
+    "groupId": "adverbs",
+    "prerequisites": [
+      "de/adverbs/adverbs-overview"
+    ],
+    "order": 29,
+    "kind": "expression",
+    "intent": "Hier, dort, da y draußen sitúan personas o hechos sin exigir un complemento nominal. Da puede señalar un lugar cercano al contexto, no una distancia fija."
+  },
+  {
+    "id": "adverbs-manner",
+    "groupId": "adverbs",
+    "prerequisites": [
+      "de/adverbs/adverbs-overview",
+      "de/adjectives/adjective-predicative"
+    ],
+    "order": 30,
+    "kind": "expression",
+    "intent": "Gern expresa que se disfruta una actividad; gut, schnell y langsam pueden funcionar como adjetivos de uso adverbial e indicar cómo se realiza."
+  },
+  {
+    "id": "adpositions-overview",
+    "groupId": "adpositions",
+    "prerequisites": [
+      "de/cases/case-accusative"
+    ],
+    "order": 26,
+    "kind": "overview",
+    "intent": "Las preposiciones relacionan un grupo nominal con otra parte de la oración. Pueden indicar lugar, tiempo, finalidad o compañía, y rigen un caso."
+  },
+  {
+    "id": "prepositions-accusative",
+    "groupId": "adpositions",
+    "prerequisites": [
+      "de/adpositions/adpositions-overview",
+      "de/determiners/articles-accusative"
+    ],
+    "order": 27,
+    "kind": "rule",
+    "intent": "Durch, für, gegen, ohne y um exigen acusativo en sus usos preposicionales ordinarios. El sustantivo, artículo o pronombre se ajusta al caso."
+  },
+  {
+    "id": "conjunctions-overview",
+    "groupId": "conjunctions",
+    "prerequisites": [
+      "de/sentences/verb-second"
+    ],
+    "order": 26,
+    "kind": "overview",
+    "intent": "Los conectores enlazan unidades, expresan relaciones y ayudan a organizar el discurso. Las conjunciones coordinantes no convierten por sí solas una declarativa V2 en una subordinada."
+  },
+  {
+    "id": "conjunction-coordinating",
+    "groupId": "conjunctions",
+    "prerequisites": [
+      "de/conjunctions/conjunctions-overview",
+      "de/polarity-questions/negation-nicht"
+    ],
+    "order": 27,
+    "kind": "rule",
+    "intent": "Und, oder, aber, denn y sondern coordinan palabras, grupos u oraciones según el conector. Denn introduce una razón en una oración principal; sondern corrige una alternativa previamente negada."
+  },
+  {
+    "id": "tense-aspect-mood-overview",
+    "groupId": "tense-aspect-mood",
+    "prerequisites": [
+      "de/verbs/verb-present-regular"
+    ],
+    "order": 26,
+    "kind": "overview",
+    "intent": "Las formas verbales alemanas expresan tiempo y modo; el contexto también contribuye a interpretar cuándo y cómo sucede algo. El presente y el imperativo son el punto de partida de A1."
+  },
+  {
+    "id": "present-uses",
+    "groupId": "tense-aspect-mood",
+    "prerequisites": [
+      "de/tense-aspect-mood/tense-aspect-mood-overview",
+      "de/adverbs/adverbs-time"
+    ],
+    "order": 27,
+    "kind": "rule",
+    "intent": "El Präsens puede expresar una actividad actual, una costumbre o un acontecimiento futuro si el contexto fija ese momento."
+  },
+  {
+    "id": "imperative",
+    "groupId": "tense-aspect-mood",
+    "prerequisites": [
+      "de/tense-aspect-mood/tense-aspect-mood-overview",
+      "de/sentences/verb-first",
+      "de/verbs/verb-present-stem-change"
+    ],
+    "order": 28,
+    "kind": "paradigm",
+    "intent": "El imperativo expresa una instrucción, invitación o petición. Para du se usa normalmente la raíz con o sin -e según el verbo; para ihr, la forma de presente sin sujeto; para Sie, verbo seguido de Sie."
+  },
+  {
+    "id": "vocab-family",
+    "groupId": "thematic-vocabulary",
+    "prerequisites": [
+      "de/thematic-vocabulary/thematic-vocabulary-overview",
+      "de/determiners/possessive-determiners",
+      "de/nouns/noun-plural"
+    ],
+    "order": 28,
+    "kind": "expression",
+    "intent": "El vocabulario de familia se aprende con género y plural, y se combina con posesivos para identificar relaciones. Eltern y Geschwister se usan aquí como plurales."
+  },
+  {
+    "id": "vocab-food",
+    "groupId": "thematic-vocabulary",
+    "prerequisites": [
+      "de/thematic-vocabulary/thematic-vocabulary-overview",
+      "verbs/eat",
+      "verbs/drink",
+      "de/determiners/articles-accusative"
+    ],
+    "order": 29,
+    "kind": "expression",
+    "intent": "Los alimentos y bebidas pueden ser contables o de masa. Aprende sus nombres con artículo y, si es común en ese sentido, plural."
+  },
+  {
+    "id": "vocab-home",
+    "groupId": "thematic-vocabulary",
+    "prerequisites": [
+      "de/thematic-vocabulary/thematic-vocabulary-overview",
+      "de/nouns/noun-plural"
+    ],
+    "order": 30,
+    "kind": "expression",
+    "intent": "Los nombres de habitaciones y objetos domésticos permiten describir la vivienda con haben y sein. Se indican género y plural para aprender la referencia de cada nombre."
+  },
+  {
+    "id": "vocab-people",
+    "groupId": "thematic-vocabulary",
+    "prerequisites": [
+      "de/thematic-vocabulary/thematic-vocabulary-overview",
+      "nouns/person",
+      "de/adjectives/adjective-basic"
+    ],
+    "order": 31,
+    "kind": "expression",
+    "intent": "Las profesiones y descripciones personales permiten presentar a otras personas. Muchas profesiones tienen forma masculina y femenina; la elección depende de la persona y el uso."
+  },
+  {
+    "id": "vocab-routine",
+    "groupId": "thematic-vocabulary",
+    "prerequisites": [
+      "de/thematic-vocabulary/thematic-vocabulary-overview",
+      "de/verbs/separable-verbs",
+      "de/adverbs/adverbs-frequency"
+    ],
+    "order": 32,
+    "kind": "expression",
+    "intent": "Los verbos de rutina describen actividades habituales. Combina el presente con adverbios de frecuencia, horas y partículas separables."
+  },
+  {
+    "id": "vocab-days-months",
+    "groupId": "thematic-vocabulary",
+    "prerequisites": [
+      "de/thematic-vocabulary/thematic-vocabulary-overview",
+      "de/numbers-quantity/clock-formal"
+    ],
+    "order": 33,
+    "kind": "expression",
+    "intent": "Los días, meses y estaciones son sustantivos y se escriben con mayúscula. Los días y meses son masculinos; las cuatro estaciones también son masculinas en las formas aquí enseñadas."
+  },
+  {
+    "id": "vocab-city",
+    "groupId": "thematic-vocabulary",
+    "prerequisites": [
+      "de/thematic-vocabulary/thematic-vocabulary-overview",
+      "de/nouns/noun-plural",
+      "de/adverbs/adverbs-place"
+    ],
+    "order": 34,
+    "kind": "expression",
+    "intent": "Los nombres de lugares urbanos permiten reconocer señales y preguntar dónde está un sitio. Memoriza el artículo y el plural."
+  },
+  {
+    "id": "ask-help",
+    "groupId": "daily-expressions",
+    "prerequisites": [
+      "de/daily-expressions/daily-expressions-overview",
+      "de/verbs/modal-verbs"
+    ],
+    "order": 28,
+    "kind": "expression",
+    "intent": "Para solicitar ayuda se puede usar una pregunta modal cortés o decir que se necesita ayuda. El tratamiento du o Sie depende de la relación."
+  },
+  {
+    "id": "order-food",
+    "groupId": "daily-expressions",
+    "prerequisites": [
+      "de/daily-expressions/daily-expressions-overview",
+      "de/thematic-vocabulary/vocab-food",
+      "de/verbs/moechten"
+    ],
+    "order": 29,
+    "kind": "expression",
+    "intent": "En una cafetería, möchte y bitte permiten pedir una comida o bebida con cortesía. Los nombres contables se usan con artículo acusativo cuando corresponde."
+  },
+  {
+    "id": "buy-pay",
+    "groupId": "daily-expressions",
+    "prerequisites": [
+      "de/daily-expressions/daily-expressions-overview",
+      "de/numbers-quantity/prices",
+      "de/verbs/moechten"
+    ],
+    "order": 30,
+    "kind": "expression",
+    "intent": "En una compra se puede preguntar el precio, confirmar el producto y solicitar una forma de pago. Los importes se practican como expresiones completas."
+  },
+  {
+    "id": "ask-time",
+    "groupId": "daily-expressions",
+    "prerequisites": [
+      "de/daily-expressions/daily-expressions-overview",
+      "de/numbers-quantity/clock-formal",
+      "de/polarity-questions/wh-questions"
+    ],
+    "order": 31,
+    "kind": "expression",
+    "intent": "Wie spät ist es? pregunta la hora actual; Wann …? o Um wie viel Uhr …? pregunta cuándo sucede algo."
+  },
+  {
+    "id": "preferences",
+    "groupId": "daily-expressions",
+    "prerequisites": [
+      "de/daily-expressions/daily-expressions-overview",
+      "verbs/like",
+      "de/adverbs/adverbs-manner"
+    ],
+    "order": 32,
+    "kind": "expression",
+    "intent": "Mögen expresa gusto por una cosa o persona; gern acompaña un verbo para expresar que se disfruta una actividad. Möchte expresa un deseo, no una preferencia estable."
+  },
+  {
+    "id": "dialogue-cafe",
+    "groupId": "dialogues",
+    "prerequisites": [
+      "de/dialogues/dialogues-overview",
+      "de/daily-expressions/order-food",
+      "de/daily-expressions/buy-pay"
+    ],
+    "order": 28,
+    "kind": "dialogue",
+    "intent": "En este diálogo, Lea pide una bebida y comida, pregunta el importe y paga. Los turnos practican möchte, acusativo, cantidades y cortesía de Sie."
+  },
+  {
+    "id": "dialogue-family",
+    "groupId": "dialogues",
+    "prerequisites": [
+      "de/dialogues/dialogues-overview",
+      "de/thematic-vocabulary/vocab-family",
+      "de/daily-expressions/preferences"
+    ],
+    "order": 29,
+    "kind": "dialogue",
+    "intent": "Dos personas hablan de familia, vivienda y actividades. El diálogo integra preguntas abiertas, posesivos, plural, presente y adverbios de frecuencia."
+  },
+  {
+    "id": "text-a1-notice",
+    "groupId": "dialogues",
+    "prerequisites": [
+      "de/dialogues/dialogues-overview",
+      "de/daily-expressions/ask-time",
+      "de/numbers-quantity/clock-formal"
+    ],
+    "order": 34,
+    "kind": "dialogue",
+    "intent": "Un aviso breve comunica lugar, día, horario o precio mediante sintagmas y oraciones sencillas. No todos sus elementos necesitan verbo."
+  },
+  {
+    "id": "aspiration",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "de/script-sounds/script-sounds-overview",
+      "de/script-sounds/consonant-pairs"
+    ],
+    "order": 44,
+    "kind": "sound",
+    "intent": "En alemán estándar, p, t y k sordas suelen presentar una salida de aire perceptible al comienzo de sílaba acentuada. La aspiración [ʰ] es un detalle fonético, no una letra ni otro fonema."
+  },
+  {
+    "id": "consonant-clusters",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "de/script-sounds/script-sounds-overview",
+      "de/script-sounds/consonant-pairs",
+      "de/script-sounds/sch-sp-st"
+    ],
+    "order": 45,
+    "kind": "sound",
+    "intent": "Los grupos consonánticos se articulan sin introducir vocales entre consonantes. pf es una africada [p͡f]; ng suele ser una nasal velar [ŋ], no n seguida de g."
+  },
+  {
+    "id": "sentence-stress",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "de/script-sounds/script-sounds-overview",
+      "de/script-sounds/word-stress"
+    ],
+    "order": 48,
+    "kind": "sound",
+    "intent": "El acento de frase destaca la información relevante. El foco puede recaer en cualquier constituyente contrastado, sin cambiar la ortografía ni necesariamente el orden."
+  },
+  {
+    "id": "vowel-spelling",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "de/script-sounds/script-sounds-overview",
+      "de/script-sounds/vowels-length"
+    ],
+    "order": 46,
+    "kind": "script",
+    "intent": "La escritura aporta pistas sobre duración vocálica: ie suele representar [iː], la h de alargamiento no se pronuncia y las consonantes dobles suelen indicar vocal breve anterior."
+  },
+  {
+    "id": "ss-eszett",
+    "groupId": "script-sounds",
+    "prerequisites": [
+      "de/script-sounds/script-sounds-overview",
+      "de/script-sounds/s-z-ss",
+      "de/script-sounds/vowels-length"
+    ],
+    "order": 47,
+    "kind": "script",
+    "intent": "Para el sonido sordo [s], la ortografía alemana usa ss después de vocal breve acentuada y ß después de vocal larga o diptongo si no sigue otra consonante en la raíz."
+  },
+  {
+    "id": "object-pronouns-dat",
+    "groupId": "pronouns",
+    "prerequisites": [
+      "de/pronouns/pronouns-overview",
+      "de/pronouns/subject-pronouns",
+      "de/cases/case-dative"
+    ],
+    "order": 38,
+    "kind": "paradigm",
+    "intent": "Los pronombres personales en dativo sustituyen grupos nominales en este caso. Distinguen mir, dir, ihm, ihr, uns, euch, ihnen e Ihnen."
+  },
+  {
+    "id": "reflexive-pronouns",
+    "groupId": "pronouns",
+    "prerequisites": [
+      "de/pronouns/pronouns-overview",
+      "de/pronouns/object-pronouns-acc",
+      "de/pronouns/object-pronouns-dat"
+    ],
+    "order": 39,
+    "kind": "paradigm",
+    "intent": "El pronombre reflexivo remite normalmente al sujeto. En primera y segunda persona usa las formas personales de objeto; tercera persona y trato formal emplean sich tanto en acusativo como en dativo."
+  },
+  {
+    "id": "man-pronoun",
+    "groupId": "pronouns",
+    "prerequisites": [
+      "de/pronouns/pronouns-overview",
+      "de/pronouns/subject-pronouns"
+    ],
+    "order": 40,
+    "kind": "lexeme",
+    "intent": "Man designa a personas en general o a un agente no identificado; es sujeto nominativo singular y lleva verbo en tercera persona singular."
+  },
+  {
+    "id": "demonstrative-pronouns",
+    "groupId": "pronouns",
+    "prerequisites": [
+      "de/pronouns/pronouns-overview",
+      "de/determiners/demonstrative-determiners",
+      "de/cases/case-dative"
+    ],
+    "order": 42,
+    "kind": "paradigm",
+    "intent": "Dieser, der, die y das pueden sustituir a grupos nominales para señalar o retomar un referente. Der/die/das pronominal suele tener más prominencia y puede sonar brusco al referirse a personas."
+  },
+  {
+    "id": "indefinite-pronouns",
+    "groupId": "pronouns",
+    "prerequisites": [
+      "de/pronouns/pronouns-overview",
+      "de/pronouns/object-pronouns-dat"
+    ],
+    "order": 43,
+    "kind": "paradigm",
+    "intent": "Jemand y niemand se refieren a personas no identificadas; etwas y nichts a cosas o contenido indefinido. Los dos últimos son invariables."
+  },
+  {
+    "id": "inseparable-verbs",
+    "groupId": "verbs",
+    "prerequisites": [
+      "de/verbs/verbs-overview",
+      "de/verbs/separable-verbs",
+      "de/script-sounds/word-stress"
+    ],
+    "order": 46,
+    "kind": "rule",
+    "intent": "Los prefijos be-, ent-, emp-, er-, ge-, miss-, ver- y zer- suelen formar verbos inseparables: el prefijo permanece unido al verbo finito."
+  },
+  {
+    "id": "verb-reflexive",
+    "groupId": "verbs",
+    "prerequisites": [
+      "de/verbs/verbs-overview",
+      "de/pronouns/reflexive-pronouns",
+      "de/verbs/verb-valency"
+    ],
+    "order": 47,
+    "kind": "rule",
+    "intent": "Hay verbos que requieren un reflexivo en cierta acepción (sich beeilen) y verbos que permiten un objeto reflexivo o no reflexivo (sich/jemanden waschen)."
+  },
+  {
+    "id": "verb-dative",
+    "groupId": "verbs",
+    "prerequisites": [
+      "de/verbs/verbs-overview",
+      "de/cases/case-dative",
+      "de/verbs/verb-valency"
+    ],
+    "order": 48,
+    "kind": "rule",
+    "intent": "Helfen, danken y gefallen seleccionan complementos en dativo. Con gefallen, aquello que agrada es el sujeto y quien siente agrado es dativo."
+  },
+  {
+    "id": "verb-preposition",
+    "groupId": "verbs",
+    "prerequisites": [
+      "de/verbs/verbs-overview",
+      "de/adpositions/prepositions-dative",
+      "de/adpositions/prepositions-accusative",
+      "de/verbs/verb-valency"
+    ],
+    "order": 49,
+    "kind": "rule",
+    "intent": "Muchos verbos seleccionan una preposición y un caso determinados: warten auf + acusativo, denken an + acusativo, sprechen mit + dativo, sprechen über + acusativo y teilnehmen an + dativo."
+  },
+  {
+    "id": "noun-gender-patterns",
+    "groupId": "nouns",
+    "prerequisites": [
+      "de/nouns/nouns-overview",
+      "de/nouns/noun-gender"
+    ],
+    "order": 30,
+    "kind": "rule",
+    "intent": "El género gramatical se aprende con cada sustantivo. Algunos sufijos productivos dan pistas fiables: -ung, -heit, -keit suelen ser femeninos y -chen diminutivo neutro."
+  },
+  {
+    "id": "noun-dative-plural",
+    "groupId": "nouns",
+    "prerequisites": [
+      "de/nouns/nouns-overview",
+      "de/nouns/noun-plural",
+      "de/cases/case-dative"
+    ],
+    "order": 32,
+    "kind": "rule",
+    "intent": "En dativo plural, muchos sustantivos añaden -n a su forma plural si no termina ya en n o s. El artículo definido plural es den."
+  },
+  {
+    "id": "proper-names",
+    "groupId": "nouns",
+    "prerequisites": [
+      "de/nouns/nouns-overview",
+      "de/determiners/zero-article",
+      "de/nouns/noun-gender"
+    ],
+    "order": 34,
+    "kind": "rule",
+    "intent": "Los nombres de personas, ciudades y la mayoría de países aparecen sin artículo en el alemán estándar neutro. Algunos países tienen artículo propio y otros nombres lo requieren cuando están modificados."
+  },
+  {
+    "id": "mass-count-nouns",
+    "groupId": "nouns",
+    "prerequisites": [
+      "de/nouns/nouns-overview",
+      "de/nouns/noun-plural",
+      "de/determiners/zero-article"
+    ],
+    "order": 35,
+    "kind": "rule",
+    "intent": "Los nombres contables admiten números y plural; los de masa suelen designar una sustancia sin contar unidades y aparecen sin artículo indefinido."
+  },
+  {
+    "id": "articles-dative",
+    "groupId": "determiners",
+    "prerequisites": [
+      "de/determiners/determiners-overview",
+      "de/determiners/articles-accusative",
+      "de/cases/case-dative"
+    ],
+    "order": 32,
+    "kind": "paradigm",
+    "intent": "Los artículos en dativo señalan género y número: dem masculino/neutro, der femenino, den plural; indefinido einem/einer/einem sin plural, y kein/posesivos con -en plural."
+  },
+  {
+    "id": "article-choice",
+    "groupId": "determiners",
+    "prerequisites": [
+      "de/determiners/determiners-overview",
+      "de/determiners/zero-article",
+      "de/determiners/articles-dative"
+    ],
+    "order": 35,
+    "kind": "rule",
+    "intent": "El artículo indefinido presenta un referente no identificado o uno de una clase; el definido permite identificarlo por contexto, conocimiento compartido, mención previa o unicidad. El artículo cero tiene usos propios."
+  },
+  {
+    "id": "demonstrative-determiners",
+    "groupId": "determiners",
+    "prerequisites": [
+      "de/determiners/determiners-overview",
+      "de/determiners/articles-dative"
+    ],
+    "order": 36,
+    "kind": "paradigm",
+    "intent": "Dieser acompaña a un sustantivo y señala un referente. Jener presenta un contraste distante o textual, menos frecuente en conversación. Ambos siguen un patrón de flexión como der."
+  },
+  {
+    "id": "quantifiers",
+    "groupId": "determiners",
+    "prerequisites": [
+      "de/determiners/determiners-overview",
+      "de/nouns/noun-plural",
+      "de/determiners/articles-dative"
+    ],
+    "order": 37,
+    "kind": "paradigm",
+    "intent": "Alle señala totalidad plural; viele una cantidad grande, einige una cantidad indefinida menor y jeder distribuye sobre cada miembro singular. Los determinantes concuerdan según su patrón."
+  },
+  {
+    "id": "welcher-determiner",
+    "groupId": "determiners",
+    "prerequisites": [
+      "de/determiners/determiners-overview",
+      "de/determiners/articles-dative",
+      "de/polarity-questions/wh-questions"
+    ],
+    "order": 38,
+    "kind": "rule",
+    "intent": "Welcher pregunta por la selección de un referente dentro de un conjunto; was für ein pregunta por clase o características. Welcher toma terminaciones como dieser."
+  },
+  {
+    "id": "case-dative",
+    "groupId": "cases",
+    "prerequisites": [
+      "de/cases/cases-overview",
+      "de/cases/case-accusative"
+    ],
+    "order": 29,
+    "kind": "rule",
+    "intent": "El dativo es un caso gramatical que marca, entre otros usos, al destinatario con geben, un complemento exigido por helfen y el término de preposiciones como mit. Se pregunta wem en referencia personal."
+  },
+  {
+    "id": "case-objects-contrast",
+    "groupId": "cases",
+    "prerequisites": [
+      "de/cases/cases-overview",
+      "de/cases/case-dative",
+      "de/pronouns/object-pronouns-dat"
+    ],
+    "order": 32,
+    "kind": "rule",
+    "intent": "Algunos verbos permiten dos objetos: el destinatario suele ir en dativo y lo transferido en acusativo. La valencia de cada verbo determina los casos."
+  },
+  {
+    "id": "subject-omission",
+    "groupId": "sentences",
+    "prerequisites": [
+      "de/sentences/sentences-overview",
+      "de/sentences/subject-agreement",
+      "de/tense-aspect-mood/imperative"
+    ],
+    "order": 34,
+    "kind": "rule",
+    "intent": "En una oración declarativa alemana normal se expresa el sujeto, incluso con el es meteorológico. El imperativo familiar y la coordinación con sujeto compartido permiten omisiones."
+  },
+  {
+    "id": "object-order",
+    "groupId": "sentences",
+    "prerequisites": [
+      "de/sentences/sentences-overview",
+      "de/cases/case-objects-contrast",
+      "de/sentences/verb-bracket"
+    ],
+    "order": 35,
+    "kind": "rule",
+    "intent": "En un orden neutro de dos objetos nominales, el dativo destinatario suele preceder al acusativo. Los pronombres personales no acentuados suelen preceder a los nominales; dos pronombres suelen ir acusativo antes de dativo."
+  },
+  {
+    "id": "negative-questions",
+    "groupId": "polarity-questions",
+    "prerequisites": [
+      "de/polarity-questions/polarity-questions-overview",
+      "de/polarity-questions/negation-kein",
+      "de/polarity-questions/yes-no-answers"
+    ],
+    "order": 33,
+    "kind": "rule",
+    "intent": "Doch como respuesta contradice una pregunta o afirmación negativa: Kommst du nicht? Doch! afirma que sí vienes. Nein confirma la negación."
+  },
+  {
+    "id": "clock-colloquial",
+    "groupId": "numbers-quantity",
+    "prerequisites": [
+      "de/numbers-quantity/numbers-quantity-overview",
+      "de/numbers-quantity/clock-formal"
+    ],
+    "order": 34,
+    "kind": "expression",
+    "intent": "En el uso coloquial, halb acht significa 7:30, no 8:30. Viertel nach sieben es 7:15 y Viertel vor acht, 7:45."
+  },
+  {
+    "id": "ordinals",
+    "groupId": "numbers-quantity",
+    "prerequisites": [
+      "de/numbers-quantity/numbers-quantity-overview",
+      "de/numbers-quantity/numbers-hundreds",
+      "de/adjectives/adjective-weak"
+    ],
+    "order": 35,
+    "kind": "paradigm",
+    "intent": "Los ordinales expresan posición en una serie. Del 1 al 19 predomina -t-, desde 20 -st-, más la terminación de adjetivo; hay raíces especiales como erst-, dritt- y siebt-."
+  },
+  {
+    "id": "dates",
+    "groupId": "numbers-quantity",
+    "prerequisites": [
+      "de/numbers-quantity/numbers-quantity-overview",
+      "de/numbers-quantity/ordinals",
+      "de/numbers-quantity/clock-formal"
+    ],
+    "order": 36,
+    "kind": "expression",
+    "intent": "La fecha se expresa con ordinal del día y nombre del mes. Con am (an dem) el día lleva -en; en una fecha que funciona como sujeto se usa der + ordinal con -e."
+  },
+  {
+    "id": "measures",
+    "groupId": "numbers-quantity",
+    "prerequisites": [
+      "de/numbers-quantity/numbers-quantity-overview",
+      "de/numbers-quantity/prices",
+      "de/nouns/noun-plural"
+    ],
+    "order": 37,
+    "kind": "expression",
+    "intent": "Las unidades permiten cuantificar masa, distancia, peso y volumen. Después de cardinal, muchos nombres de unidad masculinos o neutros permanecen en singular (zwei Kilo, drei Liter, vier Meter)."
+  },
+  {
+    "id": "adjective-weak",
+    "groupId": "adjectives",
+    "prerequisites": [
+      "de/adjectives/adjectives-overview",
+      "de/determiners/articles-dative",
+      "de/adjectives/adjective-basic"
+    ],
+    "order": 29,
+    "kind": "paradigm",
+    "intent": "Tras un artículo definido o determinante con flexión equivalente, el adjetivo atributivo toma declinación débil: -e en nominativo singular y acusativo femenino/neutro, -en en las demás celdas de nominativo/acusativo/dativo."
+  },
+  {
+    "id": "adjective-mixed",
+    "groupId": "adjectives",
+    "prerequisites": [
+      "de/adjectives/adjectives-overview",
+      "de/adjectives/adjective-weak",
+      "de/determiners/possessive-determiners"
+    ],
+    "order": 30,
+    "kind": "paradigm",
+    "intent": "Después de ein, kein o posesivo, la flexión se llama mixta pedagógicamente: el adjetivo expresa las marcas ausentes en el determinante (ein kleiner Hund, ein kleines Kind), y usa formas débiles donde el determinante ya marca."
+  },
+  {
+    "id": "adjective-strong",
+    "groupId": "adjectives",
+    "prerequisites": [
+      "de/adjectives/adjectives-overview",
+      "de/adjectives/adjective-mixed",
+      "de/determiners/zero-article"
+    ],
+    "order": 31,
+    "kind": "paradigm",
+    "intent": "Sin determinante flexionado, un adjetivo atributivo suele llevar declinación fuerte. Sus terminaciones manifiestan género, número y caso: -er, -e, -es, -en, -em."
+  },
+  {
+    "id": "adjective-comparison",
+    "groupId": "adjectives",
+    "prerequisites": [
+      "de/adjectives/adjectives-overview",
+      "de/adjectives/adjective-predicative"
+    ],
+    "order": 32,
+    "kind": "paradigm",
+    "intent": "El comparativo se forma generalmente con -er; el superlativo con -(e)st. El predicativo/adverbial superlativo suele usar am ...-sten; el atributivo superlativo recibe además declinación."
+  },
+  {
+    "id": "comparative-als-wie",
+    "groupId": "adjectives",
+    "prerequisites": [
+      "de/adjectives/adjectives-overview",
+      "de/adjectives/adjective-comparison"
+    ],
+    "order": 33,
+    "kind": "rule",
+    "intent": "Para igualdad se usa (genau) so + adjetivo positivo + wie; para desigualdad, comparativo + als. La comparación puede incluir adverbios."
+  },
+  {
+    "id": "adjective-irregular",
+    "groupId": "adjectives",
+    "prerequisites": [
+      "de/adjectives/adjectives-overview",
+      "de/adjectives/adjective-comparison"
+    ],
+    "order": 34,
+    "kind": "paradigm",
+    "intent": "Algunas palabras frecuentes tienen comparación irregular: gut/besser/am besten, viel/mehr/am meisten, gern/lieber/am liebsten, hoch/höher/am höchsten y nah/näher/am nächsten."
+  },
+  {
+    "id": "adverbs-degree",
+    "groupId": "adverbs",
+    "prerequisites": [
+      "de/adverbs/adverbs-overview",
+      "de/adverbs/adverbs-manner"
+    ],
+    "order": 31,
+    "kind": "rule",
+    "intent": "Los modificadores de grado ajustan la intensidad de un adjetivo o adverbio: sehr (muy), ziemlich (bastante), zu (demasiado) y genug (suficientemente)."
+  },
+  {
+    "id": "adverbs-direction",
+    "groupId": "adverbs",
+    "prerequisites": [
+      "de/adverbs/adverbs-overview",
+      "de/adverbs/adverbs-place",
+      "de/adpositions/prepositions-location"
+    ],
+    "order": 32,
+    "kind": "rule",
+    "intent": "Hin indica orientación desde un centro de referencia hacia fuera y her hacia ese centro. Combinaciones como hinein, heraus, hinauf y herunter especifican trayectorias."
+  },
+  {
+    "id": "prepositions-dative",
+    "groupId": "adpositions",
+    "prerequisites": [
+      "de/adpositions/adpositions-overview",
+      "de/determiners/articles-dative"
+    ],
+    "order": 28,
+    "kind": "rule",
+    "intent": "Aus, bei, mit, nach, seit, von y zu rigen dativo en sus usos centrales. Gegenüber también rige dativo y puede aparecer antes o después de su término."
+  },
+  {
+    "id": "prepositions-location",
+    "groupId": "adpositions",
+    "prerequisites": [
+      "de/adpositions/adpositions-overview",
+      "de/adpositions/prepositions-dative",
+      "de/adpositions/prepositions-accusative"
+    ],
+    "order": 29,
+    "kind": "rule",
+    "intent": "Wo pregunta por ubicación; wohin por destino o dirección. Con preposiciones alternantes, la ubicación lleva dativo y el destino acusativo. Preposiciones de régimen fijo conservan su caso."
+  },
+  {
+    "id": "prepositions-two-way",
+    "groupId": "adpositions",
+    "prerequisites": [
+      "de/adpositions/adpositions-overview",
+      "de/adpositions/prepositions-location"
+    ],
+    "order": 30,
+    "kind": "paradigm",
+    "intent": "An, auf, hinter, in, neben, über, unter, vor y zwischen pueden regir dativo o acusativo. En uso espacial libre, el dativo localiza y el acusativo introduce un destino o cambio de relación espacial."
+  },
+  {
+    "id": "prepositions-motion-contrast",
+    "groupId": "adpositions",
+    "prerequisites": [
+      "de/adpositions/adpositions-overview",
+      "de/adpositions/prepositions-two-way"
+    ],
+    "order": 31,
+    "kind": "rule",
+    "intent": "El contraste dativo/acusativo espacial depende de si se mantiene una relación de ubicación o se establece una nueva, no de movimiento frente a reposo por sí solos."
+  },
+  {
+    "id": "prepositions-contractions",
+    "groupId": "adpositions",
+    "prerequisites": [
+      "de/adpositions/adpositions-overview",
+      "de/adpositions/prepositions-two-way",
+      "de/determiners/articles-dative"
+    ],
+    "order": 32,
+    "kind": "rule",
+    "intent": "En alemán hay contracciones convencionales de preposición más artículo definido: im/in dem, ins/in das, am/an dem, ans/an das, zum/zu dem, zur/zu der, beim/bei dem, vom/von dem."
+  },
+  {
+    "id": "prepositions-time",
+    "groupId": "adpositions",
+    "prerequisites": [
+      "de/adpositions/adpositions-overview",
+      "de/adpositions/prepositions-contractions",
+      "de/numbers-quantity/clock-formal"
+    ],
+    "order": 33,
+    "kind": "rule",
+    "intent": "Las preposiciones temporales expresan punto, comienzo, intervalo o duración: am con día/fecha, um con hora, im con mes/estación, seit con inicio pasado que continúa, vor con tiempo anterior, ab con inicio y bis con límite."
+  },
+  {
+    "id": "prepositions-origin",
+    "groupId": "adpositions",
+    "prerequisites": [
+      "de/adpositions/adpositions-overview",
+      "de/adpositions/prepositions-location",
+      "de/hello-world/reply-origin"
+    ],
+    "order": 34,
+    "kind": "rule",
+    "intent": "Aus indica procedencia de interior, ciudad o país; von origen desde persona, punto o actividad. Nach lleva destino a ciudades y países sin artículo; zu a personas, servicios y lugares como punto de llegada; in expresa entrada o destino territorial con artículo."
+  },
+  {
+    "id": "congratulations",
+    "groupId": "interjections",
+    "prerequisites": [
+      "de/interjections/interjections-overview",
+      "de/interjections/thanks"
+    ],
+    "order": 30,
+    "kind": "expression",
+    "intent": "Alles Gute expresa buenos deseos generales; Herzlichen Glückwunsch felicita por un logro o celebración; Gute Besserung desea recuperación."
+  },
+  {
+    "id": "word-formation-overview",
+    "groupId": "word-formation",
+    "prerequisites": [
+      "de/nouns/noun-gender",
+      "de/nouns/noun-plural"
+    ],
+    "order": 26,
+    "kind": "overview",
+    "intent": "La formación de palabras (Wortbildung) crea unidades léxicas mediante composición, derivación y otros procedimientos. No equivale a la flexión, que produce formas gramaticales de un mismo lema."
+  },
+  {
+    "id": "compound-nouns",
+    "groupId": "word-formation",
+    "prerequisites": [
+      "de/word-formation/word-formation-overview"
+    ],
+    "order": 27,
+    "kind": "rule",
+    "intent": "En los compuestos nominales determinativos, el componente de la derecha suele determinar categoría, género y patrón de plural; el anterior restringe el significado."
+  },
+  {
+    "id": "noun-suffixes",
+    "groupId": "word-formation",
+    "prerequisites": [
+      "de/word-formation/word-formation-overview",
+      "de/nouns/noun-gender-patterns"
+    ],
+    "order": 29,
+    "kind": "rule",
+    "intent": "Los sufijos derivativos forman nuevos sustantivos. -ung, -heit, -keit suelen producir femeninos; -chen y -lein diminutivos neutros; -er suele formar nombres masculinos de agente y -in nombres femeninos de persona."
+  },
+  {
+    "id": "vocab-transport",
+    "groupId": "thematic-vocabulary",
+    "prerequisites": [
+      "de/thematic-vocabulary/thematic-vocabulary-overview",
+      "de/adpositions/prepositions-origin",
+      "de/thematic-vocabulary/vocab-city"
+    ],
+    "order": 35,
+    "kind": "expression",
+    "intent": "El vocabulario de transporte permite identificar vehículos, billetes, estaciones y desplazamientos. Aprende cada sustantivo con género y plural y usa mit + dativo para el medio."
+  },
+  {
+    "id": "vocab-clothes",
+    "groupId": "thematic-vocabulary",
+    "prerequisites": [
+      "de/thematic-vocabulary/thematic-vocabulary-overview",
+      "de/adjectives/adjective-mixed",
+      "de/numbers-quantity/prices"
+    ],
+    "order": 36,
+    "kind": "expression",
+    "intent": "La ropa y las tallas se describen con nombres de género propio, colores y adjetivos concordados. Passen con dativo indica que algo queda bien; stehen con dativo indica que favorece."
+  },
+  {
+    "id": "vocab-weather",
+    "groupId": "thematic-vocabulary",
+    "prerequisites": [
+      "de/thematic-vocabulary/thematic-vocabulary-overview",
+      "de/adjectives/adjective-predicative"
+    ],
+    "order": 37,
+    "kind": "expression",
+    "intent": "El clima y la naturaleza se describen con nombres como Sonne, Regen, Schnee, Wind y Wolke; adjetivos como warm, kalt, sonnig, windig y bewölkt."
+  },
+  {
+    "id": "vocab-health",
+    "groupId": "thematic-vocabulary",
+    "prerequisites": [
+      "de/thematic-vocabulary/thematic-vocabulary-overview",
+      "de/cases/case-dative",
+      "de/nouns/noun-plural"
+    ],
+    "order": 38,
+    "kind": "expression",
+    "intent": "El vocabulario de salud permite identificar partes del cuerpo, síntomas y servicios. Aprende las formas singulares/plurales y la construcción nominal Schmerzen haben."
+  },
+  {
+    "id": "weather-expressions",
+    "groupId": "daily-expressions",
+    "prerequisites": [
+      "de/daily-expressions/daily-expressions-overview",
+      "de/thematic-vocabulary/vocab-weather",
+      "pronouns/third-person-neuter"
+    ],
+    "order": 33,
+    "kind": "expression",
+    "intent": "Las expresiones meteorológicas usan es como sujeto formal (es regnet, es schneit) o un sujeto léxico (die Sonne scheint). Con sein se usan adjetivos o temperatura."
+  },
+  {
+    "id": "ask-directions",
+    "groupId": "daily-expressions",
+    "prerequisites": [
+      "de/daily-expressions/daily-expressions-overview",
+      "de/thematic-vocabulary/vocab-city",
+      "de/adpositions/prepositions-two-way",
+      "de/tense-aspect-mood/imperative"
+    ],
+    "order": 34,
+    "kind": "expression",
+    "intent": "Para pedir indicaciones, combina una fórmula de cortesía con wo o wie: Wo ist ...? Wie komme ich zum ...? Las respuestas usan imperativo o presente con orientación espacial."
+  },
+  {
+    "id": "appointments",
+    "groupId": "daily-expressions",
+    "prerequisites": [
+      "de/daily-expressions/daily-expressions-overview",
+      "de/numbers-quantity/dates",
+      "de/verbs/modal-verbs"
+    ],
+    "order": 35,
+    "kind": "expression",
+    "intent": "Para concertar o cambiar citas, se pregunta por disponibilidad y se propone fecha/hora con am y um. Passen permite comprobar si el horario le conviene a alguien."
+  },
+  {
+    "id": "health-visit",
+    "groupId": "daily-expressions",
+    "prerequisites": [
+      "de/daily-expressions/daily-expressions-overview",
+      "de/thematic-vocabulary/vocab-health",
+      "de/verbs/verb-dative"
+    ],
+    "order": 36,
+    "kind": "expression",
+    "intent": "Para explicar síntomas, usa Ich habe + nombre de síntoma o Mir tut ... weh. Seit wann? pregunta por inicio o duración; seit + dativo expresa continuidad hasta ahora."
+  },
+  {
+    "id": "dialogue-directions",
+    "groupId": "dialogues",
+    "prerequisites": [
+      "de/dialogues/dialogues-overview",
+      "de/daily-expressions/ask-directions",
+      "de/daily-expressions/ask-time"
+    ],
+    "order": 30,
+    "kind": "dialogue",
+    "intent": "Una conversación para orientarse combina saludo, pregunta de destino, instrucciones ordenadas y confirmación. Se practican mit + dativo, contracciones y orden verbal de directivas formales."
+  },
+  {
+    "id": "dialogue-doctor",
+    "groupId": "dialogues",
+    "prerequisites": [
+      "de/dialogues/dialogues-overview",
+      "de/daily-expressions/health-visit",
+      "de/daily-expressions/appointments"
+    ],
+    "order": 31,
+    "kind": "dialogue",
+    "intent": "Una consulta simulada permite practicar cortesía, descripción de síntomas, duración y concertación de cita. Los turnos son originales, sin diagnóstico ni recomendaciones médicas."
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "id": "vocab-clothes-x02",
+  "expressionIds": [
+    "vocab-clothes-e15"
+  ],
+  "prerequisiteIds": [
+    "thematic-vocabulary-overview",
+    "adjective-mixed",
+    "prices"
+  ],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "ids-b03-dative",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

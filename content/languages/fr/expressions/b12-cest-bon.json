@@ -1,0 +1,70 @@
+{
+  "id": "b12-cest-bon",
+  "languageId": "fr",
+  "text": "C’est bon.",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/sɛ bɔ̃/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "C’",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "role": "demonstrative"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "est",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      }
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "bon",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s5",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-pronouns",
+    "oqlf-ipa",
+    "utexas-cest",
+    "utexas-impersonal",
+    "utexas-etre",
+    "oqlf-on",
+    "utexas-aller"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-brat",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "hermano",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hermano",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-aimer-vous",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "a usted le gusta / a ustedes les gusta / os gusta",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "usted / ustedes / vosotros",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "les gusta / os gusta",
+      "kind": "meaning"
+    }
+  ]
+}

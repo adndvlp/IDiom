@@ -1,0 +1,37 @@
+{
+  "id": "subject-pronouns-e09",
+  "languageId": "de",
+  "text": "Sie",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ziː]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Sie",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nominative",
+        "politeness": "formal"
+      },
+      "lemmaId": "second-person-singular"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-grammar",
+    "ids-verb-inflection",
+    "rat-address",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "register": "formal",
+  "synthesis": null
+}

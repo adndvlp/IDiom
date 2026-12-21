@@ -1,0 +1,18 @@
+{
+  "id": "place-adverbs-example",
+  "expressionIds": [
+    "b02-p-i-work-here",
+    "b03-work-there"
+  ],
+  "prerequisiteIds": [
+    "adverbs-overview"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1
+}

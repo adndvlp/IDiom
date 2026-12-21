@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-adorer-ils",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "they love",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "they",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "love",
+      "kind": "meaning"
+    }
+  ]
+}

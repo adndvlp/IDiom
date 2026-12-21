@@ -1,0 +1,20 @@
+{
+  "id": "silent-endings-example-3",
+  "expressionIds": [
+    "ami",
+    "amis",
+    "speak-i",
+    "speak-you",
+    "speak-they"
+  ],
+  "prerequisiteIds": [
+    "grapheme-clusters"
+  ],
+  "sourceIds": [
+    "tv5-final",
+    "tv5-verb-final",
+    "tv5-liaison",
+    "oqlf-ipa"
+  ],
+  "revision": 1
+}

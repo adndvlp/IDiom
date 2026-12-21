@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-dat",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "dar",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "dar",
+      "kind": "meaning"
+    }
+  ]
+}

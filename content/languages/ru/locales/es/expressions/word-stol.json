@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-stol",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "mesa",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "mesa",
+      "kind": "meaning"
+    }
+  ]
+}

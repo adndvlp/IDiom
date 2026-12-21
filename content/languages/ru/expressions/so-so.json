@@ -1,0 +1,56 @@
+{
+  "id": "so-so",
+  "languageId": "ru",
+  "text": "Так себе.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Tak sebe."
+    },
+    {
+      "system": "stress",
+      "value": "Так себе́."
+    },
+    {
+      "system": "ipa",
+      "value": "[tak sʲɪˈbʲe]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Так",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "себе",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "dat"
+      }
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

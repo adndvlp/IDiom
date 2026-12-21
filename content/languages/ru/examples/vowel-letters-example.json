@@ -1,0 +1,17 @@
+{
+  "id": "vowel-letters-example",
+  "expressionIds": [
+    "word-luk",
+    "word-lyuk"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview"
+  ],
+  "sourceIds": [
+    "bucknell-pronunciation",
+    "cornell-alphabet",
+    "gramota-yo",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

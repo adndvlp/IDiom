@@ -1,0 +1,34 @@
+{
+  "id": "amis",
+  "languageId": "fr",
+  "text": "amis",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ami/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "amis",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "plural"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "tv5-final",
+    "tv5-verb-final",
+    "tv5-liaison",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

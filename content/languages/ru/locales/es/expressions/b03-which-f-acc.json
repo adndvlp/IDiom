@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-which-f-acc",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "qué / cuál",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "qué / cuál",
+      "kind": "function"
+    }
+  ]
+}

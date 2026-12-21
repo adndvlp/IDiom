@@ -1,0 +1,10 @@
+{
+  "map-second-person-singular": "du is familiar; Sie is formal singular or plural and takes third-person plural agreement.",
+  "map-third-person-masculine": "er refers to masculine referents and masculine-gender nouns, not only men.",
+  "map-third-person-feminine": "sie can refer to a feminine noun, including non-human referents; agreement distinguishes the plural.",
+  "map-third-person-neuter": "es is a neuter pronoun or impersonal element; demonstrative das is not always interchangeable with es.",
+  "map-second-person-plural": "ihr addresses several people informally; Sie is formal singular or plural.",
+  "map-do-make": "machen and tun do not divide meanings exactly like hacer, do and make; learn collocations and valency.",
+  "map-like": "mögen takes an experiencer subject; gern modifies an activity; gefallen takes a dative experiencer.",
+  "map-go": "gehen and fahren distinguish, among other things, means of travel; kommen depends on the deictic reference point."
+}

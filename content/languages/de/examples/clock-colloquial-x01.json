@@ -1,0 +1,18 @@
+{
+  "id": "clock-colloquial-x01",
+  "expressionIds": [
+    "clock-colloquial-e06"
+  ],
+  "prerequisiteIds": [
+    "numbers-quantity-overview",
+    "clock-formal"
+  ],
+  "sourceIds": [
+    "rat-cardinal",
+    "rat-orthography-2024",
+    "goethe-b03-a2",
+    "goethe-pronunciation",
+    "atlas-b03-clock"
+  ],
+  "revision": 1
+}

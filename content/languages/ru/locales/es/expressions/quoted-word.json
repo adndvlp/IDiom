@@ -1,0 +1,16 @@
+{
+  "expressionId": "quoted-word",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "«Hola»",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "hola",
+      "kind": "meaning"
+    }
+  ]
+}

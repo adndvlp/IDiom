@@ -1,0 +1,30 @@
+{
+  "id": "noun-gender-example-3",
+  "expressionIds": [
+    "b12-le-ami",
+    "b12-la-amie",
+    "b13-samir-personne"
+  ],
+  "prerequisiteIds": [
+    "nouns-overview",
+    "person"
+  ],
+  "sourceIds": [
+    "utexas-nouns",
+    "utexas-gender",
+    "academy-personne",
+    "oqlf-ipa",
+    "utexas-determiners",
+    "utexas-definite",
+    "utexas-indefinite",
+    "oqlf-elision",
+    "oqlf-liaison-required",
+    "oqlf-h-muet",
+    "oqlf-h-aspire",
+    "oqlf-liaison-forbidden",
+    "utexas-subjects",
+    "utexas-verbs",
+    "utexas-cest"
+  ],
+  "revision": 1
+}

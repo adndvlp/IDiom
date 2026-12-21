@@ -1,0 +1,28 @@
+{
+  "id": "alphabet-e09",
+  "languageId": "de",
+  "text": "I",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[iː]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "I",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

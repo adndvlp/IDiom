@@ -1,0 +1,121 @@
+{
+  "id": "b02-p-she-home-yesterday",
+  "languageId": "ru",
+  "text": "Вчера она была дома.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Včera ona byla doma."
+    },
+    {
+      "system": "stress",
+      "value": "Вчера́ она́ была́ до́ма."
+    },
+    {
+      "system": "ipa",
+      "value": "[ftɕɪˈra ɐˈna bɨˈla ˈdomə]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ftɕɪˈra]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐˈna]",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[bɨˈla]",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈdomə]",
+      "segmentIds": [
+        "s7"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Вчера",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "она",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "3",
+        "number": "sg",
+        "gender": "fem",
+        "function": "subject"
+      },
+      "lemmaId": "third-person-feminine"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "была",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "tense": "past",
+        "gender": "fem",
+        "number": "sg",
+        "aspect": "impf",
+        "lemma": "быть"
+      },
+      "lemmaId": "byt"
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "дома",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s8",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

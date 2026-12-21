@@ -1,0 +1,29 @@
+{
+  "id": "adverbs-manner-e01",
+  "languageId": "de",
+  "text": "gern",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ɡɛʁn]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "gern",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-adverbs",
+    "ids-b02-adjectives",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

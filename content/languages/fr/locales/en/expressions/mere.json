@@ -1,0 +1,16 @@
+{
+  "expressionId": "mere",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "mother",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "mother",
+      "kind": "meaning"
+    }
+  ]
+}

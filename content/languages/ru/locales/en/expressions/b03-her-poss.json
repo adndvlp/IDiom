@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-her-poss",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "her",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "her",
+      "kind": "function"
+    }
+  ]
+}

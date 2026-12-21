@@ -1,0 +1,25 @@
+{
+  "expressionId": "kein-determiner-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ningún/ninguna",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ningún/ninguna",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[kaɪ̯n]",
+      "note": "Desliza de a a i en una sílaba.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

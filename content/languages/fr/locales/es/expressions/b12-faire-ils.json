@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-faire-ils",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ellos hacen",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ellos",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "hacen",
+      "kind": "meaning"
+    }
+  ]
+}

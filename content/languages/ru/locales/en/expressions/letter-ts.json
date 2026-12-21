@@ -1,0 +1,22 @@
+{
+  "expressionId": "letter-ts",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letter Ц / ц (name: цэ)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letter Ц / ц (name: цэ)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[tsɛ]",
+      "note": "IPA of the letter name; see the sound card for its contextual value."
+    }
+  ]
+}

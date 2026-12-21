@@ -1,0 +1,21 @@
+{
+  "expressionId": "b13-number-nonante",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ninety",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ninety",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Regional variant; see the card for its distribution."
+    }
+  ]
+}

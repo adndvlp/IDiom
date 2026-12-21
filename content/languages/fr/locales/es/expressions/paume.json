@@ -1,0 +1,16 @@
+{
+  "expressionId": "paume",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "palma de la mano",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "palma de la mano",
+      "kind": "meaning"
+    }
+  ]
+}

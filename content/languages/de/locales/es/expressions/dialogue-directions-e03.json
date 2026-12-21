@@ -1,0 +1,23 @@
+{
+  "expressionId": "dialogue-directions-e03",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¿Y después?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "y",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "entonces/después",
+      "kind": "meaning"
+    }
+  ]
+}

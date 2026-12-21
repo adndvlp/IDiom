@@ -1,0 +1,24 @@
+{
+  "id": "case-spelling-example-2",
+  "expressionIds": [
+    "b03-know-russian"
+  ],
+  "prerequisiteIds": [
+    "noun-cases-overview"
+  ],
+  "sourceIds": [
+    "gramota-accusative-animacy",
+    "gramota-morphology-noun",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-animate",
+    "mn-case-usage",
+    "mn-curricular-scope",
+    "mn-declension-charts",
+    "mn-glossary",
+    "mn-index",
+    "mn-phone"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,18 @@
+{
+  "id": "apology-example-2",
+  "expressionIds": [
+    "reaction-oy-sorry",
+    "no-problem"
+  ],
+  "prerequisiteIds": [
+    "interjections-overview"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "cornell-address",
+    "cornell-grammar",
+    "gramota-apology",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,21 @@
+{
+  "expressionId": "b12-pron-il",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "él",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "él",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Forma de cita; normalmente acompaña a un verbo."
+    }
+  ]
+}

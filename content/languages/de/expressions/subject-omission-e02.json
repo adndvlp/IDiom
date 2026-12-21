@@ -1,0 +1,52 @@
+{
+  "id": "subject-omission-e02",
+  "languageId": "de",
+  "text": "Komm bitte!",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[kɔm ˈbɪtə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Komm",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verb-form": "finite",
+        "person": "2",
+        "number": "singular",
+        "mood": "imperative"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "bitte",
+      "kind": "word",
+      "pos": "particle"
+    },
+    {
+      "id": "s4",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-order",
+    "ids-word-order",
+    "ids-b02-imperative",
+    "goethe-pronunciation"
+  ],
+  "register": "informal",
+  "synthesis": null
+}

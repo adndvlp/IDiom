@@ -1,0 +1,27 @@
+{
+  "id": "nasal-vowels-example-4",
+  "expressionIds": [
+    "bonjour",
+    "name-andre",
+    "age-22"
+  ],
+  "prerequisiteIds": [
+    "greet-and-ask-wellbeing",
+    "give-name",
+    "give-age",
+    "ipa-basics"
+  ],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation",
+    "pfc-pronunciation",
+    "utexas-nasal",
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "utexas-age"
+  ],
+  "revision": 1
+}

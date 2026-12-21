@@ -1,0 +1,16 @@
+{
+  "id": "noun-plural-x01",
+  "expressionIds": [
+    "noun-plural-e16"
+  ],
+  "prerequisiteIds": [
+    "nouns-overview",
+    "noun-gender"
+  ],
+  "sourceIds": [
+    "ids-b02-plural",
+    "ids-nouns",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,44 @@
+{
+  "id": "b03-green",
+  "languageId": "ru",
+  "text": "зелёный",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "zelënyj"
+    },
+    {
+      "system": "stress",
+      "value": "зелёный"
+    },
+    {
+      "system": "ipa",
+      "value": "[zʲɪˈlʲɵnɨj]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "зелёный",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "зелёный"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-accusative",
+    "mn-curricular-scope",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

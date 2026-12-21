@@ -1,0 +1,39 @@
+{
+  "id": "man-pronoun-e01",
+  "languageId": "de",
+  "text": "man",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[man]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "man",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "case": "nominative",
+        "function": "generic"
+      },
+      "lemmaId": "man-pronoun"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-pronouns",
+    "ids-b03-personal",
+    "ids-b03-reflexive",
+    "ids-b03-indefinite",
+    "ids-b03-dem-pronoun",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

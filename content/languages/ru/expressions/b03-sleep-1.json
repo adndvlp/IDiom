@@ -1,0 +1,45 @@
+{
+  "id": "b03-sleep-1",
+  "languageId": "ru",
+  "text": "сплю",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "splju"
+    },
+    {
+      "system": "stress",
+      "value": "сплю"
+    },
+    {
+      "system": "ipa",
+      "value": "[splʲu]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "сплю",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "aspect": "ipf",
+        "tense": "present",
+        "person": "1",
+        "number": "sg",
+        "lemma": "спать"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

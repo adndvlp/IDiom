@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-mexican",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Mexican man",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Mexican man",
+      "kind": "meaning"
+    }
+  ]
+}

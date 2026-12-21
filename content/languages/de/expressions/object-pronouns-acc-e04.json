@@ -1,0 +1,35 @@
+{
+  "id": "object-pronouns-acc-e04",
+  "languageId": "de",
+  "text": "ihn",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[iːn]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ihn",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "case": "accusative",
+        "gender": "masculine"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-grammar",
+    "ids-b02-acc",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

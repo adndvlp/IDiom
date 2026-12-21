@@ -1,0 +1,30 @@
+{
+  "id": "ask-directions-e02",
+  "languageId": "de",
+  "text": "links",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[lɪŋks]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "links",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "ids-b03-two-way",
+    "ids-b03-dative",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

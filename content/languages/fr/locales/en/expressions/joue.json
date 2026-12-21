@@ -1,0 +1,16 @@
+{
+  "expressionId": "joue",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "cheek",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cheek",
+      "kind": "meaning"
+    }
+  ]
+}

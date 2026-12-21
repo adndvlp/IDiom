@@ -1,0 +1,68 @@
+{
+  "id": "imperative-e09",
+  "languageId": "de",
+  "text": "Seien Sie ruhig!",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈzaɪ̯ən ziː ˈʁuːɪç]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Seien",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "mood": "subjunctive-i",
+        "function": "formal-directive",
+        "person": "3",
+        "number": "plural",
+        "verb-form": "finite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Sie",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nominative",
+        "politeness": "formal"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "ruhig",
+      "kind": "word",
+      "pos": "adjective"
+    },
+    {
+      "id": "s6",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-present",
+    "ids-b02-imperative",
+    "ids-b02-imperative-forms",
+    "goethe-pronunciation"
+  ],
+  "register": "formal",
+  "synthesis": null
+}

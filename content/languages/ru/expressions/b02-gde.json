@@ -1,0 +1,42 @@
+{
+  "id": "b02-gde",
+  "languageId": "ru",
+  "text": "где",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "gde"
+    },
+    {
+      "system": "stress",
+      "value": "где"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɡdʲe]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "где",
+      "kind": "word",
+      "pos": "adverb",
+      "features": {
+        "interrogative": "yes"
+      },
+      "lemmaId": "question-words"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

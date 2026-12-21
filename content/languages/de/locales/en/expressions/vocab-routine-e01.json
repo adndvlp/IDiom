@@ -1,0 +1,25 @@
+{
+  "expressionId": "vocab-routine-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "have breakfast",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "have breakfast",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈfʁyːʃtʏkən]",
+      "note": "Short front vowel with rounded lips.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

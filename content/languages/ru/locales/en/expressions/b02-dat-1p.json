@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-dat-1p",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "will give",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "will give",
+      "kind": "meaning"
+    }
+  ]
+}

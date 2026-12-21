@@ -1,0 +1,39 @@
+{
+  "expressionId": "ask-residence-neutral",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Where do you live?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "where",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3",
+        "s5",
+        "s7"
+      ],
+      "text": "question marker (no literal translation)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s9"
+      ],
+      "text": "you",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s11"
+      ],
+      "text": "live",
+      "kind": "meaning"
+    }
+  ]
+}

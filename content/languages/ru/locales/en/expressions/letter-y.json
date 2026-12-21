@@ -1,0 +1,22 @@
+{
+  "expressionId": "letter-y",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letter Ы / ы (name: ы)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letter Ы / ы (name: ы)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɨ]",
+      "note": "IPA of the letter name; see the sound card for its contextual value."
+    }
+  ]
+}

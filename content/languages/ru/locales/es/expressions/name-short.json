@@ -1,0 +1,28 @@
+{
+  "expressionId": "name-short",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Soy Anna.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "yo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "Anna",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "Cópula presente no expresada.",
+      "kind": "implicit"
+    }
+  ]
+}

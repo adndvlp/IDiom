@@ -1,0 +1,90 @@
+{
+  "id": "b13-cest-table",
+  "languageId": "fr",
+  "text": "C’est une table.",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/sɛ yn tabl/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "C’",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "role": "demonstrative"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "est",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      }
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "une",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "feminine",
+        "number": "singular",
+        "definiteness": "indefinite"
+      }
+    },
+    {
+      "id": "s5",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s6",
+      "text": "table",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s7",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-nouns",
+    "utexas-gender",
+    "academy-personne",
+    "oqlf-ipa",
+    "utexas-determiners",
+    "utexas-definite",
+    "utexas-indefinite",
+    "oqlf-elision",
+    "oqlf-liaison-required",
+    "utexas-subjects",
+    "utexas-verbs",
+    "utexas-cest"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

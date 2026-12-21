@@ -1,0 +1,16 @@
+{
+  "expressionId": "main",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "mano",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "mano",
+      "kind": "meaning"
+    }
+  ]
+}

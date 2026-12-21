@@ -1,0 +1,19 @@
+{
+  "id": "know-understand-example",
+  "expressionIds": [
+    "b02-p-i-know",
+    "b02-p-i-understand"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview"
+  ],
+  "sourceIds": [
+    "gramota-conjugation",
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1
+}

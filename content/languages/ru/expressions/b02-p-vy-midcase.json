@@ -1,0 +1,116 @@
+{
+  "id": "b02-p-vy-midcase",
+  "languageId": "ru",
+  "text": "Анна, Вы читаете?",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Anna, Vy čitaete?"
+    },
+    {
+      "system": "stress",
+      "value": "А́нна, Вы чита́ете?"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈanːə vɨ tɕɪˈtajɪtʲɪ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈanːə]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[vɨ]",
+      "segmentIds": [
+        "s4"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[tɕɪˈtajɪtʲɪ]",
+      "segmentIds": [
+        "s6"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Анна",
+      "kind": "word",
+      "pos": "proper-noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "function": "address"
+      }
+    },
+    {
+      "id": "s2",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "Вы",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "2",
+        "number": "pl",
+        "referent": "sg-polite",
+        "function": "subject"
+      },
+      "lemmaId": "second-person-plural"
+    },
+    {
+      "id": "s5",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s6",
+      "text": "читаете",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "2",
+        "number": "pl",
+        "lemma": "читать"
+      },
+      "lemmaId": "read-write"
+    },
+    {
+      "id": "s7",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-vy",
+    "jipa-russian",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "formal"
+}

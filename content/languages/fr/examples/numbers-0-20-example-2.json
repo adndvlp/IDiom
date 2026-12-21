@@ -1,0 +1,28 @@
+{
+  "id": "numbers-0-20-example-2",
+  "expressionIds": [
+    "b13-number-11",
+    "b13-number-12",
+    "b13-number-13",
+    "b13-number-14",
+    "b13-number-15",
+    "b13-number-16",
+    "b13-number-17",
+    "b13-number-18",
+    "b13-number-19",
+    "b13-number-20"
+  ],
+  "prerequisiteIds": [
+    "numbers-quantity-overview"
+  ],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa"
+  ],
+  "revision": 1
+}

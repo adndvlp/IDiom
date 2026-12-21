@@ -1,0 +1,45 @@
+{
+  "id": "b03-spaniard",
+  "languageId": "ru",
+  "text": "испанец",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ispanec"
+    },
+    {
+      "system": "stress",
+      "value": "испа́нец"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɪˈspanʲɪt͡s]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "испанец",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "anim",
+        "lemma": "испанец"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-muzei",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "museos",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "museos",
+      "kind": "meaning"
+    }
+  ]
+}

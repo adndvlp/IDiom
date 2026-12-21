@@ -1,0 +1,38 @@
+{
+  "id": "b03-tam",
+  "languageId": "ru",
+  "text": "там",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "tam"
+    },
+    {
+      "system": "stress",
+      "value": "там"
+    },
+    {
+      "system": "ipa",
+      "value": "[tam]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "там",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

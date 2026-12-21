@@ -1,0 +1,8 @@
+{
+  "exampleId": "accents-cedilla-example-1",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Acentos en nombres",
+  "explanation": "André y Léa llevan é; al escribir en mayúsculas conserva É."
+}

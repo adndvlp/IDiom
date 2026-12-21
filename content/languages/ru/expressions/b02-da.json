@@ -1,0 +1,38 @@
+{
+  "id": "b02-da",
+  "languageId": "ru",
+  "text": "да",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "da"
+    },
+    {
+      "system": "stress",
+      "value": "да"
+    },
+    {
+      "system": "ipa",
+      "value": "[da]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "да",
+      "kind": "word",
+      "pos": "particle"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

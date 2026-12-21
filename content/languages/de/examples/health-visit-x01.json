@@ -1,0 +1,18 @@
+{
+  "id": "health-visit-x01",
+  "expressionIds": [
+    "health-visit-e01"
+  ],
+  "prerequisiteIds": [
+    "daily-expressions-overview",
+    "vocab-health",
+    "verb-dative"
+  ],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "ids-b03-two-way",
+    "ids-b03-dative",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

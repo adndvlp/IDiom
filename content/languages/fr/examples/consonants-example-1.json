@@ -1,0 +1,15 @@
+{
+  "id": "consonants-example-1",
+  "expressionIds": [
+    "patte",
+    "batte"
+  ],
+  "prerequisiteIds": [
+    "ipa-basics"
+  ],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-consonants"
+  ],
+  "revision": 1
+}

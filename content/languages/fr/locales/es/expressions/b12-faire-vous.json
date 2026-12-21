@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-faire-vous",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "usted hace / ustedes hacen / vosotros hacéis",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "usted / ustedes / vosotros",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "hacen / hacéis",
+      "kind": "meaning"
+    }
+  ]
+}

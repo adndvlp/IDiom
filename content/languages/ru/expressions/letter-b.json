@@ -1,0 +1,30 @@
+{
+  "id": "letter-b",
+  "languageId": "ru",
+  "text": "б",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "b"
+    },
+    {
+      "system": "ipa",
+      "value": "[bɛ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "б",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-alphabet",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "vent",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "viento",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "viento",
+      "kind": "meaning"
+    }
+  ]
+}

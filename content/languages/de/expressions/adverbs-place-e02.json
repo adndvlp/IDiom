@@ -1,0 +1,29 @@
+{
+  "id": "adverbs-place-e02",
+  "languageId": "de",
+  "text": "dort",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[dɔʁt]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "dort",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-adverbs",
+    "ids-b02-adjectives",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

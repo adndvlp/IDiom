@@ -1,0 +1,41 @@
+{
+  "id": "word-nos",
+  "languageId": "ru",
+  "text": "нос",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "nos"
+    },
+    {
+      "system": "stress",
+      "value": "нос"
+    },
+    {
+      "system": "ipa",
+      "value": "[nos]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "нос",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

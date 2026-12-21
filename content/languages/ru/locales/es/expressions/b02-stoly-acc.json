@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-stoly-acc",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "mesas",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "mesas",
+      "kind": "meaning"
+    }
+  ]
+}

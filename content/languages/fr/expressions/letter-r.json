@@ -1,0 +1,28 @@
+{
+  "id": "letter-r",
+  "languageId": "fr",
+  "text": "R",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ɛʁ/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "R",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-alphabet",
+    "alphabet-crosscheck",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

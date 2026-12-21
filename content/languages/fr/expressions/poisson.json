@@ -1,0 +1,32 @@
+{
+  "id": "poisson",
+  "languageId": "fr",
+  "text": "poisson",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/pwasɔ̃/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "poisson",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-consonants"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,26 @@
+{
+  "id": "verb-government-example-2",
+  "expressionIds": [
+    "b03-see-you",
+    "b02-p-i-read-book"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "present-first",
+    "present-second",
+    "accusative-case"
+  ],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-like-government",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-case-usage",
+    "mn-conjugation",
+    "mn-index",
+    "mn-nominal",
+    "mn-phone-noun",
+    "tufs-likes"
+  ],
+  "revision": 1
+}

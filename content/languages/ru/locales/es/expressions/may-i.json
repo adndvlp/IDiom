@@ -1,0 +1,16 @@
+{
+  "expressionId": "may-i",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¿Se puede?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "se permite",
+      "kind": "meaning"
+    }
+  ]
+}

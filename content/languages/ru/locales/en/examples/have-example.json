@@ -1,0 +1,8 @@
+{
+  "exampleId": "have-example",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Example: У тебя есть книга? / У меня есть книга.",
+  "explanation": "У меня есть книга → У меня нет книги. Есть may be omitted when the point is a property rather than existence; do not remove it mechanically."
+}

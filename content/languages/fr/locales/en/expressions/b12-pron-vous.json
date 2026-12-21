@@ -1,0 +1,21 @@
+{
+  "expressionId": "b12-pron-vous",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "you",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "you",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Citation form; normally occurs with a verb."
+    }
+  ]
+}

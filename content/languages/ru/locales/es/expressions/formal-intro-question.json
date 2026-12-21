@@ -1,0 +1,42 @@
+{
+  "expressionId": "formal-intro-question",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¡Hola! ¿Cómo se llama usted?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hola (cortés)",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "cómo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s6"
+      ],
+      "text": "a usted / a ustedes",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s8"
+      ],
+      "text": "llaman",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "Sujeto humano inespecífico no expreso: «(ellos) llaman».",
+      "kind": "implicit"
+    }
+  ]
+}

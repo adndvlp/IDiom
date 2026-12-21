@@ -1,0 +1,21 @@
+{
+  "id": "first-person-singular-example-2",
+  "expressionIds": [
+    "speak-i"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview",
+    "subject-pronouns",
+    "elision"
+  ],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-pronouns",
+    "oqlf-ipa",
+    "oqlf-elision",
+    "tv5-final",
+    "tv5-verb-final",
+    "tv5-liaison"
+  ],
+  "revision": 1
+}

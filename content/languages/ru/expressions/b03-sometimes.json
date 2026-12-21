@@ -1,0 +1,38 @@
+{
+  "id": "b03-sometimes",
+  "languageId": "ru",
+  "text": "иногда",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "inogda"
+    },
+    {
+      "system": "stress",
+      "value": "иногда́"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɪnɐɡˈda]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "иногда",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "punctuation-basic-x02",
+  "expressionIds": [
+    "punctuation-basic-e02"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "alphabet"
+  ],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation",
+    "rat-punctuation"
+  ],
+  "revision": 1
+}

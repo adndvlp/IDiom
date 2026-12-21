@@ -1,0 +1,21 @@
+{
+  "expressionId": "b12-pron-ils",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ellos",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ellos",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Forma de cita; normalmente acompaña a un verbo."
+    }
+  ]
+}

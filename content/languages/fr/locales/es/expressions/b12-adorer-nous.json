@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-adorer-nous",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "nos encanta",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "nosotros / nosotras",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "nos encanta",
+      "kind": "meaning"
+    }
+  ]
+}

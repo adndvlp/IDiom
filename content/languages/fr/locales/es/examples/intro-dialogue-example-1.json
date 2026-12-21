@@ -1,0 +1,8 @@
+{
+  "exampleId": "intro-dialogue-example-1",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Primer encuentro: trato de usted",
+  "explanation": "A y B alternan turnos. A saluda (1); B responde y devuelve pregunta (2); A responde (3) y pregunta nombre (4); B se presenta (5); A pide deletreo (6); B deletrea (7); A pregunta edad (8); B responde (9); A pregunta residencia (10); B responde (11); A agradece y se despide (12–13). Situación ficticia de clase."
+}

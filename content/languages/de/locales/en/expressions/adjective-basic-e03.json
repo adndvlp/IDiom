@@ -1,0 +1,16 @@
+{
+  "expressionId": "adjective-basic-e03",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "old",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "old",
+      "kind": "meaning"
+    }
+  ]
+}

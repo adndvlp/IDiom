@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-etre-je",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "I am",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "I",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "am",
+      "kind": "meaning"
+    }
+  ]
+}

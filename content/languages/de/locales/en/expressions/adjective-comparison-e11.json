@@ -1,0 +1,25 @@
+{
+  "expressionId": "adjective-comparison-e11",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "larger",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "larger",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈɡʁøːsɐ]",
+      "note": "Close-mid front vowel with rounded lips.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

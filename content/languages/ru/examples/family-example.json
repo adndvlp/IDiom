@@ -1,0 +1,24 @@
+{
+  "id": "family-example",
+  "expressionIds": [
+    "b03-my-family",
+    "b03-my-sister",
+    "b03-my-brother"
+  ],
+  "prerequisiteIds": [
+    "thematic-vocabulary-overview"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-accusative-animacy",
+    "gramota-family-animacy",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-animate",
+    "mn-case-usage",
+    "mn-curricular-scope",
+    "mn-declension-charts",
+    "mn-glossary"
+  ],
+  "revision": 1
+}

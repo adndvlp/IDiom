@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-ugol",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ángulo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ángulo",
+      "kind": "meaning"
+    }
+  ]
+}

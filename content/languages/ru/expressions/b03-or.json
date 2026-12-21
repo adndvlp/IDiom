@@ -1,0 +1,37 @@
+{
+  "id": "b03-or",
+  "languageId": "ru",
+  "text": "или",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ili"
+    },
+    {
+      "system": "stress",
+      "value": "и́ли"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈilʲɪ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "или",
+      "kind": "word",
+      "pos": "conjunction"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-conjunctions",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

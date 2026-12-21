@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-aimer-il",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "le gusta",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "él",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "le gusta",
+      "kind": "meaning"
+    }
+  ]
+}

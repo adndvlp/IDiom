@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-e",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letra Е / е (nombre: е)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letra Е / е (nombre: е)",
+      "kind": "meaning"
+    }
+  ]
+}

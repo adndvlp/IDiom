@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-aller-vous",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "usted va / ustedes van / vosotros vais",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "usted / ustedes / vosotros",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "van / vais",
+      "kind": "meaning"
+    }
+  ]
+}

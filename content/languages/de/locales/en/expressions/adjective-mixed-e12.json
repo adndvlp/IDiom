@@ -1,0 +1,53 @@
+{
+  "expressionId": "adjective-mixed-e12",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "with my little dogs",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "with",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "my (dat.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "small",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "dogs",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈmaɪ̯nən]",
+      "note": "Glide from a to i in one syllable.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[ˈhʊndən]",
+      "note": "Short unstressed central vowel.",
+      "segmentIds": [
+        "s7"
+      ]
+    }
+  ]
+}

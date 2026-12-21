@@ -1,0 +1,38 @@
+{
+  "id": "b03-in-spanish",
+  "languageId": "ru",
+  "text": "по-испански",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "po-ispanski"
+    },
+    {
+      "system": "stress",
+      "value": "по-испа́нски"
+    },
+    {
+      "system": "ipa",
+      "value": "[pəɪˈspanskʲɪ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "по-испански",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

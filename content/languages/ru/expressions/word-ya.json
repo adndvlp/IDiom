@@ -1,0 +1,40 @@
+{
+  "id": "word-ya",
+  "languageId": "ru",
+  "text": "я",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ja"
+    },
+    {
+      "system": "stress",
+      "value": "я"
+    },
+    {
+      "system": "ipa",
+      "value": "[ja]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "я",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "1",
+        "number": "sg"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

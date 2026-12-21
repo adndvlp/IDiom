@@ -1,0 +1,25 @@
+{
+  "expressionId": "ask-directions-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "straight ahead",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "straight ahead",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɡəˌʁaːdəˈaʊ̯s]",
+      "note": "Glide from a to u in one syllable.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

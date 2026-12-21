@@ -1,0 +1,8 @@
+{
+  "exampleId": "romanization-example-3",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Reading: Я живу в Мексике.",
+  "explanation": "Transliteration preserves letters, not vowel reduction: moloko is not the pronunciation [məlɐˈko]. This is not ISO 9 or a passport standard."
+}

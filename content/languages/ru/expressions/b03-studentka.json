@@ -1,0 +1,44 @@
+{
+  "id": "b03-studentka",
+  "languageId": "ru",
+  "text": "студентка",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "studentka"
+    },
+    {
+      "system": "stress",
+      "value": "студе́нтка"
+    },
+    {
+      "system": "ipa",
+      "value": "[stʊˈdʲentkə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "студентка",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "anim",
+        "lemma": "студентка"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "fr",
+  "tag": "fr",
+  "voiceLocales": [
+    "fr-FR"
+  ],
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultReadingSystems": [
+    "ipa"
+  ],
+  "status": "draft",
+  "groupOrder": [
+    "hello-world",
+    "script-sounds",
+    "pronouns",
+    "verbs",
+    "nouns",
+    "determiners",
+    "numbers-quantity",
+    "sentences",
+    "interjections",
+    "daily-expressions",
+    "dialogues"
+  ],
+  "availableLocales": [
+    "es",
+    "en"
+  ]
+}

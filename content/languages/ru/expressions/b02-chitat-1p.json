@@ -1,0 +1,47 @@
+{
+  "id": "b02-chitat-1p",
+  "languageId": "ru",
+  "text": "читаем",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "čitaem"
+    },
+    {
+      "system": "stress",
+      "value": "чита́ем"
+    },
+    {
+      "system": "ipa",
+      "value": "[tɕɪˈtajɪm]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "читаем",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "1",
+        "number": "pl",
+        "lemma": "читать"
+      },
+      "lemmaId": "read-write"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

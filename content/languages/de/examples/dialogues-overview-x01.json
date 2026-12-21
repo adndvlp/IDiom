@@ -1,0 +1,19 @@
+{
+  "id": "dialogues-overview-x01",
+  "expressionIds": [
+    "ask-name-e01"
+  ],
+  "prerequisiteIds": [
+    "give-name",
+    "give-age",
+    "give-residence"
+  ],
+  "sourceIds": [
+    "goethe-a1-speaking",
+    "goethe-exams",
+    "cefr-cv-2020",
+    "goethe-a1-formulas",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,53 @@
+{
+  "id": "b12-avoir-tu",
+  "languageId": "fr",
+  "text": "Tu as",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ty a/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Tu",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "role": "subject"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "as",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-age"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

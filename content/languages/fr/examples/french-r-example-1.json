@@ -1,0 +1,17 @@
+{
+  "id": "french-r-example-1",
+  "expressionIds": [
+    "rue",
+    "roue"
+  ],
+  "prerequisiteIds": [
+    "consonants",
+    "vowels-i-u-ou"
+  ],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-consonants",
+    "pfc-pronunciation"
+  ],
+  "revision": 1
+}

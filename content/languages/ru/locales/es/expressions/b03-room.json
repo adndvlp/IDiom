@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-room",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "habitación",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "habitación",
+      "kind": "meaning"
+    }
+  ]
+}

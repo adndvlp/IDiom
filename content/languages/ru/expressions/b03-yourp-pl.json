@@ -1,0 +1,45 @@
+{
+  "id": "b03-yourp-pl",
+  "languageId": "ru",
+  "text": "ваши",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "vaši"
+    },
+    {
+      "system": "stress",
+      "value": "ва́ши"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈvaʂɨ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ваши",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nom",
+        "number": "pl",
+        "lemma": "ваш"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-vy",
+    "jipa-russian",
+    "mn-declension-charts",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

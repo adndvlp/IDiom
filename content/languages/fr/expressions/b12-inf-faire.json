@@ -1,0 +1,33 @@
+{
+  "id": "b12-inf-faire",
+  "languageId": "fr",
+  "text": "faire",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/fɛʁ/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "faire",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "infinitive"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-faire"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

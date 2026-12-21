@@ -1,0 +1,21 @@
+{
+  "id": "request-repeat-example-2",
+  "expressionIds": [
+    "b02-p-i-understand"
+  ],
+  "prerequisiteIds": [
+    "daily-expressions-overview"
+  ],
+  "sourceIds": [
+    "gramota-conjugation",
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-animate",
+    "mn-conjugation",
+    "mn-curricular-scope",
+    "mn-direction",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1
+}

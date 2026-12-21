@@ -1,0 +1,27 @@
+{
+  "id": "classroom-dialogue-example",
+  "expressionIds": [
+    "b03-understand-question",
+    "b02-p-i-dont-understand",
+    "b02-p-repeat-please",
+    "b02-p-i-understand"
+  ],
+  "prerequisiteIds": [
+    "dialogues-overview",
+    "order-food",
+    "preferences",
+    "ask-price"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-conjugation",
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-animate",
+    "mn-conjugation",
+    "mn-curricular-scope",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1
+}

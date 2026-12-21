@@ -1,0 +1,32 @@
+{
+  "expressionId": "adjective-comparison-e06",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "fastest",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "superlative marker",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "fastest",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈʃnɛlstən]",
+      "note": "Voiceless sh sound.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

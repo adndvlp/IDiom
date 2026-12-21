@@ -1,0 +1,22 @@
+{
+  "expressionId": "word-myl",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "he washed / was washing",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "he washed / was washing",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[mɨl]",
+      "note": "Retract the tongue relative to ee without rounding the lips."
+    }
+  ]
+}

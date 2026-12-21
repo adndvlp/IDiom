@@ -1,0 +1,17 @@
+{
+  "id": "vocab-health-x02",
+  "expressionIds": [
+    "vocab-health-e16"
+  ],
+  "prerequisiteIds": [
+    "thematic-vocabulary-overview",
+    "case-dative",
+    "noun-plural"
+  ],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "ids-b03-dative",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

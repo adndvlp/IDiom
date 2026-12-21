@@ -1,0 +1,16 @@
+{
+  "expressionId": "vocab-identity-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Mexico",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Mexico",
+      "kind": "meaning"
+    }
+  ]
+}

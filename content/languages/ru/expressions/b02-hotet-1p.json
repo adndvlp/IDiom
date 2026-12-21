@@ -1,0 +1,47 @@
+{
+  "id": "b02-hotet-1p",
+  "languageId": "ru",
+  "text": "хотим",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "xotim"
+    },
+    {
+      "system": "stress",
+      "value": "хоти́м"
+    },
+    {
+      "system": "ipa",
+      "value": "[xɐˈtʲim]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "хотим",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "1",
+        "number": "pl",
+        "lemma": "хотеть"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

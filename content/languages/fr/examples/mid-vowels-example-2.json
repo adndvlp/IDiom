@@ -1,0 +1,18 @@
+{
+  "id": "mid-vowels-example-2",
+  "expressionIds": [
+    "paume",
+    "pomme"
+  ],
+  "prerequisiteIds": [
+    "ipa-basics"
+  ],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation",
+    "pfc-pronunciation",
+    "utexas-mid"
+  ],
+  "revision": 1
+}

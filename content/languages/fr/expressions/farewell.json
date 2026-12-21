@@ -1,0 +1,58 @@
+{
+  "id": "farewell",
+  "languageId": "fr",
+  "text": "Au revoir !",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/o ʁəvwaʁ/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Au",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "contraction": "a-le"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "revoir",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "infinitive"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

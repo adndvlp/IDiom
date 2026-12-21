@@ -1,0 +1,44 @@
+{
+  "expressionId": "b13-slowly",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¿Puede hablar más despacio?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1-a"
+      ],
+      "text": "puede / pueden",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s1-b"
+      ],
+      "text": "usted / ustedes",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "hablar",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "más",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "despacio",
+      "kind": "meaning"
+    }
+  ]
+}

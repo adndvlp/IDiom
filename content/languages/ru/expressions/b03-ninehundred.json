@@ -1,0 +1,42 @@
+{
+  "id": "b03-ninehundred",
+  "languageId": "ru",
+  "text": "девятьсот",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "devjatʹsot"
+    },
+    {
+      "system": "stress",
+      "value": "девятьсо́т"
+    },
+    {
+      "system": "ipa",
+      "value": "[dʲɪvʲɪt͡sˈsot]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "девятьсот",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

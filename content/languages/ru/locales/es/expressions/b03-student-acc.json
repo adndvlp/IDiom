@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-student-acc",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "al estudiante",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "al estudiante",
+      "kind": "meaning"
+    }
+  ]
+}

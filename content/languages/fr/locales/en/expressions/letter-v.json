@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-v",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "letter V",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letter V",
+      "kind": "meaning"
+    }
+  ]
+}

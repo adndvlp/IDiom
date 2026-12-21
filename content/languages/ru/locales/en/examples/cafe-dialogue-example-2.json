@@ -1,0 +1,8 @@
+{
+  "exampleId": "cafe-dialogue-example-2",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Example: Сколько стоит чай? / Сто рублей.",
+  "explanation": "Main example turns: staff greet and offer options; customer selects, orders salad and asks its price; staff reply; customer requests the bill. Prices are fictional."
+}

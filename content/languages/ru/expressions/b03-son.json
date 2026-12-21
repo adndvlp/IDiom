@@ -1,0 +1,45 @@
+{
+  "id": "b03-son",
+  "languageId": "ru",
+  "text": "сын",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "syn"
+    },
+    {
+      "system": "stress",
+      "value": "сын"
+    },
+    {
+      "system": "ipa",
+      "value": "[sɨn]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "сын",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "anim",
+        "lemma": "сын"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-family-animacy",
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

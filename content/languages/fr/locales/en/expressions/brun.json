@@ -1,0 +1,24 @@
+{
+  "expressionId": "brun",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "brown",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "brown",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Let air pass through the nose without adding a final n."
+    },
+    {
+      "text": "This reading retains /œ̃/. In much of France /bʁɛ̃/ is also heard."
+    }
+  ]
+}

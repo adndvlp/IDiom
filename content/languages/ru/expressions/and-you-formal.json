@@ -1,0 +1,70 @@
+{
+  "id": "and-you-formal",
+  "languageId": "ru",
+  "text": "А у вас?",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "A u vas?"
+    },
+    {
+      "system": "stress",
+      "value": "А у вас?"
+    },
+    {
+      "system": "ipa",
+      "value": "[a u vas]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "А",
+      "kind": "word",
+      "pos": "conjunction"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "у",
+      "kind": "word",
+      "pos": "adposition"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "вас",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "gen",
+        "person": "2",
+        "number": "pl"
+      }
+    },
+    {
+      "id": "s6",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian",
+    "cornell-address"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "formal"
+}

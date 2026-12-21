@@ -1,0 +1,93 @@
+{
+  "id": "formal-intro-question",
+  "languageId": "ru",
+  "text": "Здравствуйте! Как вас зовут?",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Zdravstvujte! Kak vas zovut?"
+    },
+    {
+      "system": "stress",
+      "value": "Здра́вствуйте! Как вас зову́т?"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈzdrastvʊjtʲɪ ‖ kak vas zɐˈvut]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Здравствуйте",
+      "kind": "word",
+      "pos": "interjection"
+    },
+    {
+      "id": "s2",
+      "text": "!",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "Как",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s5",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s6",
+      "text": "вас",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "acc",
+        "person": "2",
+        "number": "pl"
+      }
+    },
+    {
+      "id": "s7",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s8",
+      "text": "зовут",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "tense": "present",
+        "person": "3",
+        "number": "pl",
+        "aspect": "impf"
+      }
+    },
+    {
+      "id": "s9",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian",
+    "gramota-greeting",
+    "cornell-address"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "formal"
+}

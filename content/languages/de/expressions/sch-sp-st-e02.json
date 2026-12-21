@@ -1,0 +1,33 @@
+{
+  "id": "sch-sp-st-e02",
+  "languageId": "de",
+  "text": "Spiel",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ʃpiːl]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Spiel",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

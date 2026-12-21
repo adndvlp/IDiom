@@ -1,0 +1,16 @@
+{
+  "expressionId": "temps",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "time",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "time",
+      "kind": "meaning"
+    }
+  ]
+}

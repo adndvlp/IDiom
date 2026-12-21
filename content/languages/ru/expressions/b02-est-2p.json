@@ -1,0 +1,49 @@
+{
+  "id": "b02-est-2p",
+  "languageId": "ru",
+  "text": "едите",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "edite"
+    },
+    {
+      "system": "stress",
+      "value": "еди́те"
+    },
+    {
+      "system": "ipa",
+      "value": "[jɪˈdʲitʲɪ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "едите",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "2",
+        "number": "pl",
+        "lemma": "есть"
+      },
+      "lemmaId": "eat"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-aspect",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

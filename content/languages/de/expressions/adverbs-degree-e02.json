@@ -1,0 +1,40 @@
+{
+  "id": "adverbs-degree-e02",
+  "languageId": "de",
+  "text": "ziemlich warm",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈt͡siːmlɪç vaʁm]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ziemlich",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "warm",
+      "kind": "word",
+      "pos": "adjective"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-adverbs",
+    "ids-b03-comparison",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

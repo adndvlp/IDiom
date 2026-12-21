@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-chitat-2s",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "lees",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "lees",
+      "kind": "meaning"
+    }
+  ]
+}

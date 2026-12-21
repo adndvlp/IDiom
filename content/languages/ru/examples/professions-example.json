@@ -1,0 +1,20 @@
+{
+  "id": "professions-example",
+  "expressionIds": [
+    "b03-he-teacher",
+    "b03-mom-teacher",
+    "b03-dad-engineer"
+  ],
+  "prerequisiteIds": [
+    "thematic-vocabulary-overview"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-family-animacy",
+    "jipa-russian",
+    "mn-animate",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1
+}

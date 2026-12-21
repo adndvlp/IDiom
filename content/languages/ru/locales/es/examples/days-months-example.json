@@ -1,0 +1,8 @@
+{
+  "exampleId": "days-months-example",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Ejemplo: Сегодня понедельник. / Завтра вторник.",
+  "explanation": "Сегодня понедельник. Завтра вторник. Ahora reconoce los nombres en nominativo; los meses en fechas llevan otras formas."
+}

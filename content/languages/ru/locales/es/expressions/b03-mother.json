@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-mother",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "madre",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "madre",
+      "kind": "meaning"
+    }
+  ]
+}

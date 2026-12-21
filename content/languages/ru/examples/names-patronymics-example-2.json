@@ -1,0 +1,21 @@
+{
+  "id": "names-patronymics-example-2",
+  "expressionIds": [
+    "b02-p-name-ivan",
+    "b02-p-name-anna"
+  ],
+  "prerequisiteIds": [
+    "nouns-overview"
+  ],
+  "sourceIds": [
+    "cornell-patronymics",
+    "gramota-morphology-noun",
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,25 @@
+{
+  "expressionId": "noun-suffixes-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "flat",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "apartment",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈvoːnʊŋ]",
+      "note": "Velar nasal: do not add a final g.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

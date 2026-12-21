@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-cheloveka",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "a una persona",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "a una persona",
+      "kind": "meaning"
+    }
+  ]
+}

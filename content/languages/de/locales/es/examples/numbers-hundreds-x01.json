@@ -1,0 +1,8 @@
+{
+  "exampleId": "numbers-hundreds-x01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Eso cuesta doscientos euros.",
+  "explanation": "100 = hundert/einhundert, 101 = hunderteins/einhunderteins; 1 000 = tausend/eintausend; 1 000 000 = eine Million, 2 000 000 = zwei Millionen. Las palabras cardinales inferiores a un millón se escriben juntas; ein no lleva -s ante hundert/tausend."
+}

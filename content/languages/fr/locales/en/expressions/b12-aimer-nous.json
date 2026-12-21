@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-aimer-nous",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "we like",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "we",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "like",
+      "kind": "meaning"
+    }
+  ]
+}

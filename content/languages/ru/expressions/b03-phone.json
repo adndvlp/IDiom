@@ -1,0 +1,45 @@
+{
+  "id": "b03-phone",
+  "languageId": "ru",
+  "text": "телефон",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "telefon"
+    },
+    {
+      "system": "stress",
+      "value": "телефо́н"
+    },
+    {
+      "system": "ipa",
+      "value": "[tʲɪlʲɪˈfon]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "телефон",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "телефон"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-animate",
+    "mn-curricular-scope",
+    "mn-direction",
+    "mn-phone-noun"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

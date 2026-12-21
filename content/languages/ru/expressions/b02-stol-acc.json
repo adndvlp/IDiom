@@ -1,0 +1,44 @@
+{
+  "id": "b02-stol-acc",
+  "languageId": "ru",
+  "text": "стол",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "stol"
+    },
+    {
+      "system": "stress",
+      "value": "стол"
+    },
+    {
+      "system": "ipa",
+      "value": "[stol]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "стол",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "acc",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inan"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

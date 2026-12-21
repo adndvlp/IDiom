@@ -1,0 +1,38 @@
+{
+  "id": "b03-domoj",
+  "languageId": "ru",
+  "text": "домой",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "domoj"
+    },
+    {
+      "system": "stress",
+      "value": "домо́й"
+    },
+    {
+      "system": "ipa",
+      "value": "[dɐˈmoj]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "домой",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

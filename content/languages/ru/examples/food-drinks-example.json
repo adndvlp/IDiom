@@ -1,0 +1,17 @@
+{
+  "id": "food-drinks-example",
+  "expressionIds": [
+    "b03-eat-salad",
+    "b03-drink-juice"
+  ],
+  "prerequisiteIds": [
+    "thematic-vocabulary-overview"
+  ],
+  "sourceIds": [
+    "gramota-coffee",
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1
+}

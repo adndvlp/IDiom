@@ -1,0 +1,42 @@
+{
+  "id": "b03-rest",
+  "languageId": "ru",
+  "text": "отдыхать",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "otdyxatʹ"
+    },
+    {
+      "system": "stress",
+      "value": "отдыха́ть"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐdːɨˈxatʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "отдыхать",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "inf",
+        "aspect": "ipf",
+        "lemma": "отдыхать"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

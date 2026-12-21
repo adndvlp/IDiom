@@ -1,0 +1,21 @@
+{
+  "expressionId": "lit",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "bed",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "bed",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Raise the front of the tongue and keep the lips unrounded."
+    }
+  ]
+}

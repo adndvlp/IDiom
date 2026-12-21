@@ -1,0 +1,33 @@
+{
+  "id": "numbers-zero-twenty-e01",
+  "languageId": "de",
+  "text": "null",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[nʊl]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "null",
+      "kind": "word",
+      "pos": "numeral"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-cardinal",
+    "rat-orthography-2024",
+    "goethe-exams",
+    "goethe-a1-speaking",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

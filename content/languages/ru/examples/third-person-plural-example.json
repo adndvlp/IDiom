@@ -1,0 +1,19 @@
+{
+  "id": "third-person-plural-example",
+  "expressionIds": [
+    "b02-p-they-students",
+    "b02-p-they-read"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1
+}

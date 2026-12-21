@@ -1,0 +1,20 @@
+{
+  "id": "mid-vowels-example-3",
+  "expressionIds": [
+    "jeune-fast",
+    "jeune",
+    "deux",
+    "peur"
+  ],
+  "prerequisiteIds": [
+    "ipa-basics"
+  ],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation",
+    "pfc-pronunciation",
+    "utexas-mid"
+  ],
+  "revision": 1
+}

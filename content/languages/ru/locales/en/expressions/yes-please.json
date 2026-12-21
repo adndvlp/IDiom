@@ -1,0 +1,23 @@
+{
+  "expressionId": "yes-please",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Yes, go ahead.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "yes",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "go ahead",
+      "kind": "function"
+    }
+  ]
+}

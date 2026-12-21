@@ -1,0 +1,8 @@
+{
+  "exampleId": "no-articles-example",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Example: Я читаю книгу.",
+  "explanation": "Книга can mean a book, the book or book depending on context; do not automatically add один or этот."
+}

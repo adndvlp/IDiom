@@ -1,0 +1,46 @@
+{
+  "id": "b03-thousand",
+  "languageId": "ru",
+  "text": "тысяча",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "tysjača"
+    },
+    {
+      "system": "stress",
+      "value": "ты́сяча"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈtɨsʲɪtɕə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "тысяча",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal",
+        "gender": "fem",
+        "case": "nom",
+        "number": "sg",
+        "lemma": "тысяча"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

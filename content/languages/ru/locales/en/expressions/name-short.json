@@ -1,0 +1,28 @@
+{
+  "expressionId": "name-short",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "I'm Anna.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "I",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "Anna",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "Present-tense copula not overtly expressed.",
+      "kind": "implicit"
+    }
+  ]
+}

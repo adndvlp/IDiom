@@ -1,0 +1,20 @@
+{
+  "id": "punctuation-basic-example-2",
+  "expressionIds": [
+    "comma-address",
+    "identity-dash"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "cornell-address",
+    "cornell-grammar",
+    "cornell-location",
+    "gramota-vocative",
+    "intonation-meyer",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

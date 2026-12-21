@@ -1,0 +1,44 @@
+{
+  "id": "b03-that-f",
+  "languageId": "ru",
+  "text": "та",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ta"
+    },
+    {
+      "system": "stress",
+      "value": "та"
+    },
+    {
+      "system": "ipa",
+      "value": "[ta]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "та",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "lemma": "тот"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

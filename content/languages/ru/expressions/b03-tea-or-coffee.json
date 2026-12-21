@@ -1,0 +1,103 @@
+{
+  "id": "b03-tea-or-coffee",
+  "languageId": "ru",
+  "text": "Чай или кофе?",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Čaj ili kofe?"
+    },
+    {
+      "system": "stress",
+      "value": "Чай и́ли ко́фе?"
+    },
+    {
+      "system": "ipa",
+      "value": "[tɕaj ˈilʲɪ ˈkofʲɪ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[tɕaj]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈilʲɪ]",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈkofʲɪ]",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Чай",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "acc",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inan",
+        "function": "direct-object"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "или",
+      "kind": "word",
+      "pos": "conjunction"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "кофе",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "acc",
+        "gender": "masc",
+        "number": "sg",
+        "declension": "indeclinable",
+        "function": "direct-object"
+      }
+    },
+    {
+      "id": "s6",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "jipa-russian",
+    "mn-animate",
+    "mn-conjunctions",
+    "mn-curricular-scope",
+    "mn-direction",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

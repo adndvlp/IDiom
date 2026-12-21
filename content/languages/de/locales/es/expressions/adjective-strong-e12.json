@@ -1,0 +1,46 @@
+{
+  "expressionId": "adjective-strong-e12",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "con manzanas frescas",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "con",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "fresco",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "manzanas",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈfʁɪʃən]",
+      "note": "Fricción sorda como sh.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[ˈɛp͡fəln]",
+      "note": "Une p y f sin vocal intermedia.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

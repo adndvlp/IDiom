@@ -1,0 +1,41 @@
+{
+  "id": "word-sad",
+  "languageId": "ru",
+  "text": "сад",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "sad"
+    },
+    {
+      "system": "stress",
+      "value": "сад"
+    },
+    {
+      "system": "ipa",
+      "value": "[sat]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "сад",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

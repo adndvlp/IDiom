@@ -1,0 +1,25 @@
+{
+  "expressionId": "aspiration-e03",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "deporte",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "deporte",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ʃpɔʁt]",
+      "note": "Fricción sorda como sh.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

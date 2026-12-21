@@ -1,0 +1,25 @@
+{
+  "expressionId": "inseparable-verbs-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "visit",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "visit",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[bəˈzuːxən]",
+      "note": "Voiceless velar friction, like Scottish loch.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

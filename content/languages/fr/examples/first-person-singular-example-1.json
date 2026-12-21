@@ -1,0 +1,28 @@
+{
+  "id": "first-person-singular-example-1",
+  "expressionIds": [
+    "name-andre",
+    "age-22",
+    "residence-lyon"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview",
+    "subject-pronouns",
+    "elision",
+    "give-name",
+    "give-age",
+    "give-residence"
+  ],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-pronouns",
+    "oqlf-ipa",
+    "oqlf-elision",
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-age",
+    "tv5-places"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,22 @@
+{
+  "id": "personal-accusative-example",
+  "expressionIds": [
+    "b03-see-me",
+    "b03-see-you"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview",
+    "personal-nominative",
+    "accusative-case"
+  ],
+  "sourceIds": [
+    "gramota-like-government",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-case-usage",
+    "mn-conjugation",
+    "mn-phone-noun",
+    "tufs-likes"
+  ],
+  "revision": 1
+}

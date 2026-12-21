@@ -1,0 +1,83 @@
+{
+  "id": "b03-price-answer",
+  "languageId": "ru",
+  "text": "Сто рублей.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Sto rublej."
+    },
+    {
+      "system": "stress",
+      "value": "Сто рубле́й."
+    },
+    {
+      "system": "ipa",
+      "value": "[sto rʊˈblʲej]"
+    },
+    {
+      "system": "ipa",
+      "value": "[sto]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[rʊˈblʲej]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Сто",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "рублей",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "gen",
+        "number": "pl",
+        "gender": "masc",
+        "lemma": "рубль",
+        "function": "counted-entity"
+      }
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-animate",
+    "mn-curricular-scope",
+    "mn-direction",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

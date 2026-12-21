@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-rest",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "rest",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "rest",
+      "kind": "meaning"
+    }
+  ]
+}

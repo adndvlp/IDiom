@@ -1,0 +1,28 @@
+{
+  "id": "alphabet-e15",
+  "languageId": "de",
+  "text": "O",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[oː]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "O",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

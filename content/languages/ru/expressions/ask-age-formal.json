@@ -1,0 +1,80 @@
+{
+  "id": "ask-age-formal",
+  "languageId": "ru",
+  "text": "Сколько вам лет?",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Skolʹko vam let?"
+    },
+    {
+      "system": "stress",
+      "value": "Ско́лько вам лет?"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈskolʲkə vam lʲet]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Сколько",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "function": "interrogative-quantity"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "вам",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "dat",
+        "person": "2",
+        "number": "pl"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "лет",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "gen",
+        "number": "pl",
+        "gender": "masc"
+      }
+    },
+    {
+      "id": "s6",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian",
+    "cornell-address",
+    "cornell-age",
+    "cornell-numerals"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "formal"
+}

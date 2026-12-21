@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-khor",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "choir",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "choir",
+      "kind": "meaning"
+    }
+  ]
+}

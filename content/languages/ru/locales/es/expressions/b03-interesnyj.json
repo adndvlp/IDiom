@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-interesnyj",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "interesante",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "interesante",
+      "kind": "meaning"
+    }
+  ]
+}

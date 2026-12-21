@@ -1,0 +1,55 @@
+{
+  "id": "congratulations-e01",
+  "languageId": "de",
+  "text": "Alles Gute!",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈaləs ˈɡuːtə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Alles",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "accusative",
+        "number": "singular",
+        "gender": "neuter"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Gute",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "function": "nominalized",
+        "case": "accusative",
+        "gender": "neuter",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s4",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,26 @@
+{
+  "id": "determiners-overview-example-1",
+  "expressionIds": [
+    "b13-jai-livre",
+    "b13-livre-ici"
+  ],
+  "prerequisiteIds": [
+    "noun-gender",
+    "have"
+  ],
+  "sourceIds": [
+    "utexas-determiners",
+    "utexas-definite",
+    "utexas-indefinite",
+    "oqlf-elision",
+    "oqlf-liaison-required",
+    "oqlf-ipa",
+    "utexas-nouns",
+    "utexas-gender",
+    "academy-personne",
+    "utexas-subjects",
+    "utexas-verbs",
+    "utexas-cest"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,24 @@
+{
+  "id": "adjective-hard-soft-example-3",
+  "expressionIds": [
+    "b03-new-tables",
+    "b03-blue-books"
+  ],
+  "prerequisiteIds": [
+    "adjectives-overview",
+    "adjective-gender"
+  ],
+  "sourceIds": [
+    "gramota-accusative-animacy",
+    "gramota-morphology-noun",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-animate",
+    "mn-case-usage",
+    "mn-curricular-scope",
+    "mn-declension-charts",
+    "mn-index"
+  ],
+  "revision": 1
+}

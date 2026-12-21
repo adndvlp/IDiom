@@ -1,0 +1,45 @@
+{
+  "expressionId": "reply-formal",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Bien, gracias. ¿Y usted?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1",
+        "s3"
+      ],
+      "text": "fórmula de bienestar: literalmente «eso va»",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "bien",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s8"
+      ],
+      "text": "gracias",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s11"
+      ],
+      "text": "y",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s13"
+      ],
+      "text": "usted",
+      "kind": "function"
+    }
+  ]
+}

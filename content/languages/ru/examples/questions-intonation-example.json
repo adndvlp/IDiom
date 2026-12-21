@@ -1,0 +1,18 @@
+{
+  "id": "questions-intonation-example",
+  "expressionIds": [
+    "b02-p-reads-statement",
+    "b02-p-reads-question"
+  ],
+  "prerequisiteIds": [
+    "polarity-questions-overview"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,23 @@
+{
+  "expressionId": "reply-yes",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Yes, thank you.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "yes",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "thanks",
+      "kind": "meaning"
+    }
+  ]
+}

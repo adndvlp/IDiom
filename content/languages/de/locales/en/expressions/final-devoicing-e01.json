@@ -1,0 +1,25 @@
+{
+  "expressionId": "final-devoicing-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "days",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "days",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈtaːɡə]",
+      "note": "Short unstressed central vowel, like the first vowel of about.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

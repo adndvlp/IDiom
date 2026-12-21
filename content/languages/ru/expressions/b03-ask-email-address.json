@@ -1,0 +1,175 @@
+{
+  "id": "b03-ask-email-address",
+  "languageId": "ru",
+  "text": "Какой у вас адрес электронной почты?",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Kakoj u vas adres èlektronnoj počty?"
+    },
+    {
+      "system": "stress",
+      "value": "Како́й у вас а́дрес электро́нной по́чты?"
+    },
+    {
+      "system": "ipa",
+      "value": "[kɐˈkoj ʊ vas ˈadrʲɪs ɪlʲɪkˈtronːəj ˈpotɕtɨ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[kɐˈkoj]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ʊ]",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[vas]",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈadrʲɪs]",
+      "segmentIds": [
+        "s7"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ɪlʲɪkˈtronːəj]",
+      "segmentIds": [
+        "s9"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈpotɕtɨ]",
+      "segmentIds": [
+        "s11"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Какой",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "какой"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "у",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "government": "gen"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "вас",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "gen",
+        "person": "2",
+        "number": "pl",
+        "function": "possessor"
+      },
+      "lemmaId": "second-person-plural"
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "адрес",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "адрес"
+      }
+    },
+    {
+      "id": "s8",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s9",
+      "text": "электронной",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "gen",
+        "gender": "fem",
+        "number": "sg",
+        "lemma": "электронный"
+      }
+    },
+    {
+      "id": "s10",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s11",
+      "text": "почты",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "gen",
+        "gender": "fem",
+        "number": "sg",
+        "lemma": "почта"
+      }
+    },
+    {
+      "id": "s12",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-animate",
+    "mn-curricular-scope",
+    "mn-direction",
+    "mn-phone-noun"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "formal"
+}

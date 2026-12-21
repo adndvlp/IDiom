@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-october",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "octubre",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "octubre",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "expressionId": "ask-name-formal",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "What's your name?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "how",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "you (object)",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "call",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "Unspecified human subject: “(they) call.”",
+      "kind": "implicit"
+    }
+  ]
+}

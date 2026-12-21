@@ -1,0 +1,33 @@
+{
+  "id": "vocab-health-e13",
+  "languageId": "de",
+  "text": "Schnupfen",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈʃnʊp͡fən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Schnupfen",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "ids-b03-dative",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,22 @@
+{
+  "id": "first-person-plural-example-2",
+  "expressionIds": [
+    "b12-nous-sommes-prets",
+    "b12-on-est-prets"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview",
+    "subject-pronouns"
+  ],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-pronouns",
+    "oqlf-ipa",
+    "oqlf-on",
+    "utexas-etre",
+    "utexas-cest",
+    "utexas-impersonal",
+    "utexas-aller"
+  ],
+  "revision": 1
+}

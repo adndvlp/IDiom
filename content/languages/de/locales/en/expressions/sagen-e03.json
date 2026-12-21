@@ -1,0 +1,25 @@
+{
+  "expressionId": "sagen-e03",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "to tell, narrate",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "tell",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɛɐ̯ˈt͡sɛːlən]",
+      "note": "Start with t and release directly into s, as one sound.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

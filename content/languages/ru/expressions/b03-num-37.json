@@ -1,0 +1,70 @@
+{
+  "id": "b03-num-37",
+  "languageId": "ru",
+  "text": "Тридцать семь",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Tridcatʹ semʹ"
+    },
+    {
+      "system": "stress",
+      "value": "Три́дцать семь"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈtrʲit͡sətʲ sʲemʲ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈtrʲit͡sətʲ]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[sʲemʲ]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Тридцать",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "семь",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

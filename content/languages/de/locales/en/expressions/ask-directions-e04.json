@@ -1,0 +1,46 @@
+{
+  "expressionId": "ask-directions-e04",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "at the intersection",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "at/by",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "the (dat.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "intersection",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[deːɐ̯]",
+      "note": "Central vowel of vocalized r.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[ˈkʁɔʏ̯t͡sʊŋ]",
+      "note": "Velar nasal: do not add a final g.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

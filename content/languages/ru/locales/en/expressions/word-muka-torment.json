@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-muka-torment",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "torment",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "torment",
+      "kind": "meaning"
+    }
+  ]
+}

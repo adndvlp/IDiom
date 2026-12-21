@@ -1,0 +1,17 @@
+{
+  "id": "third-person-feminine-example",
+  "expressionIds": [
+    "b02-p-she-student",
+    "b02-p-she-works"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "jipa-russian",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1
+}

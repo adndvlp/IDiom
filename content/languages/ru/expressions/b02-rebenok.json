@@ -1,0 +1,44 @@
+{
+  "id": "b02-rebenok",
+  "languageId": "ru",
+  "text": "ребёнок",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "rebënok"
+    },
+    {
+      "system": "stress",
+      "value": "ребёнок"
+    },
+    {
+      "system": "ipa",
+      "value": "[rʲɪˈbʲonək]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ребёнок",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "anim"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "b02-est-exist",
+  "languageId": "ru",
+  "text": "есть",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "estʹ"
+    },
+    {
+      "system": "stress",
+      "value": "есть"
+    },
+    {
+      "system": "ipa",
+      "value": "[jesʲtʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "есть",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "lemma": "быть",
+        "tense": "present",
+        "function": "existential"
+      },
+      "lemmaId": "byt"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

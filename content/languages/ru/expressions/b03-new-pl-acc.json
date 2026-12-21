@@ -1,0 +1,46 @@
+{
+  "id": "b03-new-pl-acc",
+  "languageId": "ru",
+  "text": "новые",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "novye"
+    },
+    {
+      "system": "stress",
+      "value": "но́вые"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈnovɨjɪ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "новые",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "acc",
+        "number": "pl",
+        "animacy": "inan",
+        "lemma": "новый"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-accusative",
+    "mn-curricular-scope",
+    "mn-declension-charts",
+    "mn-index",
+    "mn-phone-noun"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

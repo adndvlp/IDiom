@@ -1,0 +1,18 @@
+{
+  "id": "noun-gender-patterns-x01",
+  "expressionIds": [
+    "noun-gender-patterns-e06"
+  ],
+  "prerequisiteIds": [
+    "nouns-overview",
+    "noun-gender"
+  ],
+  "sourceIds": [
+    "ids-nouns",
+    "ids-b02-plural",
+    "ids-b03-gender",
+    "ids-b02-mass",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

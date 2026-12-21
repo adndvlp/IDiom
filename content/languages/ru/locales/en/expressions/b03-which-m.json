@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-which-m",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "what / which",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "what / which",
+      "kind": "function"
+    }
+  ]
+}

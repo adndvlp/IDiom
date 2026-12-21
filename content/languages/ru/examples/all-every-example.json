@@ -1,0 +1,19 @@
+{
+  "id": "all-every-example",
+  "expressionIds": [
+    "b03-all-books",
+    "b03-whole-day"
+  ],
+  "prerequisiteIds": [
+    "determiners-overview"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-case-usage",
+    "mn-demonstrative",
+    "mn-direction",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-university",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "universidad",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "universidad",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "b03-help-please",
+  "languageId": "ru",
+  "text": "Помогите, пожалуйста.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Pomogite, požalujsta."
+    },
+    {
+      "system": "stress",
+      "value": "Помоги́те, пожа́луйста."
+    },
+    {
+      "system": "ipa",
+      "value": "[pəməˈɡʲitʲɪ pɐˈʐalʊstə]"
+    },
+    {
+      "system": "ipa",
+      "value": "[pəməˈɡʲitʲɪ]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[pɐˈʐalʊstə]",
+      "segmentIds": [
+        "s4"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Помогите",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "imp",
+        "aspect": "pf",
+        "person": "2",
+        "number": "pl",
+        "lemma": "помочь"
+      }
+    },
+    {
+      "id": "s2",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "пожалуйста",
+      "kind": "word",
+      "pos": "particle"
+    },
+    {
+      "id": "s5",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-animate",
+    "mn-curricular-scope",
+    "mn-direction"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "formal"
+}

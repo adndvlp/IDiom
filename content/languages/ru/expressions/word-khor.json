@@ -1,0 +1,41 @@
+{
+  "id": "word-khor",
+  "languageId": "ru",
+  "text": "хор",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "xor"
+    },
+    {
+      "system": "stress",
+      "value": "хор"
+    },
+    {
+      "system": "ipa",
+      "value": "[xor]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "хор",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

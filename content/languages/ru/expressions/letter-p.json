@@ -1,0 +1,30 @@
+{
+  "id": "letter-p",
+  "languageId": "ru",
+  "text": "п",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "p"
+    },
+    {
+      "system": "ipa",
+      "value": "[pɛ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "п",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-alphabet",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "man-pronoun-x03",
+  "expressionIds": [
+    "man-pronoun-e04"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview",
+    "subject-pronouns"
+  ],
+  "sourceIds": [
+    "ids-b03-pronouns",
+    "ids-b03-personal",
+    "ids-b03-reflexive",
+    "ids-b03-indefinite",
+    "ids-b03-dem-pronoun",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

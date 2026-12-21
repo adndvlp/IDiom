@@ -1,0 +1,28 @@
+{
+  "id": "accusative-singular-example",
+  "expressionIds": [
+    "b02-p-i-read-book",
+    "b03-see-student",
+    "b02-p-i-see-table"
+  ],
+  "prerequisiteIds": [
+    "noun-cases-overview",
+    "accusative-case"
+  ],
+  "sourceIds": [
+    "gramota-accusative-animacy",
+    "gramota-conjugation",
+    "gramota-family-animacy",
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-animate",
+    "mn-case-usage",
+    "mn-conjugation",
+    "mn-declension-charts",
+    "mn-gender",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1
+}

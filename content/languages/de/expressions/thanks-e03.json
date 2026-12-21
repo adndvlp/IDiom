@@ -1,0 +1,49 @@
+{
+  "id": "thanks-e03",
+  "languageId": "de",
+  "text": "Gern geschehen!",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ɡɛʁn ɡəˈʃeːən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Gern",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "geschehen",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verb-form": "participle"
+      }
+    },
+    {
+      "id": "s4",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-interaction",
+    "goethe-a1-speaking",
+    "goethe-a1-formulas",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

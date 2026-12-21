@@ -1,0 +1,49 @@
+{
+  "id": "b02-pit-3p",
+  "languageId": "ru",
+  "text": "пьют",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "pʹjut"
+    },
+    {
+      "system": "stress",
+      "value": "пьют"
+    },
+    {
+      "system": "ipa",
+      "value": "[pʲjut]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "пьют",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "3",
+        "number": "pl",
+        "lemma": "пить"
+      },
+      "lemmaId": "drink"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-aspect",
+    "mn-conjugation",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

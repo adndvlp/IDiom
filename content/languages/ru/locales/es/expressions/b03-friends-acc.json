@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-friends-acc",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "a los amigos",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "a los amigos",
+      "kind": "meaning"
+    }
+  ]
+}

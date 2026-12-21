@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-aimer-vous",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "you like",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "you",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "like",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "countries-languages-example",
+  "expressionIds": [
+    "b03-i-mexican",
+    "b03-he-russian"
+  ],
+  "prerequisiteIds": [
+    "thematic-vocabulary-overview"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary",
+    "mn-phone"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,45 @@
+{
+  "id": "b02-est",
+  "languageId": "ru",
+  "text": "есть",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "estʹ"
+    },
+    {
+      "system": "stress",
+      "value": "есть"
+    },
+    {
+      "system": "ipa",
+      "value": "[jesʲtʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "есть",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "inf",
+        "aspect": "impf",
+        "lemma": "есть"
+      },
+      "lemmaId": "eat"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-aspect",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

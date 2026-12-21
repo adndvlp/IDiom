@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-vsyo",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "everything",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "everything",
+      "kind": "meaning"
+    }
+  ]
+}

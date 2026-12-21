@@ -1,0 +1,25 @@
+{
+  "expressionId": "vowels-length-e04",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "city",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "city",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ʃtat]",
+      "note": "Use the sh sound; do not insert a t or a vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

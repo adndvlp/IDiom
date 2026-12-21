@@ -1,0 +1,34 @@
+{
+  "id": "articles-dative-e14",
+  "languageId": "de",
+  "text": "keinen",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈkaɪ̯nən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "keinen",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "dative",
+        "number": "plural"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-articles",
+    "ids-b03-dem-determiner",
+    "ids-b03-pronouns",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

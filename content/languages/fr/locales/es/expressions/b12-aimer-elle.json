@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-aimer-elle",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "le gusta",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ella",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "le gusta",
+      "kind": "meaning"
+    }
+  ]
+}

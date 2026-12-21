@@ -1,0 +1,30 @@
+{
+  "id": "letters-umlaut-eszett-e08",
+  "languageId": "de",
+  "text": "grün",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ɡʁyːn]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "grün",
+      "kind": "word",
+      "pos": "adjective"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation",
+    "rat-s"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

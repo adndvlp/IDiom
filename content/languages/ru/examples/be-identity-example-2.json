@@ -1,0 +1,23 @@
+{
+  "id": "be-identity-example-2",
+  "expressionIds": [
+    "b02-p-he-student",
+    "b02-p-he-doctor"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "first-person-singular"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-conjugation",
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-gender",
+    "mn-index",
+    "mn-nominal",
+    "mn-pronouns"
+  ],
+  "revision": 1
+}

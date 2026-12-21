@@ -1,0 +1,43 @@
+{
+  "id": "b03-june",
+  "languageId": "ru",
+  "text": "июнь",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ijunʹ"
+    },
+    {
+      "system": "stress",
+      "value": "ию́нь"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɪˈjunʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "июнь",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "июнь"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

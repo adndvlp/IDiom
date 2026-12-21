@@ -1,0 +1,16 @@
+{
+  "expressionId": "nice-m",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Nice to meet you!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "pleased",
+      "kind": "meaning"
+    }
+  ]
+}

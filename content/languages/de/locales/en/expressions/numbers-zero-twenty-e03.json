@@ -1,0 +1,25 @@
+{
+  "expressionId": "numbers-zero-twenty-e03",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "two",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "two",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[t͡svaɪ̯]",
+      "note": "Start with t and release directly into s, as one sound.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

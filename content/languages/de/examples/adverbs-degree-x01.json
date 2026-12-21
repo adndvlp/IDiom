@@ -1,0 +1,16 @@
+{
+  "id": "adverbs-degree-x01",
+  "expressionIds": [
+    "adverbs-degree-e05"
+  ],
+  "prerequisiteIds": [
+    "adverbs-overview",
+    "adverbs-manner"
+  ],
+  "sourceIds": [
+    "ids-b02-adverbs",
+    "ids-b03-comparison",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,25 @@
+{
+  "expressionId": "separable-verbs-e03",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "llamar por teléfono",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "llamar por teléfono",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈanʁuːfən]",
+      "note": "Mantén la duración de la vocal.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

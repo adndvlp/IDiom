@@ -1,0 +1,20 @@
+{
+  "id": "give-residence-example-4",
+  "expressionIds": [
+    "word-meksika",
+    "live-mexico"
+  ],
+  "prerequisiteIds": [
+    "hello-world-overview",
+    "ask-residence"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "bucknell-pronunciation",
+    "cornell-address",
+    "cornell-grammar",
+    "cornell-location",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

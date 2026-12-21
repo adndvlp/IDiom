@@ -1,0 +1,70 @@
+{
+  "id": "and-you-informal",
+  "languageId": "ru",
+  "text": "А у тебя?",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "A u tebja?"
+    },
+    {
+      "system": "stress",
+      "value": "А у тебя́?"
+    },
+    {
+      "system": "ipa",
+      "value": "[a u tʲɪˈbʲa]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "А",
+      "kind": "word",
+      "pos": "conjunction"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "у",
+      "kind": "word",
+      "pos": "adposition"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "тебя",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "gen",
+        "person": "2",
+        "number": "sg"
+      }
+    },
+    {
+      "id": "s6",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian",
+    "cornell-address"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "informal"
+}

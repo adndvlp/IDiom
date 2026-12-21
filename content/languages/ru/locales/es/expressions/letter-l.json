@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-l",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letra Л / л (nombre: эль)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letra Л / л (nombre: эль)",
+      "kind": "meaning"
+    }
+  ]
+}

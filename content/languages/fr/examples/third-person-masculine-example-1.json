@@ -1,0 +1,25 @@
+{
+  "id": "third-person-masculine-example-1",
+  "expressionIds": [
+    "residence-lyon",
+    "b12-il-habite"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview",
+    "subject-pronouns",
+    "give-residence"
+  ],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-pronouns",
+    "oqlf-ipa",
+    "utexas-etre",
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "tv5-places",
+    "utexas-regular-er",
+    "oqlf-liaison-required"
+  ],
+  "revision": 1
+}

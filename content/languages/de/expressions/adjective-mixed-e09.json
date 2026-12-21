@@ -1,0 +1,86 @@
+{
+  "id": "adjective-mixed-e09",
+  "languageId": "de",
+  "text": "mit einem kleinen Kind",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[mɪt ˈaɪ̯nəm ˈklaɪ̯nən kɪnt]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "mit",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "case": "dative"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "einem",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "case": "dative",
+        "number": "singular",
+        "gender": "neuter",
+        "definiteness": "indefinite"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "kleinen",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "dative",
+        "number": "singular",
+        "gender": "neuter",
+        "degree": "positive",
+        "declension": "mixed",
+        "function": "attributive"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "Kind",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "singular",
+        "case": "dative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-adjective",
+    "ids-b03-weak-strong",
+    "ids-b03-mixed",
+    "ids-b03-comparison",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

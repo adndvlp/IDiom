@@ -1,0 +1,25 @@
+{
+  "expressionId": "object-pronouns-acc-e03",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "te",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "te",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[dɪç]",
+      "note": "Fricción sorda palatal, sin cierre de ch.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "ville",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "city",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "city",
+      "kind": "meaning"
+    }
+  ]
+}

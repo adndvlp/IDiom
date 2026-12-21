@@ -1,0 +1,19 @@
+{
+  "id": "please-example-2",
+  "expressionIds": [
+    "thanks-much",
+    "welcome"
+  ],
+  "prerequisiteIds": [
+    "interjections-overview"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "cornell-address",
+    "cornell-grammar",
+    "gramota-comma",
+    "gramota-please",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

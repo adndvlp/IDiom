@@ -1,0 +1,16 @@
+{
+  "expressionId": "beau",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "bonito",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "bonito",
+      "kind": "meaning"
+    }
+  ]
+}

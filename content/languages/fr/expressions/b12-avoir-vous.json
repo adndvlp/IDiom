@@ -1,0 +1,54 @@
+{
+  "id": "b12-avoir-vous",
+  "languageId": "fr",
+  "text": "Vous avez",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/vuzave/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Vous",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "2",
+        "number": "plural",
+        "role": "subject",
+        "referent": "plural-or-polite-singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "avez",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "2",
+        "number": "plural",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-age"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,41 @@
+{
+  "id": "word-okno",
+  "languageId": "ru",
+  "text": "окно",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "okno"
+    },
+    {
+      "system": "stress",
+      "value": "окно́"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐkˈno]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "окно",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "neut",
+        "number": "sg",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

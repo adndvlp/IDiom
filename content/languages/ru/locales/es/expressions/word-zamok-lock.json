@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-zamok-lock",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "cerradura",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cerradura",
+      "kind": "meaning"
+    }
+  ]
+}

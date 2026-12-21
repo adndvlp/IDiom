@@ -1,0 +1,77 @@
+{
+  "id": "b03-their-home",
+  "languageId": "ru",
+  "text": "Их дом",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Ix dom"
+    },
+    {
+      "system": "stress",
+      "value": "Их дом"
+    },
+    {
+      "system": "ipa",
+      "value": "[ix dom]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ix]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[dom]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Их",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "person": "3",
+        "number": "pl",
+        "indeclinable": "yes"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "дом",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inan",
+        "lemma": "дом"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-vy",
+    "jipa-russian",
+    "mn-declension-charts",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

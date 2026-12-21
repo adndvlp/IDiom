@@ -1,0 +1,76 @@
+{
+  "id": "b03-two-books",
+  "languageId": "ru",
+  "text": "Две книги",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Dve knigi"
+    },
+    {
+      "system": "stress",
+      "value": "Две кни́ги"
+    },
+    {
+      "system": "ipa",
+      "value": "[dvʲe ˈknʲiɡʲɪ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[dvʲe]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈknʲiɡʲɪ]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Две",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal",
+        "gender": "fem",
+        "case": "nom"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "книги",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "gen",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "inan",
+        "function": "counted-entity"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

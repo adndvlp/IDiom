@@ -1,0 +1,25 @@
+{
+  "id": "dialogue-doctor-x02",
+  "expressionIds": [
+    "dialogue-doctor-e08",
+    "dialogue-doctor-e09"
+  ],
+  "prerequisiteIds": [
+    "dialogues-overview",
+    "health-visit",
+    "appointments",
+    "verb-reflexive",
+    "prepositions-time",
+    "vocab-health",
+    "dates",
+    "modal-verbs",
+    "thanks"
+  ],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "ids-b03-dative",
+    "ids-b03-two-way",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

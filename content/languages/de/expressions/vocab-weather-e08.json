@@ -1,0 +1,29 @@
+{
+  "id": "vocab-weather-e08",
+  "languageId": "de",
+  "text": "windig",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈvɪndɪç]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "windig",
+      "kind": "word",
+      "pos": "adjective"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "ids-b03-dative",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

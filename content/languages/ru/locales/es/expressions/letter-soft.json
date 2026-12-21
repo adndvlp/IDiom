@@ -1,0 +1,22 @@
+{
+  "expressionId": "letter-soft",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letra Ь / ь (nombre: мягкий знак)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letra Ь / ь (nombre: мягкий знак)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈmʲæxʲkʲɪj znak]",
+      "note": "AFI del nombre de la letra, no de su valor contextual. No añadas una vocal al signo dentro de una palabra."
+    }
+  ]
+}

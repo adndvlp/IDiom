@@ -1,0 +1,17 @@
+{
+  "id": "third-person-plural-example-2",
+  "expressionIds": [
+    "b02-p-they-live",
+    "b02-p-they-working"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "jipa-russian",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b12-inf-faire",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "hacer",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hacer",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "b03-slowly",
+  "languageId": "ru",
+  "text": "медленно",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "medlenno"
+    },
+    {
+      "system": "stress",
+      "value": "ме́дленно"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈmʲedlʲɪnːə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "медленно",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

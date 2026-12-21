@@ -1,0 +1,25 @@
+{
+  "expressionId": "possessive-determiners-e14",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "your",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "your",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈdaɪ̯nə]",
+      "note": "Glide from a to i in one syllable.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

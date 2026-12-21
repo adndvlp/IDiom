@@ -1,0 +1,19 @@
+{
+  "id": "ask-time-x01",
+  "expressionIds": [
+    "ask-time-e01",
+    "ask-time-e02"
+  ],
+  "prerequisiteIds": [
+    "daily-expressions-overview",
+    "clock-formal",
+    "wh-questions"
+  ],
+  "sourceIds": [
+    "goethe-b02-a1",
+    "goethe-b02-practice",
+    "ids-b02-modal",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

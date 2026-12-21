@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-short",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "corto",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "corto",
+      "kind": "meaning"
+    }
+  ]
+}

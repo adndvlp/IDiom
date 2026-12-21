@@ -1,0 +1,76 @@
+{
+  "id": "b03-two-tables",
+  "languageId": "ru",
+  "text": "Два стола",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Dva stola"
+    },
+    {
+      "system": "stress",
+      "value": "Два стола́"
+    },
+    {
+      "system": "ipa",
+      "value": "[dva stɐˈla]"
+    },
+    {
+      "system": "ipa",
+      "value": "[dva]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[stɐˈla]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Два",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal",
+        "gender": "masc-neut",
+        "case": "nom"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "стола",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "gen",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "стол",
+        "function": "counted-entity"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "verb-first-x02",
+  "expressionIds": [
+    "verb-first-e02"
+  ],
+  "prerequisiteIds": [
+    "sentences-overview",
+    "verb-second"
+  ],
+  "sourceIds": [
+    "ids-word-order",
+    "ids-b02-bracket",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

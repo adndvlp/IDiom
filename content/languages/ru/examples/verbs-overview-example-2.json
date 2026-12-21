@@ -1,0 +1,17 @@
+{
+  "id": "verbs-overview-example-2",
+  "expressionIds": [
+    "b02-p-i-do-work",
+    "b02-p-i-finish-work"
+  ],
+  "prerequisiteIds": [
+    "personal-nominative"
+  ],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-aspect",
+    "mn-conjugation"
+  ],
+  "revision": 1
+}

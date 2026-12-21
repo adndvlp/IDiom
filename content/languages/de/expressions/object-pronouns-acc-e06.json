@@ -1,0 +1,35 @@
+{
+  "id": "object-pronouns-acc-e06",
+  "languageId": "de",
+  "text": "es",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ɛs]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "es",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "case": "accusative",
+        "gender": "neuter"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-grammar",
+    "ids-b02-acc",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

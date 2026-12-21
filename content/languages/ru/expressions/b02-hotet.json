@@ -1,0 +1,43 @@
+{
+  "id": "b02-hotet",
+  "languageId": "ru",
+  "text": "хотеть",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "xotetʹ"
+    },
+    {
+      "system": "stress",
+      "value": "хоте́ть"
+    },
+    {
+      "system": "ipa",
+      "value": "[xɐˈtʲetʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "хотеть",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "inf",
+        "aspect": "impf",
+        "lemma": "хотеть"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,23 @@
+{
+  "expressionId": "sein-present-e05",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "it is",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "it",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "is",
+      "kind": "meaning"
+    }
+  ]
+}

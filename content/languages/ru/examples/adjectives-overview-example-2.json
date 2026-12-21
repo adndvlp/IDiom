@@ -1,0 +1,18 @@
+{
+  "id": "adjectives-overview-example-2",
+  "expressionIds": [
+    "b03-see-new-book"
+  ],
+  "prerequisiteIds": [
+    "gender"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-accusative",
+    "mn-curricular-scope",
+    "mn-declension-charts",
+    "mn-index",
+    "mn-phone-noun"
+  ],
+  "revision": 1
+}

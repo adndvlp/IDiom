@@ -1,0 +1,43 @@
+{
+  "id": "b03-apartment",
+  "languageId": "ru",
+  "text": "квартира",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "kvartira"
+    },
+    {
+      "system": "stress",
+      "value": "кварти́ра"
+    },
+    {
+      "system": "ipa",
+      "value": "[kvɐrˈtʲirə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "квартира",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "lemma": "квартира"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

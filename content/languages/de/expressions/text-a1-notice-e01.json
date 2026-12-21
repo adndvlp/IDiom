@@ -1,0 +1,39 @@
+{
+  "id": "text-a1-notice-e01",
+  "languageId": "de",
+  "text": "Deutschkurs.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈdɔʏ̯t͡ʃkʊʁs]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Deutschkurs",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b02-a1",
+    "goethe-b02-daily",
+    "goethe-b02-practice",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-okna",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "windows",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "windows",
+      "kind": "meaning"
+    }
+  ]
+}

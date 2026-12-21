@@ -1,0 +1,33 @@
+{
+  "id": "diphthongs-e01",
+  "languageId": "de",
+  "text": "mein",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[maɪ̯n]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "mein",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "person": "1",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

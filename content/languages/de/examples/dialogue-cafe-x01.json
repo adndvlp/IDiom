@@ -1,0 +1,28 @@
+{
+  "id": "dialogue-cafe-x01",
+  "expressionIds": [
+    "dialogue-cafe-e01",
+    "dialogue-cafe-e02",
+    "dialogue-cafe-e03",
+    "buy-pay-e01",
+    "dialogue-cafe-e04",
+    "buy-pay-e03",
+    "dialogue-cafe-e05",
+    "goodbye-e04"
+  ],
+  "prerequisiteIds": [
+    "dialogues-overview",
+    "order-food",
+    "buy-pay",
+    "prices",
+    "thanks",
+    "goodbye"
+  ],
+  "sourceIds": [
+    "goethe-b02-a1",
+    "goethe-b02-daily",
+    "goethe-b02-practice",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

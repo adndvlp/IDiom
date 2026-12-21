@@ -1,0 +1,27 @@
+{
+  "id": "repair-communication-example-4",
+  "expressionIds": [
+    "greet-informal",
+    "b13-repeat-informal"
+  ],
+  "prerequisiteIds": [
+    "daily-expressions-overview",
+    "greet-and-ask-wellbeing",
+    "alphabet",
+    "thanks-please"
+  ],
+  "sourceIds": [
+    "fei-a1",
+    "fei-a1-advice",
+    "tv5-greetings",
+    "tv5-repetition",
+    "oqlf-ipa",
+    "academy-pardon",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "academy-merci",
+    "academy-plaire"
+  ],
+  "revision": 1
+}

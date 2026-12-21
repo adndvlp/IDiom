@@ -1,0 +1,113 @@
+{
+  "id": "intro-name",
+  "languageId": "ru",
+  "text": "Меня зовут Анна. А тебя?",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Menja zovut Anna. A tebja?"
+    },
+    {
+      "system": "stress",
+      "value": "Меня́ зову́т А́нна. А тебя́?"
+    },
+    {
+      "system": "ipa",
+      "value": "[mʲɪˈnʲa zɐˈvut ˈanːə ‖ a tʲɪˈbʲa]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Меня",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "acc",
+        "person": "1",
+        "number": "sg"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "зовут",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "tense": "present",
+        "person": "3",
+        "number": "pl",
+        "aspect": "impf"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "Анна",
+      "kind": "word",
+      "pos": "proper-noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg"
+      }
+    },
+    {
+      "id": "s6",
+      "text": ".",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s7",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s8",
+      "text": "А",
+      "kind": "word",
+      "pos": "conjunction"
+    },
+    {
+      "id": "s9",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s10",
+      "text": "тебя",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "acc",
+        "person": "2",
+        "number": "sg"
+      }
+    },
+    {
+      "id": "s11",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian",
+    "cornell-address"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "informal"
+}

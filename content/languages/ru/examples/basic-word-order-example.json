@@ -1,0 +1,18 @@
+{
+  "id": "basic-word-order-example",
+  "expressionIds": [
+    "b02-p-i-read-book",
+    "b02-p-she-reads-book"
+  ],
+  "prerequisiteIds": [
+    "sentences-overview"
+  ],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1
+}

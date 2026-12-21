@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-lesson",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "lesson",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "lesson",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-your-f",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "tu",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "tu",
+      "kind": "function"
+    }
+  ]
+}

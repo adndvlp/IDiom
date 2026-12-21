@@ -1,0 +1,22 @@
+{
+  "id": "nominative-case-example",
+  "expressionIds": [
+    "b03-my-family"
+  ],
+  "prerequisiteIds": [
+    "noun-cases-overview"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-accusative-animacy",
+    "gramota-family-animacy",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-animate",
+    "mn-case-usage",
+    "mn-curricular-scope",
+    "mn-declension-charts",
+    "mn-glossary"
+  ],
+  "revision": 1
+}

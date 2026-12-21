@@ -1,0 +1,17 @@
+{
+  "expressionId": "farewell",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¡Adiós! / ¡Hasta luego!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1",
+        "s3"
+      ],
+      "text": "fórmula de despedida",
+      "kind": "meaning"
+    }
+  ]
+}

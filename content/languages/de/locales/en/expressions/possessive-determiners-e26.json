@@ -1,0 +1,25 @@
+{
+  "expressionId": "possessive-determiners-e26",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "her",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "her",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈiːʁə]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

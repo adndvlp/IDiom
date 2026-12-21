@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-yellow",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "yellow",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "yellow",
+      "kind": "meaning"
+    }
+  ]
+}

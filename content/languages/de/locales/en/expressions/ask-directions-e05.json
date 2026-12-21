@@ -1,0 +1,46 @@
+{
+  "expressionId": "ask-directions-e05",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "as far as the traffic lights",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "until",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "to the (zu der)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "traffic light",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[t͡suːɐ̯]",
+      "note": "Release t directly into s, without an intervening vowel.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[ˈampəl]",
+      "note": "Short unstressed central vowel.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

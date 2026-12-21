@@ -1,0 +1,30 @@
+{
+  "id": "dates-e03",
+  "languageId": "de",
+  "text": "zweitausendsechsundzwanzig",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈt͡svaɪ̯ˌtaʊ̯zəntˌzɛksʊntˈt͡svant͡sɪç]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "zweitausendsechsundzwanzig",
+      "kind": "word",
+      "pos": "numeral"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-cardinal",
+    "rat-orthography-2024",
+    "goethe-b03-a2",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "cle",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "key",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "key",
+      "kind": "meaning"
+    }
+  ]
+}

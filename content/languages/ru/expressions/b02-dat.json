@@ -1,0 +1,43 @@
+{
+  "id": "b02-dat",
+  "languageId": "ru",
+  "text": "дать",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "datʹ"
+    },
+    {
+      "system": "stress",
+      "value": "дать"
+    },
+    {
+      "system": "ipa",
+      "value": "[datʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "дать",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "inf",
+        "aspect": "pf",
+        "lemma": "дать"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

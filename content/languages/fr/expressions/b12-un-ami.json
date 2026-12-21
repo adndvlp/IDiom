@@ -1,0 +1,52 @@
+{
+  "id": "b12-un-ami",
+  "languageId": "fr",
+  "text": "un ami",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/œ̃nami/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "un",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "definiteness": "indefinite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "ami",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-elision",
+    "oqlf-h-muet",
+    "oqlf-h-aspire",
+    "oqlf-liaison-required",
+    "oqlf-liaison-forbidden"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

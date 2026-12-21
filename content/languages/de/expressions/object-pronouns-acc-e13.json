@@ -1,0 +1,33 @@
+{
+  "id": "object-pronouns-acc-e13",
+  "languageId": "de",
+  "text": "Sie",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ziː]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Sie",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "accusative",
+        "politeness": "formal"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-grammar",
+    "ids-b02-acc",
+    "goethe-pronunciation"
+  ],
+  "register": "formal",
+  "synthesis": null
+}

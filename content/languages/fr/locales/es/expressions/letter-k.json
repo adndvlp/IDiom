@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-k",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "letra K",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letra K",
+      "kind": "meaning"
+    }
+  ]
+}

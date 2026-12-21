@@ -1,0 +1,23 @@
+{
+  "id": "second-person-singular-example-2",
+  "expressionIds": [
+    "ask-name-formal",
+    "ask-age-formal"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview",
+    "subject-pronouns",
+    "ask-name",
+    "ask-age"
+  ],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-pronouns",
+    "oqlf-ipa",
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-age"
+  ],
+  "revision": 1
+}

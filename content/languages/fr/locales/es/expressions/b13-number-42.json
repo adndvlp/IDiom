@@ -1,0 +1,16 @@
+{
+  "expressionId": "b13-number-42",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "cuarenta y dos",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cuarenta y dos",
+      "kind": "meaning"
+    }
+  ]
+}

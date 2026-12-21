@@ -1,0 +1,20 @@
+{
+  "id": "reflexive-pronouns-x02",
+  "expressionIds": [
+    "reflexive-pronouns-e12"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview",
+    "object-pronouns-acc",
+    "object-pronouns-dat"
+  ],
+  "sourceIds": [
+    "ids-b03-pronouns",
+    "ids-b03-personal",
+    "ids-b03-reflexive",
+    "ids-b03-indefinite",
+    "ids-b03-dem-pronoun",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

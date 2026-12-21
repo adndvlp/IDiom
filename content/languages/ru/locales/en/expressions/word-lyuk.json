@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-lyuk",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "hatch",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hatch",
+      "kind": "meaning"
+    }
+  ]
+}

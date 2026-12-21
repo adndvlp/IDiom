@@ -1,0 +1,37 @@
+{
+  "id": "possessive-determiners-e12",
+  "languageId": "de",
+  "text": "deine",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈdaɪ̯nə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "deine",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nominative",
+        "number": "plural",
+        "possessor-person": "2",
+        "possessor-number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-articles",
+    "ids-b02-possessive",
+    "ids-b02-zero",
+    "ids-b02-mass",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

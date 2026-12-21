@@ -1,0 +1,25 @@
+{
+  "expressionId": "vowels-schwa-e03",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "father",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "father",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈfaːtɐ]",
+      "note": "Central vowel in a reduced r; do not force a consonantal r.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

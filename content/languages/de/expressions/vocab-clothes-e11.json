@@ -1,0 +1,29 @@
+{
+  "id": "vocab-clothes-e11",
+  "languageId": "de",
+  "text": "schwarz",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ʃvaʁt͡s]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "schwarz",
+      "kind": "word",
+      "pos": "adjective"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "ids-b03-dative",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

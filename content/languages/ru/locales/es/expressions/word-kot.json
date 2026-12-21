@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-kot",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "gato",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "gato",
+      "kind": "meaning"
+    }
+  ]
+}

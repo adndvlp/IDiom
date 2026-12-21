@@ -1,0 +1,43 @@
+{
+  "id": "b03-august",
+  "languageId": "ru",
+  "text": "август",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "avgust"
+    },
+    {
+      "system": "stress",
+      "value": "а́вгуст"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈavɡʊst]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "август",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "август"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

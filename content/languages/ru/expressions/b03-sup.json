@@ -1,0 +1,44 @@
+{
+  "id": "b03-sup",
+  "languageId": "ru",
+  "text": "суп",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "sup"
+    },
+    {
+      "system": "stress",
+      "value": "суп"
+    },
+    {
+      "system": "ipa",
+      "value": "[sup]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "суп",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "acc",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inan"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-coffee",
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

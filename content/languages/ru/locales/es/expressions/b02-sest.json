@@ -1,0 +1,22 @@
+{
+  "expressionId": "b02-sest",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "comerse / consumir",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "comerse / consumir",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[sjesʲtʲ]",
+      "note": "El signo duro separa la consonante de [j]; no se pronuncia por sí solo."
+    }
+  ]
+}

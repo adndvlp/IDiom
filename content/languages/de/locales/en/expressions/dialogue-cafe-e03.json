@@ -1,0 +1,25 @@
+{
+  "expressionId": "dialogue-cafe-e03",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Certainly.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "gladly",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɡɛʁn]",
+      "note": "Reference back r; other standard realizations exist.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

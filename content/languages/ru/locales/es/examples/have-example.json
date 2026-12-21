@@ -1,0 +1,8 @@
+{
+  "exampleId": "have-example",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Ejemplo: У тебя есть книга? / У меня есть книга.",
+  "explanation": "У меня есть книга → У меня нет книги. Есть puede omitirse cuando lo relevante no es la existencia sino una característica; no lo borres por regla automática."
+}

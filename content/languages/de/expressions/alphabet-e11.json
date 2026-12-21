@@ -1,0 +1,28 @@
+{
+  "id": "alphabet-e11",
+  "languageId": "de",
+  "text": "K",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[kaː]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "K",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

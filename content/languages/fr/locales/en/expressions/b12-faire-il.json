@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-faire-il",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "he does / makes",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "he",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "does / makes",
+      "kind": "meaning"
+    }
+  ]
+}

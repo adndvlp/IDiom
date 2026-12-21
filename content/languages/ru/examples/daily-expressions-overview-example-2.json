@@ -1,0 +1,28 @@
+{
+  "id": "daily-expressions-overview-example-2",
+  "expressionIds": [
+    "b03-order-tea",
+    "b03-price-tea",
+    "b03-price-answer"
+  ],
+  "prerequisiteIds": [
+    "hello",
+    "question-words"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-coffee",
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-animate",
+    "mn-conjunctions",
+    "mn-curricular-scope",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index",
+    "mn-phone"
+  ],
+  "revision": 1
+}

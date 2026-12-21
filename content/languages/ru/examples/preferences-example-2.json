@@ -1,0 +1,21 @@
+{
+  "id": "preferences-example-2",
+  "expressionIds": [
+    "b03-not-like-coffee",
+    "b02-p-i-like-tea"
+  ],
+  "prerequisiteIds": [
+    "daily-expressions-overview"
+  ],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-like-government",
+    "jipa-russian",
+    "mn-animate",
+    "mn-conjugation",
+    "mn-curricular-scope",
+    "mn-direction",
+    "tufs-likes"
+  ],
+  "revision": 1
+}

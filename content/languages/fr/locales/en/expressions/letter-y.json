@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-y",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "letter Y",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letter Y",
+      "kind": "meaning"
+    }
+  ]
+}

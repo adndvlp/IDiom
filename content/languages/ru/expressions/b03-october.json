@@ -1,0 +1,43 @@
+{
+  "id": "b03-october",
+  "languageId": "ru",
+  "text": "октябрь",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "oktjabrʹ"
+    },
+    {
+      "system": "stress",
+      "value": "октя́брь"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐkˈtʲabrʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "октябрь",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "октябрь"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

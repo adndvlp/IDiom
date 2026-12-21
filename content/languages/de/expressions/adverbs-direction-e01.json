@@ -1,0 +1,29 @@
+{
+  "id": "adverbs-direction-e01",
+  "languageId": "de",
+  "text": "hin",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[hɪn]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "hin",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-adverbs",
+    "ids-b03-comparison",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

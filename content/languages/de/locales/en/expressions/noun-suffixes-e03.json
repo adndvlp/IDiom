@@ -1,0 +1,25 @@
+{
+  "expressionId": "noun-suffixes-e03",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "little house",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "little house",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈhɔʏ̯sçən]",
+      "note": "Voiceless palatal friction, without the closure of English ch.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

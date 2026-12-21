@@ -1,0 +1,22 @@
+{
+  "id": "subject-pronouns-example-3",
+  "expressionIds": [
+    "speak-they",
+    "b12-elles-parlent"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview"
+  ],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-pronouns",
+    "oqlf-ipa",
+    "oqlf-on",
+    "tv5-final",
+    "tv5-verb-final",
+    "tv5-liaison",
+    "utexas-regular-er",
+    "oqlf-liaison-required"
+  ],
+  "revision": 1
+}

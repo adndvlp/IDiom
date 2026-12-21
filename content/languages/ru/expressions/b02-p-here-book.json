@@ -1,0 +1,99 @@
+{
+  "id": "b02-p-here-book",
+  "languageId": "ru",
+  "text": "Здесь есть книга.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Zdesʹ estʹ kniga."
+    },
+    {
+      "system": "stress",
+      "value": "Здесь есть кни́га."
+    },
+    {
+      "system": "ipa",
+      "value": "[zdʲesʲ jesʲtʲ ˈknʲiɡə]"
+    },
+    {
+      "system": "ipa",
+      "value": "[zdʲesʲ]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[jesʲtʲ]",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈknʲiɡə]",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Здесь",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "есть",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "lemma": "быть",
+        "tense": "present",
+        "function": "existential"
+      },
+      "lemmaId": "byt"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "книга",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "inan",
+        "function": "existent-entity"
+      }
+    },
+    {
+      "id": "s6",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-index",
+    "mn-negative-possession",
+    "mn-nominal"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

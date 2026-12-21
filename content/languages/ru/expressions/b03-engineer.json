@@ -1,0 +1,44 @@
+{
+  "id": "b03-engineer",
+  "languageId": "ru",
+  "text": "инженер",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "inžener"
+    },
+    {
+      "system": "stress",
+      "value": "инжене́р"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɪnʐɨˈnʲer]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "инженер",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "anim",
+        "lemma": "инженер"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

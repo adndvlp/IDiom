@@ -1,0 +1,20 @@
+{
+  "id": "present-irregular-example-3",
+  "expressionIds": [
+    "b02-p-i-eat-soup",
+    "b02-p-i-will-give"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "present-first",
+    "present-second"
+  ],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-aspect",
+    "mn-conjugation"
+  ],
+  "revision": 1
+}

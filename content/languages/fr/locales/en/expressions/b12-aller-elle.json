@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-aller-elle",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "she goes",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "she",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "goes",
+      "kind": "meaning"
+    }
+  ]
+}

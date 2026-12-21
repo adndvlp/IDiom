@@ -1,0 +1,17 @@
+{
+  "id": "colors-example",
+  "expressionIds": [
+    "b03-red-book",
+    "b03-blue-window"
+  ],
+  "prerequisiteIds": [
+    "adjectives-overview"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-accusative",
+    "mn-curricular-scope",
+    "mn-index"
+  ],
+  "revision": 1
+}

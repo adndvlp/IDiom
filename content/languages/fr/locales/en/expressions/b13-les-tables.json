@@ -1,0 +1,23 @@
+{
+  "expressionId": "b13-les-tables",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "the tables",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "the",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "tables",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b12-inf-etre",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "be",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "be",
+      "kind": "meaning"
+    }
+  ]
+}

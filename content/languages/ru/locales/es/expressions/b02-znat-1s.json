@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-znat-1s",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "sé / conozco",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "sé / conozco",
+      "kind": "meaning"
+    }
+  ]
+}

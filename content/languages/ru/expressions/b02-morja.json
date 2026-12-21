@@ -1,0 +1,45 @@
+{
+  "id": "b02-morja",
+  "languageId": "ru",
+  "text": "моря",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "morja"
+    },
+    {
+      "system": "stress",
+      "value": "моря́"
+    },
+    {
+      "system": "ipa",
+      "value": "[mɐˈrʲa]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "моря",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "neut",
+        "number": "pl",
+        "animacy": "inan"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index",
+    "mn-noun-plural"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

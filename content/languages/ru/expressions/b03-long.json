@@ -1,0 +1,44 @@
+{
+  "id": "b03-long",
+  "languageId": "ru",
+  "text": "длинный",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "dlinnyj"
+    },
+    {
+      "system": "stress",
+      "value": "дли́нный"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈdlʲinːɨj]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "длинный",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "длинный"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-accusative",
+    "mn-curricular-scope",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

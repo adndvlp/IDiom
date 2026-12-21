@@ -1,0 +1,28 @@
+{
+  "id": "numbers-0-20-example-3",
+  "expressionIds": [
+    "b13-number-06",
+    "b13-six-books",
+    "b13-six-years",
+    "b13-number-10",
+    "b13-ten-books",
+    "b13-ten-years"
+  ],
+  "prerequisiteIds": [
+    "numbers-quantity-overview",
+    "liaison-required"
+  ],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa",
+    "utexas-nouns",
+    "utexas-gender",
+    "academy-personne"
+  ],
+  "revision": 1
+}

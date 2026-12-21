@@ -1,0 +1,35 @@
+{
+  "expressionId": "intro-answer",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Me llamo Maksim.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "a mí",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "llaman",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "Maksim",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "Sujeto humano inespecífico no expreso: «(ellos) llaman».",
+      "kind": "implicit"
+    }
+  ]
+}

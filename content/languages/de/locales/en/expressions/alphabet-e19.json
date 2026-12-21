@@ -1,0 +1,16 @@
+{
+  "expressionId": "alphabet-e19",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "letter S",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letter S",
+      "kind": "meaning"
+    }
+  ]
+}

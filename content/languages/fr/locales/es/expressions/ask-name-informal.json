@@ -1,0 +1,31 @@
+{
+  "expressionId": "ask-name-informal",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¿Cómo te llamas?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "tú",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3",
+        "s4"
+      ],
+      "text": "te llamas",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s6"
+      ],
+      "text": "cómo",
+      "kind": "meaning"
+    }
+  ]
+}

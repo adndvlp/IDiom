@@ -1,0 +1,45 @@
+{
+  "id": "b03-one-f",
+  "languageId": "ru",
+  "text": "одна",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "odna"
+    },
+    {
+      "system": "stress",
+      "value": "одна́"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐdˈna]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "одна",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal",
+        "gender": "fem",
+        "case": "nom",
+        "number": "sg"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

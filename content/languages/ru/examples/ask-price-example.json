@@ -1,0 +1,23 @@
+{
+  "id": "ask-price-example",
+  "expressionIds": [
+    "b03-price-tea",
+    "b03-price-answer"
+  ],
+  "prerequisiteIds": [
+    "daily-expressions-overview",
+    "numbers-zero-ten"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-animate",
+    "mn-curricular-scope",
+    "mn-direction",
+    "mn-phone"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,36 @@
+{
+  "id": "script-sounds-overview-e01",
+  "languageId": "de",
+  "text": "Deutsch",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[dɔʏ̯t͡ʃ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Deutsch",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation",
+    "goethe-exams",
+    "ids-nouns",
+    "rat-capitals"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

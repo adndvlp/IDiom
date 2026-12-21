@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-slova",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "palabras",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "palabras",
+      "kind": "meaning"
+    }
+  ]
+}

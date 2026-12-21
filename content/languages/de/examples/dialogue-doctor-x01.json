@@ -1,0 +1,33 @@
+{
+  "id": "dialogue-doctor-x01",
+  "expressionIds": [
+    "hello-e01",
+    "dialogue-doctor-e01",
+    "dialogue-doctor-e02",
+    "dialogue-doctor-e03",
+    "health-visit-e01",
+    "dialogue-doctor-e04",
+    "dialogue-doctor-e05",
+    "dialogue-doctor-e06",
+    "dialogue-doctor-e07",
+    "congratulations-e06"
+  ],
+  "prerequisiteIds": [
+    "dialogues-overview",
+    "health-visit",
+    "appointments",
+    "verb-reflexive",
+    "prepositions-time",
+    "vocab-health",
+    "dates",
+    "modal-verbs",
+    "thanks"
+  ],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "ids-b03-dative",
+    "ids-b03-two-way",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

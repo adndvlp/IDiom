@@ -1,0 +1,34 @@
+{
+  "id": "b12-pron-tu",
+  "languageId": "fr",
+  "text": "tu",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ty/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "tu",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "role": "subject"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-pronouns",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

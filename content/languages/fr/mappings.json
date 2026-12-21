@@ -1,0 +1,180 @@
+[
+  {
+    "conceptId": "hello-world/greet-and-ask-wellbeing",
+    "relation": "direct",
+    "cardIds": [
+      "greet-and-ask-wellbeing"
+    ]
+  },
+  {
+    "conceptId": "hello-world/reply-wellbeing",
+    "relation": "direct",
+    "cardIds": [
+      "reply-wellbeing"
+    ]
+  },
+  {
+    "conceptId": "hello-world/ask-name",
+    "relation": "direct",
+    "cardIds": [
+      "ask-name"
+    ]
+  },
+  {
+    "conceptId": "hello-world/give-name",
+    "relation": "direct",
+    "cardIds": [
+      "give-name"
+    ]
+  },
+  {
+    "conceptId": "hello-world/ask-age",
+    "relation": "direct",
+    "cardIds": [
+      "ask-age"
+    ]
+  },
+  {
+    "conceptId": "hello-world/give-age",
+    "relation": "direct",
+    "cardIds": [
+      "give-age"
+    ]
+  },
+  {
+    "conceptId": "hello-world/ask-residence",
+    "relation": "direct",
+    "cardIds": [
+      "ask-residence"
+    ]
+  },
+  {
+    "conceptId": "hello-world/give-residence",
+    "relation": "direct",
+    "cardIds": [
+      "give-residence"
+    ]
+  },
+  {
+    "conceptId": "pronouns/first-person-singular",
+    "relation": "direct",
+    "cardIds": [
+      "first-person-singular"
+    ]
+  },
+  {
+    "conceptId": "pronouns/second-person-singular",
+    "relation": "direct",
+    "cardIds": [
+      "second-person-singular"
+    ]
+  },
+  {
+    "conceptId": "pronouns/third-person-masculine",
+    "relation": "direct",
+    "cardIds": [
+      "third-person-masculine"
+    ]
+  },
+  {
+    "conceptId": "pronouns/third-person-feminine",
+    "relation": "direct",
+    "cardIds": [
+      "third-person-feminine"
+    ]
+  },
+  {
+    "conceptId": "pronouns/third-person-neuter",
+    "relation": "functional",
+    "cardIds": [
+      "third-person-neuter"
+    ],
+    "noteKey": "fr.pronouns.neuter"
+  },
+  {
+    "conceptId": "pronouns/first-person-plural",
+    "relation": "functional",
+    "cardIds": [
+      "first-person-plural"
+    ],
+    "noteKey": "fr.pronouns.first-plural"
+  },
+  {
+    "conceptId": "pronouns/second-person-plural",
+    "relation": "direct",
+    "cardIds": [
+      "second-person-plural"
+    ]
+  },
+  {
+    "conceptId": "pronouns/third-person-plural",
+    "relation": "direct",
+    "cardIds": [
+      "third-person-plural"
+    ]
+  },
+  {
+    "conceptId": "verbs/be-identity",
+    "relation": "direct",
+    "cardIds": [
+      "be-identity"
+    ]
+  },
+  {
+    "conceptId": "verbs/have",
+    "relation": "direct",
+    "cardIds": [
+      "have"
+    ]
+  },
+  {
+    "conceptId": "verbs/do-make",
+    "relation": "direct",
+    "cardIds": [
+      "do-make"
+    ]
+  },
+  {
+    "conceptId": "verbs/say",
+    "relation": "direct",
+    "cardIds": [
+      "say"
+    ]
+  },
+  {
+    "conceptId": "verbs/like",
+    "relation": "functional",
+    "cardIds": [
+      "like"
+    ],
+    "noteKey": "fr.verbs.like"
+  },
+  {
+    "conceptId": "verbs/go",
+    "relation": "direct",
+    "cardIds": [
+      "go"
+    ]
+  },
+  {
+    "conceptId": "verbs/eat",
+    "relation": "direct",
+    "cardIds": [
+      "eat"
+    ]
+  },
+  {
+    "conceptId": "verbs/drink",
+    "relation": "direct",
+    "cardIds": [
+      "drink"
+    ]
+  },
+  {
+    "conceptId": "nouns/person",
+    "relation": "direct",
+    "cardIds": [
+      "person"
+    ]
+  }
+]

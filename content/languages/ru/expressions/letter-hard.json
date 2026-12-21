@@ -1,0 +1,30 @@
+{
+  "id": "letter-hard",
+  "languageId": "ru",
+  "text": "ъ",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ʺ"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈtvʲordɨj znak]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ъ",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-alphabet",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

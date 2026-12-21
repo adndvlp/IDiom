@@ -1,0 +1,28 @@
+{
+  "id": "alphabet-e23",
+  "languageId": "de",
+  "text": "W",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[veː]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "W",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,36 @@
+{
+  "id": "b13-number-35",
+  "languageId": "fr",
+  "text": "trente-cinq",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/tʁɑ̃tsɛ̃k/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "trente-cinq",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "35"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

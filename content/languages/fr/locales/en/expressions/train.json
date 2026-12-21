@@ -1,0 +1,21 @@
+{
+  "expressionId": "train",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "train",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "train",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Bring the back of the tongue near the uvula, without tapping the tip."
+    }
+  ]
+}

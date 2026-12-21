@@ -1,0 +1,42 @@
+{
+  "id": "b03-forty",
+  "languageId": "ru",
+  "text": "сорок",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "sorok"
+    },
+    {
+      "system": "stress",
+      "value": "со́рок"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈsorək]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "сорок",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

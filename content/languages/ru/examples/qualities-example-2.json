@@ -1,0 +1,18 @@
+{
+  "id": "qualities-example-2",
+  "expressionIds": [
+    "b03-read-interesting"
+  ],
+  "prerequisiteIds": [
+    "adjectives-overview"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-animate",
+    "mn-curricular-scope",
+    "mn-index"
+  ],
+  "revision": 1
+}

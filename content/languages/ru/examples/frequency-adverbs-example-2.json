@@ -1,0 +1,16 @@
+{
+  "id": "frequency-adverbs-example-2",
+  "expressionIds": [
+    "b03-read-always"
+  ],
+  "prerequisiteIds": [
+    "adverbs-overview"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index"
+  ],
+  "revision": 1
+}

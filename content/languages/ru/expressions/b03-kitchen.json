@@ -1,0 +1,43 @@
+{
+  "id": "b03-kitchen",
+  "languageId": "ru",
+  "text": "кухня",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "kuxnja"
+    },
+    {
+      "system": "stress",
+      "value": "ку́хня"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈkuxnʲə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "кухня",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "lemma": "кухня"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

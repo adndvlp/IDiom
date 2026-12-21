@@ -1,0 +1,23 @@
+{
+  "expressionId": "b13-excuse-moi",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Disculpa.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1-a"
+      ],
+      "text": "disculpa",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s1-b"
+      ],
+      "text": "me",
+      "kind": "function"
+    }
+  ]
+}

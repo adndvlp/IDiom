@@ -1,0 +1,68 @@
+{
+  "id": "b03-very-good",
+  "languageId": "ru",
+  "text": "Очень хорошо.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Očenʹ xorošo."
+    },
+    {
+      "system": "stress",
+      "value": "О́чень хорошо́."
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈotɕɪnʲ xərɐˈʂo]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈotɕɪnʲ]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[xərɐˈʂo]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Очень",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "хорошо",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

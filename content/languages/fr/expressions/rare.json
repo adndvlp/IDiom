@@ -1,0 +1,31 @@
+{
+  "id": "rare",
+  "languageId": "fr",
+  "text": "rare",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ʁaʁ/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "rare",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-consonants"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,16 @@
+{
+  "id": "soft-hard-sign-example",
+  "expressionIds": [
+    "word-ugol",
+    "word-ugolsoft"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview"
+  ],
+  "sourceIds": [
+    "bucknell-pronunciation",
+    "cornell-alphabet",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

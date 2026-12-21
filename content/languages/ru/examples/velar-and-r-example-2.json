@@ -1,0 +1,16 @@
+{
+  "id": "velar-and-r-example-2",
+  "expressionIds": [
+    "word-ryba",
+    "word-ris"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "consonant-letters"
+  ],
+  "sourceIds": [
+    "bucknell-pronunciation",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

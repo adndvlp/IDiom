@@ -1,0 +1,30 @@
+{
+  "id": "a-prep",
+  "languageId": "fr",
+  "text": "à",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/a/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "à",
+      "kind": "word",
+      "pos": "adposition"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-diacritics",
+    "oqlf-uppercase",
+    "oqlf-cedilla",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

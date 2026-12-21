@@ -1,0 +1,16 @@
+{
+  "id": "affricates-example-2",
+  "expressionIds": [
+    "word-tsirk",
+    "word-chas"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "consonant-letters"
+  ],
+  "sourceIds": [
+    "bucknell-pronunciation",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

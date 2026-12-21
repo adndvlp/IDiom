@@ -1,0 +1,22 @@
+{
+  "expressionId": "hello-formal",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¡Hola! (trato cortés)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hola (cortés)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "ZDRÁS-tvui-tie",
+      "note": "La primera в escrita no se pronuncia; no añadas vocal entre з y д."
+    }
+  ]
+}

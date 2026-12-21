@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-twelve",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "doce",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "doce",
+      "kind": "meaning"
+    }
+  ]
+}

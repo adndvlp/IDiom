@@ -1,0 +1,16 @@
+{
+  "expressionId": "a-verb",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "has",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "has",
+      "kind": "meaning"
+    }
+  ]
+}

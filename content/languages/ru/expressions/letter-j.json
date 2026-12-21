@@ -1,0 +1,30 @@
+{
+  "id": "letter-j",
+  "languageId": "ru",
+  "text": "й",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "j"
+    },
+    {
+      "system": "ipa",
+      "value": "[i ˈkratkəjɪ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "й",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-alphabet",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

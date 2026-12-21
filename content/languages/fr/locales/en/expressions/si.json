@@ -1,0 +1,21 @@
+{
+  "expressionId": "si",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "if",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "if",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Raise the front of the tongue and keep the lips unrounded."
+    }
+  ]
+}

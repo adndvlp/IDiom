@@ -1,0 +1,44 @@
+{
+  "id": "subject-pronouns-e01",
+  "languageId": "de",
+  "text": "ich",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ɪç]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ich",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "case": "nominative"
+      },
+      "lemmaId": "first-person-singular"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-grammar",
+    "ids-verb-inflection",
+    "rat-address",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation",
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "ids-case-inflection",
+    "ids-subject",
+    "ids-predicative",
+    "ids-articles"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

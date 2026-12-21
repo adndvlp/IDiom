@@ -1,0 +1,19 @@
+{
+  "id": "second-person-singular-example",
+  "expressionIds": [
+    "ask-name-informal",
+    "name-anna"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "cornell-address",
+    "cornell-grammar",
+    "jipa-russian",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1
+}

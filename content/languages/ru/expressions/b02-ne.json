@@ -1,0 +1,41 @@
+{
+  "id": "b02-ne",
+  "languageId": "ru",
+  "text": "не",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ne"
+    },
+    {
+      "system": "stress",
+      "value": "не"
+    },
+    {
+      "system": "ipa",
+      "value": "[nʲe]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "не",
+      "kind": "word",
+      "pos": "particle",
+      "features": {
+        "function": "negation"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

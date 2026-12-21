@@ -1,0 +1,31 @@
+{
+  "expressionId": "name-lea",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Me llamo Léa.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "yo",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3",
+        "s4"
+      ],
+      "text": "me llamo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s6"
+      ],
+      "text": "Léa",
+      "kind": "meaning"
+    }
+  ]
+}

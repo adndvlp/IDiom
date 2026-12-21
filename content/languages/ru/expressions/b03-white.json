@@ -1,0 +1,44 @@
+{
+  "id": "b03-white",
+  "languageId": "ru",
+  "text": "белый",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "belyj"
+    },
+    {
+      "system": "stress",
+      "value": "бе́лый"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈbʲelɨj]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "белый",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "белый"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-accusative",
+    "mn-curricular-scope",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

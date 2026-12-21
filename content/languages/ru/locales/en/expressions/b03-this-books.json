@@ -1,0 +1,29 @@
+{
+  "expressionId": "b03-this-books",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "these books",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "these",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "books",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈɛtʲɪ ˈknʲiɡʲɪ]",
+      "note": "Analytic word-by-word reading: connected-speech reduction, assimilation and intonation may vary. This is not reviewed audio."
+    }
+  ]
+}

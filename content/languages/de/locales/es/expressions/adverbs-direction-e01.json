@@ -1,0 +1,16 @@
+{
+  "expressionId": "adverbs-direction-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "hacia allá",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hacia allá",
+      "kind": "meaning"
+    }
+  ]
+}

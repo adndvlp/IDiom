@@ -1,0 +1,22 @@
+{
+  "expressionId": "thanks-basic",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¡Gracias!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "gracias",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "spa-SÍ-ba",
+      "note": "La s ante и es blanda; la a final es aproximación de [ə]."
+    }
+  ]
+}

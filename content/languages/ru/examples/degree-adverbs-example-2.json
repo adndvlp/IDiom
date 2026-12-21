@@ -1,0 +1,16 @@
+{
+  "id": "degree-adverbs-example-2",
+  "expressionIds": [
+    "b03-little-speak"
+  ],
+  "prerequisiteIds": [
+    "adverbs-overview"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-avoir-je",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "tengo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "yo",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "tengo",
+      "kind": "meaning"
+    }
+  ]
+}

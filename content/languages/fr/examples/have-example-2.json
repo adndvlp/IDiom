@@ -1,0 +1,19 @@
+{
+  "id": "have-example-2",
+  "expressionIds": [
+    "b12-elle-a-un-livre",
+    "b12-nous-avons-un-livre"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "subject-pronouns"
+  ],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-age",
+    "oqlf-liaison-required"
+  ],
+  "revision": 1
+}

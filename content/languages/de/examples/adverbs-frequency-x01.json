@@ -1,0 +1,16 @@
+{
+  "id": "adverbs-frequency-x01",
+  "expressionIds": [
+    "adverbs-frequency-e06"
+  ],
+  "prerequisiteIds": [
+    "adverbs-overview",
+    "adverbs-time"
+  ],
+  "sourceIds": [
+    "ids-b02-adverbs",
+    "ids-b02-adjectives",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

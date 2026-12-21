@@ -1,0 +1,86 @@
+{
+  "id": "b02-p-vy-work",
+  "languageId": "ru",
+  "text": "Вы работаете?",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Vy rabotaete?"
+    },
+    {
+      "system": "stress",
+      "value": "Вы рабо́таете?"
+    },
+    {
+      "system": "ipa",
+      "value": "[vɨ rɐˈbotəjɪtʲɪ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[vɨ]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[rɐˈbotəjɪtʲɪ]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Вы",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "2",
+        "number": "pl",
+        "referent": "sg-polite",
+        "function": "subject"
+      },
+      "lemmaId": "second-person-plural"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "работаете",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "2",
+        "number": "pl",
+        "lemma": "работать"
+      },
+      "lemmaId": "live-study-work"
+    },
+    {
+      "id": "s4",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "jipa-russian",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "formal"
+}

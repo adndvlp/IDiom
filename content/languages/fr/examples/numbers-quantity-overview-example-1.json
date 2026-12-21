@@ -1,0 +1,22 @@
+{
+  "id": "numbers-quantity-overview-example-1",
+  "expressionIds": [
+    "b13-one-person",
+    "b13-two-persons",
+    "b13-three-books"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa",
+    "utexas-nouns",
+    "utexas-gender",
+    "academy-personne"
+  ],
+  "revision": 1
+}

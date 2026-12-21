@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-segodnja",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "today",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "today",
+      "kind": "meaning"
+    }
+  ]
+}

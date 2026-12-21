@@ -1,0 +1,41 @@
+{
+  "id": "word-chas",
+  "languageId": "ru",
+  "text": "час",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "čas"
+    },
+    {
+      "system": "stress",
+      "value": "час"
+    },
+    {
+      "system": "ipa",
+      "value": "[tɕas]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "час",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

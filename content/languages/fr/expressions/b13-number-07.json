@@ -1,0 +1,36 @@
+{
+  "id": "b13-number-07",
+  "languageId": "fr",
+  "text": "sept",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/sɛt/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "sept",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "7"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,8 @@
+{
+  "exampleId": "accents-cedilla-example-1",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Accents in names",
+  "explanation": "André and Léa have é; retain É in uppercase."
+}

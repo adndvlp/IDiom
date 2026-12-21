@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-est-3s",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "eats",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "eats",
+      "kind": "meaning"
+    }
+  ]
+}

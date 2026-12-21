@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-brat",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "brother",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "brother",
+      "kind": "meaning"
+    }
+  ]
+}

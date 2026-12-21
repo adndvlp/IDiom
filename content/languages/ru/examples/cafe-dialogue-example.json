@@ -1,0 +1,34 @@
+{
+  "id": "cafe-dialogue-example",
+  "expressionIds": [
+    "b03-zdravstvujte",
+    "b03-tea-or-coffee",
+    "b03-order-tea",
+    "b03-order-salad",
+    "b03-price-salad",
+    "b03-price-answer-2",
+    "b03-ask-bill"
+  ],
+  "prerequisiteIds": [
+    "dialogues-overview",
+    "order-food",
+    "preferences",
+    "ask-price"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-coffee",
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-animate",
+    "mn-conjunctions",
+    "mn-curricular-scope",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index",
+    "mn-phone"
+  ],
+  "revision": 1
+}

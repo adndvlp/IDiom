@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-red",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "red",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "red",
+      "kind": "meaning"
+    }
+  ]
+}

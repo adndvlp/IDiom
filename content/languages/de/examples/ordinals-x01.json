@@ -1,0 +1,18 @@
+{
+  "id": "ordinals-x01",
+  "expressionIds": [
+    "ordinals-e45"
+  ],
+  "prerequisiteIds": [
+    "numbers-quantity-overview",
+    "numbers-hundreds",
+    "adjective-weak"
+  ],
+  "sourceIds": [
+    "rat-cardinal",
+    "rat-orthography-2024",
+    "goethe-b03-a2",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

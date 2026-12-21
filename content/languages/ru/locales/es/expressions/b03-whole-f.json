@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-whole-f",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "toda",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "toda",
+      "kind": "function"
+    }
+  ]
+}

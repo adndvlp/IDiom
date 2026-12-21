@@ -1,0 +1,29 @@
+{
+  "id": "letters-umlaut-eszett-e03",
+  "languageId": "de",
+  "text": "Ü",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[yː]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Ü",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation",
+    "rat-s"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

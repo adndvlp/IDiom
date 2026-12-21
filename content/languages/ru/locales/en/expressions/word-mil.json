@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-mil",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "is nice",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "is nice",
+      "kind": "meaning"
+    }
+  ]
+}

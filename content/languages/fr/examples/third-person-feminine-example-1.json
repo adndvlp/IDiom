@@ -1,0 +1,22 @@
+{
+  "id": "third-person-feminine-example-1",
+  "expressionIds": [
+    "b12-il-habite",
+    "b12-elle-habite"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview",
+    "subject-pronouns",
+    "third-person-masculine",
+    "give-residence"
+  ],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-pronouns",
+    "oqlf-ipa",
+    "utexas-etre",
+    "utexas-regular-er",
+    "oqlf-liaison-required"
+  ],
+  "revision": 1
+}

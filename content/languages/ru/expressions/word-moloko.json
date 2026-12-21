@@ -1,0 +1,41 @@
+{
+  "id": "word-moloko",
+  "languageId": "ru",
+  "text": "молоко",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "moloko"
+    },
+    {
+      "system": "stress",
+      "value": "молоко́"
+    },
+    {
+      "system": "ipa",
+      "value": "[məlɐˈko]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "молоко",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "neut",
+        "number": "sg",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

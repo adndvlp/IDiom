@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-le-haricot",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "el frijol",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "el",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "frijol",
+      "kind": "meaning"
+    }
+  ]
+}

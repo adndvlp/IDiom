@@ -1,0 +1,596 @@
+[
+  {
+    "id": "tv5-greetings",
+    "title": "Saluer, prendre congé",
+    "author": "TV5MONDE",
+    "url": "https://apprendre.tv5monde.com/fr/aides/vocabulaire-saluer-prendre-conge-0",
+    "checkedAt": "2026-12-12",
+    "scope": "Saludos y despedidas, contexto de bonjour, bonsoir, salut.",
+    "evidence": "Contraste de fórmulas por momento y registro. Consulta de resultados web indexados; referencia factual y redacción propia, sin permiso de redistribución de material ajeno acreditado."
+  },
+  {
+    "id": "tv5-questions",
+    "title": "Poser une question",
+    "author": "TV5MONDE",
+    "url": "https://apprendre.tv5monde.com/fr/aides/grammaire-poser-une-question-0",
+    "checkedAt": "2026-12-12",
+    "scope": "Interrogación directa, orden oral, inversión, nombre, edad y residencia.",
+    "evidence": "Contraste de pregunta oral y formal; avoir para la edad. Consulta de resultados web indexados; referencia factual y redacción propia, sin permiso de redistribución de material ajeno acreditado."
+  },
+  {
+    "id": "tv5-introduction",
+    "title": "Se présenter ou présenter quelqu’un",
+    "author": "TV5MONDE",
+    "url": "https://apprendre.tv5monde.com/fr/aides/interculturel-se-presenter-ou-presenter-quelquun",
+    "checkedAt": "2026-12-12",
+    "scope": "Presentación personal y nombres propios.",
+    "evidence": "Contraste de nombre y fórmula de presentación. Consulta de resultados web indexados; referencia factual y redacción propia, sin permiso de redistribución de material ajeno acreditado."
+  },
+  {
+    "id": "fei-a1",
+    "title": "DELF tout public – niveau A1",
+    "author": "France Éducation international",
+    "url": "https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a1?langue=en",
+    "checkedAt": "2026-12-12",
+    "scope": "Objetivos generales de presentación personal y cuatro pruebas.",
+    "evidence": "Correspondencia orientativa, no inventario oficial ni certificación. Consulta de resultados web indexados; referencia factual y redacción propia, sin permiso de redistribución de material ajeno acreditado."
+  },
+  {
+    "id": "oqlf-vowels",
+    "title": "Les voyelles phonétiques",
+    "author": "Office québécois de la langue française",
+    "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/22205/la-prononciation/notions-de-base-en-phonetique/les-voyelles-phonetiques",
+    "checkedAt": "2026-12-12",
+    "scope": "Grafía versus sonido, vocales y semivocales; convención quebequense.",
+    "evidence": "Contraste de inventario y grafías; adaptación explícita a fr-FR. Consulta de resultados web indexados; referencia factual y redacción propia, sin permiso de redistribución de material ajeno acreditado."
+  },
+  {
+    "id": "oqlf-ipa",
+    "title": "Les symboles de l’alphabet phonétique international",
+    "author": "Office québécois de la langue française",
+    "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/22137/la-prononciation/notions-de-base-en-phonetique/les-symboles-de-lalphabet-phonetique-international",
+    "checkedAt": "2026-12-12",
+    "scope": "Símbolos y correspondencias fonéticas del francés.",
+    "evidence": "Referencia de símbolos; no se copia la tabla ni se impone la variante quebequense. Consulta de resultados web indexados; referencia factual y redacción propia, sin permiso de redistribución de material ajeno acreditado."
+  },
+  {
+    "id": "oqlf-articulation",
+    "title": "Les traits articulatoires des voyelles",
+    "author": "Office québécois de la langue française",
+    "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/22133/la-prononciation/notions-de-base-en-phonetique/les-traits-articulatoires-des-voyelles",
+    "checkedAt": "2026-12-12",
+    "scope": "Abertura, posición, redondeamiento y nasalidad; variación.",
+    "evidence": "Gestos articulatorios y distinciones regionales. Consulta de resultados web indexados; referencia factual y redacción propia, sin permiso de redistribución de material ajeno acreditado."
+  },
+  {
+    "id": "oqlf-i-u",
+    "title": "Prononciation des voyelles phonétiques i, ou et u",
+    "author": "Office québécois de la langue française",
+    "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/index.php?id=24527",
+    "checkedAt": "2026-12-12",
+    "scope": "Tres vocales altas y ejemplos; diferencias de realización regional.",
+    "evidence": "Identificación de /i y u/; no se traslada la laxación quebequense a Francia. Consulta de resultados web indexados; referencia factual y redacción propia, sin permiso de redistribución de material ajeno acreditado."
+  },
+  {
+    "id": "oqlf-consonants",
+    "title": "Les traits articulatoires des consonnes",
+    "author": "Office québécois de la langue française",
+    "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/22136/la-prononciation/notions-de-base-en-phonetique/les-traits-articulatoires-des-consonnes",
+    "checkedAt": "2026-12-12",
+    "scope": "Voisement, modo y punto de articulación, uvulares.",
+    "evidence": "Contraste de sonoridad, fricativas y articulación dorsal. Consulta de resultados web indexados; referencia factual y redacción propia, sin permiso de redistribución de material ajeno acreditado."
+  },
+  {
+    "id": "oqlf-diacritics",
+    "title": "Accents, tréma et cédille",
+    "author": "Office québécois de la langue française",
+    "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/lorthographe/accents-trema-et-cedille",
+    "checkedAt": "2026-12-12",
+    "scope": "Familias de diacríticos; índice de reglas.",
+    "evidence": "Ortografía y distinción gráfica. Consulta de resultados web indexados; referencia factual y redacción propia, sin permiso de redistribución de material ajeno acreditado."
+  },
+  {
+    "id": "oqlf-uppercase",
+    "title": "Accents, trémas et cédilles aux lettres majuscules",
+    "author": "Office québécois de la langue française",
+    "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/21438/la-typographie/majuscules/regles-generales-demploi-de-la-majuscule/accents-tremas-et-cedilles-aux-lettres-majuscules",
+    "checkedAt": "2026-12-12",
+    "scope": "Diacríticos en mayúsculas.",
+    "evidence": "Conservar marcas al escribir en mayúsculas. Consulta de resultados web indexados; referencia factual y redacción propia, sin permiso de redistribución de material ajeno acreditado."
+  },
+  {
+    "id": "oqlf-cedilla",
+    "title": "Cédille",
+    "author": "Office québécois de la langue française",
+    "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/21683/lorthographe/accents-trema-et-cedille/cedille-et-trema/cedille",
+    "checkedAt": "2026-12-12",
+    "scope": "Valor de ç ante a, o, u.",
+    "evidence": "Diferencia c/ç; no generalizar a e/i/y. Consulta de resultados web indexados; referencia factual y redacción propia, sin permiso de redistribución de material ajeno acreditado."
+  },
+  {
+    "id": "utexas-alphabet",
+    "title": "Français interactif – Introduction",
+    "author": "University of Texas at Austin",
+    "url": "https://www.laits.utexas.edu/fi/html/pho/00/",
+    "checkedAt": "2026-12-12",
+    "scope": "Alfabeto latino y pronunciación inicial.",
+    "evidence": "Inventario de letras; AFI propio. Consulta de resultados web indexados; referencia factual y redacción propia, sin permiso de redistribución de material ajeno acreditado."
+  },
+  {
+    "id": "alphabet-crosscheck",
+    "title": "French alphabet: letters and pronunciation",
+    "author": "Busuu",
+    "url": "https://www.busuu.com/en/french/alphabet",
+    "checkedAt": "2026-12-12",
+    "scope": "Referencia complementaria de nombres de letras, W/Y y AFI.",
+    "evidence": "Contraste secundario de nombres; tabla original de IDiom. Consulta de resultados web indexados; referencia factual y redacción propia, sin permiso de redistribución de material ajeno acreditado."
+  },
+  {
+    "id": "tv5-final",
+    "title": "La consonne finale souvent non prononcée",
+    "author": "TV5MONDE",
+    "url": "https://apprendre.tv5monde.com/fr/aides/prononciation-la-consonne-finale-souvent-non-prononcee-0",
+    "checkedAt": "2026-12-12",
+    "scope": "Consonantes finales frecuentemente mudas y excepciones.",
+    "evidence": "No existe regla universal para todas las finales. Consulta de resultados web indexados; referencia factual y redacción propia, sin permiso de redistribución de material ajeno acreditado."
+  },
+  {
+    "id": "tv5-verb-final",
+    "title": "Les verbes et les finales muettes",
+    "author": "TV5MONDE",
+    "url": "https://apprendre.tv5monde.com/fr/aides/prononciation-les-verbes-et-les-finales-muettes-je-vois-tu-crois-il-faut",
+    "checkedAt": "2026-12-12",
+    "scope": "Finales de formas verbales.",
+    "evidence": "Distinción de flexión gráfica y sonido. Consulta de resultados web indexados; referencia factual y redacción propia, sin permiso de redistribución de material ajeno acreditado."
+  },
+  {
+    "id": "tv5-liaison",
+    "title": "La liaison",
+    "author": "TV5MONDE",
+    "url": "https://apprendre.tv5monde.com/fr/aides/prononciation-la-liaison",
+    "checkedAt": "2026-12-12",
+    "scope": "Consonantes de enlace en contexto.",
+    "evidence": "Anticipación de enlace sin regla exhaustiva. Consulta de resultados web indexados; referencia factual y redacción propia, sin permiso de redistribución de material ajeno acreditado."
+  },
+  {
+    "id": "utexas-subjects",
+    "title": "Subject pronouns",
+    "author": "University of Texas at Austin",
+    "url": "https://www.laits.utexas.edu/tex/gr/pro2.html",
+    "checkedAt": "2026-12-12",
+    "scope": "Pronombres sujetos y distinción tu/vous.",
+    "evidence": "Concordancia y tratamiento; no se copian tablas. Consulta de resultados web indexados; referencia factual y redacción propia, sin permiso de redistribución de material ajeno acreditado."
+  },
+  {
+    "id": "utexas-age",
+    "title": "Avoir",
+    "author": "University of Texas at Austin",
+    "url": "https://www.laits.utexas.edu/tex/gr/virr2.html",
+    "checkedAt": "2026-12-12",
+    "scope": "Avoir y edad frente a inglés be.",
+    "evidence": "Contraste de construcciones de edad. Consulta de resultados web indexados; referencia factual y redacción propia, sin permiso de redistribución de material ajeno acreditado."
+  },
+  {
+    "id": "tv5-places",
+    "title": "Les prépositions à, au, en, aux + nom de ville ou de pays",
+    "author": "TV5MONDE",
+    "url": "https://apprendre.tv5monde.com/fr/aides/grammaire-les-prepositions-au-en-aux-nom-de-ville-ou-de-pays",
+    "checkedAt": "2026-12-12",
+    "scope": "Preposiciones con ciudades y países.",
+    "evidence": "Contraste à, au, en, aux; ejemplos de IDiom propios. Consulta de resultados web indexados; referencia factual y redacción propia, sin permiso de redistribución de material ajeno acreditado."
+  },
+  {
+    "id": "pfc-pronunciation",
+    "title": "Prononciation du français",
+    "author": "FLORAL-PFC",
+    "url": "https://www.projet-pfc.net/le-projet-pfc-ef/le-francais-explique/prononciation/2/",
+    "checkedAt": "2026-12-12",
+    "scope": "Variación vocálica, fusión /œ̃/–/ɛ̃/ y distribución de vocales medias.",
+    "evidence": "Contraste regional, sin importar corpus ni grabaciones. Consulta de resultados web indexados; referencia factual y redacción propia, sin permiso de redistribución de material ajeno acreditado."
+  },
+  {
+    "id": "utexas-mid",
+    "title": "Les voyelles moyennes",
+    "author": "University of Texas at Austin",
+    "url": "https://laits.utexas.edu/fi/html/pho/08.html",
+    "checkedAt": "2026-12-12",
+    "scope": "Vocales medias; contraste de timbre.",
+    "evidence": "Seis vocales medias como repertorio didáctico, no inventario invariable. Consulta de resultados web indexados; referencia factual y redacción propia, sin permiso de redistribución de material ajeno acreditado."
+  },
+  {
+    "id": "utexas-nasal",
+    "title": "Les voyelles nasales",
+    "author": "University of Texas at Austin",
+    "url": "https://www.laits.utexas.edu/fi/html/pho/10.html",
+    "checkedAt": "2026-12-12",
+    "scope": "Vocales nasales y distinción de las orales.",
+    "evidence": "Contraste de nasalidad y timbre. Consulta de resultados web indexados; referencia factual y redacción propia, sin permiso de redistribución de material ajeno acreditado."
+  },
+  {
+    "id": "oqlf-elision",
+    "title": "Élision obligatoire",
+    "author": "Office québécois de la langue française",
+    "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/21737/lorthographe/elision-et-apostrophe/elision-obligatoire",
+    "checkedAt": "2026-12-12",
+    "scope": "Elisión gráfica de artículos y clíticos ante vocal o h muda.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "oqlf-h-muet",
+    "title": "Mots commençant par un h muet",
+    "author": "Office québécois de la langue française",
+    "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/23078/la-prononciation/prononciation-de-certaines-lettres/mots-commencant-par-un-h-muet",
+    "checkedAt": "2026-12-12",
+    "scope": "H muda y elisión/enlace.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "oqlf-h-aspire",
+    "title": "La prononciation du h aspiré",
+    "author": "Office québécois de la langue française",
+    "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/22203/la-prononciation/prononciation-de-certaines-lettres/la-prononciation-du-h-aspire",
+    "checkedAt": "2026-12-12",
+    "scope": "H aspirada: sin fonema /h/, bloqueo de enlace y elisión.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "oqlf-liaison-required",
+    "title": "Contextes de liaisons obligatoires",
+    "author": "Office québécois de la langue française",
+    "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/23549/la-prononciation/liaisons/contextes-de-liaisons-obligatoires",
+    "checkedAt": "2026-12-12",
+    "scope": "Enlaces entre determinante y nombre y entre pronombre sujeto y verbo.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "oqlf-liaison-forbidden",
+    "title": "Contextes de liaisons interdites",
+    "author": "Office québécois de la langue française",
+    "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/23552/la-prononciation/liaisons/contextes-de-liaisons-interdites",
+    "checkedAt": "2026-12-12",
+    "scope": "Límites de la regla; h aspirada.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "utexas-pronouns",
+    "title": "Introduction to pronouns",
+    "author": "University of Texas at Austin",
+    "url": "https://www.laits.utexas.edu/tex/gr/pro1.html",
+    "checkedAt": "2026-12-12",
+    "scope": "Diferencia entre sujeto, complemento y formas tónicas.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "utexas-cest",
+    "title": "C’est vs il/elle est",
+    "author": "University of Texas at Austin",
+    "url": "https://www.laits.utexas.edu/tex/gr/pro3.html",
+    "checkedAt": "2026-12-12",
+    "scope": "Presentación e identificación frente a predicación.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "utexas-impersonal",
+    "title": "Impersonal verbs and expressions",
+    "author": "University of Texas at Austin",
+    "url": "https://www.laits.utexas.edu/tex/gr/vim1.html",
+    "checkedAt": "2026-12-12",
+    "scope": "Il sin referente en construcciones impersonales.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "oqlf-on",
+    "title": "Accord de l’adjectif avec le pronom on",
+    "author": "Office québécois de la langue française",
+    "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/index.php?id=21708",
+    "checkedAt": "2026-12-12",
+    "scope": "On de referente indeterminado o determinado; concordancia del adjetivo según referente y registro.",
+    "evidence": "Lectura del artículo recuperado, actualización declarada 2014; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "utexas-verbs",
+    "title": "Introduction to verbs",
+    "author": "University of Texas at Austin",
+    "url": "https://www.laits.utexas.edu/tex/gr/v1.html",
+    "checkedAt": "2026-12-12",
+    "scope": "Infinitivo, formas finitas y auxiliares.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "utexas-etre",
+    "title": "Être – present tense",
+    "author": "University of Texas at Austin",
+    "url": "https://www.laits.utexas.edu/tex/gr/virr1.html",
+    "checkedAt": "2026-12-12",
+    "scope": "Paradigma irregular, liaison de vous êtes, empleo de être.",
+    "evidence": "Página abierta, líneas 17–32; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "utexas-faire",
+    "title": "Faire – present tense",
+    "author": "University of Texas at Austin",
+    "url": "https://www.laits.utexas.edu/tex/gr/virr5.html",
+    "checkedAt": "2026-12-12",
+    "scope": "Paradigma irregular de faire, vous faites.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "utexas-dire",
+    "title": "Dire, lire, écrire – present tense",
+    "author": "University of Texas at Austin",
+    "url": "https://www.laits.utexas.edu/tex/gr/virr11.html",
+    "checkedAt": "2026-12-12",
+    "scope": "Formas de dire, vous dites, contraste dire/parler.",
+    "evidence": "Página abierta, líneas 17–28; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "utexas-aller",
+    "title": "Aller – present tense",
+    "author": "University of Texas at Austin",
+    "url": "https://www.laits.utexas.edu/tex/gr/virr4.html",
+    "checkedAt": "2026-12-12",
+    "scope": "Paradigma, destino, saludo y anticipación de futuro próximo.",
+    "evidence": "Página abierta, líneas 17–37; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "utexas-regular-er",
+    "title": "Regular -er verbs – present tense",
+    "author": "University of Texas at Austin",
+    "url": "https://www.laits.utexas.edu/tex/gr/ver1.html",
+    "checkedAt": "2026-12-12",
+    "scope": "Terminaciones del presente, homofonía de formas, aimer.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "utexas-spelling-er",
+    "title": "Stem-changing -er verbs – present tense",
+    "author": "University of Texas at Austin",
+    "url": "https://www.laits.utexas.edu/tex/gr/ver2.html",
+    "checkedAt": "2026-12-12",
+    "scope": "Alternancias de grafía, manger y nous mangeons.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "utexas-infinitive",
+    "title": "Infinitive constructions",
+    "author": "University of Texas at Austin",
+    "url": "https://www.laits.utexas.edu/tex/gr/vinf1.html",
+    "checkedAt": "2026-12-12",
+    "scope": "Aimer y adorer seguidos de infinitivo.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "cnrtl-aimer",
+    "title": "TLFi — aimer",
+    "author": "CNRTL / ATILF",
+    "url": "https://www.cnrtl.fr/definition/Aimerai",
+    "checkedAt": "2026-12-12",
+    "scope": "Sentidos de aimer y locución aimer bien; consulta semántica del TLFi, 1960–1990.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "robert-adorer",
+    "title": "Adorer",
+    "author": "Le Robert",
+    "url": "https://dictionnaire.lerobert.com/definition/adorer",
+    "checkedAt": "2026-12-12",
+    "scope": "Valor afectivo e intensivo de adorer.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "utexas-boire",
+    "title": "Boire, croire, voir – present tense",
+    "author": "University of Texas at Austin",
+    "url": "https://www.laits.utexas.edu/tex/gr/virr9.html",
+    "checkedAt": "2026-12-12",
+    "scope": "Presente irregular de boire; alternancia bois/boit, buv-, boiv-.",
+    "evidence": "Página abierta, líneas 17–24; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "academy-personne",
+    "title": "Personne, nom féminin",
+    "author": "Académie française",
+    "url": "https://www.dictionnaire-academie.fr/article/A9P1711",
+    "checkedAt": "2026-12-12",
+    "scope": "Género fijo femenino y referente humano.",
+    "evidence": "Página abierta, líneas 828–848; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "academy-personne-pron",
+    "title": "Personne, pronom indéfini",
+    "author": "Académie française",
+    "url": "https://www.dictionnaire-academie.fr/article/A9P1712",
+    "checkedAt": "2026-12-12",
+    "scope": "Distinción entre sustantivo y pronombre indefinido.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "utexas-nouns",
+    "title": "Introduction to nouns",
+    "author": "University of Texas at Austin",
+    "url": "https://www.laits.utexas.edu/tex/gr/no1.html",
+    "checkedAt": "2026-12-12",
+    "scope": "Género léxico, número y aprendizaje con artículo.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "utexas-gender",
+    "title": "Gender: masculine, feminine",
+    "author": "University of Texas at Austin",
+    "url": "https://www.laits.utexas.edu/tex/gr/no3.html",
+    "checkedAt": "2026-12-12",
+    "scope": "Género de nombres y excepciones a la relación con sexo.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "utexas-determiners",
+    "title": "Introduction to determiners",
+    "author": "University of Texas at Austin",
+    "url": "https://www.laits.utexas.edu/tex/gr/det1.html",
+    "checkedAt": "2026-12-12",
+    "scope": "Determinantes, número, género, definitud.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "utexas-definite",
+    "title": "Definite articles",
+    "author": "University of Texas at Austin",
+    "url": "https://www.laits.utexas.edu/tex/gr/det2.html",
+    "checkedAt": "2026-12-12",
+    "scope": "Le, la, l’, les; referencia específica y genérica, liaison.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "utexas-indefinite",
+    "title": "Indefinite articles",
+    "author": "University of Texas at Austin",
+    "url": "https://www.laits.utexas.edu/tex/gr/det4.html",
+    "checkedAt": "2026-12-12",
+    "scope": "Un, une, des; liaison y traducción de plural.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "oqlf-number-hyphens",
+    "title": "Déterminants numéraux : trait d’union et pluriel",
+    "author": "Office québécois de la langue française",
+    "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/index.php?id=23494",
+    "checkedAt": "2026-12-12",
+    "scope": "Grafía tradicional y rectificaciones de 1990.",
+    "evidence": "Página abierta, líneas 5–25; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "oqlf-number-six-dix",
+    "title": "Prononciation de six et dix",
+    "author": "Office québécois de la langue française",
+    "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/23137/la-prononciation/prononciation-des-nombres/prononciation-de-six-et-dix",
+    "checkedAt": "2026-12-12",
+    "scope": "Alternancia /s/, /z/ o ausencia de consonante final según contexto.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "oqlf-number-vingt",
+    "title": "Prononciation de vingt",
+    "author": "Office québécois de la langue française",
+    "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/23141/la-prononciation/prononciation-des-nombres/prononciation-de-vingt",
+    "checkedAt": "2026-12-12",
+    "scope": "Consonante final en 21–29 y ante vocal en uso determinante.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "oqlf-number-un",
+    "title": "Prononciation de un",
+    "author": "Office québécois de la langue française",
+    "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/23131/la-prononciation/prononciation-des-nombres/prononciation-de-un",
+    "checkedAt": "2026-12-12",
+    "scope": "Liaison y límites con número un.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "oqlf-number-onze",
+    "title": "Prononciation de onze et de onzième",
+    "author": "Office québécois de la langue française",
+    "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/23140/la-prononciation/prononciation-des-nombres/prononciation-de-onze-et-de-onzieme",
+    "checkedAt": "2026-12-12",
+    "scope": "Ausencia de liaison y elisión ante onze; 91.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "academy-regional-numbers",
+    "title": "Septante, octante, nonante",
+    "author": "Académie française",
+    "url": "https://www.dictionnaire-academie.fr/article/QDL078",
+    "checkedAt": "2026-12-12",
+    "scope": "Variantes regionales de decenas en Bélgica y Suiza; huitante.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "robert-cardinals",
+    "title": "Déterminants numéraux cardinaux",
+    "author": "Le Robert",
+    "url": "https://dictionnaire.lerobert.com/guide/determinants-numeraux-cardinaux",
+    "checkedAt": "2026-12-12",
+    "scope": "Composición de cardinales y ortografía.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "robert-quatre-vingt",
+    "title": "Quatre-vingt",
+    "author": "Le Robert",
+    "url": "https://dictionnaire.lerobert.com/definition/quatre-vingt",
+    "checkedAt": "2026-12-12",
+    "scope": "S de quatre-vingts cuando no sigue otro numeral cardinal.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "academy-merci",
+    "title": "Merci",
+    "author": "Académie française",
+    "url": "https://www.dictionnaire-academie.fr/article/A9M1766?history=0",
+    "checkedAt": "2026-12-12",
+    "scope": "Interjección de agradecimiento.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "academy-pardon",
+    "title": "Pardon",
+    "author": "Académie française",
+    "url": "https://www.dictionnaire-academie.fr/article/A9P0587",
+    "checkedAt": "2026-12-12",
+    "scope": "Interjección de disculpa.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "fei-a1-advice",
+    "title": "Conseils de préparation à l’examen du DELF A1 tout public",
+    "author": "France Éducation international",
+    "url": "https://www.france-education-international.fr/es/node/81",
+    "checkedAt": "2026-12-12",
+    "scope": "Presentación, preguntas personales, estrategias de repetición y ritmo más lento.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "tv5-repetition",
+    "title": "La répétition – A1",
+    "author": "TV5MONDE / CAVILAM – Alliance Française",
+    "url": "https://apprendre.tv5monde.com/fr/exercices/a1-debutant/la-repetition",
+    "checkedAt": "2026-12-12",
+    "scope": "Objetivo funcional de pedir repetición; no se reproduce el ejercicio.",
+    "evidence": "Consulta del resultado indexado; se usan hechos lingüísticos y redacción original. No se acredita permiso de redistribución de textos, tablas pedagógicas, ejercicios ni grabaciones de terceros."
+  },
+  {
+    "id": "academy-plaire",
+    "title": "Plaire – 9e édition",
+    "author": "Académie française",
+    "url": "https://www.dictionnaire-academie.fr/article/A9P2680",
+    "checkedAt": "2026-12-12",
+    "scope": "Fórmulas s’il vous plaît y s’il te plaît; impersonal.",
+    "evidence": "Texto recuperado de la 9.ª edición, acepción 2. Se consultan hechos lingüísticos; no se distribuye material de terceros ni se atribuye licencia."
+  },
+  {
+    "id": "academy-prier",
+    "title": "Prier – 9e édition",
+    "author": "Académie française",
+    "url": "https://www.dictionnaire-academie.fr/article/A9P4282",
+    "checkedAt": "2026-12-12",
+    "scope": "Je vous en prie como respuesta a agradecimiento y fórmula de cortesía.",
+    "evidence": "Resultado indexado, locución de civilidad. Se consultan hechos lingüísticos; no se distribuye material de terceros ni se atribuye licencia."
+  },
+  {
+    "id": "utexas-partitive",
+    "title": "Partitive articles",
+    "author": "University of Texas at Austin",
+    "url": "https://www.laits.utexas.edu/tex/gr/det5.html",
+    "checkedAt": "2026-12-12",
+    "scope": "De l’eau, du, cantidad no precisada; anticipación de partitivos.",
+    "evidence": "Página abierta, líneas 22–49. Se consultan hechos lingüísticos; no se distribuye material de terceros ni se atribuye licencia."
+  },
+  {
+    "id": "lawless-phone",
+    "title": "French Phone Numbers",
+    "author": "Lawless French",
+    "url": "https://www.lawlessfrench.com/listening/phone-number-practice",
+    "checkedAt": "2026-12-12",
+    "scope": "Convención de dictar números franceses en pares.",
+    "evidence": "Resultado indexado; apertura directa no disponible. Fuente pedagógica suplementaria, no normativa. Se consultan hechos lingüísticos; no se distribuye material de terceros ni se atribuye licencia."
+  }
+]

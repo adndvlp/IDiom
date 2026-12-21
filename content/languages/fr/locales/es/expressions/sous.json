@@ -1,0 +1,21 @@
+{
+  "expressionId": "sous",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "debajo de",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "debajo de",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Labios redondeados, lengua hacia atrás."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-sdelat",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "hacer y completar",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hacer y completar",
+      "kind": "meaning"
+    }
+  ]
+}

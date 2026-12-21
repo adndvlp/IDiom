@@ -1,0 +1,25 @@
+{
+  "expressionId": "adjective-basic-e02",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "small",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "small",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[klaɪ̯n]",
+      "note": "Glide from a to i in one syllable.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "b02-sdelat",
+  "languageId": "ru",
+  "text": "сделать",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "sdelatʹ"
+    },
+    {
+      "system": "stress",
+      "value": "сде́лать"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈzdʲelətʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "сделать",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "inf",
+        "aspect": "pf",
+        "lemma": "сделать"
+      },
+      "lemmaId": "do-make"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-aspect",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

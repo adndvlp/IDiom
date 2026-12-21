@@ -1,0 +1,16 @@
+{
+  "expressionId": "avec",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "with",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "with",
+      "kind": "function"
+    }
+  ]
+}

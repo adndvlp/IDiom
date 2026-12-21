@@ -1,0 +1,35 @@
+{
+  "id": "quantifiers-e07",
+  "languageId": "de",
+  "text": "einige",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈaɪ̯nɪɡə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "einige",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nominative",
+        "number": "plural",
+        "function": "quantifier"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-articles",
+    "ids-b03-dem-determiner",
+    "ids-b03-pronouns",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

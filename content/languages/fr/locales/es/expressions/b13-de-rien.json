@@ -1,0 +1,23 @@
+{
+  "expressionId": "b13-de-rien",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "De nada.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "de",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "nada",
+      "kind": "function"
+    }
+  ]
+}

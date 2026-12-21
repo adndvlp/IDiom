@@ -1,0 +1,8 @@
+{
+  "exampleId": "reply-wellbeing-example",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Intercambio: Привет! Как дела? / Хорошо, спасибо. / А у тебя?",
+  "explanation": "Después de у, usa тебя o вас, no ты o вы. La pregunta А у тебя? recupera дела sin repetirlo."
+}

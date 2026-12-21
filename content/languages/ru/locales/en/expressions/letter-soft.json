@@ -1,0 +1,22 @@
+{
+  "expressionId": "letter-soft",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letter Ь / ь (name: мягкий знак)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letter Ь / ь (name: мягкий знак)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈmʲæxʲkʲɪj znak]",
+      "note": "IPA of the letter name, not its contextual value. Do not add a vowel for the sign inside a word."
+    }
+  ]
+}

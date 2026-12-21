@@ -1,0 +1,45 @@
+{
+  "id": "nice-f",
+  "languageId": "fr",
+  "text": "Enchantée !",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ɑ̃ʃɑ̃te/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Enchantée",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

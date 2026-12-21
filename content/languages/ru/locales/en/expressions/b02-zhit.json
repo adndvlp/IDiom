@@ -1,0 +1,22 @@
+{
+  "expressionId": "b02-zhit",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "live",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "live",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ʐɨtʲ]",
+      "note": "Ж is hard; the written и is realized close to [ɨ]."
+    }
+  ]
+}

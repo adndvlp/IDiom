@@ -1,0 +1,25 @@
+{
+  "expressionId": "numbers-zero-twenty-e08",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "siete",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "siete",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈziːbən]",
+      "note": "E átona central y corta, no e española plena.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

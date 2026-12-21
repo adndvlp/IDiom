@@ -1,0 +1,33 @@
+{
+  "id": "b12-inf-aller",
+  "languageId": "fr",
+  "text": "aller",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ale/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "aller",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "infinitive"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-aller"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

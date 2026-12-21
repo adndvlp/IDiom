@@ -1,0 +1,16 @@
+{
+  "id": "conjunction-coordinating-x02",
+  "expressionIds": [
+    "conjunction-coordinating-e01"
+  ],
+  "prerequisiteIds": [
+    "conjunctions-overview",
+    "negation-nicht"
+  ],
+  "sourceIds": [
+    "ids-b02-coordination",
+    "rat-punctuation",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

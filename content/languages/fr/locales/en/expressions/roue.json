@@ -1,0 +1,24 @@
+{
+  "expressionId": "roue",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "wheel",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "wheel",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Round the lips with the tongue raised towards the back."
+    },
+    {
+      "text": "Bring the back of the tongue near the uvula, without tapping the tip."
+    }
+  ]
+}

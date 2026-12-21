@@ -1,0 +1,29 @@
+{
+  "expressionId": "b03-all-books",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "all the books",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "all",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "books",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[fsʲe ˈknʲiɡʲɪ]",
+      "note": "Analytic word-by-word reading: connected-speech reduction, assimilation and intonation may vary. This is not reviewed audio."
+    }
+  ]
+}

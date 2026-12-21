@@ -1,0 +1,17 @@
+{
+  "id": "third-person-masculine-example-2",
+  "expressionIds": [
+    "b02-p-he-table",
+    "b02-p-he-there"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "jipa-russian",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,43 @@
+{
+  "id": "b03-february",
+  "languageId": "ru",
+  "text": "февраль",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "fevralʹ"
+    },
+    {
+      "system": "stress",
+      "value": "февра́ль"
+    },
+    {
+      "system": "ipa",
+      "value": "[fʲɪˈvralʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "февраль",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "февраль"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

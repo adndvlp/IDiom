@@ -1,0 +1,42 @@
+{
+  "id": "b03-twohundred",
+  "languageId": "ru",
+  "text": "двести",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "dvesti"
+    },
+    {
+      "system": "stress",
+      "value": "две́сти"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈdvʲesʲtʲɪ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "двести",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

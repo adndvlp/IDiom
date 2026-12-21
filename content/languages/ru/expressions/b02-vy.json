@@ -1,0 +1,45 @@
+{
+  "id": "b02-vy",
+  "languageId": "ru",
+  "text": "вы",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "vy"
+    },
+    {
+      "system": "stress",
+      "value": "вы"
+    },
+    {
+      "system": "ipa",
+      "value": "[vɨ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "вы",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "2",
+        "number": "pl"
+      },
+      "lemmaId": "second-person-plural"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-vy",
+    "jipa-russian",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

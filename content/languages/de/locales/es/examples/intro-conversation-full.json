@@ -1,0 +1,8 @@
+{
+  "exampleId": "intro-conversation-full",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Presentarse y pedir repetición",
+  "explanation": "Turnos 1, 3, 5, 7, 9, 11, 13 y 15: Lea; 2, 4, 6, 8, 10, 12, 14 y 16: Andrés. Turno 13 repite el 11 con un ID de ocurrencia propio. Comprueba: Andrés, 22 años, México, vive en México. Reformula con otros datos ficticios."
+}

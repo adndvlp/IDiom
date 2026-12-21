@@ -1,0 +1,16 @@
+{
+  "id": "pronouns-overview-x02",
+  "expressionIds": [
+    "vowels-schwa-e04"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "ids-grammar",
+    "ids-verb-inflection",
+    "rat-address",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

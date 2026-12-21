@@ -1,0 +1,45 @@
+{
+  "id": "b03-their-poss",
+  "languageId": "ru",
+  "text": "их",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ix"
+    },
+    {
+      "system": "stress",
+      "value": "их"
+    },
+    {
+      "system": "ipa",
+      "value": "[ix]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "их",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "person": "3",
+        "number": "pl",
+        "indeclinable": "yes"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-vy",
+    "jipa-russian",
+    "mn-declension-charts",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

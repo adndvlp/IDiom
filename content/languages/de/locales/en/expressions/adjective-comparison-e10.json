@@ -1,0 +1,25 @@
+{
+  "expressionId": "adjective-comparison-e10",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "large",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "large",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɡʁoːs]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

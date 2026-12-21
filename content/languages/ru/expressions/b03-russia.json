@@ -1,0 +1,44 @@
+{
+  "id": "b03-russia",
+  "languageId": "ru",
+  "text": "Россия",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Rossija"
+    },
+    {
+      "system": "stress",
+      "value": "Росси́я"
+    },
+    {
+      "system": "ipa",
+      "value": "[rɐˈsʲijə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Россия",
+      "kind": "word",
+      "pos": "proper-noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "lemma": "Россия"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

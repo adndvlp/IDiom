@@ -1,0 +1,45 @@
+{
+  "id": "b03-email",
+  "languageId": "ru",
+  "text": "почта",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "počta"
+    },
+    {
+      "system": "stress",
+      "value": "по́чта"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈpotɕtə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "почта",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "lemma": "почта"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-animate",
+    "mn-curricular-scope",
+    "mn-direction",
+    "mn-phone-noun"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

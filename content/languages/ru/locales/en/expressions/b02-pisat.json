@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-pisat",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "write",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "write",
+      "kind": "meaning"
+    }
+  ]
+}

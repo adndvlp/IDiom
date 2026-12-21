@@ -1,0 +1,21 @@
+{
+  "id": "drink-example",
+  "expressionIds": [
+    "b02-p-i-drink-water",
+    "b02-p-they-drink-milk"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview"
+  ],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-aspect",
+    "mn-conjugation",
+    "mn-gender",
+    "mn-index",
+    "mn-questions"
+  ],
+  "revision": 1
+}

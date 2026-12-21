@@ -1,0 +1,30 @@
+{
+  "id": "letter-o",
+  "languageId": "ru",
+  "text": "о",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "o"
+    },
+    {
+      "system": "ipa",
+      "value": "[o]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "о",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-alphabet",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

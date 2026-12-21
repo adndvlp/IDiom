@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-sister",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "hermana",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hermana",
+      "kind": "meaning"
+    }
+  ]
+}

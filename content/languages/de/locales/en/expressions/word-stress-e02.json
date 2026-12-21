@@ -1,0 +1,25 @@
+{
+  "expressionId": "word-stress-e02",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "person",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "person",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[pɛɐ̯ˈzoːn]",
+      "note": "Central vowel in a reduced r; do not force a consonantal r.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

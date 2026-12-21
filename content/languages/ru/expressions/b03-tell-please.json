@@ -1,0 +1,81 @@
+{
+  "id": "b03-tell-please",
+  "languageId": "ru",
+  "text": "Скажите, пожалуйста.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Skažite, požalujsta."
+    },
+    {
+      "system": "stress",
+      "value": "Скажи́те, пожа́луйста."
+    },
+    {
+      "system": "ipa",
+      "value": "[skɐˈʐɨtʲɪ pɐˈʐalʊstə]"
+    },
+    {
+      "system": "ipa",
+      "value": "[skɐˈʐɨtʲɪ]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[pɐˈʐalʊstə]",
+      "segmentIds": [
+        "s4"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Скажите",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "imp",
+        "aspect": "pf",
+        "person": "2",
+        "number": "pl",
+        "lemma": "сказать"
+      }
+    },
+    {
+      "id": "s2",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "пожалуйста",
+      "kind": "word",
+      "pos": "particle"
+    },
+    {
+      "id": "s5",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-animate",
+    "mn-curricular-scope",
+    "mn-direction"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "formal"
+}

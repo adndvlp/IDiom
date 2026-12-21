@@ -1,0 +1,35 @@
+{
+  "id": "demonstrative-determiners-e12",
+  "languageId": "de",
+  "text": "diesen",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈdiːzən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "diesen",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "dative",
+        "number": "plural",
+        "function": "demonstrative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-articles",
+    "ids-b03-dem-determiner",
+    "ids-b03-pronouns",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

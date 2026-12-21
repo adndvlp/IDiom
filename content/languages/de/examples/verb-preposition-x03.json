@@ -1,0 +1,21 @@
+{
+  "id": "verb-preposition-x03",
+  "expressionIds": [
+    "verb-preposition-e07"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "prepositions-dative",
+    "prepositions-accusative",
+    "verb-valency"
+  ],
+  "sourceIds": [
+    "ids-b03-object",
+    "ids-b03-dative",
+    "ids-b03-prefix",
+    "ids-b03-prep-fixed",
+    "ids-b03-reflexive",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

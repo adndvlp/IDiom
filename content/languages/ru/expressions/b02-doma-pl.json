@@ -1,0 +1,44 @@
+{
+  "id": "b02-doma-pl",
+  "languageId": "ru",
+  "text": "дома",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "doma"
+    },
+    {
+      "system": "stress",
+      "value": "дома́"
+    },
+    {
+      "system": "ipa",
+      "value": "[dɐˈma]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "дома",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "pl",
+        "animacy": "inan"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

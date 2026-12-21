@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-moch-1p",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "podemos",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "podemos",
+      "kind": "meaning"
+    }
+  ]
+}

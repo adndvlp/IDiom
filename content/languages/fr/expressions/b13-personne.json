@@ -1,0 +1,43 @@
+{
+  "id": "b13-personne",
+  "languageId": "fr",
+  "text": "personne",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/pɛʁsɔn/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "personne",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      },
+      "lemmaId": "person",
+      "conceptIds": [
+        "nouns/person"
+      ]
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-nouns",
+    "utexas-gender",
+    "academy-personne",
+    "oqlf-ipa",
+    "utexas-determiners",
+    "utexas-definite",
+    "utexas-indefinite",
+    "oqlf-elision",
+    "oqlf-liaison-required"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

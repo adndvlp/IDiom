@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-four",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "four",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "four",
+      "kind": "meaning"
+    }
+  ]
+}

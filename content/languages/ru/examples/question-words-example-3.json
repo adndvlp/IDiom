@@ -1,0 +1,17 @@
+{
+  "id": "question-words-example-3",
+  "expressionIds": [
+    "b02-p-where-study",
+    "b02-p-i-study-here"
+  ],
+  "prerequisiteIds": [
+    "polarity-questions-overview"
+  ],
+  "sourceIds": [
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1
+}

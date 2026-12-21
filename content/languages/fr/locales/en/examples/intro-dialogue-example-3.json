@@ -1,0 +1,8 @@
+{
+  "exampleId": "intro-dialogue-example-3",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Switching speaker roles",
+  "explanation": "A identifies themself; B gives her name; A returns the question politely or familiarly depending on the situation. The last two expressions are alternatives, not consecutive turns."
+}

@@ -1,0 +1,8 @@
+{
+  "exampleId": "read-write-example",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Example: Я читаю книгу. / Я пишу письмо.",
+  "explanation": "Я читаю книгу, Я пишу письмо. Книгу and письмо have the same grammatical role despite their different endings."
+}

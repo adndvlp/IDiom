@@ -1,0 +1,24 @@
+{
+  "id": "thematic-vocabulary-overview-example",
+  "expressionIds": [
+    "b03-my-family",
+    "b03-eat-salad"
+  ],
+  "prerequisiteIds": [
+    "person"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-accusative-animacy",
+    "gramota-coffee",
+    "gramota-family-animacy",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-animate",
+    "mn-case-usage",
+    "mn-curricular-scope",
+    "mn-declension-charts",
+    "mn-glossary"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,44 @@
+{
+  "id": "b03-red-f",
+  "languageId": "ru",
+  "text": "красная",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "krasnaja"
+    },
+    {
+      "system": "stress",
+      "value": "кра́сная"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈkrasnəjə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "красная",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "lemma": "красный"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-accusative",
+    "mn-curricular-scope",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

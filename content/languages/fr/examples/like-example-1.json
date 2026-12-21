@@ -1,0 +1,22 @@
+{
+  "id": "like-example-1",
+  "expressionIds": [
+    "b12-jaime-the",
+    "b12-jaime-bien-the",
+    "b12-jadore-the"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "subject-pronouns"
+  ],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-regular-er",
+    "cnrtl-aimer",
+    "robert-adorer",
+    "utexas-infinitive"
+  ],
+  "revision": 1
+}

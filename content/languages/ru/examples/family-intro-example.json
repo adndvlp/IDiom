@@ -1,0 +1,30 @@
+{
+  "id": "family-intro-example",
+  "expressionIds": [
+    "b03-my-family",
+    "b03-my-brother",
+    "b03-my-sister",
+    "b03-mom-teacher",
+    "b03-dad-engineer"
+  ],
+  "prerequisiteIds": [
+    "dialogues-overview",
+    "order-food",
+    "preferences",
+    "ask-price",
+    "family"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-accusative-animacy",
+    "gramota-family-animacy",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-animate",
+    "mn-case-usage",
+    "mn-curricular-scope",
+    "mn-declension-charts",
+    "mn-glossary"
+  ],
+  "revision": 1
+}

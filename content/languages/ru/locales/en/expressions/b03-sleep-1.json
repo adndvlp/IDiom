@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-sleep-1",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "sleep",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "sleep",
+      "kind": "meaning"
+    }
+  ]
+}

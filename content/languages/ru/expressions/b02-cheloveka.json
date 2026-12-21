@@ -1,0 +1,46 @@
+{
+  "id": "b02-cheloveka",
+  "languageId": "ru",
+  "text": "человека",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "čeloveka"
+    },
+    {
+      "system": "stress",
+      "value": "челове́ка"
+    },
+    {
+      "system": "ipa",
+      "value": "[tɕɪlɐˈvʲekə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "человека",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "acc",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "anim"
+      },
+      "lemmaId": "person"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-morphology-noun",
+    "gramota-person-count",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

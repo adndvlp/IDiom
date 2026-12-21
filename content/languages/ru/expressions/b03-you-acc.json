@@ -1,0 +1,43 @@
+{
+  "id": "b03-you-acc",
+  "languageId": "ru",
+  "text": "тебя",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "tebja"
+    },
+    {
+      "system": "stress",
+      "value": "тебя́"
+    },
+    {
+      "system": "ipa",
+      "value": "[tʲɪˈbʲa]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "тебя",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "acc",
+        "person": "2",
+        "number": "sg"
+      },
+      "lemmaId": "second-person-singular"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-case-usage",
+    "mn-phone-noun"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "informal"
+}

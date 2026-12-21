@@ -1,0 +1,28 @@
+{
+  "id": "alphabet-e19",
+  "languageId": "de",
+  "text": "S",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ɛs]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "S",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,43 @@
+{
+  "id": "b03-saturday",
+  "languageId": "ru",
+  "text": "суббота",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "subbota"
+    },
+    {
+      "system": "stress",
+      "value": "суббо́та"
+    },
+    {
+      "system": "ipa",
+      "value": "[sʊˈbotə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "суббота",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "lemma": "суббота"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,23 @@
+{
+  "expressionId": "b13-un-velo",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "a bicycle",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "a",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "bicycle",
+      "kind": "meaning"
+    }
+  ]
+}

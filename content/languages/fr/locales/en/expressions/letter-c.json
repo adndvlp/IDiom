@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-c",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "letter C",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letter C",
+      "kind": "meaning"
+    }
+  ]
+}

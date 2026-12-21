@@ -1,0 +1,28 @@
+{
+  "id": "alphabet-e02",
+  "languageId": "de",
+  "text": "B",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[beː]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "B",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

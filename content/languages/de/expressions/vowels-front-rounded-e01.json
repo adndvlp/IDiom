@@ -1,0 +1,32 @@
+{
+  "id": "vowels-front-rounded-e01",
+  "languageId": "de",
+  "text": "fühlen",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈfyːlən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "fühlen",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verb-form": "infinitive"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,25 @@
+{
+  "expressionId": "mass-count-nouns-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "leche",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "leche",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[mɪlç]",
+      "note": "Fricción sorda palatal, sin cierre de ch.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "word-semsoftya",
+  "languageId": "ru",
+  "text": "семья",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "semʹja"
+    },
+    {
+      "system": "stress",
+      "value": "семья́"
+    },
+    {
+      "system": "ipa",
+      "value": "[sʲɪˈmʲja]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "семья",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

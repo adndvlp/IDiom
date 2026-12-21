@@ -1,0 +1,47 @@
+{
+  "id": "b02-dat-1p",
+  "languageId": "ru",
+  "text": "дадим",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "dadim"
+    },
+    {
+      "system": "stress",
+      "value": "дади́м"
+    },
+    {
+      "system": "ipa",
+      "value": "[dɐˈdʲim]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "дадим",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "pf",
+        "tense": "future",
+        "person": "1",
+        "number": "pl",
+        "lemma": "дать"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

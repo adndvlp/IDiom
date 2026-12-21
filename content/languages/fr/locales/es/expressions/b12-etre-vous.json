@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-etre-vous",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "usted es / ustedes son / vosotros sois",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "usted / ustedes / vosotros",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "son / sois",
+      "kind": "meaning"
+    }
+  ]
+}

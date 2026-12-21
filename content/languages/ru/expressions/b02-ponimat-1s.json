@@ -1,0 +1,47 @@
+{
+  "id": "b02-ponimat-1s",
+  "languageId": "ru",
+  "text": "понимаю",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ponimaju"
+    },
+    {
+      "system": "stress",
+      "value": "понима́ю"
+    },
+    {
+      "system": "ipa",
+      "value": "[pənʲɪˈmajʊ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "понимаю",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "1",
+        "number": "sg",
+        "lemma": "понимать"
+      },
+      "lemmaId": "know-understand"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

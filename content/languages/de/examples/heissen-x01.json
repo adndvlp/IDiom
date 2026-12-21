@@ -1,0 +1,21 @@
+{
+  "id": "heissen-x01",
+  "expressionIds": [
+    "intro-name-andres"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "verb-present-regular",
+    "give-name"
+  ],
+  "sourceIds": [
+    "ids-verb-inflection",
+    "ids-valency",
+    "ids-word-order",
+    "rat-s",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

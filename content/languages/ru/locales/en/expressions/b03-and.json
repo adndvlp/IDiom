@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-and",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "and",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "and",
+      "kind": "function"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-apartment",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "departamento",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "departamento",
+      "kind": "meaning"
+    }
+  ]
+}

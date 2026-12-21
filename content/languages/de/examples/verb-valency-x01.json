@@ -1,0 +1,22 @@
+{
+  "id": "verb-valency-x01",
+  "expressionIds": [
+    "verb-valency-e01"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "case-accusative",
+    "haben",
+    "articles-accusative"
+  ],
+  "sourceIds": [
+    "ids-verb-inflection",
+    "ids-b02-valency",
+    "ids-b02-modal",
+    "ids-b02-modal-flexion",
+    "ids-b02-bracket",
+    "ids-b02-separable",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,42 @@
+{
+  "id": "b02-pochemu",
+  "languageId": "ru",
+  "text": "почему",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "počemu"
+    },
+    {
+      "system": "stress",
+      "value": "почему́"
+    },
+    {
+      "system": "ipa",
+      "value": "[pətɕɪˈmu]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "почему",
+      "kind": "word",
+      "pos": "adverb",
+      "features": {
+        "interrogative": "yes"
+      },
+      "lemmaId": "question-words"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

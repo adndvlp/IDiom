@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-dire-vous",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "you say",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "you",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "say",
+      "kind": "meaning"
+    }
+  ]
+}

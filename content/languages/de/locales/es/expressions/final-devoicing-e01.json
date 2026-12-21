@@ -1,0 +1,25 @@
+{
+  "expressionId": "final-devoicing-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "días",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "días",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈtaːɡə]",
+      "note": "E átona central y corta, no e española plena.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

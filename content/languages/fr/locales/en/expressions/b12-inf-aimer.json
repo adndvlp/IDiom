@@ -1,0 +1,16 @@
+{
+  "expressionId": "b12-inf-aimer",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "like / love",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "like / love",
+      "kind": "meaning"
+    }
+  ]
+}

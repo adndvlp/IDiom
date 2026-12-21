@@ -1,0 +1,44 @@
+{
+  "id": "b02-skazat",
+  "languageId": "ru",
+  "text": "сказать",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "skazatʹ"
+    },
+    {
+      "system": "stress",
+      "value": "сказа́ть"
+    },
+    {
+      "system": "ipa",
+      "value": "[skɐˈzatʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "сказать",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "inf",
+        "aspect": "pf",
+        "lemma": "сказать"
+      },
+      "lemmaId": "say"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-aspect",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

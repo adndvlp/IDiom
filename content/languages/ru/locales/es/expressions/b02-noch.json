@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-noch",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "noche",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "noche",
+      "kind": "meaning"
+    }
+  ]
+}

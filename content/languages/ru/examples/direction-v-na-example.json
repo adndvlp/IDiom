@@ -1,0 +1,23 @@
+{
+  "id": "direction-v-na-example",
+  "expressionIds": [
+    "b03-go-school",
+    "b03-go-store"
+  ],
+  "prerequisiteIds": [
+    "adpositions-overview",
+    "accusative-case"
+  ],
+  "sourceIds": [
+    "gramota-accusative-animacy",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-animate",
+    "mn-case-usage",
+    "mn-curricular-scope",
+    "mn-declension-charts",
+    "mn-direction",
+    "mn-glossary"
+  ],
+  "revision": 1
+}

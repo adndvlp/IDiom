@@ -1,0 +1,29 @@
+{
+  "id": "adverbs-frequency-e01",
+  "languageId": "de",
+  "text": "immer",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈɪmɐ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "immer",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-adverbs",
+    "ids-b02-adjectives",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

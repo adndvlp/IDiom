@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-jabloko",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "manzana",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "manzana",
+      "kind": "meaning"
+    }
+  ]
+}

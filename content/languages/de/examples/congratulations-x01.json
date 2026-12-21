@@ -1,0 +1,16 @@
+{
+  "id": "congratulations-x01",
+  "expressionIds": [
+    "congratulations-e05",
+    "congratulations-e06"
+  ],
+  "prerequisiteIds": [
+    "interjections-overview",
+    "thanks"
+  ],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

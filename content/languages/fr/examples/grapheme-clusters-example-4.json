@@ -1,0 +1,24 @@
+{
+  "id": "grapheme-clusters-example-4",
+  "expressionIds": [
+    "name-camille",
+    "residence-mexico-country"
+  ],
+  "prerequisiteIds": [
+    "give-name",
+    "give-residence",
+    "consonants"
+  ],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation",
+    "oqlf-consonants",
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "tv5-places"
+  ],
+  "revision": 1
+}

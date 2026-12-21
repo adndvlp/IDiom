@@ -1,0 +1,15 @@
+{
+  "id": "adjectives-overview-x02",
+  "expressionIds": [
+    "adjectives-overview-e02"
+  ],
+  "prerequisiteIds": [
+    "noun-gender",
+    "predicate-adjective"
+  ],
+  "sourceIds": [
+    "ids-b02-adjectives",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

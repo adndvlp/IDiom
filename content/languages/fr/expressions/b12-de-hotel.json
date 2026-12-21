@@ -1,0 +1,42 @@
+{
+  "id": "b12-de-hotel",
+  "languageId": "fr",
+  "text": "d’hôtel",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/dotɛl/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "d’",
+      "kind": "word",
+      "pos": "adposition"
+    },
+    {
+      "id": "s2",
+      "text": "hôtel",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-elision",
+    "oqlf-h-muet",
+    "oqlf-h-aspire",
+    "oqlf-liaison-required",
+    "oqlf-liaison-forbidden"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

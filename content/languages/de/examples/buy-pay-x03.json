@@ -1,0 +1,18 @@
+{
+  "id": "buy-pay-x03",
+  "expressionIds": [
+    "buy-pay-e03"
+  ],
+  "prerequisiteIds": [
+    "daily-expressions-overview",
+    "prices",
+    "moechten"
+  ],
+  "sourceIds": [
+    "goethe-b02-a1",
+    "goethe-b02-practice",
+    "ids-b02-modal",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

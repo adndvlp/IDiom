@@ -1,0 +1,21 @@
+{
+  "expressionId": "b13-number-huitante",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "eighty",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "eighty",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Regional variant; see the card for its distribution."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "b02-govorit-1p",
+  "languageId": "ru",
+  "text": "говорим",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "govorim"
+    },
+    {
+      "system": "stress",
+      "value": "говори́м"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɡəvɐˈrʲim]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "говорим",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "1",
+        "number": "pl",
+        "lemma": "говорить"
+      },
+      "lemmaId": "say"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "voicing-assimilation-example-2",
+  "expressionIds": [
+    "word-vokzal",
+    "word-dub"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "final-devoicing"
+  ],
+  "sourceIds": [
+    "bucknell-pronunciation",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

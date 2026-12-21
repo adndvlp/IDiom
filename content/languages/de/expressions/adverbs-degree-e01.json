@@ -1,0 +1,40 @@
+{
+  "id": "adverbs-degree-e01",
+  "languageId": "de",
+  "text": "sehr kalt",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[zeːɐ̯ kalt]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "sehr",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "kalt",
+      "kind": "word",
+      "pos": "adjective"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-adverbs",
+    "ids-b03-comparison",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

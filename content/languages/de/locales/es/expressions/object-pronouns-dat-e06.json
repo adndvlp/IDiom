@@ -1,0 +1,16 @@
+{
+  "expressionId": "object-pronouns-dat-e06",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "a nosotros/as",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "a nosotros/as",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "gare",
+  "languageId": "fr",
+  "text": "gare",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ɡaʁ/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "gare",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-consonants",
+    "oqlf-vowels",
+    "oqlf-articulation"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

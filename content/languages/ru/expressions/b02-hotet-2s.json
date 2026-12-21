@@ -1,0 +1,47 @@
+{
+  "id": "b02-hotet-2s",
+  "languageId": "ru",
+  "text": "хочешь",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "xočešʹ"
+    },
+    {
+      "system": "stress",
+      "value": "хо́чешь"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈxotɕɪʂ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "хочешь",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "2",
+        "number": "sg",
+        "lemma": "хотеть"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

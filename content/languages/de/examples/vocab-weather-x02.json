@@ -1,0 +1,16 @@
+{
+  "id": "vocab-weather-x02",
+  "expressionIds": [
+    "vocab-weather-e11"
+  ],
+  "prerequisiteIds": [
+    "thematic-vocabulary-overview",
+    "adjective-predicative"
+  ],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "ids-b03-dative",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

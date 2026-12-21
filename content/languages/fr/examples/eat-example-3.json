@@ -1,0 +1,25 @@
+{
+  "id": "eat-example-3",
+  "expressionIds": [
+    "b12-jaime-manger",
+    "b12-je-vais-manger"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "subject-pronouns",
+    "like",
+    "go"
+  ],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-spelling-er",
+    "utexas-regular-er",
+    "utexas-infinitive",
+    "cnrtl-aimer",
+    "robert-adorer",
+    "utexas-aller"
+  ],
+  "revision": 1
+}

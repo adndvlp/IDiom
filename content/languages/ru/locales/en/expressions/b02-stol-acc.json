@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-stol-acc",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "table (object)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "table (object)",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "fin",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "end",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "end",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-taksi",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "taxi",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "taxi",
+      "kind": "meaning"
+    }
+  ]
+}

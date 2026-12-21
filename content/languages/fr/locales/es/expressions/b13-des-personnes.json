@@ -1,0 +1,23 @@
+{
+  "expressionId": "b13-des-personnes",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "unas personas",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "unos / unas",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "personas",
+      "kind": "meaning"
+    }
+  ]
+}

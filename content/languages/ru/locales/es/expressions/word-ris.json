@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-ris",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "arroz",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "arroz",
+      "kind": "meaning"
+    }
+  ]
+}

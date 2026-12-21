@@ -1,0 +1,42 @@
+{
+  "id": "b13-desole",
+  "languageId": "fr",
+  "text": "Désolé.",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/dezɔle/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Désolé",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "fei-a1",
+    "fei-a1-advice",
+    "tv5-greetings",
+    "tv5-repetition",
+    "oqlf-ipa",
+    "academy-merci",
+    "academy-pardon"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

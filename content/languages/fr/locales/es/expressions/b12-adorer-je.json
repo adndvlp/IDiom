@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-adorer-je",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "me encanta",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "yo",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "me encanta",
+      "kind": "meaning"
+    }
+  ]
+}

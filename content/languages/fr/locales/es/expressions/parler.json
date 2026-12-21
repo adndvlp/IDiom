@@ -1,0 +1,16 @@
+{
+  "expressionId": "parler",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "hablar",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hablar",
+      "kind": "meaning"
+    }
+  ]
+}

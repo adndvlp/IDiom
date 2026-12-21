@@ -1,0 +1,38 @@
+{
+  "id": "b03-sejchas",
+  "languageId": "ru",
+  "text": "сейчас",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "sejčas"
+    },
+    {
+      "system": "stress",
+      "value": "сейча́с"
+    },
+    {
+      "system": "ipa",
+      "value": "[sʲɪjˈtɕas]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "сейчас",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

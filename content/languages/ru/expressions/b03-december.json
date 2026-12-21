@@ -1,0 +1,43 @@
+{
+  "id": "b03-december",
+  "languageId": "ru",
+  "text": "декабрь",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "dekabrʹ"
+    },
+    {
+      "system": "stress",
+      "value": "дека́брь"
+    },
+    {
+      "system": "ipa",
+      "value": "[dʲɪˈkabrʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "декабрь",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "декабрь"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

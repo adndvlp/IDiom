@@ -1,0 +1,8 @@
+{
+  "exampleId": "intro-dialogue-example-3",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Intercambiar el papel del hablante",
+  "explanation": "A se presenta por identidad; B da su nombre; A devuelve la pregunta en trato de usted o familiar según situación. Estas dos últimas expresiones son alternativas, no turnos consecutivos."
+}

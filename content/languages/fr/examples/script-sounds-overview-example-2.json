@@ -1,0 +1,17 @@
+{
+  "id": "script-sounds-overview-example-2",
+  "expressionIds": [
+    "eau",
+    "chat"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation",
+    "tv5-final",
+    "tv5-verb-final",
+    "tv5-liaison"
+  ],
+  "revision": 1
+}

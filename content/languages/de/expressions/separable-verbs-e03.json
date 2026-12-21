@@ -1,0 +1,37 @@
+{
+  "id": "separable-verbs-e03",
+  "languageId": "de",
+  "text": "anrufen",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈanʁuːfən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "anrufen",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verb-form": "infinitive",
+        "separable": "true"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-verb-inflection",
+    "ids-b02-valency",
+    "ids-b02-modal",
+    "ids-b02-modal-flexion",
+    "ids-b02-bracket",
+    "ids-b02-separable",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-il-pleut",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "It’s raining.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "dummy subject",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "rains",
+      "kind": "meaning"
+    }
+  ]
+}

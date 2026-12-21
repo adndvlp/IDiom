@@ -1,0 +1,23 @@
+{
+  "expressionId": "vocab-clothes-e03",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "la camisa",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "el/la (neutro)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "camisa",
+      "kind": "meaning"
+    }
+  ]
+}

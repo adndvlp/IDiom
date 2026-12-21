@@ -1,0 +1,22 @@
+{
+  "expressionId": "b02-my",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "we",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "we",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[mɨ]",
+      "note": "Keep [ɨ], not English ee."
+    }
+  ]
+}

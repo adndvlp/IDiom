@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-aller-tu",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "vas",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "tú",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "vas",
+      "kind": "meaning"
+    }
+  ]
+}

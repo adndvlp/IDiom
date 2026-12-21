@@ -1,0 +1,29 @@
+{
+  "expressionId": "b02-p-repeat-please",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Please repeat that.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "repeat",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "please",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[pəftɐˈrʲitʲɪ pɐˈʐalʊstə]",
+      "note": "Analytic word-by-word reading; unstressed particles, assimilation and intonation may vary in connected speech. Not a reviewed recording."
+    }
+  ]
+}

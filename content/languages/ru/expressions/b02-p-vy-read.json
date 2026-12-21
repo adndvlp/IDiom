@@ -1,0 +1,90 @@
+{
+  "id": "b02-p-vy-read",
+  "languageId": "ru",
+  "text": "Вы читаете?",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Vy čitaete?"
+    },
+    {
+      "system": "stress",
+      "value": "Вы чита́ете?"
+    },
+    {
+      "system": "ipa",
+      "value": "[vɨ tɕɪˈtajɪtʲɪ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[vɨ]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[tɕɪˈtajɪtʲɪ]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Вы",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "2",
+        "number": "pl",
+        "referent": "sg-polite",
+        "function": "subject"
+      },
+      "lemmaId": "second-person-plural"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "читаете",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "2",
+        "number": "pl",
+        "lemma": "читать"
+      },
+      "lemmaId": "read-write"
+    },
+    {
+      "id": "s4",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-vy",
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-gender",
+    "mn-nominal",
+    "mn-pronouns",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "formal"
+}

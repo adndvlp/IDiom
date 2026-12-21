@@ -1,0 +1,78 @@
+{
+  "id": "b03-order-coffee",
+  "languageId": "ru",
+  "text": "Можно кофе?",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Možno kofe?"
+    },
+    {
+      "system": "stress",
+      "value": "Мо́жно ко́фе?"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈmoʐnə ˈkofʲɪ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈmoʐnə]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈkofʲɪ]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Можно",
+      "kind": "word",
+      "pos": "adverb",
+      "features": {
+        "function": "modal"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "кофе",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "acc",
+        "gender": "masc",
+        "number": "sg",
+        "declension": "indeclinable",
+        "function": "direct-object"
+      }
+    },
+    {
+      "id": "s4",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-animate",
+    "mn-curricular-scope",
+    "mn-direction"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "formal"
+}

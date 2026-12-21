@@ -1,0 +1,16 @@
+{
+  "id": "apology-x01",
+  "expressionIds": [
+    "apology-e02"
+  ],
+  "prerequisiteIds": [
+    "interjections-overview"
+  ],
+  "sourceIds": [
+    "ids-interaction",
+    "goethe-a1-speaking",
+    "goethe-a1-formulas",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,56 @@
+{
+  "id": "b13-boire-on",
+  "languageId": "fr",
+  "text": "On boit",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ɔ̃ bwa/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "On",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "role": "subject"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "boit",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      },
+      "conceptIds": [
+        "verbs/drink"
+      ]
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-boire",
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

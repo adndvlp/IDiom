@@ -1,0 +1,23 @@
+{
+  "expressionId": "good-morning",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¡Buenos días! (por la mañana)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "bueno",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "mañana",
+      "kind": "meaning"
+    }
+  ]
+}

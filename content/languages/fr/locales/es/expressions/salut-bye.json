@@ -1,0 +1,16 @@
+{
+  "expressionId": "salut-bye",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¡Nos vemos!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "adiós",
+      "kind": "meaning"
+    }
+  ]
+}

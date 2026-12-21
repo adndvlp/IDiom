@@ -1,0 +1,19 @@
+{
+  "id": "kein-determiner-x03",
+  "expressionIds": [
+    "kein-determiner-e11"
+  ],
+  "prerequisiteIds": [
+    "determiners-overview",
+    "articles-accusative",
+    "zero-article"
+  ],
+  "sourceIds": [
+    "ids-b02-articles",
+    "ids-b02-possessive",
+    "ids-b02-zero",
+    "ids-b02-mass",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

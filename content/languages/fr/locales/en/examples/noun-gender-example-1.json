@@ -1,0 +1,8 @@
+{
+  "exampleId": "noun-gender-example-1",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Do not transfer gender from another language",
+  "explanation": "Voiture is feminine and vélo masculine; English car and bicycle do not indicate their French grammatical gender."
+}

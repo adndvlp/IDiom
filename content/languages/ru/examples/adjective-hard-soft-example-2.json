@@ -1,0 +1,18 @@
+{
+  "id": "adjective-hard-soft-example-2",
+  "expressionIds": [
+    "b03-new-window",
+    "b03-blue-window"
+  ],
+  "prerequisiteIds": [
+    "adjectives-overview",
+    "adjective-gender"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-accusative",
+    "mn-curricular-scope",
+    "mn-index"
+  ],
+  "revision": 1
+}

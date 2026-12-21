@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-spaniard-f",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Spanish woman",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Spanish woman",
+      "kind": "meaning"
+    }
+  ]
+}

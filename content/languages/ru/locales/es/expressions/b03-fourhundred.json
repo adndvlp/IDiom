@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-fourhundred",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "cuatrocientos",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cuatrocientos",
+      "kind": "meaning"
+    }
+  ]
+}

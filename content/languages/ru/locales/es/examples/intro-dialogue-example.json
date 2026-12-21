@@ -1,0 +1,8 @@
+{
+  "exampleId": "intro-dialogue-example",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Intercambio de nombres",
+  "explanation": "Turnos: 1 A, 2 B, 3 A. Меня зовут no necesita sujeto explícito; Мне + edad usa dativo; в + ubicación usa la forma preposicional. Aprende los patrones antes de declinar libremente."
+}

@@ -1,0 +1,23 @@
+{
+  "expressionId": "b13-boire-vous",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "usted bebe / ustedes beben / vosotros bebéis",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "usted / ustedes / vosotros",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "beben / bebéis",
+      "kind": "meaning"
+    }
+  ]
+}

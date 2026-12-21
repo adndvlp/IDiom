@@ -1,0 +1,41 @@
+{
+  "id": "word-dub",
+  "languageId": "ru",
+  "text": "дуб",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "dub"
+    },
+    {
+      "system": "stress",
+      "value": "дуб"
+    },
+    {
+      "system": "ipa",
+      "value": "[dup]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "дуб",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

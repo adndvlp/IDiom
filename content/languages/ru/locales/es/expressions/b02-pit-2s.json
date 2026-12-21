@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-pit-2s",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "bebes",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "bebes",
+      "kind": "meaning"
+    }
+  ]
+}
