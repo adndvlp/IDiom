@@ -2,7 +2,11 @@
 cardId: give-age
 locale: en
 title: 'Give your age: 我…岁'
-status: draft
+status: reviewed
+review:
+  reviewer: Revisión con IA
+  date: '2026-12-21'
+  evidence: specs/verification/P11-revision-ia-B01.md
 sourceRevision: 1
 searchTerms:
 - 'Give your age: 我…岁'

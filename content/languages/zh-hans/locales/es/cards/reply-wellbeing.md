@@ -2,7 +2,11 @@
 cardId: reply-wellbeing
 locale: es
 title: Responder y devolver la pregunta
-status: draft
+status: reviewed
+review:
+  reviewer: Revisión con IA
+  date: '2026-12-21'
+  evidence: specs/verification/P11-revision-ia-B01.md
 sourceRevision: 1
 searchTerms:
 - Responder y devolver la pregunta

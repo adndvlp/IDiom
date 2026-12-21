@@ -1,6 +1,6 @@
 # P11 · Integración técnica del piloto de mandarín
 
-**Estado** Integración técnica verificada en local. Publicación `blocked` por la entrega editorial externa.  
+**Estado** B01 revisado con IA y publicado en el candidato. Verificado en local el 2026-12-21. El despliegue en Pages lo hace la CI de `main`.  
 **Fecha** 2026-12-12, hora de Ciudad de México.  
 **Base IDiom** `3ff1b34c2ea39382e8e03fcc20827ad4b51095d7` más los cambios de P11.
 
@@ -71,9 +71,31 @@ El [ADR 0014](../adrs/0014-revision-con-ia-y-voz-del-dispositivo.md) elimina el 
 | `npm run verify:publication` | Salida 1. Quedan el perfil y el bloque revisado; el audio ya no figura. |
 | `npm run verify:release` | Salida 1 con el piloto P11 como único bloqueo. |
 
+## Publicación de B01 y voces en línea
+
+**Fecha** 2026-12-21. Base `12bf94b`. Mismo entorno que la sección anterior.
+
+La [revisión con IA de B01](P11-revision-ia-B01.md) corrigió tres puntos. Las 22 fichas pasaron a `published` y sus localizaciones, expresiones y ejemplos a `reviewed`. El perfil `zh-hans` pasó a `published`. B02 y B03 siguen en borrador.
+
+El ADR 0014 admite las voces en línea del navegador con consentimiento. Primero suenan las voces locales. Si el dispositivo no tiene ninguna para el idioma y el navegador ofrece una en línea, la ficha avisa de que el texto se envía al proveedor y pide una acción explícita. La elección queda en las preferencias locales. Sin consentimiento, el servicio de reproducción rechaza la voz en línea.
+
+| Comprobación | Resultado observado |
+| --- | --- |
+| `node --test --test-name-pattern='voces en línea' tests/audio.test.mjs` | Rojo en la base: con `{online: true}` la voz en línea seguía excluida. Verde con el cambio. Sin la opción solo entra la voz local, y con ella la en línea va detrás de la local. |
+| `tests/ui/audio.spec.ts`, voz en línea con consentimiento | Rojo en la base porque faltaba el aviso. Verde con el cambio: el botón de audio empieza desactivado, no hay llamadas a la síntesis antes de aceptar, suena tras «Usar voz en línea» con el estado «Voz en línea del navegador» y la elección se conserva tras recargar. |
+| `npm run typecheck` y `npm test` | Tipos correctos y 105 de 105. |
+| `npm run content:validate` y `npm run content:generate -- --check` | Contrato v1 válido en 4 idiomas. 51 archivos de contenido verificados. |
+| `npm run verify:publication` | Salida 0. «Candidato P11 validado. Fichas bilingües: 22. Archivos de muestra: 0.» El registro de estándar sigue pendiente. |
+| `npm run verify:release` | Salida 0. «Revisión de publicación completa.» |
+| `npm run verify:static` | Salida 0. Cinco pruebas de artefacto verdes por montaje. Las rutas públicas son las 22 fichas de B01 y los índices de grupo e idioma en `es` y `en`, sin borradores. |
+| `npx playwright test` en Chromium con un config temporal no versionado | 78 verdes y 2 omitidas. Las omitidas comprueban el catálogo vacío y solo corren si no hay fichas publicadas. Firefox y WebKit no están instalados en este entorno y no se ejecutaron. |
+| `npm run measure:static -- --check` | Salida 0. LCP de 1 224, 1 228, 1 216, 1 216 y 1 232 ms. Mediana **1 224 ms** y CLS **0**. |
+| Pasos de publicación de la CI: copia de licencias, SBOM y `verify:artifact` sobre `build-pages` | Salida 0. 58 páginas verificadas y 181 archivos. |
+
 ## Dependencias pendientes
 
-- El [SDD particular](../languages/zh-hans-sdd.md) y las 22 fichas bilingües de mandarín están en el repositorio. El [registro de B01](P11-zh-hans-B01.md) documenta el borrador integrado y la revisión lingüística pendiente.
+- Las 22 fichas de B01 están revisadas con IA y publicadas en el candidato ([informe](P11-revision-ia-B01.md)). No hubo revisión humana ni escucha.
+- La ejecución de la CI en `main` con Firefox y WebKit, y la comprobación del sitio desplegado.
 - Desde el 2026-12-21, el piloto no requiere grabaciones: suena la voz del dispositivo y la revisión puede hacerse con IA ([ADR 0014](../adrs/0014-revision-con-ia-y-voz-del-dispositivo.md)). Si se incluyen grabaciones, se siguen comprobando su integridad y su referencia.
 - Registro mínimo de estándar cuando se disponga de fuente y permiso. La vista conserva el estado pendiente.
 - Revisión del despliegue en P13. La licencia y el registro de derechos están formalizados desde el 2026-12-21.

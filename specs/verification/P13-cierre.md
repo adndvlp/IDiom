@@ -1,6 +1,6 @@
 # P13 · Cierre de entrega
 
-**Estado** Infraestructura verificada en local. Publicación bloqueada.  
+**Estado** Infraestructura verificada en local. La revisión de publicación pasa desde el 2026-12-21.  
 **Fecha** 2026-12-12, Ciudad de México.  
 **Base IDiom** `e6c9b5be6c66abbfab732a824f231df4574f706f` más los cambios de P13.
 
@@ -38,7 +38,7 @@ La base reportó **ocho avisos** sobre cuatro versiones, con dos de severidad al
 | D14–D17 | [Navegación](P03-navegacion.md), [ejercicios](P09-ejercicios.md) y [estándares](P10-estandares.md). Biblioteca y progreso locales, uso sin cuenta y práctica opcional. |
 | D18–D19 | CI, revisión de licencias y auditoría local de P13, con [procedimiento de contribución](../../CONTRIBUTING.md). Desde el 2026-12-21, las licencias están en `LICENSE` y `licenses/` y la titularidad en el [registro de derechos](../dependencies/distribution-rights.md). Las aportaciones entran bajo las mismas licencias. |
 | D20 | [Estándares](P10-estandares.md) y [piloto](P11-piloto.md). Implementación verificada con datos sintéticos. Registro oficial y permisos pendientes del contenido real. |
-| D21 | [ADR 0014](../adrs/0014-revision-con-ia-y-voz-del-dispositivo.md) y aviso de revisión con IA en el panel de disponibilidad. La revisión del bloque piloto está pendiente. |
+| D21 | [ADR 0014](../adrs/0014-revision-con-ia-y-voz-del-dispositivo.md), aviso de revisión con IA en el panel de disponibilidad y [revisión con IA de B01](P11-revision-ia-B01.md). |
 
 ## Pruebas
 
@@ -71,8 +71,10 @@ Base `d7f7af1` con la integración en borrador de francés, ruso y alemán. Ento
 
 La [regresión de la integración](P12-de-B03.md#regresión-común) recoge el resto de comprobaciones. Con la CI actual, cuando el piloto pase la compuerta, el siguiente push a `main` publicará el sitio.
 
+Tras la [revisión con IA de B01](P11-revision-ia-B01.md), `npm run verify:release` termina con salida 0: «Revisión de publicación completa.» En local también pasan `measure:static -- --check` y `verify:artifact` sobre `build-pages`. Las cifras están en el [registro del piloto](P11-piloto.md#publicación-de-b01-y-voces-en-línea).
+
 ## Dependencias pendientes
 
-- Entrega editorial bilingüe y audio revisado del piloto P11. Los estándares y las ampliaciones requieren sus propios recursos externos.
+- Los estándares y las ampliaciones requieren sus propios recursos externos. El piloto P11 ya no está pendiente.
 - Los permisos de cada entrega editorial y de las grabaciones opcionales se acreditan por recurso. Los términos de contribución están en la [guía de contribución](../../CONTRIBUTING.md#licencia-de-las-aportaciones).
 - Ejecución del workflow en GitHub y comprobación de las rutas y los recursos desde el dominio publicado. La [verificación HTTP de continuación](P13-hosting.md) está disponible para ese artefacto.

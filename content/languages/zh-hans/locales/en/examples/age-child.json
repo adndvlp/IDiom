@@ -1,7 +1,12 @@
 {
   "exampleId": "age-child",
   "locale": "en",
-  "status": "draft",
+  "status": "reviewed",
+  "review": {
+    "reviewer": "Revisión con IA",
+    "date": "2026-12-21",
+    "evidence": "specs/verification/P11-revision-ia-B01.md"
+  },
   "sourceRevision": 1,
   "title": "Ask a child",
   "explanation": "A speaks to a child; B answers eight years old. 岁 gives age in years."

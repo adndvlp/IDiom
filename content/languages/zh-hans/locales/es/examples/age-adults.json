@@ -1,7 +1,12 @@
 {
   "exampleId": "age-adults",
   "locale": "es",
-  "status": "draft",
+  "status": "reviewed",
+  "review": {
+    "reviewer": "Revisión con IA",
+    "date": "2026-12-21",
+    "evidence": "specs/verification/P11-revision-ia-B01.md"
+  },
   "sourceRevision": 1,
   "title": "Edad entre conocidos",
   "explanation": "A pregunta cuando la situación lo permite; B responde 22 años y devuelve la pregunta; A tiene 20. 你呢 recupera la pregunta anterior; la fórmula de respuesta se muestra completa para anticipar la ficha siguiente."

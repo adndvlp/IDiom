@@ -1,7 +1,12 @@
 {
   "exampleId": "neutral-compare",
   "locale": "en",
-  "status": "draft",
+  "status": "reviewed",
+  "review": {
+    "reviewer": "Revisión con IA",
+    "date": "2026-12-21",
+    "evidence": "specs/verification/P11-revision-ia-B01.md"
+  },
   "sourceRevision": 1,
   "title": "Lexical tone and light syllable",
   "explanation": "Compare mā with māma and bàba; question ma and ne are neutral too. Do not omit the vowel or add a fixed fifth contour."

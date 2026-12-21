@@ -1,7 +1,12 @@
 {
   "exampleId": "polite-name",
   "locale": "en",
-  "status": "draft",
+  "status": "reviewed",
+  "review": {
+    "reviewer": "Revisión con IA",
+    "date": "2026-12-21",
+    "evidence": "specs/verification/P11-revision-ia-B01.md"
+  },
   "sourceRevision": 1,
   "title": "Ask respectfully",
   "explanation": "A adds 请问 to a question with 您; B answers with 我叫."

@@ -32,6 +32,5 @@
     "openlearn-tones"
   ],
   "revision": 1,
-  "register": "neutral",
-  "synthesis": null
+  "register": "neutral"
 }

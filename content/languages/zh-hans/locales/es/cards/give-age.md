@@ -2,7 +2,11 @@
 cardId: give-age
 locale: es
 title: 'Decir la edad: 我…岁'
-status: draft
+status: reviewed
+review:
+  reviewer: Revisión con IA
+  date: '2026-12-21'
+  evidence: specs/verification/P11-revision-ia-B01.md
 sourceRevision: 1
 searchTerms:
 - 'Decir la edad: 我…岁'

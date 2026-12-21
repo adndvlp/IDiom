@@ -24,3 +24,7 @@ Entorno macOS 27.0.1 arm64, Node 26.13.1, npm 11.20.0, Docusaurus 3.10.2, TypeSc
 ## Pendientes de publicación
 
 El piloto requiere una revisión humana de los originales y de ambas localizaciones y la acreditación de derechos. Las seis muestras de audio previstas corresponden al saludo `ni-hao`, la frase `residence-mexico` del ejemplo `intro-full` y el contraste `tone-ma1` a `tone-ma4`. Quedan pendientes los archivos autorizados, la revisión auditiva y la selección de muestras en `publication.json`. El render público de B01 se comprobará sobre el candidato aprobado. [Condiciones de P11](P11-piloto.md#dependencias-pendientes).
+
+## Actualización del 2026-12-21
+
+El [ADR 0014](../adrs/0014-revision-con-ia-y-voz-del-dispositivo.md) sustituye la revisión humana por la revisión con IA y elimina el requisito de grabaciones. El párrafo anterior queda superado. Las seis muestras ya no son obligatorias. La voz del dispositivo lee las fichas y `publication.json` es opcional. La [revisión con IA de B01](P11-revision-ia-B01.md) corrigió tres puntos y dejó las 22 fichas publicadas en el candidato.
