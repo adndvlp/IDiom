@@ -61,6 +61,7 @@ const es = {
   homeTitle: 'Consulta de idiomas', catalog: 'Catálogo', catalogEmpty: 'Todavía no hay fichas publicadas.',
   capabilities: {
     title: 'Disponibilidad de funciones',
+    aiReview: 'Las fichas y sus traducciones se redactan y revisan con IA. Pueden contener errores.',
     deviceSpeech: 'La lectura sintética depende de las voces locales del dispositivo.',
     translationPending: 'Traducción libre pendiente de validación.',
     translationAvailable: 'Traducción libre disponible para las direcciones acreditadas cuando Chrome puede ejecutarla en el dispositivo.',
@@ -180,6 +181,7 @@ const en: typeof es = {
   homeTitle: 'Language reference', catalog: 'Catalog', catalogEmpty: 'No entries have been published yet.',
   capabilities: {
     title: 'Feature availability',
+    aiReview: 'Entries and their translations are written and reviewed with AI. They may contain errors.',
     deviceSpeech: 'Speech synthesis depends on the voices available locally on your device.',
     translationPending: 'Free translation is pending validation.',
     translationAvailable: 'Free translation is available for verified directions when Chrome can run it on your device.',

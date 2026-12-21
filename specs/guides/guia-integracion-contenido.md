@@ -275,7 +275,7 @@ npm run content:generate -- --input /ruta/candidato/content --output /ruta/vista
 npm run verify:publication -- --input /ruta/candidato/content
 ```
 
-`verify:publication` comprueba el candidato de mandarín con las fichas bilingües y las muestras de audio. Un piloto en `draft` devuelve el estado pendiente. `--if-published` permite ese estado durante la preparación mientras el catálogo carece de otros idiomas publicados. Para ampliar el catálogo público se requiere el piloto validado. [Contrato de entrega v1](contrato-de-entrega-v1.md).
+`verify:publication` comprueba el candidato de mandarín con las fichas bilingües y, si existen, las muestras de audio. Un piloto en `draft` devuelve el estado pendiente. `--if-published` permite ese estado durante la preparación mientras el catálogo carece de otros idiomas publicados. Para ampliar el catálogo público se requiere el piloto validado. [Contrato de entrega v1](contrato-de-entrega-v1.md).
 
 Antes de devolver un bloque, comprueba estos puntos.
 

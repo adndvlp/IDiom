@@ -36,8 +36,9 @@ La base reportó **ocho avisos** sobre cuatro versiones, con dos de severidad al
 | D09–D12 | [Render](P05-render.md) y [audio](P06-audio.md), localización versionada y validación de medios. Continúan pendientes las revisiones lingüísticas y de pronunciación de los recursos reales. |
 | D13 | [Consulta contextual](P07-contextual.md) y [traducción libre](P08-libre.md). El manifiesto expone cero direcciones acreditadas. |
 | D14–D17 | [Navegación](P03-navegacion.md), [ejercicios](P09-ejercicios.md) y [estándares](P10-estandares.md). Biblioteca y progreso locales, uso sin cuenta y práctica opcional. |
-| D18–D19 | CI, revisión de licencias y auditoría local de P13, con [procedimiento de contribución](../../CONTRIBUTING.md). Desde el 2026-12-21, las licencias están en `LICENSE` y `licenses/` y la titularidad en el [registro de derechos](../dependencies/distribution-rights.md). Faltan los términos de contribución. |
+| D18–D19 | CI, revisión de licencias y auditoría local de P13, con [procedimiento de contribución](../../CONTRIBUTING.md). Desde el 2026-12-21, las licencias están en `LICENSE` y `licenses/` y la titularidad en el [registro de derechos](../dependencies/distribution-rights.md). Las aportaciones entran bajo las mismas licencias. |
 | D20 | [Estándares](P10-estandares.md) y [piloto](P11-piloto.md). Implementación verificada con datos sintéticos. Registro oficial y permisos pendientes del contenido real. |
+| D21 | [ADR 0014](../adrs/0014-revision-con-ia-y-voz-del-dispositivo.md) y aviso de revisión con IA en el panel de disponibilidad. La revisión del bloque piloto está pendiente. |
 
 ## Pruebas
 
@@ -73,5 +74,5 @@ La [regresión de la integración](P12-de-B03.md#regresión-común) recoge el re
 ## Dependencias pendientes
 
 - Entrega editorial bilingüe y audio revisado del piloto P11. Los estándares y las ampliaciones requieren sus propios recursos externos.
-- Términos de contribución, señalados en el [ADR 0001](../adrs/0001-base-estatica-y-derechos.md). `verify:release` no los comprueba. Los permisos de audio y de cada entrega editorial se acreditan por recurso.
+- Los permisos de cada entrega editorial y de las grabaciones opcionales se acreditan por recurso. Los términos de contribución están en la [guía de contribución](../../CONTRIBUTING.md#licencia-de-las-aportaciones).
 - Ejecución del workflow en GitHub y comprobación de las rutas y los recursos desde el dominio publicado. La [verificación HTTP de continuación](P13-hosting.md) está disponible para ese artefacto.

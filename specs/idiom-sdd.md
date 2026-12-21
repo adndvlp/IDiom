@@ -21,7 +21,7 @@ La navegación principal es idioma estudiado → grupo → ficha. Se admiten con
 | D07 | Localizaciones `es`, `en` al inicio; extensibles por número de hablantes | Propuesta inicial coherente con lo acordado |
 | D08 | Currículo común por intención y conceptos; extensiones y orden local | Acordado |
 | D09 | Traducciones editoriales versionadas, sin traducción automática en lectura | Acordado |
-| D10 | Audio híbrido, voz nativa y archivos revisados; sin micrófono inicial | Acordado en sustancia; selección por evidencia |
+| D10 | Audio por voz del dispositivo (síntesis del navegador, sin backend); grabaciones revisadas opcionales; sin micrófono inicial | Acordado; [ADR 0014](adrs/0014-revision-con-ia-y-voz-del-dispositivo.md) |
 | D11 | Romanización y notación estándar; ayuda fonética localizada independiente | Acordado |
 | D12 | Anotación gramatical editorial, colores consistentes y etiquetas accesibles | Acordado |
 | D13 | Traductor contextual y libre, desacoplados | Acordado; proveedor por validar |
@@ -30,8 +30,9 @@ La navegación principal es idioma estudiado → grupo → ficha. Se admiten con
 | D16 | Sin cuentas ni credenciales obligatorias | Acordado |
 | D17 | Ejercicios independientes de publicación editorial | Acordado |
 | D18 | TDD, SDD, entregas y auditoría | Acordado |
-| D19 | Código fuente disponible, gratuito y sin explotación comercial por terceros; preferencia por dependencias permisivas, sin claves y evaluadas por calidad | Acordado; PolyForm Noncommercial 1.0.0 para código propio y CC BY-NC 4.0 para contenido propio, adoptadas el 2026-12-21 con su [registro de derechos](dependencies/distribution-rights.md); faltan los términos de contribución antes de publicar |
+| D19 | Código fuente disponible, gratuito y sin explotación comercial por terceros; preferencia por dependencias permisivas, sin claves y evaluadas por calidad | Acordado; PolyForm Noncommercial 1.0.0 para código propio y CC BY-NC 4.0 para contenido propio, adoptadas el 2026-12-21 con su [registro de derechos](dependencies/distribution-rights.md); las aportaciones entran bajo las mismas licencias |
 | D20 | Marcos oficiales versionados, cobertura y progreso sin atribuir certificación | Acordado |
+| D21 | Revisión lingüística con IA admitida para publicar, declarada en el sitio; la revisión humana es opcional | Acordado el 2026-12-21; [ADR 0014](adrs/0014-revision-con-ia-y-voz-del-dispositivo.md) |
 
 Fuera del mínimo: reconocimiento de voz, evaluación automática de acento, conversación generativa, sincronización multiusuario, cursos oficiales certificados, cobros, publicidad y backend obligatorio. El traductor libre y el repaso son compromisos funcionales, no bloquean las entregas de consulta. No se anuncia una función no acreditada.
 
@@ -89,7 +90,7 @@ Publicar un idioma significa ofrecer al menos un bloque editorial coherente y re
 
 ## 7. Riesgos y decisiones pendientes de evidencia
 
-Términos de contribución y excepciones institucionales de la política no comercial (licencias y titularidad registradas el 2026-12-21); reutilización autorizada de terceros; cobertura y calidad por par de traducción; voces/archivos por variante; costes y límites de hosting de modelos; fuentes oficiales y permisos de listas de estándares; fuentes de población lingüística; prueba del selector con rutas estáticas; calidad de corpus y traducciones. Estos son gates por capacidad, no una nueva ronda de aprobación del producto. Las decisiones de implementación que cambien alcance o introduzcan excepciones de licencia/coste requieren ADR y, si implican compromisos nuevos, aprobación explícita.
+Excepciones institucionales de la política no comercial (licencias, titularidad y términos de contribución registrados el 2026-12-21); reutilización autorizada de terceros; cobertura y calidad por par de traducción; voces/archivos por variante; costes y límites de hosting de modelos; fuentes oficiales y permisos de listas de estándares; fuentes de población lingüística; prueba del selector con rutas estáticas; calidad de corpus y traducciones. Estos son gates por capacidad, no una nueva ronda de aprobación del producto. Las decisiones de implementación que cambien alcance o introduzcan excepciones de licencia/coste requieren ADR y, si implican compromisos nuevos, aprobación explícita.
 
 ## 8. Referencias de diseño
 

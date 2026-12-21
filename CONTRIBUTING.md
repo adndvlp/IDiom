@@ -1,5 +1,9 @@
 # Contribución y publicación
 
+## Licencia de las aportaciones
+
+Al enviar una aportación, aceptas que se distribuya bajo las mismas licencias que el resto de IDiom. El código queda bajo [PolyForm Noncommercial 1.0.0](LICENSE) y el contenido bajo [CC BY-NC 4.0](licenses/CC-BY-NC-4.0.txt). Ninguna de las dos permite el uso comercial. Envía solo material propio o con un permiso compatible, e indica su fuente y su licencia.
+
 ## Cambios de plataforma
 
 Usa la versión de Node de `.node-version` y ejecuta `npm ci --no-audit`. Implementa el comportamiento y sus pruebas según el [SDD maestro](specs/idiom-sdd.md) y registra la evidencia en `specs/verification/`. Si el cambio modifica el lockfile, revisa las versiones, licencias y obligaciones según [D19](specs/core/dependency-policy.md). Reporta problemas de seguridad al mantenedor. Omite credenciales y texto de usuarios en los informes.

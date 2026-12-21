@@ -1,6 +1,6 @@
 # ADR 0001 · Base estática y reutilización de AllDoc
 
-**Fecha** 2026-12-11 · **Estado** aceptada para desarrollo P00. Licencia y registro de derechos adoptados el 2026-12-21. La publicación espera la entrega revisada del piloto P11 y los términos de contribución.
+**Fecha** 2026-12-11 · **Estado** aceptada para desarrollo P00. Licencia, registro de derechos y términos de contribución adoptados el 2026-12-21. La publicación espera la entrega revisada del piloto P11.
 
 ## Decisión
 
@@ -40,4 +40,4 @@ Docusaurus satisface el objetivo de P00 y permite mantener la arquitectura acord
 | npm y acciones CI | Conservan sus licencias propias. Las versiones están fijadas y sus fuentes están en los avisos y el inventario. |
 | Tipografía, iconos y otros activos | Se utilizan fuentes del sistema y los recursos incluidos en el tema de Docusaurus. Los únicos gráficos añadidos al repositorio en P00 son evidencias de prueba. |
 
-IDiom adopta la política de uso no comercial: PolyForm Noncommercial 1.0.0 para el código y CC BY-NC 4.0 para el contenido original. Los textos provienen de la lista de licencias SPDX. El [registro de derechos](../dependencies/distribution-rights.md) recoge la titularidad y la licencia de cada material. Faltan los términos de contribución antes de una publicación. `private: true` evita publicar el paquete en npm. [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/legalcode.es), [definición de Open Source de OSI](https://opensource.org/osd).
+IDiom adopta la política de uso no comercial: PolyForm Noncommercial 1.0.0 para el código y CC BY-NC 4.0 para el contenido original. Los textos provienen de la lista de licencias SPDX. El [registro de derechos](../dependencies/distribution-rights.md) recoge la titularidad y la licencia de cada material. Las aportaciones se distribuyen bajo las mismas licencias, según la [guía de contribución](../../CONTRIBUTING.md#licencia-de-las-aportaciones). `private: true` evita publicar el paquete en npm. [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/legalcode.es), [definición de Open Source de OSI](https://opensource.org/osd).

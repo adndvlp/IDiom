@@ -54,9 +54,26 @@ Sobre `6507ef1`, la CLI de publicación requería un árbol completo de contenid
 | `npm run verify:static` y `npm run verify:navigation` | Builds `es/en` en raíz y `/IDiom/`, diez pruebas de artefacto verdes y 44 páginas sintéticas verificadas. |
 | `npm exec -- playwright test tests/ui/pilot.spec.ts --reporter=dot` | Nueve recorridos verdes en Chromium, Firefox y WebKit. |
 
+## Compuerta sin grabaciones y aviso de revisión con IA
+
+**Fecha** 2026-12-21. Base `1f08baa`. Entorno Linux x86_64, Node 26.13.1, npm 11.20.0, TypeScript 7.0.2, Docusaurus 3.10.2 y Playwright 1.65.1 con Chrome for Testing 158.0.8127.88.
+
+El [ADR 0014](../adrs/0014-revision-con-ia-y-voz-del-dispositivo.md) elimina el requisito de grabaciones y admite la revisión con IA. `assessPilot` deja de exigir `publication.json`. Si el archivo existe, sigue validando las muestras. El panel de disponibilidad añade el aviso de revisión con IA en `es` y `en`.
+
+| Comprobación | Resultado observado |
+| --- | --- |
+| `node --test --test-name-pattern='sin grabaciones' tests/publication.test.mjs` | Rojo en la base: `Falta publication.json con las muestras de expresión, frase y contraste.` Verde con el cambio. |
+| `node --test tests/publication.test.mjs` | 7 de 7. Las dos pruebas que exigían grabaciones ahora comprueban que el borrador no las pide y que las muestras declaradas se siguen validando. |
+| `tests/ui/base.spec.ts`, consulta sin JavaScript | Rojo con el build anterior porque faltaba el aviso. Verde tras `npm run verify:static`. |
+| `npm run typecheck` y `npm test` | Tipos correctos y 104 pruebas verdes. |
+| `npm run verify:static` y `npm run verify:navigation` | Cinco pruebas de artefacto verdes por montaje y 44 páginas sintéticas verificadas. |
+| `npx playwright test` en Chromium con un config temporal no versionado | 79 de 79. Firefox y WebKit no están instalados en el entorno y no se ejecutaron. |
+| `npm run verify:publication` | Salida 1. Quedan el perfil y el bloque revisado; el audio ya no figura. |
+| `npm run verify:release` | Salida 1 con el piloto P11 como único bloqueo. |
+
 ## Dependencias pendientes
 
 - El [SDD particular](../languages/zh-hans-sdd.md) y las 22 fichas bilingües de mandarín están en el repositorio. El [registro de B01](P11-zh-hans-B01.md) documenta el borrador integrado y la revisión lingüística pendiente.
-- Muestras autorizadas de expresión, frase y contraste, con revisión de pronunciación, variante e inteligibilidad. La comprobación automática evalúa la integridad y la referencia de cada recurso.
+- Desde el 2026-12-21, el piloto no requiere grabaciones: suena la voz del dispositivo y la revisión puede hacerse con IA ([ADR 0014](../adrs/0014-revision-con-ia-y-voz-del-dispositivo.md)). Si se incluyen grabaciones, se siguen comprobando su integridad y su referencia.
 - Registro mínimo de estándar cuando se disponga de fuente y permiso. La vista conserva el estado pendiente.
-- Formalización de los derechos y licencia propia registrados en [P00](P00-base.md#seguridad-y-autorización-de-publicación) y revisión del despliegue en P13.
+- Revisión del despliegue en P13. La licencia y el registro de derechos están formalizados desde el 2026-12-21.

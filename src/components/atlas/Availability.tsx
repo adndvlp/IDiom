@@ -12,6 +12,7 @@ export default function Availability({showEmpty}: {showEmpty: boolean}) {
       </span>
     </summary>
     <div className="idiom-availability-content">
+      <p>{text.aiReview}</p>
       <p>{text.deviceSpeech}</p>
       <p>{capabilities.freeTranslation.directions.length ? text.translationAvailable : text.translationPending}</p>
       {languages.map(({id, label}) => {
