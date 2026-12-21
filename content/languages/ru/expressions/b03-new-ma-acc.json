@@ -1,0 +1,47 @@
+{
+  "id": "b03-new-ma-acc",
+  "languageId": "ru",
+  "text": "нового",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "novogo"
+    },
+    {
+      "system": "stress",
+      "value": "но́вого"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈnovəvə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "нового",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "acc",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "anim",
+        "lemma": "новый"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-accusative",
+    "mn-curricular-scope",
+    "mn-declension-charts",
+    "mn-index",
+    "mn-phone-noun"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

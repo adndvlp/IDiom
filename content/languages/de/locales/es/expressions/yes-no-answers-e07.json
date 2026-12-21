@@ -1,0 +1,60 @@
+{
+  "expressionId": "yes-no-answers-e07",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Sí, sí vivo en Berlín.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "sí (contradice negación)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "yo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s6"
+      ],
+      "text": "vivo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s8"
+      ],
+      "text": "en",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s10"
+      ],
+      "text": "Berlín",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[dɔx]",
+      "note": "Fricción posterior sin voz, parecida a una jota velar, no a ch.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ɪç]",
+      "note": "Eleva la lengua hacia el paladar duro y deja salir aire sin voz; no es ch española.",
+      "segmentIds": [
+        "s4"
+      ]
+    }
+  ]
+}

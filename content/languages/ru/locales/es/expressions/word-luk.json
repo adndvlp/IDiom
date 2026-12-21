@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-luk",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "cebolla",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cebolla",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-elle-parle",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "She speaks.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "she",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "speaks",
+      "kind": "meaning"
+    }
+  ]
+}

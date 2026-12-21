@@ -1,0 +1,25 @@
+{
+  "expressionId": "adverbs-direction-e09",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "adentro (coloquial)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "adentro (coloquial)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ʁaɪ̯n]",
+      "note": "Desliza de a a i en una sílaba.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

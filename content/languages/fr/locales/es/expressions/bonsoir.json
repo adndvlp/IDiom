@@ -1,0 +1,16 @@
+{
+  "expressionId": "bonsoir",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¡Buenas tardes! / ¡Buenas noches!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "buenas tardes/noches",
+      "kind": "meaning"
+    }
+  ]
+}

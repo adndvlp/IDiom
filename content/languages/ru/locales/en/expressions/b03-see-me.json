@@ -1,0 +1,36 @@
+{
+  "expressionId": "b03-see-me",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Do you see me?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "you (singular informal)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "see",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "me",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[tɨ ˈvʲidʲɪʂ mʲɪˈnʲa]",
+      "note": "Analytic word-by-word reading: connected-speech reduction, assimilation and intonation may vary. This is not reviewed audio."
+    }
+  ]
+}

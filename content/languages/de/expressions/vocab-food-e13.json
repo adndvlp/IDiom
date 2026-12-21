@@ -1,0 +1,52 @@
+{
+  "id": "vocab-food-e13",
+  "languageId": "de",
+  "text": "das Wasser",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[das ˈvasɐ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "das",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "neuter",
+        "number": "singular",
+        "case": "nominative",
+        "definiteness": "definite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Wasser",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "singular",
+        "case": "nominative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b02-a1",
+    "goethe-b02-daily",
+    "ids-b02-plural",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

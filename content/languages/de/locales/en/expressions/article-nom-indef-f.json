@@ -1,0 +1,25 @@
+{
+  "expressionId": "article-nom-indef-f",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "a (fem.)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "a (fem.)",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈaɪ̯nə]",
+      "note": "Short unstressed central vowel, like the first vowel of about.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

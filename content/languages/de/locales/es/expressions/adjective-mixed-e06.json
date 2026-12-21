@@ -1,0 +1,53 @@
+{
+  "expressionId": "adjective-mixed-e06",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "con una lámpara pequeña",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "con",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "un/una (dat.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "pequeño",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "lámpara",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈaɪ̯nɐ]",
+      "note": "Vocal central de r reducida.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[ˈklaɪ̯nən]",
+      "note": "Desliza de a a i en una sílaba.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

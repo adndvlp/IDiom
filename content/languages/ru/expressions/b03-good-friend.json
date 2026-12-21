@@ -1,0 +1,76 @@
+{
+  "id": "b03-good-friend",
+  "languageId": "ru",
+  "text": "Хороший друг",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Xorošij drug"
+    },
+    {
+      "system": "stress",
+      "value": "Хоро́ший друг"
+    },
+    {
+      "system": "ipa",
+      "value": "[xɐˈroʂɨj druk]"
+    },
+    {
+      "system": "ipa",
+      "value": "[xɐˈroʂɨj]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[druk]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Хороший",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "хороший"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "друг",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "anim",
+        "lemma": "друг"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-accusative",
+    "mn-curricular-scope",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

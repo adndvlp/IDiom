@@ -1,0 +1,39 @@
+{
+  "expressionId": "prepositions-dative-e03",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "en autobús",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "con",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "el (dat.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "autobús",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[deːm]",
+      "note": "Mantén la duración de la vocal.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

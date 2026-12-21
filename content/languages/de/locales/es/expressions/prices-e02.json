@@ -1,0 +1,53 @@
+{
+  "expressionId": "prices-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¿Cuánto cuesta el café?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "qué",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "cuesta",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "el (masc.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "café",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈkɔstət]",
+      "note": "Vocal central átona breve.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[deːɐ̯]",
+      "note": "Vocal central de r reducida.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

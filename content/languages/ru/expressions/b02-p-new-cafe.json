@@ -1,0 +1,82 @@
+{
+  "id": "b02-p-new-cafe",
+  "languageId": "ru",
+  "text": "Кафе новое.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Kafe novoe."
+    },
+    {
+      "system": "stress",
+      "value": "Кафе́ но́вое."
+    },
+    {
+      "system": "ipa",
+      "value": "[kɐˈfɛ ˈnovəjə]"
+    },
+    {
+      "system": "ipa",
+      "value": "[kɐˈfɛ]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈnovəjə]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Кафе",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "neut",
+        "number": "sg",
+        "declension": "indeclinable"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "новое",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nom",
+        "number": "sg",
+        "gender": "neut"
+      }
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-coffee",
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index",
+    "mn-nominal",
+    "mn-noun-plural"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

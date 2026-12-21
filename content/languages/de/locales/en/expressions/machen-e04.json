@@ -1,0 +1,46 @@
+{
+  "expressionId": "machen-e04",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "What are you doing?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "what",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "do, make",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "you (sg.)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[maxst]",
+      "note": "Use voiceless velar friction, as in Scottish loch, not English ch.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[duː]",
+      "note": "Sustain the marked vowel; avoid turning it into two syllables.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "and-but-a-example",
+  "expressionIds": [
+    "b03-contrast-work"
+  ],
+  "prerequisiteIds": [
+    "conjunctions-overview"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-conjunctions",
+    "mn-index"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,77 @@
+{
+  "id": "ask-name-e02",
+  "languageId": "de",
+  "text": "Wie heißen Sie?",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[viː ˈhaɪ̯sən ziː]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Wie",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "heißen",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verb-form": "finite",
+        "tense": "present",
+        "mood": "indicative",
+        "person": "3",
+        "number": "plural"
+      },
+      "lemmaId": "heissen"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "Sie",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nominative",
+        "politeness": "formal"
+      },
+      "lemmaId": "second-person-singular"
+    },
+    {
+      "id": "s6",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-exams",
+    "goethe-a1-speaking",
+    "ids-grammar",
+    "ids-word-order",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation",
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "rat-address",
+    "rat-capitals"
+  ],
+  "register": "formal",
+  "synthesis": null
+}

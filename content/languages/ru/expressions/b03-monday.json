@@ -1,0 +1,44 @@
+{
+  "id": "b03-monday",
+  "languageId": "ru",
+  "text": "понедельник",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ponedelʹnik"
+    },
+    {
+      "system": "stress",
+      "value": "понеде́льник"
+    },
+    {
+      "system": "ipa",
+      "value": "[pənʲɪˈdʲelʲnʲɪk]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "понедельник",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inan",
+        "lemma": "понедельник"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

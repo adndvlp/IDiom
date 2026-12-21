@@ -1,0 +1,17 @@
+{
+  "id": "article-nom-sample",
+  "expressionIds": [
+    "article-nom-example"
+  ],
+  "prerequisiteIds": [
+    "determiners-overview",
+    "noun-gender"
+  ],
+  "sourceIds": [
+    "ids-articles",
+    "ids-case-inflection",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

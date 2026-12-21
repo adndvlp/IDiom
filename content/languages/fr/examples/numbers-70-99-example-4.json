@@ -1,0 +1,27 @@
+{
+  "id": "numbers-70-99-example-4",
+  "expressionIds": [
+    "b13-eighty-years",
+    "b13-eighty-one-years"
+  ],
+  "prerequisiteIds": [
+    "numbers-quantity-overview",
+    "numbers-21-69",
+    "liaison-required"
+  ],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa",
+    "academy-regional-numbers",
+    "robert-quatre-vingt",
+    "utexas-nouns",
+    "utexas-gender",
+    "academy-personne"
+  ],
+  "revision": 1
+}

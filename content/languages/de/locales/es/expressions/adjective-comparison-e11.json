@@ -1,0 +1,25 @@
+{
+  "expressionId": "adjective-comparison-e11",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "más grande",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "más grande",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈɡʁøːsɐ]",
+      "note": "Vocal anterior cerrada media con labios redondeados.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

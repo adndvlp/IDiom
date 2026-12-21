@@ -1,0 +1,31 @@
+{
+  "id": "basic-svo-example-2",
+  "expressionIds": [
+    "name-samir",
+    "residence-lyon"
+  ],
+  "prerequisiteIds": [
+    "sentences-overview",
+    "be-identity",
+    "person",
+    "give-name",
+    "give-residence"
+  ],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-verbs",
+    "utexas-nouns",
+    "utexas-cest",
+    "oqlf-ipa",
+    "utexas-determiners",
+    "utexas-definite",
+    "utexas-indefinite",
+    "oqlf-elision",
+    "oqlf-liaison-required",
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "tv5-places"
+  ],
+  "revision": 1
+}

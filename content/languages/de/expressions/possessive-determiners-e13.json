@@ -1,0 +1,38 @@
+{
+  "id": "possessive-determiners-e13",
+  "languageId": "de",
+  "text": "deinen",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈdaɪ̯nən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "deinen",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "accusative",
+        "number": "singular",
+        "possessor-person": "2",
+        "possessor-number": "singular",
+        "gender": "masculine"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-articles",
+    "ids-b02-possessive",
+    "ids-b02-zero",
+    "ids-b02-mass",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

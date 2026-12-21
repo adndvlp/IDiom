@@ -1,0 +1,38 @@
+{
+  "id": "demonstrative-pronouns-e03",
+  "languageId": "de",
+  "text": "diesem",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈdiːzəm]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "diesem",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "dative",
+        "number": "singular",
+        "gender": "masculine",
+        "function": "demonstrative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-pronouns",
+    "ids-b03-personal",
+    "ids-b03-reflexive",
+    "ids-b03-indefinite",
+    "ids-b03-dem-pronoun",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

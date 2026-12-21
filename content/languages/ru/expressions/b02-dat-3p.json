@@ -1,0 +1,47 @@
+{
+  "id": "b02-dat-3p",
+  "languageId": "ru",
+  "text": "дадут",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "dadut"
+    },
+    {
+      "system": "stress",
+      "value": "даду́т"
+    },
+    {
+      "system": "ipa",
+      "value": "[dɐˈdut]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "дадут",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "pf",
+        "tense": "future",
+        "person": "3",
+        "number": "pl",
+        "lemma": "дать"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

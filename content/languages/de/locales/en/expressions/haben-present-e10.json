@@ -1,0 +1,67 @@
+{
+  "expressionId": "haben-present-e10",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "You have time. He has time.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "you (sg.)",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "have",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "time",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s8"
+      ],
+      "text": "he",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s10"
+      ],
+      "text": "has",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s12"
+      ],
+      "text": "time",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[duː]",
+      "note": "Sustain the marked vowel; avoid turning it into two syllables.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[t͡saɪ̯t]",
+      "note": "Start with t and release directly into s, as one sound.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

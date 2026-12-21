@@ -1,0 +1,32 @@
+{
+  "expressionId": "goodbye-e03",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¡Hasta más tarde!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hasta",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "más tarde",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈʃpɛːtɐ]",
+      "note": "Fricción sorda como sh; no añadas t ni vocal inicial.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

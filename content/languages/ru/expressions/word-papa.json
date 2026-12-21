@@ -1,0 +1,41 @@
+{
+  "id": "word-papa",
+  "languageId": "ru",
+  "text": "папа",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "papa"
+    },
+    {
+      "system": "stress",
+      "value": "па́па"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈpapə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "папа",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "animate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

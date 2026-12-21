@@ -1,0 +1,39 @@
+{
+  "id": "subject-pronouns-e05",
+  "languageId": "de",
+  "text": "es",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ɛs]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "es",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "gender": "neuter",
+        "case": "nominative"
+      },
+      "lemmaId": "third-person-neuter"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-grammar",
+    "ids-verb-inflection",
+    "rat-address",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

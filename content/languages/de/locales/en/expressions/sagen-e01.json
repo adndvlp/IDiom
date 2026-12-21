@@ -1,0 +1,25 @@
+{
+  "expressionId": "sagen-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "to say",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "say",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈzaːɡən]",
+      "note": "Short unstressed central vowel, like the first vowel of about.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

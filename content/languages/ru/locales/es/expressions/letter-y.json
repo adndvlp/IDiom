@@ -1,0 +1,22 @@
+{
+  "expressionId": "letter-y",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letra Ы / ы (nombre: ы)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letra Ы / ы (nombre: ы)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɨ]",
+      "note": "AFI del nombre de la letra; consulta la ficha fonética para su valor contextual."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "expressionId": "letters-umlaut-eszett-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "letra Ö",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letra Ö",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[øː]",
+      "note": "Posición anterior de e cerrada con labios redondeados; mantén la vocal.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

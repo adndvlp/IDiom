@@ -1,0 +1,46 @@
+{
+  "expressionId": "second-person-plural-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Ustedes aprenden alemán. (informal)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ustedes (informal)",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "aprende(n)",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "alemán",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[iːɐ̯]",
+      "note": "Vocal central en una r reducida; no golpees la lengua como erre.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[lɛʁnt]",
+      "note": "La referencia usa una r posterior; otras realizaciones estándar son posibles.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

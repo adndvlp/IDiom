@@ -1,0 +1,52 @@
+{
+  "id": "welcher-determiner-e01",
+  "languageId": "de",
+  "text": "welcher Bus",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈvɛlçɐ bʊs]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "welcher",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nominative",
+        "number": "singular",
+        "gender": "masculine",
+        "function": "interrogative"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Bus",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "case": "nominative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-articles",
+    "ids-b03-dem-determiner",
+    "ids-b03-pronouns",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

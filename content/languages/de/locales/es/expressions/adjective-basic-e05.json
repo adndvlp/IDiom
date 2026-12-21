@@ -1,0 +1,25 @@
+{
+  "expressionId": "adjective-basic-e05",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "caro",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "caro",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈtɔʏ̯ɐ]",
+      "note": "Vocal anterior breve con labios redondeados.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

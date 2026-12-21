@@ -1,0 +1,45 @@
+{
+  "id": "b03-address",
+  "languageId": "ru",
+  "text": "адрес",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "adres"
+    },
+    {
+      "system": "stress",
+      "value": "а́дрес"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈadrʲɪs]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "адрес",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "адрес"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-animate",
+    "mn-curricular-scope",
+    "mn-direction",
+    "mn-phone-noun"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

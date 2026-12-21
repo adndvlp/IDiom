@@ -1,0 +1,46 @@
+{
+  "id": "b03-our-f",
+  "languageId": "ru",
+  "text": "наша",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "naša"
+    },
+    {
+      "system": "stress",
+      "value": "на́ша"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈnaʂə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "наша",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "lemma": "наш"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-vy",
+    "jipa-russian",
+    "mn-declension-charts",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

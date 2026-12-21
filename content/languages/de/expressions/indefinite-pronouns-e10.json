@@ -1,0 +1,36 @@
+{
+  "id": "indefinite-pronouns-e10",
+  "languageId": "de",
+  "text": "nichts",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[nɪçt͡s]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "nichts",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "function": "indefinite-negative",
+        "case": "nominative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-pronouns",
+    "ids-b03-personal",
+    "ids-b03-reflexive",
+    "ids-b03-indefinite",
+    "ids-b03-dem-pronoun",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

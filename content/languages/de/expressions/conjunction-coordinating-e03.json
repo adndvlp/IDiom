@@ -1,0 +1,120 @@
+{
+  "id": "conjunction-coordinating-e03",
+  "languageId": "de",
+  "text": "Ich bleibe hier, denn ich arbeite.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ɪç ˈblaɪ̯bə hiːɐ̯ dɛn ɪç ˈaʁbaɪ̯tə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Ich",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "case": "nominative"
+      },
+      "lemmaId": "first-person-singular"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "bleibe",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "verb-form": "finite",
+        "tense": "present",
+        "mood": "indicative"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "hier",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s6",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s7",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s8",
+      "text": "denn",
+      "kind": "word",
+      "pos": "conjunction"
+    },
+    {
+      "id": "s9",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s10",
+      "text": "ich",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "case": "nominative"
+      },
+      "lemmaId": "first-person-singular"
+    },
+    {
+      "id": "s11",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s12",
+      "text": "arbeite",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "verb-form": "finite",
+        "tense": "present",
+        "mood": "indicative"
+      }
+    },
+    {
+      "id": "s13",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-coordination",
+    "rat-punctuation",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

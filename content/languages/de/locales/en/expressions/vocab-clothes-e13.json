@@ -1,0 +1,39 @@
+{
+  "expressionId": "vocab-clothes-e13",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "size forty",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "size",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "forty",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈɡʁøːsə]",
+      "note": "Close-mid front vowel with rounded lips.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈfɪʁt͡sɪç]",
+      "note": "Voiceless palatal friction, without the closure of English ch.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

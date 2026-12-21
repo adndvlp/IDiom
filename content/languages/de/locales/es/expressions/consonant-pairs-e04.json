@@ -1,0 +1,25 @@
+{
+  "expressionId": "consonant-pairs-e04",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "pena",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "pena, tormento",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[paɪ̯n]",
+      "note": "Desliza de a hacia i en una sola sílaba.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

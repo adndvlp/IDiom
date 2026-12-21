@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-aller-elle",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ella va",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ella",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "va",
+      "kind": "meaning"
+    }
+  ]
+}

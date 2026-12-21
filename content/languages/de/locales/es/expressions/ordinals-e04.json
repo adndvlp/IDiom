@@ -1,0 +1,46 @@
+{
+  "expressionId": "ordinals-e04",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "en el día segundo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "en el (an dem)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "segundo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "día",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈt͡svaɪ̯tən]",
+      "note": "Suelta t directamente en s, sin vocal intermedia.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[taːk]",
+      "note": "Mantén la duración de la vocal.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

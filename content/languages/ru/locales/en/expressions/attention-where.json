@@ -1,0 +1,35 @@
+{
+  "expressionId": "attention-where",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Excuse me, where is the railway station?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "excuse (me)",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "where",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s6"
+      ],
+      "text": "railway station",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "Present-tense copula not overtly expressed.",
+      "kind": "implicit"
+    }
+  ]
+}

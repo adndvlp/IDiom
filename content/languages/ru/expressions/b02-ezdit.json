@@ -1,0 +1,44 @@
+{
+  "id": "b02-ezdit",
+  "languageId": "ru",
+  "text": "ездить",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ezditʹ"
+    },
+    {
+      "system": "stress",
+      "value": "е́здить"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈjezʲdʲɪtʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ездить",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "inf",
+        "aspect": "impf",
+        "lemma": "ездить"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-location",
+    "cornell-motion",
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

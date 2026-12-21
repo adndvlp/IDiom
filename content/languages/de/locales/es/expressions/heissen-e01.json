@@ -1,0 +1,25 @@
+{
+  "expressionId": "heissen-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "llamarse",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "llamarse",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈhaɪ̯sən]",
+      "note": "E átona central y corta, no e española plena.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

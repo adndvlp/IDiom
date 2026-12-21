@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-in-english",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "en inglés",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "en inglés",
+      "kind": "meaning"
+    }
+  ]
+}

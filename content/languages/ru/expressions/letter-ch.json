@@ -1,0 +1,30 @@
+{
+  "id": "letter-ch",
+  "languageId": "ru",
+  "text": "ч",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "č"
+    },
+    {
+      "system": "ipa",
+      "value": "[tɕe]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ч",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-alphabet",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

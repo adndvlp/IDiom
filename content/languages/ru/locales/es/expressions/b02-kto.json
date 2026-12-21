@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-kto",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "quién",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "quién",
+      "kind": "function"
+    }
+  ]
+}

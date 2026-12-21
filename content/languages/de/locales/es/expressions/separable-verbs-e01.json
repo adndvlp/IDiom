@@ -1,0 +1,25 @@
+{
+  "expressionId": "separable-verbs-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "levantarse",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "levantarse",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈaʊ̯fʃteːən]",
+      "note": "Fricción sorda como sh.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "expressionId": "b13-twenty-one-persons",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "veintiuna personas",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "veinte",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "y",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "una",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "personas",
+      "kind": "meaning"
+    }
+  ]
+}

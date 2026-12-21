@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-family",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "familia",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "familia",
+      "kind": "meaning"
+    }
+  ]
+}

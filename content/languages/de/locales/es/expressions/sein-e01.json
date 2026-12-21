@@ -1,0 +1,25 @@
+{
+  "expressionId": "sein-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ser, estar",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ser/estar",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[zaɪ̯n]",
+      "note": "Desliza de a hacia i en una sola sílaba.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

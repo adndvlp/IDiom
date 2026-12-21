@@ -1,0 +1,44 @@
+{
+  "id": "b02-my",
+  "languageId": "ru",
+  "text": "мы",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "my"
+    },
+    {
+      "system": "stress",
+      "value": "мы"
+    },
+    {
+      "system": "ipa",
+      "value": "[mɨ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "мы",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "1",
+        "number": "pl"
+      },
+      "lemmaId": "first-person-plural"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "jipa-russian",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

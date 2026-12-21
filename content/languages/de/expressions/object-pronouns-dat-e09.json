@@ -1,0 +1,36 @@
+{
+  "id": "object-pronouns-dat-e09",
+  "languageId": "de",
+  "text": "Ihnen",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈiːnən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Ihnen",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "dative",
+        "politeness": "formal"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-pronouns",
+    "ids-b03-personal",
+    "ids-b03-reflexive",
+    "ids-b03-indefinite",
+    "ids-b03-dem-pronoun",
+    "goethe-pronunciation"
+  ],
+  "register": "formal",
+  "synthesis": null
+}

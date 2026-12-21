@@ -1,0 +1,15 @@
+{
+  "id": "and-but-a-example-2",
+  "expressionIds": [
+    "b03-but-read"
+  ],
+  "prerequisiteIds": [
+    "conjunctions-overview"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-conjunctions",
+    "mn-index"
+  ],
+  "revision": 1
+}

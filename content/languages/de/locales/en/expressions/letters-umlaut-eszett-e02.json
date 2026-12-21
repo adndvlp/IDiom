@@ -1,0 +1,25 @@
+{
+  "expressionId": "letters-umlaut-eszett-e02",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "letter Ö",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letter Ö",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[øː]",
+      "note": "Keep a close-mid front vowel and round the lips; sustain it.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

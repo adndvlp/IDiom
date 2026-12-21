@@ -1,0 +1,47 @@
+{
+  "expressionId": "vocab-transport-e13",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "on foot",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "to",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "foot",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s1",
+        "s3"
+      ],
+      "text": "on foot",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[t͡suː]",
+      "note": "Release t directly into s, without an intervening vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[fuːs]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

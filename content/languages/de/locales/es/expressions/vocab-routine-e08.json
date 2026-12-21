@@ -1,0 +1,61 @@
+{
+  "expressionId": "vocab-routine-e08",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Hacemos compras a menudo.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "nosotros/as",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "comprar",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "a menudo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "partícula de einkaufen",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3",
+        "s7"
+      ],
+      "text": "hacer compras",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[viːɐ̯]",
+      "note": "Vocal central de r reducida.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈkaʊ̯fən]",
+      "note": "Desliza de a a u en una sílaba.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

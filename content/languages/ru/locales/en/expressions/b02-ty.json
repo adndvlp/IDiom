@@ -1,0 +1,22 @@
+{
+  "expressionId": "b02-ty",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "you (singular informal)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "you (singular informal)",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[tɨ]",
+      "note": "[ɨ] is further back than English ee; avoid adding a glide."
+    }
+  ]
+}

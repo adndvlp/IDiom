@@ -1,0 +1,23 @@
+{
+  "expressionId": "b13-merci-beaucoup",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¡Muchas gracias!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "gracias",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "mucho",
+      "kind": "meaning"
+    }
+  ]
+}

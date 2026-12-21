@@ -1,0 +1,49 @@
+{
+  "id": "b02-est-3s",
+  "languageId": "ru",
+  "text": "ест",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "est"
+    },
+    {
+      "system": "stress",
+      "value": "ест"
+    },
+    {
+      "system": "ipa",
+      "value": "[jest]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ест",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "3",
+        "number": "sg",
+        "lemma": "есть"
+      },
+      "lemmaId": "eat"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-aspect",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

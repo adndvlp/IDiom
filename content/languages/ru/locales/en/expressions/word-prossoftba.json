@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-prossoftba",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "request",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "request",
+      "kind": "meaning"
+    }
+  ]
+}

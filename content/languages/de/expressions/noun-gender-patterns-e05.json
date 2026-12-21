@@ -1,0 +1,53 @@
+{
+  "id": "noun-gender-patterns-e05",
+  "languageId": "de",
+  "text": "das Ende",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[das ˈɛndə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "das",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "neuter",
+        "number": "singular",
+        "case": "nominative",
+        "definiteness": "definite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Ende",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "singular",
+        "case": "nominative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-nouns",
+    "ids-b02-plural",
+    "ids-b03-gender",
+    "ids-b02-mass",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

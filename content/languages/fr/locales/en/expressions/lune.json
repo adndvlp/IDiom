@@ -1,0 +1,21 @@
+{
+  "expressionId": "lune",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "moon",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "moon",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Keep the tongue in the “ee” position and round the lips."
+    }
+  ]
+}

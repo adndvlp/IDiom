@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-manger-nous",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "comemos",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "nosotros / nosotras",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "comemos",
+      "kind": "meaning"
+    }
+  ]
+}

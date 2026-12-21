@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-adorer-vous",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "a usted le encanta / a ustedes les encanta / os encanta",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "usted / ustedes / vosotros",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "les encanta / os encanta",
+      "kind": "meaning"
+    }
+  ]
+}

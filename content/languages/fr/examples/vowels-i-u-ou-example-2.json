@@ -1,0 +1,18 @@
+{
+  "id": "vowels-i-u-ou-example-2",
+  "expressionIds": [
+    "lit",
+    "lune",
+    "loup"
+  ],
+  "prerequisiteIds": [
+    "ipa-basics"
+  ],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation",
+    "oqlf-i-u"
+  ],
+  "revision": 1
+}

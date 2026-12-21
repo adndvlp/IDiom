@@ -1,0 +1,44 @@
+{
+  "id": "b02-ja",
+  "languageId": "ru",
+  "text": "я",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ja"
+    },
+    {
+      "system": "stress",
+      "value": "я"
+    },
+    {
+      "system": "ipa",
+      "value": "[ja]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "я",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "1",
+        "number": "sg"
+      },
+      "lemmaId": "first-person-singular"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "jipa-russian",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

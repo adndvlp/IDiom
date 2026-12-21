@@ -1,0 +1,8 @@
+{
+  "exampleId": "reply-wellbeing-example-2",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Exchange: Здравствуйте! Как у вас дела? / Неплохо. / А у вас?",
+  "explanation": "After у use тебя or вас, not ты or вы. А у тебя? recovers the omitted дела from context."
+}

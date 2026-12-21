@@ -1,0 +1,46 @@
+{
+  "expressionId": "adverbs-overview-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Hoy trabajo.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hoy",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "trabajo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "yo",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈhɔʏ̯tə]",
+      "note": "Vocal anterior breve con labios redondeados.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈaʁbaɪ̯tə]",
+      "note": "Desliza de a a i en una sílaba.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

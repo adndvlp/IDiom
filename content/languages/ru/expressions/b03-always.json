@@ -1,0 +1,38 @@
+{
+  "id": "b03-always",
+  "languageId": "ru",
+  "text": "всегда",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "vsegda"
+    },
+    {
+      "system": "stress",
+      "value": "всегда́"
+    },
+    {
+      "system": "ipa",
+      "value": "[fsʲɪɡˈda]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "всегда",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

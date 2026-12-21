@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-blue-m",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "blue",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "blue",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "expressionId": "adverbs-time-e06",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Ahora bebo té.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ahora",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "bebo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "yo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "té",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[jɛt͡st]",
+      "note": "Suelta t directamente en s, sin vocal intermedia.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈtʁɪŋkə]",
+      "note": "Vocal central átona breve.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

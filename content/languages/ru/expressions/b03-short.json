@@ -1,0 +1,44 @@
+{
+  "id": "b03-short",
+  "languageId": "ru",
+  "text": "короткий",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "korotkij"
+    },
+    {
+      "system": "stress",
+      "value": "коро́ткий"
+    },
+    {
+      "system": "ipa",
+      "value": "[kɐˈrotkʲɪj]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "короткий",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "короткий"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-accusative",
+    "mn-curricular-scope",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

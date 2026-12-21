@@ -1,0 +1,80 @@
+---
+id: numbers-21-69
+languageId: fr
+groupId: numbers-quantity
+kind: rule
+status: draft
+conceptIds:
+- fr/numbers-quantity/numbers-21-69
+prerequisites:
+- numbers-quantity-overview
+- numbers-0-20
+expressionIds:
+- b13-number-21
+- b13-number-22
+- b13-number-23
+- b13-number-24
+- b13-number-25
+- b13-number-26
+- b13-number-27
+- b13-number-28
+- b13-number-29
+- b13-number-30
+- b13-number-31
+- b13-number-32
+- b13-number-33
+- b13-number-34
+- b13-number-35
+- b13-number-36
+- b13-number-37
+- b13-number-38
+- b13-number-39
+- b13-number-40
+- b13-number-41
+- b13-number-42
+- b13-number-43
+- b13-number-44
+- b13-number-45
+- b13-number-46
+- b13-number-47
+- b13-number-48
+- b13-number-49
+- b13-number-50
+- b13-number-51
+- b13-number-52
+- b13-number-53
+- b13-number-54
+- b13-number-55
+- b13-number-56
+- b13-number-57
+- b13-number-58
+- b13-number-59
+- b13-number-60
+- b13-number-61
+- b13-number-62
+- b13-number-63
+- b13-number-64
+- b13-number-65
+- b13-number-66
+- b13-number-67
+- b13-number-68
+- b13-number-69
+- b13-twenty-one-persons
+- b13-twenty-one-books
+exampleIds:
+- numbers-21-69-example-1
+- numbers-21-69-example-2
+- numbers-21-69-example-3
+sourceIds:
+- robert-cardinals
+- oqlf-number-hyphens
+- oqlf-number-six-dix
+- oqlf-number-vingt
+- oqlf-number-un
+- oqlf-number-onze
+- oqlf-ipa
+- utexas-nouns
+- utexas-gender
+- academy-personne
+revision: 1
+---

@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-il-parle",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Él habla.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "él",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "habla",
+      "kind": "meaning"
+    }
+  ]
+}

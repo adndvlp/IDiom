@@ -1,0 +1,52 @@
+{
+  "id": "reply-yes",
+  "languageId": "fr",
+  "text": "Oui, merci.",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/wi mɛʁsi/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Oui",
+      "kind": "word",
+      "pos": "interjection"
+    },
+    {
+      "id": "s2",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "merci",
+      "kind": "word",
+      "pos": "interjection"
+    },
+    {
+      "id": "s5",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "accents-cedilla-example-3",
+  "expressionIds": [
+    "facade",
+    "noel",
+    "foret"
+  ],
+  "prerequisiteIds": [
+    "alphabet"
+  ],
+  "sourceIds": [
+    "oqlf-diacritics",
+    "oqlf-uppercase",
+    "oqlf-cedilla",
+    "oqlf-ipa"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,22 @@
+{
+  "expressionId": "letter-shch",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letra Щ / щ (nombre: ща)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letra Щ / щ (nombre: ща)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɕːa]",
+      "note": "AFI del nombre de la letra; consulta la ficha fonética para su valor contextual."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "expressionId": "prepositions-time-e03",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "en mayo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "en (in dem)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "mayo",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[maɪ̯]",
+      "note": "Desliza de a a i en una sílaba.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

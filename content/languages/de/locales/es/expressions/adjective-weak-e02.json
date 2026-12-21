@@ -1,0 +1,46 @@
+{
+  "expressionId": "adjective-weak-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "el perro pequeño",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "el (masc., acus.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "pequeño",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "perro",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[deːn]",
+      "note": "Mantén la duración de la vocal.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈklaɪ̯nən]",
+      "note": "Desliza de a a i en una sílaba.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

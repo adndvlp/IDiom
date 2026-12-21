@@ -1,0 +1,86 @@
+{
+  "id": "b12-jadore-the",
+  "languageId": "fr",
+  "text": "J’adore le thé.",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ʒadɔʁ lə te/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "J’",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "role": "subject"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "adore",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      }
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "le",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "definiteness": "definite"
+      }
+    },
+    {
+      "id": "s5",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s6",
+      "text": "thé",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s7",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "robert-adorer",
+    "cnrtl-aimer",
+    "utexas-infinitive"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

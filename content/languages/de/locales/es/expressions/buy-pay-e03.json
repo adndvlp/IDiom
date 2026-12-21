@@ -1,0 +1,68 @@
+{
+  "expressionId": "buy-pay-e03",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¿Puedo pagar con tarjeta?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "puedo/puede",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "yo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "con",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "tarjeta",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s9"
+      ],
+      "text": "pagar",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5",
+        "s7"
+      ],
+      "text": "con tarjeta",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɪç]",
+      "note": "Fricción sorda palatal, sin cierre de ch.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[ˈkaʁtə]",
+      "note": "Vocal central átona breve.",
+      "segmentIds": [
+        "s7"
+      ]
+    }
+  ]
+}

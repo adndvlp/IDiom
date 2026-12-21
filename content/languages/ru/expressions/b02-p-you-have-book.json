@@ -1,0 +1,128 @@
+{
+  "id": "b02-p-you-have-book",
+  "languageId": "ru",
+  "text": "У тебя есть книга?",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "U tebja estʹ kniga?"
+    },
+    {
+      "system": "stress",
+      "value": "У тебя́ есть кни́га?"
+    },
+    {
+      "system": "ipa",
+      "value": "[ʊ tʲɪˈbʲa jesʲtʲ ˈknʲiɡə]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ʊ]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[tʲɪˈbʲa]",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[jesʲtʲ]",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈknʲiɡə]",
+      "segmentIds": [
+        "s7"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "У",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "government": "gen"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "тебя",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "gen",
+        "person": "2",
+        "number": "sg",
+        "function": "possessor"
+      },
+      "lemmaId": "second-person-singular"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "есть",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "lemma": "быть",
+        "tense": "present",
+        "function": "existential"
+      },
+      "lemmaId": "byt"
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "книга",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "inan",
+        "function": "existent-entity"
+      }
+    },
+    {
+      "id": "s8",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-index",
+    "mn-negative-possession"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "informal"
+}

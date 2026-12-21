@@ -1,0 +1,18 @@
+{
+  "id": "verbs-overview-example",
+  "expressionIds": [
+    "b02-p-i-read-book",
+    "b02-p-we-read-book"
+  ],
+  "prerequisiteIds": [
+    "personal-nominative"
+  ],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1
+}

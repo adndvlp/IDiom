@@ -1,0 +1,24 @@
+{
+  "expressionId": "roue",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "rueda",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "rueda",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Labios redondeados, lengua hacia atrás."
+    },
+    {
+      "text": "Acerca el dorso de la lengua a la úvula, sin vibrar la punta."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "wohnen-e02",
+  "languageId": "de",
+  "text": "Lea lebt in Berlin.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈleːa leːpt ɪn bɛɐ̯ˈliːn]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Lea",
+      "kind": "word",
+      "pos": "proper-noun"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "lebt",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "tense": "present",
+        "verb-form": "finite",
+        "mood": "indicative",
+        "person": "3",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "in",
+      "kind": "word",
+      "pos": "adposition"
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "Berlin",
+      "kind": "word",
+      "pos": "proper-noun"
+    },
+    {
+      "id": "s8",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-verb-inflection",
+    "ids-valency",
+    "ids-word-order",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

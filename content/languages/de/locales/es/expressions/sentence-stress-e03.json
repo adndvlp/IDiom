@@ -1,0 +1,60 @@
+{
+  "expressionId": "sentence-stress-e03",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¿Vas mañana a Hamburgo?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "vas en vehículo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "tú",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "mañana (día siguiente)",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "a, hacia",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s9"
+      ],
+      "text": "Hamburgo",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[fɛːɐ̯st]",
+      "note": "Vocal central de r reducida.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[duː]",
+      "note": "Mantén la duración de la vocal.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

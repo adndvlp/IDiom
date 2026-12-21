@@ -1,0 +1,46 @@
+{
+  "expressionId": "adverbs-place-e06",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Lea is outside.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Lea",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "is",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "outside",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈleːa]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈdʁaʊ̯sən]",
+      "note": "Glide from a to u in one syllable.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

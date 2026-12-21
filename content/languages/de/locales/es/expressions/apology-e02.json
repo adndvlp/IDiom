@@ -1,0 +1,53 @@
+{
+  "expressionId": "apology-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Disculpe, ¿cómo se llama usted?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "disculpa",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "cómo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s6"
+      ],
+      "text": "llamarse",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s8"
+      ],
+      "text": "usted",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɛntˈʃʊldɪɡʊŋ]",
+      "note": "Fricción sorda como sh; no añadas t ni vocal inicial.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[viː]",
+      "note": "Sostén la vocal marcada; evita convertirla en dos sílabas.",
+      "segmentIds": [
+        "s4"
+      ]
+    }
+  ]
+}

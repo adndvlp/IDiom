@@ -1,0 +1,25 @@
+{
+  "expressionId": "ss-eszett-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "mass",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "mass",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈmasə]",
+      "note": "Short unstressed central vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

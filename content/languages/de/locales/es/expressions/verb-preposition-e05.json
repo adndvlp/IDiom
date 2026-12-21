@@ -1,0 +1,60 @@
+{
+  "expressionId": "verb-preposition-e05",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Espero el autobús.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "yo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "espero",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "por/en (régimen)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "el (masc., acus.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s9"
+      ],
+      "text": "autobús",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɪç]",
+      "note": "Fricción sorda palatal, sin cierre de ch.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈvaʁtə]",
+      "note": "Vocal central átona breve.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

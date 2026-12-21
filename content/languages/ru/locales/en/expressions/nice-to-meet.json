@@ -1,0 +1,31 @@
+{
+  "expressionId": "nice-to-meet",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Nice to meet you.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "very",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "pleasant",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s1",
+        "s3"
+      ],
+      "text": "nice to meet you",
+      "kind": "meaning"
+    }
+  ]
+}

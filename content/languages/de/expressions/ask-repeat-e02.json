@@ -1,0 +1,86 @@
+{
+  "id": "ask-repeat-e02",
+  "languageId": "de",
+  "text": "Ich verstehe das nicht.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ɪç fɛɐ̯ˈʃteːə das nɪçt]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Ich",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "case": "nominative"
+      },
+      "lemmaId": "first-person-singular"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "verstehe",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "tense": "present",
+        "verb-form": "finite",
+        "mood": "indicative"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "das",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "accusative"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "nicht",
+      "kind": "word",
+      "pos": "particle"
+    },
+    {
+      "id": "s8",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-a1-speaking",
+    "goethe-exams",
+    "ids-interaction",
+    "ids-negation",
+    "goethe-a1-formulas",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

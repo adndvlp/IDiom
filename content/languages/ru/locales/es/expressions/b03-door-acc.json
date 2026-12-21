@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-door-acc",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "puerta",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "puerta",
+      "kind": "meaning"
+    }
+  ]
+}

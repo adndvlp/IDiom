@@ -1,0 +1,21 @@
+{
+  "id": "present-stem-changes-example",
+  "expressionIds": [
+    "b02-p-i-write-letter",
+    "b02-p-you-write-letter"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "present-first",
+    "present-second"
+  ],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1
+}

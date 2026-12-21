@@ -1,0 +1,25 @@
+{
+  "expressionId": "inseparable-verbs-e02",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "understand",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "understand",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[fɛɐ̯ˈʃteːən]",
+      "note": "Voiceless sh sound.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

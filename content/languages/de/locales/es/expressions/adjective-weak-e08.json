@@ -1,0 +1,39 @@
+{
+  "expressionId": "adjective-weak-e08",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "el niño pequeño",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "el/la (neutro)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "pequeño",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "niño/a",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈklaɪ̯nə]",
+      "note": "Desliza de a a i en una sílaba.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

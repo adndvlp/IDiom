@@ -1,0 +1,16 @@
+{
+  "expressionId": "nice-f",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¡Mucho gusto!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "encantada",
+      "kind": "meaning"
+    }
+  ]
+}

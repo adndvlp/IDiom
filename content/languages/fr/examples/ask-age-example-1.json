@@ -1,0 +1,19 @@
+{
+  "id": "ask-age-example-1",
+  "expressionIds": [
+    "ask-name-formal",
+    "ask-age-formal"
+  ],
+  "prerequisiteIds": [
+    "ask-name"
+  ],
+  "sourceIds": [
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-age"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,17 @@
+{
+  "expressionId": "ca-va-question",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¿Cómo estás? / ¿Todo bien?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1",
+        "s3"
+      ],
+      "text": "fórmula de bienestar: literalmente «eso va»",
+      "kind": "function"
+    }
+  ]
+}

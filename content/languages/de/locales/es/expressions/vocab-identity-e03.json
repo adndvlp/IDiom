@@ -1,0 +1,25 @@
+{
+  "expressionId": "vocab-identity-e03",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "España",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "España",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈʃpaːni̯ən]",
+      "note": "Fricción sorda como sh; no añadas t ni vocal inicial.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

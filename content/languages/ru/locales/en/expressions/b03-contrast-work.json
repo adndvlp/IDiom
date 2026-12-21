@@ -1,0 +1,50 @@
+{
+  "expressionId": "b03-contrast-work",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "I work, whereas he studies.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "I",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "work",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s6"
+      ],
+      "text": "and / whereas",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s8"
+      ],
+      "text": "he / masculine referent",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s10"
+      ],
+      "text": "studies",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ja rɐˈbotəjʊ a on ˈutɕɪt͡sə]",
+      "note": "Analytic word-by-word reading: connected-speech reduction, assimilation and intonation may vary. This is not reviewed audio."
+    }
+  ]
+}

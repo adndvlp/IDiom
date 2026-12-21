@@ -1,0 +1,17 @@
+{
+  "id": "names-patronymics-example-3",
+  "expressionIds": [
+    "b02-p-greet-patronymic"
+  ],
+  "prerequisiteIds": [
+    "nouns-overview"
+  ],
+  "sourceIds": [
+    "cornell-patronymics",
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index"
+  ],
+  "revision": 1
+}

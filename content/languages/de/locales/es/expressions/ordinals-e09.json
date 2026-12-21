@@ -1,0 +1,46 @@
+{
+  "expressionId": "ordinals-e09",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "el día quinto",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "el (masc.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "quinto",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "día",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[deːɐ̯]",
+      "note": "Vocal central de r reducida.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈfʏnftə]",
+      "note": "Vocal anterior breve con labios redondeados.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

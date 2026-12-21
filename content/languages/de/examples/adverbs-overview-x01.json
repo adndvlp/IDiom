@@ -1,0 +1,15 @@
+{
+  "id": "adverbs-overview-x01",
+  "expressionIds": [
+    "adverbs-overview-e01"
+  ],
+  "prerequisiteIds": [
+    "basic-sentence"
+  ],
+  "sourceIds": [
+    "ids-b02-adverbs",
+    "ids-b02-adjectives",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,38 @@
+{
+  "id": "b03-in-english",
+  "languageId": "ru",
+  "text": "по-английски",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "po-anglijski"
+    },
+    {
+      "system": "stress",
+      "value": "по-англи́йски"
+    },
+    {
+      "system": "ipa",
+      "value": "[pəɐnˈɡlʲijskʲɪ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "по-английски",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

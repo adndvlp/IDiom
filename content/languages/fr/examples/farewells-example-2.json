@@ -1,0 +1,24 @@
+{
+  "id": "farewells-example-2",
+  "expressionIds": [
+    "greet-informal",
+    "reply-informal",
+    "ask-name-informal",
+    "name-camille",
+    "see-tomorrow"
+  ],
+  "prerequisiteIds": [
+    "greet-and-ask-wellbeing",
+    "reply-wellbeing",
+    "ask-name",
+    "give-name"
+  ],
+  "sourceIds": [
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "oqlf-ipa"
+  ],
+  "revision": 1
+}

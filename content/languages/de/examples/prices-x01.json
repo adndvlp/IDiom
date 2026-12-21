@@ -1,0 +1,17 @@
+{
+  "id": "prices-x01",
+  "expressionIds": [
+    "prices-e02"
+  ],
+  "prerequisiteIds": [
+    "numbers-quantity-overview",
+    "numbers-hundreds"
+  ],
+  "sourceIds": [
+    "rat-cardinal",
+    "rat-orthography-2024",
+    "goethe-b02-practice",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

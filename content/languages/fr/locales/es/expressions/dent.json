@@ -1,0 +1,16 @@
+{
+  "expressionId": "dent",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "diente",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "diente",
+      "kind": "meaning"
+    }
+  ]
+}

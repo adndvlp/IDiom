@@ -1,0 +1,41 @@
+{
+  "expressionId": "b03-dad-engineer",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Mi papá es ingeniero.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "mi",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "papá",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "ingeniero/a",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "es (cópula cero)",
+      "kind": "implicit"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[moj ˈpapə ɪnʐɨˈnʲer]",
+      "note": "Lectura analítica por palabras: la reducción, la asimilación y la entonación de habla ligada pueden variar. No es audio revisado."
+    }
+  ]
+}

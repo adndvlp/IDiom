@@ -1,0 +1,18 @@
+{
+  "id": "subject-omission-example",
+  "expressionIds": [
+    "b02-p-reading-question",
+    "b02-p-reads-omitted"
+  ],
+  "prerequisiteIds": [
+    "sentences-overview"
+  ],
+  "sourceIds": [
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-index",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1
+}

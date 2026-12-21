@@ -1,0 +1,21 @@
+{
+  "expressionId": "b12-pron-elles",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ellas",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ellas",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Forma de cita; normalmente acompaña a un verbo."
+    }
+  ]
+}

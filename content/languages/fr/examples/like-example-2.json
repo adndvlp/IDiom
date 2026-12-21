@@ -1,0 +1,21 @@
+{
+  "id": "like-example-2",
+  "expressionIds": [
+    "b12-jaime-lea",
+    "b12-jaime-bien-lea"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "subject-pronouns"
+  ],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-regular-er",
+    "cnrtl-aimer",
+    "robert-adorer",
+    "utexas-infinitive"
+  ],
+  "revision": 1
+}

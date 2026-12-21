@@ -1,0 +1,25 @@
+{
+  "expressionId": "second-person-plural-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "you (formal plural)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "you (formal pl.)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ziː]",
+      "note": "Sustain the marked vowel; avoid turning it into two syllables.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

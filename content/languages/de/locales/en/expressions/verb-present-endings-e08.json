@@ -1,0 +1,46 @@
+{
+  "expressionId": "verb-present-endings-e08",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "I work today.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "I",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "work",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "today",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɪç]",
+      "note": "Voiceless palatal friction, without the closure of English ch.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈaʁbaɪ̯tə]",
+      "note": "Glide from a to i in one syllable.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

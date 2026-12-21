@@ -1,0 +1,39 @@
+{
+  "expressionId": "vocab-family-e10",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "the siblings",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "the (pl.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "siblings",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[diː]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ɡəˈʃvɪstɐ]",
+      "note": "Voiceless sh sound.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "expressionId": "vocab-days-months-e20",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "la primavera",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "el (masc.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "primavera",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[deːɐ̯]",
+      "note": "Vocal central de r reducida.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈfʁyːlɪŋ]",
+      "note": "Mantén i larga con labios redondeados.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

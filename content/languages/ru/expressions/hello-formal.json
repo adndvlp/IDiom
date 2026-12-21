@@ -1,0 +1,44 @@
+{
+  "id": "hello-formal",
+  "languageId": "ru",
+  "text": "Здравствуйте!",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Zdravstvujte!"
+    },
+    {
+      "system": "stress",
+      "value": "Здра́вствуйте!"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈzdrastvʊjtʲɪ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Здравствуйте",
+      "kind": "word",
+      "pos": "interjection"
+    },
+    {
+      "id": "s2",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian",
+    "gramota-greeting",
+    "cornell-address"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "formal"
+}

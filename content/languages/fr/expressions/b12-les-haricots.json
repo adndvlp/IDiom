@@ -1,0 +1,51 @@
+{
+  "id": "b12-les-haricots",
+  "languageId": "fr",
+  "text": "les haricots",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/le aʁiko/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "les",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "number": "plural",
+        "definiteness": "definite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "haricots",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "plural"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-elision",
+    "oqlf-h-muet",
+    "oqlf-h-aspire",
+    "oqlf-liaison-required",
+    "oqlf-liaison-forbidden"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,39 @@
+{
+  "expressionId": "vocab-weather-e06",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "las nubes",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "los/las",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "nubes",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[diː]",
+      "note": "Mantén la duración de la vocal.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈvɔlkən]",
+      "note": "Vocal central átona breve.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

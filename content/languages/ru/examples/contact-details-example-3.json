@@ -1,0 +1,17 @@
+{
+  "id": "contact-details-example-3",
+  "expressionIds": [
+    "b03-ask-email-address"
+  ],
+  "prerequisiteIds": [
+    "daily-expressions-overview"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-animate",
+    "mn-curricular-scope",
+    "mn-direction",
+    "mn-phone-noun"
+  ],
+  "revision": 1
+}

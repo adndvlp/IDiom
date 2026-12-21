@@ -1,0 +1,25 @@
+{
+  "expressionId": "reflexive-pronouns-e04",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "te",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "te",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[diːɐ̯]",
+      "note": "Vocal central de r reducida.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

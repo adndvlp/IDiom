@@ -1,0 +1,25 @@
+{
+  "expressionId": "vocab-routine-e04",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "cocinar",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cocinar",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈkɔxən]",
+      "note": "Fricción velar sorda, como jota posterior.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

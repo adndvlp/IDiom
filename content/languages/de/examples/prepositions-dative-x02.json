@@ -1,0 +1,19 @@
+{
+  "id": "prepositions-dative-x02",
+  "expressionIds": [
+    "prepositions-dative-e10"
+  ],
+  "prerequisiteIds": [
+    "adpositions-overview",
+    "articles-dative"
+  ],
+  "sourceIds": [
+    "ids-b03-prepositions",
+    "ids-b03-two-way",
+    "ids-b03-contraction",
+    "ids-b03-ab",
+    "ids-b03-prep-fixed",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

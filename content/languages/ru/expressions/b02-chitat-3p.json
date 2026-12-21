@@ -1,0 +1,47 @@
+{
+  "id": "b02-chitat-3p",
+  "languageId": "ru",
+  "text": "читают",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "čitajut"
+    },
+    {
+      "system": "stress",
+      "value": "чита́ют"
+    },
+    {
+      "system": "ipa",
+      "value": "[tɕɪˈtajʊt]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "читают",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "3",
+        "number": "pl",
+        "lemma": "читать"
+      },
+      "lemmaId": "read-write"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

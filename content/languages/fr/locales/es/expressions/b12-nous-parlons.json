@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-nous-parlons",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Hablamos.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "nosotros / nosotras",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "hablamos",
+      "kind": "meaning"
+    }
+  ]
+}

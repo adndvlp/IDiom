@@ -1,0 +1,88 @@
+{
+  "id": "b02-p-i-student",
+  "languageId": "ru",
+  "text": "Я студент.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Ja student."
+    },
+    {
+      "system": "stress",
+      "value": "Я студе́нт."
+    },
+    {
+      "system": "ipa",
+      "value": "[ja stʊˈdʲent]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ja]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[stʊˈdʲent]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Я",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "1",
+        "number": "sg",
+        "function": "subject"
+      },
+      "lemmaId": "first-person-singular"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "студент",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "anim",
+        "function": "nominal-predicate"
+      }
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-conjugation",
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-gender",
+    "mn-index",
+    "mn-nominal",
+    "mn-pronouns",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

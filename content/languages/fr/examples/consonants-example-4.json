@@ -1,0 +1,21 @@
+{
+  "id": "consonants-example-4",
+  "expressionIds": [
+    "bonjour",
+    "reply-formal"
+  ],
+  "prerequisiteIds": [
+    "greet-and-ask-wellbeing",
+    "reply-wellbeing",
+    "ipa-basics"
+  ],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-consonants",
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects"
+  ],
+  "revision": 1
+}

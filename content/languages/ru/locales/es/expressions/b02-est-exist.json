@@ -1,0 +1,22 @@
+{
+  "expressionId": "b02-est-exist",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "hay / existe",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hay / existe",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[jesʲtʲ]",
+      "note": "Sigue el acento de la lectura y la cualidad de los sonidos; no es audio validado."
+    }
+  ]
+}

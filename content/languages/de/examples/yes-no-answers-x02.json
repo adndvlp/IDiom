@@ -1,0 +1,18 @@
+{
+  "id": "yes-no-answers-x02",
+  "expressionIds": [
+    "yes-no-answers-e06",
+    "yes-no-answers-e07"
+  ],
+  "prerequisiteIds": [
+    "polarity-questions-overview",
+    "basic-sentence"
+  ],
+  "sourceIds": [
+    "ids-negation",
+    "ids-word-order",
+    "ids-interaction",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

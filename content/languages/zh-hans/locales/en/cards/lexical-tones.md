@@ -2,7 +2,11 @@
 cardId: lexical-tones
 locale: en
 title: The four lexical tones
-status: draft
+status: reviewed
+review:
+  reviewer: Revisión con IA
+  date: '2026-12-21'
+  evidence: specs/verification/P11-revision-ia-B01.md
 sourceRevision: 1
 searchTerms:
 - The four lexical tones
@@ -25,4 +29,4 @@ Lexical tone distinguishes meanings even when the consonant-vowel base is identi
 
 ## Note
 
-Tone depends on relative pitch, not loudness or stress. In connected speech the third tone often stays low; do not demand a full contour every time. The four words provide a written contrast; listening assessment needs verified audio.
+Tone depends on relative pitch, not loudness or stress. In connected speech the third tone often stays low; do not demand a full contour every time. The audio button uses the device’s synthetic voice: it helps you compare, but it does not certify pronunciation.

@@ -1,0 +1,46 @@
+{
+  "expressionId": "ask-name-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¿Cómo te llamas?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cómo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "te llamas/se llama(n)",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "tú",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[viː]",
+      "note": "Sostén la vocal marcada; evita convertirla en dos sílabas.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[haɪ̯st]",
+      "note": "Desliza de a hacia i en una sola sílaba.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

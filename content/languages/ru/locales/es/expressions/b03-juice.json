@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-juice",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "jugo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "jugo",
+      "kind": "meaning"
+    }
+  ]
+}

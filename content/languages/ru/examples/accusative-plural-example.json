@@ -1,0 +1,24 @@
+{
+  "id": "accusative-plural-example",
+  "expressionIds": [
+    "b02-p-i-see-tables",
+    "b03-see-books"
+  ],
+  "prerequisiteIds": [
+    "noun-cases-overview",
+    "accusative-animacy",
+    "plural-nominative"
+  ],
+  "sourceIds": [
+    "gramota-accusative-animacy",
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-animate",
+    "mn-case-usage",
+    "mn-declension-charts",
+    "mn-gender",
+    "mn-index"
+  ],
+  "revision": 1
+}

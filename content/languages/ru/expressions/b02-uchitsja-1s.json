@@ -1,0 +1,48 @@
+{
+  "id": "b02-uchitsja-1s",
+  "languageId": "ru",
+  "text": "учусь",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "učusʹ"
+    },
+    {
+      "system": "stress",
+      "value": "учу́сь"
+    },
+    {
+      "system": "ipa",
+      "value": "[ʊˈtɕusʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "учусь",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "1",
+        "number": "sg",
+        "lemma": "учиться"
+      },
+      "lemmaId": "live-study-work"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-location",
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

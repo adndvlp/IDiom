@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-his-poss",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "su / de él",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "su / de él",
+      "kind": "function"
+    }
+  ]
+}

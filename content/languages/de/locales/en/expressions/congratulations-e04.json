@@ -1,0 +1,39 @@
+{
+  "expressionId": "congratulations-e04",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Good luck!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "much",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "success",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[fiːl]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ɛɐ̯ˈfɔlk]",
+      "note": "Central vowel of vocalized r.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

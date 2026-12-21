@@ -1,0 +1,39 @@
+{
+  "expressionId": "vocab-home-e07",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "las mesas",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "los/las",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "mesas",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[diː]",
+      "note": "Mantén la duración de la vocal.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈtɪʃə]",
+      "note": "Fricción sorda como sh.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

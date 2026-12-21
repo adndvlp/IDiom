@@ -1,0 +1,29 @@
+{
+  "id": "adverbs-time-e03",
+  "languageId": "de",
+  "text": "gestern",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈɡɛstɐn]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "gestern",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-adverbs",
+    "ids-b02-adjectives",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

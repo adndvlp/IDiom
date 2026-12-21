@@ -1,0 +1,25 @@
+{
+  "expressionId": "object-pronouns-acc-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "tú",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "tú",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[duː]",
+      "note": "Mantén la duración de la vocal.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "vocab-clothes-e13",
+  "languageId": "de",
+  "text": "Größe vierzig",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈɡʁøːsə ˈfɪʁt͡sɪç]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Größe",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "vierzig",
+      "kind": "word",
+      "pos": "numeral"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "ids-b03-dative",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,34 @@
+{
+  "expressionId": "b02-p-this-table",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Esto es una mesa.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "esto / este / esta",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "mesa",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "es (cópula cero)",
+      "kind": "implicit"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈɛtə stol]",
+      "note": "Lectura analítica por palabras; las partículas átonas, la asimilación y la entonación pueden variar en habla ligada. No es una grabación revisada."
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "b02-p-because-study",
+  "languageId": "ru",
+  "text": "Потому что я учусь.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Potomu čto ja učusʹ."
+    },
+    {
+      "system": "stress",
+      "value": "Потому́ что я учу́сь."
+    },
+    {
+      "system": "ipa",
+      "value": "[pətɐˈmu ʂto ja ʊˈtɕusʲ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[pətɐˈmu]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ʂto]",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ja]",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ʊˈtɕusʲ]",
+      "segmentIds": [
+        "s7"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Потому",
+      "kind": "word",
+      "pos": "conjunction",
+      "features": {
+        "function": "causal-part"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "что",
+      "kind": "word",
+      "pos": "conjunction",
+      "features": {
+        "function": "causal-part"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "я",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "1",
+        "number": "sg",
+        "function": "subject"
+      },
+      "lemmaId": "first-person-singular"
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "учусь",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "1",
+        "number": "sg",
+        "lemma": "учиться"
+      },
+      "lemmaId": "live-study-work"
+    },
+    {
+      "id": "s8",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

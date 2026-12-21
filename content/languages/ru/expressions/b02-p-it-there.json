@@ -1,0 +1,76 @@
+{
+  "id": "b02-p-it-there",
+  "languageId": "ru",
+  "text": "Оно там.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Ono tam."
+    },
+    {
+      "system": "stress",
+      "value": "Оно́ там."
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐˈno tam]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐˈno]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[tam]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Оно",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "3",
+        "number": "sg",
+        "gender": "neut",
+        "function": "subject"
+      },
+      "lemmaId": "third-person-neuter"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "там",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "jipa-russian",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

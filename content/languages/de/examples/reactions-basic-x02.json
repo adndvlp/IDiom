@@ -1,0 +1,16 @@
+{
+  "id": "reactions-basic-x02",
+  "expressionIds": [
+    "reactions-basic-e05"
+  ],
+  "prerequisiteIds": [
+    "interjections-overview"
+  ],
+  "sourceIds": [
+    "ids-interaction",
+    "goethe-a1-speaking",
+    "goethe-a1-formulas",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

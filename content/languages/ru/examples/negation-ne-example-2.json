@@ -1,0 +1,19 @@
+{
+  "id": "negation-ne-example-2",
+  "expressionIds": [
+    "b02-p-i-understand",
+    "b02-p-i-dont-understand"
+  ],
+  "prerequisiteIds": [
+    "polarity-questions-overview"
+  ],
+  "sourceIds": [
+    "gramota-conjugation",
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1
+}

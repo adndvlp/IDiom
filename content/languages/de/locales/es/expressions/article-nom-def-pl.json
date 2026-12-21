@@ -1,0 +1,25 @@
+{
+  "expressionId": "article-nom-def-pl",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "los/las",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "los/las",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[diː]",
+      "note": "Sostén la vocal marcada; evita convertirla en dos sílabas.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

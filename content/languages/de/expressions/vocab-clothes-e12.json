@@ -1,0 +1,29 @@
+{
+  "id": "vocab-clothes-e12",
+  "languageId": "de",
+  "text": "weiß",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[vaɪ̯s]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "weiß",
+      "kind": "word",
+      "pos": "adjective"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "ids-b03-dative",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

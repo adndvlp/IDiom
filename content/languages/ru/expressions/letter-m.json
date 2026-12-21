@@ -1,0 +1,30 @@
+{
+  "id": "letter-m",
+  "languageId": "ru",
+  "text": "м",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "m"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɛm]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "м",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-alphabet",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

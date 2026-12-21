@@ -1,0 +1,31 @@
+{
+  "id": "intro-dialogue-example-3",
+  "expressionIds": [
+    "name-samir",
+    "name-lea",
+    "b13-and-you-formal",
+    "b13-and-you-informal"
+  ],
+  "prerequisiteIds": [
+    "dialogues-overview",
+    "greet-and-ask-wellbeing",
+    "reply-wellbeing",
+    "ask-name",
+    "give-name",
+    "ask-age",
+    "give-age",
+    "ask-residence",
+    "give-residence"
+  ],
+  "sourceIds": [
+    "fei-a1",
+    "fei-a1-advice",
+    "tv5-greetings",
+    "tv5-repetition",
+    "oqlf-ipa",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects"
+  ],
+  "revision": 1
+}

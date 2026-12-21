@@ -1,0 +1,34 @@
+{
+  "expressionId": "b02-p-he-student",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Él es estudiante.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "él / referente masculino",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "estudiante",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "es (cópula cero)",
+      "kind": "implicit"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[on stʊˈdʲent]",
+      "note": "Lectura analítica por palabras; las partículas átonas, la asimilación y la entonación pueden variar en habla ligada. No es una grabación revisada."
+    }
+  ]
+}

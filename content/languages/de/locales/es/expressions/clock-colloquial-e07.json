@@ -1,0 +1,76 @@
+{
+  "expressionId": "clock-colloquial-e07",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Llegamos a las siete y cuarto.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "nosotros/as",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "venir",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "a (hora)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "cuarto",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s9"
+      ],
+      "text": "a, hacia",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s11"
+      ],
+      "text": "siete",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7",
+        "s9",
+        "s11"
+      ],
+      "text": "siete y cuarto",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[viːɐ̯]",
+      "note": "Vocal central de r reducida.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈkɔmən]",
+      "note": "Vocal central átona breve.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

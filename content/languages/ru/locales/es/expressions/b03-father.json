@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-father",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "padre",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "padre",
+      "kind": "meaning"
+    }
+  ]
+}

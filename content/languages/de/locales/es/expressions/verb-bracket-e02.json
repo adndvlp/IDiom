@@ -1,0 +1,68 @@
+{
+  "expressionId": "verb-bracket-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Hoy me levanto temprano.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hoy",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "me levanto (con auf)",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "yo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "temprano",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s9"
+      ],
+      "text": "partícula de aufstehen",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3",
+        "s9"
+      ],
+      "text": "levantarse",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈhɔʏ̯tə]",
+      "note": "Vocal anterior breve con labios redondeados.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈʃteːə]",
+      "note": "Fricción sorda como sh.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

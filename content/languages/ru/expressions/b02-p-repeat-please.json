@@ -1,0 +1,81 @@
+{
+  "id": "b02-p-repeat-please",
+  "languageId": "ru",
+  "text": "Повторите, пожалуйста.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Povtorite, požalujsta."
+    },
+    {
+      "system": "stress",
+      "value": "Повтори́те, пожа́луйста."
+    },
+    {
+      "system": "ipa",
+      "value": "[pəftɐˈrʲitʲɪ pɐˈʐalʊstə]"
+    },
+    {
+      "system": "ipa",
+      "value": "[pəftɐˈrʲitʲɪ]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[pɐˈʐalʊstə]",
+      "segmentIds": [
+        "s4"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Повторите",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "mood": "imp",
+        "person": "2",
+        "number": "pl",
+        "aspect": "pf",
+        "lemma": "повторить"
+      }
+    },
+    {
+      "id": "s2",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "пожалуйста",
+      "kind": "word",
+      "pos": "particle"
+    },
+    {
+      "id": "s5",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "formal"
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-anna",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Anna",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Anna",
+      "kind": "meaning"
+    }
+  ]
+}

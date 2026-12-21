@@ -1,0 +1,21 @@
+{
+  "expressionId": "b12-pron-je",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "I",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "I",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Citation form; normally occurs with a verb."
+    }
+  ]
+}

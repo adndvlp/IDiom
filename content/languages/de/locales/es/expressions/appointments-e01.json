@@ -1,0 +1,46 @@
+{
+  "expressionId": "appointments-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "concertar una cita",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "un (masc., acus.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "cita",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "concertar",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈaɪ̯nən]",
+      "note": "Desliza de a a i en una sílaba.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[tɛʁˈmiːn]",
+      "note": "Mantén la duración de la vocal.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

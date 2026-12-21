@@ -1,0 +1,60 @@
+{
+  "expressionId": "reactions-basic-e05",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Bueno, no muy bien.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "bueno",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "sí",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s6"
+      ],
+      "text": "no",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s8"
+      ],
+      "text": "así, tan",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s10"
+      ],
+      "text": "bien, bueno",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[naː]",
+      "note": "Sostén la vocal marcada; evita convertirla en dos sílabas.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[nɪçt]",
+      "note": "Eleva la lengua hacia el paladar duro y deja salir aire sin voz; no es ch española.",
+      "segmentIds": [
+        "s6"
+      ]
+    }
+  ]
+}

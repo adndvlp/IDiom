@@ -1,0 +1,60 @@
+{
+  "expressionId": "adjective-comparison-e18",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "The car is the fastest.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "the (neut.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "car",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "is",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "superlative marker",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s9"
+      ],
+      "text": "fastest (with am)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈaʊ̯to]",
+      "note": "Glide from a to u in one syllable.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[ˈʃnɛlstən]",
+      "note": "Voiceless sh sound.",
+      "segmentIds": [
+        "s9"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "expressionId": "b02-p-new-cafe",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "The café is new.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "café",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "new",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "is (zero copula)",
+      "kind": "implicit"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[kɐˈfɛ ˈnovəjə]",
+      "note": "Analytic word-by-word reading; unstressed particles, assimilation and intonation may vary in connected speech. Not a reviewed recording."
+    }
+  ]
+}

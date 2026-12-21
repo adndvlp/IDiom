@@ -1,0 +1,39 @@
+{
+  "expressionId": "vocab-food-e06",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "the apples",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "the (pl.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "apples",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[diː]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈɛpfəl]",
+      "note": "Short unstressed central vowel.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

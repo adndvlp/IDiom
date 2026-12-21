@@ -1,0 +1,57 @@
+{
+  "expressionId": "b03-but-read",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Quiero leer, pero no puedo.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "yo",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "quiero",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "leer",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s8"
+      ],
+      "text": "pero",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s10"
+      ],
+      "text": "no",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s12"
+      ],
+      "text": "puedo",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ja xɐˈtɕu tɕɪˈtatʲ no nʲɪ mɐˈɡu]",
+      "note": "Lectura analítica por palabras: la reducción, la asimilación y la entonación de habla ligada pueden variar. No es audio revisado."
+    }
+  ]
+}

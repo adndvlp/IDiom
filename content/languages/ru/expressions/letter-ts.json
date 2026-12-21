@@ -1,0 +1,30 @@
+{
+  "id": "letter-ts",
+  "languageId": "ru",
+  "text": "ц",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "c"
+    },
+    {
+      "system": "ipa",
+      "value": "[tsɛ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ц",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-alphabet",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

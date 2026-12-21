@@ -1,0 +1,43 @@
+{
+  "id": "b03-station",
+  "languageId": "ru",
+  "text": "вокзал",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "vokzal"
+    },
+    {
+      "system": "stress",
+      "value": "вокза́л"
+    },
+    {
+      "system": "ipa",
+      "value": "[vɐɡˈzal]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "вокзал",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "вокзал"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,46 @@
+{
+  "expressionId": "object-pronouns-dat-e12",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "She likes that.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "that, this",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "pleases",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "to her",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɡəˈfɛlt]",
+      "note": "Short unstressed central vowel.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[iːɐ̯]",
+      "note": "Central vowel of vocalized r.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

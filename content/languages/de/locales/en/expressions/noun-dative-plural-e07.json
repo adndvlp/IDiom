@@ -1,0 +1,74 @@
+{
+  "expressionId": "noun-dative-plural-e07",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "I travel to Berlin with my friends.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "I",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "travel by vehicle",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "with",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "my (dat.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s9"
+      ],
+      "text": "friends",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s11"
+      ],
+      "text": "to",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s13"
+      ],
+      "text": "Berlin",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɪç]",
+      "note": "Voiceless palatal friction, without the closure of English ch.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈfaːʁə]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-aimer-on",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "one likes / we like",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "one / we",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "likes",
+      "kind": "meaning"
+    }
+  ]
+}

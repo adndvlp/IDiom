@@ -1,0 +1,32 @@
+{
+  "id": "adverbs-direction-e07",
+  "languageId": "de",
+  "text": "hinauf",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[hɪˈnaʊ̯f]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "hinauf",
+      "kind": "word",
+      "pos": "adverb",
+      "features": {
+        "function": "direction"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-adverbs",
+    "ids-b03-comparison",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

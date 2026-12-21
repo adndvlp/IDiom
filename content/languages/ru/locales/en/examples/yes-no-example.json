@@ -1,0 +1,8 @@
+{
+  "exampleId": "yes-no-example",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Example: Ты читаешь книгу? / Да, я читаю.",
+  "explanation": "Да, я читаю. / Нет, я не читаю. With negative questions, state the intended proposition to avoid ambiguity."
+}

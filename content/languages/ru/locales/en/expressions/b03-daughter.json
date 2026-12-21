@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-daughter",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "daughter",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "daughter",
+      "kind": "meaning"
+    }
+  ]
+}

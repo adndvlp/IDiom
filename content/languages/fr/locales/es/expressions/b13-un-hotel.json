@@ -1,0 +1,23 @@
+{
+  "expressionId": "b13-un-hotel",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "un hotel",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "un",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "hotel",
+      "kind": "meaning"
+    }
+  ]
+}

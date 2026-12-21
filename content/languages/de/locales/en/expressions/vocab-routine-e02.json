@@ -1,0 +1,25 @@
+{
+  "expressionId": "vocab-routine-e02",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "work",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "work",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈaʁbaɪ̯tən]",
+      "note": "Glide from a to i in one syllable.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

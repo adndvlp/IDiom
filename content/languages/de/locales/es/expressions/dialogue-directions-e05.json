@@ -1,0 +1,53 @@
+{
+  "expressionId": "dialogue-directions-e05",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¿Está lejos la estación?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "es/está",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "el (masc.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "estación de tren",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "lejos",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[deːɐ̯]",
+      "note": "Vocal central de r reducida.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[ˈbaːnhoːf]",
+      "note": "Mantén la duración de la vocal.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

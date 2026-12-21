@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-lodka",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "bote",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "bote",
+      "kind": "meaning"
+    }
+  ]
+}

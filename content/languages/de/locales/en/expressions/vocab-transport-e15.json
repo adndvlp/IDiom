@@ -1,0 +1,82 @@
+{
+  "expressionId": "vocab-transport-e15",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "The train leaves from track two.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "the (masc.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "train",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "travels by vehicle",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "from/of",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s9"
+      ],
+      "text": "track",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s11"
+      ],
+      "text": "two",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s13"
+      ],
+      "text": "departure (with fahren)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s5",
+        "s13"
+      ],
+      "text": "depart",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[deːɐ̯]",
+      "note": "Central vowel of vocalized r.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[t͡suːk]",
+      "note": "Release t directly into s, without an intervening vowel.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

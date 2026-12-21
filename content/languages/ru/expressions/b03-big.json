@@ -1,0 +1,44 @@
+{
+  "id": "b03-big",
+  "languageId": "ru",
+  "text": "большой",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "bolʹšoj"
+    },
+    {
+      "system": "stress",
+      "value": "большо́й"
+    },
+    {
+      "system": "ipa",
+      "value": "[bɐlʲˈʂoj]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "большой",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "большой"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-accusative",
+    "mn-curricular-scope",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

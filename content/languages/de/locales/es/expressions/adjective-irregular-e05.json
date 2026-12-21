@@ -1,0 +1,25 @@
+{
+  "expressionId": "adjective-irregular-e05",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "más",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "más",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[meːɐ̯]",
+      "note": "Vocal central de r reducida.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "expressionId": "consonant-clusters-e07",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "We sing together.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "we",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "sing",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "together",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[viːɐ̯]",
+      "note": "Central vowel of vocalized r.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈzɪŋən]",
+      "note": "Velar nasal: do not add a final g.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

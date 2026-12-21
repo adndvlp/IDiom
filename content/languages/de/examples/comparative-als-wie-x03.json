@@ -1,0 +1,18 @@
+{
+  "id": "comparative-als-wie-x03",
+  "expressionIds": [
+    "comparative-als-wie-e03"
+  ],
+  "prerequisiteIds": [
+    "adjectives-overview",
+    "adjective-comparison"
+  ],
+  "sourceIds": [
+    "ids-b03-adjective",
+    "ids-b03-weak-strong",
+    "ids-b03-mixed",
+    "ids-b03-comparison",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,20 @@
+{
+  "id": "h-muet-aspire-example-3",
+  "expressionIds": [
+    "b12-le-heros",
+    "b12-les-heros"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "elision"
+  ],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-elision",
+    "oqlf-h-muet",
+    "oqlf-h-aspire",
+    "oqlf-liaison-required",
+    "oqlf-liaison-forbidden"
+  ],
+  "revision": 1
+}

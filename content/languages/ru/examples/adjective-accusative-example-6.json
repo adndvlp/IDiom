@@ -1,0 +1,23 @@
+{
+  "id": "adjective-accusative-example-6",
+  "expressionIds": [
+    "b03-see-blue-window",
+    "b03-see-blue-tables",
+    "b03-see-blue-cats"
+  ],
+  "prerequisiteIds": [
+    "adjectives-overview",
+    "adjective-gender",
+    "accusative-animacy",
+    "accusative-plural"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-accusative",
+    "mn-curricular-scope",
+    "mn-declension-charts",
+    "mn-index",
+    "mn-phone-noun"
+  ],
+  "revision": 1
+}

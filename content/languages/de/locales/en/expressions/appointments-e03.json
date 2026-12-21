@@ -1,0 +1,46 @@
+{
+  "expressionId": "appointments-e03",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "cancel an appointment",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "a (masc., acc.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "appointment",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "cancel",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈaɪ̯nən]",
+      "note": "Glide from a to i in one syllable.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[tɛʁˈmiːn]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

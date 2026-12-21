@@ -1,0 +1,48 @@
+{
+  "id": "ask-repeat-e01",
+  "languageId": "de",
+  "text": "Wie bitte?",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[viː ˈbɪtə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Wie",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "bitte",
+      "kind": "word",
+      "pos": "particle"
+    },
+    {
+      "id": "s4",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-a1-speaking",
+    "goethe-exams",
+    "ids-interaction",
+    "ids-negation",
+    "goethe-a1-formulas",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,25 @@
+{
+  "expressionId": "ich-ach-e02",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "book",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "book",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[buːx]",
+      "note": "Use voiceless velar friction, as in Scottish loch, not English ch.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

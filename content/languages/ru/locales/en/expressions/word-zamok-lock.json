@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-zamok-lock",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "lock",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "lock",
+      "kind": "meaning"
+    }
+  ]
+}

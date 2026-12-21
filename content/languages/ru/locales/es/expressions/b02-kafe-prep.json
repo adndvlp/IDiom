@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-kafe-prep",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "cafetería",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cafetería",
+      "kind": "meaning"
+    }
+  ]
+}

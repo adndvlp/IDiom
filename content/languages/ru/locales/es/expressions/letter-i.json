@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-i",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letra И / и (nombre: и)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letra И / и (nombre: и)",
+      "kind": "meaning"
+    }
+  ]
+}

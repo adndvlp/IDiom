@@ -1,0 +1,16 @@
+{
+  "id": "conjunctions-overview-example",
+  "expressionIds": [
+    "b03-read-and-write",
+    "b03-contrast-work"
+  ],
+  "prerequisiteIds": [
+    "be-identity"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-conjunctions",
+    "mn-index"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,28 @@
+{
+  "id": "letter-m",
+  "languageId": "fr",
+  "text": "M",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ɛm/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "M",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-alphabet",
+    "alphabet-crosscheck",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

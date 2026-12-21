@@ -1,0 +1,46 @@
+{
+  "expressionId": "r-variants-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Bebemos agua.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "nosotros/as",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "beber",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "agua",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[viːɐ̯]",
+      "note": "Vocal central en una r reducida; no golpees la lengua como erre.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈtʁɪŋkən]",
+      "note": "E átona central y corta, no e española plena.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

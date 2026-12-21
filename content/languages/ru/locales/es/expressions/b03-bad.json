@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-bad",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "malo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "malo",
+      "kind": "meaning"
+    }
+  ]
+}

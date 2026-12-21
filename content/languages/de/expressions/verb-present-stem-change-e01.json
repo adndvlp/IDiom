@@ -1,0 +1,57 @@
+{
+  "id": "verb-present-stem-change-e01",
+  "languageId": "de",
+  "text": "ich fahre",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ɪç ˈfaːʁə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ich",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "case": "nominative"
+      },
+      "lemmaId": "first-person-singular"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "fahre",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "tense": "present",
+        "verb-form": "finite",
+        "mood": "indicative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-verb-inflection",
+    "ids-b02-valency",
+    "ids-b02-modal",
+    "ids-b02-modal-flexion",
+    "ids-b02-bracket",
+    "ids-b02-separable",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

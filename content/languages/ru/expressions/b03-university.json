@@ -1,0 +1,43 @@
+{
+  "id": "b03-university",
+  "languageId": "ru",
+  "text": "университет",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "universitet"
+    },
+    {
+      "system": "stress",
+      "value": "университе́т"
+    },
+    {
+      "system": "ipa",
+      "value": "[ʊnʲɪvʲɪrsʲɪˈtʲet]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "университет",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "университет"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

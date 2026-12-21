@@ -1,0 +1,36 @@
+{
+  "expressionId": "b02-p-he-can",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "He can read.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "he / masculine referent",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "can",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "read",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[on ˈmoʐɨt tɕɪˈtatʲ]",
+      "note": "Analytic word-by-word reading; unstressed particles, assimilation and intonation may vary in connected speech. Not a reviewed recording."
+    }
+  ]
+}

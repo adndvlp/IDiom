@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-des-amis",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "some friends",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "some",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "friends",
+      "kind": "meaning"
+    }
+  ]
+}

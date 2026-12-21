@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-too",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "too",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "too",
+      "kind": "meaning"
+    }
+  ]
+}

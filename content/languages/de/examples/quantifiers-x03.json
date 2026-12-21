@@ -1,0 +1,18 @@
+{
+  "id": "quantifiers-x03",
+  "expressionIds": [
+    "quantifiers-e21"
+  ],
+  "prerequisiteIds": [
+    "determiners-overview",
+    "noun-plural",
+    "articles-dative"
+  ],
+  "sourceIds": [
+    "ids-b02-articles",
+    "ids-b03-dem-determiner",
+    "ids-b03-pronouns",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

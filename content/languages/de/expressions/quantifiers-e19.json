@@ -1,0 +1,74 @@
+{
+  "id": "quantifiers-e19",
+  "languageId": "de",
+  "text": "Alle Freunde kommen.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈalə ˈfʁɔʏ̯ndə ˈkɔmən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Alle",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nominative",
+        "number": "plural",
+        "function": "quantifier"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Freunde",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "plural",
+        "case": "nominative"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "kommen",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verb-form": "finite",
+        "tense": "present",
+        "mood": "indicative",
+        "person": "3",
+        "number": "plural"
+      }
+    },
+    {
+      "id": "s6",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-articles",
+    "ids-b03-dem-determiner",
+    "ids-b03-pronouns",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

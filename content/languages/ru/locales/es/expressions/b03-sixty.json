@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-sixty",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "sesenta",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "sesenta",
+      "kind": "meaning"
+    }
+  ]
+}

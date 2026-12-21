@@ -1,0 +1,42 @@
+{
+  "id": "intro-conversation-full",
+  "expressionIds": [
+    "greet-and-ask-wellbeing-e01",
+    "reply-wellbeing-e01",
+    "dialogue-introduction-e01",
+    "intro-name-andres",
+    "intro-ask-age",
+    "intro-age-22",
+    "ask-origin-e01",
+    "reply-origin-e01",
+    "intro-ask-residence",
+    "intro-residence",
+    "dialogue-introduction-e02",
+    "daily-expressions-overview-e01",
+    "intro-repeat-question",
+    "dialogue-introduction-e03",
+    "dialogue-introduction-e04",
+    "goodbye-e03"
+  ],
+  "prerequisiteIds": [
+    "dialogues-overview",
+    "reply-wellbeing",
+    "give-name",
+    "give-age",
+    "give-residence",
+    "ask-origin",
+    "reply-origin",
+    "ask-repeat",
+    "vocab-identity",
+    "goodbye",
+    "sagen"
+  ],
+  "sourceIds": [
+    "goethe-a1-speaking",
+    "goethe-exams",
+    "cefr-cv-2020",
+    "goethe-a1-formulas",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

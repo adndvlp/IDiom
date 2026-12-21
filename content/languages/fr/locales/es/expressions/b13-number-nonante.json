@@ -1,0 +1,21 @@
+{
+  "expressionId": "b13-number-nonante",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "noventa",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "noventa",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Variante regional; consulta la ficha para su distribución."
+    }
+  ]
+}

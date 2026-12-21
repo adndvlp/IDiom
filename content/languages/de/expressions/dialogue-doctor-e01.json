@@ -1,0 +1,85 @@
+{
+  "id": "dialogue-doctor-e01",
+  "languageId": "de",
+  "text": "Wie geht es Ihnen?",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[viː ɡeːt ɛs ˈiːnən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Wie",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "geht",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "tense": "present",
+        "verb-form": "finite",
+        "mood": "indicative",
+        "person": "3",
+        "number": "singular"
+      },
+      "lemmaId": "gehen"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "es",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "case": "nominative"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "Ihnen",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "dative",
+        "politeness": "formal"
+      }
+    },
+    {
+      "id": "s8",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "ids-b03-dative",
+    "ids-b03-two-way",
+    "goethe-pronunciation"
+  ],
+  "register": "formal",
+  "synthesis": null
+}

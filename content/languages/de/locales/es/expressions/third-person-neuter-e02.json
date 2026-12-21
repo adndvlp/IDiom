@@ -1,0 +1,32 @@
+{
+  "expressionId": "third-person-neuter-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Llueve.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "sujeto impersonal (sin equivalente explícito)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "llueve",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈʁeːɡnət]",
+      "note": "E átona central y corta, no e española plena.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

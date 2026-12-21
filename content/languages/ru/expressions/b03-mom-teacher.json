@@ -1,0 +1,119 @@
+{
+  "id": "b03-mom-teacher",
+  "languageId": "ru",
+  "text": "Моя мама — учительница.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Moja mama — učitelʹnica."
+    },
+    {
+      "system": "stress",
+      "value": "Моя́ ма́ма — учи́тельница."
+    },
+    {
+      "system": "ipa",
+      "value": "[mɐˈja ˈmamə ʊˈtɕitʲɪlʲnʲɪt͡sə]"
+    },
+    {
+      "system": "ipa",
+      "value": "[mɐˈja]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈmamə]",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ʊˈtɕitʲɪlʲnʲɪt͡sə]",
+      "segmentIds": [
+        "s7"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Моя",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "lemma": "мой"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "мама",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "anim",
+        "lemma": "мама"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "—",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "учительница",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "anim",
+        "lemma": "учительница",
+        "function": "nominal-predicate"
+      }
+    },
+    {
+      "id": "s8",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-family-animacy",
+    "jipa-russian",
+    "mn-animate",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

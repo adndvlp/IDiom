@@ -1,0 +1,39 @@
+{
+  "expressionId": "modal-verbs-e34",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "we want",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "we",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "want",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[viːɐ̯]",
+      "note": "Central vowel of vocalized r.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈvɔlən]",
+      "note": "Short unstressed central vowel.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "word-sestra",
+  "languageId": "ru",
+  "text": "сестра",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "sestra"
+    },
+    {
+      "system": "stress",
+      "value": "сестра́"
+    },
+    {
+      "system": "ipa",
+      "value": "[sʲɪˈstra]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "сестра",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "animate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

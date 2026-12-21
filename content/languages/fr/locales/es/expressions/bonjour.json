@@ -1,0 +1,16 @@
+{
+  "expressionId": "bonjour",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¡Hola!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hola",
+      "kind": "meaning"
+    }
+  ]
+}

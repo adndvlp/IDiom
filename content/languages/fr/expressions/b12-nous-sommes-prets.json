@@ -1,0 +1,77 @@
+{
+  "id": "b12-nous-sommes-prets",
+  "languageId": "fr",
+  "text": "Nous sommes prêts.",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/nu sɔm pʁɛ/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Nous",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "plural",
+        "role": "subject"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "sommes",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "1",
+        "number": "plural",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "prêts",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "gender": "masculine",
+        "number": "plural"
+      }
+    },
+    {
+      "id": "s6",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-pronouns",
+    "oqlf-ipa",
+    "utexas-cest",
+    "utexas-impersonal",
+    "utexas-etre",
+    "oqlf-on",
+    "utexas-aller"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

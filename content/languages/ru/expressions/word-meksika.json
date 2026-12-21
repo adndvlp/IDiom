@@ -1,0 +1,40 @@
+{
+  "id": "word-meksika",
+  "languageId": "ru",
+  "text": "Мексика",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Meksika"
+    },
+    {
+      "system": "stress",
+      "value": "Ме́ксика"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈmʲeksʲɪkə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Мексика",
+      "kind": "word",
+      "pos": "proper-noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

@@ -1,0 +1,16 @@
+{
+  "id": "palatalization-example",
+  "expressionIds": [
+    "word-luk",
+    "word-lyuk"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "consonant-letters"
+  ],
+  "sourceIds": [
+    "bucknell-pronunciation",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

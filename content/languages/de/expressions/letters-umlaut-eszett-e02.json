@@ -1,0 +1,29 @@
+{
+  "id": "letters-umlaut-eszett-e02",
+  "languageId": "de",
+  "text": "Ö",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[øː]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Ö",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation",
+    "rat-s"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

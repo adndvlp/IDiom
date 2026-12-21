@@ -1,0 +1,17 @@
+{
+  "id": "consonants-example-2",
+  "expressionIds": [
+    "poisson",
+    "poison",
+    "chou",
+    "joue"
+  ],
+  "prerequisiteIds": [
+    "ipa-basics"
+  ],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-consonants"
+  ],
+  "revision": 1
+}

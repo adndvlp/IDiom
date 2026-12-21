@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-znat",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "saber / conocer",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "saber / conocer",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "expressionId": "possessive-determiners-e15",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "tu",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "tu",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[daɪ̯n]",
+      "note": "Desliza de a a i en una sílaba.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

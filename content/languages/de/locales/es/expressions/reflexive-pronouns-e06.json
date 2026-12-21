@@ -1,0 +1,25 @@
+{
+  "expressionId": "reflexive-pronouns-e06",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "se",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "se",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[zɪç]",
+      "note": "Fricción sorda palatal, sin cierre de ch.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

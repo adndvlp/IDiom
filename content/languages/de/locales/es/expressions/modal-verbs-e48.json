@@ -1,0 +1,39 @@
+{
+  "expressionId": "modal-verbs-e48",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "a ellos/as les gusta",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ellos/as",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "gustar",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ziː]",
+      "note": "Mantén la duración de la vocal.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈmøːɡən]",
+      "note": "Vocal anterior cerrada media con labios redondeados.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

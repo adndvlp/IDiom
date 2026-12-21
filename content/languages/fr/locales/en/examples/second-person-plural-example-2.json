@@ -1,0 +1,8 @@
+{
+  "exampleId": "second-person-plural-example-2",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Infer number from context",
+  "explanation": "Comment vous appelez-vous may address one person politely; Vous parlez keeps the same agreement for a group."
+}

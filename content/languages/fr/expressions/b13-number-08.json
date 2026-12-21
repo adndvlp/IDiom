@@ -1,0 +1,36 @@
+{
+  "id": "b13-number-08",
+  "languageId": "fr",
+  "text": "huit",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ɥit/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "huit",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "8"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

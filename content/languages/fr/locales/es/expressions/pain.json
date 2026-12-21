@@ -1,0 +1,21 @@
+{
+  "expressionId": "pain",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "pan",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "pan",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Deja salir parte del aire por la nariz sin añadir una n al final."
+    }
+  ]
+}

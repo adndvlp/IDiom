@@ -1,0 +1,47 @@
+{
+  "id": "b02-p-is-clear",
+  "languageId": "ru",
+  "text": "Понятно.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Ponjatno."
+    },
+    {
+      "system": "stress",
+      "value": "Поня́тно."
+    },
+    {
+      "system": "ipa",
+      "value": "[pɐˈnʲatnə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Понятно",
+      "kind": "word",
+      "pos": "adverb",
+      "features": {
+        "function": "predicative"
+      }
+    },
+    {
+      "id": "s2",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

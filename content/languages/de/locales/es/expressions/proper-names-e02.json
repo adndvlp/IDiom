@@ -1,0 +1,39 @@
+{
+  "expressionId": "proper-names-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Turquía",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "la (fem.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "Turquía",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[diː]",
+      "note": "Mantén la duración de la vocal.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[tʏʁˈkaɪ̯]",
+      "note": "Vocal anterior breve con labios redondeados.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

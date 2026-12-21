@@ -1,0 +1,46 @@
+{
+  "expressionId": "prepositions-dative-e05",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "desde hace un año",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "desde/hace",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "un/una (dat.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "año",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[zaɪ̯t]",
+      "note": "Desliza de a a i en una sílaba.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[jaːɐ̯]",
+      "note": "Vocal central de r reducida.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

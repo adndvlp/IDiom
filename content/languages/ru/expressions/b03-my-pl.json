@@ -1,0 +1,45 @@
+{
+  "id": "b03-my-pl",
+  "languageId": "ru",
+  "text": "мои",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "moi"
+    },
+    {
+      "system": "stress",
+      "value": "мои́"
+    },
+    {
+      "system": "ipa",
+      "value": "[mɐˈi]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "мои",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nom",
+        "number": "pl",
+        "lemma": "мой"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-vy",
+    "jipa-russian",
+    "mn-declension-charts",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

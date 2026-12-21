@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-studentka",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "female student",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "female student",
+      "kind": "meaning"
+    }
+  ]
+}

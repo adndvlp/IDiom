@@ -1,0 +1,78 @@
+{
+  "id": "b03-our-home",
+  "languageId": "ru",
+  "text": "Наш дом",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Naš dom"
+    },
+    {
+      "system": "stress",
+      "value": "Наш дом"
+    },
+    {
+      "system": "ipa",
+      "value": "[naʂ dom]"
+    },
+    {
+      "system": "ipa",
+      "value": "[naʂ]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[dom]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Наш",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "наш"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "дом",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inan",
+        "lemma": "дом"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-vy",
+    "jipa-russian",
+    "mn-declension-charts",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

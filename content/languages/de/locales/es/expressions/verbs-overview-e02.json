@@ -1,0 +1,25 @@
+{
+  "expressionId": "verbs-overview-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "vivir, residir",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "residir",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈvoːnən]",
+      "note": "E átona central y corta, no e española plena.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "expressionId": "letter-j",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letra Й / й (nombre: и краткое)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letra Й / й (nombre: и краткое)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[i ˈkratkəjɪ]",
+      "note": "AFI del nombre de la letra; consulta la ficha fonética para su valor contextual."
+    }
+  ]
+}

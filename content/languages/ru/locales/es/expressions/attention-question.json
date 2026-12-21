@@ -1,0 +1,23 @@
+{
+  "expressionId": "attention-question",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Perdone, ¿se puede?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "perdone",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "se permite",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b12-inf-adorer",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "encantar / adorar",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "encantar / adorar",
+      "kind": "meaning"
+    }
+  ]
+}

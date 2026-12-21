@@ -1,0 +1,47 @@
+{
+  "id": "b02-dat-2s",
+  "languageId": "ru",
+  "text": "дашь",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "dašʹ"
+    },
+    {
+      "system": "stress",
+      "value": "дашь"
+    },
+    {
+      "system": "ipa",
+      "value": "[daʂ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "дашь",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "pf",
+        "tense": "future",
+        "person": "2",
+        "number": "sg",
+        "lemma": "дать"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,25 @@
+{
+  "expressionId": "letters-umlaut-eszett-e06",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "niña",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "niña",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈmɛːtçən]",
+      "note": "Eleva la lengua hacia el paladar duro y deja salir aire sin voz; no es ch española.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

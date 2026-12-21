@@ -1,0 +1,45 @@
+{
+  "id": "b03-one",
+  "languageId": "ru",
+  "text": "один",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "odin"
+    },
+    {
+      "system": "stress",
+      "value": "оди́н"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐˈdʲin]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "один",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal",
+        "gender": "masc",
+        "case": "nom",
+        "number": "sg"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

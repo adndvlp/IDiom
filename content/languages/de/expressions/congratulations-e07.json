@@ -1,0 +1,33 @@
+{
+  "id": "congratulations-e07",
+  "languageId": "de",
+  "text": "Danke!",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈdaŋkə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Danke",
+      "kind": "word",
+      "pos": "interjection"
+    },
+    {
+      "id": "s2",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

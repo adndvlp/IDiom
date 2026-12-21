@@ -1,0 +1,46 @@
+{
+  "expressionId": "introduce-others-e02",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "His name is Samir.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "he",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "are/is called",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "Samir",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[eːɐ̯]",
+      "note": "Central vowel in a reduced r; do not force a consonantal r.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[haɪ̯st]",
+      "note": "Glide from a toward i in one syllable.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

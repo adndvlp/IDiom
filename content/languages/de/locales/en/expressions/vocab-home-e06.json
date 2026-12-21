@@ -1,0 +1,39 @@
+{
+  "expressionId": "vocab-home-e06",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "the bathrooms",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "the (pl.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "bathrooms",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[diː]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈbɛːdɐ]",
+      "note": "Central vowel of vocalized r.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

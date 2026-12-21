@@ -1,0 +1,22 @@
+{
+  "expressionId": "welcome",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "You're welcome!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "you're welcome",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "pah-ZHAH-loo-stuh",
+      "note": "ZH approximates [ʐ], with the tongue farther back than English zh."
+    }
+  ]
+}

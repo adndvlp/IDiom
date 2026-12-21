@@ -1,0 +1,25 @@
+{
+  "expressionId": "numbers-zero-twenty-e10",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "nueve",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "nueve",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[nɔʏ̯n]",
+      "note": "Mantén la lengua cerca de i breve y redondea los labios.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

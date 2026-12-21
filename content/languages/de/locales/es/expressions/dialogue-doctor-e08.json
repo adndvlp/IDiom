@@ -1,0 +1,82 @@
+{
+  "expressionId": "dialogue-doctor-e08",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¿Desde cuándo le duele la cabeza?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "desde/hace",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "cuándo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "hace(n)",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "a usted/ustedes",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s9"
+      ],
+      "text": "el (masc.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s11"
+      ],
+      "text": "cabeza",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s13"
+      ],
+      "text": "dolor (con tun)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s5",
+        "s13"
+      ],
+      "text": "doler",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[zaɪ̯t]",
+      "note": "Desliza de a a i en una sílaba.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[tuːt]",
+      "note": "Mantén la duración de la vocal.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

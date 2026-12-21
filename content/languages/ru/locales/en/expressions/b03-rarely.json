@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-rarely",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "rarely",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "rarely",
+      "kind": "meaning"
+    }
+  ]
+}

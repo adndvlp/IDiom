@@ -1,0 +1,33 @@
+{
+  "id": "consonant-pairs-e01",
+  "languageId": "de",
+  "text": "Vase",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈvaːzə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Vase",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

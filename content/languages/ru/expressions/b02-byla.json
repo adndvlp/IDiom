@@ -1,0 +1,47 @@
+{
+  "id": "b02-byla",
+  "languageId": "ru",
+  "text": "была",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "byla"
+    },
+    {
+      "system": "stress",
+      "value": "была́"
+    },
+    {
+      "system": "ipa",
+      "value": "[bɨˈla]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "была",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "tense": "past",
+        "gender": "fem",
+        "number": "sg",
+        "aspect": "impf",
+        "lemma": "быть"
+      },
+      "lemmaId": "byt"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "sac",
+  "languageId": "fr",
+  "text": "sac",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/sak/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "sac",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "tv5-final",
+    "tv5-verb-final",
+    "tv5-liaison",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,36 @@
+{
+  "expressionId": "b02-p-i-drink-up",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "I will drink the tea up.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "I",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "will drink up",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "tea (object)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ja ˈvɨpʲjʊ tɕaj]",
+      "note": "Analytic word-by-word reading; unstressed particles, assimilation and intonation may vary in connected speech. Not a reviewed recording."
+    }
+  ]
+}

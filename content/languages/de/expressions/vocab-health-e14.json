@@ -1,0 +1,33 @@
+{
+  "id": "vocab-health-e14",
+  "languageId": "de",
+  "text": "Schmerzen",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈʃmɛʁt͡sən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Schmerzen",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "plural"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "ids-b03-dative",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

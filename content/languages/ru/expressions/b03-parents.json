@@ -1,0 +1,44 @@
+{
+  "id": "b03-parents",
+  "languageId": "ru",
+  "text": "родители",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "roditeli"
+    },
+    {
+      "system": "stress",
+      "value": "роди́тели"
+    },
+    {
+      "system": "ipa",
+      "value": "[rɐˈdʲitʲɪlʲɪ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "родители",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "number": "pl",
+        "animacy": "anim",
+        "lemma": "родители"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-family-animacy",
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

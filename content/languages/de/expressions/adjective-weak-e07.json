@@ -1,0 +1,72 @@
+{
+  "id": "adjective-weak-e07",
+  "languageId": "de",
+  "text": "das kleine Kind",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[das ˈklaɪ̯nə kɪnt]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "das",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "neuter",
+        "number": "singular",
+        "case": "nominative",
+        "definiteness": "definite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "kleine",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nominative",
+        "number": "singular",
+        "gender": "neuter",
+        "degree": "positive",
+        "declension": "weak",
+        "function": "attributive"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "Kind",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "singular",
+        "case": "nominative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-adjective",
+    "ids-b03-weak-strong",
+    "ids-b03-mixed",
+    "ids-b03-comparison",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

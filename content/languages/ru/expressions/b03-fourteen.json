@@ -1,0 +1,42 @@
+{
+  "id": "b03-fourteen",
+  "languageId": "ru",
+  "text": "четырнадцать",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "četyrnadcatʹ"
+    },
+    {
+      "system": "stress",
+      "value": "четы́рнадцать"
+    },
+    {
+      "system": "ipa",
+      "value": "[tɕɪˈtɨrnət͡sətʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "четырнадцать",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

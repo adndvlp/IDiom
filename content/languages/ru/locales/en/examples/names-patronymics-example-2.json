@@ -1,0 +1,8 @@
+{
+  "exampleId": "names-patronymics-example-2",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Example: Это Иван Сергеевич. / Это Анна Сергеевна.",
+  "explanation": "Do not confuse a patronymic with a surname. The suffix depends on the source name; -евич/-евна is one pattern, not the only one."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "object-pronouns-acc-e01",
+  "languageId": "de",
+  "text": "mich",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[mɪç]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "mich",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "case": "accusative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-grammar",
+    "ids-b02-acc",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

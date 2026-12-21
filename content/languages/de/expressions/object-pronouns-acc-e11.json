@@ -1,0 +1,34 @@
+{
+  "id": "object-pronouns-acc-e11",
+  "languageId": "de",
+  "text": "sie",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ziː]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "sie",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "3",
+        "number": "plural",
+        "case": "accusative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-grammar",
+    "ids-b02-acc",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

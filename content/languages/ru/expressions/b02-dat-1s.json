@@ -1,0 +1,47 @@
+{
+  "id": "b02-dat-1s",
+  "languageId": "ru",
+  "text": "дам",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "dam"
+    },
+    {
+      "system": "stress",
+      "value": "дам"
+    },
+    {
+      "system": "ipa",
+      "value": "[dam]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "дам",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "pf",
+        "tense": "future",
+        "person": "1",
+        "number": "sg",
+        "lemma": "дать"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "b03-nine",
+  "languageId": "ru",
+  "text": "девять",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "devjatʹ"
+    },
+    {
+      "system": "stress",
+      "value": "де́вять"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈdʲevʲɪtʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "девять",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

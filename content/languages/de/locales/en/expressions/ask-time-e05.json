@@ -1,0 +1,82 @@
+{
+  "expressionId": "ask-time-e05",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "At what time does the course start?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "at (time)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "how",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "much",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "o'clock/clock",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s9"
+      ],
+      "text": "starts",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s11"
+      ],
+      "text": "the (masc.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s13"
+      ],
+      "text": "course",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3",
+        "s5"
+      ],
+      "text": "how much",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[viː]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[uːɐ̯]",
+      "note": "Central vowel of vocalized r.",
+      "segmentIds": [
+        "s7"
+      ]
+    }
+  ]
+}

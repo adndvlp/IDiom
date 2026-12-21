@@ -1,0 +1,43 @@
+{
+  "id": "b03-them-acc",
+  "languageId": "ru",
+  "text": "их",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ix"
+    },
+    {
+      "system": "stress",
+      "value": "их"
+    },
+    {
+      "system": "ipa",
+      "value": "[ix]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "их",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "acc",
+        "person": "3",
+        "number": "pl"
+      },
+      "lemmaId": "third-person-plural"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-case-usage",
+    "mn-phone-noun"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,37 @@
+{
+  "expressionId": "b12-jaime-bien-lea",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Léa me cae bien.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "yo (sujeto experimentante)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "siento simpatía por",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "bien",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s6"
+      ],
+      "text": "Léa",
+      "kind": "meaning"
+    }
+  ]
+}

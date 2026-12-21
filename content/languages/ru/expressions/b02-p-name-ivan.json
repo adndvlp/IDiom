@@ -1,0 +1,100 @@
+{
+  "id": "b02-p-name-ivan",
+  "languageId": "ru",
+  "text": "Это Иван Сергеевич.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Èto Ivan Sergeevič."
+    },
+    {
+      "system": "stress",
+      "value": "Э́то Ива́н Серге́евич."
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈɛtə ɪˈvan sʲɪrˈɡʲejɪvʲɪtɕ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈɛtə]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ɪˈvan]",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[sʲɪrˈɡʲejɪvʲɪtɕ]",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Это",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "function": "identification"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Иван",
+      "kind": "word",
+      "pos": "proper-noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "Сергеевич",
+      "kind": "word",
+      "pos": "proper-noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg"
+      }
+    },
+    {
+      "id": "s6",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-patronymics",
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "do-make-example",
+  "expressionIds": [
+    "b02-p-doing-what",
+    "b02-p-i-do-work"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview"
+  ],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-aspect",
+    "mn-conjugation"
+  ],
+  "revision": 1
+}

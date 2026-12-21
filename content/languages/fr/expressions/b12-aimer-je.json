@@ -1,0 +1,48 @@
+{
+  "id": "b12-aimer-je",
+  "languageId": "fr",
+  "text": "J’aime",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ʒɛm/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "J’",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "role": "subject"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "aime",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-regular-er"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

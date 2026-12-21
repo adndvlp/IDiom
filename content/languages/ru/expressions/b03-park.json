@@ -1,0 +1,43 @@
+{
+  "id": "b03-park",
+  "languageId": "ru",
+  "text": "парк",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "park"
+    },
+    {
+      "system": "stress",
+      "value": "парк"
+    },
+    {
+      "system": "ipa",
+      "value": "[park]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "парк",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "acc",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inan"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

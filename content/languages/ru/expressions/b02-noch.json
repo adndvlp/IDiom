@@ -1,0 +1,45 @@
+{
+  "id": "b02-noch",
+  "languageId": "ru",
+  "text": "ночь",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "nočʹ"
+    },
+    {
+      "system": "stress",
+      "value": "ночь"
+    },
+    {
+      "system": "ipa",
+      "value": "[notɕ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ночь",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "inan"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-declension",
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-hleb",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "pan",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "pan",
+      "kind": "meaning"
+    }
+  ]
+}

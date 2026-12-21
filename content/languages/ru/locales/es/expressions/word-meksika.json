@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-meksika",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "México",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "México",
+      "kind": "meaning"
+    }
+  ]
+}

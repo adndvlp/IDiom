@@ -1,0 +1,39 @@
+{
+  "expressionId": "determiners-overview-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "una persona",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "una (fem.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "persona",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈaɪ̯nə]",
+      "note": "E átona central y corta, no e española plena.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[pɛɐ̯ˈzoːn]",
+      "note": "Vocal central en una r reducida; no golpees la lengua como erre.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

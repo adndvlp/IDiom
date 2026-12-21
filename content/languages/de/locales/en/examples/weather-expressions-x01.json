@@ -1,0 +1,8 @@
+{
+  "exampleId": "weather-expressions-x01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "What is the weather like? / It is raining today.",
+  "explanation": "Wie ist das Wetter? Es ist kalt. Es sind zwanzig Grad. Do not omit es as in Spanish. Heute and morgen locate time; if they occupy the first field, the verb precedes the subject."
+}

@@ -1,0 +1,43 @@
+{
+  "id": "b03-that-pl",
+  "languageId": "ru",
+  "text": "те",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "te"
+    },
+    {
+      "system": "stress",
+      "value": "те"
+    },
+    {
+      "system": "ipa",
+      "value": "[tʲe]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "те",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nom",
+        "number": "pl",
+        "lemma": "тот"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

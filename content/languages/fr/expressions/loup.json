@@ -1,0 +1,34 @@
+{
+  "id": "loup",
+  "languageId": "fr",
+  "text": "loup",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/lu/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "loup",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation",
+    "oqlf-i-u"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,77 @@
+{
+  "id": "ask-live-formal",
+  "languageId": "ru",
+  "text": "Где вы живёте?",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Gde vy živëte?"
+    },
+    {
+      "system": "stress",
+      "value": "Где вы живёте?"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɡdʲe vɨ ʐɨˈvʲotʲɪ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Где",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "вы",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "2",
+        "number": "pl"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "живёте",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "tense": "present",
+        "person": "2",
+        "number": "pl",
+        "aspect": "impf"
+      }
+    },
+    {
+      "id": "s6",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian",
+    "cornell-address",
+    "cornell-location"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "formal"
+}

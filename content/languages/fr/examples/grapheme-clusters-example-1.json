@@ -1,0 +1,21 @@
+{
+  "id": "grapheme-clusters-example-1",
+  "expressionIds": [
+    "loup",
+    "eau",
+    "lait"
+  ],
+  "prerequisiteIds": [
+    "alphabet",
+    "vowels-i-u-ou",
+    "mid-vowels"
+  ],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation",
+    "oqlf-consonants",
+    "oqlf-i-u"
+  ],
+  "revision": 1
+}

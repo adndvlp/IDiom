@@ -1,0 +1,39 @@
+{
+  "expressionId": "verb-present-regular-e06",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "él hace",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "él",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "hace(n)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[eːɐ̯]",
+      "note": "Vocal central en una r reducida; no golpees la lengua como erre.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[maxt]",
+      "note": "Fricción posterior sin voz, parecida a una jota velar, no a ch.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "elision-example-1",
+  "expressionIds": [
+    "b12-la-ecole",
+    "b12-le-ami",
+    "b12-la-amie"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "alphabet"
+  ],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-elision",
+    "oqlf-h-muet",
+    "oqlf-h-aspire",
+    "oqlf-liaison-required",
+    "oqlf-liaison-forbidden"
+  ],
+  "revision": 1
+}

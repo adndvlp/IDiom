@@ -1,0 +1,25 @@
+{
+  "expressionId": "numbers-zero-twenty-e16",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "quince",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "quince",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈfʏnft͡seːn]",
+      "note": "Mantén la lengua cerca de i breve y redondea los labios.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

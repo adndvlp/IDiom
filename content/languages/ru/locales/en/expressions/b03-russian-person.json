@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-russian-person",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Russian man",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Russian man",
+      "kind": "meaning"
+    }
+  ]
+}

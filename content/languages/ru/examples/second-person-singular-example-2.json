@@ -1,0 +1,18 @@
+{
+  "id": "second-person-singular-example-2",
+  "expressionIds": [
+    "b02-p-you-read",
+    "b02-p-you-study"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-vy",
+    "jipa-russian",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1
+}

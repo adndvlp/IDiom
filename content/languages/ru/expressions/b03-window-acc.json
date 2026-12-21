@@ -1,0 +1,47 @@
+{
+  "id": "b03-window-acc",
+  "languageId": "ru",
+  "text": "окно",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "okno"
+    },
+    {
+      "system": "stress",
+      "value": "окно́"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐkˈno]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "окно",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "acc",
+        "gender": "neut",
+        "number": "sg",
+        "animacy": "inan",
+        "lemma": "окно"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-accusative-animacy",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-animate",
+    "mn-case-usage",
+    "mn-declension-charts"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,28 @@
+{
+  "expressionId": "b12-les-haricots",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "los frijoles",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "los / las",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "frijoles",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "No enlaces /z/ ante haricots; la h aspirada no exige un sonido /h/."
+    }
+  ]
+}

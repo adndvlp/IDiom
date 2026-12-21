@@ -1,0 +1,16 @@
+{
+  "id": "which-what-example-2",
+  "expressionIds": [
+    "b03-which-lesson"
+  ],
+  "prerequisiteIds": [
+    "determiners-overview"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1
+}

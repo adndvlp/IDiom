@@ -1,0 +1,18 @@
+{
+  "id": "phone-numbers-example-2",
+  "expressionIds": [
+    "b03-room-number"
+  ],
+  "prerequisiteIds": [
+    "numbers-quantity-overview"
+  ],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone",
+    "mn-phone-noun"
+  ],
+  "revision": 1
+}

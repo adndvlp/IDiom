@@ -1,0 +1,70 @@
+{
+  "id": "name-samir",
+  "languageId": "fr",
+  "text": "Je suis Samir.",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ʒə sɥi samiʁ/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Je",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "role": "subject"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "suis",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "Samir",
+      "kind": "word",
+      "pos": "proper-noun"
+    },
+    {
+      "id": "s6",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

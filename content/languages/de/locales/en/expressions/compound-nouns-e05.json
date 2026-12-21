@@ -1,0 +1,53 @@
+{
+  "expressionId": "compound-nouns-e05",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "The hospital is large.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "the (neut.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "hospital",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "is",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "big",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈkʁaŋkənhaʊ̯s]",
+      "note": "Velar nasal: do not add a final g.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[ɡʁoːs]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s7"
+      ]
+    }
+  ]
+}

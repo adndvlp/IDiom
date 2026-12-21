@@ -1,0 +1,25 @@
+{
+  "id": "present-uses-review-b01",
+  "expressionIds": [
+    "script-sounds-overview-e02"
+  ],
+  "prerequisiteIds": [
+    "tense-aspect-mood-overview",
+    "adverbs-time"
+  ],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation",
+    "rat-address",
+    "rat-capitals",
+    "ids-verb-inflection",
+    "ids-valency",
+    "ids-word-order",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "ids-subject",
+    "ids-predicative"
+  ],
+  "revision": 1
+}

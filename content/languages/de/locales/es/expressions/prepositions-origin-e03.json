@@ -1,0 +1,46 @@
+{
+  "expressionId": "prepositions-origin-e03",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "de Suiza",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "de, desde",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "la (dat.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "Suiza",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[aʊ̯s]",
+      "note": "Desliza de a a u en una sílaba.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[deːɐ̯]",
+      "note": "Vocal central de r reducida.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

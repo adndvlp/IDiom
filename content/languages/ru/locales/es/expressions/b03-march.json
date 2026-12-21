@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-march",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "marzo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "marzo",
+      "kind": "meaning"
+    }
+  ]
+}

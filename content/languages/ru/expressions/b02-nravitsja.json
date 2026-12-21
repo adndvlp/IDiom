@@ -1,0 +1,44 @@
+{
+  "id": "b02-nravitsja",
+  "languageId": "ru",
+  "text": "нравиться",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "nravitʹsja"
+    },
+    {
+      "system": "stress",
+      "value": "нра́виться"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈnravʲɪt͡sə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "нравиться",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "inf",
+        "aspect": "impf",
+        "lemma": "нравиться"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-like-government",
+    "jipa-russian",
+    "mn-conjugation",
+    "tufs-likes"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

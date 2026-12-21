@@ -1,0 +1,24 @@
+{
+  "expressionId": "rue",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "calle",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "calle",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Lengua de i; labios redondeados de u."
+    },
+    {
+      "text": "Acerca el dorso de la lengua a la úvula, sin vibrar la punta."
+    }
+  ]
+}

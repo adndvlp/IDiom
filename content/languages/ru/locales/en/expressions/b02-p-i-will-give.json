@@ -1,0 +1,36 @@
+{
+  "expressionId": "b02-p-i-will-give",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "I will give the book.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "I",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "will give",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "book (object)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ja dam ˈknʲiɡʊ]",
+      "note": "Analytic word-by-word reading; unstressed particles, assimilation and intonation may vary in connected speech. Not a reviewed recording."
+    }
+  ]
+}

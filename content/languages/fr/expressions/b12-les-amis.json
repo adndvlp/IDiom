@@ -1,0 +1,51 @@
+{
+  "id": "b12-les-amis",
+  "languageId": "fr",
+  "text": "les amis",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/lezami/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "les",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "number": "plural",
+        "definiteness": "definite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "amis",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "plural"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-elision",
+    "oqlf-h-muet",
+    "oqlf-h-aspire",
+    "oqlf-liaison-required",
+    "oqlf-liaison-forbidden"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

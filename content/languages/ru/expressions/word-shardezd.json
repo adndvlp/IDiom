@@ -1,0 +1,41 @@
+{
+  "id": "word-shardezd",
+  "languageId": "ru",
+  "text": "съезд",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "sʺezd"
+    },
+    {
+      "system": "stress",
+      "value": "съезд"
+    },
+    {
+      "system": "ipa",
+      "value": "[sjest]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "съезд",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

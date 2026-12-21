@@ -1,0 +1,76 @@
+{
+  "id": "b02-p-who-this",
+  "languageId": "ru",
+  "text": "Кто это?",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Kto èto?"
+    },
+    {
+      "system": "stress",
+      "value": "Кто э́то?"
+    },
+    {
+      "system": "ipa",
+      "value": "[kto ˈɛtə]"
+    },
+    {
+      "system": "ipa",
+      "value": "[kto]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈɛtə]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Кто",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "interrogative": "yes"
+      },
+      "lemmaId": "question-words"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "это",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "function": "identification"
+      }
+    },
+    {
+      "id": "s4",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

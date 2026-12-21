@@ -1,0 +1,25 @@
+{
+  "expressionId": "adjective-comparison-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "más pequeño",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "más pequeño",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈklaɪ̯nɐ]",
+      "note": "Vocal central de r reducida.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

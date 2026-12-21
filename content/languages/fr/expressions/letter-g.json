@@ -1,0 +1,28 @@
+{
+  "id": "letter-g",
+  "languageId": "fr",
+  "text": "G",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ʒe/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "G",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-alphabet",
+    "alphabet-crosscheck",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

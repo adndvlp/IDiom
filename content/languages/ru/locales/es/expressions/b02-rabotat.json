@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-rabotat",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "trabajar",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "trabajar",
+      "kind": "meaning"
+    }
+  ]
+}

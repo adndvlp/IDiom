@@ -1,0 +1,30 @@
+{
+  "id": "ou-or",
+  "languageId": "fr",
+  "text": "ou",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/u/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ou",
+      "kind": "word",
+      "pos": "conjunction"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-diacritics",
+    "oqlf-uppercase",
+    "oqlf-cedilla",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

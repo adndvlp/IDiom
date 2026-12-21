@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-yo",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letra Ё / ё (nombre: ё)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letra Ё / ё (nombre: ё)",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "expressionId": "adverbs-manner-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "con gusto",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "con gusto",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɡɛʁn]",
+      "note": "R posterior de referencia; hay otras realizaciones estándar.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

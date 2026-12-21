@@ -1,0 +1,127 @@
+{
+  "id": "b13-phone-ask",
+  "languageId": "fr",
+  "text": "Quel est votre numéro de téléphone ?",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/kɛl ɛ vɔtʁə nymeʁo də telefɔn/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Quel",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "est",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "mood": "indicative",
+        "tense": "present",
+        "verbForm": "finite"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "votre",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "possessor": "plural-or-polite"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "numéro",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s8",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s9",
+      "text": "de",
+      "kind": "word",
+      "pos": "adposition"
+    },
+    {
+      "id": "s10",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s11",
+      "text": "téléphone",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s12",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s13",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "fei-a1",
+    "fei-a1-advice",
+    "tv5-greetings",
+    "tv5-repetition",
+    "oqlf-ipa",
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "lawless-phone"
+  ],
+  "revision": 1,
+  "register": "formal",
+  "synthesis": null
+}

@@ -1,0 +1,21 @@
+{
+  "id": "go-example-1",
+  "expressionIds": [
+    "b12-je-vais-gare",
+    "b12-nous-allons-parc",
+    "b12-on-va-parc"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "subject-pronouns",
+    "first-person-plural"
+  ],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-aller",
+    "oqlf-liaison-required"
+  ],
+  "revision": 1
+}

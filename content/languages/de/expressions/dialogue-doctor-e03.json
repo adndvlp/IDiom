@@ -1,0 +1,72 @@
+{
+  "id": "dialogue-doctor-e03",
+  "languageId": "de",
+  "text": "Was fehlt Ihnen?",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[vas feːlt ˈiːnən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Was",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nominative",
+        "function": "interrogative"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "fehlt",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "verb-form": "finite",
+        "tense": "present",
+        "mood": "indicative"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "Ihnen",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "dative",
+        "politeness": "formal"
+      }
+    },
+    {
+      "id": "s6",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "ids-b03-dative",
+    "ids-b03-two-way",
+    "goethe-pronunciation"
+  ],
+  "register": "formal",
+  "synthesis": null
+}

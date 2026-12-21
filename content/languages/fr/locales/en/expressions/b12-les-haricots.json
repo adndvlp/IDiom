@@ -1,0 +1,28 @@
+{
+  "expressionId": "b12-les-haricots",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "the beans",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "the",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "beans",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Do not link /z/ before haricots; aspirated h does not require an /h/ sound."
+    }
+  ]
+}

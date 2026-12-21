@@ -1,0 +1,34 @@
+{
+  "id": "brun",
+  "languageId": "fr",
+  "text": "brun",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/bʁœ̃/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "brun",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation",
+    "pfc-pronunciation"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

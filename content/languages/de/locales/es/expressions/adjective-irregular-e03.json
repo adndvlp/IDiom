@@ -1,0 +1,32 @@
+{
+  "expressionId": "adjective-irregular-e03",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "el mejor",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "marca de superlativo",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "el mejor",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈbɛstən]",
+      "note": "Vocal central átona breve.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

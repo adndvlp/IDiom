@@ -1,0 +1,19 @@
+{
+  "id": "size-example-2",
+  "expressionIds": [
+    "b02-p-it-big"
+  ],
+  "prerequisiteIds": [
+    "adjectives-overview"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-curricular-scope",
+    "mn-gender",
+    "mn-index",
+    "mn-pronouns"
+  ],
+  "revision": 1
+}

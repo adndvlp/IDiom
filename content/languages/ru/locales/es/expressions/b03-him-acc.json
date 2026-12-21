@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-him-acc",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "lo / a él",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "lo / a él",
+      "kind": "function"
+    }
+  ]
+}

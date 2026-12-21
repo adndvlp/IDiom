@@ -1,0 +1,41 @@
+{
+  "id": "word-lodka",
+  "languageId": "ru",
+  "text": "лодка",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "lodka"
+    },
+    {
+      "system": "stress",
+      "value": "ло́дка"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈlotkə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "лодка",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

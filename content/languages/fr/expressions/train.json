@@ -1,0 +1,32 @@
+{
+  "id": "train",
+  "languageId": "fr",
+  "text": "train",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/tʁɛ̃/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "train",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-consonants"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

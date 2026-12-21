@@ -1,0 +1,22 @@
+{
+  "expressionId": "please-request",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Please.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "please",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "pah-ZHAH-loo-stuh",
+      "note": "ZH approximates [ʐ], with the tongue farther back than English zh."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-g",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letter Г / г (name: гэ)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letter Г / г (name: гэ)",
+      "kind": "meaning"
+    }
+  ]
+}

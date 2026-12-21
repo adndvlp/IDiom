@@ -1,0 +1,53 @@
+{
+  "expressionId": "possessive-determiners-e67",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Esa es su madre (de ella).",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "eso, esto",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "es/está",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "su (de ella)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "madre",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈiːʁə]",
+      "note": "Mantén la duración de la vocal.",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "text": "[ˈmʊtɐ]",
+      "note": "Vocal central de r reducida.",
+      "segmentIds": [
+        "s7"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-est-2p",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "comen / come (usted)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "comen / come (usted)",
+      "kind": "meaning"
+    }
+  ]
+}

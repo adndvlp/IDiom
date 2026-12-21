@@ -1,0 +1,26 @@
+{
+  "id": "person-example-2",
+  "expressionIds": [
+    "b13-une-personne",
+    "b13-des-personnes",
+    "b13-la-personne",
+    "b13-les-personnes"
+  ],
+  "prerequisiteIds": [
+    "nouns-overview",
+    "be-identity"
+  ],
+  "sourceIds": [
+    "utexas-nouns",
+    "utexas-gender",
+    "academy-personne",
+    "oqlf-ipa",
+    "academy-personne-pron",
+    "utexas-determiners",
+    "utexas-definite",
+    "utexas-indefinite",
+    "oqlf-elision",
+    "oqlf-liaison-required"
+  ],
+  "revision": 1
+}

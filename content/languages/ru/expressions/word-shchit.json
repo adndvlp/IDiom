@@ -1,0 +1,41 @@
+{
+  "id": "word-shchit",
+  "languageId": "ru",
+  "text": "щит",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ščit"
+    },
+    {
+      "system": "stress",
+      "value": "щит"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɕːit]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "щит",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

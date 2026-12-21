@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-morning",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "por la mañana",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "por la mañana",
+      "kind": "meaning"
+    }
+  ]
+}

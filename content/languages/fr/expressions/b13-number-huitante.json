@@ -1,0 +1,37 @@
+{
+  "id": "b13-number-huitante",
+  "languageId": "fr",
+  "text": "huitante",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ɥitɑ̃t/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "huitante",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "80"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa",
+    "academy-regional-numbers"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

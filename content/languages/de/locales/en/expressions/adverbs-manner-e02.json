@@ -1,0 +1,25 @@
+{
+  "expressionId": "adverbs-manner-e02",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "well",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "well",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɡuːt]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

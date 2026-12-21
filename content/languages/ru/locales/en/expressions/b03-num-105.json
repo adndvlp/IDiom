@@ -1,0 +1,29 @@
+{
+  "expressionId": "b03-num-105",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "one hundred and five",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "one hundred",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "five",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[sto pʲatʲ]",
+      "note": "Analytic word-by-word reading: connected-speech reduction, assimilation and intonation may vary. This is not reviewed audio."
+    }
+  ]
+}

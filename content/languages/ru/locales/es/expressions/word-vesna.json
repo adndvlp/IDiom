@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-vesna",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "primavera",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "primavera",
+      "kind": "meaning"
+    }
+  ]
+}

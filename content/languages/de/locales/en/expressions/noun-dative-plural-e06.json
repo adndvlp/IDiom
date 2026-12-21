@@ -1,0 +1,60 @@
+{
+  "expressionId": "noun-dative-plural-e06",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "We play with the children.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "we",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "play",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "with",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "the (dat.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s9"
+      ],
+      "text": "children",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[viːɐ̯]",
+      "note": "Central vowel of vocalized r.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈʃpiːlən]",
+      "note": "Voiceless sh sound.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

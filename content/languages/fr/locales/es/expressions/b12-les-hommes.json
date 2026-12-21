@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-les-hommes",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "los hombres",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "los / las",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "hombres",
+      "kind": "meaning"
+    }
+  ]
+}

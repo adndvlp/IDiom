@@ -1,0 +1,81 @@
+{
+  "expressionId": "dialogue-introduction-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "También bien. Me llamo Lea. ¿Cómo te llamas?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "también",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "bien, bueno",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s6"
+      ],
+      "text": "yo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s8"
+      ],
+      "text": "me llamo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s10"
+      ],
+      "text": "Lea",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s13"
+      ],
+      "text": "cómo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s15"
+      ],
+      "text": "te llamas/se llama(n)",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s17"
+      ],
+      "text": "tú",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[aʊ̯x]",
+      "note": "Fricción posterior sin voz, parecida a una jota velar, no a ch.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ɡuːt]",
+      "note": "Sostén la vocal marcada; evita convertirla en dos sílabas.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

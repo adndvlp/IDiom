@@ -1,0 +1,93 @@
+{
+  "id": "welcher-determiner-e04",
+  "languageId": "de",
+  "text": "Welches Buch liest du?",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈvɛlçəs buːx liːst duː]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Welches",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "accusative",
+        "number": "singular",
+        "gender": "neuter",
+        "function": "interrogative"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Buch",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "singular",
+        "case": "accusative"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "liest",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verb-form": "finite",
+        "tense": "present",
+        "mood": "indicative",
+        "person": "2",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "du",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "case": "nominative",
+        "politeness": "informal"
+      },
+      "lemmaId": "second-person-singular"
+    },
+    {
+      "id": "s8",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-articles",
+    "ids-b03-dem-determiner",
+    "ids-b03-pronouns",
+    "goethe-pronunciation"
+  ],
+  "register": "informal",
+  "synthesis": null
+}

@@ -1,0 +1,43 @@
+{
+  "id": "b03-march",
+  "languageId": "ru",
+  "text": "март",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "mart"
+    },
+    {
+      "system": "stress",
+      "value": "март"
+    },
+    {
+      "system": "ipa",
+      "value": "[mart]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "март",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "март"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

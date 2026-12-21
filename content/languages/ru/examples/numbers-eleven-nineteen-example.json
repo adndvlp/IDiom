@@ -1,0 +1,19 @@
+{
+  "id": "numbers-eleven-nineteen-example",
+  "expressionIds": [
+    "b03-eleven",
+    "b03-twelve",
+    "b03-thirteen"
+  ],
+  "prerequisiteIds": [
+    "numbers-quantity-overview"
+  ],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1
+}

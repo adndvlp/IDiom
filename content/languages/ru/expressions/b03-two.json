@@ -1,0 +1,44 @@
+{
+  "id": "b03-two",
+  "languageId": "ru",
+  "text": "два",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "dva"
+    },
+    {
+      "system": "stress",
+      "value": "два"
+    },
+    {
+      "system": "ipa",
+      "value": "[dva]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "два",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal",
+        "gender": "masc-neut",
+        "case": "nom"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

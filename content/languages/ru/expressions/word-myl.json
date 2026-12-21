@@ -1,0 +1,41 @@
+{
+  "id": "word-myl",
+  "languageId": "ru",
+  "text": "мыл",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "myl"
+    },
+    {
+      "system": "stress",
+      "value": "мыл"
+    },
+    {
+      "system": "ipa",
+      "value": "[mɨl]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "мыл",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "tense": "past",
+        "gender": "masc",
+        "number": "sg",
+        "aspect": "impf"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

@@ -1,0 +1,25 @@
+{
+  "expressionId": "consonant-clusters-e05",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "autumn",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "autumn",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[hɛʁpst]",
+      "note": "Reference back r; other standard realizations exist.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "word-prossoftba",
+  "languageId": "ru",
+  "text": "просьба",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "prosʹba"
+    },
+    {
+      "system": "stress",
+      "value": "про́сьба"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈprozʲbə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "просьба",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

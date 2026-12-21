@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-sady",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "gardens",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "gardens",
+      "kind": "meaning"
+    }
+  ]
+}

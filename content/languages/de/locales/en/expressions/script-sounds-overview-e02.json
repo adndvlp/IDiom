@@ -1,0 +1,46 @@
+{
+  "expressionId": "script-sounds-overview-e02",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "I'm learning German.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "I",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "learn",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "German",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɪç]",
+      "note": "Raise the tongue toward the hard palate and let air flow without voicing; not English ch or sh.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈlɛʁnə]",
+      "note": "Short unstressed central vowel, like the first vowel of about.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-sad",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "jardín",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "jardín",
+      "kind": "meaning"
+    }
+  ]
+}

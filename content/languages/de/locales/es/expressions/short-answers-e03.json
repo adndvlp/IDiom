@@ -1,0 +1,60 @@
+{
+  "expressionId": "short-answers-e03",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "No, no tengo tiempo.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "no",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "yo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s6"
+      ],
+      "text": "tengo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s8"
+      ],
+      "text": "ningún/ninguna",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s10"
+      ],
+      "text": "tiempo",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[naɪ̯n]",
+      "note": "Desliza de a a i en una sílaba.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ɪç]",
+      "note": "Fricción sorda palatal, sin cierre de ch.",
+      "segmentIds": [
+        "s4"
+      ]
+    }
+  ]
+}

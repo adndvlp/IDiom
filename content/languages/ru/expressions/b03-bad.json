@@ -1,0 +1,44 @@
+{
+  "id": "b03-bad",
+  "languageId": "ru",
+  "text": "плохой",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ploxoj"
+    },
+    {
+      "system": "stress",
+      "value": "плохо́й"
+    },
+    {
+      "system": "ipa",
+      "value": "[plɐˈxoj]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "плохой",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "плохой"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-accusative",
+    "mn-curricular-scope",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

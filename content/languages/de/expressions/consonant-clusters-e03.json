@@ -1,0 +1,36 @@
+{
+  "id": "consonant-clusters-e03",
+  "languageId": "de",
+  "text": "singen",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈzɪŋən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "singen",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verb-form": "infinitive"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-b03-long",
+    "rat-b03-short",
+    "rat-b03-ss",
+    "ids-b03-stress",
+    "goethe-pronunciation",
+    "goethe-b03-phonetics"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

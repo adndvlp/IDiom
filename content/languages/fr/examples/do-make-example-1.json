@@ -1,0 +1,17 @@
+{
+  "id": "do-make-example-1",
+  "expressionIds": [
+    "b12-je-fais-sport"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "subject-pronouns"
+  ],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-faire"
+  ],
+  "revision": 1
+}

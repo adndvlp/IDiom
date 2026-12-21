@@ -1,0 +1,81 @@
+{
+  "id": "intro-ask-residence",
+  "languageId": "de",
+  "text": "Wo wohnst du?",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[voː voːnst duː]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Wo",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "wohnst",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "tense": "present",
+        "verb-form": "finite",
+        "mood": "indicative"
+      },
+      "lemmaId": "wohnen"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "du",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "case": "nominative",
+        "politeness": "informal"
+      },
+      "lemmaId": "second-person-singular"
+    },
+    {
+      "id": "s6",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-exams",
+    "goethe-a1-speaking",
+    "ids-grammar",
+    "ids-word-order",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation",
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "rat-punctuation",
+    "ids-negation",
+    "ids-interaction",
+    "cefr-cv-2020"
+  ],
+  "register": "informal",
+  "synthesis": null
+}

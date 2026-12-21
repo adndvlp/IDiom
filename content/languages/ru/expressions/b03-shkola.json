@@ -1,0 +1,44 @@
+{
+  "id": "b03-shkola",
+  "languageId": "ru",
+  "text": "школа",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "škola"
+    },
+    {
+      "system": "stress",
+      "value": "шко́ла"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈʂkolə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "школа",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "inan",
+        "lemma": "школа"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

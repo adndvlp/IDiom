@@ -1,0 +1,16 @@
+{
+  "expressionId": "pre",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "meadow",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "meadow",
+      "kind": "meaning"
+    }
+  ]
+}

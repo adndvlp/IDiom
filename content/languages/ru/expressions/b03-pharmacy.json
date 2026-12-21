@@ -1,0 +1,43 @@
+{
+  "id": "b03-pharmacy",
+  "languageId": "ru",
+  "text": "аптека",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "apteka"
+    },
+    {
+      "system": "stress",
+      "value": "апте́ка"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐpˈtʲekə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "аптека",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "lemma": "аптека"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

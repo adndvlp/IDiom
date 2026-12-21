@@ -1,0 +1,35 @@
+{
+  "id": "b12-pron-il",
+  "languageId": "fr",
+  "text": "il",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/il/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "il",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "role": "subject",
+        "gender": "masculine"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-pronouns",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

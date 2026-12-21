@@ -1,0 +1,29 @@
+{
+  "expressionId": "b03-num-5000",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "five thousand",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "five",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "thousand (genitive plural)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[pʲatʲ ˈtɨsʲɪtɕ]",
+      "note": "Analytic word-by-word reading: connected-speech reduction, assimilation and intonation may vary. This is not reviewed audio."
+    }
+  ]
+}

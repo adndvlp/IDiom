@@ -1,0 +1,25 @@
+{
+  "expressionId": "numbers-zero-twenty-e18",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "diecisiete",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "diecisiete",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈziːpt͡seːn]",
+      "note": "Empieza con cierre t y suelta directamente en s, en un solo sonido.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "b03-sister",
+  "languageId": "ru",
+  "text": "сестра",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "sestra"
+    },
+    {
+      "system": "stress",
+      "value": "сестра́"
+    },
+    {
+      "system": "ipa",
+      "value": "[sʲɪˈstra]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "сестра",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "anim",
+        "lemma": "сестра"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-family-animacy",
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

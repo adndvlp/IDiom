@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-r",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "letra R",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letra R",
+      "kind": "meaning"
+    }
+  ]
+}

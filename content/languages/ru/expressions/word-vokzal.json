@@ -1,0 +1,41 @@
+{
+  "id": "word-vokzal",
+  "languageId": "ru",
+  "text": "вокзал",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "vokzal"
+    },
+    {
+      "system": "stress",
+      "value": "вокза́л"
+    },
+    {
+      "system": "ipa",
+      "value": "[vɐɡˈzal]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "вокзал",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

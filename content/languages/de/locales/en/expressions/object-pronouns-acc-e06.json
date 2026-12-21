@@ -1,0 +1,16 @@
+{
+  "expressionId": "object-pronouns-acc-e06",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "it",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "it",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "yes-no-answers-e06",
+  "languageId": "de",
+  "text": "Wohnst du nicht in Berlin?",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[voːnst duː nɪçt ɪn bɛɐ̯ˈliːn]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Wohnst",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "tense": "present",
+        "verb-form": "finite",
+        "mood": "indicative"
+      },
+      "lemmaId": "wohnen"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "du",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "case": "nominative",
+        "politeness": "informal"
+      },
+      "lemmaId": "second-person-singular"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "nicht",
+      "kind": "word",
+      "pos": "particle"
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "in",
+      "kind": "word",
+      "pos": "adposition"
+    },
+    {
+      "id": "s8",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s9",
+      "text": "Berlin",
+      "kind": "word",
+      "pos": "proper-noun"
+    },
+    {
+      "id": "s10",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-negation",
+    "ids-word-order",
+    "ids-interaction",
+    "goethe-pronunciation"
+  ],
+  "register": "informal",
+  "synthesis": null
+}

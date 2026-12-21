@@ -1,0 +1,29 @@
+{
+  "id": "deux",
+  "languageId": "fr",
+  "text": "deux",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/dø/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "deux",
+      "kind": "word",
+      "pos": "numeral"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,25 @@
+{
+  "expressionId": "consonant-clusters-e02",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "apple",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "apple",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈapfəl]",
+      "note": "Short unstressed central vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

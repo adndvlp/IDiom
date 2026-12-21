@@ -1,0 +1,32 @@
+{
+  "expressionId": "vocab-transport-e07",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "the track",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "the (neut.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "track",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɡlaɪ̯s]",
+      "note": "Glide from a to i in one syllable.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

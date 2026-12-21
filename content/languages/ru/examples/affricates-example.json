@@ -1,0 +1,16 @@
+{
+  "id": "affricates-example",
+  "expressionIds": [
+    "word-tsena",
+    "word-chaj"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "consonant-letters"
+  ],
+  "sourceIds": [
+    "bucknell-pronunciation",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

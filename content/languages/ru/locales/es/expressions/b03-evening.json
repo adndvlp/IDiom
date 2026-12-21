@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-evening",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "por la tarde-noche",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "por la tarde-noche",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "word-ruka",
+  "languageId": "ru",
+  "text": "рука",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ruka"
+    },
+    {
+      "system": "stress",
+      "value": "рука́"
+    },
+    {
+      "system": "ipa",
+      "value": "[rʊˈka]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "рука",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

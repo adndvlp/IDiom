@@ -1,0 +1,8 @@
+{
+  "exampleId": "classroom-dialogue-example",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Ejemplo: Вы понимаете? / Я не понимаю. / Повторите, пожалуйста. / Я понимаю.",
+  "explanation": "Turnos: docente pregunta; estudiante indica dificultad y pide repetir; docente repite fuera del texto; estudiante confirma. El segundo ejemplo trata de una actividad de lectura. El segundo turno de la actividad de lectura es una respuesta a la pregunta de un compañero."
+}

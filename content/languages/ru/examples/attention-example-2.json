@@ -1,0 +1,21 @@
+{
+  "id": "attention-example-2",
+  "expressionIds": [
+    "attention-where",
+    "station-here",
+    "thanks-basic"
+  ],
+  "prerequisiteIds": [
+    "interjections-overview"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "cornell-address",
+    "cornell-grammar",
+    "gramota-apology",
+    "gramota-comma",
+    "gramota-please",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

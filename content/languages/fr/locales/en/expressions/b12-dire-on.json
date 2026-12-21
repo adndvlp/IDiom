@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-dire-on",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "one says / we say",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "one / we",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "says",
+      "kind": "meaning"
+    }
+  ]
+}

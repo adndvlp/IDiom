@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-pochemu",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "por qué",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "por qué",
+      "kind": "meaning"
+    }
+  ]
+}

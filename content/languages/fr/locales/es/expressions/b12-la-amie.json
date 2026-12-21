@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-la-amie",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "la amiga",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "la",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "amiga",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "indefinite-pronouns-e09",
+  "languageId": "de",
+  "text": "etwas",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈɛtvas]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "etwas",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "function": "indefinite",
+        "case": "dative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-pronouns",
+    "ids-b03-personal",
+    "ids-b03-reflexive",
+    "ids-b03-indefinite",
+    "ids-b03-dem-pronoun",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

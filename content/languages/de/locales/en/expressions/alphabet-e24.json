@@ -1,0 +1,16 @@
+{
+  "expressionId": "alphabet-e24",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "letter X",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letter X",
+      "kind": "meaning"
+    }
+  ]
+}

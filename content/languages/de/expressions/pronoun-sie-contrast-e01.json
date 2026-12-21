@@ -1,0 +1,74 @@
+{
+  "id": "pronoun-sie-contrast-e01",
+  "languageId": "de",
+  "text": "Wo wohnt sie?",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[voː voːnt ziː]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Wo",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "wohnt",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "tense": "present",
+        "verb-form": "finite",
+        "mood": "indicative",
+        "person": "3",
+        "number": "singular"
+      },
+      "lemmaId": "wohnen"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "sie",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "gender": "feminine",
+        "case": "nominative"
+      },
+      "lemmaId": "third-person-feminine"
+    },
+    {
+      "id": "s6",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-grammar",
+    "ids-verb-inflection",
+    "rat-address",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

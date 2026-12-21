@@ -1,0 +1,39 @@
+{
+  "expressionId": "adverbs-degree-e04",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "lo bastante cálido",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "caliente/templado",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "suficiente",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[vaʁm]",
+      "note": "R posterior de referencia; hay otras realizaciones estándar.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ɡəˈnuːk]",
+      "note": "Mantén la duración de la vocal.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

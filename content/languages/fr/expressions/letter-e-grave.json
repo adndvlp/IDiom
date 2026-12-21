@@ -1,0 +1,60 @@
+{
+  "id": "letter-e-grave",
+  "languageId": "fr",
+  "text": "E accent grave",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ə aksɑ̃ ɡʁav/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "E",
+      "kind": "other"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "accent",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "grave",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-diacritics",
+    "oqlf-uppercase",
+    "oqlf-cedilla",
+    "oqlf-ipa",
+    "utexas-alphabet",
+    "alphabet-crosscheck"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

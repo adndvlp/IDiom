@@ -1,0 +1,37 @@
+{
+  "id": "b03-evening",
+  "languageId": "ru",
+  "text": "вечером",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "večerom"
+    },
+    {
+      "system": "stress",
+      "value": "ве́чером"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈvʲetɕɪrəm]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "вечером",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "dialogue-family-e04",
+  "languageId": "de",
+  "text": "Arbeitest du oft?",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈaʁbaɪ̯təst duː ɔft]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Arbeitest",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "verb-form": "finite",
+        "tense": "present",
+        "mood": "indicative"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "du",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "case": "nominative",
+        "politeness": "informal"
+      },
+      "lemmaId": "second-person-singular"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "oft",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s6",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b02-a1",
+    "goethe-b02-daily",
+    "goethe-b02-practice",
+    "goethe-pronunciation"
+  ],
+  "register": "informal",
+  "synthesis": null
+}

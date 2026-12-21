@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-yolka",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "abeto (árbol de Navidad)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "abeto (árbol de Navidad)",
+      "kind": "meaning"
+    }
+  ]
+}

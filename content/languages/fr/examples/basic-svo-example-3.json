@@ -1,0 +1,35 @@
+{
+  "id": "basic-svo-example-3",
+  "expressionIds": [
+    "b13-samir-boit-the",
+    "b12-jaime-the"
+  ],
+  "prerequisiteIds": [
+    "sentences-overview",
+    "be-identity",
+    "person",
+    "drink",
+    "like",
+    "elision"
+  ],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-verbs",
+    "utexas-nouns",
+    "utexas-cest",
+    "oqlf-ipa",
+    "utexas-determiners",
+    "utexas-definite",
+    "utexas-indefinite",
+    "oqlf-elision",
+    "oqlf-liaison-required",
+    "utexas-gender",
+    "academy-personne",
+    "utexas-regular-er",
+    "cnrtl-aimer",
+    "robert-adorer",
+    "utexas-infinitive",
+    "utexas-partitive"
+  ],
+  "revision": 1
+}

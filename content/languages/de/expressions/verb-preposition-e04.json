@@ -1,0 +1,85 @@
+{
+  "id": "verb-preposition-e04",
+  "languageId": "de",
+  "text": "sprechen über das Wetter",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈʃpʁɛçən ˈyːbɐ das ˈvɛtɐ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "sprechen",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verb-form": "finite",
+        "tense": "present",
+        "mood": "indicative"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "über",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "case": "accusative",
+        "function": "verb-complement"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "das",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "neuter",
+        "number": "singular",
+        "case": "accusative",
+        "definiteness": "definite"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "Wetter",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "singular",
+        "case": "accusative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-object",
+    "ids-b03-dative",
+    "ids-b03-prefix",
+    "ids-b03-prep-fixed",
+    "ids-b03-reflexive",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

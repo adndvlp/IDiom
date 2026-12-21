@@ -1,0 +1,46 @@
+{
+  "expressionId": "noun-dative-plural-e04",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "with the women",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "with",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "the (dat.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "women",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[deːn]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[ˈfʁaʊ̯ən]",
+      "note": "Glide from a to u in one syllable.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

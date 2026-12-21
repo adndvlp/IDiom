@@ -1,0 +1,61 @@
+{
+  "id": "no-problem",
+  "languageId": "ru",
+  "text": "Ничего страшного.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Ničego strašnogo."
+    },
+    {
+      "system": "stress",
+      "value": "Ничего́ стра́шного."
+    },
+    {
+      "system": "ipa",
+      "value": "[nʲɪtɕɪˈvo ˈstraʂnəvə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Ничего",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "gen"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "страшного",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "gen",
+        "gender": "neut",
+        "number": "sg"
+      }
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

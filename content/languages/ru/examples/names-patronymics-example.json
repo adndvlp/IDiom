@@ -1,0 +1,21 @@
+{
+  "id": "names-patronymics-example",
+  "expressionIds": [
+    "ask-name-formal",
+    "name-anna"
+  ],
+  "prerequisiteIds": [
+    "nouns-overview"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "cornell-address",
+    "cornell-grammar",
+    "cornell-patronymics",
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index"
+  ],
+  "revision": 1
+}

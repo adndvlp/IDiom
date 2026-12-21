@@ -1,0 +1,39 @@
+{
+  "id": "moegen-e02",
+  "languageId": "de",
+  "text": "mag",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[maːk]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "mag",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "number": "singular",
+        "tense": "present",
+        "verb-form": "finite",
+        "mood": "indicative"
+      },
+      "lemmaId": "moegen"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-verb-inflection",
+    "ids-valency",
+    "ids-word-order",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

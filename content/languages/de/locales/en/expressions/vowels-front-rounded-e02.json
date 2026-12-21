@@ -1,0 +1,25 @@
+{
+  "expressionId": "vowels-front-rounded-e02",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "to fill",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "fill",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈfʏlən]",
+      "note": "Use a short, relaxed front vowel with rounded lips.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

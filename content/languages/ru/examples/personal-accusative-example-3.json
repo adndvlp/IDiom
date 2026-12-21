@@ -1,0 +1,19 @@
+{
+  "id": "personal-accusative-example-3",
+  "expressionIds": [
+    "b03-see-us",
+    "b03-see-youpl",
+    "b03-see-them"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview",
+    "personal-nominative",
+    "accusative-case"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-case-usage",
+    "mn-phone-noun"
+  ],
+  "revision": 1
+}

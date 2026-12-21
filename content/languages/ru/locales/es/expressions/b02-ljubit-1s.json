@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-ljubit-1s",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "amo / me gusta",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "amo / me gusta",
+      "kind": "meaning"
+    }
+  ]
+}

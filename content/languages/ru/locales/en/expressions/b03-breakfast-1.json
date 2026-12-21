@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-breakfast-1",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "have breakfast",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "have breakfast",
+      "kind": "meaning"
+    }
+  ]
+}

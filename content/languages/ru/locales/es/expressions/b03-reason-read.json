@@ -1,0 +1,65 @@
+{
+  "expressionId": "b03-reason-read",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Leo porque me gustan los libros.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "yo",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "leo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s6"
+      ],
+      "text": "porque (parte 1)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s8"
+      ],
+      "text": "porque (parte 2)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s10"
+      ],
+      "text": "amo / me gusta",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s12"
+      ],
+      "text": "libros",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s6",
+        "s8"
+      ],
+      "text": "porque (conjunción causal compuesta)",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ja tɕɪˈtajʊ pətɐˈmu ʂto lʲʊˈblʲu ˈknʲiɡʲɪ]",
+      "note": "Lectura analítica por palabras: la reducción, la asimilación y la entonación de habla ligada pueden variar. No es audio revisado."
+    }
+  ]
+}

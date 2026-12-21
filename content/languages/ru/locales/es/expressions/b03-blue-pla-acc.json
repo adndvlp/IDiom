@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-blue-pla-acc",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "azules",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "azules",
+      "kind": "meaning"
+    }
+  ]
+}

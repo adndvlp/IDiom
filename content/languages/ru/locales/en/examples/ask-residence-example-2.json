@@ -1,0 +1,8 @@
+{
+  "exampleId": "ask-residence-example-2",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Exchange: Где вы живёте? / Я живу в Москве.",
+  "explanation": "Где asks about location, not destination. Keep ё and distinguish the endings -ёшь and -ёте."
+}

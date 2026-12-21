@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-them-acc",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "los / las",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "los / las",
+      "kind": "function"
+    }
+  ]
+}

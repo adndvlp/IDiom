@@ -1,0 +1,25 @@
+{
+  "expressionId": "mass-count-nouns-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "arroz",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "arroz",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ʁaɪ̯s]",
+      "note": "Desliza de a a i en una sílaba.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

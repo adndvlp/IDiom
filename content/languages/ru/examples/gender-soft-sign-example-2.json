@@ -1,0 +1,26 @@
+{
+  "id": "gender-soft-sign-example-2",
+  "expressionIds": [
+    "b02-p-vy-have-dictionary",
+    "b02-p-this-book"
+  ],
+  "prerequisiteIds": [
+    "nouns-overview",
+    "gender"
+  ],
+  "sourceIds": [
+    "cornell-declension",
+    "gramota-conjugation",
+    "gramota-morphology-noun",
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-gender",
+    "mn-index",
+    "mn-negative-possession",
+    "mn-nominal",
+    "mn-noun-plural",
+    "mn-questions"
+  ],
+  "revision": 1
+}

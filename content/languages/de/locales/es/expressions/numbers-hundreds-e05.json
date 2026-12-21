@@ -1,0 +1,25 @@
+{
+  "expressionId": "numbers-hundreds-e05",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "mil",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "mil",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈtaʊ̯zənt]",
+      "note": "Desliza de a a u en una sílaba.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

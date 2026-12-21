@@ -1,0 +1,67 @@
+{
+  "expressionId": "welcher-determiner-e05",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¿Qué tipo de autobús tomas?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "qué (tipo)",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "tipo de (con was)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "un (masc., acus.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "autobús",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s9"
+      ],
+      "text": "tomas",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s11"
+      ],
+      "text": "tú",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[fyːɐ̯]",
+      "note": "Mantén i larga con labios redondeados.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[ˈaɪ̯nən]",
+      "note": "Desliza de a a i en una sílaba.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

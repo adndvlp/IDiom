@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-adorer-on",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "one loves / we love",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "one / we",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "loves",
+      "kind": "meaning"
+    }
+  ]
+}

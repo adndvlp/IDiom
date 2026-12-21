@@ -1,0 +1,20 @@
+{
+  "id": "first-person-plural-example",
+  "expressionIds": [
+    "b02-p-we-live",
+    "live-here"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "cornell-address",
+    "cornell-grammar",
+    "cornell-location",
+    "jipa-russian",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,25 @@
+{
+  "id": "dialogues-overview-example-1",
+  "expressionIds": [
+    "greet-formal",
+    "reply-formal",
+    "reply-yes",
+    "farewell"
+  ],
+  "prerequisiteIds": [
+    "greet-and-ask-wellbeing",
+    "reply-wellbeing",
+    "farewells"
+  ],
+  "sourceIds": [
+    "fei-a1",
+    "fei-a1-advice",
+    "tv5-greetings",
+    "tv5-repetition",
+    "oqlf-ipa",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,39 @@
+{
+  "expressionId": "congratulations-e06",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Thank you very much!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "much (acc.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "thanks",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈfiːlən]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[daŋk]",
+      "note": "Velar nasal: do not add a final g.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

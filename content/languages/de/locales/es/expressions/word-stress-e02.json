@@ -1,0 +1,25 @@
+{
+  "expressionId": "word-stress-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "persona",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "persona",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[pɛɐ̯ˈzoːn]",
+      "note": "Vocal central en una r reducida; no golpees la lengua como erre.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

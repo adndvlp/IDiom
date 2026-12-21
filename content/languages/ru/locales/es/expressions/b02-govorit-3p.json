@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-govorit-3p",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "hablan",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hablan",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "imperative-e08",
+  "languageId": "de",
+  "text": "Seid ruhig!",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[zaɪ̯t ˈʁuːɪç]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Seid",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "2",
+        "number": "plural",
+        "mood": "imperative",
+        "verb-form": "finite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "ruhig",
+      "kind": "word",
+      "pos": "adjective"
+    },
+    {
+      "id": "s4",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-present",
+    "ids-b02-imperative",
+    "ids-b02-imperative-forms",
+    "goethe-pronunciation"
+  ],
+  "register": "informal",
+  "synthesis": null
+}

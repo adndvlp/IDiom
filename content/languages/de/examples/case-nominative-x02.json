@@ -1,0 +1,20 @@
+{
+  "id": "case-nominative-x02",
+  "expressionIds": [
+    "i-am-a-person"
+  ],
+  "prerequisiteIds": [
+    "cases-overview",
+    "sein-present",
+    "articles-nominative"
+  ],
+  "sourceIds": [
+    "ids-case-inflection",
+    "ids-subject",
+    "ids-predicative",
+    "ids-articles",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

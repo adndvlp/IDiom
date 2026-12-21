@@ -1,0 +1,16 @@
+{
+  "expressionId": "pre",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "prado",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "prado",
+      "kind": "meaning"
+    }
+  ]
+}

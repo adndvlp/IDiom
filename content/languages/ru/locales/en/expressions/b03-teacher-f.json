@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-teacher-f",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "teacher",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "teacher",
+      "kind": "meaning"
+    }
+  ]
+}

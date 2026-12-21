@@ -1,0 +1,19 @@
+{
+  "id": "keyboard-handwriting-example",
+  "expressionIds": [
+    "word-mama",
+    "word-papa"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "bucknell-pronunciation",
+    "cornell-address",
+    "cornell-grammar",
+    "jipa-russian",
+    "omniglot-cursive"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,22 @@
+{
+  "expressionId": "word-moloko",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "milk",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "milk",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "muh-luh-KOH",
+      "note": "The first vowel is central and reduced; avoid three full o vowels."
+    }
+  ]
+}

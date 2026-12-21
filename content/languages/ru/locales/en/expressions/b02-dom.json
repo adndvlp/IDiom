@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-dom",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "house",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "house",
+      "kind": "meaning"
+    }
+  ]
+}

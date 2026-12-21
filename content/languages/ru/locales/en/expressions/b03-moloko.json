@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-moloko",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "milk (object)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "milk (object)",
+      "kind": "meaning"
+    }
+  ]
+}

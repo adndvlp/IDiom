@@ -1,7 +1,12 @@
 {
   "exampleId": "intro-short",
   "locale": "en",
-  "status": "draft",
+  "status": "reviewed",
+  "review": {
+    "reviewer": "Revisión con IA",
+    "date": "2026-12-21",
+    "evidence": "specs/verification/P11-revision-ia-B01.md"
+  },
   "sourceRevision": 1,
   "title": "Short introduction without age",
   "explanation": "A greets and asks B’s name; B answers. A asks where B lives; B answers. A says goodbye. Any personal question can be omitted in real life."

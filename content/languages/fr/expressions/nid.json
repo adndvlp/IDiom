@@ -1,0 +1,34 @@
+{
+  "id": "nid",
+  "languageId": "fr",
+  "text": "nid",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ni/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "nid",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-consonants",
+    "oqlf-vowels",
+    "oqlf-articulation"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

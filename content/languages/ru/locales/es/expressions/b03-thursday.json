@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-thursday",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "jueves",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "jueves",
+      "kind": "meaning"
+    }
+  ]
+}

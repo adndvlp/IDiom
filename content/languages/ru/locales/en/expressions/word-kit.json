@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-kit",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "whale",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "whale",
+      "kind": "meaning"
+    }
+  ]
+}

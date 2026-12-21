@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-etre-il",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "he is",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "he",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "is",
+      "kind": "meaning"
+    }
+  ]
+}

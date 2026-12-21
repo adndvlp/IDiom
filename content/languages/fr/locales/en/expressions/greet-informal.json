@@ -1,0 +1,24 @@
+{
+  "expressionId": "greet-informal",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Hi, how are you?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hi",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4",
+        "s6"
+      ],
+      "text": "well-being formula: literally “that goes”",
+      "kind": "function"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "thanks-basic",
+  "languageId": "ru",
+  "text": "Спасибо!",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Spasibo!"
+    },
+    {
+      "system": "stress",
+      "value": "Спаси́бо!"
+    },
+    {
+      "system": "ipa",
+      "value": "[spɐˈsʲibə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Спасибо",
+      "kind": "word",
+      "pos": "interjection"
+    },
+    {
+      "id": "s2",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

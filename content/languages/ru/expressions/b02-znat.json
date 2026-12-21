@@ -1,0 +1,43 @@
+{
+  "id": "b02-znat",
+  "languageId": "ru",
+  "text": "знать",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "znatʹ"
+    },
+    {
+      "system": "stress",
+      "value": "знать"
+    },
+    {
+      "system": "ipa",
+      "value": "[znatʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "знать",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "inf",
+        "aspect": "impf",
+        "lemma": "знать"
+      },
+      "lemmaId": "know-understand"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

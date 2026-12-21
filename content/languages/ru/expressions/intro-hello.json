@@ -1,0 +1,92 @@
+{
+  "id": "intro-hello",
+  "languageId": "ru",
+  "text": "Привет! Как тебя зовут?",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Privet! Kak tebja zovut?"
+    },
+    {
+      "system": "stress",
+      "value": "Приве́т! Как тебя́ зову́т?"
+    },
+    {
+      "system": "ipa",
+      "value": "[prʲɪˈvʲet ‖ kak tʲɪˈbʲa zɐˈvut]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Привет",
+      "kind": "word",
+      "pos": "interjection"
+    },
+    {
+      "id": "s2",
+      "text": "!",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "Как",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s5",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s6",
+      "text": "тебя",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "acc",
+        "person": "2",
+        "number": "sg"
+      }
+    },
+    {
+      "id": "s7",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s8",
+      "text": "зовут",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "tense": "present",
+        "person": "3",
+        "number": "pl",
+        "aspect": "impf"
+      }
+    },
+    {
+      "id": "s9",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian",
+    "cornell-address"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "informal"
+}

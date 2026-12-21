@@ -1,0 +1,30 @@
+{
+  "id": "numbers-hundreds-e06",
+  "languageId": "de",
+  "text": "eintausendzweihundert",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈaɪ̯ntaʊ̯zəntˌt͡svaɪ̯hʊndɐt]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "eintausendzweihundert",
+      "kind": "word",
+      "pos": "numeral"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-cardinal",
+    "rat-orthography-2024",
+    "goethe-b02-practice",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

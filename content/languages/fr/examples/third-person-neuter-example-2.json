@@ -1,0 +1,27 @@
+{
+  "id": "third-person-neuter-example-2",
+  "expressionIds": [
+    "ca-va-question",
+    "b12-ca-va-bien"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview",
+    "third-person-masculine",
+    "elision",
+    "greet-and-ask-wellbeing"
+  ],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-pronouns",
+    "oqlf-ipa",
+    "utexas-cest",
+    "utexas-impersonal",
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-etre",
+    "oqlf-on",
+    "utexas-aller"
+  ],
+  "revision": 1
+}

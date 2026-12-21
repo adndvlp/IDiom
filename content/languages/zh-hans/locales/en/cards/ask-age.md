@@ -2,7 +2,11 @@
 cardId: ask-age
 locale: en
 title: Ask someone’s age
-status: draft
+status: reviewed
+review:
+  reviewer: Revisión con IA
+  date: '2026-12-21'
+  evidence: specs/verification/P11-revision-ia-B01.md
 sourceRevision: 1
 searchTerms:
 - Ask someone’s age

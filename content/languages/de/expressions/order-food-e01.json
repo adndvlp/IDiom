@@ -1,0 +1,52 @@
+{
+  "id": "order-food-e01",
+  "languageId": "de",
+  "text": "die Rechnung",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[diː ˈʁɛçnʊŋ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "die",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "feminine",
+        "number": "singular",
+        "case": "nominative",
+        "definiteness": "definite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Rechnung",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular",
+        "case": "nominative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b02-a1",
+    "goethe-b02-practice",
+    "ids-b02-modal",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

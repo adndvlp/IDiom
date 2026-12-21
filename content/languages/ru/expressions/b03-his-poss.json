@@ -1,0 +1,45 @@
+{
+  "id": "b03-his-poss",
+  "languageId": "ru",
+  "text": "его",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ego"
+    },
+    {
+      "system": "stress",
+      "value": "его́"
+    },
+    {
+      "system": "ipa",
+      "value": "[jɪˈvo]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "его",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "person": "3",
+        "possessorGender": "masc",
+        "indeclinable": "yes"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-vy",
+    "jipa-russian",
+    "mn-declension-charts",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

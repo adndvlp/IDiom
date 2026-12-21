@@ -1,0 +1,41 @@
+{
+  "id": "word-tsena",
+  "languageId": "ru",
+  "text": "цена",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "cena"
+    },
+    {
+      "system": "stress",
+      "value": "цена́"
+    },
+    {
+      "system": "ipa",
+      "value": "[tsɨˈna]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "цена",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

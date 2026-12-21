@@ -1,0 +1,33 @@
+{
+  "id": "vowels-length-e03",
+  "languageId": "de",
+  "text": "Staat",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ʃtaːt]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Staat",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

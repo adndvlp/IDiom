@@ -1,0 +1,54 @@
+{
+  "expressionId": "intro-name",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Me llamo Anna. ¿Y tú?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "a mí",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "llaman",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "Anna",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s8"
+      ],
+      "text": "y / en cambio",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s10"
+      ],
+      "text": "a ti",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "Sujeto humano inespecífico no expreso: «(ellos) llaman».",
+      "kind": "implicit"
+    },
+    {
+      "segmentIds": [],
+      "text": "La pregunta anterior se recupera por contexto.",
+      "kind": "implicit"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "expressionId": "noun-suffixes-e04",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "profesor",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "profesor",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈleːʁɐ]",
+      "note": "Vocal central de r reducida.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "expressionId": "ask-name-formal",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¿Cómo se llama?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cómo",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3",
+        "s5"
+      ],
+      "text": "se llama",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "usted / ustedes",
+      "kind": "function"
+    }
+  ]
+}

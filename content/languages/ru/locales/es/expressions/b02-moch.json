@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-moch",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "poder",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "poder",
+      "kind": "meaning"
+    }
+  ]
+}

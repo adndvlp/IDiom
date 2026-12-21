@@ -1,0 +1,25 @@
+{
+  "expressionId": "vowels-front-rounded-e03",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "cueva",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cueva",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈhøːlə]",
+      "note": "Posición anterior de e cerrada con labios redondeados; mantén la vocal.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

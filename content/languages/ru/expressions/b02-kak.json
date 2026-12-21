@@ -1,0 +1,42 @@
+{
+  "id": "b02-kak",
+  "languageId": "ru",
+  "text": "как",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "kak"
+    },
+    {
+      "system": "stress",
+      "value": "как"
+    },
+    {
+      "system": "ipa",
+      "value": "[kak]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "как",
+      "kind": "word",
+      "pos": "adverb",
+      "features": {
+        "interrogative": "yes"
+      },
+      "lemmaId": "question-words"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

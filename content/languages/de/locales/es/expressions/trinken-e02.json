@@ -1,0 +1,25 @@
+{
+  "expressionId": "trinken-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "bebe",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "bebe(n)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[tʁɪŋkt]",
+      "note": "La referencia usa una r posterior; otras realizaciones estándar son posibles.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

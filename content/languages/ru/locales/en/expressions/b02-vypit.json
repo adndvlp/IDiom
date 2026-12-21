@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-vypit",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "drink up",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "drink up",
+      "kind": "meaning"
+    }
+  ]
+}

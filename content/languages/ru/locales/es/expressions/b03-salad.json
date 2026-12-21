@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-salad",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ensalada",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ensalada",
+      "kind": "meaning"
+    }
+  ]
+}

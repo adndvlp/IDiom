@@ -1,0 +1,24 @@
+{
+  "expressionId": "rue",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "street",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "street",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Keep the tongue in the “ee” position and round the lips."
+    },
+    {
+      "text": "Bring the back of the tongue near the uvula, without tapping the tip."
+    }
+  ]
+}

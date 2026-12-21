@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-avoir-nous",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "we have",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "we",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "have",
+      "kind": "meaning"
+    }
+  ]
+}

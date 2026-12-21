@@ -1,0 +1,24 @@
+{
+  "id": "text-a1-notice-x01",
+  "expressionIds": [
+    "text-a1-notice-e01",
+    "text-a1-notice-e02",
+    "text-a1-notice-e03",
+    "text-a1-notice-e04"
+  ],
+  "prerequisiteIds": [
+    "dialogues-overview",
+    "ask-time",
+    "clock-formal",
+    "prices",
+    "imperative",
+    "vocab-days-months"
+  ],
+  "sourceIds": [
+    "goethe-b02-a1",
+    "goethe-b02-daily",
+    "goethe-b02-practice",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

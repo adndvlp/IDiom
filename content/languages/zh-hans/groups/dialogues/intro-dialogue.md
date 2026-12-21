@@ -3,7 +3,11 @@ id: intro-dialogue
 languageId: zh-hans
 groupId: dialogues
 kind: dialogue
-status: draft
+status: published
+review:
+  reviewer: Revisión con IA
+  date: '2026-12-21'
+  evidence: specs/verification/P11-revision-ia-B01.md
 conceptIds:
 - zh-hans/dialogues/intro-dialogue
 prerequisites:

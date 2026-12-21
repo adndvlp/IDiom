@@ -1,0 +1,36 @@
+{
+  "id": "b13-number-52",
+  "languageId": "fr",
+  "text": "cinquante-deux",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/sɛ̃kɑ̃tdø/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "cinquante-deux",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "52"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

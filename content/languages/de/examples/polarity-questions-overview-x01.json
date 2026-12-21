@@ -1,0 +1,16 @@
+{
+  "id": "polarity-questions-overview-x01",
+  "expressionIds": [
+    "intro-ask-residence"
+  ],
+  "prerequisiteIds": [
+    "verb-second"
+  ],
+  "sourceIds": [
+    "ids-negation",
+    "ids-word-order",
+    "ids-interaction",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

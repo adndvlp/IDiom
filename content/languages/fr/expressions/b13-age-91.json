@@ -1,0 +1,86 @@
+{
+  "id": "b13-age-91",
+  "languageId": "fr",
+  "text": "J’ai quatre-vingt-onze ans.",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ʒe katʁəvɛ̃ɔ̃z ɑ̃/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "J’",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "role": "subject"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "ai",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      }
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "quatre-vingt-onze",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "91"
+      }
+    },
+    {
+      "id": "s5",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s6",
+      "text": "ans",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "plural"
+      }
+    },
+    {
+      "id": "s7",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa",
+    "utexas-age"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

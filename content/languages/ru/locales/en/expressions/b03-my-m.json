@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-my-m",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "my",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "my",
+      "kind": "function"
+    }
+  ]
+}

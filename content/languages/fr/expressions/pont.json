@@ -1,0 +1,33 @@
+{
+  "id": "pont",
+  "languageId": "fr",
+  "text": "pont",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/pɔ̃/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "pont",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

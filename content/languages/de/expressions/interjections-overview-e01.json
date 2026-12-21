@@ -1,0 +1,36 @@
+{
+  "id": "interjections-overview-e01",
+  "languageId": "de",
+  "text": "Danke!",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈdaŋkə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Danke",
+      "kind": "word",
+      "pos": "interjection"
+    },
+    {
+      "id": "s2",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-interaction",
+    "goethe-a1-speaking",
+    "goethe-a1-formulas",
+    "goethe-pronunciation",
+    "goethe-exams"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

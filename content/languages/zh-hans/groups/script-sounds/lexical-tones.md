@@ -3,7 +3,11 @@ id: lexical-tones
 languageId: zh-hans
 groupId: script-sounds
 kind: sound
-status: draft
+status: published
+review:
+  reviewer: Revisión con IA
+  date: '2026-12-21'
+  evidence: specs/verification/P11-revision-ia-B01.md
 conceptIds:
 - zh-hans/script-sounds/lexical-tones
 prerequisites:

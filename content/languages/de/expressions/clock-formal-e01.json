@@ -1,0 +1,45 @@
+{
+  "id": "clock-formal-e01",
+  "languageId": "de",
+  "text": "acht Uhr",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[axt uːɐ̯]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "acht",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Uhr",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-cardinal",
+    "rat-orthography-2024",
+    "goethe-b02-practice",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

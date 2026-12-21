@@ -1,0 +1,88 @@
+{
+  "id": "b12-livre-grand",
+  "languageId": "fr",
+  "text": "Le livre est grand.",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/lə livʁ ɛ ɡʁɑ̃/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Le",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "definiteness": "definite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "livre",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "est",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "grand",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s8",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-pronouns",
+    "oqlf-ipa",
+    "utexas-etre"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

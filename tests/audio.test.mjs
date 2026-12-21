@@ -20,6 +20,17 @@ test('solo admite voces locales exactas o variantes compatibles declaradas', () 
   assert.deepEqual(eligibleVoices(voices, 'zh-Hant', 'Hant', ['zh-TW']).map(({voiceURI}) => voiceURI), ['tw']);
 });
 
+test('las voces en línea solo entran con consentimiento y después de las locales', () => {
+  const voices = [
+    {lang: 'zh-CN', voiceURI: 'online', localService: false},
+    {lang: 'zh-CN', voiceURI: 'local', localService: true},
+    {lang: 'en-US', voiceURI: 'online-en', localService: false},
+  ];
+  assert.deepEqual(eligibleVoices(voices, 'zh-Hans', 'Hans', ['zh-CN']).map(({voiceURI}) => voiceURI), ['local']);
+  assert.deepEqual(eligibleVoices(voices, 'zh-Hans', 'Hans', ['zh-CN'], {online: true}).map(({voiceURI}) => voiceURI),
+    ['local', 'online']);
+});
+
 const file = {kind: 'file', url: '/media/test.wav', lang: 'es', origin: 'recorded'};
 const device = {kind: 'device', voice: {lang: 'es-MX'}, text: 'Muestra'};
 

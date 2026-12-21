@@ -1,0 +1,16 @@
+{
+  "expressionId": "noel",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Navidad",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Navidad",
+      "kind": "meaning"
+    }
+  ]
+}

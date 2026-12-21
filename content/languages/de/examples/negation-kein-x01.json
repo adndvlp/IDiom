@@ -1,0 +1,19 @@
+{
+  "id": "negation-kein-x01",
+  "expressionIds": [
+    "negation-kein-e01"
+  ],
+  "prerequisiteIds": [
+    "polarity-questions-overview",
+    "kein-determiner",
+    "negation-nicht"
+  ],
+  "sourceIds": [
+    "ids-negation",
+    "ids-b02-negation",
+    "ids-b02-questions",
+    "ids-word-order",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

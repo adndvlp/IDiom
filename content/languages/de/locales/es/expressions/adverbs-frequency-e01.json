@@ -1,0 +1,25 @@
+{
+  "expressionId": "adverbs-frequency-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "siempre",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "siempre",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈɪmɐ]",
+      "note": "Vocal central de r reducida.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

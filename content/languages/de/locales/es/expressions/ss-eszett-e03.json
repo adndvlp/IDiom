@@ -1,0 +1,25 @@
+{
+  "expressionId": "ss-eszett-e03",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "saber",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "saber",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈvɪsən]",
+      "note": "Vocal central átona breve.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

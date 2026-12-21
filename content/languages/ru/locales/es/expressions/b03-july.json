@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-july",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "julio",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "julio",
+      "kind": "meaning"
+    }
+  ]
+}

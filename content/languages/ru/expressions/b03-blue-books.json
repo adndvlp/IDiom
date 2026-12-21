@@ -1,0 +1,81 @@
+{
+  "id": "b03-blue-books",
+  "languageId": "ru",
+  "text": "Синие книги",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Sinie knigi"
+    },
+    {
+      "system": "stress",
+      "value": "Си́ние кни́ги"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈsʲinʲɪjɪ ˈknʲiɡʲɪ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈsʲinʲɪjɪ]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈknʲiɡʲɪ]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Синие",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nom",
+        "number": "pl",
+        "lemma": "синий"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "книги",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "pl",
+        "animacy": "inan",
+        "lemma": "книги"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-accusative-animacy",
+    "gramota-morphology-noun",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-animate",
+    "mn-case-usage",
+    "mn-curricular-scope",
+    "mn-declension-charts",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

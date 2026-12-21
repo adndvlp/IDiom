@@ -1,0 +1,43 @@
+{
+  "id": "b03-us-acc",
+  "languageId": "ru",
+  "text": "нас",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "nas"
+    },
+    {
+      "system": "stress",
+      "value": "нас"
+    },
+    {
+      "system": "ipa",
+      "value": "[nas]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "нас",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "acc",
+        "person": "1",
+        "number": "pl"
+      },
+      "lemmaId": "first-person-plural"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-case-usage",
+    "mn-phone-noun"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

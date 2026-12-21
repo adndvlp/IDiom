@@ -1,0 +1,92 @@
+{
+  "id": "b13-livre-ici",
+  "languageId": "fr",
+  "text": "Le livre est ici.",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/lə livʁ ɛt isi/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Le",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "definiteness": "definite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "livre",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "est",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "mood": "indicative",
+        "tense": "present",
+        "verbForm": "finite"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "ici",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s8",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-nouns",
+    "utexas-gender",
+    "academy-personne",
+    "oqlf-ipa",
+    "utexas-determiners",
+    "utexas-definite",
+    "utexas-indefinite",
+    "oqlf-elision",
+    "oqlf-liaison-required",
+    "utexas-subjects",
+    "utexas-verbs",
+    "utexas-cest"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

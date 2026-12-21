@@ -1,0 +1,21 @@
+{
+  "expressionId": "jeune",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "joven",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "joven",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Redondea los labios; cambia la abertura de la lengua y mandíbula."
+    }
+  ]
+}

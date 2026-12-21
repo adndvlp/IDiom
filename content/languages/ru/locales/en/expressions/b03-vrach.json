@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-vrach",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "doctor",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "doctor",
+      "kind": "meaning"
+    }
+  ]
+}

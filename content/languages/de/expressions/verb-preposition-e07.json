@@ -1,0 +1,122 @@
+{
+  "id": "verb-preposition-e07",
+  "languageId": "de",
+  "text": "Ich nehme an dem Kurs teil.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ɪç ˈneːmə an deːm kʊʁs taɪ̯l]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Ich",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "case": "nominative"
+      },
+      "lemmaId": "first-person-singular"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "nehme",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "verb-form": "finite",
+        "tense": "present",
+        "mood": "indicative"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "an",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "function": "verb-complement"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "dem",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "case": "dative",
+        "number": "singular",
+        "gender": "masculine",
+        "definiteness": "definite"
+      }
+    },
+    {
+      "id": "s8",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s9",
+      "text": "Kurs",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "case": "dative"
+      }
+    },
+    {
+      "id": "s10",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s11",
+      "text": "teil",
+      "kind": "word",
+      "pos": "particle",
+      "features": {
+        "function": "separable-prefix"
+      }
+    },
+    {
+      "id": "s12",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-object",
+    "ids-b03-dative",
+    "ids-b03-prefix",
+    "ids-b03-prep-fixed",
+    "ids-b03-reflexive",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

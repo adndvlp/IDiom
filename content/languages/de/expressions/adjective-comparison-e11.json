@@ -1,0 +1,34 @@
+{
+  "id": "adjective-comparison-e11",
+  "languageId": "de",
+  "text": "größer",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈɡʁøːsɐ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "größer",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "degree": "comparative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-adjective",
+    "ids-b03-weak-strong",
+    "ids-b03-mixed",
+    "ids-b03-comparison",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

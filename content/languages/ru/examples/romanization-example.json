@@ -1,0 +1,19 @@
+{
+  "id": "romanization-example",
+  "expressionIds": [
+    "word-moloko",
+    "word-chaj"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "cyrillic-alphabet"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "bucknell-pronunciation",
+    "cornell-grammar",
+    "cornell-location",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

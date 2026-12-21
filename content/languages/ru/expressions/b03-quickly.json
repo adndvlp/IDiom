@@ -1,0 +1,38 @@
+{
+  "id": "b03-quickly",
+  "languageId": "ru",
+  "text": "быстро",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "bystro"
+    },
+    {
+      "system": "stress",
+      "value": "бы́стро"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈbɨstrə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "быстро",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

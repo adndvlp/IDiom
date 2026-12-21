@@ -1,0 +1,36 @@
+{
+  "id": "b13-number-82",
+  "languageId": "fr",
+  "text": "quatre-vingt-deux",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/katʁəvɛ̃dø/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "quatre-vingt-deux",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "82"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

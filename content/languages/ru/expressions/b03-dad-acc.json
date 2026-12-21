@@ -1,0 +1,47 @@
+{
+  "id": "b03-dad-acc",
+  "languageId": "ru",
+  "text": "папу",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "papu"
+    },
+    {
+      "system": "stress",
+      "value": "па́пу"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈpapʊ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "папу",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "acc",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "anim",
+        "lemma": "папа"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-accusative-animacy",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-animate",
+    "mn-case-usage",
+    "mn-declension-charts"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

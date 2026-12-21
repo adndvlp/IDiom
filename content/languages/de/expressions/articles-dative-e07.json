@@ -1,0 +1,35 @@
+{
+  "id": "articles-dative-e07",
+  "languageId": "de",
+  "text": "keiner",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈkaɪ̯nɐ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "keiner",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "dative",
+        "number": "singular",
+        "gender": "feminine"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-articles",
+    "ids-b03-dem-determiner",
+    "ids-b03-pronouns",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

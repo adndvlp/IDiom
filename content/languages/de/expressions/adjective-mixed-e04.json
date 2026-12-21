@@ -1,0 +1,72 @@
+{
+  "id": "adjective-mixed-e04",
+  "languageId": "de",
+  "text": "eine kleine Lampe",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈaɪ̯nə ˈklaɪ̯nə ˈlampə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "eine",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "feminine",
+        "number": "singular",
+        "case": "nominative",
+        "definiteness": "indefinite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "kleine",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nominative",
+        "number": "singular",
+        "gender": "feminine",
+        "degree": "positive",
+        "declension": "mixed",
+        "function": "attributive"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "Lampe",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular",
+        "case": "nominative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-adjective",
+    "ids-b03-weak-strong",
+    "ids-b03-mixed",
+    "ids-b03-comparison",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

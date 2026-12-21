@@ -1,0 +1,19 @@
+{
+  "id": "indeclinable-nouns-example-2",
+  "expressionIds": [
+    "b02-p-in-cafe",
+    "b02-p-to-metro"
+  ],
+  "prerequisiteIds": [
+    "nouns-overview"
+  ],
+  "sourceIds": [
+    "gramota-coffee",
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index",
+    "mn-noun-plural"
+  ],
+  "revision": 1
+}

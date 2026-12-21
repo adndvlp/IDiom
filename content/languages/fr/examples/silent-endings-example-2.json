@@ -1,0 +1,19 @@
+{
+  "id": "silent-endings-example-2",
+  "expressionIds": [
+    "sac",
+    "avec",
+    "hiver",
+    "parler"
+  ],
+  "prerequisiteIds": [
+    "grapheme-clusters"
+  ],
+  "sourceIds": [
+    "tv5-final",
+    "tv5-verb-final",
+    "tv5-liaison",
+    "oqlf-ipa"
+  ],
+  "revision": 1
+}

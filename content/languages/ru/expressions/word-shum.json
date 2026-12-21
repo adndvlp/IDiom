@@ -1,0 +1,41 @@
+{
+  "id": "word-shum",
+  "languageId": "ru",
+  "text": "шум",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "šum"
+    },
+    {
+      "system": "stress",
+      "value": "шум"
+    },
+    {
+      "system": "ipa",
+      "value": "[ʂum]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "шум",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-street",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "street",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "street",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "exampleId": "weather-expressions-x01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "¿Cómo está el tiempo? / Hoy llueve.",
+  "explanation": "Wie ist das Wetter? Es ist kalt. Es sind zwanzig Grad. No se omite es como en español. Heute y morgen sitúan el momento; si ocupan el primer campo, el verbo precede al sujeto."
+}

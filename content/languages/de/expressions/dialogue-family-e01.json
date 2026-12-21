@@ -1,0 +1,76 @@
+{
+  "id": "dialogue-family-e01",
+  "languageId": "de",
+  "text": "Hast du Geschwister?",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[hast duː ɡəˈʃvɪstɐ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Hast",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "tense": "present",
+        "verb-form": "finite",
+        "mood": "indicative"
+      },
+      "lemmaId": "haben"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "du",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "case": "nominative",
+        "politeness": "informal"
+      },
+      "lemmaId": "second-person-singular"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "Geschwister",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "number": "plural",
+        "case": "accusative"
+      }
+    },
+    {
+      "id": "s6",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b02-a1",
+    "goethe-b02-daily",
+    "goethe-b02-practice",
+    "goethe-pronunciation"
+  ],
+  "register": "informal",
+  "synthesis": null
+}

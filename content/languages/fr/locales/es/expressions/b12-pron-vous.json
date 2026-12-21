@@ -1,0 +1,21 @@
+{
+  "expressionId": "b12-pron-vous",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "usted / ustedes / vosotros",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "usted / ustedes / vosotros",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Forma de cita; normalmente acompaña a un verbo."
+    }
+  ]
+}

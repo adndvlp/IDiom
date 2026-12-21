@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-w",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "letra W",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letra W",
+      "kind": "meaning"
+    }
+  ]
+}

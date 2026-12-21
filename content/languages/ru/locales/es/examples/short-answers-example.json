@@ -1,0 +1,8 @@
+{
+  "exampleId": "short-answers-example",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Ejemplo: Вы понимаете? / Нет, не понимаю. / Повторите, пожалуйста. / Понятно.",
+  "explanation": "Turnos A, B, B, B (después de que A repita). La segunda persona cortés se usa para pedir aclaración."
+}

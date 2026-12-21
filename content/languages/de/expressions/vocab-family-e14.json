@@ -1,0 +1,86 @@
+{
+  "id": "vocab-family-e14",
+  "languageId": "de",
+  "text": "Meine Eltern wohnen hier.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈmaɪ̯nə ˈɛltɐn ˈvoːnən hiːɐ̯]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Meine",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nominative",
+        "number": "plural",
+        "possessor-person": "1",
+        "possessor-number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Eltern",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "number": "plural",
+        "case": "nominative"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "wohnen",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verb-form": "finite",
+        "tense": "present",
+        "mood": "indicative",
+        "person": "3",
+        "number": "plural"
+      },
+      "lemmaId": "wohnen"
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "hier",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s8",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b02-a1",
+    "goethe-b02-daily",
+    "ids-b02-plural",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "give-name-example-2",
+  "expressionIds": [
+    "ask-name-informal",
+    "name-camille",
+    "nice-m"
+  ],
+  "prerequisiteIds": [
+    "ask-name"
+  ],
+  "sourceIds": [
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "oqlf-ipa"
+  ],
+  "revision": 1
+}

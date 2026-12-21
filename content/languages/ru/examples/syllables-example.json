@@ -1,0 +1,16 @@
+{
+  "id": "syllables-example",
+  "expressionIds": [
+    "word-maj",
+    "word-okno"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "vowel-letters"
+  ],
+  "sourceIds": [
+    "bucknell-pronunciation",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

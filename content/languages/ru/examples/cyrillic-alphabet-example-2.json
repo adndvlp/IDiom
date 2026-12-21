@@ -1,0 +1,17 @@
+{
+  "id": "cyrillic-alphabet-example-2",
+  "expressionIds": [
+    "word-yolka",
+    "word-semsoftya"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview"
+  ],
+  "sourceIds": [
+    "bucknell-pronunciation",
+    "cornell-alphabet",
+    "gramota-yo",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

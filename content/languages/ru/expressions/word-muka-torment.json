@@ -1,0 +1,42 @@
+{
+  "id": "word-muka-torment",
+  "languageId": "ru",
+  "text": "мука",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "muka"
+    },
+    {
+      "system": "stress",
+      "value": "му́ка"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈmukə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "мука",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation",
+    "gramota-homographs"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

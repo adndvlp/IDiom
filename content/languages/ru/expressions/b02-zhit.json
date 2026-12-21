@@ -1,0 +1,44 @@
+{
+  "id": "b02-zhit",
+  "languageId": "ru",
+  "text": "жить",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "žitʹ"
+    },
+    {
+      "system": "stress",
+      "value": "жить"
+    },
+    {
+      "system": "ipa",
+      "value": "[ʐɨtʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "жить",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "inf",
+        "aspect": "impf",
+        "lemma": "жить"
+      },
+      "lemmaId": "live-study-work"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-location",
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

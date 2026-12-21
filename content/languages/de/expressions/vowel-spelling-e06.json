@@ -1,0 +1,36 @@
+{
+  "id": "vowel-spelling-e06",
+  "languageId": "de",
+  "text": "Bann",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ban]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Bann",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-b03-long",
+    "rat-b03-short",
+    "rat-b03-ss",
+    "ids-b03-stress",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

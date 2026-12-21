@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-which-order",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "which (in a series)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "which (in a series)",
+      "kind": "function"
+    }
+  ]
+}

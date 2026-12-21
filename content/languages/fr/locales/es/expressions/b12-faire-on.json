@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-faire-on",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "se hace / hacemos",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "uno / se / nosotros",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "hace",
+      "kind": "meaning"
+    }
+  ]
+}

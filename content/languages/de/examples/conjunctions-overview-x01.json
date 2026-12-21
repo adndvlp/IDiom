@@ -1,0 +1,15 @@
+{
+  "id": "conjunctions-overview-x01",
+  "expressionIds": [
+    "conjunctions-overview-e01"
+  ],
+  "prerequisiteIds": [
+    "verb-second"
+  ],
+  "sourceIds": [
+    "ids-b02-coordination",
+    "rat-punctuation",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,33 @@
+{
+  "id": "numbers-tens-e12",
+  "languageId": "de",
+  "text": "neunundneunzig",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈnɔʏ̯nʊntˌnɔʏ̯nt͡sɪç]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "neunundneunzig",
+      "kind": "word",
+      "pos": "numeral"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-cardinal",
+    "rat-orthography-2024",
+    "goethe-exams",
+    "goethe-a1-speaking",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

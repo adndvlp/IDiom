@@ -1,0 +1,25 @@
+{
+  "expressionId": "alphabet-e03",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "letter C",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letter C",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[t͡seː]",
+      "note": "Start with t and release directly into s, as one sound.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

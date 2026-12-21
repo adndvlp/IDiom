@@ -1,0 +1,21 @@
+{
+  "expressionId": "b13-inf-boire",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "to drink",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "drink",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "The spelling oi is pronounced /wa/."
+    }
+  ]
+}

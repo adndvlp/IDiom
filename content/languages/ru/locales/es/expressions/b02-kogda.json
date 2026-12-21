@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-kogda",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "cuándo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cuándo",
+      "kind": "meaning"
+    }
+  ]
+}

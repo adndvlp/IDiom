@@ -1,0 +1,18 @@
+{
+  "id": "cases-overview-x01",
+  "expressionIds": [
+    "cases-overview-e01"
+  ],
+  "prerequisiteIds": [
+    "noun-gender"
+  ],
+  "sourceIds": [
+    "ids-case-inflection",
+    "ids-subject",
+    "ids-predicative",
+    "ids-articles",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

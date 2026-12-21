@@ -1,0 +1,39 @@
+{
+  "expressionId": "man-pronoun-e04",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Eso le ayuda a uno.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "eso, esto",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "ayuda",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "a uno",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈaɪ̯nəm]",
+      "note": "Desliza de a a i en una sílaba.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

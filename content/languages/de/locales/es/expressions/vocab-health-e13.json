@@ -1,0 +1,25 @@
+{
+  "expressionId": "vocab-health-e13",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "resfriado nasal",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "resfriado nasal",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈʃnʊp͡fən]",
+      "note": "Une p y f sin vocal intermedia.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

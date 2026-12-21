@@ -1,0 +1,60 @@
+{
+  "id": "b13-excuse-moi",
+  "languageId": "fr",
+  "text": "Excuse-moi.",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ɛkskyz mwa/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1-a",
+      "text": "Excuse",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "mood": "imperative",
+        "verbForm": "finite"
+      }
+    },
+    {
+      "id": "s1-h",
+      "text": "-",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s1-b",
+      "text": "moi",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "singular",
+        "role": "object"
+      }
+    },
+    {
+      "id": "s2",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "fei-a1",
+    "fei-a1-advice",
+    "tv5-greetings",
+    "tv5-repetition",
+    "oqlf-ipa",
+    "academy-merci",
+    "academy-pardon"
+  ],
+  "revision": 1,
+  "register": "informal",
+  "synthesis": null
+}

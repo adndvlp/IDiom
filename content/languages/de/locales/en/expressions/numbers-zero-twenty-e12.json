@@ -1,0 +1,16 @@
+{
+  "expressionId": "numbers-zero-twenty-e12",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "eleven",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "eleven",
+      "kind": "meaning"
+    }
+  ]
+}

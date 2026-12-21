@@ -1,0 +1,53 @@
+{
+  "expressionId": "apology-e02",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Excuse me, what's your name?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "excuse, apology",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "how",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s6"
+      ],
+      "text": "be called",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s8"
+      ],
+      "text": "you (formal)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɛntˈʃʊldɪɡʊŋ]",
+      "note": "Use the sh sound; do not insert a t or a vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[viː]",
+      "note": "Sustain the marked vowel; avoid turning it into two syllables.",
+      "segmentIds": [
+        "s4"
+      ]
+    }
+  ]
+}

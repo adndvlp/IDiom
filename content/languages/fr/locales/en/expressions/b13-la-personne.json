@@ -1,0 +1,23 @@
+{
+  "expressionId": "b13-la-personne",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "the person",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "the",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "person",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-kuda",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "adónde",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "adónde",
+      "kind": "meaning"
+    }
+  ]
+}

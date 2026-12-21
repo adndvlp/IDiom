@@ -1,0 +1,17 @@
+{
+  "id": "vowel-y-i-example-2",
+  "expressionIds": [
+    "word-my",
+    "word-mi"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "palatalization",
+    "vowel-letters"
+  ],
+  "sourceIds": [
+    "bucknell-pronunciation",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

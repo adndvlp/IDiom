@@ -1,0 +1,32 @@
+{
+  "id": "poison",
+  "languageId": "fr",
+  "text": "poison",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/pwazɔ̃/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "poison",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-consonants"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

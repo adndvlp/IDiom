@@ -1,0 +1,18 @@
+{
+  "id": "vocab-identity-x03",
+  "expressionIds": [
+    "reply-origin-e03"
+  ],
+  "prerequisiteIds": [
+    "thematic-vocabulary-overview",
+    "give-residence",
+    "reply-origin"
+  ],
+  "sourceIds": [
+    "goethe-exams",
+    "ids-nouns",
+    "rat-capitals",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

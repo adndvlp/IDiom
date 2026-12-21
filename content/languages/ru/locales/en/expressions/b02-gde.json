@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-gde",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "where",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "where",
+      "kind": "meaning"
+    }
+  ]
+}

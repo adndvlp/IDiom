@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-la-ecole",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "la escuela",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "la",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "escuela",
+      "kind": "meaning"
+    }
+  ]
+}

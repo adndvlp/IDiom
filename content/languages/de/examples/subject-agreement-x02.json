@@ -1,0 +1,20 @@
+{
+  "id": "subject-agreement-x02",
+  "expressionIds": [
+    "subject-agreement-e03"
+  ],
+  "prerequisiteIds": [
+    "sentences-overview",
+    "basic-sentence",
+    "verb-present-regular"
+  ],
+  "sourceIds": [
+    "ids-word-order",
+    "ids-subject",
+    "ids-verb-inflection",
+    "ids-predicative",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

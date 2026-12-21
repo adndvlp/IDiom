@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-big",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "big",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "big",
+      "kind": "meaning"
+    }
+  ]
+}

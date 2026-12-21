@@ -1,0 +1,25 @@
+{
+  "expressionId": "alphabet-e22",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "letra V",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letra V",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[faʊ̯]",
+      "note": "Desliza de a hacia u en una sola sílaba.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

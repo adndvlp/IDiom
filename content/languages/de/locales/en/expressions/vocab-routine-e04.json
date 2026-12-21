@@ -1,0 +1,25 @@
+{
+  "expressionId": "vocab-routine-e04",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "cook",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cook",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈkɔxən]",
+      "note": "Voiceless velar friction, like Scottish loch.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "expressionId": "aspiration-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "parque",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "parque",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[pʰaʁk]",
+      "note": "Suelta el aire tras el cierre sin añadir una vocal.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

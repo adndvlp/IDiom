@@ -1,0 +1,44 @@
+{
+  "id": "b03-new-f",
+  "languageId": "ru",
+  "text": "новая",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "novaja"
+    },
+    {
+      "system": "stress",
+      "value": "но́вая"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈnovəjə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "новая",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "lemma": "новый"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-accusative",
+    "mn-curricular-scope",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

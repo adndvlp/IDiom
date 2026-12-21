@@ -1,0 +1,42 @@
+{
+  "id": "b03-sleep",
+  "languageId": "ru",
+  "text": "спать",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "spatʹ"
+    },
+    {
+      "system": "stress",
+      "value": "спать"
+    },
+    {
+      "system": "ipa",
+      "value": "[spatʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "спать",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "inf",
+        "aspect": "ipf",
+        "lemma": "спать"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

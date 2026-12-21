@@ -1,0 +1,16 @@
+{
+  "expressionId": "chou",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "col",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "col",
+      "kind": "meaning"
+    }
+  ]
+}

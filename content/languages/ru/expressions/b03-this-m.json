@@ -1,0 +1,44 @@
+{
+  "id": "b03-this-m",
+  "languageId": "ru",
+  "text": "этот",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ètot"
+    },
+    {
+      "system": "stress",
+      "value": "э́тот"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈɛtət]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "этот",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "этот"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

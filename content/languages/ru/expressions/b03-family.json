@@ -1,0 +1,50 @@
+{
+  "id": "b03-family",
+  "languageId": "ru",
+  "text": "семья",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "semʹja"
+    },
+    {
+      "system": "stress",
+      "value": "семья́"
+    },
+    {
+      "system": "ipa",
+      "value": "[sʲɪmʲˈja]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "семья",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "inan",
+        "lemma": "семья"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-accusative-animacy",
+    "gramota-family-animacy",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-animate",
+    "mn-case-usage",
+    "mn-curricular-scope",
+    "mn-declension-charts",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

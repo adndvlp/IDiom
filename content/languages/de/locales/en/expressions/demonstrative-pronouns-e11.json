@@ -1,0 +1,25 @@
+{
+  "expressionId": "demonstrative-pronouns-e11",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "these",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "these",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈdiːzə]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

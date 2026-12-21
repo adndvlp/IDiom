@@ -1,0 +1,57 @@
+{
+  "id": "sein-present-e06",
+  "languageId": "de",
+  "text": "wir sind",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[viːɐ̯ zɪnt]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "wir",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "plural",
+        "case": "nominative"
+      },
+      "lemmaId": "first-person-plural"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "sind",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "number": "plural",
+        "tense": "present",
+        "verb-form": "finite",
+        "mood": "indicative",
+        "person": "1"
+      },
+      "lemmaId": "sein"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-verb-inflection",
+    "ids-valency",
+    "ids-word-order",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

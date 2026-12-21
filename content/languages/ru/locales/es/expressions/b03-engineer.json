@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-engineer",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ingeniero/a",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ingeniero/a",
+      "kind": "meaning"
+    }
+  ]
+}

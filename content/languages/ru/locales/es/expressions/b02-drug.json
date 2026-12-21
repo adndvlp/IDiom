@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-drug",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "amigo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "amigo",
+      "kind": "meaning"
+    }
+  ]
+}

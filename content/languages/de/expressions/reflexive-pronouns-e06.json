@@ -1,0 +1,36 @@
+{
+  "id": "reflexive-pronouns-e06",
+  "languageId": "de",
+  "text": "sich",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[zɪç]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "sich",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "dative",
+        "function": "reflexive"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-pronouns",
+    "ids-b03-personal",
+    "ids-b03-reflexive",
+    "ids-b03-indefinite",
+    "ids-b03-dem-pronoun",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,32 @@
+{
+  "expressionId": "modal-verbs-e16",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "he wants",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "he",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "want(s)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[eːɐ̯]",
+      "note": "Central vowel of vocalized r.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

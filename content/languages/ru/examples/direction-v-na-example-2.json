@@ -1,0 +1,20 @@
+{
+  "id": "direction-v-na-example-2",
+  "expressionIds": [
+    "b03-go-station",
+    "b03-go-home"
+  ],
+  "prerequisiteIds": [
+    "adpositions-overview",
+    "accusative-case"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-case-usage",
+    "mn-curricular-scope",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index"
+  ],
+  "revision": 1
+}

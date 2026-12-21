@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-tsena",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "price",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "price",
+      "kind": "meaning"
+    }
+  ]
+}

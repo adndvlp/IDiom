@@ -1,0 +1,30 @@
+{
+  "id": "yes-no-answers-e01",
+  "languageId": "de",
+  "text": "nein",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[naɪ̯n]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "nein",
+      "kind": "word",
+      "pos": "particle"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-negation",
+    "ids-word-order",
+    "ids-interaction",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

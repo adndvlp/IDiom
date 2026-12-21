@@ -1,0 +1,42 @@
+{
+  "id": "clock-colloquial-e01",
+  "languageId": "de",
+  "text": "halb acht",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[halp axt]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "halb",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "acht",
+      "kind": "word",
+      "pos": "numeral"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-cardinal",
+    "rat-orthography-2024",
+    "goethe-b03-a2",
+    "goethe-pronunciation",
+    "atlas-b03-clock"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

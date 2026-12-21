@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-ljudi",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "people",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "people",
+      "kind": "meaning"
+    }
+  ]
+}

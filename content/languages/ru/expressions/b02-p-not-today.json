@@ -1,0 +1,71 @@
+{
+  "id": "b02-p-not-today",
+  "languageId": "ru",
+  "text": "Не сегодня.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Ne segodnja."
+    },
+    {
+      "system": "stress",
+      "value": "Не сего́дня."
+    },
+    {
+      "system": "ipa",
+      "value": "[nʲɪ sʲɪˈvodʲnʲə]"
+    },
+    {
+      "system": "ipa",
+      "value": "[nʲɪ]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[sʲɪˈvodʲnʲə]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Не",
+      "kind": "word",
+      "pos": "particle",
+      "features": {
+        "function": "negation"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "сегодня",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

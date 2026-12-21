@@ -1,0 +1,78 @@
+{
+  "id": "greet-informal",
+  "languageId": "fr",
+  "text": "Salut, ça va ?",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/saly sava/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Salut",
+      "kind": "word",
+      "pos": "interjection"
+    },
+    {
+      "id": "s2",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "ça",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "role": "subject"
+      }
+    },
+    {
+      "id": "s5",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s6",
+      "text": "va",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      }
+    },
+    {
+      "id": "s7",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s8",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "informal",
+  "synthesis": null
+}

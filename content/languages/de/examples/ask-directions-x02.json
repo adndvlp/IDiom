@@ -1,0 +1,19 @@
+{
+  "id": "ask-directions-x02",
+  "expressionIds": [
+    "ask-directions-e08"
+  ],
+  "prerequisiteIds": [
+    "daily-expressions-overview",
+    "vocab-city",
+    "prepositions-two-way",
+    "imperative"
+  ],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "ids-b03-two-way",
+    "ids-b03-dative",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

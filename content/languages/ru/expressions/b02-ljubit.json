@@ -1,0 +1,45 @@
+{
+  "id": "b02-ljubit",
+  "languageId": "ru",
+  "text": "любить",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ljubitʹ"
+    },
+    {
+      "system": "stress",
+      "value": "люби́ть"
+    },
+    {
+      "system": "ipa",
+      "value": "[lʲʊˈbʲitʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "любить",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "inf",
+        "aspect": "impf",
+        "lemma": "любить"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-like-government",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-conjugation",
+    "tufs-likes"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

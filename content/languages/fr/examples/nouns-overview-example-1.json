@@ -1,0 +1,24 @@
+{
+  "id": "nouns-overview-example-1",
+  "expressionIds": [
+    "b13-une-personne",
+    "b13-un-livre",
+    "b13-une-table",
+    "b13-des-personnes",
+    "b13-des-livres",
+    "b13-des-tables"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "utexas-nouns",
+    "utexas-gender",
+    "academy-personne",
+    "oqlf-ipa",
+    "utexas-determiners",
+    "utexas-definite",
+    "utexas-indefinite",
+    "oqlf-elision",
+    "oqlf-liaison-required"
+  ],
+  "revision": 1
+}

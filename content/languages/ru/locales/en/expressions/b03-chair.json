@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-chair",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "chair",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "chair",
+      "kind": "meaning"
+    }
+  ]
+}

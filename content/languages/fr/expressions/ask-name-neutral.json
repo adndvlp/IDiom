@@ -1,0 +1,86 @@
+{
+  "id": "ask-name-neutral",
+  "languageId": "fr",
+  "text": "Comment tu t’appelles ?",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/kɔmɑ̃ ty tapɛl/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Comment",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "tu",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "role": "subject"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "t’",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "role": "reflexive"
+      }
+    },
+    {
+      "id": "s6",
+      "text": "appelles",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      }
+    },
+    {
+      "id": "s7",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s8",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "informal",
+  "synthesis": null
+}

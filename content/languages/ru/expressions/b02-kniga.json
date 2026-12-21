@@ -1,0 +1,46 @@
+{
+  "id": "b02-kniga",
+  "languageId": "ru",
+  "text": "книга",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "kniga"
+    },
+    {
+      "system": "stress",
+      "value": "кни́га"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈknʲiɡə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "книга",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "inan"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-declension",
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index",
+    "mn-noun-plural"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

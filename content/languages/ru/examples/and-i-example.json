@@ -1,0 +1,15 @@
+{
+  "id": "and-i-example",
+  "expressionIds": [
+    "b03-book-and-table"
+  ],
+  "prerequisiteIds": [
+    "conjunctions-overview"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-conjunctions",
+    "mn-index"
+  ],
+  "revision": 1
+}

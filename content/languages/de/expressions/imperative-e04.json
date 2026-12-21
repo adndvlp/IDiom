@@ -1,0 +1,41 @@
+{
+  "id": "imperative-e04",
+  "languageId": "de",
+  "text": "Iss!",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ɪs]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Iss",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "mood": "imperative",
+        "verb-form": "finite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-present",
+    "ids-b02-imperative",
+    "ids-b02-imperative-forms",
+    "goethe-pronunciation"
+  ],
+  "register": "informal",
+  "synthesis": null
+}

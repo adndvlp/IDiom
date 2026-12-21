@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-sejchas",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ahora",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ahora",
+      "kind": "meaning"
+    }
+  ]
+}

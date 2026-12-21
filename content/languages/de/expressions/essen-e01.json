@@ -1,0 +1,36 @@
+{
+  "id": "essen-e01",
+  "languageId": "de",
+  "text": "essen",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈɛsən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "essen",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verb-form": "infinitive"
+      },
+      "lemmaId": "essen"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-verb-inflection",
+    "ids-valency",
+    "ids-word-order",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

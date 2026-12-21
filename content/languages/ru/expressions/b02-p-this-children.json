@@ -1,0 +1,77 @@
+{
+  "id": "b02-p-this-children",
+  "languageId": "ru",
+  "text": "Это дети.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Èto deti."
+    },
+    {
+      "system": "stress",
+      "value": "Э́то де́ти."
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈɛtə ˈdʲetʲɪ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈɛtə]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈdʲetʲɪ]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Это",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "function": "identification"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "дети",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "number": "pl",
+        "animacy": "anim",
+        "function": "nominal-predicate"
+      }
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

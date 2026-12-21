@@ -1,0 +1,126 @@
+{
+  "id": "sein-present-e11",
+  "languageId": "de",
+  "text": "Wir sind hier. Ihr seid hier.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[viːɐ̯ zɪnt hiːɐ̯ iːɐ̯ zaɪ̯t hiːɐ̯]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Wir",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "plural",
+        "case": "nominative"
+      },
+      "lemmaId": "first-person-plural"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "sind",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "number": "plural",
+        "tense": "present",
+        "verb-form": "finite",
+        "mood": "indicative",
+        "person": "1"
+      },
+      "lemmaId": "sein"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "hier",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s6",
+      "text": ".",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s7",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s8",
+      "text": "Ihr",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "2",
+        "number": "plural",
+        "case": "nominative",
+        "politeness": "informal"
+      },
+      "lemmaId": "second-person-plural"
+    },
+    {
+      "id": "s9",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s10",
+      "text": "seid",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "2",
+        "number": "plural",
+        "tense": "present",
+        "verb-form": "finite",
+        "mood": "indicative"
+      },
+      "lemmaId": "sein"
+    },
+    {
+      "id": "s11",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s12",
+      "text": "hier",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s13",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-verb-inflection",
+    "ids-valency",
+    "ids-word-order",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "register": "informal",
+  "synthesis": null
+}

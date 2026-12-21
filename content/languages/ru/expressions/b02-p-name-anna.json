@@ -1,0 +1,103 @@
+{
+  "id": "b02-p-name-anna",
+  "languageId": "ru",
+  "text": "Это Анна Сергеевна.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Èto Anna Sergeevna."
+    },
+    {
+      "system": "stress",
+      "value": "Э́то А́нна Серге́евна."
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈɛtə ˈanːə sʲɪrˈɡʲejɪvnə]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈɛtə]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈanːə]",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[sʲɪrˈɡʲejɪvnə]",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Это",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "function": "identification"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Анна",
+      "kind": "word",
+      "pos": "proper-noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "Сергеевна",
+      "kind": "word",
+      "pos": "proper-noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg"
+      }
+    },
+    {
+      "id": "s6",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-patronymics",
+    "gramota-morphology-noun",
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

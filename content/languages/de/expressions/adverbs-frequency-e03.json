@@ -1,0 +1,29 @@
+{
+  "id": "adverbs-frequency-e03",
+  "languageId": "de",
+  "text": "manchmal",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈmançmaːl]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "manchmal",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-adverbs",
+    "ids-b02-adjectives",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

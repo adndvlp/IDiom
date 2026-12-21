@@ -1,0 +1,18 @@
+{
+  "id": "consonants-example-3",
+  "expressionIds": [
+    "main",
+    "nid",
+    "agneau"
+  ],
+  "prerequisiteIds": [
+    "ipa-basics"
+  ],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-consonants",
+    "oqlf-vowels",
+    "oqlf-articulation"
+  ],
+  "revision": 1
+}

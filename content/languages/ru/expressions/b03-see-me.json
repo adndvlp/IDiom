@@ -1,0 +1,108 @@
+{
+  "id": "b03-see-me",
+  "languageId": "ru",
+  "text": "Ты видишь меня?",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Ty vidišʹ menja?"
+    },
+    {
+      "system": "stress",
+      "value": "Ты ви́дишь меня́?"
+    },
+    {
+      "system": "ipa",
+      "value": "[tɨ ˈvʲidʲɪʂ mʲɪˈnʲa]"
+    },
+    {
+      "system": "ipa",
+      "value": "[tɨ]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈvʲidʲɪʂ]",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[mʲɪˈnʲa]",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Ты",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "2",
+        "number": "sg",
+        "function": "subject"
+      },
+      "lemmaId": "second-person-singular"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "видишь",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "ipf",
+        "tense": "present",
+        "person": "2",
+        "number": "sg",
+        "lemma": "видеть"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "меня",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "acc",
+        "person": "1",
+        "number": "sg",
+        "function": "direct-object"
+      },
+      "lemmaId": "first-person-singular"
+    },
+    {
+      "id": "s6",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-case-usage",
+    "mn-phone-noun"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "informal"
+}

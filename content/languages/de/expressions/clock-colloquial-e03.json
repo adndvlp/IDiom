@@ -1,0 +1,60 @@
+{
+  "id": "clock-colloquial-e03",
+  "languageId": "de",
+  "text": "Viertel vor acht",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈfɪʁtəl foːɐ̯ axt]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Viertel",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "vor",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "case": "dative-or-accusative"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "acht",
+      "kind": "word",
+      "pos": "numeral"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-cardinal",
+    "rat-orthography-2024",
+    "goethe-b03-a2",
+    "goethe-pronunciation",
+    "atlas-b03-clock"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

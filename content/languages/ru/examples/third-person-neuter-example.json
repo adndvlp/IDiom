@@ -1,0 +1,17 @@
+{
+  "id": "third-person-neuter-example",
+  "expressionIds": [
+    "b02-p-window-there",
+    "b02-p-it-there"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "jipa-russian",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1
+}

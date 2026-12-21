@@ -1,0 +1,21 @@
+{
+  "id": "drink-example-2",
+  "expressionIds": [
+    "b13-bois-eau",
+    "b13-buvons-the",
+    "b13-boivent-cafe"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "subject-pronouns",
+    "have"
+  ],
+  "sourceIds": [
+    "utexas-boire",
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-partitive"
+  ],
+  "revision": 1
+}

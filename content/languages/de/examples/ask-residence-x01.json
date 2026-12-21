@@ -1,0 +1,19 @@
+{
+  "id": "ask-residence-x01",
+  "expressionIds": [
+    "ask-residence-e02"
+  ],
+  "prerequisiteIds": [
+    "hello-world-overview"
+  ],
+  "sourceIds": [
+    "goethe-exams",
+    "goethe-a1-speaking",
+    "ids-grammar",
+    "ids-word-order",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

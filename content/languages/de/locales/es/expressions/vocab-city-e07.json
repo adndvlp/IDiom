@@ -1,0 +1,32 @@
+{
+  "expressionId": "vocab-city-e07",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "el hospital",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "el/la (neutro)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "hospital",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈkʁaŋkənhaʊ̯s]",
+      "note": "Desliza de a a u en una sílaba.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

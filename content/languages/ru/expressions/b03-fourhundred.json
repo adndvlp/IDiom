@@ -1,0 +1,42 @@
+{
+  "id": "b03-fourhundred",
+  "languageId": "ru",
+  "text": "четыреста",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "četyresta"
+    },
+    {
+      "system": "stress",
+      "value": "четы́реста"
+    },
+    {
+      "system": "ipa",
+      "value": "[tɕɪˈtɨrʲɪstə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "четыреста",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

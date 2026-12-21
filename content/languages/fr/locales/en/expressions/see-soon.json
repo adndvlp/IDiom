@@ -1,0 +1,23 @@
+{
+  "expressionId": "see-soon",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "See you soon!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "to/in",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "soon",
+      "kind": "meaning"
+    }
+  ]
+}

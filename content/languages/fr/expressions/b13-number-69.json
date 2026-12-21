@@ -1,0 +1,36 @@
+{
+  "id": "b13-number-69",
+  "languageId": "fr",
+  "text": "soixante-neuf",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/swasɑ̃tnœf/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "soixante-neuf",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "69"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

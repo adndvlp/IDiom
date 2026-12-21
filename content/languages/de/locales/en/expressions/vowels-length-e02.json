@@ -1,0 +1,25 @@
+{
+  "expressionId": "vowels-length-e02",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "middle",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "middle",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈmɪtə]",
+      "note": "Short unstressed central vowel, like the first vowel of about.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-vous-parlez",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Ustedes hablan.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "usted / ustedes / vosotros",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "hablan / habláis",
+      "kind": "meaning"
+    }
+  ]
+}

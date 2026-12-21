@@ -1,0 +1,25 @@
+{
+  "expressionId": "dates-e04",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "mil novecientos noventa y nueve",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "mil novecientos noventa y nueve",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈnɔʏ̯nt͡seːnˌhʊndɐtˌnɔʏ̯nʊntˈnɔʏ̯nt͡sɪç]",
+      "note": "Fricción sorda palatal, sin cierre de ch.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

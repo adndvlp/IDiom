@@ -1,0 +1,47 @@
+{
+  "id": "b03-earth-acc",
+  "languageId": "ru",
+  "text": "землю",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "zemlju"
+    },
+    {
+      "system": "stress",
+      "value": "зе́млю"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈzʲemlʲʊ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "землю",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "acc",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "inan",
+        "lemma": "земля"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-accusative-animacy",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-animate",
+    "mn-case-usage",
+    "mn-declension-charts"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

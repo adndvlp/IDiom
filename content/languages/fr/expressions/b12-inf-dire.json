@@ -1,0 +1,33 @@
+{
+  "id": "b12-inf-dire",
+  "languageId": "fr",
+  "text": "dire",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/diʁ/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "dire",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "infinitive"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-dire"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

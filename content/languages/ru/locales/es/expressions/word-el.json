@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-el",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "comió / comía (él)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "comió / comía (él)",
+      "kind": "meaning"
+    }
+  ]
+}

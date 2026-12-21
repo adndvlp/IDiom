@@ -1,0 +1,25 @@
+{
+  "expressionId": "adverbs-place-e03",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "there",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "there",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[daː]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

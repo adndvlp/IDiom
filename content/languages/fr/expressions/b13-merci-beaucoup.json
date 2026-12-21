@@ -1,0 +1,54 @@
+{
+  "id": "b13-merci-beaucoup",
+  "languageId": "fr",
+  "text": "Merci beaucoup !",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/mɛʁsi boku/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Merci",
+      "kind": "word",
+      "pos": "interjection"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "beaucoup",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "fei-a1",
+    "fei-a1-advice",
+    "tv5-greetings",
+    "tv5-repetition",
+    "oqlf-ipa",
+    "academy-merci",
+    "academy-pardon"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

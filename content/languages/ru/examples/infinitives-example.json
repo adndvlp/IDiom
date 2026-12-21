@@ -1,0 +1,17 @@
+{
+  "id": "infinitives-example",
+  "expressionIds": [
+    "b02-p-i-want-read",
+    "b02-p-i-can-read"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview"
+  ],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1
+}

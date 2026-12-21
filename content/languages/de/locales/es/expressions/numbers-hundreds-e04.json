@@ -1,0 +1,25 @@
+{
+  "expressionId": "numbers-hundreds-e04",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "doscientos cinco",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "doscientos cinco",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈt͡svaɪ̯hʊndɐtˌfʏnf]",
+      "note": "Vocal anterior breve con labios redondeados.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

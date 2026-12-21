@@ -1,0 +1,17 @@
+{
+  "id": "time-adverbs-example",
+  "expressionIds": [
+    "b03-work-today",
+    "b03-work-tomorrow"
+  ],
+  "prerequisiteIds": [
+    "adverbs-overview"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index"
+  ],
+  "revision": 1
+}

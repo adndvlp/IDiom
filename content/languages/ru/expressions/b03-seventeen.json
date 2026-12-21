@@ -1,0 +1,42 @@
+{
+  "id": "b03-seventeen",
+  "languageId": "ru",
+  "text": "семнадцать",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "semnadcatʹ"
+    },
+    {
+      "system": "stress",
+      "value": "семна́дцать"
+    },
+    {
+      "system": "ipa",
+      "value": "[sʲɪmˈnat͡sətʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "семнадцать",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

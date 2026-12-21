@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-le-hiver",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "the winter",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "the",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "winter",
+      "kind": "meaning"
+    }
+  ]
+}

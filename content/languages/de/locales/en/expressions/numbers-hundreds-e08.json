@@ -1,0 +1,39 @@
+{
+  "expressionId": "numbers-hundreds-e08",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "two million",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "two",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "millions",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[t͡svaɪ̯]",
+      "note": "Release t directly into s, without an intervening vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[mɪli̯ˈoːnən]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

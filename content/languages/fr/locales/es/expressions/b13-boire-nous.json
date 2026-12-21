@@ -1,0 +1,23 @@
+{
+  "expressionId": "b13-boire-nous",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "bebemos",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "nosotros / nosotras",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "bebemos",
+      "kind": "meaning"
+    }
+  ]
+}

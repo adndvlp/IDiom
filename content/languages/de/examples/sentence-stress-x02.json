@@ -1,0 +1,22 @@
+{
+  "id": "sentence-stress-x02",
+  "expressionIds": [
+    "sentence-stress-e03",
+    "sentence-stress-e02"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "word-stress"
+  ],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-b03-long",
+    "rat-b03-short",
+    "rat-b03-ss",
+    "ids-b03-stress",
+    "goethe-pronunciation",
+    "ids-b03-sentence-stress",
+    "goethe-b03-phonetics"
+  ],
+  "revision": 1
+}

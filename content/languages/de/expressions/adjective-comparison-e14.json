@@ -1,0 +1,34 @@
+{
+  "id": "adjective-comparison-e14",
+  "languageId": "de",
+  "text": "lauter",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈlaʊ̯tɐ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "lauter",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "degree": "comparative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-adjective",
+    "ids-b03-weak-strong",
+    "ids-b03-mixed",
+    "ids-b03-comparison",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

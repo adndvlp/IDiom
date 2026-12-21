@@ -1,0 +1,25 @@
+{
+  "expressionId": "adjective-basic-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "grande",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "grande",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɡʁoːs]",
+      "note": "Mantén la duración de la vocal.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

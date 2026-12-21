@@ -1,0 +1,29 @@
+{
+  "expressionId": "b03-tell-please",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Dígame, por favor.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "diga / digan",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "por favor",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[skɐˈʐɨtʲɪ pɐˈʐalʊstə]",
+      "note": "Lectura analítica por palabras: la reducción, la asimilación y la entonación de habla ligada pueden variar. No es audio revisado."
+    }
+  ]
+}

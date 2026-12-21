@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-fish",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "fish",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "fish",
+      "kind": "meaning"
+    }
+  ]
+}

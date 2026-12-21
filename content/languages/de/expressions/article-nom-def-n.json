@@ -1,0 +1,36 @@
+{
+  "id": "article-nom-def-n",
+  "languageId": "de",
+  "text": "das",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[das]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "das",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "neuter",
+        "number": "singular",
+        "case": "nominative",
+        "definiteness": "definite"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-articles",
+    "ids-case-inflection",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,22 @@
+{
+  "expressionId": "letter-ch",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letter Ч / ч (name: чэ)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letter Ч / ч (name: чэ)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[tɕe]",
+      "note": "IPA of the letter name; see the sound card for its contextual value."
+    }
+  ]
+}

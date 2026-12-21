@@ -1,0 +1,23 @@
+{
+  "expressionId": "b13-ten-books",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "diez libros",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "diez",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "libros",
+      "kind": "meaning"
+    }
+  ]
+}

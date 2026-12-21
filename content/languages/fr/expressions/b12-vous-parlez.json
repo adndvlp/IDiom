@@ -1,0 +1,60 @@
+{
+  "id": "b12-vous-parlez",
+  "languageId": "fr",
+  "text": "Vous parlez.",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/vu paʁle/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Vous",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "2",
+        "number": "plural",
+        "role": "subject",
+        "referent": "plural-or-polite-singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "parlez",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "2",
+        "number": "plural",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      }
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-pronouns",
+    "oqlf-ipa",
+    "utexas-regular-er",
+    "oqlf-liaison-required"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

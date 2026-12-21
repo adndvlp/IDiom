@@ -1,0 +1,28 @@
+{
+  "id": "letter-z",
+  "languageId": "fr",
+  "text": "Z",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/zɛd/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Z",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-alphabet",
+    "alphabet-crosscheck",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

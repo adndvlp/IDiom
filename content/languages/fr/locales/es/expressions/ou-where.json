@@ -1,0 +1,16 @@
+{
+  "expressionId": "ou-where",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "dónde",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "dónde",
+      "kind": "meaning"
+    }
+  ]
+}

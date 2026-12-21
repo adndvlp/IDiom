@@ -1,0 +1,42 @@
+{
+  "id": "b03-get-up",
+  "languageId": "ru",
+  "text": "вставать",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "vstavatʹ"
+    },
+    {
+      "system": "stress",
+      "value": "встава́ть"
+    },
+    {
+      "system": "ipa",
+      "value": "[fstɐˈvatʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "вставать",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "inf",
+        "aspect": "ipf",
+        "lemma": "вставать"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

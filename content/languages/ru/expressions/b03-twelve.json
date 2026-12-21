@@ -1,0 +1,42 @@
+{
+  "id": "b03-twelve",
+  "languageId": "ru",
+  "text": "двенадцать",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "dvenadcatʹ"
+    },
+    {
+      "system": "stress",
+      "value": "двена́дцать"
+    },
+    {
+      "system": "ipa",
+      "value": "[dvʲɪˈnat͡sətʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "двенадцать",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

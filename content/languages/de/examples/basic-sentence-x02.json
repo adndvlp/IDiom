@@ -1,0 +1,20 @@
+{
+  "id": "basic-sentence-x02",
+  "expressionIds": [
+    "verbs-overview-e03"
+  ],
+  "prerequisiteIds": [
+    "sentences-overview",
+    "sein-present",
+    "subject-pronouns"
+  ],
+  "sourceIds": [
+    "ids-word-order",
+    "ids-subject",
+    "ids-verb-inflection",
+    "ids-predicative",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

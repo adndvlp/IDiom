@@ -1,0 +1,33 @@
+{
+  "id": "ich-ach-e02",
+  "languageId": "de",
+  "text": "Buch",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[buːx]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Buch",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

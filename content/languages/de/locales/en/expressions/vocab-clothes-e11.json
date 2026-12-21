@@ -1,0 +1,25 @@
+{
+  "expressionId": "vocab-clothes-e11",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "black",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "black",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ʃvaʁt͡s]",
+      "note": "Release t directly into s, without an intervening vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

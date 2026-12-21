@@ -1,0 +1,25 @@
+{
+  "expressionId": "alphabet-e25",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "letter Y",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letter Y",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈʏpsilɔn]",
+      "note": "Use a short, relaxed front vowel with rounded lips.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

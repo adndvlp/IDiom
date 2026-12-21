@@ -1,0 +1,23 @@
+{
+  "id": "case-spelling-example",
+  "expressionIds": [
+    "b03-blue-books",
+    "b03-new-tables"
+  ],
+  "prerequisiteIds": [
+    "noun-cases-overview"
+  ],
+  "sourceIds": [
+    "gramota-accusative-animacy",
+    "gramota-morphology-noun",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-animate",
+    "mn-case-usage",
+    "mn-curricular-scope",
+    "mn-declension-charts",
+    "mn-index"
+  ],
+  "revision": 1
+}

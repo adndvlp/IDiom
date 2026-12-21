@@ -1,0 +1,30 @@
+{
+  "id": "letter-t",
+  "languageId": "ru",
+  "text": "т",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "t"
+    },
+    {
+      "system": "ipa",
+      "value": "[tɛ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "т",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-alphabet",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

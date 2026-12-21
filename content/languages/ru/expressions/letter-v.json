@@ -1,0 +1,30 @@
+{
+  "id": "letter-v",
+  "languageId": "ru",
+  "text": "в",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "v"
+    },
+    {
+      "system": "ipa",
+      "value": "[vɛ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "в",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-alphabet",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

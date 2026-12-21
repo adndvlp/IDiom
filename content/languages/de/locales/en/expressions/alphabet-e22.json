@@ -1,0 +1,25 @@
+{
+  "expressionId": "alphabet-e22",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "letter V",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letter V",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[faʊ̯]",
+      "note": "Glide from a toward u in one syllable.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

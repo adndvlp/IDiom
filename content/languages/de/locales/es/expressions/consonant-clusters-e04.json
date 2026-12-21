@@ -1,0 +1,25 @@
+{
+  "expressionId": "consonant-clusters-e04",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "banco",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "banco",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[baŋk]",
+      "note": "Nasal velar: no añadas g al final.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

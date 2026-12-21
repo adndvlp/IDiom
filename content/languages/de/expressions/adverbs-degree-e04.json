@@ -1,0 +1,40 @@
+{
+  "id": "adverbs-degree-e04",
+  "languageId": "de",
+  "text": "warm genug",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[vaʁm ɡəˈnuːk]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "warm",
+      "kind": "word",
+      "pos": "adjective"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "genug",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-adverbs",
+    "ids-b03-comparison",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

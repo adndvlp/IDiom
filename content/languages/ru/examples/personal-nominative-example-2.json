@@ -1,0 +1,28 @@
+{
+  "id": "personal-nominative-example-2",
+  "expressionIds": [
+    "b02-p-he-reads",
+    "b02-p-she-works",
+    "b02-p-they-read"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview",
+    "first-person-singular",
+    "second-person-singular",
+    "third-person-masculine",
+    "third-person-feminine",
+    "third-person-neuter",
+    "first-person-plural",
+    "second-person-plural",
+    "third-person-plural"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1
+}

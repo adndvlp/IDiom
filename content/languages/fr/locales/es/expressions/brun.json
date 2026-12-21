@@ -1,0 +1,24 @@
+{
+  "expressionId": "brun",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "castaño",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "castaño",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Deja salir parte del aire por la nariz sin añadir una n al final."
+    },
+    {
+      "text": "Esta lectura conserva /œ̃/. En gran parte de Francia también se oye /bʁɛ̃/."
+    }
+  ]
+}

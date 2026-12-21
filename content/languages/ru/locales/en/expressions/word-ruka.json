@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-ruka",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "hand / arm",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hand / arm",
+      "kind": "meaning"
+    }
+  ]
+}

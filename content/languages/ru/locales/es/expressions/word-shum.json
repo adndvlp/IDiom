@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-shum",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ruido",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ruido",
+      "kind": "meaning"
+    }
+  ]
+}

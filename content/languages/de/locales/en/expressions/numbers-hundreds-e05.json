@@ -1,0 +1,25 @@
+{
+  "expressionId": "numbers-hundreds-e05",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "one thousand",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "one thousand",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈtaʊ̯zənt]",
+      "note": "Glide from a to u in one syllable.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

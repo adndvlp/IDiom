@@ -1,0 +1,16 @@
+{
+  "expressionId": "haben-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "tiene",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "tiene",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -3,7 +3,11 @@ id: hello
 languageId: zh-hans
 groupId: hello-world
 kind: expression
-status: draft
+status: published
+review:
+  reviewer: Revisión con IA
+  date: '2026-12-21'
+  evidence: specs/verification/P11-revision-ia-B01.md
 conceptIds:
 - zh-hans/hello-world/hello
 prerequisites:

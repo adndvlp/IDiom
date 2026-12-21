@@ -1,0 +1,44 @@
+{
+  "id": "b03-this-f",
+  "languageId": "ru",
+  "text": "эта",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "èta"
+    },
+    {
+      "system": "stress",
+      "value": "э́та"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈɛtə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "эта",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "lemma": "этот"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

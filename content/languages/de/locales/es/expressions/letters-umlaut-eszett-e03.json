@@ -1,0 +1,25 @@
+{
+  "expressionId": "letters-umlaut-eszett-e03",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "letra Ü",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letra Ü",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[yː]",
+      "note": "Posición de i con labios redondeados; sostén la vocal.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "predicate-adjective-x02",
+  "expressionIds": [
+    "predicate-adjective-e02"
+  ],
+  "prerequisiteIds": [
+    "sentences-overview",
+    "basic-sentence",
+    "case-nominative"
+  ],
+  "sourceIds": [
+    "ids-word-order",
+    "ids-subject",
+    "ids-verb-inflection",
+    "ids-predicative",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,36 @@
+{
+  "id": "b13-number-73",
+  "languageId": "fr",
+  "text": "soixante-treize",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/swasɑ̃ttʁɛz/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "soixante-treize",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "73"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

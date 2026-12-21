@@ -1,0 +1,41 @@
+{
+  "id": "word-mir",
+  "languageId": "ru",
+  "text": "мир",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "mir"
+    },
+    {
+      "system": "stress",
+      "value": "мир"
+    },
+    {
+      "system": "ipa",
+      "value": "[mʲir]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "мир",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-sometimes",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "a veces",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "a veces",
+      "kind": "meaning"
+    }
+  ]
+}

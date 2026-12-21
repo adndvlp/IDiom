@@ -1,0 +1,19 @@
+{
+  "id": "weather-expressions-x01",
+  "expressionIds": [
+    "weather-expressions-e04",
+    "weather-expressions-e05"
+  ],
+  "prerequisiteIds": [
+    "daily-expressions-overview",
+    "vocab-weather",
+    "third-person-neuter"
+  ],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "ids-b03-two-way",
+    "ids-b03-dative",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

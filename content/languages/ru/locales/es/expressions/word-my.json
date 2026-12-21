@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-my",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "nosotros",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "nosotros",
+      "kind": "meaning"
+    }
+  ]
+}

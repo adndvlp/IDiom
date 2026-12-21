@@ -1,0 +1,48 @@
+{
+  "id": "b02-rabotat-1s",
+  "languageId": "ru",
+  "text": "работаю",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "rabotaju"
+    },
+    {
+      "system": "stress",
+      "value": "рабо́таю"
+    },
+    {
+      "system": "ipa",
+      "value": "[rɐˈbotəjʊ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "работаю",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "1",
+        "number": "sg",
+        "lemma": "работать"
+      },
+      "lemmaId": "live-study-work"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-location",
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

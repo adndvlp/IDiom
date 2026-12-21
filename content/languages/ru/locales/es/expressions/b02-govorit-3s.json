@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-govorit-3s",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "habla",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "habla",
+      "kind": "meaning"
+    }
+  ]
+}

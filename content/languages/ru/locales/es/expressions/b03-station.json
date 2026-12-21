@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-station",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "estación de tren",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "estación de tren",
+      "kind": "meaning"
+    }
+  ]
+}

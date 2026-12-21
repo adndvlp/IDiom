@@ -1,0 +1,46 @@
+{
+  "id": "letter-c-cedilla",
+  "languageId": "fr",
+  "text": "C cédille",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/se sedij/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "C",
+      "kind": "other"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "cédille",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-diacritics",
+    "oqlf-uppercase",
+    "oqlf-cedilla",
+    "oqlf-ipa",
+    "utexas-alphabet",
+    "alphabet-crosscheck"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

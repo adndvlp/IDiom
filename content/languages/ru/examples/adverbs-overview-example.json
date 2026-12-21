@@ -1,0 +1,19 @@
+{
+  "id": "adverbs-overview-example",
+  "expressionIds": [
+    "b03-work-today",
+    "b03-speak-well"
+  ],
+  "prerequisiteIds": [
+    "present-first"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index",
+    "mn-phone"
+  ],
+  "revision": 1
+}

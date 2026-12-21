@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-manger-on",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "se come / comemos",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "uno / se / nosotros",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "come",
+      "kind": "meaning"
+    }
+  ]
+}

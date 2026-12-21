@@ -1,0 +1,16 @@
+{
+  "id": "sch-sp-st-x02",
+  "expressionIds": [
+    "introduce-others-e01"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "alphabet"
+  ],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

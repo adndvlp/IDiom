@@ -1,0 +1,23 @@
+{
+  "id": "noun-gender-example-1",
+  "expressionIds": [
+    "b13-une-voiture",
+    "b13-un-velo"
+  ],
+  "prerequisiteIds": [
+    "nouns-overview",
+    "person"
+  ],
+  "sourceIds": [
+    "utexas-nouns",
+    "utexas-gender",
+    "academy-personne",
+    "oqlf-ipa",
+    "utexas-determiners",
+    "utexas-definite",
+    "utexas-indefinite",
+    "oqlf-elision",
+    "oqlf-liaison-required"
+  ],
+  "revision": 1
+}

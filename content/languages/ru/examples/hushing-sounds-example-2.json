@@ -1,0 +1,16 @@
+{
+  "id": "hushing-sounds-example-2",
+  "expressionIds": [
+    "word-chaj",
+    "word-shchit"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "consonant-letters"
+  ],
+  "sourceIds": [
+    "bucknell-pronunciation",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

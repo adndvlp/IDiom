@@ -1,0 +1,34 @@
+{
+  "expressionId": "b03-order-coffee",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¿Me puede dar un café?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "se puede",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "café",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "verbo de entrega o servicio implícito por contexto",
+      "kind": "implicit"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈmoʐnə ˈkofʲɪ]",
+      "note": "Lectura analítica por palabras: la reducción, la asimilación y la entonación de habla ligada pueden variar. No es audio revisado."
+    }
+  ]
+}

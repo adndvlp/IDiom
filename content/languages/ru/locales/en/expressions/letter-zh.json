@@ -1,0 +1,22 @@
+{
+  "expressionId": "letter-zh",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letter Ж / ж (name: жэ)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letter Ж / ж (name: жэ)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ʐɛ]",
+      "note": "IPA of the letter name; see the sound card for its contextual value."
+    }
+  ]
+}

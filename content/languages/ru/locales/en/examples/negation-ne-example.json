@@ -1,0 +1,8 @@
+{
+  "exampleId": "negation-ne-example",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Example: Я студент. / Я не студент.",
+  "explanation": "Я не студент, Я не понимаю, Не сегодня. Negation requires no auxiliary."
+}

@@ -1,0 +1,23 @@
+{
+  "expressionId": "b13-des-tables",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "unas mesas",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "unos / unas",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "mesas",
+      "kind": "meaning"
+    }
+  ]
+}

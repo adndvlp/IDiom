@@ -1,0 +1,21 @@
+{
+  "id": "be-identity-example-2",
+  "expressionIds": [
+    "b12-je-suis-ici",
+    "b12-vous-etes-ici",
+    "b12-ils-sont-ici"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "subject-pronouns",
+    "liaison-required"
+  ],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-etre",
+    "utexas-cest"
+  ],
+  "revision": 1
+}

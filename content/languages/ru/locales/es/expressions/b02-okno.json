@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-okno",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ventana",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ventana",
+      "kind": "meaning"
+    }
+  ]
+}

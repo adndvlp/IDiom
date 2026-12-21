@@ -1,0 +1,42 @@
+{
+  "id": "b03-threehundred",
+  "languageId": "ru",
+  "text": "триста",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "trista"
+    },
+    {
+      "system": "stress",
+      "value": "три́ста"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈtrʲistə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "триста",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

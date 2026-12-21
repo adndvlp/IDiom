@@ -1,0 +1,34 @@
+{
+  "id": "cafe",
+  "languageId": "fr",
+  "text": "café",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/kafe/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "café",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-diacritics",
+    "oqlf-uppercase",
+    "oqlf-cedilla",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

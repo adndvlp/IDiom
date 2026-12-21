@@ -1,0 +1,43 @@
+{
+  "id": "b03-city",
+  "languageId": "ru",
+  "text": "город",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "gorod"
+    },
+    {
+      "system": "stress",
+      "value": "го́род"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈɡorət]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "город",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "город"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

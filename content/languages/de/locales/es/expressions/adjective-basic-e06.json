@@ -1,0 +1,25 @@
+{
+  "expressionId": "adjective-basic-e06",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "barato",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "barato",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈbɪlɪç]",
+      "note": "Fricción sorda palatal, sin cierre de ch.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

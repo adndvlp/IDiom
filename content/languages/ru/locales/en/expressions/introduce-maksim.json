@@ -1,0 +1,28 @@
+{
+  "expressionId": "introduce-maksim",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "This is Maksim.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "this",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "Maksim",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "Present-tense copula not overtly expressed.",
+      "kind": "implicit"
+    }
+  ]
+}

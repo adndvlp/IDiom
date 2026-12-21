@@ -1,0 +1,27 @@
+{
+  "id": "determiners-overview-example-2",
+  "expressionIds": [
+    "b13-un-livre",
+    "b13-le-livre",
+    "b13-des-livres",
+    "b12-les-livres"
+  ],
+  "prerequisiteIds": [
+    "noun-gender"
+  ],
+  "sourceIds": [
+    "utexas-determiners",
+    "utexas-definite",
+    "utexas-indefinite",
+    "oqlf-elision",
+    "oqlf-liaison-required",
+    "oqlf-ipa",
+    "utexas-nouns",
+    "utexas-gender",
+    "academy-personne",
+    "oqlf-h-muet",
+    "oqlf-h-aspire",
+    "oqlf-liaison-forbidden"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-doma",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "at home",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "at home",
+      "kind": "meaning"
+    }
+  ]
+}

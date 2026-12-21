@@ -1,0 +1,25 @@
+{
+  "expressionId": "quantifiers-e09",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "some",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "some",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈaɪ̯nɪɡən]",
+      "note": "Glide from a to i in one syllable.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

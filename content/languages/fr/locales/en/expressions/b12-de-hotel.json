@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-de-hotel",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "of a hotel",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "of / from",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "hotel",
+      "kind": "meaning"
+    }
+  ]
+}

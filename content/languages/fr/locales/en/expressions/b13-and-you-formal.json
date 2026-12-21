@@ -1,0 +1,23 @@
+{
+  "expressionId": "b13-and-you-formal",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "And you?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "and",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "you",
+      "kind": "function"
+    }
+  ]
+}

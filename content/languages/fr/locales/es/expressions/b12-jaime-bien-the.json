@@ -1,0 +1,44 @@
+{
+  "expressionId": "b12-jaime-bien-the",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Me gusta el té.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "yo (sujeto experimentante)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "aprecio / me gusta",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "bien",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s6"
+      ],
+      "text": "el",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s8"
+      ],
+      "text": "té",
+      "kind": "meaning"
+    }
+  ]
+}

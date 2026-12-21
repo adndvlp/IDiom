@@ -1,0 +1,19 @@
+{
+  "id": "predication-example-2",
+  "expressionIds": [
+    "b02-p-i-work-here",
+    "b02-p-i-write-letter"
+  ],
+  "prerequisiteIds": [
+    "sentences-overview"
+  ],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1
+}

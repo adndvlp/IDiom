@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-one-f",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "one",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "one",
+      "kind": "meaning"
+    }
+  ]
+}

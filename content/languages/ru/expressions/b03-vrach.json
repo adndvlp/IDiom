@@ -1,0 +1,44 @@
+{
+  "id": "b03-vrach",
+  "languageId": "ru",
+  "text": "врач",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "vrač"
+    },
+    {
+      "system": "stress",
+      "value": "врач"
+    },
+    {
+      "system": "ipa",
+      "value": "[vratɕ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "врач",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "anim",
+        "lemma": "врач"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

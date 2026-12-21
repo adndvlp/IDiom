@@ -1,0 +1,130 @@
+{
+  "id": "b02-p-we-live-moscow",
+  "languageId": "ru",
+  "text": "Мы живём в Москве.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "My živëm v Moskve."
+    },
+    {
+      "system": "stress",
+      "value": "Мы живём в Москве́."
+    },
+    {
+      "system": "ipa",
+      "value": "[mɨ ʐɨˈvʲom v mɐˈskvʲe]"
+    },
+    {
+      "system": "ipa",
+      "value": "[mɨ]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ʐɨˈvʲom]",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[v]",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[mɐˈskvʲe]",
+      "segmentIds": [
+        "s7"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Мы",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "1",
+        "number": "pl",
+        "function": "subject"
+      },
+      "lemmaId": "first-person-plural"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "живём",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "1",
+        "number": "pl",
+        "lemma": "жить"
+      },
+      "lemmaId": "live-study-work"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "в",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "government": "prep"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "Москве",
+      "kind": "word",
+      "pos": "proper-noun",
+      "features": {
+        "case": "prep",
+        "gender": "fem",
+        "number": "sg",
+        "function": "location"
+      }
+    },
+    {
+      "id": "s8",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-location",
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

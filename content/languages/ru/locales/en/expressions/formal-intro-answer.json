@@ -1,0 +1,54 @@
+{
+  "expressionId": "formal-intro-answer",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "My name is Maria. And you?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "me",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "call",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "Maria",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s8"
+      ],
+      "text": "and / but",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s10"
+      ],
+      "text": "you (object)",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "Unspecified human subject: “(they) call.”",
+      "kind": "implicit"
+    },
+    {
+      "segmentIds": [],
+      "text": "The preceding question is recovered from context.",
+      "kind": "implicit"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-le-homme",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "el hombre",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "el",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "hombre",
+      "kind": "meaning"
+    }
+  ]
+}

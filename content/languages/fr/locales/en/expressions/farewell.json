@@ -1,0 +1,17 @@
+{
+  "expressionId": "farewell",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Goodbye!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1",
+        "s3"
+      ],
+      "text": "farewell formula",
+      "kind": "meaning"
+    }
+  ]
+}

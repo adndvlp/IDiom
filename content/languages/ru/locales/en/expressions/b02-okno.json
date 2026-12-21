@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-okno",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "window",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "window",
+      "kind": "meaning"
+    }
+  ]
+}

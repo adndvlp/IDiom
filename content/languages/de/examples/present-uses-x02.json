@@ -1,0 +1,17 @@
+{
+  "id": "present-uses-x02",
+  "expressionIds": [
+    "present-uses-e02"
+  ],
+  "prerequisiteIds": [
+    "tense-aspect-mood-overview",
+    "adverbs-time"
+  ],
+  "sourceIds": [
+    "ids-b02-present",
+    "ids-b02-imperative",
+    "ids-b02-imperative-forms",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

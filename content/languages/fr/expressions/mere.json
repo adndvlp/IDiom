@@ -1,0 +1,34 @@
+{
+  "id": "mere",
+  "languageId": "fr",
+  "text": "mère",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/mɛʁ/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "mère",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-diacritics",
+    "oqlf-uppercase",
+    "oqlf-cedilla",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,40 @@
+{
+  "id": "word-anna",
+  "languageId": "ru",
+  "text": "Анна",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Anna"
+    },
+    {
+      "system": "stress",
+      "value": "А́нна"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈanːə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Анна",
+      "kind": "word",
+      "pos": "proper-noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

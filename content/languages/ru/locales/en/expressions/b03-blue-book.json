@@ -1,0 +1,29 @@
+{
+  "expressionId": "b03-blue-book",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "blue book",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "blue",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "book",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈsʲinʲɪjə ˈknʲiɡə]",
+      "note": "Analytic word-by-word reading: connected-speech reduction, assimilation and intonation may vary. This is not reviewed audio."
+    }
+  ]
+}

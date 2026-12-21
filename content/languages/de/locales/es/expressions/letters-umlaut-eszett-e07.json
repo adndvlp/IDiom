@@ -1,0 +1,25 @@
+{
+  "expressionId": "letters-umlaut-eszett-e07",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "bonito",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "bonito",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ʃøːn]",
+      "note": "Posición anterior de e cerrada con labios redondeados; mantén la vocal.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

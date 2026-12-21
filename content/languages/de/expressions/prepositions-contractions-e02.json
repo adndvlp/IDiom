@@ -1,0 +1,52 @@
+{
+  "id": "prepositions-contractions-e02",
+  "languageId": "de",
+  "text": "ins Haus",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ɪns haʊ̯s]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ins",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "case": "accusative",
+        "contraction": "in-das"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Haus",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "singular",
+        "case": "accusative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-prepositions",
+    "ids-b03-two-way",
+    "ids-b03-contraction",
+    "ids-b03-ab",
+    "ids-b03-prep-fixed",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

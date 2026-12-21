@@ -1,0 +1,35 @@
+{
+  "id": "quantifiers-e03",
+  "languageId": "de",
+  "text": "allen",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈalən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "allen",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "dative",
+        "number": "plural",
+        "function": "quantifier"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-articles",
+    "ids-b03-dem-determiner",
+    "ids-b03-pronouns",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

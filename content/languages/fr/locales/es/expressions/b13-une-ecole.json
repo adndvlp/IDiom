@@ -1,0 +1,23 @@
+{
+  "expressionId": "b13-une-ecole",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "una escuela",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "una",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "escuela",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "b02-dat-3s",
+  "languageId": "ru",
+  "text": "даст",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "dast"
+    },
+    {
+      "system": "stress",
+      "value": "даст"
+    },
+    {
+      "system": "ipa",
+      "value": "[dast]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "даст",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "pf",
+        "tense": "future",
+        "person": "3",
+        "number": "sg",
+        "lemma": "дать"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

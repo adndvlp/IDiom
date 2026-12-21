@@ -1,0 +1,25 @@
+{
+  "expressionId": "adverbs-time-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "today",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "today",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈhɔʏ̯tə]",
+      "note": "Short front vowel with rounded lips.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

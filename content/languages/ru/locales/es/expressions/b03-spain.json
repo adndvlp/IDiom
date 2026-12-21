@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-spain",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "España",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "España",
+      "kind": "meaning"
+    }
+  ]
+}

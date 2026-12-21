@@ -1,0 +1,19 @@
+{
+  "id": "verb-second-x01",
+  "expressionIds": [
+    "verb-second-e01"
+  ],
+  "prerequisiteIds": [
+    "sentences-overview",
+    "basic-sentence"
+  ],
+  "sourceIds": [
+    "ids-word-order",
+    "ids-subject",
+    "ids-verb-inflection",
+    "ids-predicative",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

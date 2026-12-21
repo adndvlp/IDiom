@@ -1,0 +1,25 @@
+{
+  "expressionId": "quantifiers-e06",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "muchos/as",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "muchos/as",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈfiːlən]",
+      "note": "Mantén la duración de la vocal.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

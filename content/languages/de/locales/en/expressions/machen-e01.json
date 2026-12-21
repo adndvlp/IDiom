@@ -1,0 +1,25 @@
+{
+  "expressionId": "machen-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "to do, make",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "do, make",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈmaxən]",
+      "note": "Use voiceless velar friction, as in Scottish loch, not English ch.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

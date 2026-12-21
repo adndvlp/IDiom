@@ -1,0 +1,55 @@
+{
+  "id": "congratulations-e02",
+  "languageId": "de",
+  "text": "Herzlichen Glückwunsch!",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈhɛʁt͡slɪçən ˈɡlʏkˌvʊnʃ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Herzlichen",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "accusative",
+        "gender": "masculine",
+        "number": "singular",
+        "declension": "strong"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Glückwunsch",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "case": "accusative"
+      }
+    },
+    {
+      "id": "s4",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

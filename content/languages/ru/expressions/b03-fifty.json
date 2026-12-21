@@ -1,0 +1,42 @@
+{
+  "id": "b03-fifty",
+  "languageId": "ru",
+  "text": "пятьдесят",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "pjatʹdesjat"
+    },
+    {
+      "system": "stress",
+      "value": "пятьдеся́т"
+    },
+    {
+      "system": "ipa",
+      "value": "[pʲɪdʲɪˈsʲat]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "пятьдесят",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

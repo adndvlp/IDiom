@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-old",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "viejo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "viejo",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "b02-est-3p",
+  "languageId": "ru",
+  "text": "едят",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "edjat"
+    },
+    {
+      "system": "stress",
+      "value": "едя́т"
+    },
+    {
+      "system": "ipa",
+      "value": "[jɪˈdʲat]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "едят",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "3",
+        "number": "pl",
+        "lemma": "есть"
+      },
+      "lemmaId": "eat"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-aspect",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

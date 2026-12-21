@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-on",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "he / masculine referent",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "he / masculine referent",
+      "kind": "function"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "expressionId": "si",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "si (condicional)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "si (condicional)",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Lengua alta hacia delante, labios sin redondear."
+    }
+  ]
+}

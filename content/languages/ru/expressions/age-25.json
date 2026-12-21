@@ -1,0 +1,90 @@
+{
+  "id": "age-25",
+  "languageId": "ru",
+  "text": "Мне двадцать пять лет.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Mne dvadcatʹ pjatʹ let."
+    },
+    {
+      "system": "stress",
+      "value": "Мне два́дцать пять лет."
+    },
+    {
+      "system": "ipa",
+      "value": "[mnʲe ˈdvatsətʲ pʲatʲ lʲet]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Мне",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "dat",
+        "person": "1",
+        "number": "sg"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "двадцать",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "пять",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "case": "nom"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "лет",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "gen",
+        "number": "pl",
+        "gender": "masc"
+      }
+    },
+    {
+      "id": "s8",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian",
+    "cornell-age",
+    "cornell-numerals"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "alphabet-e16",
+  "languageId": "de",
+  "text": "P",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[peː]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "P",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

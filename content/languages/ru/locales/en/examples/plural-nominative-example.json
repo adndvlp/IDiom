@@ -1,0 +1,8 @@
+{
+  "exampleId": "plural-nominative-example",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Example: Это стол. / Это столы.",
+  "explanation": "Стол → столы, книга → книги, окно → окна. Stress may move and the stem may change."
+}

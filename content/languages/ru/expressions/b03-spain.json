@@ -1,0 +1,44 @@
+{
+  "id": "b03-spain",
+  "languageId": "ru",
+  "text": "Испания",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Ispanija"
+    },
+    {
+      "system": "stress",
+      "value": "Испа́ния"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɪˈspanʲɪjə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Испания",
+      "kind": "word",
+      "pos": "proper-noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "lemma": "Испания"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

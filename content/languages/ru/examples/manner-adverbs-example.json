@@ -1,0 +1,19 @@
+{
+  "id": "manner-adverbs-example",
+  "expressionIds": [
+    "b03-speak-well",
+    "b03-speak-badly"
+  ],
+  "prerequisiteIds": [
+    "adverbs-overview"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index",
+    "mn-phone"
+  ],
+  "revision": 1
+}

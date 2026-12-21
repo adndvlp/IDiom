@@ -1,0 +1,29 @@
+{
+  "expressionId": "b03-blue-book",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "libro azul",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "azul",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "libro",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈsʲinʲɪjə ˈknʲiɡə]",
+      "note": "Lectura analítica por palabras: la reducción, la asimilación y la entonación de habla ligada pueden variar. No es audio revisado."
+    }
+  ]
+}

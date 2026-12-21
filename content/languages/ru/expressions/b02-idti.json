@@ -1,0 +1,44 @@
+{
+  "id": "b02-idti",
+  "languageId": "ru",
+  "text": "идти",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "idti"
+    },
+    {
+      "system": "stress",
+      "value": "идти́"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɪˈtʲːi]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "идти",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "inf",
+        "aspect": "impf",
+        "lemma": "идти"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-location",
+    "cornell-motion",
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,39 @@
+{
+  "expressionId": "verb-present-regular-e08",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "she does/makes",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "she",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "do(es), make(s)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ziː]",
+      "note": "Sustain the marked vowel; avoid turning it into two syllables.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[maxt]",
+      "note": "Use voiceless velar friction, as in Scottish loch, not English ch.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

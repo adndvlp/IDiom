@@ -1,0 +1,20 @@
+{
+  "id": "short-answers-example",
+  "expressionIds": [
+    "b02-p-understand-q",
+    "b02-p-no-dont-understand",
+    "b02-p-repeat-please",
+    "b02-p-is-clear"
+  ],
+  "prerequisiteIds": [
+    "polarity-questions-overview"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1
+}

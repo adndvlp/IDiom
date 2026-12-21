@@ -1,0 +1,44 @@
+{
+  "id": "b02-dom",
+  "languageId": "ru",
+  "text": "дом",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "dom"
+    },
+    {
+      "system": "stress",
+      "value": "дом"
+    },
+    {
+      "system": "ipa",
+      "value": "[dom]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "дом",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inan"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

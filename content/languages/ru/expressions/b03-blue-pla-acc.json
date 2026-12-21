@@ -1,0 +1,46 @@
+{
+  "id": "b03-blue-pla-acc",
+  "languageId": "ru",
+  "text": "синих",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "sinix"
+    },
+    {
+      "system": "stress",
+      "value": "си́них"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈsʲinʲɪx]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "синих",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "acc",
+        "number": "pl",
+        "animacy": "anim",
+        "lemma": "синий"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-accusative",
+    "mn-curricular-scope",
+    "mn-declension-charts",
+    "mn-index",
+    "mn-phone-noun"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

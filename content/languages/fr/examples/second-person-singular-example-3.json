@@ -1,0 +1,20 @@
+{
+  "id": "second-person-singular-example-3",
+  "expressionIds": [
+    "b12-tu-habites",
+    "b12-vous-habitez"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview",
+    "subject-pronouns",
+    "give-residence"
+  ],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-pronouns",
+    "oqlf-ipa",
+    "utexas-regular-er",
+    "oqlf-liaison-required"
+  ],
+  "revision": 1
+}

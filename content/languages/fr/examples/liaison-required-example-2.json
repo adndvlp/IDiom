@@ -1,0 +1,28 @@
+{
+  "id": "liaison-required-example-2",
+  "expressionIds": [
+    "b12-nous-habitons",
+    "b12-vous-habitez",
+    "b12-ils-habitent",
+    "b12-elles-habitent",
+    "b12-on-habite"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "h-muet-aspire",
+    "silent-endings",
+    "give-residence"
+  ],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-elision",
+    "oqlf-h-muet",
+    "oqlf-h-aspire",
+    "oqlf-liaison-required",
+    "oqlf-liaison-forbidden",
+    "utexas-subjects",
+    "utexas-pronouns",
+    "utexas-regular-er"
+  ],
+  "revision": 1
+}

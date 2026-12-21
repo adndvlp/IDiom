@@ -1,0 +1,21 @@
+{
+  "id": "demonstrative-pronouns-x01",
+  "expressionIds": [
+    "demonstrative-pronouns-e25",
+    "demonstrative-pronouns-e26"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview",
+    "demonstrative-determiners",
+    "case-dative"
+  ],
+  "sourceIds": [
+    "ids-b03-pronouns",
+    "ids-b03-personal",
+    "ids-b03-reflexive",
+    "ids-b03-indefinite",
+    "ids-b03-dem-pronoun",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

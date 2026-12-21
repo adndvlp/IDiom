@@ -1,0 +1,23 @@
+{
+  "expressionId": "letter-c-cedilla",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "C with a cedilla",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letter C",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "cedilla",
+      "kind": "meaning"
+    }
+  ]
+}

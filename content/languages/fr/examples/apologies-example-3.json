@@ -1,0 +1,21 @@
+{
+  "id": "apologies-example-3",
+  "expressionIds": [
+    "b13-pardon-question",
+    "b13-excusez-moi"
+  ],
+  "prerequisiteIds": [
+    "interjections-overview",
+    "greet-and-ask-wellbeing"
+  ],
+  "sourceIds": [
+    "fei-a1",
+    "fei-a1-advice",
+    "tv5-greetings",
+    "tv5-repetition",
+    "oqlf-ipa",
+    "academy-pardon",
+    "academy-merci"
+  ],
+  "revision": 1
+}

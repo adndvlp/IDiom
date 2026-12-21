@@ -1,0 +1,20 @@
+{
+  "id": "interjections-overview-example",
+  "expressionIds": [
+    "reaction-oy-sorry",
+    "no-problem"
+  ],
+  "prerequisiteIds": [
+    "hello-world-overview"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "cornell-address",
+    "cornell-grammar",
+    "gramota-apology",
+    "gramota-comma",
+    "gramota-please",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

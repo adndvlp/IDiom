@@ -1,0 +1,22 @@
+{
+  "expressionId": "letter-zh",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letra Ж / ж (nombre: жэ)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letra Ж / ж (nombre: жэ)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ʐɛ]",
+      "note": "AFI del nombre de la letra; consulta la ficha fonética para su valor contextual."
+    }
+  ]
+}

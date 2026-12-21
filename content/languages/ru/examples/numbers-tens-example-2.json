@@ -1,0 +1,22 @@
+{
+  "id": "numbers-tens-example-2",
+  "expressionIds": [
+    "b03-forty",
+    "b03-fifty",
+    "b03-sixty",
+    "b03-seventy",
+    "b03-eighty",
+    "b03-ninety"
+  ],
+  "prerequisiteIds": [
+    "numbers-quantity-overview"
+  ],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-ljubit",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "amar / gustar",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "amar / gustar",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "expressionId": "clock-colloquial-e04",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "siete y cuarto (regional)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "un cuarto de la hora siguiente",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "ocho",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈfɪʁtəl]",
+      "note": "Vocal central átona breve.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[axt]",
+      "note": "Fricción velar sorda, como jota posterior.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

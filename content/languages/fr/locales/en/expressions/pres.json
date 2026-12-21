@@ -1,0 +1,16 @@
+{
+  "expressionId": "pres",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "near",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "near",
+      "kind": "meaning"
+    }
+  ]
+}

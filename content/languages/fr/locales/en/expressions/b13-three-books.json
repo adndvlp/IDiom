@@ -1,0 +1,23 @@
+{
+  "expressionId": "b13-three-books",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "three books",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "three",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "books",
+      "kind": "meaning"
+    }
+  ]
+}

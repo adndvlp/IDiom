@@ -1,0 +1,20 @@
+{
+  "id": "ask-repeat-x02",
+  "expressionIds": [
+    "ask-repeat-e04"
+  ],
+  "prerequisiteIds": [
+    "daily-expressions-overview",
+    "thanks",
+    "apology"
+  ],
+  "sourceIds": [
+    "goethe-a1-speaking",
+    "goethe-exams",
+    "ids-interaction",
+    "ids-negation",
+    "goethe-a1-formulas",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

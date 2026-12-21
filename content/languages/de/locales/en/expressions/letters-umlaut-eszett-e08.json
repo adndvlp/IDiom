@@ -1,0 +1,25 @@
+{
+  "expressionId": "letters-umlaut-eszett-e08",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "green",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "green",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɡʁyːn]",
+      "note": "Keep an ee-like tongue position, round the lips and sustain the vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "si",
+  "languageId": "fr",
+  "text": "si",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/si/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "si",
+      "kind": "word",
+      "pos": "conjunction"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation",
+    "oqlf-i-u"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

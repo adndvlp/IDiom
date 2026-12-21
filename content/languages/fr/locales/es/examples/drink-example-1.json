@@ -1,0 +1,8 @@
+{
+  "exampleId": "drink-example-1",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Tres radicales",
+  "explanation": "Bois y boit suenan /bwa/; buvons contiene /y/; boivent recupera /v/."
+}

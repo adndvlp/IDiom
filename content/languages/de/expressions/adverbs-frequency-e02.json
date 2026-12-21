@@ -1,0 +1,29 @@
+{
+  "id": "adverbs-frequency-e02",
+  "languageId": "de",
+  "text": "oft",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ɔft]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "oft",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-adverbs",
+    "ids-b02-adjectives",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

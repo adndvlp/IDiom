@@ -1,0 +1,23 @@
+{
+  "expressionId": "b13-un-livre",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "a book",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "a",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "book",
+      "kind": "meaning"
+    }
+  ]
+}

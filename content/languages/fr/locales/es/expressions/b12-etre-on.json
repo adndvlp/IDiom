@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-etre-on",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "se es / estamos",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "uno / se / nosotros",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "es",
+      "kind": "meaning"
+    }
+  ]
+}

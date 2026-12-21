@@ -1,0 +1,38 @@
+{
+  "id": "b03-vchera",
+  "languageId": "ru",
+  "text": "вчера",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "včera"
+    },
+    {
+      "system": "stress",
+      "value": "вчера́"
+    },
+    {
+      "system": "ipa",
+      "value": "[ftɕɪˈra]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "вчера",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-earth-acc",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "earth (object)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "earth (object)",
+      "kind": "meaning"
+    }
+  ]
+}

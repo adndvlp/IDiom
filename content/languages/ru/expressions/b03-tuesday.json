@@ -1,0 +1,43 @@
+{
+  "id": "b03-tuesday",
+  "languageId": "ru",
+  "text": "вторник",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "vtornik"
+    },
+    {
+      "system": "stress",
+      "value": "вто́рник"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈftornʲɪk]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "вторник",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "вторник"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

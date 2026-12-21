@@ -1,0 +1,16 @@
+{
+  "expressionId": "imperative-e05",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¡Coman!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "coman",
+      "kind": "meaning"
+    }
+  ]
+}

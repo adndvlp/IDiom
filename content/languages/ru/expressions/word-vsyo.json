@@ -1,0 +1,41 @@
+{
+  "id": "word-vsyo",
+  "languageId": "ru",
+  "text": "всё",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "vsë"
+    },
+    {
+      "system": "stress",
+      "value": "всё"
+    },
+    {
+      "system": "ipa",
+      "value": "[fsʲo]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "всё",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "number": "sg",
+        "gender": "neut"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation",
+    "gramota-yo"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

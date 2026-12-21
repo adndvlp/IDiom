@@ -1,0 +1,21 @@
+{
+  "expressionId": "su",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "known",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "known",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Keep the tongue in the “ee” position and round the lips."
+    }
+  ]
+}

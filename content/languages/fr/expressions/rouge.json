@@ -1,0 +1,31 @@
+{
+  "id": "rouge",
+  "languageId": "fr",
+  "text": "rouge",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ʁuʒ/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "rouge",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-consonants"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

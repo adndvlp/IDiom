@@ -1,0 +1,28 @@
+{
+  "id": "alphabet-e14",
+  "languageId": "de",
+  "text": "N",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ɛn]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "N",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

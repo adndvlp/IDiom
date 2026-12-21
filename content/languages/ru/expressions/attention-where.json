@@ -1,0 +1,82 @@
+{
+  "id": "attention-where",
+  "languageId": "ru",
+  "text": "Извините, где вокзал?",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Izvinite, gde vokzal?"
+    },
+    {
+      "system": "stress",
+      "value": "Извини́те, где вокза́л?"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɪzvʲɪˈnʲitʲɪ ɡdʲe vɐɡˈzal]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Извините",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "mood": "imperative",
+        "person": "2",
+        "number": "pl",
+        "aspect": "pf"
+      }
+    },
+    {
+      "id": "s2",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "где",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s5",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s6",
+      "text": "вокзал",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg"
+      }
+    },
+    {
+      "id": "s7",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian",
+    "cornell-address",
+    "gramota-apology"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "formal"
+}

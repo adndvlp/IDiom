@@ -1,0 +1,39 @@
+{
+  "id": "de",
+  "tag": "de",
+  "script": "Latn",
+  "direction": "ltr",
+  "voiceLocales": [
+    "de-DE"
+  ],
+  "defaultReadingSystems": [
+    "ipa"
+  ],
+  "status": "draft",
+  "groupOrder": [
+    "hello-world",
+    "script-sounds",
+    "pronouns",
+    "verbs",
+    "nouns",
+    "determiners",
+    "cases",
+    "sentences",
+    "polarity-questions",
+    "numbers-quantity",
+    "adjectives",
+    "adverbs",
+    "adpositions",
+    "conjunctions",
+    "interjections",
+    "tense-aspect-mood",
+    "word-formation",
+    "thematic-vocabulary",
+    "daily-expressions",
+    "dialogues"
+  ],
+  "availableLocales": [
+    "es",
+    "en"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "interjections-overview-example-1",
+  "expressionIds": [
+    "b13-oh",
+    "b13-aie",
+    "b13-bravo"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "fei-a1",
+    "fei-a1-advice",
+    "tv5-greetings",
+    "tv5-repetition",
+    "oqlf-ipa",
+    "academy-merci",
+    "academy-pardon"
+  ],
+  "revision": 1
+}

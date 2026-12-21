@@ -1,0 +1,8 @@
+{
+  "exampleId": "subject-omission-example",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Ejemplo: Что ты делаешь сейчас? / Читаю книгу.",
+  "explanation": "Что ты делаешь сейчас? — Читаю книгу. El contexto permite recuperar я. En un enunciado aislado, un sujeto explícito suele ser más claro."
+}

@@ -1,0 +1,32 @@
+{
+  "expressionId": "prepositions-time-e03",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "in May",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "in (in dem)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "May",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[maɪ̯]",
+      "note": "Glide from a to i in one syllable.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

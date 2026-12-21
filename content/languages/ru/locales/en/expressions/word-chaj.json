@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-chaj",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "tea",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "tea",
+      "kind": "meaning"
+    }
+  ]
+}

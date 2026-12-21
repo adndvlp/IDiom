@@ -1,0 +1,8 @@
+{
+  "exampleId": "attention-example-2",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Exchange: Извините, где вокзал? / Вокзал здесь. / Спасибо!",
+  "explanation": "Можно? does not identify the action by itself: context must make it clear. For location questions use где."
+}

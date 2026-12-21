@@ -1,0 +1,22 @@
+{
+  "id": "third-person-neuter-example-3",
+  "expressionIds": [
+    "b12-il-pleut"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview",
+    "third-person-masculine",
+    "elision"
+  ],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-pronouns",
+    "oqlf-ipa",
+    "utexas-cest",
+    "utexas-impersonal",
+    "utexas-etre",
+    "oqlf-on",
+    "utexas-aller"
+  ],
+  "revision": 1
+}

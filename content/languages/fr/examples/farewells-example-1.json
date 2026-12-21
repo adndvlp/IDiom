@@ -1,0 +1,34 @@
+{
+  "id": "farewells-example-1",
+  "expressionIds": [
+    "greet-formal",
+    "reply-formal",
+    "ask-name-formal",
+    "name-andre",
+    "ask-age-formal",
+    "age-22",
+    "ask-residence-formal",
+    "residence-mexico-country",
+    "farewell"
+  ],
+  "prerequisiteIds": [
+    "greet-and-ask-wellbeing",
+    "reply-wellbeing",
+    "ask-name",
+    "give-name",
+    "ask-age",
+    "give-age",
+    "ask-residence",
+    "give-residence"
+  ],
+  "sourceIds": [
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-age",
+    "tv5-places"
+  ],
+  "revision": 1
+}

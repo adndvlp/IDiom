@@ -1,0 +1,36 @@
+{
+  "id": "b13-number-68",
+  "languageId": "fr",
+  "text": "soixante-huit",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/swasɑ̃tɥit/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "soixante-huit",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "68"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

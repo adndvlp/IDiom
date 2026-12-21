@@ -1,0 +1,23 @@
+{
+  "expressionId": "b13-eighty-years",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ochenta años",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ochenta",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "años",
+      "kind": "meaning"
+    }
+  ]
+}

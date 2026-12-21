@@ -1,0 +1,70 @@
+{
+  "id": "buy-pay-e01",
+  "languageId": "de",
+  "text": "Was kostet das?",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[vas ˈkɔstət das]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Was",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "accusative"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "kostet",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "verb-form": "finite",
+        "tense": "present",
+        "mood": "indicative"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "das",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nominative"
+      }
+    },
+    {
+      "id": "s6",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b02-a1",
+    "goethe-b02-practice",
+    "ids-b02-modal",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

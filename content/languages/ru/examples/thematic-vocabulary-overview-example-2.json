@@ -1,0 +1,16 @@
+{
+  "id": "thematic-vocabulary-overview-example-2",
+  "expressionIds": [
+    "b03-this-room",
+    "b03-today-monday"
+  ],
+  "prerequisiteIds": [
+    "person"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1
+}

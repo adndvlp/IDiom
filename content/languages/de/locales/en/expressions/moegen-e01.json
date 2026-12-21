@@ -1,0 +1,25 @@
+{
+  "expressionId": "moegen-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "to like",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "like",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈmøːɡən]",
+      "note": "Keep a close-mid front vowel and round the lips; sustain it.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

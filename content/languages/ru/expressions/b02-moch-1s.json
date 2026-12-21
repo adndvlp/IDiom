@@ -1,0 +1,47 @@
+{
+  "id": "b02-moch-1s",
+  "languageId": "ru",
+  "text": "могу",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "mogu"
+    },
+    {
+      "system": "stress",
+      "value": "могу́"
+    },
+    {
+      "system": "ipa",
+      "value": "[mɐˈɡu]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "могу",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "1",
+        "number": "sg",
+        "lemma": "мочь"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

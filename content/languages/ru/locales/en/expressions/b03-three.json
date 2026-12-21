@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-three",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "three",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "three",
+      "kind": "meaning"
+    }
+  ]
+}

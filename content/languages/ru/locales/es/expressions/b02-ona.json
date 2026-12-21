@@ -1,0 +1,22 @@
+{
+  "expressionId": "b02-ona",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ella / referente femenino",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ella / referente femenino",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɐˈna]",
+      "note": "Sigue el acento de la lectura y la cualidad de los sonidos; no es audio validado."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "yes-no-answers-e02",
+  "languageId": "de",
+  "text": "doch",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[dɔx]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "doch",
+      "kind": "word",
+      "pos": "particle"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-negation",
+    "ids-word-order",
+    "ids-interaction",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

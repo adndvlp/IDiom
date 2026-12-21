@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-avoir-elle",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ella tiene",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ella",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "tiene",
+      "kind": "meaning"
+    }
+  ]
+}

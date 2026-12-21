@@ -1,0 +1,16 @@
+{
+  "expressionId": "reflexive-pronouns-e07",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ourselves",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ourselves",
+      "kind": "meaning"
+    }
+  ]
+}

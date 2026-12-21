@@ -1,0 +1,20 @@
+{
+  "id": "noun-dative-plural-x01",
+  "expressionIds": [
+    "noun-dative-plural-e06"
+  ],
+  "prerequisiteIds": [
+    "nouns-overview",
+    "noun-plural",
+    "case-dative"
+  ],
+  "sourceIds": [
+    "ids-nouns",
+    "ids-b02-plural",
+    "ids-b03-gender",
+    "ids-b02-mass",
+    "goethe-pronunciation",
+    "ids-b03-dative-plural"
+  ],
+  "revision": 1
+}

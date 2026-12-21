@@ -1,0 +1,34 @@
+{
+  "id": "adjective-irregular-e04",
+  "languageId": "de",
+  "text": "viel",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[fiːl]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "viel",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "degree": "positive"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-adjective",
+    "ids-b03-weak-strong",
+    "ids-b03-mixed",
+    "ids-b03-comparison",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

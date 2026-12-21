@@ -1,0 +1,21 @@
+{
+  "expressionId": "loup",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "lobo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "lobo",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Labios redondeados, lengua hacia atrás."
+    }
+  ]
+}

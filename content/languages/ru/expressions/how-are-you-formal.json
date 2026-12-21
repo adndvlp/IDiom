@@ -1,0 +1,86 @@
+{
+  "id": "how-are-you-formal",
+  "languageId": "ru",
+  "text": "Как у вас дела?",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Kak u vas dela?"
+    },
+    {
+      "system": "stress",
+      "value": "Как у вас дела́?"
+    },
+    {
+      "system": "ipa",
+      "value": "[kak u vas dʲɪˈla]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Как",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "у",
+      "kind": "word",
+      "pos": "adposition"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "вас",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "gen",
+        "person": "2",
+        "number": "pl"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "дела",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "number": "pl",
+        "gender": "neut"
+      }
+    },
+    {
+      "id": "s8",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian",
+    "cornell-address"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "formal"
+}

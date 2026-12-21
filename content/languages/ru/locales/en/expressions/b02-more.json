@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-more",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "sea",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "sea",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "intro-dialogue-example-1",
+  "expressionIds": [
+    "greet-formal",
+    "reply-formal",
+    "b13-well-answer",
+    "ask-name-formal",
+    "name-lea",
+    "b13-spell",
+    "b13-spell-lea",
+    "ask-age-formal",
+    "age-22",
+    "ask-residence-formal",
+    "residence-lyon",
+    "merci",
+    "farewell"
+  ],
+  "prerequisiteIds": [
+    "dialogues-overview",
+    "greet-and-ask-wellbeing",
+    "reply-wellbeing",
+    "ask-name",
+    "give-name",
+    "ask-age",
+    "give-age",
+    "ask-residence",
+    "give-residence",
+    "repair-communication",
+    "thanks-please",
+    "farewells"
+  ],
+  "sourceIds": [
+    "fei-a1",
+    "fei-a1-advice",
+    "tv5-greetings",
+    "tv5-repetition",
+    "oqlf-ipa",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "academy-merci",
+    "academy-pardon",
+    "utexas-alphabet",
+    "utexas-age",
+    "tv5-places",
+    "academy-plaire"
+  ],
+  "revision": 1
+}

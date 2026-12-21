@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-august",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "agosto",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "agosto",
+      "kind": "meaning"
+    }
+  ]
+}

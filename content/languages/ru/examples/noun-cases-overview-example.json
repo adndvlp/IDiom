@@ -1,0 +1,28 @@
+{
+  "id": "noun-cases-overview-example",
+  "expressionIds": [
+    "b02-p-book-there",
+    "b02-p-i-read-book"
+  ],
+  "prerequisiteIds": [
+    "gender",
+    "plural-nominative",
+    "personal-nominative"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-accusative-animacy",
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-animate",
+    "mn-case-usage",
+    "mn-conjugation",
+    "mn-declension-charts",
+    "mn-gender",
+    "mn-index",
+    "mn-nominal",
+    "mn-pronouns"
+  ],
+  "revision": 1
+}

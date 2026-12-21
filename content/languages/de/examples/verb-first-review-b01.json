@@ -1,0 +1,24 @@
+{
+  "id": "verb-first-review-b01",
+  "expressionIds": [
+    "intro-residence"
+  ],
+  "prerequisiteIds": [
+    "sentences-overview",
+    "verb-second"
+  ],
+  "sourceIds": [
+    "goethe-exams",
+    "goethe-a1-speaking",
+    "ids-grammar",
+    "ids-word-order",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation",
+    "ids-verb-inflection",
+    "rat-address",
+    "ids-valency",
+    "cefr-cv-2020"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,20 @@
+{
+  "id": "live-study-work-example-2",
+  "expressionIds": [
+    "b02-p-we-live-moscow",
+    "b02-p-i-study",
+    "b02-p-we-work"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "present-first",
+    "present-second"
+  ],
+  "sourceIds": [
+    "cornell-location",
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1
+}

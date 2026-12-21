@@ -1,0 +1,56 @@
+{
+  "id": "person-nom",
+  "languageId": "de",
+  "text": "die Person",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[diː pɛɐ̯ˈzoːn]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "die",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "feminine",
+        "number": "singular",
+        "case": "nominative",
+        "definiteness": "definite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Person",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular",
+        "case": "nominative"
+      },
+      "lemmaId": "person"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-nouns",
+    "ids-case-inflection",
+    "ids-articles",
+    "rat-capitals",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation",
+    "goethe-exams"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

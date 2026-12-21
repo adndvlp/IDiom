@@ -1,0 +1,36 @@
+{
+  "id": "verb-dative-e02",
+  "languageId": "de",
+  "text": "danken",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈdaŋkən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "danken",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verb-form": "infinitive"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-object",
+    "ids-b03-dative",
+    "ids-b03-prefix",
+    "ids-b03-prep-fixed",
+    "ids-b03-reflexive",
+    "goethe-pronunciation",
+    "ids-b03-verb-dative"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

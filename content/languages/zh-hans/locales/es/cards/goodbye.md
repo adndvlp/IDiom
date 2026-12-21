@@ -2,7 +2,11 @@
 cardId: goodbye
 locale: es
 title: 'Despedirse: 再见 y 回头见'
-status: draft
+status: reviewed
+review:
+  reviewer: Revisión con IA
+  date: '2026-12-21'
+  evidence: specs/verification/P11-revision-ia-B01.md
 sourceRevision: 1
 searchTerms:
 - 'Despedirse: 再见 y 回头见'

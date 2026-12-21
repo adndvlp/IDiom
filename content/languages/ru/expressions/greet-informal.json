@@ -1,0 +1,75 @@
+{
+  "id": "greet-informal",
+  "languageId": "ru",
+  "text": "Привет! Как дела?",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Privet! Kak dela?"
+    },
+    {
+      "system": "stress",
+      "value": "Приве́т! Как дела́?"
+    },
+    {
+      "system": "ipa",
+      "value": "[prʲɪˈvʲet ‖ kak dʲɪˈla]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Привет",
+      "kind": "word",
+      "pos": "interjection"
+    },
+    {
+      "id": "s2",
+      "text": "!",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "Как",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s5",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s6",
+      "text": "дела",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "number": "pl",
+        "gender": "neut"
+      }
+    },
+    {
+      "id": "s7",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian",
+    "cornell-address"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "informal"
+}

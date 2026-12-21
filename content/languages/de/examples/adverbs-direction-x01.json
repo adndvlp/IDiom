@@ -1,0 +1,17 @@
+{
+  "id": "adverbs-direction-x01",
+  "expressionIds": [
+    "adverbs-direction-e11"
+  ],
+  "prerequisiteIds": [
+    "adverbs-overview",
+    "adverbs-place",
+    "prepositions-location"
+  ],
+  "sourceIds": [
+    "ids-b02-adverbs",
+    "ids-b03-comparison",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

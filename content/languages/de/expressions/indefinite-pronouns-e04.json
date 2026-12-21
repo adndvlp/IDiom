@@ -1,0 +1,37 @@
+{
+  "id": "indefinite-pronouns-e04",
+  "languageId": "de",
+  "text": "niemand",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈniːmant]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "niemand",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nominative",
+        "number": "singular",
+        "function": "indefinite-negative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-pronouns",
+    "ids-b03-personal",
+    "ids-b03-reflexive",
+    "ids-b03-indefinite",
+    "ids-b03-dem-pronoun",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

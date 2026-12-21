@@ -1,0 +1,24 @@
+{
+  "id": "classroom-dialogue-example-2",
+  "expressionIds": [
+    "b03-which-book-read",
+    "b03-read-interesting"
+  ],
+  "prerequisiteIds": [
+    "dialogues-overview",
+    "order-food",
+    "preferences",
+    "ask-price"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-animate",
+    "mn-curricular-scope",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1
+}

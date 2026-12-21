@@ -1,0 +1,16 @@
+{
+  "expressionId": "adjective-basic-e08",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "frío",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "frío",
+      "kind": "meaning"
+    }
+  ]
+}

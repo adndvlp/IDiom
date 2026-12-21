@@ -1,0 +1,21 @@
+{
+  "expressionId": "deux",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "two",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "two",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Round the lips; adjust tongue height and jaw opening."
+    }
+  ]
+}

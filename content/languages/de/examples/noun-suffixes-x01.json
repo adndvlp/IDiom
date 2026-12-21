@@ -1,0 +1,17 @@
+{
+  "id": "noun-suffixes-x01",
+  "expressionIds": [
+    "noun-suffixes-e06"
+  ],
+  "prerequisiteIds": [
+    "word-formation-overview",
+    "noun-gender-patterns"
+  ],
+  "sourceIds": [
+    "ids-b03-formation",
+    "ids-b03-compound",
+    "ids-b03-gender",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

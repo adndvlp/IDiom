@@ -1,0 +1,38 @@
+{
+  "id": "possessive-determiners-e34",
+  "languageId": "de",
+  "text": "unsere",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈʊnzəʁə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "unsere",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nominative",
+        "number": "singular",
+        "possessor-person": "1",
+        "possessor-number": "plural",
+        "gender": "feminine"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-articles",
+    "ids-b02-possessive",
+    "ids-b02-zero",
+    "ids-b02-mass",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,8 @@
+{
+  "exampleId": "names-patronymics-example-2",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Ejemplo: Это Иван Сергеевич. / Это Анна Сергеевна.",
+  "explanation": "No confundas отчество con apellido. Los sufijos dependen del nombre de origen; -евич/-евна son un patrón, no la única formación."
+}

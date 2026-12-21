@@ -1,0 +1,19 @@
+{
+  "id": "sagen-x02",
+  "expressionIds": [
+    "sch-sp-st-e03"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "verb-present-regular"
+  ],
+  "sourceIds": [
+    "ids-verb-inflection",
+    "ids-valency",
+    "ids-word-order",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,42 @@
+{
+  "id": "b03-five",
+  "languageId": "ru",
+  "text": "пять",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "pjatʹ"
+    },
+    {
+      "system": "stress",
+      "value": "пять"
+    },
+    {
+      "system": "ipa",
+      "value": "[pʲatʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "пять",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

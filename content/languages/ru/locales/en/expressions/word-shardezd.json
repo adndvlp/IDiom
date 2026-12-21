@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-shardezd",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "congress",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "congress",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "cafe-dialogue-example-2",
+  "expressionIds": [
+    "b03-price-tea",
+    "b03-price-answer"
+  ],
+  "prerequisiteIds": [
+    "dialogues-overview",
+    "order-food",
+    "preferences",
+    "ask-price"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-animate",
+    "mn-curricular-scope",
+    "mn-direction",
+    "mn-phone"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-pit-2s",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "drink",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "drink",
+      "kind": "meaning"
+    }
+  ]
+}

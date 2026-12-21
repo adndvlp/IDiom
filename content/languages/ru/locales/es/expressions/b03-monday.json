@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-monday",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "lunes",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "lunes",
+      "kind": "meaning"
+    }
+  ]
+}

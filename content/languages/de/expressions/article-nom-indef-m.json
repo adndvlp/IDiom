@@ -1,0 +1,36 @@
+{
+  "id": "article-nom-indef-m",
+  "languageId": "de",
+  "text": "ein",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[aɪ̯n]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ein",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "case": "nominative",
+        "definiteness": "indefinite"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-articles",
+    "ids-case-inflection",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

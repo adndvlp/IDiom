@@ -1,0 +1,30 @@
+{
+  "id": "age-numbers-example-3",
+  "expressionIds": [
+    "b13-phone-ask",
+    "b13-phone-groups"
+  ],
+  "prerequisiteIds": [
+    "numbers-quantity-overview",
+    "numbers-21-69",
+    "give-age",
+    "have",
+    "numbers-0-20"
+  ],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa",
+    "fei-a1",
+    "fei-a1-advice",
+    "tv5-greetings",
+    "tv5-repetition",
+    "utexas-age",
+    "lawless-phone"
+  ],
+  "revision": 1
+}

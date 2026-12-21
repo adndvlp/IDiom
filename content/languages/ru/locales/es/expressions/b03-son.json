@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-son",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "hijo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hijo",
+      "kind": "meaning"
+    }
+  ]
+}

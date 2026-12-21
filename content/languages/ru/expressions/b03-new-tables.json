@@ -1,0 +1,81 @@
+{
+  "id": "b03-new-tables",
+  "languageId": "ru",
+  "text": "Новые столы",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Novye stoly"
+    },
+    {
+      "system": "stress",
+      "value": "Но́вые столы́"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈnovɨjɪ stɐˈlɨ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈnovɨjɪ]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[stɐˈlɨ]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Новые",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nom",
+        "number": "pl",
+        "lemma": "новый"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "столы",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "pl",
+        "animacy": "inan",
+        "lemma": "столы"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-accusative-animacy",
+    "gramota-morphology-noun",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-animate",
+    "mn-case-usage",
+    "mn-curricular-scope",
+    "mn-declension-charts",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "case-accusative-e03",
+  "languageId": "de",
+  "text": "Wen siehst du?",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[veːn ziːst duː]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Wen",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "accusative"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "siehst",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "verb-form": "finite",
+        "tense": "present",
+        "mood": "indicative"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "du",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "case": "nominative",
+        "politeness": "informal"
+      },
+      "lemmaId": "second-person-singular"
+    },
+    {
+      "id": "s6",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-case-inflection",
+    "ids-b02-acc",
+    "goethe-pronunciation"
+  ],
+  "register": "informal",
+  "synthesis": null
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-m",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letter М / м (name: эм)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letter М / м (name: эм)",
+      "kind": "meaning"
+    }
+  ]
+}

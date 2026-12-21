@@ -1,0 +1,44 @@
+{
+  "id": "b03-which-f",
+  "languageId": "ru",
+  "text": "какая",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "kakaja"
+    },
+    {
+      "system": "stress",
+      "value": "кака́я"
+    },
+    {
+      "system": "ipa",
+      "value": "[kɐˈkajə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "какая",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "lemma": "какой"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

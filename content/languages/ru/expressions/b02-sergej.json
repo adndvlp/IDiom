@@ -1,0 +1,44 @@
+{
+  "id": "b02-sergej",
+  "languageId": "ru",
+  "text": "Сергей",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Sergej"
+    },
+    {
+      "system": "stress",
+      "value": "Серге́й"
+    },
+    {
+      "system": "ipa",
+      "value": "[sʲɪrˈɡʲej]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Сергей",
+      "kind": "word",
+      "pos": "proper-noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-patronymics",
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

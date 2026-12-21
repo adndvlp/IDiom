@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-new-f-acc",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "nueva",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "nueva",
+      "kind": "meaning"
+    }
+  ]
+}

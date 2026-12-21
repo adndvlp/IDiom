@@ -1,0 +1,34 @@
+{
+  "id": "object-pronouns-acc-e08",
+  "languageId": "de",
+  "text": "uns",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ʊns]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "uns",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "1",
+        "number": "plural",
+        "case": "accusative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-grammar",
+    "ids-b02-acc",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

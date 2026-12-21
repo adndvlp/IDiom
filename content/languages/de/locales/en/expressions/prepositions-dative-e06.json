@@ -1,0 +1,46 @@
+{
+  "expressionId": "prepositions-dative-e06",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "from the school",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "from/of",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "the (dat.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "school",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[deːɐ̯]",
+      "note": "Central vowel of vocalized r.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[ˈʃuːlə]",
+      "note": "Voiceless sh sound.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

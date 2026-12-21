@@ -1,0 +1,18 @@
+{
+  "id": "romanization-example-3",
+  "expressionIds": [
+    "live-mexico"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "cyrillic-alphabet"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "bucknell-pronunciation",
+    "cornell-grammar",
+    "cornell-location",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

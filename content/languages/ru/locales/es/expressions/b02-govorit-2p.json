@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-govorit-2p",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "hablan / habla (usted)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hablan / habla (usted)",
+      "kind": "meaning"
+    }
+  ]
+}

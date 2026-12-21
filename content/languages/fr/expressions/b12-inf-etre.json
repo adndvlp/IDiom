@@ -1,0 +1,33 @@
+{
+  "id": "b12-inf-etre",
+  "languageId": "fr",
+  "text": "être",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ɛtʁ/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "être",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "infinitive"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-etre"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

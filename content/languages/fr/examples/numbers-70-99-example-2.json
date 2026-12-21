@@ -1,0 +1,27 @@
+{
+  "id": "numbers-70-99-example-2",
+  "expressionIds": [
+    "b13-number-80",
+    "b13-number-81",
+    "b13-number-89",
+    "b13-number-90",
+    "b13-number-91",
+    "b13-number-99"
+  ],
+  "prerequisiteIds": [
+    "numbers-quantity-overview",
+    "numbers-21-69"
+  ],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa",
+    "academy-regional-numbers",
+    "robert-quatre-vingt"
+  ],
+  "revision": 1
+}

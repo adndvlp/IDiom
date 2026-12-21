@@ -1,0 +1,32 @@
+{
+  "id": "adverbs-manner-e04",
+  "languageId": "de",
+  "text": "langsam",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈlaŋzaːm]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "langsam",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "function": "adverbial"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-adverbs",
+    "ids-b02-adjectives",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

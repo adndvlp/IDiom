@@ -1,0 +1,25 @@
+{
+  "expressionId": "numbers-zero-twenty-e07",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "seis",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "seis",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[zɛks]",
+      "note": "La s es sonora: siente vibración durante la fricción.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

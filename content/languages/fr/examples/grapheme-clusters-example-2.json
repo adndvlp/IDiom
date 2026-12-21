@@ -1,0 +1,19 @@
+{
+  "id": "grapheme-clusters-example-2",
+  "expressionIds": [
+    "chou",
+    "agneau",
+    "fille",
+    "ville"
+  ],
+  "prerequisiteIds": [
+    "consonants"
+  ],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation",
+    "oqlf-consonants"
+  ],
+  "revision": 1
+}

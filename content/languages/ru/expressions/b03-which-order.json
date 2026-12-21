@@ -1,0 +1,44 @@
+{
+  "id": "b03-which-order",
+  "languageId": "ru",
+  "text": "который",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "kotoryj"
+    },
+    {
+      "system": "stress",
+      "value": "кото́рый"
+    },
+    {
+      "system": "ipa",
+      "value": "[kɐˈtorɨj]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "который",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "который"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

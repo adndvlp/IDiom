@@ -1,0 +1,8 @@
+{
+  "exampleId": "basic-word-order-example",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Example: Я читаю книгу. / Она читает книгу.",
+  "explanation": "Start with SVO for neutral clauses; do not conclude that the first noun is always the subject."
+}

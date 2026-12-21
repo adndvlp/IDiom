@@ -1,0 +1,8 @@
+{
+  "exampleId": "yes-no-answers-x01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "¿Vives en Berlín? Sí, vivo en Berlín.",
+  "explanation": "La primera persona pregunta y la segunda responde; compara la polaridad del contenido con la partícula elegida."
+}

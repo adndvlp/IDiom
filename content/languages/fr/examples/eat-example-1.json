@@ -1,0 +1,20 @@
+{
+  "id": "eat-example-1",
+  "expressionIds": [
+    "b12-je-mange-pain",
+    "b12-elle-mange-pomme"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "subject-pronouns"
+  ],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-spelling-er",
+    "utexas-regular-er",
+    "utexas-infinitive"
+  ],
+  "revision": 1
+}

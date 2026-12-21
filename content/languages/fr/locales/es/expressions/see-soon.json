@@ -1,0 +1,23 @@
+{
+  "expressionId": "see-soon",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¡Hasta pronto!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "a/en",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "pronto",
+      "kind": "meaning"
+    }
+  ]
+}

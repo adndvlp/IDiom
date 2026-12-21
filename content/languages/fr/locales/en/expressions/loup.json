@@ -1,0 +1,21 @@
+{
+  "expressionId": "loup",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "wolf",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "wolf",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Round the lips with the tongue raised towards the back."
+    }
+  ]
+}

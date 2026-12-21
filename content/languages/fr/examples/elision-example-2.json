@@ -1,0 +1,32 @@
+{
+  "id": "elision-example-2",
+  "expressionIds": [
+    "speak-i",
+    "age-22",
+    "residence-lyon"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "alphabet",
+    "give-age",
+    "give-residence"
+  ],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-elision",
+    "oqlf-h-muet",
+    "oqlf-h-aspire",
+    "oqlf-liaison-required",
+    "oqlf-liaison-forbidden",
+    "tv5-final",
+    "tv5-verb-final",
+    "tv5-liaison",
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "utexas-age",
+    "tv5-places"
+  ],
+  "revision": 1
+}

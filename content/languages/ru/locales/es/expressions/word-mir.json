@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-mir",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "paz / mundo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "paz / mundo",
+      "kind": "meaning"
+    }
+  ]
+}

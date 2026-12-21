@@ -2,7 +2,11 @@
 cardId: interjections-overview
 locale: en
 title: Definition
-status: draft
+status: reviewed
+review:
+  reviewer: Revisión con IA
+  date: '2026-12-21'
+  evidence: specs/verification/P11-revision-ia-B01.md
 sourceRevision: 1
 searchTerms:
 - Definition

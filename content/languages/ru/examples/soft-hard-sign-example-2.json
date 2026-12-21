@@ -1,0 +1,16 @@
+{
+  "id": "soft-hard-sign-example-2",
+  "expressionIds": [
+    "word-semsoftya",
+    "word-shardezd"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview"
+  ],
+  "sourceIds": [
+    "bucknell-pronunciation",
+    "cornell-alphabet",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

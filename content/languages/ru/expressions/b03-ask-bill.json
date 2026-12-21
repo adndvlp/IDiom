@@ -1,0 +1,79 @@
+{
+  "id": "b03-ask-bill",
+  "languageId": "ru",
+  "text": "Можно счёт?",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Možno sčët?"
+    },
+    {
+      "system": "stress",
+      "value": "Мо́жно счёт?"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈmoʐnə ɕːot]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈmoʐnə]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ɕːot]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Можно",
+      "kind": "word",
+      "pos": "adverb",
+      "features": {
+        "function": "modal"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "счёт",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "acc",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "счёт",
+        "function": "direct-object"
+      }
+    },
+    {
+      "id": "s4",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "jipa-russian",
+    "mn-animate",
+    "mn-curricular-scope",
+    "mn-direction"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "formal"
+}

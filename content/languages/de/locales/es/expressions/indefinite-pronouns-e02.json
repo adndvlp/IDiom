@@ -1,0 +1,25 @@
+{
+  "expressionId": "indefinite-pronouns-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "alguien",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "alguien",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈjeːmandən]",
+      "note": "Mantén la duración de la vocal.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "exampleId": "appointments-x02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "¿Le viene bien el lunes? / Sí, a las nueve.",
+  "explanation": "Ich möchte einen Termin vereinbaren; passt Ihnen Montag? Einen Termin verschieben = cambiar la fecha/hora; absagen = cancelar. Repite fecha y hora para evitar malentendidos; conserva el trato formal con desconocidos."
+}

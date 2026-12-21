@@ -1,0 +1,26 @@
+{
+  "id": "transitive-intransitive-example",
+  "expressionIds": [
+    "b02-p-i-read-book",
+    "b03-work-home"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "present-first",
+    "present-second",
+    "accusative-case"
+  ],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-case-usage",
+    "mn-conjugation",
+    "mn-curricular-scope",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1
+}

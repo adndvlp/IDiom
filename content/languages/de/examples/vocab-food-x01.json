@@ -1,0 +1,19 @@
+{
+  "id": "vocab-food-x01",
+  "expressionIds": [
+    "vocab-food-e20"
+  ],
+  "prerequisiteIds": [
+    "thematic-vocabulary-overview",
+    "essen",
+    "trinken",
+    "articles-accusative"
+  ],
+  "sourceIds": [
+    "goethe-b02-a1",
+    "goethe-b02-daily",
+    "ids-b02-plural",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

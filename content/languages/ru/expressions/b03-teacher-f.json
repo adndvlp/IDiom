@@ -1,0 +1,44 @@
+{
+  "id": "b03-teacher-f",
+  "languageId": "ru",
+  "text": "учительница",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "učitelʹnica"
+    },
+    {
+      "system": "stress",
+      "value": "учи́тельница"
+    },
+    {
+      "system": "ipa",
+      "value": "[ʊˈtɕitʲɪlʲnʲɪt͡sə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "учительница",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "anim",
+        "lemma": "учительница"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "vocab-transport-e12",
+  "languageId": "de",
+  "text": "aussteigen",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈaʊ̯sˌʃtaɪ̯ɡən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "aussteigen",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verb-form": "infinitive",
+        "separable": "yes"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "ids-b03-dative",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

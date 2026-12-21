@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-s",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "letra S",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letra S",
+      "kind": "meaning"
+    }
+  ]
+}

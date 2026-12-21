@@ -1,0 +1,17 @@
+{
+  "id": "say-example-2",
+  "expressionIds": [
+    "b02-p-i-want-say",
+    "b02-p-i-say-thanks"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview"
+  ],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-aspect",
+    "mn-conjugation"
+  ],
+  "revision": 1
+}

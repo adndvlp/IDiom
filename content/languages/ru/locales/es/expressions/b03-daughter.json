@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-daughter",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "hija",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hija",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "imperative-e12",
+  "languageId": "de",
+  "text": "Steh bitte auf!",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ʃteː ˈbɪtə aʊ̯f]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Steh",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "mood": "imperative",
+        "verb-form": "finite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "bitte",
+      "kind": "word",
+      "pos": "particle"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "auf",
+      "kind": "word",
+      "pos": "particle",
+      "features": {
+        "separable": "true"
+      }
+    },
+    {
+      "id": "s6",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-present",
+    "ids-b02-imperative",
+    "ids-b02-imperative-forms",
+    "goethe-pronunciation"
+  ],
+  "register": "informal",
+  "synthesis": null
+}

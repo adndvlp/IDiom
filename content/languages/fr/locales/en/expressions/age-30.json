@@ -1,0 +1,42 @@
+{
+  "expressionId": "age-30",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "I’m thirty years old.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "I",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s2"
+      ],
+      "text": "have",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "thirty",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s6"
+      ],
+      "text": "years",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "old (idiomatic English age construction)",
+      "kind": "implicit"
+    }
+  ]
+}

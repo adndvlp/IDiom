@@ -1,0 +1,47 @@
+{
+  "id": "b02-govorit-1s",
+  "languageId": "ru",
+  "text": "говорю",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "govorju"
+    },
+    {
+      "system": "stress",
+      "value": "говорю́"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɡəvɐˈrʲu]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "говорю",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "1",
+        "number": "sg",
+        "lemma": "говорить"
+      },
+      "lemmaId": "say"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

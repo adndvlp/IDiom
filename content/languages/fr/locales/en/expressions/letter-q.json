@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-q",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "letter Q",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letter Q",
+      "kind": "meaning"
+    }
+  ]
+}

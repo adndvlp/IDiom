@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-stol",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "table",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "table",
+      "kind": "meaning"
+    }
+  ]
+}

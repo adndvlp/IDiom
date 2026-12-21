@@ -1,0 +1,52 @@
+{
+  "id": "prepositions-contractions-e08",
+  "languageId": "de",
+  "text": "vom Bahnhof",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[fɔm ˈbaːnhoːf]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "vom",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "case": "dative",
+        "contraction": "von-dem"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Bahnhof",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "case": "dative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-prepositions",
+    "ids-b03-two-way",
+    "ids-b03-contraction",
+    "ids-b03-ab",
+    "ids-b03-prep-fixed",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-byt-1s",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "seré / estaré",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "seré / estaré",
+      "kind": "meaning"
+    }
+  ]
+}

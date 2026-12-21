@@ -1,0 +1,58 @@
+{
+  "id": "b13-two-persons",
+  "languageId": "fr",
+  "text": "deux personnes",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/dø pɛʁsɔn/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "deux",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "2"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "personnes",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "plural"
+      },
+      "lemmaId": "person",
+      "conceptIds": [
+        "nouns/person"
+      ]
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa",
+    "utexas-nouns",
+    "utexas-gender",
+    "academy-personne"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

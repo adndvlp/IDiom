@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-pit-3p",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "beben",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "beben",
+      "kind": "meaning"
+    }
+  ]
+}

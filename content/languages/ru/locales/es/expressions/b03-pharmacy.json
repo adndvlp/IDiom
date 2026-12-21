@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-pharmacy",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "farmacia",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "farmacia",
+      "kind": "meaning"
+    }
+  ]
+}

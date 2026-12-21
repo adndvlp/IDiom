@@ -1,0 +1,16 @@
+{
+  "id": "zero-copula-example-2",
+  "expressionIds": [
+    "b02-p-ready-m",
+    "b02-p-ready-f"
+  ],
+  "prerequisiteIds": [
+    "sentences-overview"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,25 @@
+{
+  "expressionId": "inseparable-verbs-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "entender",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "entender",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[fɛɐ̯ˈʃteːən]",
+      "note": "Fricción sorda como sh.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

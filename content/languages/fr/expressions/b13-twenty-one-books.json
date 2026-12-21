@@ -1,0 +1,80 @@
+{
+  "id": "b13-twenty-one-books",
+  "languageId": "fr",
+  "text": "vingt et un livres",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/vɛ̃te œ̃ livʁ/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "vingt",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "20"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "et",
+      "kind": "word",
+      "pos": "conjunction"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "un",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "1",
+        "gender": "masculine"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "livres",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "plural"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa",
+    "utexas-nouns",
+    "utexas-gender",
+    "academy-personne"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

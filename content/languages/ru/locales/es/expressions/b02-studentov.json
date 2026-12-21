@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-studentov",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "a estudiantes",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "a estudiantes",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "b02-govorit-3p",
+  "languageId": "ru",
+  "text": "говорят",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "govorjat"
+    },
+    {
+      "system": "stress",
+      "value": "говоря́т"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɡəvɐˈrʲat]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "говорят",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "3",
+        "number": "pl",
+        "lemma": "говорить"
+      },
+      "lemmaId": "say"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

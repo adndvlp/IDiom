@@ -1,0 +1,34 @@
+{
+  "id": "vocab-identity-e04",
+  "languageId": "de",
+  "text": "Spanisch",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈʃpaːnɪʃ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Spanisch",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-exams",
+    "ids-nouns",
+    "rat-capitals",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

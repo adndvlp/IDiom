@@ -1,0 +1,19 @@
+{
+  "id": "introduce-others-example",
+  "expressionIds": [
+    "word-anna",
+    "introduce-anna",
+    "nice-to-meet"
+  ],
+  "prerequisiteIds": [
+    "hello-world-overview",
+    "give-name"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "bucknell-pronunciation",
+    "cornell-grammar",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

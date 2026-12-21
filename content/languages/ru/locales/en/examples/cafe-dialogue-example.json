@@ -1,0 +1,8 @@
+{
+  "exampleId": "cafe-dialogue-example",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Example: здравствуйте / Чай или кофе? / Мне чай, пожалуйста. / Мне салат, пожалуйста. / Сколько стоит салат? / Двести рублей. / Можно счёт?",
+  "explanation": "Main example turns: staff greet and offer options; customer selects, orders salad and asks its price; staff reply; customer requests the bill. Prices are fictional."
+}

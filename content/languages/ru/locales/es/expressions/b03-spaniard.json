@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-spaniard",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "español",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "español",
+      "kind": "meaning"
+    }
+  ]
+}

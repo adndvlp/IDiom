@@ -1,0 +1,35 @@
+{
+  "id": "object-pronouns-acc-e03",
+  "languageId": "de",
+  "text": "dich",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[dɪç]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "dich",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "case": "accusative",
+        "politeness": "informal"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-grammar",
+    "ids-b02-acc",
+    "goethe-pronunciation"
+  ],
+  "register": "informal",
+  "synthesis": null
+}

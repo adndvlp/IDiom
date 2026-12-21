@@ -1,0 +1,80 @@
+{
+  "id": "name-anna",
+  "languageId": "ru",
+  "text": "Меня зовут Анна.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Menja zovut Anna."
+    },
+    {
+      "system": "stress",
+      "value": "Меня́ зову́т А́нна."
+    },
+    {
+      "system": "ipa",
+      "value": "[mʲɪˈnʲa zɐˈvut ˈanːə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Меня",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "acc",
+        "person": "1",
+        "number": "sg"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "зовут",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "tense": "present",
+        "person": "3",
+        "number": "pl",
+        "aspect": "impf"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "Анна",
+      "kind": "word",
+      "pos": "proper-noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg"
+      }
+    },
+    {
+      "id": "s6",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

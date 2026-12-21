@@ -1,0 +1,24 @@
+{
+  "id": "repair-communication-example-2",
+  "expressionIds": [
+    "b13-slowly",
+    "b13-slow-imperative"
+  ],
+  "prerequisiteIds": [
+    "daily-expressions-overview",
+    "greet-and-ask-wellbeing",
+    "alphabet",
+    "thanks-please"
+  ],
+  "sourceIds": [
+    "fei-a1",
+    "fei-a1-advice",
+    "tv5-greetings",
+    "tv5-repetition",
+    "oqlf-ipa",
+    "academy-pardon",
+    "academy-merci",
+    "academy-plaire"
+  ],
+  "revision": 1
+}

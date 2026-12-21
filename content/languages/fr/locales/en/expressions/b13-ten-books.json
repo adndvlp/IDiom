@@ -1,0 +1,23 @@
+{
+  "expressionId": "b13-ten-books",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ten books",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ten",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "books",
+      "kind": "meaning"
+    }
+  ]
+}

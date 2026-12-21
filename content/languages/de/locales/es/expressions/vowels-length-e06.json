@@ -1,0 +1,16 @@
+{
+  "expressionId": "vowels-length-e06",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "cama",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cama",
+      "kind": "meaning"
+    }
+  ]
+}

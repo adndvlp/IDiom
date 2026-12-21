@@ -1,0 +1,29 @@
+{
+  "expressionId": "b02-p-repeat-please",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Repita, por favor.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "repita / repitan",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "por favor",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[pəftɐˈrʲitʲɪ pɐˈʐalʊstə]",
+      "note": "Lectura analítica por palabras; las partículas átonas, la asimilación y la entonación pueden variar en habla ligada. No es una grabación revisada."
+    }
+  ]
+}

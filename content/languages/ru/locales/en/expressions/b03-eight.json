@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-eight",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "eight",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "eight",
+      "kind": "meaning"
+    }
+  ]
+}

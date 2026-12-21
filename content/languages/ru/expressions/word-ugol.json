@@ -1,0 +1,41 @@
+{
+  "id": "word-ugol",
+  "languageId": "ru",
+  "text": "угол",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ugol"
+    },
+    {
+      "system": "stress",
+      "value": "у́гол"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈuɡəl]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "угол",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

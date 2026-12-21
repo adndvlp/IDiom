@@ -1,0 +1,50 @@
+{
+  "id": "sorry-informal",
+  "languageId": "ru",
+  "text": "Извини.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Izvini."
+    },
+    {
+      "system": "stress",
+      "value": "Извини́."
+    },
+    {
+      "system": "ipa",
+      "value": "[ɪzvʲɪˈnʲi]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Извини",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "mood": "imperative",
+        "person": "2",
+        "number": "sg",
+        "aspect": "pf"
+      }
+    },
+    {
+      "id": "s2",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian",
+    "cornell-address",
+    "gramota-apology"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "informal"
+}

@@ -1,0 +1,25 @@
+{
+  "expressionId": "adjective-basic-e09",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "blue",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "blue",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[blaʊ̯]",
+      "note": "Glide from a to u in one syllable.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

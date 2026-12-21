@@ -1,0 +1,72 @@
+{
+  "id": "adjective-mixed-e02",
+  "languageId": "de",
+  "text": "einen kleinen Hund",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈaɪ̯nən ˈklaɪ̯nən hʊnt]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "einen",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "case": "accusative",
+        "definiteness": "indefinite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "kleinen",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "accusative",
+        "number": "singular",
+        "gender": "masculine",
+        "degree": "positive",
+        "declension": "mixed",
+        "function": "attributive"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "Hund",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular",
+        "case": "accusative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-adjective",
+    "ids-b03-weak-strong",
+    "ids-b03-mixed",
+    "ids-b03-comparison",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

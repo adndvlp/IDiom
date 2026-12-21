@@ -1,0 +1,22 @@
+{
+  "id": "h-muet-aspire-example-1",
+  "expressionIds": [
+    "b12-le-hotel",
+    "b12-les-hotels",
+    "b12-le-haricot",
+    "b12-les-haricots"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "elision"
+  ],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-elision",
+    "oqlf-h-muet",
+    "oqlf-h-aspire",
+    "oqlf-liaison-required",
+    "oqlf-liaison-forbidden"
+  ],
+  "revision": 1
+}

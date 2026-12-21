@@ -1,0 +1,25 @@
+{
+  "expressionId": "adverbs-direction-e06",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "outwards (away)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "outwards",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[hɪˈnaʊ̯s]",
+      "note": "Glide from a to u in one syllable.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

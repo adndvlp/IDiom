@@ -1,0 +1,44 @@
+{
+  "id": "b02-hodit",
+  "languageId": "ru",
+  "text": "ходить",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "xoditʹ"
+    },
+    {
+      "system": "stress",
+      "value": "ходи́ть"
+    },
+    {
+      "system": "ipa",
+      "value": "[xɐˈdʲitʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ходить",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "inf",
+        "aspect": "impf",
+        "lemma": "ходить"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-location",
+    "cornell-motion",
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

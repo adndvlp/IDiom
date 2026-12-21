@@ -1,0 +1,16 @@
+{
+  "expressionId": "alphabet-e10",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "letra J",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letra J",
+      "kind": "meaning"
+    }
+  ]
+}

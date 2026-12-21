@@ -1,0 +1,25 @@
+{
+  "expressionId": "heissen-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "te llamas/se llama",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "te llamas/se llama(n)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[haɪ̯st]",
+      "note": "Desliza de a hacia i en una sola sílaba.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

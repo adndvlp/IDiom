@@ -1,0 +1,16 @@
+{
+  "expressionId": "vocab-people-e17",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "amable",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "amable",
+      "kind": "meaning"
+    }
+  ]
+}

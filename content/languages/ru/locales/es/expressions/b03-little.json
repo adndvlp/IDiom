@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-little",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "un poco",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "un poco",
+      "kind": "meaning"
+    }
+  ]
+}

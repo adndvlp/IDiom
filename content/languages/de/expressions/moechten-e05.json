@@ -1,0 +1,58 @@
+{
+  "id": "moechten-e05",
+  "languageId": "de",
+  "text": "ihr möchtet",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[iːɐ̯ ˈmœçtət]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ihr",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "2",
+        "number": "plural",
+        "case": "nominative",
+        "politeness": "informal"
+      },
+      "lemmaId": "second-person-plural"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "möchtet",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "mood": "subjunctive-ii",
+        "person": "2",
+        "number": "plural",
+        "verb-form": "finite",
+        "tense": "present"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-verb-inflection",
+    "ids-b02-valency",
+    "ids-b02-modal",
+    "ids-b02-modal-flexion",
+    "ids-b02-bracket",
+    "ids-b02-separable",
+    "goethe-pronunciation"
+  ],
+  "register": "informal",
+  "synthesis": null
+}

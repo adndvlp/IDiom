@@ -1,0 +1,32 @@
+{
+  "id": "patte",
+  "languageId": "fr",
+  "text": "patte",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/pat/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "patte",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-consonants"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

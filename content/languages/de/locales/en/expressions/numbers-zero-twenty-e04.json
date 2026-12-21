@@ -1,0 +1,25 @@
+{
+  "expressionId": "numbers-zero-twenty-e04",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "three",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "three",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[dʁaɪ̯]",
+      "note": "Glide from a toward i in one syllable.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

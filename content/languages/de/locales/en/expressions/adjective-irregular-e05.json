@@ -1,0 +1,25 @@
+{
+  "expressionId": "adjective-irregular-e05",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "more",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "more",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[meːɐ̯]",
+      "note": "Central vowel of vocalized r.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

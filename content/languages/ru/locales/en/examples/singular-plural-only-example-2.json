@@ -1,0 +1,8 @@
+{
+  "exampleId": "singular-plural-only-example-2",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Example: Ножницы здесь. / Люди здесь.",
+  "explanation": "Ножницы is grammatically plural even for a single tool. Молоко is a mass singular; this does not rule out all specialized plurals."
+}

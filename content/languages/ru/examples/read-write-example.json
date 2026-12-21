@@ -1,0 +1,19 @@
+{
+  "id": "read-write-example",
+  "expressionIds": [
+    "b02-p-i-read-book",
+    "b02-p-i-write-letter"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview"
+  ],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1
+}

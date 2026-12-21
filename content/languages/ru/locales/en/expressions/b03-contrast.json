@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-contrast",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "and / whereas",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "and / whereas",
+      "kind": "function"
+    }
+  ]
+}

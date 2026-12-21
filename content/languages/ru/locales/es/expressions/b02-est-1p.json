@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-est-1p",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "comemos",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "comemos",
+      "kind": "meaning"
+    }
+  ]
+}

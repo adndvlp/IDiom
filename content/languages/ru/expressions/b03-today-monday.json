@@ -1,0 +1,75 @@
+{
+  "id": "b03-today-monday",
+  "languageId": "ru",
+  "text": "Сегодня понедельник.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Segodnja ponedelʹnik."
+    },
+    {
+      "system": "stress",
+      "value": "Сего́дня понеде́льник."
+    },
+    {
+      "system": "ipa",
+      "value": "[sʲɪˈvodʲnʲə pənʲɪˈdʲelʲnʲɪk]"
+    },
+    {
+      "system": "ipa",
+      "value": "[sʲɪˈvodʲnʲə]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[pənʲɪˈdʲelʲnʲɪk]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Сегодня",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "понедельник",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inan",
+        "lemma": "понедельник",
+        "function": "nominal-predicate"
+      }
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

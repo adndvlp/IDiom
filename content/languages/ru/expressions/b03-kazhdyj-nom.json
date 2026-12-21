@@ -1,0 +1,44 @@
+{
+  "id": "b03-kazhdyj-nom",
+  "languageId": "ru",
+  "text": "каждый",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "každyj"
+    },
+    {
+      "system": "stress",
+      "value": "ка́ждый"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈkaʐdɨj]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "каждый",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "каждый"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

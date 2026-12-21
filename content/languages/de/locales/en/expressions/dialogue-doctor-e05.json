@@ -1,0 +1,82 @@
+{
+  "expressionId": "dialogue-doctor-e05",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "No, but my throat hurts.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "no",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "but",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s6"
+      ],
+      "text": "to me",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s8"
+      ],
+      "text": "do(es)",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s10"
+      ],
+      "text": "the (masc.)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s12"
+      ],
+      "text": "throat/neck",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s14"
+      ],
+      "text": "pain (with tun)",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s8",
+        "s14"
+      ],
+      "text": "hurt",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[naɪ̯n]",
+      "note": "Glide from a to i in one syllable.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ˈaːbɐ]",
+      "note": "Central vowel of vocalized r.",
+      "segmentIds": [
+        "s4"
+      ]
+    }
+  ]
+}

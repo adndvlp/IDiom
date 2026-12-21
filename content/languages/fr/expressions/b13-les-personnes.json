@@ -1,0 +1,58 @@
+{
+  "id": "b13-les-personnes",
+  "languageId": "fr",
+  "text": "les personnes",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/le pɛʁsɔn/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "les",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "number": "plural",
+        "definiteness": "definite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "personnes",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "plural"
+      },
+      "lemmaId": "person",
+      "conceptIds": [
+        "nouns/person"
+      ]
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-nouns",
+    "utexas-gender",
+    "academy-personne",
+    "oqlf-ipa",
+    "utexas-determiners",
+    "utexas-definite",
+    "utexas-indefinite",
+    "oqlf-elision",
+    "oqlf-liaison-required"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

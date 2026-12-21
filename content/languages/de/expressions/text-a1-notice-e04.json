@@ -1,0 +1,114 @@
+{
+  "id": "text-a1-notice-e04",
+  "languageId": "de",
+  "text": "Bringen Sie bitte ein Buch mit!",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈbʁɪŋən ziː ˈbɪtə aɪ̯n buːx mɪt]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Bringen",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "function": "formal-directive",
+        "person": "3",
+        "number": "plural",
+        "verb-form": "finite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Sie",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nominative",
+        "politeness": "formal"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "bitte",
+      "kind": "word",
+      "pos": "particle"
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "ein",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "gender": "neuter",
+        "number": "singular",
+        "case": "accusative",
+        "definiteness": "indefinite"
+      }
+    },
+    {
+      "id": "s8",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s9",
+      "text": "Buch",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "singular",
+        "case": "accusative"
+      }
+    },
+    {
+      "id": "s10",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s11",
+      "text": "mit",
+      "kind": "word",
+      "pos": "particle",
+      "features": {
+        "separable": "true"
+      }
+    },
+    {
+      "id": "s12",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b02-a1",
+    "goethe-b02-daily",
+    "goethe-b02-practice",
+    "goethe-pronunciation"
+  ],
+  "register": "formal",
+  "synthesis": null
+}

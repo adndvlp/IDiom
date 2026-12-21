@@ -1,0 +1,22 @@
+{
+  "id": "drink-example-3",
+  "expressionIds": [
+    "b12-manger-je",
+    "b13-boire-je",
+    "b13-tu-bois-jus"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "subject-pronouns",
+    "eat"
+  ],
+  "sourceIds": [
+    "utexas-boire",
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-spelling-er",
+    "utexas-partitive"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,22 @@
+{
+  "expressionId": "thanks-basic",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Thank you!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "thanks",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "spah-SEE-buh",
+      "note": "The s before и is soft; final uh approximates [ə]."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "nouns-overview-example",
+  "expressionIds": [
+    "b02-p-this-book",
+    "b02-p-this-window"
+  ],
+  "prerequisiteIds": [
+    "be-identity"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "cornell-declension",
+    "gramota-morphology-noun",
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index",
+    "mn-nominal",
+    "mn-noun-plural",
+    "mn-pronouns",
+    "mn-questions"
+  ],
+  "revision": 1
+}

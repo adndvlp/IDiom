@@ -1,0 +1,45 @@
+{
+  "id": "b03-chaj",
+  "languageId": "ru",
+  "text": "чай",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "čaj"
+    },
+    {
+      "system": "stress",
+      "value": "чай"
+    },
+    {
+      "system": "ipa",
+      "value": "[tɕaj]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "чай",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inan",
+        "lemma": "чай"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-coffee",
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

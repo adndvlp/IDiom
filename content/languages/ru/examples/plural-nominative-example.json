@@ -1,0 +1,20 @@
+{
+  "id": "plural-nominative-example",
+  "expressionIds": [
+    "b02-p-this-table",
+    "b02-p-this-tables"
+  ],
+  "prerequisiteIds": [
+    "nouns-overview",
+    "gender"
+  ],
+  "sourceIds": [
+    "cornell-declension",
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index",
+    "mn-noun-plural"
+  ],
+  "revision": 1
+}

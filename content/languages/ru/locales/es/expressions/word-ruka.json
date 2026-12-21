@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-ruka",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "mano / brazo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "mano / brazo",
+      "kind": "meaning"
+    }
+  ]
+}

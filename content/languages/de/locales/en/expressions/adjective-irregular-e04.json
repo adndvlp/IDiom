@@ -1,0 +1,25 @@
+{
+  "expressionId": "adjective-irregular-e04",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "much",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "much",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[fiːl]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

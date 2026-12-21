@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-muzej",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "museum",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "museum",
+      "kind": "meaning"
+    }
+  ]
+}

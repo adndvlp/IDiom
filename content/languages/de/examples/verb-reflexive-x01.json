@@ -1,0 +1,20 @@
+{
+  "id": "verb-reflexive-x01",
+  "expressionIds": [
+    "verb-reflexive-e04"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "reflexive-pronouns",
+    "verb-valency"
+  ],
+  "sourceIds": [
+    "ids-b03-object",
+    "ids-b03-dative",
+    "ids-b03-prefix",
+    "ids-b03-prep-fixed",
+    "ids-b03-reflexive",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

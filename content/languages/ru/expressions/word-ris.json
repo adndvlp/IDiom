@@ -1,0 +1,41 @@
+{
+  "id": "word-ris",
+  "languageId": "ru",
+  "text": "рис",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ris"
+    },
+    {
+      "system": "stress",
+      "value": "рис"
+    },
+    {
+      "system": "ipa",
+      "value": "[rʲis]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "рис",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

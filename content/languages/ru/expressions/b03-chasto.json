@@ -1,0 +1,38 @@
+{
+  "id": "b03-chasto",
+  "languageId": "ru",
+  "text": "часто",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "často"
+    },
+    {
+      "system": "stress",
+      "value": "ча́сто"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈtɕastə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "часто",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

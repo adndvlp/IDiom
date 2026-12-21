@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-slowly",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "slowly",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "slowly",
+      "kind": "meaning"
+    }
+  ]
+}

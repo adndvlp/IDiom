@@ -1,0 +1,25 @@
+{
+  "expressionId": "demonstrative-determiners-e17",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "aquel/aquella",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "aquel/aquella",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈjeːnə]",
+      "note": "Mantén la duración de la vocal.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

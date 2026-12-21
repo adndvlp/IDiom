@@ -1,0 +1,34 @@
+{
+  "id": "final-devoicing-e05",
+  "languageId": "de",
+  "text": "Räder",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈʁɛːdɐ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Räder",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "plural"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation",
+    "rat-final-devoicing"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

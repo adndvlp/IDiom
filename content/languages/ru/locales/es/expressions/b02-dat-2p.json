@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-dat-2p",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "darán / dará (usted)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "darán / dará (usted)",
+      "kind": "meaning"
+    }
+  ]
+}

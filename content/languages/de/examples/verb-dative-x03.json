@@ -1,0 +1,21 @@
+{
+  "id": "verb-dative-x03",
+  "expressionIds": [
+    "verb-dative-e08"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "case-dative",
+    "verb-valency"
+  ],
+  "sourceIds": [
+    "ids-b03-object",
+    "ids-b03-dative",
+    "ids-b03-prefix",
+    "ids-b03-prep-fixed",
+    "ids-b03-reflexive",
+    "goethe-pronunciation",
+    "ids-b03-verb-dative"
+  ],
+  "revision": 1
+}

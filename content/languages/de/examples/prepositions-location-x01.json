@@ -1,0 +1,21 @@
+{
+  "id": "prepositions-location-x01",
+  "expressionIds": [
+    "prepositions-location-e01",
+    "prepositions-location-e02"
+  ],
+  "prerequisiteIds": [
+    "adpositions-overview",
+    "prepositions-dative",
+    "prepositions-accusative"
+  ],
+  "sourceIds": [
+    "ids-b03-prepositions",
+    "ids-b03-two-way",
+    "ids-b03-contraction",
+    "ids-b03-ab",
+    "ids-b03-prep-fixed",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

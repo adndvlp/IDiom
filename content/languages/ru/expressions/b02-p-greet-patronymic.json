@@ -1,0 +1,104 @@
+{
+  "id": "b02-p-greet-patronymic",
+  "languageId": "ru",
+  "text": "Здравствуйте, Анна Сергеевна!",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Zdravstvujte, Anna Sergeevna!"
+    },
+    {
+      "system": "stress",
+      "value": "Здра́вствуйте, А́нна Серге́евна!"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈzdrastvʊjtʲɪ ˈanːə sʲɪrˈɡʲejɪvnə]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈzdrastvʊjtʲɪ]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈanːə]",
+      "segmentIds": [
+        "s4"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[sʲɪrˈɡʲejɪvnə]",
+      "segmentIds": [
+        "s6"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Здравствуйте",
+      "kind": "word",
+      "pos": "interjection"
+    },
+    {
+      "id": "s2",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "Анна",
+      "kind": "word",
+      "pos": "proper-noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "function": "address"
+      }
+    },
+    {
+      "id": "s5",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s6",
+      "text": "Сергеевна",
+      "kind": "word",
+      "pos": "proper-noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "function": "address"
+      }
+    },
+    {
+      "id": "s7",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-patronymics",
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "formal"
+}

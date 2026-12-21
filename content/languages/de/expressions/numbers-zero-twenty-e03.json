@@ -1,0 +1,33 @@
+{
+  "id": "numbers-zero-twenty-e03",
+  "languageId": "de",
+  "text": "zwei",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[t͡svaɪ̯]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "zwei",
+      "kind": "word",
+      "pos": "numeral"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-cardinal",
+    "rat-orthography-2024",
+    "goethe-exams",
+    "goethe-a1-speaking",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

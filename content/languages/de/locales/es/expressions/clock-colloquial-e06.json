@@ -1,0 +1,54 @@
+{
+  "expressionId": "clock-colloquial-e06",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Son las siete y media.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "sujeto impersonal",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "es/está",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "medio",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "ocho",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5",
+        "s7"
+      ],
+      "text": "siete y media",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[axt]",
+      "note": "Fricción velar sorda, como jota posterior.",
+      "segmentIds": [
+        "s7"
+      ]
+    }
+  ]
+}

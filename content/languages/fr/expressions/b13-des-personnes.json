@@ -1,0 +1,58 @@
+{
+  "id": "b13-des-personnes",
+  "languageId": "fr",
+  "text": "des personnes",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/de pɛʁsɔn/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "des",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "number": "plural",
+        "definiteness": "indefinite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "personnes",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "plural"
+      },
+      "lemmaId": "person",
+      "conceptIds": [
+        "nouns/person"
+      ]
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-nouns",
+    "utexas-gender",
+    "academy-personne",
+    "oqlf-ipa",
+    "utexas-determiners",
+    "utexas-definite",
+    "utexas-indefinite",
+    "oqlf-elision",
+    "oqlf-liaison-required"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

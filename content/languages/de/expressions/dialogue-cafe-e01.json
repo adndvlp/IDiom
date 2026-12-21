@@ -1,0 +1,107 @@
+{
+  "id": "dialogue-cafe-e01",
+  "languageId": "de",
+  "text": "Guten Tag! Was möchten Sie?",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈɡuːtən taːk vas ˈmœçtən ziː]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Guten",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "accusative",
+        "gender": "masculine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Tag",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s4",
+      "text": "!",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s5",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s6",
+      "text": "Was",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "accusative"
+      }
+    },
+    {
+      "id": "s7",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s8",
+      "text": "möchten",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "mood": "subjunctive-ii",
+        "number": "plural",
+        "verb-form": "finite",
+        "tense": "present",
+        "person": "3"
+      }
+    },
+    {
+      "id": "s9",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s10",
+      "text": "Sie",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nominative",
+        "politeness": "formal"
+      }
+    },
+    {
+      "id": "s11",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b02-a1",
+    "goethe-b02-daily",
+    "goethe-b02-practice",
+    "goethe-pronunciation"
+  ],
+  "register": "formal",
+  "synthesis": null
+}

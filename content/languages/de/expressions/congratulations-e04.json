@@ -1,0 +1,48 @@
+{
+  "id": "congratulations-e04",
+  "languageId": "de",
+  "text": "Viel Erfolg!",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[fiːl ɛɐ̯ˈfɔlk]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Viel",
+      "kind": "word",
+      "pos": "determiner"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Erfolg",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s4",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

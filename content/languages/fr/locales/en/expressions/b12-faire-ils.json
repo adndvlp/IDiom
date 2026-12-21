@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-faire-ils",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "they do / make",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "they",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "do / make",
+      "kind": "meaning"
+    }
+  ]
+}

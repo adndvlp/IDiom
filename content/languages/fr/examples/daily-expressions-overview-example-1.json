@@ -1,0 +1,28 @@
+{
+  "id": "daily-expressions-overview-example-1",
+  "expressionIds": [
+    "bonjour",
+    "b13-svp",
+    "merci",
+    "farewell"
+  ],
+  "prerequisiteIds": [
+    "greet-and-ask-wellbeing",
+    "farewells",
+    "thanks-please"
+  ],
+  "sourceIds": [
+    "fei-a1",
+    "fei-a1-advice",
+    "tv5-greetings",
+    "tv5-repetition",
+    "oqlf-ipa",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "academy-merci",
+    "academy-pardon",
+    "academy-plaire"
+  ],
+  "revision": 1
+}

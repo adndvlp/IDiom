@@ -1,0 +1,25 @@
+{
+  "expressionId": "letters-umlaut-eszett-e08",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "verde",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "verde",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɡʁyːn]",
+      "note": "Posición de i con labios redondeados; sostén la vocal.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

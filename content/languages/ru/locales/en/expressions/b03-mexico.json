@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-mexico",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Mexico",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Mexico",
+      "kind": "meaning"
+    }
+  ]
+}

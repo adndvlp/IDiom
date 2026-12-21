@@ -1,0 +1,47 @@
+{
+  "id": "b02-ljubit-1s",
+  "languageId": "ru",
+  "text": "люблю",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ljublju"
+    },
+    {
+      "system": "stress",
+      "value": "люблю́"
+    },
+    {
+      "system": "ipa",
+      "value": "[lʲʊˈblʲu]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "люблю",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "1",
+        "number": "sg",
+        "lemma": "любить"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

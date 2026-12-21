@@ -28,11 +28,9 @@ export interface PublicationReport {
 
 function checkAudio(language: LanguageBundle, cards: readonly Card[], index: LanguageIndex, originals: CompiledOriginals,
   issues: PublicationIssue[]) {
+  // Las grabaciones son opcionales: sin ellas, la voz del dispositivo lee las fichas (ADR 0014).
   const samples = language.publication?.audioSamples;
-  if (!samples) {
-    issues.push({code: 'audio', message: 'Falta publication.json con las muestras de expresión, frase y contraste.'});
-    return [];
-  }
+  if (!samples) return [];
   const ids = Array.from(new Set([samples.expression, samples.phrase.audioId, ...samples.contrast]));
   const audio = new Map(ids.flatMap((id) => {
     const asset = originals.audio[`${pilotId}/${id}`];
@@ -97,7 +95,6 @@ export function assessPilot(content: EditorialContent, files: ReadonlyMap<string
   if (language?.profile.status !== 'published') {
     issues.push({code: 'profile', message: 'El perfil zh-hans está pendiente de publicación.'});
     issues.push({code: 'block', message: 'Falta el bloque inicial de fichas revisadas en es y en.'});
-    if (!language?.publication) issues.push({code: 'audio', message: 'Falta la selección de muestras de audio revisado.'});
     return {status: 'pending', cards: 0, audioSamples: 0, standards: 'pending', issues};
   }
 

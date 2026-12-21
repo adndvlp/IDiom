@@ -1,0 +1,23 @@
+{
+  "expressionId": "well-thanks",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Bien, gracias.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "bien",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "gracias",
+      "kind": "meaning"
+    }
+  ]
+}

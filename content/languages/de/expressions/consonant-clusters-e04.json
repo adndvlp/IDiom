@@ -1,0 +1,37 @@
+{
+  "id": "consonant-clusters-e04",
+  "languageId": "de",
+  "text": "Bank",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[baŋk]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Bank",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-b03-long",
+    "rat-b03-short",
+    "rat-b03-ss",
+    "ids-b03-stress",
+    "goethe-pronunciation",
+    "goethe-b03-phonetics"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

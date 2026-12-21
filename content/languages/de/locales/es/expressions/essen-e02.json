@@ -1,0 +1,16 @@
+{
+  "expressionId": "essen-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "comes/come",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "comes/come",
+      "kind": "meaning"
+    }
+  ]
+}

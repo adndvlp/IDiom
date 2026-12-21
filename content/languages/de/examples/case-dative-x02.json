@@ -1,0 +1,16 @@
+{
+  "id": "case-dative-x02",
+  "expressionIds": [
+    "case-dative-e03"
+  ],
+  "prerequisiteIds": [
+    "cases-overview",
+    "case-accusative"
+  ],
+  "sourceIds": [
+    "ids-b03-dative",
+    "ids-b03-object",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

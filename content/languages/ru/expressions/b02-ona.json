@@ -1,0 +1,45 @@
+{
+  "id": "b02-ona",
+  "languageId": "ru",
+  "text": "она",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ona"
+    },
+    {
+      "system": "stress",
+      "value": "она́"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐˈna]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "она",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "3",
+        "number": "sg",
+        "gender": "fem"
+      },
+      "lemmaId": "third-person-feminine"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "jipa-russian",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

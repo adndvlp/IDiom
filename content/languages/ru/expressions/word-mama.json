@@ -1,0 +1,41 @@
+{
+  "id": "word-mama",
+  "languageId": "ru",
+  "text": "мама",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "mama"
+    },
+    {
+      "system": "stress",
+      "value": "ма́ма"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈmamə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "мама",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "animate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

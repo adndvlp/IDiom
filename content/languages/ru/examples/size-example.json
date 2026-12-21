@@ -1,0 +1,17 @@
+{
+  "id": "size-example",
+  "expressionIds": [
+    "b03-big-house",
+    "b03-small-table"
+  ],
+  "prerequisiteIds": [
+    "adjectives-overview"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-accusative",
+    "mn-curricular-scope",
+    "mn-index"
+  ],
+  "revision": 1
+}

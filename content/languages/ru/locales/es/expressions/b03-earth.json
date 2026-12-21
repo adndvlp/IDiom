@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-earth",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "tierra",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "tierra",
+      "kind": "meaning"
+    }
+  ]
+}

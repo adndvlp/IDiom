@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-muka-flour",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "harina",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "harina",
+      "kind": "meaning"
+    }
+  ]
+}

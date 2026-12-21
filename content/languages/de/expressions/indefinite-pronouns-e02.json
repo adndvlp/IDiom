@@ -1,0 +1,37 @@
+{
+  "id": "indefinite-pronouns-e02",
+  "languageId": "de",
+  "text": "jemanden",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈjeːmandən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "jemanden",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "accusative",
+        "number": "singular",
+        "function": "indefinite"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-pronouns",
+    "ids-b03-personal",
+    "ids-b03-reflexive",
+    "ids-b03-indefinite",
+    "ids-b03-dem-pronoun",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

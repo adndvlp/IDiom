@@ -1,0 +1,25 @@
+{
+  "expressionId": "reflexive-pronouns-e02",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "myself",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "myself",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[miːɐ̯]",
+      "note": "Central vowel of vocalized r.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-to-na",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "to / onto",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "to / onto",
+      "kind": "function"
+    }
+  ]
+}

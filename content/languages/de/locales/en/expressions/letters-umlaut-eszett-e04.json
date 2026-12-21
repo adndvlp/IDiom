@@ -1,0 +1,25 @@
+{
+  "expressionId": "letters-umlaut-eszett-e04",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "eszett",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "eszett",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɛsˈt͡sɛt]",
+      "note": "Start with t and release directly into s, as one sound.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

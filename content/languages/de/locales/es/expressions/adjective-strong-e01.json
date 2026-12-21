@@ -1,0 +1,39 @@
+{
+  "expressionId": "adjective-strong-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "arroz fresco",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "fresco",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "arroz",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈfʁɪʃɐ]",
+      "note": "Fricción sorda como sh.",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "text": "[ʁaɪ̯s]",
+      "note": "Desliza de a a i en una sílaba.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

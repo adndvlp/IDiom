@@ -1,0 +1,44 @@
+{
+  "id": "b03-interesnyj",
+  "languageId": "ru",
+  "text": "интересный",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "interesnyj"
+    },
+    {
+      "system": "stress",
+      "value": "интере́сный"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɪntʲɪˈrʲesnɨj]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "интересный",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nom",
+        "number": "sg",
+        "gender": "masc",
+        "lemma": "интересный"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-accusative",
+    "mn-curricular-scope",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

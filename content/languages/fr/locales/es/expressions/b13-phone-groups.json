@@ -1,0 +1,43 @@
+{
+  "expressionId": "b13-phone-groups",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Cero uno, veintitrés, cuarenta y cinco.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cero",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "uno",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "veintitrés",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s10"
+      ],
+      "text": "cuarenta y cinco",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Fragmento ficticio de dictado, no un teléfono completo.",
+      "note": "Fragmento 01 23 45; no es un número completo."
+    }
+  ]
+}

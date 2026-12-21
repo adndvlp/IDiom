@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-in-russian",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "en ruso",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "en ruso",
+      "kind": "meaning"
+    }
+  ]
+}

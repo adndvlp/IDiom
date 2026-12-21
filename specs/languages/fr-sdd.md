@@ -1,8 +1,8 @@
 # IDiom — SDD de francés (fr)
 
-**Versión:** 0.1 · **Fecha:** 2026-12-12 (Ciudad de México) · **Estado:** propuesta editorial, `draft`. **Ruta:** `specs/languages/fr/fr-sdd.md`.
+**Versión:** 0.4 · **Fecha:** 2026-12-12 (Ciudad de México) · **Estado:** B1.1, B1.2 y B1.3 redactados completos (B1 íntegro), `draft`; restantes bloques planificados. **Ruta:** `specs/languages/fr/fr-sdd.md`.
 
-**Alcance:** diseño completo del temario inicial ampliado pre-A1–C2, no curso redactado ni certificación de dominio. Responsable: chat especializado en francés. El mantenedor conserva la decisión de integración, publicación, licencias y cualquier modificación transversal. No se modifica software ni se incorporan archivos al repositorio en esta entrega.
+**Alcance:** diseño completo del temario inicial ampliado pre-A1–C2 y desarrollo editorial de B1.1 y B1.2; no certificación de dominio. Responsable: chat especializado en francés. El mantenedor conserva la decisión de integración, publicación, licencias y cualquier modificación transversal. No se modifica software ni se incorporan archivos al repositorio en esta entrega.
 
 ## 1. Punto de partida, variante y fuentes
 
@@ -2025,3 +2025,61 @@ Solicitudes transversales actuales: ninguna modificación de contrato. Si F-03 o
 - No se ejecutaron pruebas de UI, audio, revisiones humanas, estándares completos ni compilador oficial `content:verify-language`. No se creó perfil efectivo, ninguna ficha pública ni archivos de contenido; no se modificó GitHub. Estado real: SDD 0.1 en propuesta, preparado para revisión de B0.
 
 **Registro de cambios B0:** alta propuesta del archivo `specs/languages/fr/fr-sdd.md`; 269 altas planificadas, 0 altas reales en `content/languages/fr/`, 0 modificaciones, 0 traslados, 0 retiros. Próximo bloque definido: B1.1 (ver secuencia exacta en §2.3), con comprobación del árbol vigente antes de materializar originales y localizaciones. El cierre de B1 se evalúa con los criterios de §7, no por el mero número de archivos.
+
+
+## 9. Actualización de la entrega B1.1 — 2026-12-12
+
+**Estado editorial:** redacción de B1.1 completa; `draft` para perfil, fichas y localizaciones, sin revisión independiente ni autorización de publicación. Se preservan el inventario B0, el orden, las claves y los prerrequisitos de las 269 fichas previstas. Solo se materializa B1.1; las 248 fichas restantes son planificación, no archivos vacíos. La siguiente subentrega B1.2 no se ha iniciado.
+
+### 9.1 Árbol efectivo y decisiones del bloque
+
+- Perfil `fr`, `Latn`, `ltr`, `fr-FR`, `ipa`, `es/en`; `groupOrder` activa únicamente `hello-world` y `script-sounds`, con una introducción cada uno. No se modifica ningún grupo común ni el manifiesto.
+- 21 fichas (10 de Hola Mundo, 11 de escritura y pronunciación), 144 expresiones con AFI y segmentación exacta, 62 ejemplos (incluido un intercambio acumulativo de nueve turnos), 42 localizaciones de ficha, 288 de expresión y 124 de ejemplo. Todos los registros originales de ficha/expresión/ejemplo tienen revisión 1; todas las localizaciones `sourceRevision: 1` y estado `draft`.
+- Se materializan ocho mapeos directos de las intenciones comunes `hello-world/*` y 11 conceptos propios (despedidas y diez fichas no introductorias de escritura/pronunciación). Las otras 17 intenciones comunes quedan pendientes de su bloque, sin mapeo declarado ni `not-applicable`. Los conceptos propios se enlazan desde `conceptIds` sin duplicar mapeos comunes. No se crean grupos propios.
+- El alfabeto incluye los 26 nombres de letra con AFI, además de cinco fórmulas de deletreo con diacríticos. En los pares `brin/brun` se mantiene una lectura contrastiva con /œ̃/ y se explica su convergencia regional con /ɛ̃/. Los ejemplos de edad conservan /z/ de enlace en `vingt-deux ans` y /t/ en `vingt ans`; los usos se anticipan sin incorporar las fichas B1.2. Se ofrece ayuda articulatoria localizada cuando es útil, no transcripción aproximada engañosa.
+- En los ejemplos se reciclan André, Camille, Léa y Samir, el número veintidós y el contraste `à Mexico`/`au Mexique`; las fórmulas anticipan pronombres, avoir, s’appeler, habiter, artículo y enlace. Las explicaciones y glosas indican sus funciones sin introducir nuevos prerrequisitos no materializados. `Salut !` tiene dos IDs para los dos sentidos de saludo/despedida, no una traducción única forzada.
+- `sourceIds` documenta el alcance de las referencias, no certificación de todos los valores AFI. Se consultaron 23 fuentes registradas en `sources.json` (TV5MONDE, OQLF, University of Texas at Austin, FLORAL-PFC, FEI y Busuu como contraste secundario de nombres de letra). Los textos, pares seleccionados, traducciones y explicaciones son redacción propia; no se incorpora una tabla ajena, audio ni examen. La licencia final y los permisos de distribución siguen sujetos a la política D19. No se declara `license` en una fuente si no se ha acreditado.
+- No se declaran `audio.json`, `media/`, `standards.json`, `exercises.json` ni `publication.json`. `audioIds: []` y `synthesis: null` en todos los originales del borrador, de modo que no se anuncie una pronunciación sintética sin revisión. El AFI es una transcripción amplia de referencia, no una grabación verificada. No se atribuye dominio ni certificación A1; el mapeo orientativo a presentación y comprensión de fórmulas se apoya en FEI A1.
+
+### 9.2 Evidencia efectiva y limitaciones
+
+Reconsulta del repositorio `adndvlp/IDiom` en `main`: `content/languages/fr/profile.json` devolvió 404. Los blobs del esquema (`43604b487800b032e6e47f841abba4c4600aa088`), currículo común (`1b952cfc06b1945a602a133936888b4fbc6f2e60`) y grupos (`93a265df460cbf05a275bdd19ff2ca0485da9325`) coinciden con la base de B0. Se inspeccionó también `src/domain/content/validate.mts` (`5c3a13d501adc1997e354e83f1522e91177d8050`). No se obtuvo una copia ejecutable del repositorio: `git ls-remote https://github.com/adndvlp/IDiom.git HEAD` falló por resolución DNS en el contenedor. No se ejecutó `npm run content:verify-language` ni se verificó generación, UI, voz o release.
+
+Se ejecutaron comprobaciones locales de estructura con Python y jsonschema sobre subesquemas manualmente cotejados con el esquema v1 consultado, además de verificación de relaciones y texto. El detalle y la salida se entregan en `informe-b1-1.md` fuera del árbol lingüístico. No equivalen al verificador oficial. No hay registros `review` inventados, ni audio validado, ni licencia final acreditada. El mantenedor debe ejecutar la validación oficial sobre la base vigente y conservar los borradores hasta revisar las dos localizaciones, los originales, el AFI y los derechos. La compuerta pública P11 sigue siendo independiente.
+
+**Registro de cambios:** alta de `content/languages/fr/` con 685 archivos de fuente y actualización de este SDD de 0.1 a 0.2. Ningún registro previo de contenido francés modificado, trasladado o retirado. No se modificó el repositorio. Sin solicitudes de cambio transversal. B1.2 solo podrá iniciarse bajo encargo posterior y a partir del árbol vigente reconciliado con el mantenedor.
+
+
+## 10. Actualización de la entrega B1.2 — 2026-12-12
+
+La sección 9 conserva el estado histórico de B1.1. Esta sección lo sucede; no sustituye el inventario ni el plan original. B1.2 está redactado íntegramente y permanece `draft`. No se inicia B1.3.
+
+### 10.1 Árbol efectivo
+
+- 42 de 269 fichas redactadas (42 de 63 en B1): 21 anteriores y 21 nuevas según §2.3. Grupos activos: `hello-world`, `script-sounds`, `pronouns`, `verbs`. No se crean grupos propios.
+- 303 expresiones, 117 ejemplos, 84 localizaciones de ficha, 606 de expresión y 234 de ejemplo. Se añaden 159 expresiones y 55 ejemplos, con texto original, segmentación, categoría y rasgos cuando corresponden, AFI, glosas y traducción natural es/en. Las 42 fichas mantienen revisión 1. Todo B1.1 se preserva sin cambios individuales: 681 archivos idénticos; los cuatro JSON compartidos se amplían sin eliminar sus registros anteriores.
+- 23 de las 25 intenciones comunes ya tienen ficha y mapeo (20 directos y 3 funcionales). Se incorporan `fr.pronouns.neuter`, `fr.pronouns.first-plural`, `fr.verbs.like` con notas bilingües, tal como §3. Quedan `verbs/drink` y `nouns/person` para B1.3. Los conceptos locales son 15, cuatro altas (`elision`, `h-muet-aspire`, `liaison-required`, `subject-pronouns`).
+- Seis paradigmas con nueve filas y rótulos es/en: pronombres sujeto y presente de être, avoir, faire, dire, aller. Aimer/adorer y manger incluyen las nueve formas con sujeto como expresiones principales, respetando el tipo `lexeme`. El pronombre on mantiene 3SG aun con referente de primera plural; vous cortés conserva concordancia de segunda plural. Se distinguen il referencial e impersonal, ce/c’ y ça, y el sujeto experimentante de aimer. Los ejemplos de saludos, edad y residencia de B1.1 se reutilizan. Elisión y liaison se distinguen; la h aspirada no requiere pronunciación /h/. Se anticipan determinación, concordancia, infinitivo y futuro próximo sin crear fichas posteriores.
+- Se añaden 19 fuentes (42 acumuladas), con evidencia y alcance individual en `sources.json`: OQLF, Universidad de Texas en Austin, TLFi/CNRTL y Le Robert; FEI A1 se reutiliza como orientación. Las páginas de être, aller, dire y on se abrieron; las otras fuentes nuevas se contrastaron mediante resultados indexados. Las reglas, selecciones de formas, traducciones y ejemplos son de redacción propia. No se atribuyen permisos de redistribución ni revisiones humanas inexistentes.
+- AFI amplio fr-FR, sin romanización duplicada, sin audio: `synthesis: null`, `audioIds: []`. No se producen recursos protegidos, `standards.json` ni inventarios oficiales. La licencia y cobertura oficial por competencia siguen pendientes.
+
+### 10.2 Evidencia y siguientes pasos
+
+Se verificó localmente el árbol de 1 392 archivos y 1 467 registros mediante subesquemas cotejados manualmente, comprobaciones de relaciones, DAG, Unicode, glosas, rótulos, preservación exacta de B1.1 y referencias. Se reconsultó el esquema y currículo común en `main`; los blobs son los mismos registrados en §9.2; perfil `fr` todavía devolvió 404. No se ejecutó `content:verify-language` oficial: falta copia ejecutable del repositorio en el contenedor. La salida local, los cambios y la lista de altas se detallan en `informe-b1-2.md`. Mantener `draft` hasta la revisión de originales, AFI y localizaciones, la validación oficial y los derechos. No se ha modificado software, contratos transversales ni el repositorio. Próxima subentrega: B1.3, 21 fichas, solo bajo autorización posterior.
+
+
+## 11. Actualización de la entrega B1.3 — 2026-12-12
+
+La sección 10 conserva el estado histórico de B1.2. Esta actualización lo sucede sin sustituir el inventario ni el plan original. **B1.3 está redactado íntegramente y cierra B1 (63/63 fichas), en estado `draft`.** No se inicia B2.1.
+
+### 11.1 Árbol efectivo
+
+- 63 fichas, 491 expresiones, 175 ejemplos, 126 fichas localizadas, 982 expresiones localizadas, 350 ejemplos localizados; 27 conceptos propios y 66 fuentes.
+- Los 25 conceptos comunes tienen mapeo: 22 directos y 3 funcionales anteriores. Se añaden `verbs/drink` y `nouns/person`, ambos directos. Doce conceptos propios nuevos. No equivale a cobertura del MCER A1 completo.
+- `profile.groupOrder`: `hello-world`, `script-sounds`, `pronouns`, `verbs`, `nouns`, `determiners`, `numbers-quantity`, `sentences`, `interjections`, `daily-expressions`, `dialogues`; todos tienen introducción activa. Tres paradigmas nuevos (boire, indefinidos, definidos), nueve acumulados.
+- 100 cardinales de 0 a 99, tres variantes regionales de recepción, contraste de números ante nombre, edades, dictado parcial ficticio; selección coherente de grafía tradicional, con nota de validez de las rectificaciones de 1990. Se amplía la introducción A1 mediante dos diálogos originales, con tratamiento de usted y familiar. Las fórmulas complejas se presentan como unidades contextualizadas, sin adelantar fichas B2.
+- 1 388 archivos individuales anteriores idénticos byte a byte y cuatro JSON compartidos ampliados sin perder datos. Se mantiene revisión 1 y estado `draft`; ninguna revisión o licencia inventada.
+
+### 11.2 Evidencia y próximos pasos
+
+Se reconsultaron en `main` el esquema y los catálogos comunes: mismos blobs que §9.2 y §10.2; el perfil francés todavía devuelve 404. Se cotejaron las 21 fichas nuevas con las dependencias del SDD, se verificó la totalidad del inventario numérico y se ejecutaron comprobaciones locales sobre 2 193 archivos y 2 306 registros mediante subesquemas cotejados manualmente, no el verificador oficial. Fuentes nuevas registradas con alcance y evidencia en `sources.json`, incluidos OQLF, Académie française, University of Texas at Austin, FEI, TV5MONDE, Le Robert y una consulta pedagógica suplementaria de dictado telefónico. La revisión lingüística independiente, exactitud acústica, permisos de publicación y prueba oficial de integración continúan pendientes. Véase `informe-b1-3.md`. No se modifica software, arquitectura, contratos transversales ni repositorio. Siguiente subentrega: B2.1, solo por autorización posterior.

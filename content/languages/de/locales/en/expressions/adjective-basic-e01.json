@@ -1,0 +1,25 @@
+{
+  "expressionId": "adjective-basic-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "big",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "big",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɡʁoːs]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

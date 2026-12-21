@@ -1,0 +1,69 @@
+{
+  "id": "attention-question",
+  "languageId": "ru",
+  "text": "Простите, можно?",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Prostite, možno?"
+    },
+    {
+      "system": "stress",
+      "value": "Прости́те, мо́жно?"
+    },
+    {
+      "system": "ipa",
+      "value": "[prɐˈsʲtʲitʲɪ ˈmoʐnə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Простите",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "mood": "imperative",
+        "person": "2",
+        "number": "pl",
+        "aspect": "pf"
+      }
+    },
+    {
+      "id": "s2",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "можно",
+      "kind": "word",
+      "pos": "adverb",
+      "features": {
+        "function": "predicative"
+      }
+    },
+    {
+      "id": "s5",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian",
+    "cornell-address",
+    "gramota-apology"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "formal"
+}

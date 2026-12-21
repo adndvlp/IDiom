@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-ehat",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "travel by vehicle (one direction)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "travel by vehicle (one direction)",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "age-numbers-example-2",
+  "expressionIds": [
+    "b13-age-21",
+    "age-20",
+    "b13-age-80",
+    "b13-age-91"
+  ],
+  "prerequisiteIds": [
+    "numbers-quantity-overview",
+    "numbers-21-69",
+    "give-age",
+    "have",
+    "liaison-required"
+  ],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa",
+    "fei-a1",
+    "fei-a1-advice",
+    "tv5-greetings",
+    "tv5-repetition",
+    "utexas-age",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,17 @@
+{
+  "id": "ask-help-example-2",
+  "expressionIds": [
+    "b03-can-help",
+    "b03-tell-please"
+  ],
+  "prerequisiteIds": [
+    "daily-expressions-overview"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-animate",
+    "mn-curricular-scope",
+    "mn-direction"
+  ],
+  "revision": 1
+}

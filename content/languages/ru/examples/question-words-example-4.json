@@ -1,0 +1,21 @@
+{
+  "id": "question-words-example-4",
+  "expressionIds": [
+    "ask-live-informal",
+    "live-here"
+  ],
+  "prerequisiteIds": [
+    "polarity-questions-overview"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "cornell-address",
+    "cornell-grammar",
+    "cornell-location",
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1
+}

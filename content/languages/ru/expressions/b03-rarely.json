@@ -1,0 +1,38 @@
+{
+  "id": "b03-rarely",
+  "languageId": "ru",
+  "text": "редко",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "redko"
+    },
+    {
+      "system": "stress",
+      "value": "ре́дко"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈrʲetkə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "редко",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

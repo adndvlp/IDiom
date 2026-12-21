@@ -1,0 +1,21 @@
+{
+  "id": "ipa-basics-example-3",
+  "expressionIds": [
+    "bonjour",
+    "salut"
+  ],
+  "prerequisiteIds": [
+    "greet-and-ask-wellbeing"
+  ],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation",
+    "oqlf-consonants",
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects"
+  ],
+  "revision": 1
+}

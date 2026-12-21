@@ -1,0 +1,21 @@
+{
+  "expressionId": "jeune-fast",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "fast",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "fast",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Round the lips; adjust tongue height and jaw opening."
+    }
+  ]
+}

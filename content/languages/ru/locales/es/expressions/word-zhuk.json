@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-zhuk",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "escarabajo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "escarabajo",
+      "kind": "meaning"
+    }
+  ]
+}

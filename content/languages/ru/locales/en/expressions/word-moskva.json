@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-moskva",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Moscow",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Moscow",
+      "kind": "meaning"
+    }
+  ]
+}

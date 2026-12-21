@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-this-f",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "esta",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "esta",
+      "kind": "function"
+    }
+  ]
+}

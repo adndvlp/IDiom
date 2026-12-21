@@ -1,0 +1,8 @@
+{
+  "exampleId": "dialogues-overview-example",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Exchanging names",
+  "explanation": "Turns A, B, A. Read each turn and its natural translation. Do not confuse the word-by-word gloss with the complete utterance."
+}

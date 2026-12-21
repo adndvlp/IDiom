@@ -1,0 +1,18 @@
+{
+  "id": "articles-dative-x01",
+  "expressionIds": [
+    "articles-dative-e16"
+  ],
+  "prerequisiteIds": [
+    "determiners-overview",
+    "articles-accusative",
+    "case-dative"
+  ],
+  "sourceIds": [
+    "ids-b02-articles",
+    "ids-b03-dem-determiner",
+    "ids-b03-pronouns",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

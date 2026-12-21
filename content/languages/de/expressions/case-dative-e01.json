@@ -1,0 +1,33 @@
+{
+  "id": "case-dative-e01",
+  "languageId": "de",
+  "text": "Wem",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[veːm]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Wem",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "dative",
+        "function": "interrogative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-dative",
+    "ids-b03-object",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

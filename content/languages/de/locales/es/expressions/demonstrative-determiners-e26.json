@@ -1,0 +1,32 @@
+{
+  "expressionId": "demonstrative-determiners-e26",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "aquel autobús",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "aquel/aquella",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "autobús",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈjeːnɐ]",
+      "note": "Vocal central de r reducida.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

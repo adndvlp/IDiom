@@ -1,0 +1,44 @@
+{
+  "id": "b02-sest",
+  "languageId": "ru",
+  "text": "съесть",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "sʺestʹ"
+    },
+    {
+      "system": "stress",
+      "value": "съесть"
+    },
+    {
+      "system": "ipa",
+      "value": "[sjesʲtʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "съесть",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "inf",
+        "aspect": "pf",
+        "lemma": "съесть"
+      },
+      "lemmaId": "eat"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-aspect",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

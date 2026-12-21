@@ -1,0 +1,29 @@
+{
+  "id": "adverbs-time-e01",
+  "languageId": "de",
+  "text": "heute",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈhɔʏ̯tə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "heute",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-adverbs",
+    "ids-b02-adjectives",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

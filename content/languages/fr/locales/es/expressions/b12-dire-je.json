@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-dire-je",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "digo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "yo",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "digo",
+      "kind": "meaning"
+    }
+  ]
+}

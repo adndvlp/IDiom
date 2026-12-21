@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-semsoftya",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "family",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "family",
+      "kind": "meaning"
+    }
+  ]
+}

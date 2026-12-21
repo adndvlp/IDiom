@@ -1,0 +1,23 @@
+{
+  "id": "gender-example-2",
+  "expressionIds": [
+    "b02-p-this-dad",
+    "b02-p-he-student"
+  ],
+  "prerequisiteIds": [
+    "nouns-overview"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "cornell-declension",
+    "gramota-conjugation",
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-gender",
+    "mn-index",
+    "mn-nominal",
+    "mn-pronouns"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,8 @@
+{
+  "exampleId": "no-articles-example-2",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Example: Книга там. / Эта книга",
+  "explanation": "Книга can mean a book, the book or book depending on context; do not automatically add один or этот."
+}

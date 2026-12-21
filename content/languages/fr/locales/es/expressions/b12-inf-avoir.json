@@ -1,0 +1,16 @@
+{
+  "expressionId": "b12-inf-avoir",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "tener",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "tener",
+      "kind": "meaning"
+    }
+  ]
+}

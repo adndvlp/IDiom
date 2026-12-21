@@ -1,0 +1,46 @@
+{
+  "id": "b02-kafe",
+  "languageId": "ru",
+  "text": "кафе",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "kafe"
+    },
+    {
+      "system": "stress",
+      "value": "кафе́"
+    },
+    {
+      "system": "ipa",
+      "value": "[kɐˈfɛ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "кафе",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "neut",
+        "number": "sg",
+        "declension": "indeclinable"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-coffee",
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index",
+    "mn-noun-plural"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

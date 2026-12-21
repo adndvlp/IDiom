@@ -1,0 +1,33 @@
+{
+  "id": "vowels-schwa-e01",
+  "languageId": "de",
+  "text": "Name",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈnaːmə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Name",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

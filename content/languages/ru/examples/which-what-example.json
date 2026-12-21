@@ -1,0 +1,20 @@
+{
+  "id": "which-what-example",
+  "expressionIds": [
+    "b03-which-book",
+    "b03-which-book-read"
+  ],
+  "prerequisiteIds": [
+    "determiners-overview"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "jipa-russian",
+    "mn-animate",
+    "mn-curricular-scope",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1
+}

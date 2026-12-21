@@ -1,0 +1,16 @@
+{
+  "id": "days-months-example",
+  "expressionIds": [
+    "b03-today-monday",
+    "b03-tomorrow-tuesday"
+  ],
+  "prerequisiteIds": [
+    "thematic-vocabulary-overview"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1
+}

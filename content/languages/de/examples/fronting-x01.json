@@ -1,0 +1,17 @@
+{
+  "id": "fronting-x01",
+  "expressionIds": [
+    "fronting-e01"
+  ],
+  "prerequisiteIds": [
+    "sentences-overview",
+    "verb-second",
+    "case-accusative"
+  ],
+  "sourceIds": [
+    "ids-word-order",
+    "ids-b02-bracket",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

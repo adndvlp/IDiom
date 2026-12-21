@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-get-up-1",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "me levanto",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "me levanto",
+      "kind": "meaning"
+    }
+  ]
+}

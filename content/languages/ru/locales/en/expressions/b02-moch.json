@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-moch",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "can / be able to",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "can / be able to",
+      "kind": "meaning"
+    }
+  ]
+}

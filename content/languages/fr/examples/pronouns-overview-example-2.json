@@ -1,0 +1,23 @@
+{
+  "id": "pronouns-overview-example-2",
+  "expressionIds": [
+    "b12-nous-parlons",
+    "b12-vous-parlez",
+    "speak-they",
+    "b12-elles-parlent"
+  ],
+  "prerequisiteIds": [
+    "silent-endings"
+  ],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-pronouns",
+    "oqlf-ipa",
+    "utexas-regular-er",
+    "oqlf-liaison-required",
+    "tv5-final",
+    "tv5-verb-final",
+    "tv5-liaison"
+  ],
+  "revision": 1
+}

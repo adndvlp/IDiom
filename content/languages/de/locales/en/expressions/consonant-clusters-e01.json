@@ -1,0 +1,25 @@
+{
+  "expressionId": "consonant-clusters-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "frying pan",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "frying pan",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈp͡fanə]",
+      "note": "Release p directly into f, without an intervening vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

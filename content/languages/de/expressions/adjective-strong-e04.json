@@ -1,0 +1,55 @@
+{
+  "id": "adjective-strong-e04",
+  "languageId": "de",
+  "text": "frische Milch",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈfʁɪʃə mɪlç]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "frische",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nominative",
+        "number": "singular",
+        "gender": "feminine",
+        "degree": "positive",
+        "declension": "strong",
+        "function": "attributive"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Milch",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular",
+        "case": "nominative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-adjective",
+    "ids-b03-weak-strong",
+    "ids-b03-mixed",
+    "ids-b03-comparison",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

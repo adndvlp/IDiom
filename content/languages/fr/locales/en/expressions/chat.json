@@ -1,0 +1,16 @@
+{
+  "expressionId": "chat",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "cat",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cat",
+      "kind": "meaning"
+    }
+  ]
+}

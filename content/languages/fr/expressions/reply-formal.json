@@ -1,0 +1,121 @@
+{
+  "id": "reply-formal",
+  "languageId": "fr",
+  "text": "Ça va bien, merci. Et vous ?",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/sava bjɛ̃ mɛʁsi e vu/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Ça",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "role": "subject"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "va",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "bien",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s6",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s7",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s8",
+      "text": "merci",
+      "kind": "word",
+      "pos": "interjection"
+    },
+    {
+      "id": "s9",
+      "text": ".",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s10",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s11",
+      "text": "Et",
+      "kind": "word",
+      "pos": "conjunction"
+    },
+    {
+      "id": "s12",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s13",
+      "text": "vous",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "2",
+        "number": "plural",
+        "role": "stressed"
+      }
+    },
+    {
+      "id": "s14",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s15",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "formal",
+  "synthesis": null
+}

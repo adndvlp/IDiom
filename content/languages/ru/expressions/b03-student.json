@@ -1,0 +1,49 @@
+{
+  "id": "b03-student",
+  "languageId": "ru",
+  "text": "студент",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "student"
+    },
+    {
+      "system": "stress",
+      "value": "студе́нт"
+    },
+    {
+      "system": "ipa",
+      "value": "[stʊˈdʲent]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "студент",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "anim",
+        "lemma": "студент"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-accusative-animacy",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-animate",
+    "mn-case-usage",
+    "mn-curricular-scope",
+    "mn-declension-charts",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

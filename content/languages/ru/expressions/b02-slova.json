@@ -1,0 +1,45 @@
+{
+  "id": "b02-slova",
+  "languageId": "ru",
+  "text": "слова",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "slova"
+    },
+    {
+      "system": "stress",
+      "value": "слова́"
+    },
+    {
+      "system": "ipa",
+      "value": "[slɐˈva]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "слова",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "neut",
+        "number": "pl",
+        "animacy": "inan"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index",
+    "mn-noun-plural"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

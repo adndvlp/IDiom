@@ -1,0 +1,23 @@
+{
+  "id": "verb-government-example",
+  "expressionIds": [
+    "b02-p-i-like-tea",
+    "b02-p-i-love-tea"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "present-first",
+    "present-second",
+    "accusative-case"
+  ],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-like-government",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-case-usage",
+    "mn-conjugation",
+    "tufs-likes"
+  ],
+  "revision": 1
+}

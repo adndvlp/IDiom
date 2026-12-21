@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-s",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letter С / с (name: эс)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letter С / с (name: эс)",
+      "kind": "meaning"
+    }
+  ]
+}

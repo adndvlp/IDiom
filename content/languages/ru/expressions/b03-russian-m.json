@@ -1,0 +1,52 @@
+{
+  "id": "b03-russian-m",
+  "languageId": "ru",
+  "text": "русский",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "russkij"
+    },
+    {
+      "system": "stress",
+      "value": "ру́сский"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈruskʲɪj]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "русский",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "русский"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-accusative-animacy",
+    "gramota-morphology-noun",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-animate",
+    "mn-case-usage",
+    "mn-curricular-scope",
+    "mn-declension-charts",
+    "mn-glossary",
+    "mn-index",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

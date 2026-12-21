@@ -1,0 +1,46 @@
+{
+  "id": "b02-metro-acc",
+  "languageId": "ru",
+  "text": "метро",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "metro"
+    },
+    {
+      "system": "stress",
+      "value": "метро́"
+    },
+    {
+      "system": "ipa",
+      "value": "[mʲɪˈtro]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "метро",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "acc",
+        "gender": "neut",
+        "number": "sg",
+        "declension": "indeclinable"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-coffee",
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index",
+    "mn-noun-plural"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

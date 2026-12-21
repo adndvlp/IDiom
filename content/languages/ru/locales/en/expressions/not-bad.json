@@ -1,0 +1,16 @@
+{
+  "expressionId": "not-bad",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Not bad.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "not badly",
+      "kind": "meaning"
+    }
+  ]
+}

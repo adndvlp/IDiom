@@ -1,0 +1,21 @@
+{
+  "expressionId": "deux",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "dos",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "dos",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Redondea los labios; cambia la abertura de la lengua y mandíbula."
+    }
+  ]
+}

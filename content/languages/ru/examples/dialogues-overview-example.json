@@ -1,0 +1,18 @@
+{
+  "id": "dialogues-overview-example",
+  "expressionIds": [
+    "intro-hello",
+    "intro-name",
+    "intro-answer"
+  ],
+  "prerequisiteIds": [
+    "hello-world-overview"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "cornell-address",
+    "cornell-grammar",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

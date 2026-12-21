@@ -1,0 +1,17 @@
+{
+  "id": "case-accusative-x01",
+  "expressionIds": [
+    "case-accusative-e01"
+  ],
+  "prerequisiteIds": [
+    "cases-overview",
+    "case-nominative",
+    "basic-sentence"
+  ],
+  "sourceIds": [
+    "ids-case-inflection",
+    "ids-b02-acc",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

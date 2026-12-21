@@ -1,0 +1,23 @@
+{
+  "id": "order-food-example",
+  "expressionIds": [
+    "b03-tea-or-coffee",
+    "b03-order-tea"
+  ],
+  "prerequisiteIds": [
+    "daily-expressions-overview",
+    "food-drinks"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-coffee",
+    "jipa-russian",
+    "mn-animate",
+    "mn-conjunctions",
+    "mn-curricular-scope",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,43 @@
+{
+  "id": "b02-chto",
+  "languageId": "ru",
+  "text": "что",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "čto"
+    },
+    {
+      "system": "stress",
+      "value": "что"
+    },
+    {
+      "system": "ipa",
+      "value": "[ʂto]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "что",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "interrogative": "yes"
+      },
+      "lemmaId": "question-words"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

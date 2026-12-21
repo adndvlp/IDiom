@@ -1,0 +1,16 @@
+{
+  "id": "thematic-vocabulary-overview-x01",
+  "expressionIds": [
+    "reply-origin-e01"
+  ],
+  "prerequisiteIds": [
+    "person"
+  ],
+  "sourceIds": [
+    "goethe-exams",
+    "ids-nouns",
+    "rat-capitals",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-zdes",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "aquí",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "aquí",
+      "kind": "meaning"
+    }
+  ]
+}

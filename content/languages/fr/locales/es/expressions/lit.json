@@ -1,0 +1,21 @@
+{
+  "expressionId": "lit",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "cama",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "cama",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Lengua alta hacia delante, labios sin redondear."
+    }
+  ]
+}

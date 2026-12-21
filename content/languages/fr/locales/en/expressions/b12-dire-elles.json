@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-dire-elles",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "they say",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "they",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "say",
+      "kind": "meaning"
+    }
+  ]
+}

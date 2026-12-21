@@ -1,0 +1,45 @@
+{
+  "id": "b03-american",
+  "languageId": "ru",
+  "text": "американец",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "amerikanec"
+    },
+    {
+      "system": "stress",
+      "value": "америка́нец"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐmʲɪrʲɪˈkanʲɪt͡s]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "американец",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "anim",
+        "lemma": "американец"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

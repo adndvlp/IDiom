@@ -1,0 +1,41 @@
+{
+  "id": "word-sok",
+  "languageId": "ru",
+  "text": "сок",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "sok"
+    },
+    {
+      "system": "stress",
+      "value": "сок"
+    },
+    {
+      "system": "ipa",
+      "value": "[sok]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "сок",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

@@ -1,0 +1,42 @@
+{
+  "id": "word-el",
+  "languageId": "ru",
+  "text": "ел",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "el"
+    },
+    {
+      "system": "stress",
+      "value": "ел"
+    },
+    {
+      "system": "ipa",
+      "value": "[jel]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ел",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "tense": "past",
+        "gender": "masc",
+        "number": "sg",
+        "aspect": "impf"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation",
+    "gramota-yo"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

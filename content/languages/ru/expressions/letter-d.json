@@ -1,0 +1,30 @@
+{
+  "id": "letter-d",
+  "languageId": "ru",
+  "text": "д",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "d"
+    },
+    {
+      "system": "ipa",
+      "value": "[dɛ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "д",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-alphabet",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

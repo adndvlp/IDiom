@@ -1,0 +1,46 @@
+{
+  "expressionId": "articles-nominative-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Son personas.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "eso, esto",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "somos/son/estamos/están",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "personas",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[zɪnt]",
+      "note": "La s es sonora: siente vibración durante la fricción.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[pɛɐ̯ˈzoːnən]",
+      "note": "Vocal central en una r reducida; no golpees la lengua como erre.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

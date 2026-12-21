@@ -1,0 +1,45 @@
+{
+  "id": "b03-american-f",
+  "languageId": "ru",
+  "text": "американка",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "amerikanka"
+    },
+    {
+      "system": "stress",
+      "value": "америка́нка"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐmʲɪrʲɪˈkankə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "американка",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "anim",
+        "lemma": "американка"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

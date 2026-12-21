@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-aller-il",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "he goes",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "he",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "goes",
+      "kind": "meaning"
+    }
+  ]
+}

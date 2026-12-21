@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-window-acc",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ventana",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ventana",
+      "kind": "meaning"
+    }
+  ]
+}

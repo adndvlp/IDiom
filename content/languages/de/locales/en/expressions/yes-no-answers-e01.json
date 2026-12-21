@@ -1,0 +1,25 @@
+{
+  "expressionId": "yes-no-answers-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "no",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "no",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[naɪ̯n]",
+      "note": "Glide from a toward i in one syllable.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

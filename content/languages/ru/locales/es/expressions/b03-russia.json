@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-russia",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Rusia",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Rusia",
+      "kind": "meaning"
+    }
+  ]
+}

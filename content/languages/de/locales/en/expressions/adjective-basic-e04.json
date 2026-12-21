@@ -1,0 +1,25 @@
+{
+  "expressionId": "adjective-basic-e04",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "new",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "new",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[nɔʏ̯]",
+      "note": "Short front vowel with rounded lips.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

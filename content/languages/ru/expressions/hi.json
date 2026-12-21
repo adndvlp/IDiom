@@ -1,0 +1,43 @@
+{
+  "id": "hi",
+  "languageId": "ru",
+  "text": "Привет!",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Privet!"
+    },
+    {
+      "system": "stress",
+      "value": "Приве́т!"
+    },
+    {
+      "system": "ipa",
+      "value": "[prʲɪˈvʲet]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Привет",
+      "kind": "word",
+      "pos": "interjection"
+    },
+    {
+      "id": "s2",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian",
+    "cornell-address"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "informal"
+}

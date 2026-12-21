@@ -1,0 +1,19 @@
+{
+  "id": "give-residence-example-2",
+  "expressionIds": [
+    "ask-residence-informal",
+    "residence-mexico-city"
+  ],
+  "prerequisiteIds": [
+    "ask-residence"
+  ],
+  "sourceIds": [
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "tv5-places"
+  ],
+  "revision": 1
+}

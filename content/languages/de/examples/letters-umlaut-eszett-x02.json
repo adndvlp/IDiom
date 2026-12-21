@@ -1,0 +1,17 @@
+{
+  "id": "letters-umlaut-eszett-x02",
+  "expressionIds": [
+    "letters-umlaut-eszett-e07"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "alphabet"
+  ],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation",
+    "rat-s"
+  ],
+  "revision": 1
+}

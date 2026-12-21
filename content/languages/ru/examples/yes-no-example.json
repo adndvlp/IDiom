@@ -1,0 +1,18 @@
+{
+  "id": "yes-no-example",
+  "expressionIds": [
+    "b02-p-reads-question",
+    "b02-p-yes-i-read"
+  ],
+  "prerequisiteIds": [
+    "polarity-questions-overview"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-contrast",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "y / en cambio",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "y / en cambio",
+      "kind": "function"
+    }
+  ]
+}

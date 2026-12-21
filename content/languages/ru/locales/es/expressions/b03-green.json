@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-green",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "verde",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "verde",
+      "kind": "meaning"
+    }
+  ]
+}

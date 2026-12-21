@@ -1,0 +1,25 @@
+{
+  "expressionId": "vocab-transport-e12",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "get off",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "get off",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈaʊ̯sˌʃtaɪ̯ɡən]",
+      "note": "Voiceless sh sound.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

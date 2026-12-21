@@ -1,0 +1,16 @@
+{
+  "expressionId": "reaction-hurray",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Hooray!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hooray",
+      "kind": "meaning"
+    }
+  ]
+}

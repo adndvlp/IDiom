@@ -1,0 +1,74 @@
+{
+  "id": "b12-vous-dites-bonjour",
+  "languageId": "fr",
+  "text": "Vous dites bonjour.",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/vu dit bɔ̃ʒuʁ/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Vous",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "2",
+        "number": "plural",
+        "role": "subject",
+        "referent": "plural-or-polite-singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "dites",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "2",
+        "number": "plural",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "bonjour",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s6",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-dire"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

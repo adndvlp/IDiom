@@ -1,0 +1,53 @@
+{
+  "expressionId": "ask-time-e02",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "It is nine o'clock.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "dummy subject",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "is",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "nine",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "o'clock/clock",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[nɔʏ̯n]",
+      "note": "Short front vowel with rounded lips.",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "text": "[uːɐ̯]",
+      "note": "Central vowel of vocalized r.",
+      "segmentIds": [
+        "s7"
+      ]
+    }
+  ]
+}

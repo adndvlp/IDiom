@@ -1,0 +1,37 @@
+{
+  "expressionId": "b13-twenty-one-persons",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "twenty-one people",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "twenty",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "and",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "one",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "people",
+      "kind": "meaning"
+    }
+  ]
+}

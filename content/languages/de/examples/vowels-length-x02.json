@@ -1,0 +1,16 @@
+{
+  "id": "vowels-length-x02",
+  "expressionIds": [
+    "vowels-length-e06"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "alphabet"
+  ],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

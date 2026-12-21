@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-deti",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "niños",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "niños",
+      "kind": "meaning"
+    }
+  ]
+}

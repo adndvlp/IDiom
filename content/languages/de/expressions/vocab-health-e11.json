@@ -1,0 +1,33 @@
+{
+  "id": "vocab-health-e11",
+  "languageId": "de",
+  "text": "Fieber",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈfiːbɐ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Fieber",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "ids-b03-dative",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,63 @@
+{
+  "id": "b13-well-answer",
+  "languageId": "fr",
+  "text": "Très bien, merci.",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/tʁɛ bjɛ̃ mɛʁsi/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Très",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "bien",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s4",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s5",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s6",
+      "text": "merci",
+      "kind": "word",
+      "pos": "interjection"
+    },
+    {
+      "id": "s7",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "fei-a1",
+    "fei-a1-advice",
+    "tv5-greetings",
+    "tv5-repetition",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

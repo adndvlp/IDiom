@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-youpl-acc",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "los / a usted / a ustedes",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "los / a usted / a ustedes",
+      "kind": "function"
+    }
+  ]
+}

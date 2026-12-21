@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-z",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "letra Z",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letra Z",
+      "kind": "meaning"
+    }
+  ]
+}

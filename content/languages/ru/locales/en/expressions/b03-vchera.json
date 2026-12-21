@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-vchera",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "yesterday",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "yesterday",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "b03-father",
+  "languageId": "ru",
+  "text": "отец",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "otec"
+    },
+    {
+      "system": "stress",
+      "value": "оте́ц"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐˈtʲet͡s]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "отец",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "anim",
+        "lemma": "отец"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-family-animacy",
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

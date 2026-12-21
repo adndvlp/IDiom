@@ -1,0 +1,16 @@
+{
+  "id": "r-variants-x01",
+  "expressionIds": [
+    "r-variants-e02"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "vowels-schwa"
+  ],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

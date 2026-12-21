@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-domoj",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "a casa",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "a casa",
+      "kind": "meaning"
+    }
+  ]
+}

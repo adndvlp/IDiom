@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-black",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "black",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "black",
+      "kind": "meaning"
+    }
+  ]
+}

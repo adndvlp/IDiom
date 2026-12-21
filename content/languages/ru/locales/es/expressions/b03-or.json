@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-or",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "o",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "o",
+      "kind": "function"
+    }
+  ]
+}

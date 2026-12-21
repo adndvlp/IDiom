@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-adorer-elles",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "les encanta",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ellas",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "les encanta",
+      "kind": "meaning"
+    }
+  ]
+}

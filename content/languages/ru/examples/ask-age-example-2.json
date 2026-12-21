@@ -1,0 +1,19 @@
+{
+  "id": "ask-age-example-2",
+  "expressionIds": [
+    "ask-age-formal",
+    "age-25"
+  ],
+  "prerequisiteIds": [
+    "hello-world-overview"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "cornell-address",
+    "cornell-age",
+    "cornell-grammar",
+    "cornell-numerals",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

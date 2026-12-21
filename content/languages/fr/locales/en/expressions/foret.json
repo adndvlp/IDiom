@@ -1,0 +1,16 @@
+{
+  "expressionId": "foret",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "forest",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "forest",
+      "kind": "meaning"
+    }
+  ]
+}

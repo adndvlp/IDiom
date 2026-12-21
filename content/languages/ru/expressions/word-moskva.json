@@ -1,0 +1,40 @@
+{
+  "id": "word-moskva",
+  "languageId": "ru",
+  "text": "Москва",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Moskva"
+    },
+    {
+      "system": "stress",
+      "value": "Москва́"
+    },
+    {
+      "system": "ipa",
+      "value": "[mɐˈskva]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Москва",
+      "kind": "word",
+      "pos": "proper-noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

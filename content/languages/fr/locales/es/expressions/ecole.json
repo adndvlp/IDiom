@@ -1,0 +1,16 @@
+{
+  "expressionId": "ecole",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "escuela",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "escuela",
+      "kind": "meaning"
+    }
+  ]
+}

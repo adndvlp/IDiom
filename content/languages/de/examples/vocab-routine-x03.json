@@ -1,0 +1,18 @@
+{
+  "id": "vocab-routine-x03",
+  "expressionIds": [
+    "vocab-routine-e08"
+  ],
+  "prerequisiteIds": [
+    "thematic-vocabulary-overview",
+    "separable-verbs",
+    "adverbs-frequency"
+  ],
+  "sourceIds": [
+    "goethe-b02-a1",
+    "goethe-b02-daily",
+    "ids-b02-plural",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

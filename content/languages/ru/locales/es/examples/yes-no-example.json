@@ -1,0 +1,8 @@
+{
+  "exampleId": "yes-no-example",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Ejemplo: Ты читаешь книгу? / Да, я читаю.",
+  "explanation": "Да, я читаю. / Нет, я не читаю. En preguntas negativas aclara el contenido para evitar ambigüedad."
+}

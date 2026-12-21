@@ -1,0 +1,18 @@
+{
+  "id": "verbs-overview-x01",
+  "expressionIds": [
+    "script-sounds-overview-e02"
+  ],
+  "prerequisiteIds": [
+    "subject-pronouns"
+  ],
+  "sourceIds": [
+    "ids-verb-inflection",
+    "ids-valency",
+    "ids-word-order",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

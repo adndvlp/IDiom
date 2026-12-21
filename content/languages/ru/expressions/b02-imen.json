@@ -1,0 +1,46 @@
+{
+  "id": "b02-imen",
+  "languageId": "ru",
+  "text": "имя",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "imja"
+    },
+    {
+      "system": "stress",
+      "value": "и́мя"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈimʲə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "имя",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "neut",
+        "number": "sg",
+        "animacy": "inan"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-declension",
+    "cornell-patronymics",
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-etre-elles",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ellas son",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ellas",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "son",
+      "kind": "meaning"
+    }
+  ]
+}

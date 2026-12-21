@@ -1,0 +1,75 @@
+{
+  "id": "b03-num-5000",
+  "languageId": "ru",
+  "text": "Пять тысяч",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Pjatʹ tysjač"
+    },
+    {
+      "system": "stress",
+      "value": "Пять ты́сяч"
+    },
+    {
+      "system": "ipa",
+      "value": "[pʲatʲ ˈtɨsʲɪtɕ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[pʲatʲ]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈtɨsʲɪtɕ]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Пять",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "тысяч",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal",
+        "gender": "fem",
+        "case": "gen",
+        "number": "pl",
+        "lemma": "тысяча",
+        "function": "counted-entity"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

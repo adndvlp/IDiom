@@ -1,0 +1,44 @@
+{
+  "id": "b03-old",
+  "languageId": "ru",
+  "text": "старый",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "staryj"
+    },
+    {
+      "system": "stress",
+      "value": "ста́рый"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈstarɨj]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "старый",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "старый"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-accusative",
+    "mn-curricular-scope",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

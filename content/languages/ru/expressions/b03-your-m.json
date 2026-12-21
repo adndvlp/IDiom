@@ -1,0 +1,46 @@
+{
+  "id": "b03-your-m",
+  "languageId": "ru",
+  "text": "твой",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "tvoj"
+    },
+    {
+      "system": "stress",
+      "value": "твой"
+    },
+    {
+      "system": "ipa",
+      "value": "[tvoj]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "твой",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "твой"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-vy",
+    "jipa-russian",
+    "mn-declension-charts",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

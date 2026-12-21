@@ -1,0 +1,25 @@
+{
+  "expressionId": "adverbs-place-e04",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "afuera",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "afuera",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈdʁaʊ̯sən]",
+      "note": "Desliza de a a u en una sílaba.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

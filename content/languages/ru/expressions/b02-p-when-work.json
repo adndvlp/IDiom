@@ -1,0 +1,107 @@
+{
+  "id": "b02-p-when-work",
+  "languageId": "ru",
+  "text": "Когда ты работаешь?",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Kogda ty rabotaešʹ?"
+    },
+    {
+      "system": "stress",
+      "value": "Когда́ ты рабо́таешь?"
+    },
+    {
+      "system": "ipa",
+      "value": "[kɐɡˈda tɨ rɐˈbotəjɪʂ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[kɐɡˈda]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[tɨ]",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[rɐˈbotəjɪʂ]",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Когда",
+      "kind": "word",
+      "pos": "adverb",
+      "features": {
+        "interrogative": "yes"
+      },
+      "lemmaId": "question-words"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "ты",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "2",
+        "number": "sg",
+        "function": "subject"
+      },
+      "lemmaId": "second-person-singular"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "работаешь",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "2",
+        "number": "sg",
+        "lemma": "работать"
+      },
+      "lemmaId": "live-study-work"
+    },
+    {
+      "id": "s6",
+      "text": "?",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "informal"
+}

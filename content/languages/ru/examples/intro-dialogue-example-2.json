@@ -1,0 +1,38 @@
+{
+  "id": "intro-dialogue-example-2",
+  "expressionIds": [
+    "intro-hello",
+    "intro-name",
+    "intro-answer",
+    "how-are-you",
+    "well-thanks",
+    "ask-age-informal",
+    "age-22",
+    "ask-live-informal",
+    "live-mexico",
+    "bye"
+  ],
+  "prerequisiteIds": [
+    "dialogues-overview",
+    "greet-and-ask-wellbeing",
+    "reply-wellbeing",
+    "ask-name",
+    "give-name",
+    "ask-age",
+    "give-age",
+    "ask-residence",
+    "give-residence",
+    "hello"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "cornell-address",
+    "cornell-age",
+    "cornell-grammar",
+    "cornell-location",
+    "cornell-numerals",
+    "gramota-greeting",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

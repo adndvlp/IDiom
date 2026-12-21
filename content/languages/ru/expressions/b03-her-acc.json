@@ -1,0 +1,44 @@
+{
+  "id": "b03-her-acc",
+  "languageId": "ru",
+  "text": "её",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "eë"
+    },
+    {
+      "system": "stress",
+      "value": "её"
+    },
+    {
+      "system": "ipa",
+      "value": "[jɪˈjo]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "её",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "acc",
+        "person": "3",
+        "number": "sg",
+        "gender": "fem"
+      },
+      "lemmaId": "third-person-feminine"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-case-usage",
+    "mn-phone-noun"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

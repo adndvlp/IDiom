@@ -1,0 +1,106 @@
+{
+  "id": "b13-repeat-imperative",
+  "languageId": "fr",
+  "text": "Répétez, s’il vous plaît.",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ʁepete sil vu plɛ/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Répétez",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "2",
+        "number": "plural",
+        "mood": "imperative",
+        "verbForm": "finite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s3",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s4",
+      "text": "s’",
+      "kind": "word",
+      "pos": "conjunction"
+    },
+    {
+      "id": "s5",
+      "text": "il",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "role": "impersonal"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "vous",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "2",
+        "number": "plural",
+        "role": "object"
+      }
+    },
+    {
+      "id": "s8",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s9",
+      "text": "plaît",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "mood": "indicative",
+        "tense": "present",
+        "verbForm": "finite"
+      }
+    },
+    {
+      "id": "s10",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "fei-a1",
+    "fei-a1-advice",
+    "tv5-greetings",
+    "tv5-repetition",
+    "oqlf-ipa",
+    "academy-merci",
+    "academy-pardon",
+    "academy-plaire"
+  ],
+  "revision": 1,
+  "register": "formal",
+  "synthesis": null
+}

@@ -1,0 +1,46 @@
+{
+  "id": "letter-e-diaeresis",
+  "languageId": "fr",
+  "text": "E tréma",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ə tʁema/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "E",
+      "kind": "other"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "tréma",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-diacritics",
+    "oqlf-uppercase",
+    "oqlf-cedilla",
+    "oqlf-ipa",
+    "utexas-alphabet",
+    "alphabet-crosscheck"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

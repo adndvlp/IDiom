@@ -1,0 +1,19 @@
+{
+  "id": "question-words-example-8",
+  "expressionIds": [
+    "how-are-you",
+    "well-thanks"
+  ],
+  "prerequisiteIds": [
+    "polarity-questions-overview"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "cornell-grammar",
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1
+}

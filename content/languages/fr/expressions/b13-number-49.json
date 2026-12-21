@@ -1,0 +1,36 @@
+{
+  "id": "b13-number-49",
+  "languageId": "fr",
+  "text": "quarante-neuf",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/kaʁɑ̃tnœf/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "quarante-neuf",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "49"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

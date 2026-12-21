@@ -1,0 +1,28 @@
+{
+  "expressionId": "b12-un-ami",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "un amigo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "un",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "amigo",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Conserva la nasalidad inicial de un; el enlace añade /n/. Se acepta también una vocal próxima a /ɛ̃/ según variedad."
+    }
+  ]
+}

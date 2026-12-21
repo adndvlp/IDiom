@@ -1,0 +1,37 @@
+{
+  "id": "b03-morning",
+  "languageId": "ru",
+  "text": "утром",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "utrom"
+    },
+    {
+      "system": "stress",
+      "value": "у́тром"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈutrəm]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "утром",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

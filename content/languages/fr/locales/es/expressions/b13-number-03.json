@@ -1,0 +1,16 @@
+{
+  "expressionId": "b13-number-03",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "tres",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "tres",
+      "kind": "meaning"
+    }
+  ]
+}

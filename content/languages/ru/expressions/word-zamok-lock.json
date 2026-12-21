@@ -1,0 +1,42 @@
+{
+  "id": "word-zamok-lock",
+  "languageId": "ru",
+  "text": "замок",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "zamok"
+    },
+    {
+      "system": "stress",
+      "value": "замо́к"
+    },
+    {
+      "system": "ipa",
+      "value": "[zɐˈmok]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "замок",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation",
+    "gramota-homographs"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

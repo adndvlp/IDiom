@@ -1,0 +1,43 @@
+{
+  "id": "b03-november",
+  "languageId": "ru",
+  "text": "ноябрь",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "nojabrʹ"
+    },
+    {
+      "system": "stress",
+      "value": "ноя́брь"
+    },
+    {
+      "system": "ipa",
+      "value": "[nɐˈjabrʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ноябрь",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "ноябрь"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

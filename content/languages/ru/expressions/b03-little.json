@@ -1,0 +1,38 @@
+{
+  "id": "b03-little",
+  "languageId": "ru",
+  "text": "немного",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "nemnogo"
+    },
+    {
+      "system": "stress",
+      "value": "немно́го"
+    },
+    {
+      "system": "ipa",
+      "value": "[nʲɪˈmnoɡə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "немного",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

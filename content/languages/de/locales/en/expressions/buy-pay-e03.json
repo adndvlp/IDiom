@@ -1,0 +1,68 @@
+{
+  "expressionId": "buy-pay-e03",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Can I pay by card?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "can",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "I",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "with",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s7"
+      ],
+      "text": "card",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s9"
+      ],
+      "text": "pay",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5",
+        "s7"
+      ],
+      "text": "by card",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɪç]",
+      "note": "Voiceless palatal friction, without the closure of English ch.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[ˈkaʁtə]",
+      "note": "Short unstressed central vowel.",
+      "segmentIds": [
+        "s7"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "b02-zhit-1s",
+  "languageId": "ru",
+  "text": "живу",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "živu"
+    },
+    {
+      "system": "stress",
+      "value": "живу́"
+    },
+    {
+      "system": "ipa",
+      "value": "[ʐɨˈvu]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "живу",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "1",
+        "number": "sg",
+        "lemma": "жить"
+      },
+      "lemmaId": "live-study-work"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-location",
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

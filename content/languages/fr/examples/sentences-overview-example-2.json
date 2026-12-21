@@ -1,0 +1,28 @@
+{
+  "id": "sentences-overview-example-2",
+  "expressionIds": [
+    "b13-lea-a-livre",
+    "b13-samir-boit-the"
+  ],
+  "prerequisiteIds": [
+    "subject-pronouns",
+    "have",
+    "drink"
+  ],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-verbs",
+    "utexas-nouns",
+    "utexas-cest",
+    "oqlf-ipa",
+    "utexas-gender",
+    "academy-personne",
+    "utexas-determiners",
+    "utexas-definite",
+    "utexas-indefinite",
+    "oqlf-elision",
+    "oqlf-liaison-required",
+    "utexas-partitive"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,23 @@
+{
+  "id": "be-identity-example",
+  "expressionIds": [
+    "name-short",
+    "b02-p-i-studentka"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "first-person-singular"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "cornell-address",
+    "cornell-grammar",
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-gender",
+    "mn-nominal",
+    "mn-pronouns"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,45 @@
+{
+  "id": "b03-coffee",
+  "languageId": "ru",
+  "text": "кофе",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "kofe"
+    },
+    {
+      "system": "stress",
+      "value": "ко́фе"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈkofʲɪ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "кофе",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "indeclinable": "yes",
+        "lemma": "кофе"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-coffee",
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

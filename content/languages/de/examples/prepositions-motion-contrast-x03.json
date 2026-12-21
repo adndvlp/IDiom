@@ -1,0 +1,19 @@
+{
+  "id": "prepositions-motion-contrast-x03",
+  "expressionIds": [
+    "prepositions-motion-contrast-e03"
+  ],
+  "prerequisiteIds": [
+    "adpositions-overview",
+    "prepositions-two-way"
+  ],
+  "sourceIds": [
+    "ids-b03-prepositions",
+    "ids-b03-two-way",
+    "ids-b03-contraction",
+    "ids-b03-ab",
+    "ids-b03-prep-fixed",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

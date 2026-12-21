@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-govorit-1p",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "hablamos",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hablamos",
+      "kind": "meaning"
+    }
+  ]
+}

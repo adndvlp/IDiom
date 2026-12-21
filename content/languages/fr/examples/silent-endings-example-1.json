@@ -1,0 +1,18 @@
+{
+  "id": "silent-endings-example-1",
+  "expressionIds": [
+    "chat",
+    "petit",
+    "petite"
+  ],
+  "prerequisiteIds": [
+    "grapheme-clusters"
+  ],
+  "sourceIds": [
+    "tv5-final",
+    "tv5-verb-final",
+    "tv5-liaison",
+    "oqlf-ipa"
+  ],
+  "revision": 1
+}

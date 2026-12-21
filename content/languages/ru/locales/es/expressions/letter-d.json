@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-d",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letra Д / д (nombre: дэ)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letra Д / д (nombre: дэ)",
+      "kind": "meaning"
+    }
+  ]
+}

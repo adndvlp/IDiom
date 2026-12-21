@@ -1,0 +1,21 @@
+{
+  "expressionId": "lune",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "luna",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "luna",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Lengua de i; labios redondeados de u."
+    }
+  ]
+}

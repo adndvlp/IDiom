@@ -1,0 +1,23 @@
+{
+  "expressionId": "b13-boire-elle",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "she drinks",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "she",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "drinks",
+      "kind": "meaning"
+    }
+  ]
+}

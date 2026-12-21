@@ -1,0 +1,23 @@
+{
+  "expressionId": "b13-excusez-moi",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Excuse me.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1-a"
+      ],
+      "text": "excuse",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s1-b"
+      ],
+      "text": "me",
+      "kind": "function"
+    }
+  ]
+}

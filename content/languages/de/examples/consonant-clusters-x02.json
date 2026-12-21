@@ -1,0 +1,21 @@
+{
+  "id": "consonant-clusters-x02",
+  "expressionIds": [
+    "consonant-clusters-e07"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "consonant-pairs",
+    "sch-sp-st"
+  ],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-b03-long",
+    "rat-b03-short",
+    "rat-b03-ss",
+    "ids-b03-stress",
+    "goethe-pronunciation",
+    "goethe-b03-phonetics"
+  ],
+  "revision": 1
+}

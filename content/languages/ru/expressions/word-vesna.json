@@ -1,0 +1,41 @@
+{
+  "id": "word-vesna",
+  "languageId": "ru",
+  "text": "весна",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "vesna"
+    },
+    {
+      "system": "stress",
+      "value": "весна́"
+    },
+    {
+      "system": "ipa",
+      "value": "[vʲɪˈsna]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "весна",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

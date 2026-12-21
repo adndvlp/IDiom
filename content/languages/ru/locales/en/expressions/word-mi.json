@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-mi",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "mi (musical note)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "mi (musical note)",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b13-number-20",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "veinte",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "veinte",
+      "kind": "meaning"
+    }
+  ]
+}

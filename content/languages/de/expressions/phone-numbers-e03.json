@@ -1,0 +1,135 @@
+{
+  "id": "phone-numbers-e03",
+  "languageId": "de",
+  "text": "Meine Nummer ist null, zwei, vier, eins.",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈmaɪ̯nə ˈnʊmɐ ɪst nʊl t͡svaɪ̯ fiːɐ̯ aɪ̯ns]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Meine",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "person": "1",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Nummer",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "ist",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "tense": "present",
+        "verb-form": "finite",
+        "mood": "indicative"
+      },
+      "lemmaId": "sein"
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "null",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s8",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s9",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s10",
+      "text": "zwei",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s11",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s12",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s13",
+      "text": "vier",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s14",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s15",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s16",
+      "text": "eins",
+      "kind": "word",
+      "pos": "numeral"
+    },
+    {
+      "id": "s17",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-cardinal",
+    "rat-orthography-2024",
+    "goethe-exams",
+    "goethe-a1-speaking",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

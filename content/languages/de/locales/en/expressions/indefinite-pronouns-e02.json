@@ -1,0 +1,25 @@
+{
+  "expressionId": "indefinite-pronouns-e02",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "someone",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "someone",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈjeːmandən]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

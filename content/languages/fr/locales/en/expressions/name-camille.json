@@ -1,0 +1,31 @@
+{
+  "expressionId": "name-camille",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "My name is Camille.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "I",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3",
+        "s4"
+      ],
+      "text": "am called",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s6"
+      ],
+      "text": "Camille",
+      "kind": "meaning"
+    }
+  ]
+}

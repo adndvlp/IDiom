@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-dire-il",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "él dice",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "él",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "dice",
+      "kind": "meaning"
+    }
+  ]
+}

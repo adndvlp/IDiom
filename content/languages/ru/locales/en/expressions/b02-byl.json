@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-byl",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "was",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "was",
+      "kind": "meaning"
+    }
+  ]
+}

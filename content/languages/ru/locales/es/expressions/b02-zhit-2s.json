@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-zhit-2s",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "vives",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "vives",
+      "kind": "meaning"
+    }
+  ]
+}

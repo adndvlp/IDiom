@@ -1,0 +1,25 @@
+{
+  "expressionId": "adjective-comparison-e13",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "loud",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "loud",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[laʊ̯t]",
+      "note": "Glide from a to u in one syllable.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

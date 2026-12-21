@@ -1,0 +1,22 @@
+{
+  "expressionId": "letter-j",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letter Й / й (name: и краткое)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letter Й / й (name: и краткое)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[i ˈkratkəjɪ]",
+      "note": "IPA of the letter name; see the sound card for its contextual value."
+    }
+  ]
+}

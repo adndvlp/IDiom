@@ -1,0 +1,79 @@
+{
+  "id": "b03-whole-day",
+  "languageId": "ru",
+  "text": "Весь день",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Vesʹ denʹ"
+    },
+    {
+      "system": "stress",
+      "value": "Весь день"
+    },
+    {
+      "system": "ipa",
+      "value": "[vʲesʲ dʲenʲ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[vʲesʲ]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[dʲenʲ]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Весь",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "acc",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inan",
+        "lemma": "весь"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "день",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "acc",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "день",
+        "function": "time-adverbial"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-case-usage",
+    "mn-demonstrative",
+    "mn-direction",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

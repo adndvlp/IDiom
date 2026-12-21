@@ -1,0 +1,16 @@
+{
+  "expressionId": "b12-inf-adorer",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "love / adore",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "love / adore",
+      "kind": "meaning"
+    }
+  ]
+}

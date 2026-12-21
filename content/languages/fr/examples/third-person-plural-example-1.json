@@ -1,0 +1,23 @@
+{
+  "id": "third-person-plural-example-1",
+  "expressionIds": [
+    "speak-they",
+    "b12-elles-parlent"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview",
+    "subject-pronouns"
+  ],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-pronouns",
+    "oqlf-ipa",
+    "oqlf-liaison-required",
+    "oqlf-liaison-forbidden",
+    "tv5-final",
+    "tv5-verb-final",
+    "tv5-liaison",
+    "utexas-regular-er"
+  ],
+  "revision": 1
+}

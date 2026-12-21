@@ -1,0 +1,18 @@
+{
+  "id": "word-stress-example",
+  "expressionIds": [
+    "word-zamok-castle",
+    "word-zamok-lock"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "vowel-letters"
+  ],
+  "sourceIds": [
+    "bucknell-pronunciation",
+    "gramota-homographs",
+    "jipa-russian",
+    "gramota-stress"
+  ],
+  "revision": 1
+}

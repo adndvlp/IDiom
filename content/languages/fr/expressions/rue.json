@@ -1,0 +1,32 @@
+{
+  "id": "rue",
+  "languageId": "fr",
+  "text": "rue",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ʁy/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "rue",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-consonants"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

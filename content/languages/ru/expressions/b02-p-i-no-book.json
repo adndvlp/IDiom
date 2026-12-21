@@ -1,0 +1,127 @@
+{
+  "id": "b02-p-i-no-book",
+  "languageId": "ru",
+  "text": "У меня нет книги.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "U menja net knigi."
+    },
+    {
+      "system": "stress",
+      "value": "У меня́ нет кни́ги."
+    },
+    {
+      "system": "ipa",
+      "value": "[ʊ mʲɪˈnʲa nʲet ˈknʲiɡʲɪ]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ʊ]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[mʲɪˈnʲa]",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[nʲet]",
+      "segmentIds": [
+        "s5"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈknʲiɡʲɪ]",
+      "segmentIds": [
+        "s7"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "У",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "government": "gen"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "меня",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "gen",
+        "person": "1",
+        "number": "sg",
+        "function": "possessor"
+      },
+      "lemmaId": "first-person-singular"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "нет",
+      "kind": "word",
+      "pos": "particle",
+      "features": {
+        "function": "negative-existential",
+        "government": "gen"
+      }
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "книги",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "gen",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "inan",
+        "function": "absent-entity"
+      }
+    },
+    {
+      "id": "s8",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-index",
+    "mn-negative-possession",
+    "mn-nominal"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

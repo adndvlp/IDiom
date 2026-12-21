@@ -1,0 +1,54 @@
+{
+  "expressionId": "prepositions-origin-e07",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "desde casa",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "de/desde",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "a/hacia",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "casa",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3",
+        "s5"
+      ],
+      "text": "en casa",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[t͡suː]",
+      "note": "Suelta t directamente en s, sin vocal intermedia.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[ˈhaʊ̯zə]",
+      "note": "Desliza de a a u en una sílaba.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

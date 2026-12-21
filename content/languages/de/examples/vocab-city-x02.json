@@ -1,0 +1,18 @@
+{
+  "id": "vocab-city-x02",
+  "expressionIds": [
+    "vocab-city-e18"
+  ],
+  "prerequisiteIds": [
+    "thematic-vocabulary-overview",
+    "noun-plural",
+    "adverbs-place"
+  ],
+  "sourceIds": [
+    "goethe-b02-a1",
+    "goethe-b02-daily",
+    "ids-b02-plural",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

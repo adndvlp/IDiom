@@ -1,0 +1,15 @@
+{
+  "id": "adpositions-overview-x02",
+  "expressionIds": [
+    "adpositions-overview-e02"
+  ],
+  "prerequisiteIds": [
+    "case-accusative"
+  ],
+  "sourceIds": [
+    "ids-b02-prepositions",
+    "ids-b02-acc",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

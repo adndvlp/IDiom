@@ -1,0 +1,33 @@
+{
+  "id": "vocab-routine-e04",
+  "languageId": "de",
+  "text": "kochen",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈkɔxən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "kochen",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verb-form": "infinitive"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b02-a1",
+    "goethe-b02-daily",
+    "ids-b02-plural",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

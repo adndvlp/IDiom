@@ -1,0 +1,36 @@
+{
+  "id": "b13-number-65",
+  "languageId": "fr",
+  "text": "soixante-cinq",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/swasɑ̃tsɛ̃k/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "soixante-cinq",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "65"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

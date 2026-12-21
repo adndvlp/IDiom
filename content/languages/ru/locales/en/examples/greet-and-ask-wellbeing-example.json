@@ -1,0 +1,8 @@
+{
+  "exampleId": "greet-and-ask-wellbeing-example",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Exchange: Привет! Как дела? / Хорошо, спасибо.",
+  "explanation": "Как дела? literally concerns how things are going; у вас identifies the person politely or in the plural."
+}

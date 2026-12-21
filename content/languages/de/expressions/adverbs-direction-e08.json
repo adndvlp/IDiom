@@ -1,0 +1,32 @@
+{
+  "id": "adverbs-direction-e08",
+  "languageId": "de",
+  "text": "herunter",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[hɛˈʁʊntɐ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "herunter",
+      "kind": "word",
+      "pos": "adverb",
+      "features": {
+        "function": "direction"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-adverbs",
+    "ids-b03-comparison",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

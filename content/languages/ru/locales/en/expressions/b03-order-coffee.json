@@ -1,0 +1,34 @@
+{
+  "expressionId": "b03-order-coffee",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Could I have a coffee?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "may / can",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "coffee",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "implicit service or delivery verb supplied by context",
+      "kind": "implicit"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈmoʐnə ˈkofʲɪ]",
+      "note": "Analytic word-by-word reading: connected-speech reduction, assimilation and intonation may vary. This is not reviewed audio."
+    }
+  ]
+}

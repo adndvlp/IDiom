@@ -1,0 +1,49 @@
+{
+  "id": "b02-byt-3s",
+  "languageId": "ru",
+  "text": "будет",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "budet"
+    },
+    {
+      "system": "stress",
+      "value": "бу́дет"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈbudʲɪt]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "будет",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "future",
+        "person": "3",
+        "number": "sg",
+        "lemma": "быть"
+      },
+      "lemmaId": "byt"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

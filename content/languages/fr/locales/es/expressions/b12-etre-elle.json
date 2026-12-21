@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-etre-elle",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ella es",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ella",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "es",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "letters-umlaut-eszett-e04",
+  "languageId": "de",
+  "text": "ß",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ɛsˈt͡sɛt]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ß",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation",
+    "rat-s"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

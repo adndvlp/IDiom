@@ -1,0 +1,22 @@
+{
+  "expressionId": "word-shchit",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "shield",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "shield",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɕːit]",
+      "note": "Long soft fricative; do not insert a t before the vowel."
+    }
+  ]
+}

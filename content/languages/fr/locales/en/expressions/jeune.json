@@ -1,0 +1,21 @@
+{
+  "expressionId": "jeune",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "young",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "young",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Round the lips; adjust tongue height and jaw opening."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "sorry-formal",
+  "languageId": "ru",
+  "text": "Извините.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Izvinite."
+    },
+    {
+      "system": "stress",
+      "value": "Извини́те."
+    },
+    {
+      "system": "ipa",
+      "value": "[ɪzvʲɪˈnʲitʲɪ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Извините",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "mood": "imperative",
+        "person": "2",
+        "number": "pl",
+        "aspect": "pf"
+      }
+    },
+    {
+      "id": "s2",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian",
+    "cornell-address",
+    "gramota-apology"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "formal"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "b02-moch-2p",
+  "languageId": "ru",
+  "text": "можете",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "možete"
+    },
+    {
+      "system": "stress",
+      "value": "мо́жете"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈmoʐɨtʲɪ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "можете",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "2",
+        "number": "pl",
+        "lemma": "мочь"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

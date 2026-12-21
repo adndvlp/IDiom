@@ -1,0 +1,41 @@
+{
+  "id": "word-kit",
+  "languageId": "ru",
+  "text": "кит",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "kit"
+    },
+    {
+      "system": "stress",
+      "value": "кит"
+    },
+    {
+      "system": "ipa",
+      "value": "[kʲit]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "кит",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "animate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

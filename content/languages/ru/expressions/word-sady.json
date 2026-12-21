@@ -1,0 +1,41 @@
+{
+  "id": "word-sady",
+  "languageId": "ru",
+  "text": "сады",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "sady"
+    },
+    {
+      "system": "stress",
+      "value": "сады́"
+    },
+    {
+      "system": "ipa",
+      "value": "[sɐˈdɨ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "сады",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "pl",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

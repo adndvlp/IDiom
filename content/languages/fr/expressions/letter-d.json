@@ -1,0 +1,28 @@
+{
+  "id": "letter-d",
+  "languageId": "fr",
+  "text": "D",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/de/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "D",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-alphabet",
+    "alphabet-crosscheck",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

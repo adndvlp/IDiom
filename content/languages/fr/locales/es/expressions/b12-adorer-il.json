@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-adorer-il",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "le encanta",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "él",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "le encanta",
+      "kind": "meaning"
+    }
+  ]
+}

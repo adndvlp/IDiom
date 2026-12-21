@@ -1,0 +1,21 @@
+{
+  "expressionId": "b13-number-septante",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "setenta",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "setenta",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Variante regional; consulta la ficha para su distribución."
+    }
+  ]
+}

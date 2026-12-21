@@ -1,0 +1,44 @@
+{
+  "id": "b03-jabloko",
+  "languageId": "ru",
+  "text": "яблоко",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "jabloko"
+    },
+    {
+      "system": "stress",
+      "value": "я́блоко"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈjabləkə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "яблоко",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "acc",
+        "gender": "neut",
+        "number": "sg",
+        "animacy": "inan"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-coffee",
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

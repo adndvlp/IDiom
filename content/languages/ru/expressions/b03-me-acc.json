@@ -1,0 +1,43 @@
+{
+  "id": "b03-me-acc",
+  "languageId": "ru",
+  "text": "меня",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "menja"
+    },
+    {
+      "system": "stress",
+      "value": "меня́"
+    },
+    {
+      "system": "ipa",
+      "value": "[mʲɪˈnʲa]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "меня",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "acc",
+        "person": "1",
+        "number": "sg"
+      },
+      "lemmaId": "first-person-singular"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-case-usage",
+    "mn-phone-noun"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

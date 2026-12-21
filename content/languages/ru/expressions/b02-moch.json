@@ -1,0 +1,43 @@
+{
+  "id": "b02-moch",
+  "languageId": "ru",
+  "text": "мочь",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "močʹ"
+    },
+    {
+      "system": "stress",
+      "value": "мочь"
+    },
+    {
+      "system": "ipa",
+      "value": "[motɕ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "мочь",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "inf",
+        "aspect": "impf",
+        "lemma": "мочь"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

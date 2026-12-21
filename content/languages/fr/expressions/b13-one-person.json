@@ -1,0 +1,59 @@
+{
+  "id": "b13-one-person",
+  "languageId": "fr",
+  "text": "une personne",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/yn pɛʁsɔn/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "une",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "1",
+        "gender": "feminine"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "personne",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      },
+      "lemmaId": "person",
+      "conceptIds": [
+        "nouns/person"
+      ]
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa",
+    "utexas-nouns",
+    "utexas-gender",
+    "academy-personne"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

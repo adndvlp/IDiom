@@ -1,0 +1,17 @@
+{
+  "expressionId": "ca-va-question",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "How are you? / All good?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1",
+        "s3"
+      ],
+      "text": "well-being formula: literally “that goes”",
+      "kind": "function"
+    }
+  ]
+}

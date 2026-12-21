@@ -1,0 +1,44 @@
+{
+  "id": "b02-sahar",
+  "languageId": "ru",
+  "text": "сахар",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "saxar"
+    },
+    {
+      "system": "stress",
+      "value": "са́хар"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈsaxər]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "сахар",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inan"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

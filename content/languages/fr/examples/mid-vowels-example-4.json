@@ -1,0 +1,25 @@
+{
+  "id": "mid-vowels-example-4",
+  "expressionIds": [
+    "age-22",
+    "reply-informal"
+  ],
+  "prerequisiteIds": [
+    "give-age",
+    "reply-wellbeing",
+    "ipa-basics"
+  ],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation",
+    "pfc-pronunciation",
+    "utexas-mid",
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "utexas-age"
+  ],
+  "revision": 1
+}

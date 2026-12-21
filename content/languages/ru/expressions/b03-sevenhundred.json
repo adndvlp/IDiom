@@ -1,0 +1,42 @@
+{
+  "id": "b03-sevenhundred",
+  "languageId": "ru",
+  "text": "семьсот",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "semʹsot"
+    },
+    {
+      "system": "stress",
+      "value": "семьсо́т"
+    },
+    {
+      "system": "ipa",
+      "value": "[sʲɪmʲˈsot]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "семьсот",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

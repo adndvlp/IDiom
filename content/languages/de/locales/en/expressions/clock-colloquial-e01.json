@@ -1,0 +1,40 @@
+{
+  "expressionId": "clock-colloquial-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "half past seven",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "half",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "eight",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s1",
+        "s3"
+      ],
+      "text": "half past seven",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[axt]",
+      "note": "Voiceless velar friction, like Scottish loch.",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ]
+}

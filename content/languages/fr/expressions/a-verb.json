@@ -1,0 +1,37 @@
+{
+  "id": "a-verb",
+  "languageId": "fr",
+  "text": "a",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/a/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "a",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-diacritics",
+    "oqlf-uppercase",
+    "oqlf-cedilla",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

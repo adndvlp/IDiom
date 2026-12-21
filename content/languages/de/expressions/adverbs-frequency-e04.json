@@ -1,0 +1,29 @@
+{
+  "id": "adverbs-frequency-e04",
+  "languageId": "de",
+  "text": "selten",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈzɛltən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "selten",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-adverbs",
+    "ids-b02-adjectives",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

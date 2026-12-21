@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-h",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "letter H",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letter H",
+      "kind": "meaning"
+    }
+  ]
+}

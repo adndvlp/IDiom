@@ -56,6 +56,8 @@ La auditoría npm del lockfile inicial reportó 39 entradas, de las cuales 17 se
 
 La revisión automática de permisos rechazó repetir la auditoría contra el registro npm porque enviaría el inventario de paquetes y versiones del proyecto a ese servicio externo. Falta auditar el lockfile final y resolver los avisos restantes, entre ellos los iniciales sobre `css-what`, `serialize-javascript`, `terser` y `uuid`. Los recursos del sitio se verificaron sin servidor de aplicación. La CI verifica las resoluciones, licencias y artefactos sin publicar. Se requiere formalizar derechos y licencia propia, completar la revisión de dependencias y conservar los avisos aplicables antes de publicar.
 
+Actualización del 2026-12-21: la licencia propia y el [registro de derechos](../dependencies/distribution-rights.md) están formalizados, como recoge el [ADR 0001](../adrs/0001-base-estatica-y-derechos.md). La auditoría del lockfile vigente está en el [seguimiento de seguridad](P13-seguridad.md).
+
 ## Dependencias editoriales
 
 | Paquete | Entrada pendiente |

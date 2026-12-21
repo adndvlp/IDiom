@@ -1,0 +1,22 @@
+{
+  "expressionId": "hi",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Hi!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hi",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "pree-VYET",
+      "note": "Keep the r and v palatalized without adding syllables."
+    }
+  ]
+}

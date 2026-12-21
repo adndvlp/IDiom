@@ -1,0 +1,34 @@
+{
+  "id": "s-z-ss-e01",
+  "languageId": "de",
+  "text": "Sonne",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈzɔnə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Sonne",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation",
+    "rat-s"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

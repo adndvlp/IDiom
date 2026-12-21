@@ -1,0 +1,21 @@
+{
+  "id": "place-adverbs-example-2",
+  "expressionIds": [
+    "b03-work-home",
+    "b03-go-home"
+  ],
+  "prerequisiteIds": [
+    "adverbs-overview"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-accusative",
+    "mn-case-usage",
+    "mn-conjugation",
+    "mn-curricular-scope",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index"
+  ],
+  "revision": 1
+}

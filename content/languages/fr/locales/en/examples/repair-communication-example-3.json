@@ -1,0 +1,8 @@
+{
+  "exampleId": "repair-communication-example-3",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Requesting spelling",
+  "explanation": "After asking for a name, request its spelling. Use the letters already learned to check the answer."
+}

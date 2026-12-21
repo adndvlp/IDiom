@@ -1,0 +1,23 @@
+{
+  "id": "zero-copula-example",
+  "expressionIds": [
+    "b02-p-i-student",
+    "b02-p-he-doctor"
+  ],
+  "prerequisiteIds": [
+    "sentences-overview"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-conjugation",
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-gender",
+    "mn-index",
+    "mn-nominal",
+    "mn-pronouns",
+    "mn-questions"
+  ],
+  "revision": 1
+}

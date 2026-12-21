@@ -1,0 +1,70 @@
+{
+  "id": "b12-ils-sont-ici",
+  "languageId": "fr",
+  "text": "Ils sont ici.",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/il sɔ̃ isi/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Ils",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "3",
+        "number": "plural",
+        "role": "subject",
+        "gender": "masculine"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "sont",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "3",
+        "number": "plural",
+        "tense": "present",
+        "mood": "indicative",
+        "verbForm": "finite"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "ici",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s6",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-etre"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

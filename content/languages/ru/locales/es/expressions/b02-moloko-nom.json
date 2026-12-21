@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-moloko-nom",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "leche",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "leche",
+      "kind": "meaning"
+    }
+  ]
+}

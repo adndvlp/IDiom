@@ -1,0 +1,19 @@
+{
+  "id": "wh-questions-x05",
+  "expressionIds": [
+    "wh-questions-e05"
+  ],
+  "prerequisiteIds": [
+    "polarity-questions-overview",
+    "verb-second",
+    "yes-no-questions"
+  ],
+  "sourceIds": [
+    "ids-negation",
+    "ids-b02-negation",
+    "ids-b02-questions",
+    "ids-word-order",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,35 @@
+{
+  "id": "quantifiers-e02",
+  "languageId": "de",
+  "text": "alle",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈalə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "alle",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "accusative",
+        "number": "plural",
+        "function": "quantifier"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-articles",
+    "ids-b03-dem-determiner",
+    "ids-b03-pronouns",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,469 @@
+[
+  {
+    "id": "jipa-russian",
+    "title": "Russian — Journal of the International Phonetic Association",
+    "url": "https://www.cambridge.org/core/journals/journal-of-the-international-phonetic-association/article/russian/55589EC639ADEF1764B5ECD0B76970FA",
+    "checkedAt": "2026-12-12",
+    "scope": "Palatalización, inventario de consonantes y cualidades vocálicas, reducción, acento, sonoridad y entonación.",
+    "evidence": "Apartados Consonants, Vowels y Stress and intonation recuperados mediante búsqueda y extractos; las transcripciones de IDiom son propias, no mediciones. Referencia de consulta; no se reproducen textos, tablas, listas ni audio; licencia de redistribución no acreditada.",
+    "author": "Irena Yanushevskaya; Daniel Bunčić",
+    "edition": "45(2), 2015"
+  },
+  {
+    "id": "gramota-yo",
+    "title": "Употребление буквы ё в текстах разного назначения",
+    "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/upotreblenie-bukvy-e-v-tekstakh-raznogo-naznacheniya",
+    "checkedAt": "2026-12-12",
+    "scope": "Uso sistemático de ё en material para estudiantes extranjeros.",
+    "evidence": "Extracto indexado de la regla y distinciones léxicas. Referencia de consulta; no se reproducen textos, tablas, listas ni audio; licencia de redistribución no acreditada."
+  },
+  {
+    "id": "gramota-stress",
+    "title": "Ударение. Произношение",
+    "url": "https://gramota.ru/biblioteka/slovari/russkij-orfograficheskij-slovar/udarenie-proiznoshenie",
+    "checkedAt": "2026-12-12",
+    "scope": "Convención de acento y ё.",
+    "evidence": "Extracto indexado sobre ё y acentuación; no verifica cada palabra. Referencia de consulta; no se reproducen textos, tablas, listas ni audio; licencia de redistribución no acreditada."
+  },
+  {
+    "id": "gramota-homographs",
+    "title": "Ответ справочной службы №292752",
+    "url": "https://gramota.ru/spravka/vopros/292752",
+    "checkedAt": "2026-12-12",
+    "scope": "Homógrafos за́мок/замо́к y му́ка/мука́.",
+    "evidence": "Extracto indexado con los pares y el contraste de acento. Referencia de consulta; no se reproducen textos, tablas, listas ni audio; licencia de redistribución no acreditada."
+  },
+  {
+    "id": "cornell-grammar",
+    "title": "Beginning Russian Grammar",
+    "url": "https://russian.cornell.edu/grammar/toc.htm",
+    "checkedAt": "2026-12-12",
+    "scope": "Tratamiento, pronombres, casos, numerales, conjugación y estructura de referencia.",
+    "evidence": "Índice recuperado; incluye tratamiento ty/vy, acusativo y dativo, preposicional y numerales. No se afirma lectura integral del libro. Referencia de consulta; no se reproducen textos, tablas, listas ni audio; licencia de redistribución no acreditada.",
+    "edition": "2.ª edición del manual (índice web)"
+  },
+  {
+    "id": "cornell-address",
+    "title": "Addressing people: ty vs. vy",
+    "url": "https://russian.cornell.edu/grammar/html/ty_vy.htm",
+    "checkedAt": "2026-12-12",
+    "scope": "Selección de trato y saludo cortés.",
+    "evidence": "Página recuperada completa: diferencias de trato según relación; no se convierte en regla sociolingüística absoluta. Referencia de consulta; no se reproducen textos, tablas, listas ni audio; licencia de redistribución no acreditada."
+  },
+  {
+    "id": "cornell-age",
+    "title": "How old are you?",
+    "url": "https://russian.cornell.edu/grammar/html/le87_94_b.htm",
+    "checkedAt": "2026-12-12",
+    "scope": "Dativo para expresar edad.",
+    "evidence": "Página recuperada completa; fórmula de pregunta y respuesta, ejemplos de IDiom propios. Referencia de consulta; no se reproducen textos, tablas, listas ni audio; licencia de redistribución no acreditada."
+  },
+  {
+    "id": "cornell-numerals",
+    "title": "Genitive after numerals",
+    "url": "https://russian.cornell.edu/grammar/html/le51_56_b.htm",
+    "checkedAt": "2026-12-12",
+    "scope": "Régimen de numerales en nominativo y acusativo inanimado.",
+    "evidence": "Página recuperada completa: contraste de terminaciones 1, 2–4 y demás numerales; no extrapolar a casos oblicuos. Referencia de consulta; no se reproducen textos, tablas, listas ni audio; licencia de redistribución no acreditada."
+  },
+  {
+    "id": "cornell-location",
+    "title": "The preposition v/vo",
+    "url": "https://russian.cornell.edu/grammar/html/le12_21_b.htm",
+    "checkedAt": "2026-12-12",
+    "scope": "Contraste entre ubicación con preposicional y dirección con acusativo.",
+    "evidence": "Página recuperada completa; las frases de residencia de IDiom son originales. Referencia de consulta; no se reproducen textos, tablas, listas ni audio; licencia de redistribución no acreditada."
+  },
+  {
+    "id": "cornell-alphabet",
+    "title": "Russian Alphabet",
+    "url": "https://russian.cornell.edu/grammar/html/alphabet.htm",
+    "checkedAt": "2026-12-12",
+    "scope": "Alfabeto y nombres de letras.",
+    "evidence": "Página recuperada por enlace del índice de Cornell. Referencia de consulta; no se reproducen textos, tablas, listas ni audio; licencia de redistribución no acreditada."
+  },
+  {
+    "id": "bucknell-grammar",
+    "title": "An On-line Russian Reference Grammar",
+    "url": "https://www.departments.bucknell.edu/russian/language/index.htm",
+    "checkedAt": "2026-12-12",
+    "scope": "Casos, pronombres y categorías.",
+    "evidence": "Índice recuperado; referencia de organización y alcance. Referencia de consulta; no se reproducen textos, tablas, listas ni audio; licencia de redistribución no acreditada.",
+    "author": "Robert Beard"
+  },
+  {
+    "id": "bucknell-pronunciation",
+    "title": "Russian Pronunciation Rules",
+    "url": "https://www.departments.bucknell.edu/russian/language/pronounc.html",
+    "checkedAt": "2026-12-12",
+    "scope": "Reglas introductorias de pronunciación.",
+    "evidence": "Página recuperada por enlace del índice de Bucknell. Referencia de consulta; no se reproducen textos, tablas, listas ni audio; licencia de redistribución no acreditada."
+  },
+  {
+    "id": "gramota-greeting",
+    "title": "Метасловарь: здравствуйте",
+    "url": "https://gramota.ru/meta/zdravstvuyte",
+    "checkedAt": "2026-12-12",
+    "scope": "Grafía y acento de la fórmula.",
+    "evidence": "Resultado indexado con здра́вствуйте; apertura directa posterior no disponible. Referencia de consulta; no se reproducen textos, tablas, listas ni audio; licencia de redistribución no acreditada."
+  },
+  {
+    "id": "gramota-please",
+    "title": "Метасловарь: пожалуйста",
+    "url": "https://gramota.ru/meta/pozhaluysta",
+    "checkedAt": "2026-12-12",
+    "scope": "Funciones de petición y respuesta a agradecimiento.",
+    "evidence": "Resultado indexado con significado; apertura directa posterior no disponible. Referencia de consulta; no se reproducen textos, tablas, listas ni audio; licencia de redistribución no acreditada."
+  },
+  {
+    "id": "gramota-apology",
+    "title": "Ответ справочной службы №260412",
+    "url": "https://gramota.ru/spravka/vopros/260412",
+    "checkedAt": "2026-12-12",
+    "scope": "Uso de простите e извините.",
+    "evidence": "Extracto indexado sobre diferencias de uso. Referencia de consulta; no se reproducen textos, tablas, listas ni audio; licencia de redistribución no acreditada."
+  },
+  {
+    "id": "gramota-comma",
+    "title": "Ответ справочной службы №304156",
+    "url": "https://gramota.ru/spravka/vopros/304156",
+    "checkedAt": "2026-12-12",
+    "scope": "Separación de пожалуйста por coma.",
+    "evidence": "Extracto indexado de la respuesta. Referencia de consulta; no se reproducen textos, tablas, listas ni audio; licencia de redistribución no acreditada."
+  },
+  {
+    "id": "gramota-vocative",
+    "title": "Ответ справочной службы №243966",
+    "url": "https://gramota.ru/spravka/vopros/243966",
+    "checkedAt": "2026-12-12",
+    "scope": "Coma de vocativo tras saludo.",
+    "evidence": "Extracto indexado de la respuesta. Referencia de consulta; no se reproducen textos, tablas, listas ni audio; licencia de redistribución no acreditada."
+  },
+  {
+    "id": "omniglot-cursive",
+    "title": "Russian language and alphabet",
+    "url": "https://www.omniglot.com/writing/russian.htm",
+    "checkedAt": "2026-12-12",
+    "scope": "Referencia auxiliar de formas de cursiva.",
+    "evidence": "Resultado indexado describe cuadro de cursiva; no se redistribuye imagen. Referencia de consulta; no se reproducen textos, tablas, listas ni audio; licencia de redistribución no acreditada."
+  },
+  {
+    "id": "intonation-meyer",
+    "title": "How prosody signals force and focus",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0378216606000427",
+    "checkedAt": "2026-12-12",
+    "scope": "Contraste declarativo e interrogativo y foco.",
+    "evidence": "Resumen consultado; no se importaron datos experimentales. Referencia de consulta; no se reproducen textos, tablas, listas ni audio; licencia de redistribución no acreditada.",
+    "author": "Roland Meyer; Ina Mleinek",
+    "edition": "Journal of Pragmatics 38(10), 2006"
+  },
+  {
+    "id": "spbpu-torfl",
+    "title": "Testing Center for Russian as a Foreign Language",
+    "url": "https://english.spbstu.ru/education/programs/short-term-programs/russian-language-studies/testing-center-russian-as-foreign-language/",
+    "checkedAt": "2026-12-12",
+    "scope": "Niveles de referencia TORFL A1–C2.",
+    "evidence": "Resultado indexado de la página institucional; sin auditoría del mínimo A1. Referencia de consulta; no se reproducen textos, tablas, listas ni audio; licencia de redistribución no acreditada."
+  },
+  {
+    "id": "cefr-2020",
+    "title": "Historical overview of the development of the CEFR",
+    "url": "https://www.coe.int/en/web/common-european-framework-reference-languages/history",
+    "checkedAt": "2026-12-12",
+    "scope": "Actualización 2020 de descriptores, fonología y mediación.",
+    "evidence": "Extracto de página institucional; no se importan escalas. Referencia de consulta; no se reproducen textos, tablas, listas ni audio; licencia de redistribución no acreditada.",
+    "author": "Council of Europe",
+    "edition": "Companion Volume 2020"
+  },
+  {
+    "id": "mn-pronouns",
+    "title": "Между нами — 1.4 Здравствуйте!",
+    "url": "https://mezhdunami.org/unit01/1_4/language.shtml",
+    "checkedAt": "2026-12-12",
+    "scope": "Pronombres personales; tratamiento singular/plural.",
+    "evidence": "Extracto indexado confirma вы plural y singular cortés y remite al género de tercera persona. Consulta de hechos y reglas; redacción y ejemplos propios. No se acredita permiso de redistribución de la obra ni se reproducen tablas, ejercicios, imágenes o audios."
+  },
+  {
+    "id": "mn-gender",
+    "title": "Между нами — 1.5 Где? Здесь или там?",
+    "url": "https://www.mezhdunami.org/unit01/1_5/language.shtml",
+    "checkedAt": "2026-12-12",
+    "scope": "Género gramatical y pronombres para referentes inanimados.",
+    "evidence": "Extracto indexado recuperado: selección de он/она/оно por género nominal; no se afirma lectura completa. Consulta de hechos y reglas; redacción y ejemplos propios. No se acredita permiso de redistribución de la obra ni se reproducen tablas, ejercicios, imágenes o audios."
+  },
+  {
+    "id": "mn-nominal",
+    "title": "Между нами — 1.3 Немного о себе",
+    "url": "https://www.mezhdunami.org/unit01/1_3/language.shtml",
+    "checkedAt": "2026-12-12",
+    "scope": "Predicación nominal, ausencia habitual de cópula presente y artículos, negación y esto identificativo.",
+    "evidence": "Página HTML recuperada, sección Making Sentences in Russian, líneas 259–283. Las excepciones de la cópula se explican editorialmente. Consulta de hechos y reglas; redacción y ejemplos propios. No se acredita permiso de redistribución de la obra ni se reproducen tablas, ejercicios, imágenes o audios."
+  },
+  {
+    "id": "mn-index",
+    "title": "Между нами — Grammar Index",
+    "url": "https://www.mezhdunami.org/guide.shtml",
+    "checkedAt": "2026-12-12",
+    "scope": "Secuencia de género, plural, paradigmas, preguntas, conjugación, posesión y movimiento.",
+    "evidence": "Índice HTML recuperado; secciones de unidades 1–6 y enlaces pertinentes. Algunas páginas enlazadas (3.3 y 4.1) devolvieron verificación de acceso y no se declaran leídas íntegramente. Consulta de hechos y reglas; redacción y ejemplos propios. No se acredita permiso de redistribución de la obra ni se reproducen tablas, ejercicios, imágenes o audios."
+  },
+  {
+    "id": "mn-conjugation",
+    "title": "Между нами — Verb Conjugations",
+    "url": "https://mezhdunami.org/conjugation.shtml",
+    "checkedAt": "2026-12-12",
+    "scope": "Terminaciones personales, clases de tema, alternancias, acento, paradigmas хотеть, дать, есть, мочь, писать, любить y ездить.",
+    "evidence": "Página HTML recuperada; contrastes de conjugación primera/segunda, irregularidad y formas no pasadas. Se elaboraron tablas propias del bloque. Consulta de hechos y reglas; redacción y ejemplos propios. No se acredita permiso de redistribución de la obra ni se reproducen tablas, ejercicios, imágenes o audios."
+  },
+  {
+    "id": "mn-noun-plural",
+    "title": "Между нами — 2.6 Здесь живёт Зоя Степановна",
+    "url": "https://www.mezhdunami.org/unit02/2_6/language.shtml",
+    "checkedAt": "2026-12-12",
+    "scope": "Plurales neutros y nombres indeclinables.",
+    "evidence": "Página HTML recuperada, secciones Neuter plurals e Indeclinable words, líneas 148–195. Consulta de hechos y reglas; redacción y ejemplos propios. No se acredita permiso de redistribución de la obra ni se reproducen tablas, ejercicios, imágenes o audios."
+  },
+  {
+    "id": "mn-negative-possession",
+    "title": "Между нами — 4.2 Где можно купить чайник?",
+    "url": "https://www.mezhdunami.org/unit04/4_2/language.shtml",
+    "checkedAt": "2026-12-12",
+    "scope": "Construcciones de ausencia, genitivo, contraste entre posesión afirmativa/negativa.",
+    "evidence": "Página HTML recuperada por enlace del índice; se contrasta la secuencia de 4.1–4.2. La página 4.1 devolvió verificación de acceso. Consulta de hechos y reglas; redacción y ejemplos propios. No se acredita permiso de redistribución de la obra ni se reproducen tablas, ejercicios, imágenes o audios."
+  },
+  {
+    "id": "mn-questions",
+    "title": "Между нами — 4.6 Хочу рассказать о Жене",
+    "url": "https://www.mezhdunami.org/unit04/4_6/language.shtml",
+    "checkedAt": "2026-12-12",
+    "scope": "Palabras interrogativas; pasado de быть y formas de пить.",
+    "evidence": "Página HTML recuperada por enlace del apartado Asking Questions in Russian; índice registra también las secciones de pasado y пить. Consulta de hechos y reglas; redacción y ejemplos propios. No se acredita permiso de redistribución de la obra ni se reproducen tablas, ejercicios, imágenes o audios."
+  },
+  {
+    "id": "mn-aspect",
+    "title": "Между нами — 6.2 После семинара",
+    "url": "https://www.mezhdunami.org/unit06/6_2/language.shtml",
+    "checkedAt": "2026-12-12",
+    "scope": "Contraste aspectual y pares perfectivo/imperfectivo.",
+    "evidence": "Página HTML recuperada por enlace del apartado Aspect 2; el tratamiento del bloque no copia su orden ni sus ejercicios. Consulta de hechos y reglas; redacción y ejemplos propios. No se acredita permiso de redistribución de la obra ni se reproducen tablas, ejercicios, imágenes o audios."
+  },
+  {
+    "id": "cornell-declension",
+    "title": "Beginning Russian Grammar — Four declension classes of nouns",
+    "url": "https://russian.cornell.edu/grammar/html/gr01_b_1.htm",
+    "checkedAt": "2026-12-12",
+    "scope": "Clases de declinación por terminación; distinción de clasificación escolar en tres clases frente a cuatro de Cornell.",
+    "evidence": "Página HTML recuperada completa; a-, o-, cero- y ь-declinación. La clasificación de tres grupos es una decisión de presentación tradicional rusa. Consulta de hechos y reglas; redacción y ejemplos propios. No se acredita permiso de redistribución de la obra ni se reproducen tablas, ejercicios, imágenes o audios.",
+    "author": "R. L. Leed; A. D. Nakhimovsky; A. S. Nakhimovsky"
+  },
+  {
+    "id": "cornell-patronymics",
+    "title": "Beginning Russian Grammar — Russian Naming Customs",
+    "url": "https://russian.cornell.edu/grammar/html/patronymics.htm",
+    "checkedAt": "2026-12-12",
+    "scope": "Nombre y patronímico en tratamiento; formación derivada del nombre paterno.",
+    "evidence": "Página HTML recuperada; se contrasta su recomendación de tratamiento con el criterio de preferencia/contexto. Consulta de hechos y reglas; redacción y ejemplos propios. No se acredita permiso de redistribución de la obra ni se reproducen tablas, ejercicios, imágenes o audios.",
+    "author": "R. L. Leed; A. D. Nakhimovsky; A. S. Nakhimovsky"
+  },
+  {
+    "id": "cornell-motion",
+    "title": "Beginning Russian Grammar — One-way and Non-One-way verbs of motion",
+    "url": "https://russian.cornell.edu/grammar/html/le57_62_a.htm",
+    "checkedAt": "2026-12-12",
+    "scope": "Dos formas imperfectivas de movimiento no prefijado; dirección y hábito.",
+    "evidence": "Página HTML recuperada completa; líneas 0–13. Se distingue aspecto de direccionalidad. Consulta de hechos y reglas; redacción y ejemplos propios. No se acredita permiso de redistribución de la obra ni se reproducen tablas, ejercicios, imágenes o audios.",
+    "author": "R. L. Leed; A. D. Nakhimovsky; A. S. Nakhimovsky"
+  },
+  {
+    "id": "gramota-morphology-noun",
+    "title": "Морфологический разбор существительного",
+    "url": "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/morfologicheskiy-razbor-sushchestvitelnogo",
+    "checkedAt": "2026-12-12",
+    "scope": "Género, animacidad, tipos flexivos y coincidencia acusativo/genitivo/nominativo.",
+    "evidence": "Extracto indexado de la gramática escolar recuperado; no se afirma revisión completa del curso. Consulta de hechos y reglas; redacción y ejemplos propios. No se acredita permiso de redistribución de la obra ni se reproducen tablas, ejercicios, imágenes o audios."
+  },
+  {
+    "id": "gramota-conjugation",
+    "title": "Время как морфологический признак глагола",
+    "url": "https://gramota.ru/biblioteka/spravochniki/russkij-yazyk-kratkij-teoreticheskij-kurs-dlya-shkolnikov/vremya-kak-morfologicheskiy-priznak-glagola",
+    "checkedAt": "2026-12-12",
+    "scope": "Aspecto, tiempo y terminaciones personales; excepciones de las clases.",
+    "evidence": "Extracto indexado recuperado. La apertura posterior falló; solo se acredita lo visible en el extracto. Consulta de hechos y reglas; redacción y ejemplos propios. No se acredita permiso de redistribución de la obra ni se reproducen tablas, ejercicios, imágenes o audios."
+  },
+  {
+    "id": "gramota-moch",
+    "title": "Ответ справочной службы №326591",
+    "url": "https://gramota.ru/spravka/vopros/326591",
+    "checkedAt": "2026-12-12",
+    "scope": "Мочь pertenece a la primera conjugación, aunque presente alternancia temática.",
+    "evidence": "Extracto indexado con las seis terminaciones personales. Consulta de hechos y reglas; redacción y ejemplos propios. No se acredita permiso de redistribución de la obra ni se reproducen tablas, ejercicios, imágenes o audios."
+  },
+  {
+    "id": "gramota-vy",
+    "title": "Прописные буквы в особом стилистическом употреблении",
+    "url": "https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/propisnye-bukvy-v-osobom-stilisticheskom-upotreblenii",
+    "checkedAt": "2026-12-12",
+    "scope": "Вы/Ваш en escritura cortés a un solo destinatario y minúscula en plural.",
+    "evidence": "Extracto indexado de la regla; no se atribuye al uso oral una distinción de mayúsculas. Consulta de hechos y reglas; redacción y ejemplos propios. No se acredita permiso de redistribución de la obra ni se reproducen tablas, ejercicios, imágenes o audios."
+  },
+  {
+    "id": "gramota-coffee",
+    "title": "Ответ справочной службы №218173",
+    "url": "https://gramota.ru/spravka/vopros/218173",
+    "checkedAt": "2026-12-12",
+    "scope": "Кофе: masculino normativo y neutro admitido en conversación.",
+    "evidence": "Extracto indexado; no se reinterpreta como cambio universal del género. Consulta de hechos y reglas; redacción y ejemplos propios. No se acredita permiso de redistribución de la obra ni se reproducen tablas, ejercicios, imágenes o audios."
+  },
+  {
+    "id": "tufs-likes",
+    "title": "TUFS Language Modules — Russian: Expressing likes",
+    "url": "https://www.coelang.tufs.ac.jp/modules/ru/dmod/class/en_19.html",
+    "checkedAt": "2026-12-12",
+    "scope": "Uso comunicativo de нравиться y любить.",
+    "evidence": "Extracto indexado del diálogo y vocabulario de Tokyo University of Foreign Studies; no se reproduce diálogo ni grabación. Consulta de hechos y reglas; redacción y ejemplos propios. No se acredita permiso de redistribución de la obra ni se reproducen tablas, ejercicios, imágenes o audios."
+  },
+  {
+    "id": "gramota-like-government",
+    "title": "Поиск по словарям Грамоты: régimen de любить y нравиться",
+    "url": "https://gramota.ru/poisk?mode=slovari&page=7&query=%D0%B1%D0%BE%D0%BB%D0%B5%D0%B5+%D0%BF%D1%80%D0%B0%D0%B2",
+    "checkedAt": "2026-12-12",
+    "scope": "Contraste de régimen кого-что y кому-чему para любить y нравиться.",
+    "evidence": "Extracto indexado de resultado lexicográfico (turno de búsqueda), no consulta exhaustiva de lemas. Consulta de hechos y reglas; redacción y ejemplos propios. No se acredita permiso de redistribución de la obra ni se reproducen tablas, ejercicios, imágenes o audios."
+  },
+  {
+    "id": "gramota-person-count",
+    "title": "Ответ справочной службы №332361",
+    "url": "https://gramota.ru/spravka/vopros/332361",
+    "checkedAt": "2026-12-12",
+    "scope": "Uso de человек y людей con cantidades.",
+    "evidence": "Extracto indexado de la consulta sobre dos o más personas y uso de людей con modificador. No se adopta una regla universal de cuantificación. Consulta de hechos y reglas; redacción y ejemplos propios. No se acredita permiso de redistribución de la obra ni se reproducen tablas, ejercicios, imágenes o audios."
+  },
+  {
+    "id": "mn-declension-charts",
+    "title": "Между нами — Declension Charts",
+    "url": "https://mezhdunami.org/declension.shtml",
+    "checkedAt": "2026-12-12",
+    "scope": "Paradigmas de sustantivos, adjetivos y posesivos.",
+    "evidence": "Extracto indexado recuperado de los paradigmas de мой y твой, con distinción acusativo animado/inanimado; se contrastan las tablas propias. Se consultaron hechos y reglas; ejemplos, tablas y explicaciones de IDiom son redacción propia. No se acredita permiso para redistribuir material ajeno."
+  },
+  {
+    "id": "gramota-spelling-numerals",
+    "title": "Грамота.ру — Поиск: после шипящих",
+    "url": "https://gramota.ru/poisk?mode=all&query=%D0%BF%D0%BE%D1%81%D0%BB%D0%B5+%D1%88%D0%B8%D0%BF%D1%8F%D1%89%D0%B8%D1%85",
+    "checkedAt": "2026-12-12",
+    "scope": "Ortografía del signo blando en cardinales y reglas de escritura tras sibilantes.",
+    "evidence": "Extracto indexado recuperado: ь antes de -десят y -сот, ausencia antes de -надцать. Se consultaron hechos y reglas; ejemplos, tablas y explicaciones de IDiom son redacción propia. No se acredita permiso para redistribuir material ajeno."
+  },
+  {
+    "id": "mn-case-usage",
+    "title": "Между нами — Noun Case Usage",
+    "url": "https://www.mezhdunami.org/cases.shtml",
+    "checkedAt": "2026-12-12",
+    "scope": "Nominativo, acusativo, otros casos como referencia; funciones sintácticas y temporales.",
+    "evidence": "HTML recuperado (580 líneas), sección inicial de nominativo; resultado indexado con usos del acusativo y cantidad. Se consultaron hechos y reglas; ejemplos, tablas y explicaciones de IDiom son redacción propia. No se acredita permiso para redistribuir material ajeno."
+  },
+  {
+    "id": "mn-accusative",
+    "title": "Между нами — 3.3 Что читают россияне?",
+    "url": "https://www.mezhdunami.org/unit03/3_3/language.shtml",
+    "checkedAt": "2026-12-12",
+    "scope": "Acusativo de sustantivos y adjetivos inanimados, -а/-я masculinos, orden y objeto.",
+    "evidence": "Extractos indexados recuperados en ambas variantes del dominio; apertura posterior bloqueada por verificación de acceso. No se afirma lectura completa. Se consultaron hechos y reglas; ejemplos, tablas y explicaciones de IDiom son redacción propia. No se acredita permiso para redistribuir material ajeno."
+  },
+  {
+    "id": "mn-animate",
+    "title": "Между нами — 4.5 Кафе «Идеальная чашка»",
+    "url": "https://www.mezhdunami.org/unit04/4_5/language.shtml",
+    "checkedAt": "2026-12-12",
+    "scope": "Acusativo animado masculino, fórmulas de petición e imperativos.",
+    "evidence": "HTML recuperado; índice enlaza los apartados Select Commands y Accusative Case of Animate Masculine Nouns. Se consultaron hechos y reglas; ejemplos, tablas y explicaciones de IDiom son redacción propia. No se acredita permiso para redistribuir material ajeno."
+  },
+  {
+    "id": "mn-demonstrative",
+    "title": "Между нами — 4.6 Хочу рассказать о Жене",
+    "url": "https://www.mezhdunami.org/unit04/4_6/language.shtml",
+    "checkedAt": "2026-12-12",
+    "scope": "Demostrativos, interrogativos y pronombre который.",
+    "evidence": "HTML recuperado; índice de gramática ubica los apartados correspondientes. Se consultaron hechos y reglas; ejemplos, tablas y explicaciones de IDiom son redacción propia. No se acredita permiso para redistribuir material ajeno."
+  },
+  {
+    "id": "mn-direction",
+    "title": "Между нами — 5.5 Мобильная жизнь",
+    "url": "https://www.mezhdunami.org/unit05/5_5/language.shtml",
+    "checkedAt": "2026-12-12",
+    "scope": "Destino frente a ubicación, adverbios de lugar, permiso y capacidad.",
+    "evidence": "HTML recuperado, secciones enlazadas por el índice: Locations and Destinations, Special Location and Destination Forms, Distinguishing Ability and Permission. Se consultaron hechos y reglas; ejemplos, tablas y explicaciones de IDiom son redacción propia. No se acredita permiso para redistribuir material ajeno."
+  },
+  {
+    "id": "mn-conjunctions",
+    "title": "Между нами — 2.2 Тони едет в Ярославль",
+    "url": "https://www.mezhdunami.org/unit02/2_2/language.shtml",
+    "checkedAt": "2026-12-12",
+    "scope": "Coordinación con и, а, но.",
+    "evidence": "Extracto indexado recuperado, sección Connecting words, phrases and sentences; contraste de но con expectativas. Se consultaron hechos y reglas; ejemplos, tablas y explicaciones de IDiom son redacción propia. No se acredita permiso para redistribuir material ajeno."
+  },
+  {
+    "id": "mn-phone",
+    "title": "Между нами — 2.8 Аманда пишет имейл",
+    "url": "https://www.mezhdunami.org/unit02/2_8/language.shtml",
+    "checkedAt": "2026-12-12",
+    "scope": "Cardinales 1–39, números telefónicos, nacionalidad.",
+    "evidence": "Extracto indexado recuperado, apartado Числительные 1-39: Phone numbers; no se asume vigencia de datos de telefonía. Se consultaron hechos y reglas; ejemplos, tablas y explicaciones de IDiom son redacción propia. No se acredita permiso para redistribuir material ajeno."
+  },
+  {
+    "id": "mn-curricular-scope",
+    "title": "Между нами — Curricular Scope",
+    "url": "https://www.mezhdunami.org/scope.shtml",
+    "checkedAt": "2026-12-12",
+    "scope": "Selección temática inicial, adjetivos, pronombres, petición de aclaración, estudio, rutina, precios y vivienda.",
+    "evidence": "Extractos indexados recuperados del cuadro de alcance curricular; no se copia su secuencia ni se acredita cobertura oficial TORFL. Se consultaron hechos y reglas; ejemplos, tablas y explicaciones de IDiom son redacción propia. No se acredita permiso para redistribuir material ajeno."
+  },
+  {
+    "id": "mn-glossary",
+    "title": "Между нами — Словарь",
+    "url": "https://mezhdunami.org/glossary.shtml",
+    "checkedAt": "2026-12-12",
+    "scope": "Referencia lexicográfica pedagógica para vocabulario, género, acento y categorías.",
+    "evidence": "Extractos indexados de la tabla y encabezados recuperados; no se afirma consulta individual exhaustiva de cada palabra. Se consultaron hechos y reglas; ejemplos, tablas y explicaciones de IDiom son redacción propia. No se acredita permiso para redistribuir material ajeno."
+  },
+  {
+    "id": "mn-phone-noun",
+    "title": "Между нами — 4.4 Петроградская сторона",
+    "url": "https://www.mezhdunami.org/unit04/4_4/language.shtml",
+    "checkedAt": "2026-12-12",
+    "scope": "Número de teléfono, pronombres personales en acusativo y pronunciación de -ого/-его.",
+    "evidence": "Extracto indexado y entradas del índice recuperados; la apertura posterior de la página devolvió verificación de acceso. Se consultaron hechos y reglas; ejemplos, tablas y explicaciones de IDiom son redacción propia. No se acredita permiso para redistribuir material ajeno."
+  },
+  {
+    "id": "gramota-accusative-animacy",
+    "title": "Грамота.ру — Ответ №322984",
+    "url": "https://gramota.ru/spravka/vopros/322984",
+    "checkedAt": "2026-12-12",
+    "scope": "Coincidencia formal de acusativo con genitivo plural y masculino singular de segunda declinación.",
+    "evidence": "Extracto indexado recuperado; contrasta конференцию y la oposición de animacidad. Se consultaron hechos y reglas; ejemplos, tablas y explicaciones de IDiom son redacción propia. No se acredita permiso para redistribuir material ajeno."
+  },
+  {
+    "id": "gramota-numerals",
+    "title": "Грамота.ру — Как правильно употреблять числительные?",
+    "url": "https://gramota.ru/biblioteka/spravochniki/pismovnik/kak-pravilno-upotreblyat-chislitelnye",
+    "checkedAt": "2026-12-12",
+    "scope": "Numerales cardinales, colectivos, flexión y cuantificación con тысяча.",
+    "evidence": "Extracto indexado recuperado; apertura posterior inaccesible. No se extraen listados completos ni se certifica revisión de acento de cada numeral. Se consultaron hechos y reglas; ejemplos, tablas y explicaciones de IDiom son redacción propia. No se acredita permiso para redistribuir material ajeno."
+  },
+  {
+    "id": "gramota-numeral-inflection",
+    "title": "Грамота.ру — Как правильно склонять числительные в косвенных падежах",
+    "url": "https://gramota.ru/journal/rekomenduem/skolko-skolko",
+    "checkedAt": "2026-12-12",
+    "scope": "Flexión de decenas, centenas y numerales especiales; límites de B03.",
+    "evidence": "Extracto indexado recuperado; explica la variación de ambos componentes de 50–80. Se consultaron hechos y reglas; ejemplos, tablas y explicaciones de IDiom son redacción propia. No se acredita permiso para redistribuir material ajeno."
+  },
+  {
+    "id": "gramota-family-animacy",
+    "title": "Грамота.ру — Ответы справочной службы: падежом",
+    "url": "https://gramota.ru/poisk?mode=spravka&page=9&query=%D0%9F%D0%B0%D0%B4%D0%B5%D0%B6%D0%BE%D0%BC",
+    "checkedAt": "2026-12-12",
+    "scope": "Семья como inanimado, padres e hijos como animados; prueba en plural.",
+    "evidence": "Extracto indexado de resultados de consulta; no es una revisión individual de todos los lemas. Se consultaron hechos y reglas; ejemplos, tablas y explicaciones de IDiom son redacción propia. No se acredita permiso para redistribuir material ajeno."
+  }
+]

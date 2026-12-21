@@ -1,0 +1,44 @@
+{
+  "id": "b02-oni",
+  "languageId": "ru",
+  "text": "они",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "oni"
+    },
+    {
+      "system": "stress",
+      "value": "они́"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐˈnʲi]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "они",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "3",
+        "number": "pl"
+      },
+      "lemmaId": "third-person-plural"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "jipa-russian",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

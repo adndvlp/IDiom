@@ -1,0 +1,17 @@
+{
+  "expressionId": "reply-ok",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "I’m OK.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1",
+        "s3"
+      ],
+      "text": "well-being formula: literally “that goes”",
+      "kind": "function"
+    }
+  ]
+}

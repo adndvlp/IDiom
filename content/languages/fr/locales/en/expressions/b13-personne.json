@@ -1,0 +1,16 @@
+{
+  "expressionId": "b13-personne",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "person",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "person",
+      "kind": "meaning"
+    }
+  ]
+}

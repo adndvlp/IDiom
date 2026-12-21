@@ -1,0 +1,17 @@
+{
+  "id": "final-devoicing-x01",
+  "expressionIds": [
+    "final-devoicing-e04"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "consonant-pairs"
+  ],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation",
+    "rat-final-devoicing"
+  ],
+  "revision": 1
+}

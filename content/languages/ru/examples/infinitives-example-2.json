@@ -1,0 +1,17 @@
+{
+  "id": "infinitives-example-2",
+  "expressionIds": [
+    "b02-p-i-can-go",
+    "b02-p-i-want-say"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview"
+  ],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-aspect",
+    "mn-conjugation"
+  ],
+  "revision": 1
+}

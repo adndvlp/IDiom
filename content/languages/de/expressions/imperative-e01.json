@@ -1,0 +1,41 @@
+{
+  "id": "imperative-e01",
+  "languageId": "de",
+  "text": "Komm!",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[kɔm]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Komm",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "person": "2",
+        "number": "singular",
+        "mood": "imperative",
+        "verb-form": "finite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-present",
+    "ids-b02-imperative",
+    "ids-b02-imperative-forms",
+    "goethe-pronunciation"
+  ],
+  "register": "informal",
+  "synthesis": null
+}

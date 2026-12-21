@@ -1,0 +1,22 @@
+{
+  "id": "have-example-3",
+  "expressionIds": [
+    "b12-avoir-ils",
+    "b12-etre-ils"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "subject-pronouns",
+    "be-identity",
+    "liaison-required"
+  ],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-age",
+    "oqlf-liaison-required",
+    "utexas-etre"
+  ],
+  "revision": 1
+}

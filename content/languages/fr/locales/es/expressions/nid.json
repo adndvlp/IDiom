@@ -1,0 +1,16 @@
+{
+  "expressionId": "nid",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "nido",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "nido",
+      "kind": "meaning"
+    }
+  ]
+}

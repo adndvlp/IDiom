@@ -1,0 +1,16 @@
+{
+  "id": "determiners-overview-x01",
+  "expressionIds": [
+    "determiners-overview-e02"
+  ],
+  "prerequisiteIds": [
+    "noun-gender"
+  ],
+  "sourceIds": [
+    "ids-articles",
+    "ids-case-inflection",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

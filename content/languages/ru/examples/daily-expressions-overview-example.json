@@ -1,0 +1,24 @@
+{
+  "id": "daily-expressions-overview-example",
+  "expressionIds": [
+    "b02-p-i-dont-understand",
+    "b02-p-repeat-please"
+  ],
+  "prerequisiteIds": [
+    "hello",
+    "question-words"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-conjugation",
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-animate",
+    "mn-conjugation",
+    "mn-curricular-scope",
+    "mn-direction",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1
+}

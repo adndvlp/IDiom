@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-me-acc",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "me / a mí",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "me / a mí",
+      "kind": "function"
+    }
+  ]
+}

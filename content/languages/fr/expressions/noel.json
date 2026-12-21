@@ -1,0 +1,30 @@
+{
+  "id": "noel",
+  "languageId": "fr",
+  "text": "Noël",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/nɔɛl/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Noël",
+      "kind": "word",
+      "pos": "proper-noun"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-diacritics",
+    "oqlf-uppercase",
+    "oqlf-cedilla",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

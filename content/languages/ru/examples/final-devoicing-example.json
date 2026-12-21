@@ -1,0 +1,16 @@
+{
+  "id": "final-devoicing-example",
+  "expressionIds": [
+    "word-dub",
+    "word-duby"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "consonant-letters"
+  ],
+  "sourceIds": [
+    "bucknell-pronunciation",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

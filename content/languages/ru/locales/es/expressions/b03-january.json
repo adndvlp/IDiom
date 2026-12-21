@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-january",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "enero",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "enero",
+      "kind": "meaning"
+    }
+  ]
+}

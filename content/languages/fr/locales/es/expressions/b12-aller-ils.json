@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-aller-ils",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ellos van",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ellos",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "van",
+      "kind": "meaning"
+    }
+  ]
+}

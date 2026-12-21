@@ -1,0 +1,28 @@
+{
+  "id": "letter-i",
+  "languageId": "fr",
+  "text": "I",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/i/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "I",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-alphabet",
+    "alphabet-crosscheck",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

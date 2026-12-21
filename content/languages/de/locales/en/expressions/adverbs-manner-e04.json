@@ -1,0 +1,25 @@
+{
+  "expressionId": "adverbs-manner-e04",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "slowly",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "slowly",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈlaŋzaːm]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

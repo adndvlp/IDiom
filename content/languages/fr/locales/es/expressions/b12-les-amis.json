@@ -1,0 +1,28 @@
+{
+  "expressionId": "b12-les-amis",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "los amigos",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "los / las",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "amigos",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Enlaza /z/ con la primera vocal de amis; no pronuncies una s aparte."
+    }
+  ]
+}

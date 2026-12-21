@@ -1,0 +1,54 @@
+{
+  "id": "prepositions-contractions-e04",
+  "languageId": "de",
+  "text": "ans Fenster",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ans ˈfɛnstɐ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ans",
+      "kind": "word",
+      "pos": "adposition",
+      "features": {
+        "case": "accusative",
+        "gender": "neuter",
+        "number": "singular",
+        "contraction": "an-das"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Fenster",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "singular",
+        "case": "accusative"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b03-prepositions",
+    "ids-b03-two-way",
+    "ids-b03-contraction",
+    "ids-b03-ab",
+    "ids-b03-prep-fixed",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

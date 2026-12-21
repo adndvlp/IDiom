@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-that-pl",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "those",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "those",
+      "kind": "function"
+    }
+  ]
+}

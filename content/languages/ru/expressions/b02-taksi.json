@@ -1,0 +1,46 @@
+{
+  "id": "b02-taksi",
+  "languageId": "ru",
+  "text": "такси",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "taksi"
+    },
+    {
+      "system": "stress",
+      "value": "такси́"
+    },
+    {
+      "system": "ipa",
+      "value": "[tɐkˈsʲi]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "такси",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "neut",
+        "number": "sg",
+        "declension": "indeclinable"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-coffee",
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index",
+    "mn-noun-plural"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

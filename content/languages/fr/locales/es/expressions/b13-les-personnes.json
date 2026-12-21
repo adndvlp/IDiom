@@ -1,0 +1,23 @@
+{
+  "expressionId": "b13-les-personnes",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "las personas",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "los / las",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "personas",
+      "kind": "meaning"
+    }
+  ]
+}

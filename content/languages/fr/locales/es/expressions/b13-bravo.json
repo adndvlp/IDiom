@@ -1,0 +1,16 @@
+{
+  "expressionId": "b13-bravo",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¡Bravo!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "bravo",
+      "kind": "meaning"
+    }
+  ]
+}

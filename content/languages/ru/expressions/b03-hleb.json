@@ -1,0 +1,44 @@
+{
+  "id": "b03-hleb",
+  "languageId": "ru",
+  "text": "хлеб",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "xleb"
+    },
+    {
+      "system": "stress",
+      "value": "хлеб"
+    },
+    {
+      "system": "ipa",
+      "value": "[xlʲep]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "хлеб",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "acc",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inan"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-coffee",
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

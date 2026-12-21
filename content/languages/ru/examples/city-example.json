@@ -1,0 +1,16 @@
+{
+  "id": "city-example",
+  "expressionIds": [
+    "b03-where-pharmacy",
+    "b03-pharmacy-there"
+  ],
+  "prerequisiteIds": [
+    "thematic-vocabulary-overview"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1
+}

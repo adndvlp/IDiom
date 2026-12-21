@@ -1,0 +1,30 @@
+{
+  "id": "vocab-identity-e02",
+  "languageId": "de",
+  "text": "Deutschland",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈdɔʏ̯t͡ʃlant]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Deutschland",
+      "kind": "word",
+      "pos": "proper-noun"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-exams",
+    "ids-nouns",
+    "rat-capitals",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

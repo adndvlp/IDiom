@@ -1,0 +1,16 @@
+{
+  "id": "adverbs-manner-x01",
+  "expressionIds": [
+    "adverbs-manner-e05"
+  ],
+  "prerequisiteIds": [
+    "adverbs-overview",
+    "adjective-predicative"
+  ],
+  "sourceIds": [
+    "ids-b02-adverbs",
+    "ids-b02-adjectives",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

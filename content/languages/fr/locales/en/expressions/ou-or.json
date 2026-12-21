@@ -1,0 +1,16 @@
+{
+  "expressionId": "ou-or",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "or",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "or",
+      "kind": "function"
+    }
+  ]
+}

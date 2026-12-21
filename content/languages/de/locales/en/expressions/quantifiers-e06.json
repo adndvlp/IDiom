@@ -1,0 +1,25 @@
+{
+  "expressionId": "quantifiers-e06",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "many",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "many",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈfiːlən]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

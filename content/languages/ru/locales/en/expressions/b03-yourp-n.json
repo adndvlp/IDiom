@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-yourp-n",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "your (polite/plural)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "your (polite/plural)",
+      "kind": "function"
+    }
+  ]
+}

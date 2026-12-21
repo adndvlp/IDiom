@@ -1,0 +1,25 @@
+{
+  "expressionId": "noun-suffixes-e01",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "vivienda",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "departamento",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈvoːnʊŋ]",
+      "note": "Nasal velar: no añadas g al final.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

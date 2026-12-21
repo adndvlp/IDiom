@@ -1,0 +1,43 @@
+{
+  "id": "b03-july",
+  "languageId": "ru",
+  "text": "июль",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ijulʹ"
+    },
+    {
+      "system": "stress",
+      "value": "ию́ль"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɪˈjulʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "июль",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "июль"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

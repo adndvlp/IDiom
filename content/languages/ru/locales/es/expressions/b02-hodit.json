@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-hodit",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "ir a pie habitualmente / andar",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "ir a pie habitualmente / andar",
+      "kind": "meaning"
+    }
+  ]
+}

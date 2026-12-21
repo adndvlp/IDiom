@@ -1,0 +1,16 @@
+{
+  "id": "thanks-x01",
+  "expressionIds": [
+    "punctuation-basic-e02"
+  ],
+  "prerequisiteIds": [
+    "interjections-overview"
+  ],
+  "sourceIds": [
+    "ids-interaction",
+    "goethe-a1-speaking",
+    "goethe-a1-formulas",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

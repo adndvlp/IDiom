@@ -1,0 +1,63 @@
+{
+  "id": "good-day",
+  "languageId": "ru",
+  "text": "Добрый день!",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Dobryj denʹ!"
+    },
+    {
+      "system": "stress",
+      "value": "До́брый день!"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈdobrɨj dʲenʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Добрый",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "день",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg"
+      }
+    },
+    {
+      "id": "s4",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

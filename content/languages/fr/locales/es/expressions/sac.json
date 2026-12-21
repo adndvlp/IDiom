@@ -1,0 +1,16 @@
+{
+  "expressionId": "sac",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "bolsa",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "bolsa",
+      "kind": "meaning"
+    }
+  ]
+}

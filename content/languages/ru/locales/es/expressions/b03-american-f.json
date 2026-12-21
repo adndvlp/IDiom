@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-american-f",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "estadounidense",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "estadounidense",
+      "kind": "meaning"
+    }
+  ]
+}

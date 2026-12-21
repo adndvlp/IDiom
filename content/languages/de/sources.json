@@ -1,0 +1,788 @@
+[
+  {
+    "id": "rat-orthography-2024",
+    "title": "Amtliches Regelwerk der deutschen Rechtschreibung",
+    "url": "https://grammis.ids-mannheim.de/rechtschreibung/",
+    "author": "Rat für deutsche Rechtschreibung",
+    "edition": "2024",
+    "checkedAt": "2026-12-12",
+    "scope": "Ortografía estándar: grafías, mayúsculas y puntuación",
+    "evidence": "Índice oficial de la edición acordada en 2024; contrastado con sus secciones específicas. Consulta de referencia; no se redistribuyen textos, listas, tablas, ejercicios, imágenes ni grabaciones de terceros. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "rat-address",
+    "title": "Anredepronomen und Anreden",
+    "url": "https://grammis.ids-mannheim.de/rechtschreibung/6197",
+    "author": "Rat für deutsche Rechtschreibung",
+    "edition": "2024, §§ 65–66",
+    "checkedAt": "2026-12-12",
+    "scope": "Mayúscula de Sie/Ihr; du/ihr y correspondencia",
+    "evidence": "Texto de las reglas §§ 65–66 recuperado. Consulta de referencia; no se redistribuyen textos, listas, tablas, ejercicios, imágenes ni grabaciones de terceros. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "rat-s",
+    "title": "Besonderheiten bei [s]",
+    "url": "https://grammis.ids-mannheim.de/rechtschreibung/6180",
+    "author": "Rat für deutsche Rechtschreibung",
+    "edition": "2024, § 25",
+    "checkedAt": "2026-12-12",
+    "scope": "ß/ss, mayúsculas y finales de raíz sibilante",
+    "evidence": "Resultado de búsqueda recupera la regla de ß, la variante ẞ/SS y la regla de terminación -st. Consulta de referencia; no se redistribuyen textos, listas, tablas, ejercicios, imágenes ni grabaciones de terceros. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "rat-capitals",
+    "title": "Groß- und Kleinschreibung",
+    "url": "https://grammis.ids-mannheim.de/rechtschreibung/6161",
+    "author": "Rat für deutsche Rechtschreibung",
+    "edition": "2024, sección D",
+    "checkedAt": "2026-12-12",
+    "scope": "Inicio de oración, sustantivos y nombres propios",
+    "evidence": "Índice de sección y apartado de sustantivos 6193 y nombres propios 6195 recuperados. Consulta de referencia; no se redistribuyen textos, listas, tablas, ejercicios, imágenes ni grabaciones de terceros. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "rat-punctuation",
+    "title": "Zeichensetzung",
+    "url": "https://grammis.ids-mannheim.de/rechtschreibung/6198",
+    "author": "Rat für deutsche Rechtschreibung",
+    "edition": "2024, sección E",
+    "checkedAt": "2026-12-12",
+    "scope": "Signos y convenciones de puntuación",
+    "evidence": "Página abierta, criterios de signos y convenciones de saludo. Consulta de referencia; no se redistribuyen textos, listas, tablas, ejercicios, imágenes ni grabaciones de terceros. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "rat-final-devoicing",
+    "title": "Auslautverhärtung und Wortausgang -ig",
+    "url": "https://grammis.ids-mannheim.de/rechtschreibung/6179",
+    "author": "Rat für deutsche Rechtschreibung",
+    "edition": "2024",
+    "checkedAt": "2026-12-12",
+    "scope": "Relación entre grafía, coda sorda y forma ampliada",
+    "evidence": "Resultado de sección 2.2 recuperado; contraste de la regla y ejemplos propios. Consulta de referencia; no se redistribuyen textos, listas, tablas, ejercicios, imágenes ni grabaciones de terceros. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "rat-letter-sound",
+    "title": "Laut-Buchstaben-Zuordnung",
+    "url": "https://grammis.ids-mannheim.de/rechtschreibung/6144",
+    "author": "Rat für deutsche Rechtschreibung",
+    "edition": "2024, sección A",
+    "checkedAt": "2026-12-12",
+    "scope": "Correspondencia sonido-letra, no transcripción de cada lema",
+    "evidence": "Descripción recuperada de vocales y consonantes; apartado de f/v 6183 localizado. Consulta de referencia; no se redistribuyen textos, listas, tablas, ejercicios, imágenes ni grabaciones de terceros. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-grammar",
+    "title": "Personalpronomen",
+    "url": "https://grammis.ids-mannheim.de/progr@mm/6855",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "edition": "ProGr@mm, web",
+    "checkedAt": "2026-12-12",
+    "scope": "Pronombres, persona, número, caso y trato",
+    "evidence": "Resultado de la entrada recuperado; contrastado con las formas y ejemplos de este bloque. Consulta de referencia; no se redistribuyen textos, listas, tablas, ejercicios, imágenes ni grabaciones de terceros. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-verb-inflection",
+    "title": "Verbflexion nach Person und Numerus",
+    "url": "https://grammis.ids-mannheim.de/progr@mm/4070",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "edition": "ProGr@mm, web",
+    "checkedAt": "2026-12-12",
+    "scope": "Terminaciones, cambios de raíz, sein y concordancia de Sie",
+    "evidence": "Página abierta; secciones sobre raíz, formas finitas y paradigma de sein. Consulta de referencia; no se redistribuyen textos, listas, tablas, ejercicios, imágenes ni grabaciones de terceros. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-case-inflection",
+    "title": "Kasus",
+    "url": "https://grammis.ids-mannheim.de/vggf/2218?termini=term",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "edition": "Terminología gramatical, web",
+    "checkedAt": "2026-12-12",
+    "scope": "Cuatro casos; nominativo",
+    "evidence": "Entrada localizada; contrastada con Nomen (5229) y Subjekt (251). Consulta de referencia; no se redistribuyen textos, listas, tablas, ejercicios, imágenes ni grabaciones de terceros. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-nouns",
+    "title": "Nomen",
+    "url": "https://grammis.ids-mannheim.de/progr@mm/5229",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "edition": "ProGr@mm, web",
+    "checkedAt": "2026-12-12",
+    "scope": "Flexión de nombre, número y género",
+    "evidence": "Resultado de entrada recuperado; tres géneros contrastados con Genus (91) y artículo (6857). Consulta de referencia; no se redistribuyen textos, listas, tablas, ejercicios, imágenes ni grabaciones de terceros. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-articles",
+    "title": "Definite und indefinite Artikel",
+    "url": "https://grammis.ids-mannheim.de/progr@mm/6857",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "edition": "ProGr@mm, web",
+    "checkedAt": "2026-12-12",
+    "scope": "Formas de artículos y referencia definida/indefinida",
+    "evidence": "Página abierta; tabla nominativa y funciones. Formas recreadas, no tabla gráfica ni ejemplos ajenos. Consulta de referencia; no se redistribuyen textos, listas, tablas, ejercicios, imágenes ni grabaciones de terceros. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-word-order",
+    "title": "Wortstellung und Tonmuster",
+    "url": "https://grammis.ids-mannheim.de/progr@mm/4557",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "edition": "ProGr@mm, web",
+    "checkedAt": "2026-12-12",
+    "scope": "V2, V1 y entonación prototípica",
+    "evidence": "Página abierta; secciones de oración declarativa, pregunta cerrada y tipos de entonación. Consulta de referencia; no se redistribuyen textos, listas, tablas, ejercicios, imágenes ni grabaciones de terceros. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-subject",
+    "title": "Subjekt",
+    "url": "https://grammis.ids-mannheim.de/terms/view/251",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "edition": "Terminología, web",
+    "checkedAt": "2026-12-12",
+    "scope": "Sujeto nominativo y concordancia",
+    "evidence": "Resultado de entrada recuperado; no se copian ejemplos. Consulta de referencia; no se redistribuyen textos, listas, tablas, ejercicios, imágenes ni grabaciones de terceros. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-predicative",
+    "title": "Prädikativ",
+    "url": "https://grammis.ids-mannheim.de/progr@mm/6885",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "edition": "ProGr@mm, web",
+    "checkedAt": "2026-12-12",
+    "scope": "Predicativos nominales en nominativo y adjetivales sin flexión",
+    "evidence": "Resultado de entrada recuperado con sein/bleiben/werden. Consulta de referencia; no se redistribuyen textos, listas, tablas, ejercicios, imágenes ni grabaciones de terceros. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-negation",
+    "title": "Negation",
+    "url": "https://grammis.ids-mannheim.de/progr@mm/6859",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "edition": "ProGr@mm, 2024",
+    "checkedAt": "2026-12-12",
+    "scope": "Respuestas a pregunta negativa con nein/doch",
+    "evidence": "Página abierta; sección Negation in Fragen und Antworten. Consulta de referencia; no se redistribuyen textos, listas, tablas, ejercicios, imágenes ni grabaciones de terceros. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-valency",
+    "title": "Wörterbuch zur Verbvalenz: machen",
+    "url": "https://grammis.ids-mannheim.de/verbvalenz/400774",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "edition": "E-VALBU, web",
+    "checkedAt": "2026-12-12",
+    "scope": "Valencia y polisemia de machen; referencias complementarias",
+    "evidence": "Entrada machen localizada; también se recuperaron resultados de haben (400531), mögen (400795), sagen (400841/4) y erzählen (400570/4). No se consultaron todas las acepciones de cada verbo. Consulta de referencia; no se redistribuyen textos, listas, tablas, ejercicios, imágenes ni grabaciones de terceros. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-interaction",
+    "title": "Interaktive Einheiten",
+    "url": "https://grammis.ids-mannheim.de/systematische-grammatik/904",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "edition": "Gramática sistemática, web",
+    "checkedAt": "2026-12-12",
+    "scope": "Interjecciones y partículas de respuesta",
+    "evidence": "Resultado de entrada recuperado; categorías independientes de la oración. Consulta de referencia; no se redistribuyen textos, listas, tablas, ejercicios, imágenes ni grabaciones de terceros. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "goethe-pronunciation",
+    "title": "Aussprachetutorials",
+    "url": "https://www.goethe.de/prj/dlp/de/unterrichtsmaterial/aussprachetutorials",
+    "author": "Goethe-Institut",
+    "edition": "Portal Deutschstunde, web",
+    "checkedAt": "2026-12-12",
+    "scope": "Orientación A1/A2 para ich/ach, vocales, acento, ritmo, consonantes, r, melodía, umlauts y diptongos",
+    "evidence": "Página abierta con índice de 12 tutoriales. No se escucharon vídeos ni se verificaron entradas fonéticas una por una. IPA original de referencia, requiere revisión experta. Consulta de referencia; no se redistribuyen textos, listas, tablas, ejercicios, imágenes ni grabaciones de terceros. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "goethe-exams",
+    "title": "Goethe-Zertifikat A1: Start Deutsch 1",
+    "url": "https://www.goethe.de/ins/de/de/prf/gzsd1.cfm",
+    "author": "Goethe-Institut",
+    "edition": "Página de examen, web",
+    "checkedAt": "2026-12-12",
+    "scope": "Objetivos generales A1 y cuatro destrezas",
+    "evidence": "Resultado de la descripción oficial recuperado: interacción simple, presentación y datos personales; no se copia material de examen. Consulta de referencia; no se redistribuyen textos, listas, tablas, ejercicios, imágenes ni grabaciones de terceros. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "goethe-a1-speaking",
+    "title": "Goethe-Zertifikat A1 — Sprechen",
+    "url": "https://bfu.goethe.de/a1_sd1/sprechen.php",
+    "author": "Goethe-Institut",
+    "edition": "Modellsatz, web",
+    "checkedAt": "2026-12-12",
+    "scope": "Tareas de presentación, información y petición",
+    "evidence": "Página abierta; apartados de pedir/dar información y formular petición. No se reproducen tarjetas ni modelos. Consulta de referencia; no se redistribuyen textos, listas, tablas, ejercicios, imágenes ni grabaciones de terceros. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "cefr-cv-2020",
+    "title": "CEFR descriptors — Companion Volume",
+    "url": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+    "author": "Consejo de Europa",
+    "edition": "2020",
+    "checkedAt": "2026-12-12",
+    "scope": "Contexto de escalas A1 y actualización del marco",
+    "evidence": "Página institucional localizada; escala global A1 y búsqueda de descriptores recuperadas. Correspondencia editorial parcial, sin extracción de colección ni denominadores. Consulta de referencia; no se redistribuyen textos, listas, tablas, ejercicios, imágenes ni grabaciones de terceros. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "rat-cardinal",
+    "title": "Glossar — Kardinalzahl",
+    "url": "https://grammis.ids-mannheim.de/rechtschreibung/6120",
+    "author": "Rat für deutsche Rechtschreibung",
+    "edition": "2024",
+    "checkedAt": "2026-12-12",
+    "scope": "Noción de cardinal",
+    "evidence": "Entrada de glosario localizada; los números 0–99 se redactan mediante reglas y léxico propio, revisión individual pendiente. Consulta de referencia; no se redistribuyen textos, listas, tablas, ejercicios, imágenes ni grabaciones de terceros. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "goethe-a1-formulas",
+    "title": "Deutsch Online A1 — Redemittel und Grammatik, Kapitel 1",
+    "url": "https://lernen.goethe.de/deutschonline/A1/PDF/DE/deutschonline_Redemittel_und_Grammatik_1.pdf",
+    "author": "Goethe-Institut",
+    "edition": "Kapitel 1, PDF; fecha de edición no identificada",
+    "checkedAt": "2026-12-12",
+    "scope": "Fórmulas iniciales de saludo, presentación y gramática",
+    "evidence": "Texto de las páginas iniciales recuperado; capturas de pp. 2 y 4 consultadas; captura de p. 3 no disponible, texto recuperado. Contraste de formas y situaciones. Consulta de referencia; no se redistribuyen textos, listas, tablas, ejercicios, imágenes ni grabaciones de terceros. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "dw-a1-grammar-index",
+    "title": "Nicos Weg A1 — Grammatikübersicht",
+    "url": "https://static.dw.com/downloads/59835913/grammatikuebersicht-nicos-weg-a1.pdf",
+    "author": "Deutsche Welle",
+    "edition": "A1, PDF; fecha de edición no identificada",
+    "checkedAt": "2026-12-12",
+    "scope": "Tratamiento, pronombres, conjugación, números, lugar, artículos y orden verbal",
+    "evidence": "Texto recuperado y capturas de las primeras dos páginas consultadas. Contraste de contenidos A1; no se copia el temario ni las tablas. Consulta de referencia; no se redistribuyen textos, listas, tablas, ejercicios, imágenes ni grabaciones de terceros. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-b02-possessive",
+    "title": "Possessiv-Artikel",
+    "url": "https://grammis.ids-mannheim.de/progr%40mm/5308",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "edition": "Web, consulta 2026-12-12",
+    "checkedAt": "2026-12-12",
+    "scope": "Posesivos y doble concordancia",
+    "evidence": "Extracto: relación con poseedor y flexión de lo poseído, acusativo. Página abierta y apartados pertinentes consultados, además del resultado indexado; no se reproducen textos, tablas, corpus, ejercicios ni audio. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-b02-articles",
+    "title": "Flexion der Artikel",
+    "url": "https://grammis.ids-mannheim.de/progr%40mm/4063",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "edition": "Web, consulta 2026-12-12",
+    "checkedAt": "2026-12-12",
+    "scope": "Flexión de artículo definido, indefinido, kein y posesivos",
+    "evidence": "Extracto: patrones de ein, kein y posesivo. Referencia consultada en resultados indexados; no se reproducen textos, tablas, corpus, ejercicios ni audio. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-b02-modal",
+    "title": "Modalverb",
+    "url": "https://grammis.ids-mannheim.de/systematische-grammatik/380",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "edition": "Web, consulta 2026-12-12",
+    "checkedAt": "2026-12-12",
+    "scope": "Modales y formas del presente",
+    "evidence": "Extracto: conjugación, paradigma indicativo y subjuntivo, ausencia de imperativo modal. Página abierta y apartados pertinentes consultados, además del resultado indexado; no se reproducen textos, tablas, corpus, ejercicios ni audio. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-b02-modal-flexion",
+    "title": "Flexion der Modalverben",
+    "url": "https://grammis.ids-mannheim.de/progr%40mm/4075",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "edition": "Web, consulta 2026-12-12",
+    "checkedAt": "2026-12-12",
+    "scope": "Formas de primera y tercera singular",
+    "evidence": "Extracto: singular sin terminación de no destinatario. Referencia consultada en resultados indexados; no se reproducen textos, tablas, corpus, ejercicios ni audio. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-b02-bracket",
+    "title": "Stellungsfelder und Satzklammer",
+    "url": "https://grammis.ids-mannheim.de/systematische-grammatik/1241",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "edition": "Web, consulta 2026-12-12",
+    "checkedAt": "2026-12-12",
+    "scope": "Marco verbal y posición de la partícula",
+    "evidence": "Extracto: V1, V2 y separación verbal. Página abierta y apartados pertinentes consultados, además del resultado indexado; no se reproducen textos, tablas, corpus, ejercicios ni audio. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-b02-separable",
+    "title": "Wortstellung",
+    "url": "https://grammis.ids-mannheim.de/progr%40mm/6860",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "edition": "Web, consulta 2026-12-12",
+    "checkedAt": "2026-12-12",
+    "scope": "Partikelverben y marco verbal",
+    "evidence": "Extracto: parte finita izquierda y partícula derecha. Referencia consultada en resultados indexados; no se reproducen textos, tablas, corpus, ejercicios ni audio. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-b02-negation",
+    "title": "Stellung des Negationssupplements",
+    "url": "https://grammis.ids-mannheim.de/systematische-grammatik/788",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "edition": "Web, consulta 2026-12-12",
+    "checkedAt": "2026-12-12",
+    "scope": "Alcance, foco y posición de nicht",
+    "evidence": "Extracto: foco marcado y predicado ampliado. Página abierta y apartados pertinentes consultados, además del resultado indexado; no se reproducen textos, tablas, corpus, ejercicios ni audio. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-b02-plural",
+    "title": "Numerusflexion",
+    "url": "https://grammis.ids-mannheim.de/progr%40mm/4065",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "edition": "Web, consulta 2026-12-12",
+    "checkedAt": "2026-12-12",
+    "scope": "Sufijos de plural y Umlaut",
+    "evidence": "Extracto: -(e)n, -(e), Umlaut, -er y -s. Página abierta y apartados pertinentes consultados, además del resultado indexado; no se reproducen textos, tablas, corpus, ejercicios ni audio. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-b02-acc",
+    "title": "Akkusativkomplement",
+    "url": "https://grammis.ids-mannheim.de/terms/view/637",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "edition": "Web, consulta 2026-12-12",
+    "checkedAt": "2026-12-12",
+    "scope": "Objeto de acusativo nominal y pronominal",
+    "evidence": "Extracto: complemento de acusativo y realizaciones. Referencia consultada en resultados indexados; no se reproducen textos, tablas, corpus, ejercicios ni audio. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-b02-valency",
+    "title": "Komplementstruktur",
+    "url": "https://grammis.ids-mannheim.de/terminologie/276",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "edition": "Web, consulta 2026-12-12",
+    "checkedAt": "2026-12-12",
+    "scope": "Valencia y estructura de complementos",
+    "evidence": "Extracto: número, tipo y ocupación de complementos. Referencia consultada en resultados indexados; no se reproducen textos, tablas, corpus, ejercicios ni audio. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-b02-prepositions",
+    "title": "Präpositionalphrase",
+    "url": "https://grammis.ids-mannheim.de/kontrastive-grammatik/5747",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "edition": "Web, consulta 2026-12-12",
+    "checkedAt": "2026-12-12",
+    "scope": "Régimen de durch, für, gegen, ohne, um",
+    "evidence": "Extracto: lista de preposiciones con acusativo; alternancia espacial se reserva para B03. Referencia consultada en resultados indexados; no se reproducen textos, tablas, corpus, ejercicios ni audio. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-b02-coordination",
+    "title": "Konjunktor",
+    "url": "https://grammis.ids-mannheim.de/systematische-grammatik/382",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "edition": "Web, consulta 2026-12-12",
+    "checkedAt": "2026-12-12",
+    "scope": "Coordinación de unidades y relaciones semánticas",
+    "evidence": "Extracto: conjunción aditiva, disyuntiva y otras relaciones. Referencia consultada en resultados indexados; no se reproducen textos, tablas, corpus, ejercicios ni audio. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-b02-adjectives",
+    "title": "Adjektiv",
+    "url": "https://grammis.ids-mannheim.de/progr%40mm/5255",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "edition": "Web, consulta 2026-12-12",
+    "checkedAt": "2026-12-12",
+    "scope": "Uso predicativo, atributivo y adverbial",
+    "evidence": "Extracto: ausencia de flexión en predicativo y adverbial. Referencia consultada en resultados indexados; no se reproducen textos, tablas, corpus, ejercicios ni audio. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-b02-adverbs",
+    "title": "Semantisch begründete Adverb-Subklassen",
+    "url": "https://grammis.ids-mannheim.de/progr%40mm/5278",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "edition": "Web, consulta 2026-12-12",
+    "checkedAt": "2026-12-12",
+    "scope": "Clases temporales, locales y modales",
+    "evidence": "Extracto: clases y palabras interrogativas correspondientes. Referencia consultada en resultados indexados; no se reproducen textos, tablas, corpus, ejercicios ni audio. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-b02-present",
+    "title": "Präsens",
+    "url": "https://grammis.ids-mannheim.de/terminologie/210",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "edition": "Web, consulta 2026-12-12",
+    "checkedAt": "2026-12-12",
+    "scope": "Presente y referencia futura contextual",
+    "evidence": "Extracto: presente sintético y referencia a futuro. Referencia consultada en resultados indexados; no se reproducen textos, tablas, corpus, ejercicios ni audio. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-b02-imperative",
+    "title": "Imperativparadigma und Aufforderungsformen",
+    "url": "https://grammis.ids-mannheim.de/systematische-grammatik/290",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "edition": "Web, consulta 2026-12-12",
+    "checkedAt": "2026-12-12",
+    "scope": "Imperativo frente a formas exhortativas de trato formal",
+    "evidence": "Extracto: distinción formal y oposición especial de sein. Página abierta y apartados pertinentes consultados, además del resultado indexado; no se reproducen textos, tablas, corpus, ejercicios ni audio. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-b02-imperative-forms",
+    "title": "Formenbestand",
+    "url": "https://grammis.ids-mannheim.de/systematische-grammatik/1275",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "edition": "Web, consulta 2026-12-12",
+    "checkedAt": "2026-12-12",
+    "scope": "Formas del imperativo",
+    "evidence": "Extracto: presencia/ausencia de -e y sein. Referencia consultada en resultados indexados; no se reproducen textos, tablas, corpus, ejercicios ni audio. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-b02-questions",
+    "title": "Interrogativ-Pronomen",
+    "url": "https://grammis.ids-mannheim.de/terminologie/1898",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "edition": "Web, consulta 2026-12-12",
+    "checkedAt": "2026-12-12",
+    "scope": "Interrogativos y caso",
+    "evidence": "Extracto: flexión de wer/was. Referencia consultada en resultados indexados; no se reproducen textos, tablas, corpus, ejercicios ni audio. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-b02-zero",
+    "title": "Indefiniter Artikel",
+    "url": "https://grammis.ids-mannheim.de/systematische-grammatik/372",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "edition": "Web, consulta 2026-12-12",
+    "checkedAt": "2026-12-12",
+    "scope": "Artículo indefinido y plural sin artículo",
+    "evidence": "Extracto: función introductoria y ausencia de plural de ein. Referencia consultada en resultados indexados; no se reproducen textos, tablas, corpus, ejercicios ni audio. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-b02-mass",
+    "title": "Nomen",
+    "url": "https://grammis.ids-mannheim.de/systematische-grammatik/273",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "edition": "Web, consulta 2026-12-12",
+    "checkedAt": "2026-12-12",
+    "scope": "Sustantivos de masa y nombres propios",
+    "evidence": "Extracto: uso sin artículo y plural de variedades. Referencia consultada en resultados indexados; no se reproducen textos, tablas, corpus, ejercicios ni audio. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "goethe-b02-a1",
+    "title": "Goethe-Zertifikat A1: Start Deutsch 1",
+    "url": "https://www.goethe.de/ins/de/de/prf/gzsd1.cfm",
+    "author": "Goethe-Institut",
+    "edition": "Web, consulta 2026-12-12",
+    "checkedAt": "2026-12-12",
+    "scope": "Ámbitos A1: familia, compras, vivienda, trabajo; interacción",
+    "evidence": "Extracto de objetivos y estructura de examen. Página abierta y apartados pertinentes consultados, además del resultado indexado; no se reproducen textos, tablas, corpus, ejercicios ni audio. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "goethe-b02-practice",
+    "title": "Prüfungstraining A1",
+    "url": "https://www.goethe.de/de/m/spr/prf/ueb/pa1.html",
+    "author": "Goethe-Institut",
+    "edition": "Web, consulta 2026-12-12",
+    "checkedAt": "2026-12-12",
+    "scope": "Horas y entrenamiento de examen A1",
+    "evidence": "Extracto: actividad de hora y referencia al inventario léxico; no se reproduce la lista. Referencia consultada en resultados indexados; no se reproducen textos, tablas, corpus, ejercicios ni audio. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "goethe-b02-daily",
+    "title": "Leben & Alltag",
+    "url": "https://www.goethe.de/de/spr/ueb/lua.html",
+    "author": "Goethe-Institut",
+    "edition": "Web, consulta 2026-12-12",
+    "checkedAt": "2026-12-12",
+    "scope": "Situaciones de vivienda y compras",
+    "evidence": "Extracto de ámbitos de práctica. Referencia consultada en resultados indexados; no se reproducen textos, tablas, corpus, ejercicios ni audio. Permiso de redistribución no acreditado."
+  },
+  {
+    "id": "ids-b03-dative",
+    "title": "Dativkomplement",
+    "url": "https://grammis.ids-mannheim.de/terms/view/636",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "checkedAt": "2026-12-12",
+    "scope": "Dativo y realizaciones",
+    "evidence": "El extracto distingue realización nominal y pronominal del complemento dativo. Consulta de extracto indexado en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "ids-b03-pronouns",
+    "title": "Flexion der Pronomina",
+    "url": "https://grammis.ids-mannheim.de/progr%40mm/4062",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "checkedAt": "2026-12-12",
+    "scope": "Pronombres personales, reflexivos, demostrativos e indefinidos",
+    "evidence": "Formas de dativo y variabilidad de alguien/nadie; sincretismos. Consulta de la página y de extractos en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "ids-b03-personal",
+    "title": "Personalpronomen",
+    "url": "https://grammis.ids-mannheim.de/progr%40mm/6855",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "checkedAt": "2026-12-12",
+    "scope": "Dativo de las personas gramaticales y trato formal",
+    "evidence": "Extracto de mir, uns, dir, euch, Ihnen, ihm, ihr, ihnen. Consulta de extracto indexado en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "ids-b03-reflexive",
+    "title": "Reflexiv-Pronomen",
+    "url": "https://grammis.ids-mannheim.de/terms/view/223",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "checkedAt": "2026-12-12",
+    "scope": "Referencia reflexiva y caso",
+    "evidence": "El extracto describe correferencia y distinción acusativo/dativo. Consulta de extracto indexado en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "ids-b03-indefinite",
+    "title": "Indefinit-Pronomen",
+    "url": "https://grammis.ids-mannheim.de/systematische-grammatik/406",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "checkedAt": "2026-12-12",
+    "scope": "Indefinición, man, jemand, niemand, etwas",
+    "evidence": "El extracto explica la falta de flexión de etwas/man y formas variables de jemand. Consulta de extracto indexado en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "ids-b03-dem-determiner",
+    "title": "Demonstrativ-Artikel",
+    "url": "https://grammis.ids-mannheim.de/systematische-grammatik/375",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "checkedAt": "2026-12-12",
+    "scope": "Determinantes demostrativos",
+    "evidence": "Diferencia entre determinante y pronombre; inventario dieser, jener, etc. Consulta de extracto indexado en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "ids-b03-dem-pronoun",
+    "title": "Demonstrativ-Pronomen",
+    "url": "https://grammis.ids-mannheim.de/systematische-grammatik/404",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "checkedAt": "2026-12-12",
+    "scope": "Pronombres demostrativos",
+    "evidence": "Referencia deíctica y textual; diferencia con artículo. Consulta de extracto indexado en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "ids-b03-order",
+    "title": "Übersicht",
+    "url": "https://grammis.ids-mannheim.de/systematische-grammatik/764",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "checkedAt": "2026-12-12",
+    "scope": "Orden neutro de complementos",
+    "evidence": "Extracto sobre orden nominal y pronominal en discurso no marcado. Consulta de extracto indexado en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "ids-b03-object",
+    "title": "Objekt",
+    "url": "https://grammis.ids-mannheim.de/sgt/2279",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "checkedAt": "2026-12-12",
+    "scope": "Valencia, casos y complementos preposicionales",
+    "evidence": "El verbo determina el caso o la preposición del objeto. Consulta de extracto indexado en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "ids-b03-prefix",
+    "title": "Verben mit Vorsilben: Trennbar oder untrennbar?",
+    "url": "https://grammis.ids-mannheim.de/progr%40mm/6922",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "checkedAt": "2026-12-12",
+    "scope": "Prefijos inseparables y acento",
+    "evidence": "Extracto sobre be-, ent-, er-, miss-, ver-, zer- y acento. Consulta de extracto indexado en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "ids-b03-stress",
+    "title": "Grundbedingungen der Wortakzentuierung",
+    "url": "https://grammis.ids-mannheim.de/systematische-grammatik/2346",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "checkedAt": "2026-12-12",
+    "scope": "Acentuación de prefijos",
+    "evidence": "El extracto indica prefijos inacentuables be-, ent-, er-, ver-, zer-. Consulta de extracto indexado en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "ids-b03-gender",
+    "title": "Genus",
+    "url": "https://grammis.ids-mannheim.de/progr%40mm/6913",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "checkedAt": "2026-12-12",
+    "scope": "Sufijos y género",
+    "evidence": "Extracto sobre regularidades de género ligadas a sufijos. Consulta de extracto indexado en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "ids-b03-adjective",
+    "title": "Flexion der Adjektive",
+    "url": "https://grammis.ids-mannheim.de/progr%40mm/4067",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "checkedAt": "2026-12-12",
+    "scope": "Flexión y comparación de adjetivos",
+    "evidence": "Distingue la flexión de grado y de concordancia; dos modelos básicos y modelo pedagógico mixto. Consulta de la página y de extractos en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "ids-b03-weak-strong",
+    "title": "Starke und schwache Adjektivflexion",
+    "url": "https://grammis.ids-mannheim.de/progr%40mm/6751",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "checkedAt": "2026-12-12",
+    "scope": "Declinaciones fuerte y débil",
+    "evidence": "Extracto de distribución de marcas cuando precede un determinante flexionado. Consulta de extracto indexado en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "ids-b03-mixed",
+    "title": "Vertiefung: Gemischte Adjektivflexion",
+    "url": "https://grammis.ids-mannheim.de/progr%40mm/6752",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "checkedAt": "2026-12-12",
+    "scope": "Declinación mixta",
+    "evidence": "Extracto sobre marca fuerte cuando el artículo no manifiesta la marca de caso. Consulta de extracto indexado en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "ids-b03-comparison",
+    "title": "Komparation",
+    "url": "https://grammis.ids-mannheim.de/terminologie/124",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "checkedAt": "2026-12-12",
+    "scope": "Comparativo y superlativo",
+    "evidence": "Extracto sobre -er, -(e)st y Umlaut. Consulta de extracto indexado en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "ids-b03-prepositions",
+    "title": "Präpositionalgruppe",
+    "url": "https://grammis.ids-mannheim.de/sgt/2262",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "checkedAt": "2026-12-12",
+    "scope": "Régimen preposicional",
+    "evidence": "Extracto sobre caso regido y preposiciones alternantes. Consulta de extracto indexado en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "ids-b03-two-way",
+    "title": "Wechselpräpositionen",
+    "url": "https://grammis.ids-mannheim.de/progr%40mm/6858",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "checkedAt": "2026-12-12",
+    "scope": "Alternancia lugar/destino, fusiones",
+    "evidence": "Extracto sobre diferencias de significado dativo/acusativo y ejemplos im/ins. Consulta de la página y de extractos en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "ids-b03-prep-fixed",
+    "title": "Er besteht auf seinem Recht oder auf sein Recht?",
+    "url": "https://grammis.ids-mannheim.de/fragen/3140",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "checkedAt": "2026-12-12",
+    "scope": "Contraste régimen verbal y usos espaciales",
+    "evidence": "Extracto sobre alternancia libre en sentido local/direccional frente a complementos verbales. Consulta de extracto indexado en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "ids-b03-contraction",
+    "title": "Präpositionalphrase",
+    "url": "https://grammis.ids-mannheim.de/terminologie/209",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "checkedAt": "2026-12-12",
+    "scope": "Contracción preposición-artículo",
+    "evidence": "Extracto sobre condiciones de fusión. Consulta de extracto indexado en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "ids-b03-ab",
+    "title": "ab",
+    "url": "https://grammis.ids-mannheim.de/praepositionen/299302",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "checkedAt": "2026-12-12",
+    "scope": "Régimen temporal de ab",
+    "evidence": "Extracto: dativo y acusativo en algunos grupos sin artículo. Consulta de extracto indexado en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "ids-b03-formation",
+    "title": "Wortbildung",
+    "url": "https://grammis.ids-mannheim.de/systematische-grammatik/484",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "checkedAt": "2026-12-12",
+    "scope": "Formación de palabras",
+    "evidence": "Extracto sobre composición, derivación y otros mecanismos. Consulta de extracto indexado en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "ids-b03-compound",
+    "title": "Komposition",
+    "url": "https://grammis.ids-mannheim.de/systematische-grammatik/585",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "checkedAt": "2026-12-12",
+    "scope": "Núcleo derecho",
+    "evidence": "Extracto sobre última unidad y propiedades gramaticales; excepción de compuestos coordinativos. Consulta de extracto indexado en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "rat-b03-long",
+    "title": "1.3 Besondere Kennzeichnung der langen Vokale",
+    "url": "https://grammis.ids-mannheim.de/rechtschreibung/6174",
+    "author": "Rat für deutsche Rechtschreibung",
+    "checkedAt": "2026-12-12",
+    "scope": "ie, h y vocales largas",
+    "evidence": "Extracto sobre indicación no universal de longitud y h. Consulta de extracto indexado en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "rat-b03-short",
+    "title": "1.2 Besondere Kennzeichnung der kurzen Vokale",
+    "url": "https://grammis.ids-mannheim.de/rechtschreibung/6173",
+    "author": "Rat für deutsche Rechtschreibung",
+    "checkedAt": "2026-12-12",
+    "scope": "Duplicación de consonante tras vocal breve",
+    "evidence": "Extracto de la regla de consonante única y excepciones. Consulta de extracto indexado en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "rat-b03-ss",
+    "title": "2.3 Besonderheiten bei [s]",
+    "url": "https://grammis.ids-mannheim.de/rechtschreibung/6180",
+    "author": "Rat für deutsche Rechtschreibung",
+    "checkedAt": "2026-12-12",
+    "scope": "ss, ß y mayúsculas",
+    "evidence": "Extracto sobre ß tras vocal larga/diptongo y alternancia SS/ẞ en mayúsculas. Consulta de extracto indexado en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "goethe-b03-a2",
+    "title": "Goethe-Zertifikat A2",
+    "url": "https://www.goethe.de/ins/de/es/prf/gzsd2.cfm",
+    "author": "Goethe-Institut",
+    "checkedAt": "2026-12-12",
+    "scope": "Referencia a examen A2 para adultos",
+    "evidence": "Extracto de la página institucional; no se reproduce material de examen. Consulta de la página y de extractos en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "ids-b03-sentence-stress",
+    "title": "Satzakzent",
+    "url": "https://grammis.ids-mannheim.de/systematische-grammatik/2604",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "checkedAt": "2026-12-12",
+    "scope": "Acento de frase y contraste",
+    "evidence": "Extracto sobre foco y contraste dependiente del contexto. Consulta de extracto indexado en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "ids-b03-dative-plural",
+    "title": "Kasusflexion in der Nominalphrase",
+    "url": "https://grammis.ids-mannheim.de/progr%40mm/4048",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "checkedAt": "2026-12-12",
+    "scope": "Dativo plural",
+    "evidence": "Extracto de marca -n en plural cuando es fonológicamente posible. Consulta de extracto indexado en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "atlas-b03-clock",
+    "title": "Uhrzeit: 10.15",
+    "url": "https://www.atlas-alltagssprache.de/runde-7/f11e/",
+    "author": "Atlas zur deutschen Alltagssprache (Universität Salzburg / Université de Liège)",
+    "checkedAt": "2026-12-12",
+    "scope": "Variantes de hora coloquial",
+    "evidence": "Extracto sobre referencia a la hora siguiente y variación regional. Consulta de la página y de extractos en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "goethe-b03-phonetics",
+    "title": "Aussprachetutorials",
+    "url": "https://www.goethe.de/prj/dlp/de/unterrichtsmaterial/aussprachetutorials",
+    "author": "Goethe-Institut",
+    "checkedAt": "2026-12-12",
+    "scope": "Consonantes y acento de frase",
+    "evidence": "Extracto del índice de tutoriales 6 y 12; no se escuchó ni copió audio. Consulta de extracto indexado en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "ids-b03-verb-dative",
+    "title": "Situationen mit zwei Mitspielern",
+    "url": "https://grammis.ids-mannheim.de/progr%40mm/6734",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "checkedAt": "2026-12-12",
+    "scope": "Verbos con objeto dativo",
+    "evidence": "Extracto: ayudar, agradecer, gustar y otros verbos seleccionan caso léxicamente. Consulta de extracto indexado en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "ids-b03-negative-answer",
+    "title": "Negation",
+    "url": "https://grammis.ids-mannheim.de/progr%40mm/6859",
+    "author": "Leibniz-Institut für Deutsche Sprache",
+    "checkedAt": "2026-12-12",
+    "scope": "Respuesta doch/nein a interrogativa negativa",
+    "evidence": "Extracto sobre negación en preguntas y respuestas. Consulta de extracto indexado en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  },
+  {
+    "id": "jessen-ringen-2002",
+    "title": "Laryngeal features in German",
+    "url": "https://doi.org/10.1017/S0952675702004311",
+    "author": "Michael Jessen / Catherine Ringen",
+    "checkedAt": "2026-12-12",
+    "scope": "Aspiración y contraste laríngeo",
+    "evidence": "Resumen indexado del artículo; no se consultó el texto integral. Consulta de extracto indexado en esta sesión; se redactan ejemplos y explicaciones propios. No se redistribuyen materiales de la fuente ni se atribuye permiso de redistribución."
+  }
+]

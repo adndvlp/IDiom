@@ -1,0 +1,44 @@
+{
+  "id": "b03-lightblue",
+  "languageId": "ru",
+  "text": "голубой",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "goluboj"
+    },
+    {
+      "system": "stress",
+      "value": "голубо́й"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɡəlʊˈboj]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "голубой",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "голубой"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-accusative",
+    "mn-curricular-scope",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

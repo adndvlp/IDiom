@@ -1,0 +1,35 @@
+{
+  "id": "b12-pron-elle",
+  "languageId": "fr",
+  "text": "elle",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/ɛl/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "elle",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "person": "3",
+        "number": "singular",
+        "role": "subject",
+        "gender": "feminine"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-pronouns",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

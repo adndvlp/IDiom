@@ -1,0 +1,25 @@
+{
+  "expressionId": "possessive-determiners-e38",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "our",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "our",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈʊnzəʁə]",
+      "note": "Short unstressed central vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

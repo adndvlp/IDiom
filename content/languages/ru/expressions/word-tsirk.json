@@ -1,0 +1,41 @@
+{
+  "id": "word-tsirk",
+  "languageId": "ru",
+  "text": "цирк",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "cirk"
+    },
+    {
+      "system": "stress",
+      "value": "цирк"
+    },
+    {
+      "system": "ipa",
+      "value": "[tsɨrk]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "цирк",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

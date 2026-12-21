@@ -1,0 +1,22 @@
+{
+  "id": "numbers-hundreds-example-2",
+  "expressionIds": [
+    "b03-price-answer",
+    "b03-price-answer-2"
+  ],
+  "prerequisiteIds": [
+    "numbers-quantity-overview"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-animate",
+    "mn-curricular-scope",
+    "mn-direction",
+    "mn-phone"
+  ],
+  "revision": 1
+}

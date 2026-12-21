@@ -1,0 +1,36 @@
+{
+  "id": "b13-number-46",
+  "languageId": "fr",
+  "text": "quarante-six",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/kaʁɑ̃tsis/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "quarante-six",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "46"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

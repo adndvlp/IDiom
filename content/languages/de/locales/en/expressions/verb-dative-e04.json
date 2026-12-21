@@ -1,0 +1,25 @@
+{
+  "expressionId": "verb-dative-e04",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "belong",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "belong",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ɡəˈhøːʁən]",
+      "note": "Close-mid front vowel with rounded lips.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

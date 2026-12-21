@@ -1,0 +1,17 @@
+{
+  "id": "word-formation-overview-x01",
+  "expressionIds": [
+    "word-formation-overview-e04"
+  ],
+  "prerequisiteIds": [
+    "noun-gender",
+    "noun-plural"
+  ],
+  "sourceIds": [
+    "ids-b03-formation",
+    "ids-b03-compound",
+    "ids-b03-gender",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,29 @@
+{
+  "id": "basic-svo-example-1",
+  "expressionIds": [
+    "b13-jai-livre",
+    "b13-lea-a-livre"
+  ],
+  "prerequisiteIds": [
+    "sentences-overview",
+    "be-identity",
+    "person",
+    "have",
+    "indefinite-articles"
+  ],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-verbs",
+    "utexas-nouns",
+    "utexas-cest",
+    "oqlf-ipa",
+    "utexas-determiners",
+    "utexas-definite",
+    "utexas-indefinite",
+    "oqlf-elision",
+    "oqlf-liaison-required",
+    "utexas-gender",
+    "academy-personne"
+  ],
+  "revision": 1
+}

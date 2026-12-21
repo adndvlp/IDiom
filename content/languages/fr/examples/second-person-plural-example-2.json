@@ -1,0 +1,24 @@
+{
+  "id": "second-person-plural-example-2",
+  "expressionIds": [
+    "ask-name-formal",
+    "b12-vous-parlez"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview",
+    "subject-pronouns",
+    "ask-name",
+    "second-person-singular"
+  ],
+  "sourceIds": [
+    "utexas-subjects",
+    "utexas-pronouns",
+    "oqlf-ipa",
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-regular-er",
+    "oqlf-liaison-required"
+  ],
+  "revision": 1
+}

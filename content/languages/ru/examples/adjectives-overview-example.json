@@ -1,0 +1,25 @@
+{
+  "id": "adjectives-overview-example",
+  "expressionIds": [
+    "b03-new-table",
+    "b03-new-book",
+    "b03-new-window",
+    "b03-new-tables"
+  ],
+  "prerequisiteIds": [
+    "gender"
+  ],
+  "sourceIds": [
+    "gramota-accusative-animacy",
+    "gramota-morphology-noun",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-animate",
+    "mn-case-usage",
+    "mn-curricular-scope",
+    "mn-declension-charts",
+    "mn-index"
+  ],
+  "revision": 1
+}

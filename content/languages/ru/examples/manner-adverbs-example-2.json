@@ -1,0 +1,17 @@
+{
+  "id": "manner-adverbs-example-2",
+  "expressionIds": [
+    "b03-read-fast",
+    "b03-speak-slowly"
+  ],
+  "prerequisiteIds": [
+    "adverbs-overview"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index"
+  ],
+  "revision": 1
+}

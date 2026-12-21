@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-breakfast-1",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "desayuno",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "desayuno",
+      "kind": "meaning"
+    }
+  ]
+}

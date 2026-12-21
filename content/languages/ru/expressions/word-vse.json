@@ -1,0 +1,40 @@
+{
+  "id": "word-vse",
+  "languageId": "ru",
+  "text": "все",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "vse"
+    },
+    {
+      "system": "stress",
+      "value": "все"
+    },
+    {
+      "system": "ipa",
+      "value": "[fsʲe]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "все",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "number": "pl"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation",
+    "gramota-yo"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

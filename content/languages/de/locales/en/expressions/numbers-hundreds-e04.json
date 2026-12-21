@@ -1,0 +1,25 @@
+{
+  "expressionId": "numbers-hundreds-e04",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "two hundred and five",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "two hundred and five",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈt͡svaɪ̯hʊndɐtˌfʏnf]",
+      "note": "Short front vowel with rounded lips.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

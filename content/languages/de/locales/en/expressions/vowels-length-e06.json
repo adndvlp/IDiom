@@ -1,0 +1,16 @@
+{
+  "expressionId": "vowels-length-e06",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "bed",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "bed",
+      "kind": "meaning"
+    }
+  ]
+}

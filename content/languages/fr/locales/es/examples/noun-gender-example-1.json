@@ -1,0 +1,8 @@
+{
+  "exampleId": "noun-gender-example-1",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "No transferir género del español",
+  "explanation": "Voiture es femenino aunque auto sea masculino en español; vélo es masculino aunque bicicleta sea femenino."
+}

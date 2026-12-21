@@ -1,0 +1,21 @@
+{
+  "expressionId": "rare",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "rare",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "rare",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Bring the back of the tongue near the uvula, without tapping the tip."
+    }
+  ]
+}

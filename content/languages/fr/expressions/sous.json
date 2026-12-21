@@ -1,0 +1,30 @@
+{
+  "id": "sous",
+  "languageId": "fr",
+  "text": "sous",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/su/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "sous",
+      "kind": "word",
+      "pos": "adposition"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation",
+    "oqlf-i-u"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

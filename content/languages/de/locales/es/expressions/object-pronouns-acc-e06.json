@@ -1,0 +1,16 @@
+{
+  "expressionId": "object-pronouns-acc-e06",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "lo (neutro)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "lo (neutro)",
+      "kind": "meaning"
+    }
+  ]
+}

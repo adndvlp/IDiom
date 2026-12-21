@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-park",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "parque",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "parque",
+      "kind": "meaning"
+    }
+  ]
+}

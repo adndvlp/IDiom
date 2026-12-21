@@ -1,0 +1,16 @@
+{
+  "expressionId": "imperative-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¡Vengan!",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "vengan",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -2,7 +2,11 @@
 cardId: apology
 locale: es
 title: 'Disculparse: 对不起 / 没关系'
-status: draft
+status: reviewed
+review:
+  reviewer: Revisión con IA
+  date: '2026-12-21'
+  evidence: specs/verification/P11-revision-ia-B01.md
 sourceRevision: 1
 searchTerms:
 - 'Disculparse: 对不起 / 没关系'

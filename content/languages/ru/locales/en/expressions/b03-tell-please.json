@@ -1,0 +1,29 @@
+{
+  "expressionId": "b03-tell-please",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Please tell me.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "tell",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s4"
+      ],
+      "text": "please",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[skɐˈʐɨtʲɪ pɐˈʐalʊstə]",
+      "note": "Analytic word-by-word reading: connected-speech reduction, assimilation and intonation may vary. This is not reviewed audio."
+    }
+  ]
+}

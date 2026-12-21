@@ -1,0 +1,50 @@
+{
+  "id": "pardon",
+  "languageId": "ru",
+  "text": "Простите.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Prostite."
+    },
+    {
+      "system": "stress",
+      "value": "Прости́те."
+    },
+    {
+      "system": "ipa",
+      "value": "[prɐˈsʲtʲitʲɪ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Простите",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "mood": "imperative",
+        "person": "2",
+        "number": "pl",
+        "aspect": "pf"
+      }
+    },
+    {
+      "id": "s2",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian",
+    "cornell-address",
+    "gramota-apology"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "formal"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "letter-yo",
+  "languageId": "ru",
+  "text": "ё",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ë"
+    },
+    {
+      "system": "ipa",
+      "value": "[jo]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ё",
+      "kind": "other"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-alphabet",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

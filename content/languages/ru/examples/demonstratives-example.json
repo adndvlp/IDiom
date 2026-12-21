@@ -1,0 +1,20 @@
+{
+  "id": "demonstratives-example",
+  "expressionIds": [
+    "b03-this-table",
+    "b03-this-book",
+    "b03-this-window",
+    "b03-this-books"
+  ],
+  "prerequisiteIds": [
+    "determiners-overview",
+    "adjective-gender"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1
+}

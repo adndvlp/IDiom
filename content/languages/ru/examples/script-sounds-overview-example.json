@@ -1,0 +1,13 @@
+{
+  "id": "script-sounds-overview-example",
+  "expressionIds": [
+    "word-mama",
+    "word-papa"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "bucknell-pronunciation",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

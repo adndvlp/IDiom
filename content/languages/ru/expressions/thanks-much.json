@@ -1,0 +1,58 @@
+{
+  "id": "thanks-much",
+  "languageId": "ru",
+  "text": "Большое спасибо!",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Bolʹšoe spasibo!"
+    },
+    {
+      "system": "stress",
+      "value": "Большо́е спаси́бо!"
+    },
+    {
+      "system": "ipa",
+      "value": "[bɐlʲˈʂojɪ spɐˈsʲibə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Большое",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nom",
+        "gender": "neut",
+        "number": "sg"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "спасибо",
+      "kind": "word",
+      "pos": "interjection"
+    },
+    {
+      "id": "s4",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

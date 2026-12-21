@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-yu",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letter Ю / ю (name: ю)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letter Ю / ю (name: ю)",
+      "kind": "meaning"
+    }
+  ]
+}

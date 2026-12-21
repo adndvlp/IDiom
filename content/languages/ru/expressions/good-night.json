@@ -1,0 +1,63 @@
+{
+  "id": "good-night",
+  "languageId": "ru",
+  "text": "Спокойной ночи!",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Spokojnoj noči!"
+    },
+    {
+      "system": "stress",
+      "value": "Споко́йной но́чи!"
+    },
+    {
+      "system": "ipa",
+      "value": "[spɐˈkojnəj ˈnotɕɪ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Спокойной",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "gen",
+        "gender": "fem",
+        "number": "sg"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "ночи",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "gen",
+        "gender": "fem",
+        "number": "sg"
+      }
+    },
+    {
+      "id": "s4",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

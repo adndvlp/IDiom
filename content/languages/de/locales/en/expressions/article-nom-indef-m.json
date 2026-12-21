@@ -1,0 +1,25 @@
+{
+  "expressionId": "article-nom-indef-m",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "a (masc.)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "a (masc.)",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[aɪ̯n]",
+      "note": "Glide from a toward i in one syllable.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

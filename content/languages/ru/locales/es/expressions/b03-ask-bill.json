@@ -1,0 +1,34 @@
+{
+  "expressionId": "b03-ask-bill",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "¿Me trae la cuenta?",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "se puede",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "cuenta",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "verbo de entrega o servicio implícito por contexto",
+      "kind": "implicit"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈmoʐnə ɕːot]",
+      "note": "Lectura analítica por palabras: la reducción, la asimilación y la entonación de habla ligada pueden variar. No es audio revisado."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "expressionId": "pan",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "paño / sección de pared",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "paño / sección de pared",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Deja salir parte del aire por la nariz sin añadir una n al final."
+    }
+  ]
+}

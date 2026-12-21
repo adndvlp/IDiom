@@ -1,0 +1,20 @@
+{
+  "id": "present-first-example-2",
+  "expressionIds": [
+    "b02-p-he-reads",
+    "b02-p-they-read"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "infinitives"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-kitchen",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "kitchen",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "kitchen",
+      "kind": "meaning"
+    }
+  ]
+}

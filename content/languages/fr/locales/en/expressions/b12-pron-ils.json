@@ -1,0 +1,21 @@
+{
+  "expressionId": "b12-pron-ils",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "they",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "they",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Citation form; normally occurs with a verb."
+    }
+  ]
+}

@@ -77,6 +77,7 @@ for (const base of ['/', '/IDiom/']) {
       await expect(page.getByRole('navigation').getByRole('link', {name: 'IDiom'})).toBeVisible();
       await page.getByText('Feature availability', {exact: true}).click();
       await expect(page.getByText('Speech synthesis depends on the voices available locally on your device.')).toBeVisible();
+      await expect(page.getByText('Entries and their translations are written and reviewed with AI. They may contain errors.')).toBeVisible();
       await expectCatalog(page, base);
       expect((await page.goto(base + 'ruta-inexistente/'))?.status()).toBe(404);
     } finally {

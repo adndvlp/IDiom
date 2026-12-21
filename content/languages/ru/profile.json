@@ -1,0 +1,39 @@
+{
+  "id": "ru",
+  "tag": "ru",
+  "voiceLocales": [
+    "ru-RU"
+  ],
+  "script": "Cyrl",
+  "direction": "ltr",
+  "defaultReadingSystems": [
+    "scientific-transliteration",
+    "stress",
+    "ipa"
+  ],
+  "status": "draft",
+  "groupOrder": [
+    "hello-world",
+    "script-sounds",
+    "pronouns",
+    "verbs",
+    "nouns",
+    "noun-cases",
+    "adjectives",
+    "adverbs",
+    "determiners",
+    "adpositions",
+    "conjunctions",
+    "interjections",
+    "numbers-quantity",
+    "sentences",
+    "polarity-questions",
+    "thematic-vocabulary",
+    "daily-expressions",
+    "dialogues"
+  ],
+  "availableLocales": [
+    "es",
+    "en"
+  ]
+}

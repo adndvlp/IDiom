@@ -1,0 +1,29 @@
+{
+  "id": "noun-gender-example-2",
+  "expressionIds": [
+    "b12-la-ecole",
+    "b12-le-hotel",
+    "b13-une-ecole",
+    "b13-un-hotel"
+  ],
+  "prerequisiteIds": [
+    "nouns-overview",
+    "person",
+    "elision"
+  ],
+  "sourceIds": [
+    "utexas-nouns",
+    "utexas-gender",
+    "academy-personne",
+    "oqlf-ipa",
+    "utexas-determiners",
+    "utexas-definite",
+    "utexas-indefinite",
+    "oqlf-elision",
+    "oqlf-liaison-required",
+    "oqlf-h-muet",
+    "oqlf-h-aspire",
+    "oqlf-liaison-forbidden"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "facade",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "fachada",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "fachada",
+      "kind": "meaning"
+    }
+  ]
+}

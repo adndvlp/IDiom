@@ -112,6 +112,23 @@ test('la ausencia de voz conserva la ficha y voiceschanged detecta una opción l
   await expect(page.getByRole('button', {name: /^Detener audio/})).toHaveAttribute('aria-pressed', 'true');
 });
 
+test('una voz en línea solo se usa tras aceptar el aviso y la elección se recuerda', async ({page}) => {
+  await mockSpeech(page, [remote]);
+  await page.goto(`${base}${reading}entry/`);
+  const listen = page.getByRole('button', {name: /^Escuchar/});
+  await expect(listen).toBeDisabled();
+  await expect(page.getByText('La voz en línea del navegador envía el texto al proveedor de la voz.')).toBeVisible();
+  await page.getByRole('button', {name: 'Usar voz en línea'}).click();
+  await expect(listen).toBeEnabled();
+  expect(await calls(page)).toEqual([]);
+  await listen.click();
+  await expect(page.getByRole('status')).toHaveText('Reproduciendo · Voz en línea del navegador · zh-Hans');
+  expect((await calls(page)).at(-1)).toEqual({type: 'speak', text: '你好', lang: 'zh-Hans', rate: 1, voice: 'remote'});
+  await page.reload();
+  await expect(page.getByRole('button', {name: /^Escuchar/})).toBeEnabled();
+  await expect(page.getByRole('button', {name: 'Usar voz en línea'})).toHaveCount(0);
+});
+
 test('un archivo fallido anuncia el error y permite reintentar con una voz local', async ({page}) => {
   await mockSpeech(page, [remote]);
   await page.route(media, (route) => route.fulfill({status: 404}));

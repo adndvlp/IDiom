@@ -1,0 +1,50 @@
+{
+  "id": "b03-new-m",
+  "languageId": "ru",
+  "text": "новый",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "novyj"
+    },
+    {
+      "system": "stress",
+      "value": "но́вый"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈnovɨj]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "новый",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "новый"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-accusative-animacy",
+    "gramota-morphology-noun",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-animate",
+    "mn-case-usage",
+    "mn-curricular-scope",
+    "mn-declension-charts",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

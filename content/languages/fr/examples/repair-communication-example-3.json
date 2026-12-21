@@ -1,0 +1,31 @@
+{
+  "id": "repair-communication-example-3",
+  "expressionIds": [
+    "ask-name-formal",
+    "b13-spell",
+    "name-lea",
+    "b13-spell-lea"
+  ],
+  "prerequisiteIds": [
+    "daily-expressions-overview",
+    "greet-and-ask-wellbeing",
+    "alphabet",
+    "ask-name",
+    "give-name"
+  ],
+  "sourceIds": [
+    "fei-a1",
+    "fei-a1-advice",
+    "tv5-greetings",
+    "tv5-repetition",
+    "oqlf-ipa",
+    "academy-pardon",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "academy-merci",
+    "utexas-alphabet",
+    "academy-plaire"
+  ],
+  "revision": 1
+}

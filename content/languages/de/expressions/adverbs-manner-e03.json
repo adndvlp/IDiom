@@ -1,0 +1,32 @@
+{
+  "id": "adverbs-manner-e03",
+  "languageId": "de",
+  "text": "schnell",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ʃnɛl]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "schnell",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "function": "adverbial"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-adverbs",
+    "ids-b02-adjectives",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

@@ -9,7 +9,7 @@
   "defaultReadingSystems": [
     "pinyin"
   ],
-  "status": "draft",
+  "status": "published",
   "groupOrder": [
     "hello-world",
     "script-sounds",

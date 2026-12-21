@@ -1,0 +1,18 @@
+{
+  "id": "nouns-overview-example-2",
+  "expressionIds": [
+    "b02-p-person-here",
+    "b02-p-people-here"
+  ],
+  "prerequisiteIds": [
+    "be-identity"
+  ],
+  "sourceIds": [
+    "gramota-morphology-noun",
+    "gramota-person-count",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index"
+  ],
+  "revision": 1
+}

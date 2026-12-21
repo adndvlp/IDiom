@@ -1,0 +1,16 @@
+{
+  "id": "final-devoicing-example-2",
+  "expressionIds": [
+    "word-sad",
+    "word-sady"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "consonant-letters"
+  ],
+  "sourceIds": [
+    "bucknell-pronunciation",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

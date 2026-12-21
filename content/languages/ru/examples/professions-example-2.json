@@ -1,0 +1,21 @@
+{
+  "id": "professions-example-2",
+  "expressionIds": [
+    "b02-p-i-studentka"
+  ],
+  "prerequisiteIds": [
+    "thematic-vocabulary-overview"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-curricular-scope",
+    "mn-gender",
+    "mn-glossary",
+    "mn-nominal",
+    "mn-pronouns"
+  ],
+  "revision": 1
+}

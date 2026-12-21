@@ -1,0 +1,19 @@
+{
+  "id": "possessive-determiners-x04",
+  "expressionIds": [
+    "possessive-determiners-e68"
+  ],
+  "prerequisiteIds": [
+    "determiners-overview",
+    "articles-accusative",
+    "subject-pronouns"
+  ],
+  "sourceIds": [
+    "ids-b02-articles",
+    "ids-b02-possessive",
+    "ids-b02-zero",
+    "ids-b02-mass",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

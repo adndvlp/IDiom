@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-email",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "mail",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "mail",
+      "kind": "meaning"
+    }
+  ]
+}

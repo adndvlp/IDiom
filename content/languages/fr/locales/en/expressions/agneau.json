@@ -1,0 +1,16 @@
+{
+  "expressionId": "agneau",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "lamb",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "lamb",
+      "kind": "meaning"
+    }
+  ]
+}

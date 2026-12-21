@@ -1,0 +1,73 @@
+{
+  "id": "b03-num-21",
+  "languageId": "ru",
+  "text": "Двадцать один",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Dvadcatʹ odin"
+    },
+    {
+      "system": "stress",
+      "value": "Два́дцать оди́н"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈdvat͡sətʲ ɐˈdʲin]"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈdvat͡sətʲ]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐˈdʲin]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Двадцать",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "один",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal",
+        "gender": "masc",
+        "case": "nom",
+        "number": "sg"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

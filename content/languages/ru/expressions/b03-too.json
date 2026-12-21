@@ -1,0 +1,38 @@
+{
+  "id": "b03-too",
+  "languageId": "ru",
+  "text": "слишком",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "sliškom"
+    },
+    {
+      "system": "stress",
+      "value": "сли́шком"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈslʲiʂkəm]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "слишком",
+      "kind": "word",
+      "pos": "adverb"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-direction",
+    "mn-glossary",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

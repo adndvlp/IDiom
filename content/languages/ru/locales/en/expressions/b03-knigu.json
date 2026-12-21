@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-knigu",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "book (object)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "book (object)",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-you-acc",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "you (familiar)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "you (familiar)",
+      "kind": "function"
+    }
+  ]
+}

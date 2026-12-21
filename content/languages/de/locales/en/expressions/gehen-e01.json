@@ -1,0 +1,25 @@
+{
+  "expressionId": "gehen-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "to go, walk",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "go, walk",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈɡeːən]",
+      "note": "Short unstressed central vowel, like the first vowel of about.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

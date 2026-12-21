@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-badly",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "badly",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "badly",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "sentences-overview-example-2",
+  "expressionIds": [
+    "b02-p-i-read-book",
+    "b02-p-i-have-book"
+  ],
+  "prerequisiteIds": [
+    "be-identity",
+    "personal-nominative"
+  ],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-index",
+    "mn-negative-possession",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1
+}

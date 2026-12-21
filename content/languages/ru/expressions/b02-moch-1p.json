@@ -1,0 +1,47 @@
+{
+  "id": "b02-moch-1p",
+  "languageId": "ru",
+  "text": "можем",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "možem"
+    },
+    {
+      "system": "stress",
+      "value": "мо́жем"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈmoʐɨm]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "можем",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "1",
+        "number": "pl",
+        "lemma": "мочь"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

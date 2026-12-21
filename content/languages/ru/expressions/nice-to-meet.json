@@ -1,0 +1,56 @@
+{
+  "id": "nice-to-meet",
+  "languageId": "ru",
+  "text": "Очень приятно.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Očenʹ prijatno."
+    },
+    {
+      "system": "stress",
+      "value": "О́чень прия́тно."
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈotɕɪnʲ prʲɪˈjatnə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Очень",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "приятно",
+      "kind": "word",
+      "pos": "adverb",
+      "features": {
+        "function": "predicative"
+      }
+    },
+    {
+      "id": "s4",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

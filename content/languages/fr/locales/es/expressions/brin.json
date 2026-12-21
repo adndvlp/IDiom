@@ -1,0 +1,21 @@
+{
+  "expressionId": "brin",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "brizna",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "brizna",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Deja salir parte del aire por la nariz sin añadir una n al final."
+    }
+  ]
+}

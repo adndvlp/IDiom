@@ -1,0 +1,47 @@
+{
+  "id": "b02-znat-1s",
+  "languageId": "ru",
+  "text": "знаю",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "znaju"
+    },
+    {
+      "system": "stress",
+      "value": "зна́ю"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈznajʊ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "знаю",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "1",
+        "number": "sg",
+        "lemma": "знать"
+      },
+      "lemmaId": "know-understand"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,25 @@
+{
+  "expressionId": "numbers-zero-twenty-e14",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "trece",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "trece",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈdʁaɪ̯t͡seːn]",
+      "note": "Empieza con cierre t y suelta directamente en s, en un solo sonido.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

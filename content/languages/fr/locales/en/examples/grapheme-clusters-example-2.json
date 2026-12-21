@@ -1,0 +1,8 @@
+{
+  "exampleId": "grapheme-clusters-example-2",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Consonant clusters and exception",
+  "explanation": "Ch in chou is /ʃ/, gn in agneau /ɲ/. Ill in fille gives /j/, but in ville gives /l/."
+}

@@ -1,0 +1,23 @@
+{
+  "id": "plural-nominative-example-2",
+  "expressionIds": [
+    "b02-p-this-book",
+    "b02-p-this-books"
+  ],
+  "prerequisiteIds": [
+    "nouns-overview",
+    "gender"
+  ],
+  "sourceIds": [
+    "cornell-declension",
+    "gramota-morphology-noun",
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-gender",
+    "mn-index",
+    "mn-nominal",
+    "mn-noun-plural",
+    "mn-questions"
+  ],
+  "revision": 1
+}

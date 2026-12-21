@@ -1,0 +1,16 @@
+{
+  "expressionId": "articles-accusative-e10",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "el/la (neutro)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "el/la (neutro)",
+      "kind": "function"
+    }
+  ]
+}

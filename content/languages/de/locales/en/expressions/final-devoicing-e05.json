@@ -1,0 +1,25 @@
+{
+  "expressionId": "final-devoicing-e05",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "wheels",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "wheels",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈʁɛːdɐ]",
+      "note": "Central vowel in a reduced r; do not force a consonantal r.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

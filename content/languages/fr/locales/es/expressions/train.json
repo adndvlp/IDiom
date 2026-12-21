@@ -1,0 +1,21 @@
+{
+  "expressionId": "train",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "tren",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "tren",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Acerca el dorso de la lengua a la úvula, sin vibrar la punta."
+    }
+  ]
+}

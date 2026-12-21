@@ -1,0 +1,58 @@
+{
+  "id": "reply-bad",
+  "languageId": "fr",
+  "text": "Pas très bien.",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/pa tʁɛ bjɛ̃/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Pas",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "très",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "bien",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s6",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

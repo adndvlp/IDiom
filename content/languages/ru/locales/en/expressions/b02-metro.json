@@ -1,0 +1,22 @@
+{
+  "expressionId": "b02-metro",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "metro",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "metro",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[mʲɪˈtro]",
+      "note": "Follow the stress and sound qualities shown; this is not reviewed audio."
+    }
+  ]
+}

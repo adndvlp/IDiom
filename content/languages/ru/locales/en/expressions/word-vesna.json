@@ -1,0 +1,16 @@
+{
+  "expressionId": "word-vesna",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "spring",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "spring",
+      "kind": "meaning"
+    }
+  ]
+}

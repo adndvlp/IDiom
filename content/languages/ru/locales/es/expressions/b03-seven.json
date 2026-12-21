@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-seven",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "siete",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "siete",
+      "kind": "meaning"
+    }
+  ]
+}

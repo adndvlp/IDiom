@@ -1,0 +1,25 @@
+{
+  "expressionId": "noun-suffixes-e03",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "casita",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "casita",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈhɔʏ̯sçən]",
+      "note": "Fricción sorda palatal, sin cierre de ch.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

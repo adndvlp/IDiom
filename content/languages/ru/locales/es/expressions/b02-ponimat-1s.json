@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-ponimat-1s",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "entiendo",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "entiendo",
+      "kind": "meaning"
+    }
+  ]
+}

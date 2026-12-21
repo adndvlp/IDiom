@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-p",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "letter P",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letter P",
+      "kind": "meaning"
+    }
+  ]
+}

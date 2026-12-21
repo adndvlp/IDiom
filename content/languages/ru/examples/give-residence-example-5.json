@@ -1,0 +1,20 @@
+{
+  "id": "give-residence-example-5",
+  "expressionIds": [
+    "word-moskva",
+    "live-moscow"
+  ],
+  "prerequisiteIds": [
+    "hello-world-overview",
+    "ask-residence"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "bucknell-pronunciation",
+    "cornell-address",
+    "cornell-grammar",
+    "cornell-location",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

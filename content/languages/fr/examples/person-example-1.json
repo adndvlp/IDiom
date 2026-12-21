@@ -1,0 +1,30 @@
+{
+  "id": "person-example-1",
+  "expressionIds": [
+    "name-samir",
+    "b13-samir-personne"
+  ],
+  "prerequisiteIds": [
+    "nouns-overview",
+    "be-identity"
+  ],
+  "sourceIds": [
+    "utexas-nouns",
+    "utexas-gender",
+    "academy-personne",
+    "oqlf-ipa",
+    "academy-personne-pron",
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects",
+    "utexas-determiners",
+    "utexas-definite",
+    "utexas-indefinite",
+    "oqlf-elision",
+    "oqlf-liaison-required",
+    "utexas-verbs",
+    "utexas-cest"
+  ],
+  "revision": 1
+}

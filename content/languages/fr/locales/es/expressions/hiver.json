@@ -1,0 +1,16 @@
+{
+  "expressionId": "hiver",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "invierno",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "invierno",
+      "kind": "meaning"
+    }
+  ]
+}

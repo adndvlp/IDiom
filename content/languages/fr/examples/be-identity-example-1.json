@@ -1,0 +1,29 @@
+{
+  "id": "be-identity-example-1",
+  "expressionIds": [
+    "name-samir",
+    "b12-tu-es-lea",
+    "b12-cest-lea"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "subject-pronouns",
+    "give-name",
+    "third-person-neuter"
+  ],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-etre",
+    "utexas-cest",
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-pronouns",
+    "utexas-impersonal",
+    "oqlf-on",
+    "utexas-aller"
+  ],
+  "revision": 1
+}

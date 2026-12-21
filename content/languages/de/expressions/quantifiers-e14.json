@@ -1,0 +1,36 @@
+{
+  "id": "quantifiers-e14",
+  "languageId": "de",
+  "text": "jede",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈjeːdə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "jede",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "accusative",
+        "number": "singular",
+        "gender": "feminine",
+        "function": "quantifier"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-articles",
+    "ids-b03-dem-determiner",
+    "ids-b03-pronouns",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

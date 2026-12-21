@@ -1,0 +1,25 @@
+{
+  "expressionId": "numbers-hundreds-e06",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "one thousand two hundred",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "one thousand two hundred",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈaɪ̯ntaʊ̯zəntˌt͡svaɪ̯hʊndɐt]",
+      "note": "Release t directly into s, without an intervening vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

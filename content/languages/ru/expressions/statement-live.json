@@ -1,0 +1,94 @@
+{
+  "id": "statement-live",
+  "languageId": "ru",
+  "text": "Ты живёшь в Москве.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Ty živëšʹ v Moskve."
+    },
+    {
+      "system": "stress",
+      "value": "Ты живёшь в Москве́."
+    },
+    {
+      "system": "ipa",
+      "value": "[tɨ ʐɨˈvʲoʂ v mɐˈskvʲe]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Ты",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "2",
+        "number": "sg"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "живёшь",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "tense": "present",
+        "person": "2",
+        "number": "sg",
+        "aspect": "impf"
+      }
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "в",
+      "kind": "word",
+      "pos": "adposition"
+    },
+    {
+      "id": "s6",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s7",
+      "text": "Москве",
+      "kind": "word",
+      "pos": "proper-noun",
+      "features": {
+        "case": "prep",
+        "gender": "fem",
+        "number": "sg"
+      }
+    },
+    {
+      "id": "s8",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-grammar",
+    "bucknell-grammar",
+    "jipa-russian",
+    "cornell-address",
+    "cornell-location",
+    "intonation-meyer"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "informal"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "b03-salad",
+  "languageId": "ru",
+  "text": "салат",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "salat"
+    },
+    {
+      "system": "stress",
+      "value": "сала́т"
+    },
+    {
+      "system": "ipa",
+      "value": "[sɐˈlat]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "салат",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "салат"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-coffee",
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

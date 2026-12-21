@@ -1,0 +1,34 @@
+{
+  "id": "su",
+  "languageId": "fr",
+  "text": "su",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/sy/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "su",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "participle",
+        "tense": "past"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation",
+    "oqlf-i-u"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-whole-pl",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "all",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "all",
+      "kind": "function"
+    }
+  ]
+}

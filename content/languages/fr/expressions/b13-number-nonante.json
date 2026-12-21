@@ -1,0 +1,37 @@
+{
+  "id": "b13-number-nonante",
+  "languageId": "fr",
+  "text": "nonante",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/nɔnɑ̃t/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "nonante",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "90"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa",
+    "academy-regional-numbers"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

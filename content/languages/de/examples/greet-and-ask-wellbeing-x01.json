@@ -1,0 +1,19 @@
+{
+  "id": "greet-and-ask-wellbeing-x01",
+  "expressionIds": [
+    "greet-and-ask-wellbeing-e03"
+  ],
+  "prerequisiteIds": [
+    "hello-world-overview"
+  ],
+  "sourceIds": [
+    "goethe-exams",
+    "goethe-a1-speaking",
+    "ids-grammar",
+    "ids-word-order",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

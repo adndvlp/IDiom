@@ -1,0 +1,23 @@
+{
+  "id": "preferences-example",
+  "expressionIds": [
+    "b02-p-i-love-tea",
+    "b03-want-coffee"
+  ],
+  "prerequisiteIds": [
+    "daily-expressions-overview"
+  ],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-like-government",
+    "jipa-russian",
+    "mn-animate",
+    "mn-conjugation",
+    "mn-conjunctions",
+    "mn-curricular-scope",
+    "mn-direction",
+    "mn-index",
+    "tufs-likes"
+  ],
+  "revision": 1
+}

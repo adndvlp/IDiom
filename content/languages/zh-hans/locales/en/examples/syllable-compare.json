@@ -1,7 +1,12 @@
 {
   "exampleId": "syllable-compare",
   "locale": "en",
-  "status": "draft",
+  "status": "reviewed",
+  "review": {
+    "reviewer": "Revisión con IA",
+    "date": "2026-12-21",
+    "evidence": "specs/verification/P11-revision-ia-B01.md"
+  },
   "sourceRevision": 1,
   "title": "Separate initial and final",
   "explanation": "m + a, sh + u, l + ü: add the marked tone. sh is one initial despite having two letters. 老师 has two syllables, lǎo and shī; i after sh has a special value unlike i in other contexts."

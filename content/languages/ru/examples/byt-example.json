@@ -1,0 +1,19 @@
+{
+  "id": "byt-example",
+  "expressionIds": [
+    "b02-p-he-home-yesterday",
+    "b02-p-she-home-yesterday"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "be-identity"
+  ],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1
+}

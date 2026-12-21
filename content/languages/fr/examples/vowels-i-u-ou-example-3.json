@@ -1,0 +1,23 @@
+{
+  "id": "vowels-i-u-ou-example-3",
+  "expressionIds": [
+    "salut",
+    "ask-residence-formal"
+  ],
+  "prerequisiteIds": [
+    "greet-and-ask-wellbeing",
+    "ask-residence",
+    "ipa-basics"
+  ],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation",
+    "oqlf-i-u",
+    "tv5-greetings",
+    "tv5-questions",
+    "tv5-introduction",
+    "utexas-subjects"
+  ],
+  "revision": 1
+}

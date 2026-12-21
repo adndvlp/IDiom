@@ -1,0 +1,16 @@
+{
+  "expressionId": "fille",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "niña / hija",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "niña / hija",
+      "kind": "meaning"
+    }
+  ]
+}

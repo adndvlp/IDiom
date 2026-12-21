@@ -1,0 +1,33 @@
+{
+  "id": "b12-inf-aimer",
+  "languageId": "fr",
+  "text": "aimer",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/eme/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "aimer",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "infinitive"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-regular-er"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

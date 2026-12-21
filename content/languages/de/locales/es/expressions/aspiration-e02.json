@@ -1,0 +1,25 @@
+{
+  "expressionId": "aspiration-e02",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "niño/a",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "niño/a",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[kʰɪnt]",
+      "note": "Suelta el aire tras el cierre sin añadir una vocal.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

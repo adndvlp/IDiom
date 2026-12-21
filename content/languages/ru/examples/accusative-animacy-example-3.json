@@ -1,0 +1,22 @@
+{
+  "id": "accusative-animacy-example-3",
+  "expressionIds": [
+    "b03-see-mom",
+    "b03-see-dad"
+  ],
+  "prerequisiteIds": [
+    "noun-cases-overview",
+    "accusative-singular",
+    "animate-inanimate"
+  ],
+  "sourceIds": [
+    "gramota-accusative-animacy",
+    "gramota-family-animacy",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-animate",
+    "mn-case-usage",
+    "mn-declension-charts"
+  ],
+  "revision": 1
+}

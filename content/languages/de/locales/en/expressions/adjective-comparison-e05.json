@@ -1,0 +1,25 @@
+{
+  "expressionId": "adjective-comparison-e05",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "faster",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "faster",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈʃnɛlɐ]",
+      "note": "Voiceless sh sound.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

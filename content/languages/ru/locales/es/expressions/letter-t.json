@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-t",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letra Т / т (nombre: тэ)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letra Т / т (nombre: тэ)",
+      "kind": "meaning"
+    }
+  ]
+}

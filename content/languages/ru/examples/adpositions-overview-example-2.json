@@ -1,0 +1,17 @@
+{
+  "id": "adpositions-overview-example-2",
+  "expressionIds": [
+    "b03-work-monday"
+  ],
+  "prerequisiteIds": [
+    "accusative-case"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-case-usage",
+    "mn-curricular-scope",
+    "mn-direction",
+    "mn-glossary"
+  ],
+  "revision": 1
+}

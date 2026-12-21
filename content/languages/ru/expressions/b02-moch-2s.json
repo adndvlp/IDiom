@@ -1,0 +1,47 @@
+{
+  "id": "b02-moch-2s",
+  "languageId": "ru",
+  "text": "можешь",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "možešʹ"
+    },
+    {
+      "system": "stress",
+      "value": "мо́жешь"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈmoʐɨʂ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "можешь",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "2",
+        "number": "sg",
+        "lemma": "мочь"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

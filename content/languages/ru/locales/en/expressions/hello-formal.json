@@ -1,0 +1,22 @@
+{
+  "expressionId": "hello-formal",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Hello! (polite)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "hello (polite)",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "ZDRAHS-tvooy-tyeh",
+      "note": "The first written в is silent; do not insert a vowel between z and d."
+    }
+  ]
+}

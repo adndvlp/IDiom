@@ -1,0 +1,43 @@
+{
+  "id": "b02-kto",
+  "languageId": "ru",
+  "text": "кто",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "kto"
+    },
+    {
+      "system": "stress",
+      "value": "кто"
+    },
+    {
+      "system": "ipa",
+      "value": "[kto]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "кто",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "interrogative": "yes"
+      },
+      "lemmaId": "question-words"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

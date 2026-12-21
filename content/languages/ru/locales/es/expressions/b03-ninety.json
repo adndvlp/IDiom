@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-ninety",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "noventa",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "noventa",
+      "kind": "meaning"
+    }
+  ]
+}

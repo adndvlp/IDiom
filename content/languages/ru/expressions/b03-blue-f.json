@@ -1,0 +1,44 @@
+{
+  "id": "b03-blue-f",
+  "languageId": "ru",
+  "text": "синяя",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "sinjaja"
+    },
+    {
+      "system": "stress",
+      "value": "си́няя"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈsʲinʲɪjə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "синяя",
+      "kind": "word",
+      "pos": "adjective",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "lemma": "синий"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-accusative",
+    "mn-curricular-scope",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

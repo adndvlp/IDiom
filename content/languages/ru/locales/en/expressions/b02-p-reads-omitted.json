@@ -1,0 +1,34 @@
+{
+  "expressionId": "b02-p-reads-omitted",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "I am reading a book.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "read",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "book (object)",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [],
+      "text": "I (contextual subject)",
+      "kind": "implicit"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[tɕɪˈtajʊ ˈknʲiɡʊ]",
+      "note": "Analytic word-by-word reading; unstressed particles, assimilation and intonation may vary in connected speech. Not a reviewed recording."
+    }
+  ]
+}

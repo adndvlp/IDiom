@@ -1,0 +1,25 @@
+{
+  "expressionId": "demonstrative-determiners-e23",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "those",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "those",
+      "kind": "function"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈjeːnə]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

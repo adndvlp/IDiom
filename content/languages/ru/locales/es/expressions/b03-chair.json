@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-chair",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "silla",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "silla",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "personal-nominative-example",
+  "expressionIds": [
+    "b02-p-i-student",
+    "b02-p-we-students"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview",
+    "first-person-singular",
+    "second-person-singular",
+    "third-person-masculine",
+    "third-person-feminine",
+    "third-person-neuter",
+    "first-person-plural",
+    "second-person-plural",
+    "third-person-plural"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-conjugation",
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-gender",
+    "mn-index",
+    "mn-nominal",
+    "mn-pronouns",
+    "mn-questions"
+  ],
+  "revision": 1
+}

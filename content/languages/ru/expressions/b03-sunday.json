@@ -1,0 +1,43 @@
+{
+  "id": "b03-sunday",
+  "languageId": "ru",
+  "text": "воскресенье",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "voskresenʹe"
+    },
+    {
+      "system": "stress",
+      "value": "воскресе́нье"
+    },
+    {
+      "system": "ipa",
+      "value": "[vəskrʲɪˈsʲenʲjɪ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "воскресенье",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "neut",
+        "number": "sg",
+        "lemma": "воскресенье"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

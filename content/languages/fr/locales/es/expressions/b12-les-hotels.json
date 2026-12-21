@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-les-hotels",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "los hoteles",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "los / las",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "hoteles",
+      "kind": "meaning"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "word-duby",
+  "languageId": "ru",
+  "text": "дубы",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "duby"
+    },
+    {
+      "system": "stress",
+      "value": "дубы́"
+    },
+    {
+      "system": "ipa",
+      "value": "[dʊˈbɨ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "дубы",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "pl",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

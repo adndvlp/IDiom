@@ -1,0 +1,45 @@
+{
+  "id": "b02-ono",
+  "languageId": "ru",
+  "text": "оно",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ono"
+    },
+    {
+      "system": "stress",
+      "value": "оно́"
+    },
+    {
+      "system": "ipa",
+      "value": "[ɐˈno]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "оно",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nom",
+        "person": "3",
+        "number": "sg",
+        "gender": "neut"
+      },
+      "lemmaId": "third-person-neuter"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "jipa-russian",
+    "mn-gender",
+    "mn-pronouns"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

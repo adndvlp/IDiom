@@ -1,0 +1,8 @@
+{
+  "exampleId": "farewells-example-1",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Intercambio acumulativo de registro",
+  "explanation": "Turnos alternos: saludo, bienestar, nombre, edad y residencia; el personal cierra con au revoir. Los datos son ficticios."
+}

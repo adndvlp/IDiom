@@ -1,0 +1,28 @@
+{
+  "id": "adjective-basic-e04",
+  "languageId": "de",
+  "text": "neu",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[nɔʏ̯]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "neu",
+      "kind": "word",
+      "pos": "adjective"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-adjectives",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

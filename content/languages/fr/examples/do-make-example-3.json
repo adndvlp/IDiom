@@ -1,0 +1,20 @@
+{
+  "id": "do-make-example-3",
+  "expressionIds": [
+    "b12-faire-je",
+    "b12-faire-il",
+    "b12-faire-nous",
+    "b12-faire-vous"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "subject-pronouns"
+  ],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "utexas-faire"
+  ],
+  "revision": 1
+}

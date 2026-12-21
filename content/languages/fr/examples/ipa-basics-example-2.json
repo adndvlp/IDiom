@@ -1,0 +1,17 @@
+{
+  "id": "ipa-basics-example-2",
+  "expressionIds": [
+    "poisson",
+    "poison"
+  ],
+  "prerequisiteIds": [
+    "alphabet"
+  ],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation",
+    "oqlf-consonants"
+  ],
+  "revision": 1
+}

@@ -1,0 +1,8 @@
+{
+  "exampleId": "gender-soft-sign-example-2",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Ejemplo: У вас есть словарь? / Это книга.",
+  "explanation": "Memoriza género y lema juntos. No deduzcas género solo del sonido blando final."
+}

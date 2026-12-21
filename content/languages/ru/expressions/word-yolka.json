@@ -1,0 +1,42 @@
+{
+  "id": "word-yolka",
+  "languageId": "ru",
+  "text": "ёлка",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ëlka"
+    },
+    {
+      "system": "stress",
+      "value": "ёлка"
+    },
+    {
+      "system": "ipa",
+      "value": "[ˈjolkə]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ёлка",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "inanimate"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "bucknell-pronunciation",
+    "gramota-yo"
+  ],
+  "revision": 1,
+  "synthesis": null
+}

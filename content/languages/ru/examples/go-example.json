@@ -1,0 +1,21 @@
+{
+  "id": "go-example",
+  "expressionIds": [
+    "b02-p-i-walk-park",
+    "b02-p-i-go-school"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview"
+  ],
+  "sourceIds": [
+    "cornell-location",
+    "cornell-motion",
+    "gramota-conjugation",
+    "intonation-meyer",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1
+}

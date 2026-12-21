@@ -1,7 +1,12 @@
 {
   "exampleId": "morning-meeting",
   "locale": "en",
-  "status": "draft",
+  "status": "reviewed",
+  "review": {
+    "reviewer": "Revisión con IA",
+    "date": "2026-12-21",
+    "evidence": "specs/verification/P11-revision-ia-B01.md"
+  },
   "sourceRevision": 1,
   "title": "Morning greeting",
   "explanation": "A greets in the morning; B replies with a general greeting. 早上 refers to the early part of the morning."

@@ -1,0 +1,17 @@
+{
+  "id": "qualities-example",
+  "expressionIds": [
+    "b03-good-friend",
+    "b03-old-house"
+  ],
+  "prerequisiteIds": [
+    "adjectives-overview"
+  ],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-accusative",
+    "mn-curricular-scope",
+    "mn-index"
+  ],
+  "revision": 1
+}

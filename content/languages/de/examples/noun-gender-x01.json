@@ -1,0 +1,19 @@
+{
+  "id": "noun-gender-x01",
+  "expressionIds": [
+    "noun-gender-e04"
+  ],
+  "prerequisiteIds": [
+    "nouns-overview",
+    "person"
+  ],
+  "sourceIds": [
+    "ids-nouns",
+    "ids-case-inflection",
+    "ids-articles",
+    "rat-capitals",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

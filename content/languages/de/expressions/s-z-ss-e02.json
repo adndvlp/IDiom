@@ -1,0 +1,34 @@
+{
+  "id": "s-z-ss-e02",
+  "languageId": "de",
+  "text": "Wasser",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈvasɐ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Wasser",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "neuter",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "rat-orthography-2024",
+    "rat-letter-sound",
+    "goethe-pronunciation",
+    "rat-s"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

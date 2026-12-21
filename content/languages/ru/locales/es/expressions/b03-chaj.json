@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-chaj",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "té",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "té",
+      "kind": "meaning"
+    }
+  ]
+}

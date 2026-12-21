@@ -1,0 +1,54 @@
+{
+  "id": "b13-six-books",
+  "languageId": "fr",
+  "text": "six livres",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/si livʁ/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "six",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "6"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "livres",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "masculine",
+        "number": "plural"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa",
+    "utexas-nouns",
+    "utexas-gender",
+    "academy-personne"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

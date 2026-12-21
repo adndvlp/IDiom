@@ -1,0 +1,43 @@
+{
+  "id": "b03-september",
+  "languageId": "ru",
+  "text": "сентябрь",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "sentjabrʹ"
+    },
+    {
+      "system": "stress",
+      "value": "сентя́брь"
+    },
+    {
+      "system": "ipa",
+      "value": "[sʲɪnʲˈtʲabrʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "сентябрь",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "сентябрь"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-curricular-scope",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,191 @@
+[
+  {
+    "conceptId": "hello-world/greet-and-ask-wellbeing",
+    "relation": "direct",
+    "cardIds": [
+      "greet-and-ask-wellbeing"
+    ]
+  },
+  {
+    "conceptId": "hello-world/reply-wellbeing",
+    "relation": "direct",
+    "cardIds": [
+      "reply-wellbeing"
+    ]
+  },
+  {
+    "conceptId": "hello-world/ask-name",
+    "relation": "direct",
+    "cardIds": [
+      "ask-name"
+    ]
+  },
+  {
+    "conceptId": "hello-world/give-name",
+    "relation": "direct",
+    "cardIds": [
+      "give-name"
+    ]
+  },
+  {
+    "conceptId": "hello-world/ask-age",
+    "relation": "direct",
+    "cardIds": [
+      "ask-age"
+    ]
+  },
+  {
+    "conceptId": "hello-world/give-age",
+    "relation": "direct",
+    "cardIds": [
+      "give-age"
+    ]
+  },
+  {
+    "conceptId": "hello-world/ask-residence",
+    "relation": "direct",
+    "cardIds": [
+      "ask-residence"
+    ]
+  },
+  {
+    "conceptId": "hello-world/give-residence",
+    "relation": "direct",
+    "cardIds": [
+      "give-residence"
+    ]
+  },
+  {
+    "conceptId": "pronouns/first-person-singular",
+    "relation": "direct",
+    "cardIds": [
+      "first-person-singular"
+    ]
+  },
+  {
+    "conceptId": "pronouns/second-person-singular",
+    "relation": "functional",
+    "cardIds": [
+      "second-person-singular",
+      "formal-vy"
+    ],
+    "noteKey": "ru.mapping.second-person-singular"
+  },
+  {
+    "conceptId": "pronouns/third-person-masculine",
+    "relation": "direct",
+    "cardIds": [
+      "third-person-masculine"
+    ]
+  },
+  {
+    "conceptId": "pronouns/third-person-feminine",
+    "relation": "direct",
+    "cardIds": [
+      "third-person-feminine"
+    ]
+  },
+  {
+    "conceptId": "pronouns/third-person-neuter",
+    "relation": "functional",
+    "cardIds": [
+      "third-person-neuter"
+    ],
+    "noteKey": "ru.mapping.third-person-neuter"
+  },
+  {
+    "conceptId": "pronouns/first-person-plural",
+    "relation": "direct",
+    "cardIds": [
+      "first-person-plural"
+    ]
+  },
+  {
+    "conceptId": "pronouns/second-person-plural",
+    "relation": "functional",
+    "cardIds": [
+      "second-person-plural",
+      "formal-vy"
+    ],
+    "noteKey": "ru.mapping.second-person-plural"
+  },
+  {
+    "conceptId": "pronouns/third-person-plural",
+    "relation": "direct",
+    "cardIds": [
+      "third-person-plural"
+    ]
+  },
+  {
+    "conceptId": "verbs/be-identity",
+    "relation": "functional",
+    "cardIds": [
+      "be-identity",
+      "byt"
+    ],
+    "noteKey": "ru.mapping.be-identity"
+  },
+  {
+    "conceptId": "verbs/have",
+    "relation": "functional",
+    "cardIds": [
+      "have"
+    ],
+    "noteKey": "ru.mapping.have"
+  },
+  {
+    "conceptId": "verbs/do-make",
+    "relation": "functional",
+    "cardIds": [
+      "do-make"
+    ],
+    "noteKey": "ru.mapping.do-make"
+  },
+  {
+    "conceptId": "verbs/say",
+    "relation": "functional",
+    "cardIds": [
+      "say"
+    ],
+    "noteKey": "ru.mapping.say"
+  },
+  {
+    "conceptId": "verbs/like",
+    "relation": "functional",
+    "cardIds": [
+      "like"
+    ],
+    "noteKey": "ru.mapping.like"
+  },
+  {
+    "conceptId": "verbs/go",
+    "relation": "functional",
+    "cardIds": [
+      "go"
+    ],
+    "noteKey": "ru.mapping.go"
+  },
+  {
+    "conceptId": "verbs/eat",
+    "relation": "functional",
+    "cardIds": [
+      "eat"
+    ],
+    "noteKey": "ru.mapping.eat"
+  },
+  {
+    "conceptId": "verbs/drink",
+    "relation": "functional",
+    "cardIds": [
+      "drink"
+    ],
+    "noteKey": "ru.mapping.drink"
+  },
+  {
+    "conceptId": "nouns/person",
+    "relation": "direct",
+    "cardIds": [
+      "person"
+    ]
+  }
+]

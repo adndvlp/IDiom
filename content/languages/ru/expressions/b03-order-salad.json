@@ -1,0 +1,108 @@
+{
+  "id": "b03-order-salad",
+  "languageId": "ru",
+  "text": "Мне салат, пожалуйста.",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Mne salat, požalujsta."
+    },
+    {
+      "system": "stress",
+      "value": "Мне сала́т, пожа́луйста."
+    },
+    {
+      "system": "ipa",
+      "value": "[mnʲe sɐˈlat pɐˈʐalʊstə]"
+    },
+    {
+      "system": "ipa",
+      "value": "[mnʲe]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[sɐˈlat]",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[pɐˈʐalʊstə]",
+      "segmentIds": [
+        "s6"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Мне",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "dat",
+        "person": "1",
+        "number": "sg",
+        "function": "recipient"
+      },
+      "lemmaId": "first-person-singular"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "салат",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "acc",
+        "gender": "masc",
+        "number": "sg",
+        "lemma": "салат",
+        "function": "direct-object"
+      }
+    },
+    {
+      "id": "s4",
+      "text": ",",
+      "kind": "punctuation"
+    },
+    {
+      "id": "s5",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s6",
+      "text": "пожалуйста",
+      "kind": "word",
+      "pos": "particle"
+    },
+    {
+      "id": "s7",
+      "text": ".",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-coffee",
+    "jipa-russian",
+    "mn-animate",
+    "mn-curricular-scope",
+    "mn-direction",
+    "mn-glossary"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "formal"
+}

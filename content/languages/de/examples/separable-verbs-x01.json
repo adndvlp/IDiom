@@ -1,0 +1,21 @@
+{
+  "id": "separable-verbs-x01",
+  "expressionIds": [
+    "separable-verbs-e04"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "verb-bracket",
+    "verb-present-regular"
+  ],
+  "sourceIds": [
+    "ids-verb-inflection",
+    "ids-b02-valency",
+    "ids-b02-modal",
+    "ids-b02-modal-flexion",
+    "ids-b02-bracket",
+    "ids-b02-separable",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

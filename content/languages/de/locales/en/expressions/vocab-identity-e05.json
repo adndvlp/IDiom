@@ -1,0 +1,25 @@
+{
+  "expressionId": "vocab-identity-e05",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "English",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "English",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈɛŋlɪʃ]",
+      "note": "Use the sh sound; do not insert a t or a vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

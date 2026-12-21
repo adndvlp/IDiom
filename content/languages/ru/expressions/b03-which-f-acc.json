@@ -1,0 +1,44 @@
+{
+  "id": "b03-which-f-acc",
+  "languageId": "ru",
+  "text": "какую",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "kakuju"
+    },
+    {
+      "system": "stress",
+      "value": "каку́ю"
+    },
+    {
+      "system": "ipa",
+      "value": "[kɐˈkujʊ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "какую",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "case": "acc",
+        "gender": "fem",
+        "number": "sg",
+        "lemma": "какой"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

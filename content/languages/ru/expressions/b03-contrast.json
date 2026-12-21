@@ -1,0 +1,37 @@
+{
+  "id": "b03-contrast",
+  "languageId": "ru",
+  "text": "а",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "a"
+    },
+    {
+      "system": "stress",
+      "value": "а"
+    },
+    {
+      "system": "ipa",
+      "value": "[a]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "а",
+      "kind": "word",
+      "pos": "conjunction"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-conjunctions",
+    "mn-index"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

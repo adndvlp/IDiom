@@ -3,7 +3,11 @@ id: thanks
 languageId: zh-hans
 groupId: interjections
 kind: expression
-status: draft
+status: published
+review:
+  reviewer: Revisión con IA
+  date: '2026-12-21'
+  evidence: specs/verification/P11-revision-ia-B01.md
 conceptIds:
 - zh-hans/interjections/thanks
 prerequisites:

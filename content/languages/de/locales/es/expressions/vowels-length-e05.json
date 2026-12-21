@@ -1,0 +1,25 @@
+{
+  "expressionId": "vowels-length-e05",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "arriate",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "arriate",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[beːt]",
+      "note": "Sostén la vocal marcada; evita convertirla en dos sílabas.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

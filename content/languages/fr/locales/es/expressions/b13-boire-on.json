@@ -1,0 +1,23 @@
+{
+  "expressionId": "b13-boire-on",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "se bebe / bebemos",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "uno / se / nosotros",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "bebe",
+      "kind": "meaning"
+    }
+  ]
+}

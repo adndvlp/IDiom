@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-their-poss",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "su / de ellos",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "su / de ellos",
+      "kind": "function"
+    }
+  ]
+}

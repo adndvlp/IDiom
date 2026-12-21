@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-dver",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "puerta",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "puerta",
+      "kind": "meaning"
+    }
+  ]
+}

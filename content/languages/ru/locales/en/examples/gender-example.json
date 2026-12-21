@@ -1,0 +1,8 @@
+{
+  "exampleId": "gender-example",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "title": "Example: Это стол. / Это книга. / Это окно.",
+  "explanation": "Стол → он; книга → она; окно → оно. Папа ends in -а but is masculine."
+}

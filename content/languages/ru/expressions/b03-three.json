@@ -1,0 +1,42 @@
+{
+  "id": "b03-three",
+  "languageId": "ru",
+  "text": "три",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "tri"
+    },
+    {
+      "system": "stress",
+      "value": "три"
+    },
+    {
+      "system": "ipa",
+      "value": "[trʲi]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "три",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "type": "cardinal"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-numeral-inflection",
+    "gramota-numerals",
+    "gramota-spelling-numerals",
+    "jipa-russian",
+    "mn-phone"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

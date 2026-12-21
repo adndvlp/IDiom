@@ -1,0 +1,33 @@
+{
+  "id": "ville",
+  "languageId": "fr",
+  "text": "ville",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/vil/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "ville",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-vowels",
+    "oqlf-articulation"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

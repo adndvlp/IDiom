@@ -1,0 +1,28 @@
+{
+  "id": "indefinite-articles-example-3",
+  "expressionIds": [
+    "b12-un-ami",
+    "b12-des-amis",
+    "b13-une-ecole"
+  ],
+  "prerequisiteIds": [
+    "determiners-overview",
+    "noun-gender",
+    "liaison-required"
+  ],
+  "sourceIds": [
+    "utexas-determiners",
+    "utexas-definite",
+    "utexas-indefinite",
+    "oqlf-elision",
+    "oqlf-liaison-required",
+    "oqlf-ipa",
+    "oqlf-h-muet",
+    "oqlf-h-aspire",
+    "oqlf-liaison-forbidden",
+    "utexas-nouns",
+    "utexas-gender",
+    "academy-personne"
+  ],
+  "revision": 1
+}

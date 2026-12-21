@@ -1,0 +1,21 @@
+{
+  "id": "byt-example-2",
+  "expressionIds": [
+    "b02-p-i-home-tomorrow",
+    "b02-p-i-have-book"
+  ],
+  "prerequisiteIds": [
+    "verbs-overview",
+    "be-identity"
+  ],
+  "sourceIds": [
+    "gramota-conjugation",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-index",
+    "mn-negative-possession",
+    "mn-nominal",
+    "mn-questions"
+  ],
+  "revision": 1
+}

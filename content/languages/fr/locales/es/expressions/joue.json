@@ -1,0 +1,16 @@
+{
+  "expressionId": "joue",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "mejilla",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "mejilla",
+      "kind": "meaning"
+    }
+  ]
+}

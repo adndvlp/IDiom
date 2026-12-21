@@ -1,0 +1,49 @@
+{
+  "id": "b02-est-1p",
+  "languageId": "ru",
+  "text": "едим",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "edim"
+    },
+    {
+      "system": "stress",
+      "value": "еди́м"
+    },
+    {
+      "system": "ipa",
+      "value": "[jɪˈdʲim]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "едим",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "finite",
+        "mood": "ind",
+        "aspect": "impf",
+        "tense": "present",
+        "person": "1",
+        "number": "pl",
+        "lemma": "есть"
+      },
+      "lemmaId": "eat"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-conjugation",
+    "gramota-moch",
+    "jipa-russian",
+    "mn-aspect",
+    "mn-conjugation"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

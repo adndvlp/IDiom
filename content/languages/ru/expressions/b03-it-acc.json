@@ -1,0 +1,44 @@
+{
+  "id": "b03-it-acc",
+  "languageId": "ru",
+  "text": "его",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "ego"
+    },
+    {
+      "system": "stress",
+      "value": "его́"
+    },
+    {
+      "system": "ipa",
+      "value": "[jɪˈvo]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "его",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "acc",
+        "person": "3",
+        "number": "sg",
+        "gender": "neut"
+      },
+      "lemmaId": "third-person-neuter"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "jipa-russian",
+    "mn-case-usage",
+    "mn-phone-noun"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

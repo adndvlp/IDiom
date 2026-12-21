@@ -1,0 +1,46 @@
+{
+  "expressionId": "articles-nominative-e01",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Those are people.",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "that, this",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "are",
+      "kind": "meaning"
+    },
+    {
+      "segmentIds": [
+        "s5"
+      ],
+      "text": "people",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[zɪnt]",
+      "note": "Voiced s: feel vibration during the friction.",
+      "segmentIds": [
+        "s3"
+      ]
+    },
+    {
+      "text": "[pɛɐ̯ˈzoːnən]",
+      "note": "Central vowel in a reduced r; do not force a consonantal r.",
+      "segmentIds": [
+        "s5"
+      ]
+    }
+  ]
+}

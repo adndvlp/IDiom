@@ -1,0 +1,30 @@
+{
+  "id": "vocab-identity-e03",
+  "languageId": "de",
+  "text": "Spanien",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈʃpaːni̯ən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Spanien",
+      "kind": "word",
+      "pos": "proper-noun"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-exams",
+    "ids-nouns",
+    "rat-capitals",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

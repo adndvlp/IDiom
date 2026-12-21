@@ -1,0 +1,50 @@
+{
+  "id": "goodbye-e03",
+  "languageId": "de",
+  "text": "Bis später!",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[bɪs ˈʃpɛːtɐ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Bis",
+      "kind": "word",
+      "pos": "adposition"
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "später",
+      "kind": "word",
+      "pos": "adverb"
+    },
+    {
+      "id": "s4",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-exams",
+    "goethe-a1-speaking",
+    "ids-grammar",
+    "ids-word-order",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation",
+    "cefr-cv-2020"
+  ],
+  "register": "informal",
+  "synthesis": null
+}

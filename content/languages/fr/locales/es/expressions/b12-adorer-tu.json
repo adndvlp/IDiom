@@ -1,0 +1,23 @@
+{
+  "expressionId": "b12-adorer-tu",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "te encanta",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "tú",
+      "kind": "function"
+    },
+    {
+      "segmentIds": [
+        "s3"
+      ],
+      "text": "te encanta",
+      "kind": "meaning"
+    }
+  ]
+}

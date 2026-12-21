@@ -1,0 +1,20 @@
+{
+  "id": "numbers-tens-x01",
+  "expressionIds": [
+    "numbers-tens-e13"
+  ],
+  "prerequisiteIds": [
+    "numbers-quantity-overview",
+    "numbers-zero-twenty"
+  ],
+  "sourceIds": [
+    "rat-cardinal",
+    "rat-orthography-2024",
+    "goethe-exams",
+    "goethe-a1-speaking",
+    "goethe-a1-formulas",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

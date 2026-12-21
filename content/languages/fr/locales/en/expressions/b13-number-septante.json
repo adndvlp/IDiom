@@ -1,0 +1,21 @@
+{
+  "expressionId": "b13-number-septante",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "seventy",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "seventy",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "Regional variant; see the card for its distribution."
+    }
+  ]
+}

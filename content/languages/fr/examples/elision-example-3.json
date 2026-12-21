@@ -1,0 +1,20 @@
+{
+  "id": "elision-example-3",
+  "expressionIds": [
+    "b12-de-hotel"
+  ],
+  "prerequisiteIds": [
+    "script-sounds-overview",
+    "alphabet",
+    "silent-endings"
+  ],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-elision",
+    "oqlf-h-muet",
+    "oqlf-h-aspire",
+    "oqlf-liaison-required",
+    "oqlf-liaison-forbidden"
+  ],
+  "revision": 1
+}

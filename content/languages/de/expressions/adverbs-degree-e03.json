@@ -1,0 +1,43 @@
+{
+  "id": "adverbs-degree-e03",
+  "languageId": "de",
+  "text": "zu teuer",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[t͡suː ˈtɔʏ̯ɐ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "zu",
+      "kind": "word",
+      "pos": "adverb",
+      "features": {
+        "function": "degree"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "teuer",
+      "kind": "word",
+      "pos": "adjective"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-adverbs",
+    "ids-b03-comparison",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

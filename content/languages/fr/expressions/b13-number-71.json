@@ -1,0 +1,61 @@
+{
+  "id": "b13-number-71",
+  "languageId": "fr",
+  "text": "soixante et onze",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/swasɑ̃t e ɔ̃z/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "soixante",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "60"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "et",
+      "kind": "word",
+      "pos": "conjunction"
+    },
+    {
+      "id": "s4",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s5",
+      "text": "onze",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "11"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

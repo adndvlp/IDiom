@@ -1,0 +1,25 @@
+{
+  "expressionId": "ss-eszett-e02",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "measurements",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "measurements",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈmaːsə]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

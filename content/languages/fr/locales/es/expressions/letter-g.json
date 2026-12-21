@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-g",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "letra G",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "letra G",
+      "kind": "meaning"
+    }
+  ]
+}

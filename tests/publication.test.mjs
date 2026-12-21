@@ -27,7 +27,19 @@ test('el piloto distingue borrador, candidato verificable y estándares pendient
   assert.equal(draft.status, 'pending');
   assert.equal(draft.cards, 0);
   assert.ok(draft.issues.some(({code}) => code === 'profile'));
-  assert.ok(draft.issues.some(({code}) => code === 'audio'));
+  assert.ok(!draft.issues.some(({code}) => code === 'audio'));
+});
+
+test('el piloto se publica sin grabaciones porque la voz del dispositivo lee las fichas', () => {
+  const content = candidate();
+  const [language] = content.languages;
+  delete language.publication;
+  language.audio = [];
+  for (const expression of language.expressions) expression.audioIds = [];
+  const report = assessPilot(content, compileContent(content));
+  assert.deepEqual(report.issues, []);
+  assert.equal(report.status, 'ready');
+  assert.equal(report.audioSamples, 0);
 });
 
 test('el contrato general conserva fallback pero el piloto exige revisión y fichas directas en ambos locales', () => {
@@ -43,9 +55,8 @@ test('el contrato general conserva fallback pero el piloto exige revisión y fic
   assert.deepEqual(report.issues.filter(({code}) => code === 'locale').map(({cardId, locale}) => [cardId, locale]), [['entry', 'en']]);
 });
 
-test('la verificación detecta muestras ausentes, sin revisión o con un ejemplo ajeno', () => {
+test('si la entrega incluye grabaciones, la verificación detecta muestras sin revisión, ausentes o con un ejemplo ajeno', () => {
   for (const mutate of [
-    (language) => delete language.publication,
     (language) => {language.audio.find(({id}) => id === 'sample-b').verified = false;},
     (language) => {language.publication.audioSamples.phrase.audioId = 'sample-a';},
     (language) => {language.publication.audioSamples.expression = 'sample-phrase';},

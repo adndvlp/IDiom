@@ -1,0 +1,16 @@
+{
+  "expressionId": "letter-v",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "Letra В / в (nombre: вэ)",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "Letra В / в (nombre: вэ)",
+      "kind": "meaning"
+    }
+  ]
+}

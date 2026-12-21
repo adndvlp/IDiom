@@ -1,0 +1,77 @@
+{
+  "id": "b03-her-table",
+  "languageId": "ru",
+  "text": "Её стол",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "Eë stol"
+    },
+    {
+      "system": "stress",
+      "value": "Её стол"
+    },
+    {
+      "system": "ipa",
+      "value": "[jɪˈjo stol]"
+    },
+    {
+      "system": "ipa",
+      "value": "[jɪˈjo]",
+      "segmentIds": [
+        "s1"
+      ]
+    },
+    {
+      "system": "ipa",
+      "value": "[stol]",
+      "segmentIds": [
+        "s3"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Её",
+      "kind": "word",
+      "pos": "determiner",
+      "features": {
+        "person": "3",
+        "possessorGender": "fem",
+        "indeclinable": "yes"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "стол",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "nom",
+        "gender": "masc",
+        "number": "sg",
+        "animacy": "inan",
+        "lemma": "стол"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-vy",
+    "jipa-russian",
+    "mn-declension-charts",
+    "mn-demonstrative",
+    "mn-index",
+    "mn-nominal"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "b12-la-ecole",
+  "languageId": "fr",
+  "text": "l’école",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/lekɔl/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "l’",
+      "kind": "word",
+      "pos": "article",
+      "features": {
+        "number": "singular",
+        "definiteness": "definite",
+        "gender": "feminine"
+      }
+    },
+    {
+      "id": "s2",
+      "text": "école",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "gender": "feminine",
+        "number": "singular"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "oqlf-ipa",
+    "oqlf-elision",
+    "oqlf-h-muet",
+    "oqlf-h-aspire",
+    "oqlf-liaison-required",
+    "oqlf-liaison-forbidden"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

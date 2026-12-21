@@ -1,0 +1,56 @@
+{
+  "id": "imperative-e03",
+  "languageId": "de",
+  "text": "Kommen Sie!",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈkɔmən ziː]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "Kommen",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "function": "formal-directive",
+        "person": "3",
+        "number": "plural",
+        "verb-form": "finite"
+      }
+    },
+    {
+      "id": "s2",
+      "text": " ",
+      "kind": "space"
+    },
+    {
+      "id": "s3",
+      "text": "Sie",
+      "kind": "word",
+      "pos": "pronoun",
+      "features": {
+        "case": "nominative",
+        "politeness": "formal"
+      }
+    },
+    {
+      "id": "s4",
+      "text": "!",
+      "kind": "punctuation"
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "ids-b02-present",
+    "ids-b02-imperative",
+    "ids-b02-imperative-forms",
+    "goethe-pronunciation"
+  ],
+  "register": "formal",
+  "synthesis": null
+}

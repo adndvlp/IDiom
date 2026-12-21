@@ -1,0 +1,47 @@
+{
+  "id": "b03-door-acc",
+  "languageId": "ru",
+  "text": "дверь",
+  "lang": "ru",
+  "readings": [
+    {
+      "system": "scientific-transliteration",
+      "value": "dverʹ"
+    },
+    {
+      "system": "stress",
+      "value": "дверь"
+    },
+    {
+      "system": "ipa",
+      "value": "[dvʲerʲ]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "дверь",
+      "kind": "word",
+      "pos": "noun",
+      "features": {
+        "case": "acc",
+        "gender": "fem",
+        "number": "sg",
+        "animacy": "inan",
+        "lemma": "дверь"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "gramota-accusative-animacy",
+    "jipa-russian",
+    "mn-accusative",
+    "mn-animate",
+    "mn-case-usage",
+    "mn-declension-charts"
+  ],
+  "revision": 1,
+  "synthesis": null,
+  "register": "neutral"
+}

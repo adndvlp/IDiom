@@ -1,0 +1,24 @@
+{
+  "id": "dialogue-directions-x02",
+  "expressionIds": [
+    "dialogue-directions-e08",
+    "dialogue-directions-e09"
+  ],
+  "prerequisiteIds": [
+    "dialogues-overview",
+    "ask-directions",
+    "ask-time",
+    "prepositions-contractions",
+    "vocab-transport",
+    "clock-formal",
+    "prepositions-motion-contrast",
+    "thanks"
+  ],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "ids-b03-dative",
+    "ids-b03-two-way",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

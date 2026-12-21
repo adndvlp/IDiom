@@ -1,0 +1,33 @@
+{
+  "id": "b12-inf-adorer",
+  "languageId": "fr",
+  "text": "adorer",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/adɔʁe/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "adorer",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verbForm": "infinitive"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "utexas-verbs",
+    "utexas-subjects",
+    "oqlf-ipa",
+    "robert-adorer"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

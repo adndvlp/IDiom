@@ -1,0 +1,33 @@
+{
+  "id": "vocab-transport-e11",
+  "languageId": "de",
+  "text": "einsteigen",
+  "lang": "de-DE",
+  "revision": 1,
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "[ˈaɪ̯nˌʃtaɪ̯ɡən]"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "einsteigen",
+      "kind": "word",
+      "pos": "verb",
+      "features": {
+        "verb-form": "infinitive",
+        "separable": "yes"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "ids-b03-dative",
+    "goethe-pronunciation"
+  ],
+  "register": "neutral",
+  "synthesis": null
+}

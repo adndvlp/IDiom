@@ -1,0 +1,13 @@
+{
+  "id": "script-sounds-overview-example-2",
+  "expressionIds": [
+    "word-dom",
+    "word-moloko"
+  ],
+  "prerequisiteIds": [],
+  "sourceIds": [
+    "bucknell-pronunciation",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

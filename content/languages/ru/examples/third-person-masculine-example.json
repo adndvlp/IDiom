@@ -1,0 +1,22 @@
+{
+  "id": "third-person-masculine-example",
+  "expressionIds": [
+    "b02-p-he-student",
+    "b02-p-he-reads"
+  ],
+  "prerequisiteIds": [
+    "pronouns-overview"
+  ],
+  "sourceIds": [
+    "cornell-address",
+    "gramota-conjugation",
+    "gramota-morphology-noun",
+    "jipa-russian",
+    "mn-conjugation",
+    "mn-gender",
+    "mn-index",
+    "mn-nominal",
+    "mn-pronouns"
+  ],
+  "revision": 1
+}

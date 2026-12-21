@@ -1,0 +1,16 @@
+{
+  "expressionId": "b02-dat-1p",
+  "locale": "es",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "daremos",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "daremos",
+      "kind": "meaning"
+    }
+  ]
+}

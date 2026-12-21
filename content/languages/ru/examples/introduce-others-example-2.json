@@ -1,0 +1,19 @@
+{
+  "id": "introduce-others-example-2",
+  "expressionIds": [
+    "word-maksim",
+    "introduce-maksim",
+    "nice-to-meet"
+  ],
+  "prerequisiteIds": [
+    "hello-world-overview",
+    "give-name"
+  ],
+  "sourceIds": [
+    "bucknell-grammar",
+    "bucknell-pronunciation",
+    "cornell-grammar",
+    "jipa-russian"
+  ],
+  "revision": 1
+}

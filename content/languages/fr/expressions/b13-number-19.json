@@ -1,0 +1,36 @@
+{
+  "id": "b13-number-19",
+  "languageId": "fr",
+  "text": "dix-neuf",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/diznœf/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "dix-neuf",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "19"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

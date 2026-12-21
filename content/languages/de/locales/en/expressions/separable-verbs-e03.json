@@ -1,0 +1,25 @@
+{
+  "expressionId": "separable-verbs-e03",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "call",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "call",
+      "kind": "meaning"
+    }
+  ],
+  "learnerReadings": [
+    {
+      "text": "[ˈanʁuːfən]",
+      "note": "Sustain the marked vowel.",
+      "segmentIds": [
+        "s1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "expressionId": "b03-horosho",
+  "locale": "en",
+  "status": "draft",
+  "sourceRevision": 1,
+  "naturalTranslation": "well",
+  "glosses": [
+    {
+      "segmentIds": [
+        "s1"
+      ],
+      "text": "well",
+      "kind": "meaning"
+    }
+  ]
+}

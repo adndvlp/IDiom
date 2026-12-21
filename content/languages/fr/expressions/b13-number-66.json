@@ -1,0 +1,36 @@
+{
+  "id": "b13-number-66",
+  "languageId": "fr",
+  "text": "soixante-six",
+  "lang": "fr",
+  "readings": [
+    {
+      "system": "ipa",
+      "value": "/swasɑ̃tsis/"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "text": "soixante-six",
+      "kind": "word",
+      "pos": "numeral",
+      "features": {
+        "value": "66"
+      }
+    }
+  ],
+  "audioIds": [],
+  "sourceIds": [
+    "robert-cardinals",
+    "oqlf-number-hyphens",
+    "oqlf-number-six-dix",
+    "oqlf-number-vingt",
+    "oqlf-number-un",
+    "oqlf-number-onze",
+    "oqlf-ipa"
+  ],
+  "revision": 1,
+  "register": "neutral",
+  "synthesis": null
+}

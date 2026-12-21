@@ -1,0 +1,17 @@
+{
+  "id": "vocab-transport-x02",
+  "expressionIds": [
+    "vocab-transport-e15"
+  ],
+  "prerequisiteIds": [
+    "thematic-vocabulary-overview",
+    "prepositions-origin",
+    "vocab-city"
+  ],
+  "sourceIds": [
+    "goethe-b03-a2",
+    "ids-b03-dative",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}

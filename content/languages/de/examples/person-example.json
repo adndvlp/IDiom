@@ -1,0 +1,19 @@
+{
+  "id": "person-example",
+  "expressionIds": [
+    "i-am-a-person"
+  ],
+  "prerequisiteIds": [
+    "nouns-overview",
+    "sein-present"
+  ],
+  "sourceIds": [
+    "ids-nouns",
+    "ids-case-inflection",
+    "ids-articles",
+    "rat-capitals",
+    "dw-a1-grammar-index",
+    "goethe-pronunciation"
+  ],
+  "revision": 1
+}
