@@ -30,7 +30,7 @@ La navegación principal es idioma estudiado → grupo → ficha. Se admiten con
 | D16 | Sin cuentas ni credenciales obligatorias | Acordado |
 | D17 | Ejercicios independientes de publicación editorial | Acordado |
 | D18 | TDD, SDD, entregas y auditoría | Acordado |
-| D19 | Código fuente disponible, gratuito y sin explotación comercial por terceros; preferencia por dependencias permisivas, sin claves y evaluadas por calidad | Acordado; PolyForm Noncommercial 1.0.0 como candidata para código propio y CC BY-NC 4.0 para contenido propio; formalizar derechos y excepciones en P00 antes de publicar |
+| D19 | Código fuente disponible, gratuito y sin explotación comercial por terceros; preferencia por dependencias permisivas, sin claves y evaluadas por calidad | Acordado; PolyForm Noncommercial 1.0.0 para código propio y CC BY-NC 4.0 para contenido propio, adoptadas el 2026-12-21 con su [registro de derechos](dependencies/distribution-rights.md); faltan los términos de contribución antes de publicar |
 | D20 | Marcos oficiales versionados, cobertura y progreso sin atribuir certificación | Acordado |
 
 Fuera del mínimo: reconocimiento de voz, evaluación automática de acento, conversación generativa, sincronización multiusuario, cursos oficiales certificados, cobros, publicidad y backend obligatorio. El traductor libre y el repaso son compromisos funcionales, no bloquean las entregas de consulta. No se anuncia una función no acreditada.
@@ -89,7 +89,7 @@ Publicar un idioma significa ofrecer al menos un bloque editorial coherente y re
 
 ## 7. Riesgos y decisiones pendientes de evidencia
 
-Formalización de la política no comercial (PolyForm Noncommercial 1.0.0 candidata para software propio y CC BY-NC 4.0 candidata para contenido propio; verificar excepciones institucionales, titularidad, compatibilidad y autorización antes de publicar); reutilización autorizada de AllDoc y terceros; cobertura y calidad por par de traducción; voces/archivos por variante; costes y límites de hosting de modelos; fuentes oficiales y permisos de listas de estándares; fuentes de población lingüística; prueba del selector con rutas estáticas; calidad de corpus y traducciones. Estos son gates por capacidad, no una nueva ronda de aprobación del producto. Las decisiones de implementación que cambien alcance o introduzcan excepciones de licencia/coste requieren ADR y, si implican compromisos nuevos, aprobación explícita.
+Términos de contribución y excepciones institucionales de la política no comercial (licencias y titularidad registradas el 2026-12-21); reutilización autorizada de terceros; cobertura y calidad por par de traducción; voces/archivos por variante; costes y límites de hosting de modelos; fuentes oficiales y permisos de listas de estándares; fuentes de población lingüística; prueba del selector con rutas estáticas; calidad de corpus y traducciones. Estos son gates por capacidad, no una nueva ronda de aprobación del producto. Las decisiones de implementación que cambien alcance o introduzcan excepciones de licencia/coste requieren ADR y, si implican compromisos nuevos, aprobación explícita.
 
 ## 8. Referencias de diseño
 

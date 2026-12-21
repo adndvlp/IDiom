@@ -10,7 +10,7 @@ Cada locale emite `navigation/capabilities.json` y muestra la disponibilidad en 
 
 `verify:artifact` compara índices y hashes de audio con la proyección, exige HTML y metadatos de cada ruta pública y comprueba el destino de las referencias locales y los recursos declarados en HTML. Se comprueban la marca `.nojekyll`, el HTML de error y el tamaño máximo de 1 GB. El verificador rechaza enlaces simbólicos y duros, archivos ocultos inesperados y archivos sin referencia en las particiones de navegación, fichas y medios. [Límites de GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits), [formato del artefacto de Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages#configuring-the-upload-pages-artifact-action).
 
-El workflow existente conserva la verificación de borradores y añade publicación manual en `main`. Tras la compuerta de P11, derechos y auditoría, ejecuta las pruebas, incorpora licencia, avisos y SBOM y sube `build-pages`. La operación de despliegue tiene permisos de Pages y OIDC en su propio job. Las acciones de empaquetado y despliegue quedan fijadas a commits de GitHub. Se usa la subruta `/IDiom/` del proyecto. [Upload v5.0.0](https://github.com/actions/upload-pages-artifact/releases/tag/v5.0.0), [Deploy v5.0.1](https://github.com/actions/deploy-pages/releases/tag/v5.0.1).
+El workflow existente conserva la verificación de borradores. Desde el 2026-12-21 publica con cada push a `main` en cuanto pasa `verify:release`. Si quedan pendientes, la CI sigue en verde sin publicar, y la ejecución manual exige la revisión completa. Tras la compuerta de P11, derechos y auditoría, ejecuta las pruebas, incorpora licencia, avisos y SBOM y sube `build-pages`. La operación de despliegue tiene permisos de Pages y OIDC en su propio job. Las acciones de empaquetado y despliegue quedan fijadas a commits de GitHub. Se usa la subruta `/IDiom/` del proyecto. [Upload v5.0.0](https://github.com/actions/upload-pages-artifact/releases/tag/v5.0.0), [Deploy v5.0.1](https://github.com/actions/deploy-pages/releases/tag/v5.0.1).
 
 ## Inventario y seguridad
 
@@ -31,12 +31,12 @@ La base reportó **ocho avisos** sobre cuatro versiones, con dos de severidad al
 
 | Decisión | Evidencia y pendientes |
 | --- | --- |
-| D01–D04 | [Base](P00-base.md), [navegación](P03-navegacion.md) y artefactos P13 en raíz y `/IDiom/`. Derechos sobre aportaciones de AllDoc y prueba en el dominio desplegado pendientes. |
-| D05–D08 | [Currículo](P02-curriculo.md), [localización](P04-localizacion.md), [piloto](P11-piloto.md) e [integración](P12-idiomas.md). El catálogo sigue a la espera de entregas externas. |
+| D01–D04 | [Base](P00-base.md), [navegación](P03-navegacion.md) y artefactos P13 en raíz y `/IDiom/`. El [registro de derechos](../dependencies/distribution-rights.md) cubre AllDoc. Falta la prueba en el dominio desplegado. |
+| D05–D08 | [Currículo](P02-curriculo.md), [localización](P04-localizacion.md), [piloto](P11-piloto.md) e [integración](P12-idiomas.md). Francés, ruso y alemán están integrados en borrador. El catálogo público espera la entrega revisada del piloto. |
 | D09–D12 | [Render](P05-render.md) y [audio](P06-audio.md), localización versionada y validación de medios. Continúan pendientes las revisiones lingüísticas y de pronunciación de los recursos reales. |
 | D13 | [Consulta contextual](P07-contextual.md) y [traducción libre](P08-libre.md). El manifiesto expone cero direcciones acreditadas. |
 | D14–D17 | [Navegación](P03-navegacion.md), [ejercicios](P09-ejercicios.md) y [estándares](P10-estandares.md). Biblioteca y progreso locales, uso sin cuenta y práctica opcional. |
-| D18–D19 | CI, revisión de licencias y auditoría local de P13, con [procedimiento de contribución](../../CONTRIBUTING.md). Registro de derechos y textos de licencia pendientes. |
+| D18–D19 | CI, revisión de licencias y auditoría local de P13, con [procedimiento de contribución](../../CONTRIBUTING.md). Desde el 2026-12-21, las licencias están en `LICENSE` y `licenses/` y la titularidad en el [registro de derechos](../dependencies/distribution-rights.md). Faltan los términos de contribución. |
 | D20 | [Estándares](P10-estandares.md) y [piloto](P11-piloto.md). Implementación verificada con datos sintéticos. Registro oficial y permisos pendientes del contenido real. |
 
 ## Pruebas
@@ -59,8 +59,19 @@ En la primera pasada, WebKit mostró un fallo intermitente al pulsar un enlace d
 
 El [seguimiento de accesibilidad](P13-accesibilidad.md) registra las correcciones de menús y controles de audio y la verificación con zoom nativo al 200 % en Chromium.
 
+## Revisión del 2026-12-21
+
+Base `d7f7af1` con la integración en borrador de francés, ruso y alemán. Entorno Linux x86_64, Node 26.13.1 y npm 11.20.0.
+
+| Comprobación | Resultado observado |
+| --- | --- |
+| `npm run verify:release` | Salida 1 con un único bloqueo: «Falta verificar la entrega editorial del piloto P11.» La licencia, los textos de terceros, el registro de derechos y la auditoría del lockfile vigente ya no aparecen como pendientes. |
+| SHA-256 de `package-lock.json` | `d9e77f5eac2e918fc8557a2b8284b63481d999235b83fc23bf58fa789f9474d7`, igual al de `release-audit.json`, revisado y con cero críticos sin mitigar. |
+
+La [regresión de la integración](P12-de-B03.md#regresión-común) recoge el resto de comprobaciones. Con la CI actual, cuando el piloto pase la compuerta, el siguiente push a `main` publicará el sitio.
+
 ## Dependencias pendientes
 
 - Entrega editorial bilingüe y audio revisado del piloto P11. Los estándares y las ampliaciones requieren sus propios recursos externos.
-- Acreditación de derechos de distribución y textos de licencia aplicables al código, contenido, audio y terceros.
+- Términos de contribución, señalados en el [ADR 0001](../adrs/0001-base-estatica-y-derechos.md). `verify:release` no los comprueba. Los permisos de audio y de cada entrega editorial se acreditan por recurso.
 - Ejecución del workflow en GitHub y comprobación de las rutas y los recursos desde el dominio publicado. La [verificación HTTP de continuación](P13-hosting.md) está disponible para ese artefacto.
