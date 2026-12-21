@@ -20,8 +20,8 @@ export function corpusPayload(routes: readonly NavigationRoute[], originals: Com
         {...originals.expressions[expressionKey], audio: [], direction: page.language!.direction};
       const entry = shard.get(expressionKey) ?? {key: expressionKey, expression, terms: [], references: [], examples: [], alternatives: []};
       const primary = card.expressionIds.includes(id);
-      const usedBy = examples.find((example) => example.expressionIds.includes(id));
-      const anchor = primary ? `#expression-${id}` : `#example-${usedBy!.id}`;
+      // Every expression of the card and its examples is shown once as a block with its own anchor (ADR 0015).
+      const anchor = `#expression-${id}`;
       if (page.kind === 'card') {
         addLocalizedReferences(entry, page, local, primary, anchor, card.revision);
       } else {
@@ -49,7 +49,7 @@ function addLocalizedReferences(entry: CorpusEntry, page: Extract<ReadingRoute, 
   }
   page.examples.forEach((example, index) => {
     if (primary || example.expressionIds.includes(id)) {
-      entry.examples.push({id: example.id, cardKey: key, path: `${page.path}#example-${example.id}`, title: example.title,
+      entry.examples.push({id: example.id, cardKey: key, path: `${page.path}#expression-${example.expressionIds[0]}`, title: example.title,
         cardTitle: title, number: index + 1});
     }
   });

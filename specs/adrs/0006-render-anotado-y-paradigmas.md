@@ -1,6 +1,6 @@
 # ADR 0006 · Render anotado y paradigmas
 
-**Estado** aceptada para P05 · **Fecha** 2026-12-11.
+**Estado** aceptada para P05 · **Fecha** 2026-12-11. El [ADR 0015](0015-ficha-minima-alineada.md) sustituye desde el 2026-12-21 la presentación de la ficha: segunda y tercera secciones y controles de lectura. La proyección y los paradigmas siguen vigentes.
 
 Cada ruta de ficha recibe los originales y el paquete revisado de su locale durante la compilación. La proyección conserva un registro por expresión y enlaza las referencias de ficha y ejemplo por ID. La definición, las notas, el recordatorio y las explicaciones usan el AST permitido del parser de P01. El HTML de la ruta contiene el contenido de lectura y las tablas.
 

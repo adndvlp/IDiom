@@ -23,7 +23,7 @@ La navegación principal es idioma estudiado → grupo → ficha. Se admiten con
 | D09 | Traducciones editoriales versionadas, sin traducción automática en lectura | Acordado |
 | D10 | Audio por voz del dispositivo (síntesis del navegador, sin backend); grabaciones revisadas opcionales; sin micrófono inicial | Acordado; [ADR 0014](adrs/0014-revision-con-ia-y-voz-del-dispositivo.md) |
 | D11 | Romanización y notación estándar; ayuda fonética localizada independiente | Acordado |
-| D12 | Anotación gramatical editorial, colores consistentes y etiquetas accesibles | Acordado |
+| D12 | Anotación gramatical editorial, colores consistentes y etiquetas accesibles | Acordado; en la ficha, un color por columna alineada desde el 2026-12-21 ([ADR 0015](adrs/0015-ficha-minima-alineada.md)) |
 | D13 | Traductor contextual y libre, desacoplados | Acordado; proveedor por validar |
 | D14 | Aprendizaje acumulativo y repaso espaciado opcional | Acordado |
 | D15 | Preferencias, favoritos, recientes y progreso local | Propuesta técnica |

@@ -218,7 +218,7 @@ preview('sin JavaScript la portada conserva los enlaces y oculta las acciones in
     await page.getByRole('region', {name: 'Catálogo', exact: true}).getByRole('link', {name: /Mandarín/}).click();
     await page.getByRole('main').getByRole('link', {name: /Grupo de prueba/}).click();
     await page.getByRole('main').getByRole('link', {name: /Render de prueba/}).click();
-    await expect(page.locator('#expression-annotated .idiom-original-text')).toHaveText('你好， 12。');
+    await expect(page.locator('#expression-annotated [data-layer="original"]')).toHaveText(['你', '好', '，', '12', '。']);
     await expect(page.getByRole('button', {name: 'Practicar'})).toHaveCount(0);
     await expect(page.getByRole('link', {name: 'Ver grupos'})).toBeVisible();
   } finally {
@@ -236,13 +236,13 @@ preview('la portada publicada abre una búsqueda enfocada y la ficha prioriza la
   await field.fill('Render de prueba');
   await page.getByRole('option').filter({hasText: 'Render de prueba'}).click();
   await expect(page).toHaveURL(language + 'sample/render/');
-  const original = page.locator('#expression-annotated .idiom-original-text');
+  const original = page.locator('#expression-annotated [data-layer="original"]');
   const paradigm = page.getByRole('table', {name: 'Paradigma de prueba'});
-  await expect(original).toBeInViewport();
-  expect((await original.boundingBox())!.y).toBeLessThan((await paradigm.boundingBox())!.y);
+  await expect(original.first()).toBeInViewport();
+  expect((await original.first().boundingBox())!.y).toBeLessThan((await paradigm.boundingBox())!.y);
   await page.getByRole('button', {name: 'Activar modo oscuro'}).click();
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
-  await expect(original).toHaveText('你好， 12。');
+  await expect(original).toHaveText(['你', '好', '，', '12', '。']);
 });
 
 preview('la búsqueda de la barra móvil conserva su lugar y devuelve el foco sin desplazar el catálogo', async ({page}) => {
@@ -271,5 +271,6 @@ preview('en móvil el índice lleva al grupo activo sin recorrer una ficha larga
   await expect(sidebar).toBeInViewport();
   await sidebar.getByRole('link', {name: 'Ficha de prueba', exact: true}).click();
   await expect(page).toHaveURL(language + 'sample/entry/');
-  await expect(page.getByRole('heading', {name: 'Ficha de prueba', exact: true})).toBeInViewport();
+  await expect(page.getByRole('heading', {level: 1, name: 'Ficha de prueba', exact: true})).toHaveCount(1);
+  await expect(page.locator('.idiom-block').first()).toBeInViewport();
 });

@@ -11,6 +11,7 @@ const production = staticTest();
 const language = 'apuntes/fixture-zh/';
 const sample = `${language}sample/render/`;
 const original = '你好， 12。';
+const segments = ['你', '好', '，', '12', '。'];
 const audio = /\/IDiom\/media\/fixture-zh\/[a-f0-9]{64}\.wav$/;
 
 preview('compara las respuestas HTTP del piloto técnico con su artefacto', async ({baseURL}) => {
@@ -43,18 +44,18 @@ preview('recorre la consulta bilingüe del piloto técnico con búsqueda, audio 
   await expect(page).toHaveURL('/IDiom/' + sample);
   await expect(page.getByRole('heading', {name: 'Render de prueba', exact: true})).toBeVisible();
   const expression = page.locator('#expression-annotated');
-  await expect(expression.locator('.idiom-original-text')).toHaveText(original);
+  await expect(expression.locator('[data-layer="original"]')).toHaveText(segments);
   expect(requestedAudio).toEqual([]);
 
   await localePicker(page).click();
   await page.getByRole('link', {name: 'English', exact: true}).click();
   await expect(page).toHaveURL('/IDiom/en/' + sample);
   await expect(page.getByRole('heading', {name: 'Test rendering', exact: true})).toBeVisible();
-  await expect(expression.locator('.idiom-original-text')).toHaveText(original);
+  await expect(expression.locator('[data-layer="original"]')).toHaveText(segments);
   await expect(page.locator('link[rel="alternate"][hreflang="es"]')).toHaveAttribute('href',
     'https://adndvlp.github.io/IDiom/' + sample);
   await page.reload();
-  await expect(expression.locator('.idiom-original-text')).toHaveText(original);
+  await expect(expression.locator('[data-layer="original"]')).toHaveText(segments);
   expect(requestedAudio).toEqual([]);
 
   const response = page.waitForResponse((item) => audio.test(item.url()) && [200, 206].includes(item.status()));
@@ -63,7 +64,7 @@ preview('recorre la consulta bilingüe del piloto técnico con búsqueda, audio 
   await expect(expression.getByRole('status')).toContainText('Reviewed synthesis');
   await expression.getByRole('button', {name: /^Stop audio/}).click();
 
-  await expression.getByRole('button', {name: /^Look up in context/}).click();
+  await page.getByRole('button', {name: 'Contextual lookup', exact: true}).click();
   const panel = page.getByRole('dialog', {name: 'Contextual lookup'});
   await expect(panel.locator('.idiom-original-text')).toHaveText(original);
   await expect(panel.getByRole('group', {name: 'Natural translation'}).getByText('Test translation', {exact: true})).toBeVisible();

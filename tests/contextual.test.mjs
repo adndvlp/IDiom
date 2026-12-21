@@ -45,8 +45,9 @@ test('cada partición conserva referencias revisadas, ejemplos y destinos de fal
   assert.equal(main.references.length, 3);
   assert.ok(main.references.every(({path, revision}) => revision === 1 && !path.includes('/draft/')));
   const example = matchCorpus(index(es), '甲', 'original')[0].entry;
-  assert.match(example.references[0].path, /\/render\/#example-example$/);
+  assert.match(example.references[0].path, /\/render\/#expression-example-only$/);
   assert.equal(example.examples[0].title, 'Ejemplo de prueba');
+  assert.match(example.examples[0].path, /\/render\/#expression-form$/);
   const unavailable = matchCorpus(index(en), '天', 'original')[0].entry;
   assert.equal(unavailable.localization, undefined);
   assert.deepEqual(unavailable.alternatives, [{locale: 'es', path: '/IDiom/apuntes/fixture-zh/sample/context-es/#expression-context-es'}]);

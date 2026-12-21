@@ -84,7 +84,7 @@ function ReadCard({page}: {page: CardPage}) {
   useEffect(() => {void change({kind: 'visit', key, at: Date.now()});}, [change, key]);
   return <>
     <div className="idiom-card-heading">
-      <h1>{page.card.title}</h1>
+      <h1 className="idiom-visually-hidden">{page.card.title}</h1>
       <div className="idiom-card-actions">
         <button className="idiom-button idiom-favorite" type="button" disabled={status === 'loading'}
           title={favorite ? text.unfavorite : text.favorite} aria-label={favorite ? text.unfavorite : text.favorite}

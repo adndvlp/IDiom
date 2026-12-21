@@ -104,7 +104,7 @@ test('la ausencia de voz conserva la ficha y voiceschanged detecta una opción l
   const listen = page.getByRole('button', {name: /^Escuchar/});
   await expect(listen).toBeDisabled();
   await expect(page.getByText('Audio no disponible', {exact: true})).toBeVisible();
-  await expect(page.locator('.idiom-original-text')).toHaveText('你好');
+  await expect(page.locator('[data-layer="original"]')).toHaveText('你好');
   expect(await calls(page)).toEqual([]);
   await page.evaluate((value) => (window as AudioTestWindow).audioTest.changeVoices([value]), first);
   await expect(listen).toBeEnabled();

@@ -59,10 +59,6 @@ export function rememberPalette(palette: 'dark' | 'light', locales: readonly str
   updatePreferences({palette}, locales);
 }
 
-export function rememberGlosses(showGlosses: boolean, locales: readonly string[]) {
-  updatePreferences({showGlosses}, locales);
-}
-
 export function rememberOnlineVoices(locales: readonly string[]) {
   updatePreferences({onlineVoices: true}, locales);
 }
