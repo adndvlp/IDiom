@@ -92,10 +92,25 @@ El ADR 0014 admite las voces en línea del navegador con consentimiento. Primero
 | `npm run measure:static -- --check` | Salida 0. LCP de 1 224, 1 228, 1 216, 1 216 y 1 232 ms. Mediana **1 224 ms** y CLS **0**. |
 | Pasos de publicación de la CI: copia de licencias, SBOM y `verify:artifact` sobre `build-pages` | Salida 0. 58 páginas verificadas y 181 archivos. |
 
+### CI en `main`
+
+El merge `d6c7ad0` (`733a6c3` antes de corregir el autor de los commits) disparó la [ejecución 50727284816](https://github.com/adndvlp/IDiom/actions/runs/50727284816). Los jobs `p00` y `pages` terminaron en `success`.
+
+| Paso | Resultado del log |
+| --- | --- |
+| `npm run verify:release` y `npm run verify:publication -- --if-published` | «Revisión de publicación completa.» y «Candidato P11 validado. Fichas bilingües: 22. Archivos de muestra: 0.» |
+| `npm test` | 105 de 105. |
+| `npm run verify:static` | 58 páginas en `build` y en `build-pages`, cinco pruebas de artefacto verdes en cada uno. |
+| `npm run test:ui` | 240 pruebas en Chromium, Firefox y WebKit: 234 verdes y 6 omitidas, dos por navegador, por el catálogo con fichas publicadas. 44 páginas de navegación verificadas. |
+| `npm run measure:static -- --check` | Mediana de LCP de 1 156 ms. |
+| `verify:artifact` y despliegue | 58 páginas y 181 archivos verificados. El despliegue de `github-pages` quedó en `success` con la URL `https://adndvlp.github.io/IDiom/`. |
+
+Desde este entorno no se pudo abrir el dominio publicado porque la red no permite ese host. La comprobación HTTP del sitio desplegado sigue pendiente.
+
 ## Dependencias pendientes
 
 - Las 22 fichas de B01 están revisadas con IA y publicadas en el candidato ([informe](P11-revision-ia-B01.md)). No hubo revisión humana ni escucha.
-- La ejecución de la CI en `main` con Firefox y WebKit, y la comprobación del sitio desplegado.
+- La comprobación HTTP del sitio desplegado en `https://adndvlp.github.io/IDiom/`. La CI de `main` ya pasó en los tres navegadores.
 - Desde el 2026-12-21, el piloto no requiere grabaciones: suena la voz del dispositivo y la revisión puede hacerse con IA ([ADR 0014](../adrs/0014-revision-con-ia-y-voz-del-dispositivo.md)). Si se incluyen grabaciones, se siguen comprobando su integridad y su referencia.
 - Registro mínimo de estándar cuando se disponga de fuente y permiso. La vista conserva el estado pendiente.
 - Revisión del despliegue en P13. La licencia y el registro de derechos están formalizados desde el 2026-12-21.
