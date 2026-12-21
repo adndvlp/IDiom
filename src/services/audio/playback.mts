@@ -1,7 +1,7 @@
 export type SpeechRate = 0.75 | 1;
-export type AudioOrigin = 'recorded' | 'generated' | 'device';
+export type AudioOrigin = 'recorded' | 'generated' | 'device' | 'online';
 export type PlaybackSource = {kind: 'file'; url: string; lang: string; origin: 'recorded' | 'generated'} |
-  {kind: 'device'; voice: SpeechSynthesisVoice; text: string};
+  {kind: 'device'; voice: SpeechSynthesisVoice; text: string; online?: boolean};
 
 export interface PlaybackState {
   controlId: string;
@@ -33,7 +33,7 @@ export function createPlaybackController(play: PlayAudio, onChange: (state?: Pla
     active = request;
     const {signal} = request.controller;
     for (const [index, source] of sources.entries()) {
-      const origin = source.kind === 'device' ? 'device' : source.origin;
+      const origin = source.kind === 'device' ? (source.voice.localService === false ? 'online' : 'device') : source.origin;
       const lang = source.kind === 'device' ? source.voice.lang : source.lang;
       onChange({controlId, origin, lang, status: 'loading'});
       try {

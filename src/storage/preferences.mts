@@ -8,6 +8,7 @@ interface Preferences {
   speechVoices?: Record<string, string>;
   palette?: 'dark' | 'light';
   showGlosses?: boolean;
+  onlineVoices?: boolean;
 }
 
 export function parsePreferences(raw: string | null, locales: readonly string[]): Preferences {
@@ -15,7 +16,7 @@ export function parsePreferences(raw: string | null, locales: readonly string[])
   try {
     const value: unknown = JSON.parse(raw);
     if (!value || typeof value !== 'object' || Array.isArray(value)) return {};
-    const {locale, speechRate, speechVoices, palette, showGlosses} = value as Record<string, unknown>;
+    const {locale, speechRate, speechVoices, palette, showGlosses, onlineVoices} = value as Record<string, unknown>;
     const preferences: Preferences = {};
     if (typeof locale === 'string' && locales.includes(locale)) preferences.locale = locale;
     if (speechRate === 0.75 || speechRate === 1) preferences.speechRate = speechRate;
@@ -26,6 +27,7 @@ export function parsePreferences(raw: string | null, locales: readonly string[])
     }
     if (palette === 'dark' || palette === 'light') preferences.palette = palette;
     if (typeof showGlosses === 'boolean') preferences.showGlosses = showGlosses;
+    if (onlineVoices === true) preferences.onlineVoices = true;
     return preferences;
   } catch {
     return {};
@@ -59,6 +61,10 @@ export function rememberPalette(palette: 'dark' | 'light', locales: readonly str
 
 export function rememberGlosses(showGlosses: boolean, locales: readonly string[]) {
   updatePreferences({showGlosses}, locales);
+}
+
+export function rememberOnlineVoices(locales: readonly string[]) {
+  updatePreferences({onlineVoices: true}, locales);
 }
 
 export function rememberSpeechRate(speechRate: SpeechRate, locales: readonly string[]) {

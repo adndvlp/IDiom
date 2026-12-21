@@ -61,7 +61,7 @@ export const playBrowserAudio: PlayAudio = (source, rate, signal, onPlaying) => 
     };
   }
 
-  if (source.voice.localService !== true) throw new Error('Local voice required');
+  if (source.voice.localService !== true && source.online !== true) throw new Error('Online voice requires consent');
   const speech = window.speechSynthesis;
   const utterance = new SpeechSynthesisUtterance(source.text);
   utterance.voice = source.voice;

@@ -8,7 +8,7 @@ import type {ReadableExpression, ReadingContent} from '../../domain/reading/type
 import {playBrowserAudio} from '../../services/audio/browser.mts';
 import {createPlaybackController} from '../../services/audio/playback.mts';
 import type {PlaybackSource, PlaybackState, SpeechRate} from '../../services/audio/playback.mts';
-import {readPreferences, rememberSpeechRate, rememberSpeechVoice} from '../../storage/preferences.mts';
+import {readPreferences, rememberOnlineVoices, rememberSpeechRate, rememberSpeechVoice} from '../../storage/preferences.mts';
 import {useNavigation, useNavigationText} from '../navigation/navigation';
 import Icon from '../Icon';
 
@@ -21,6 +21,8 @@ interface AudioContextValue {
   play: (id: string, sources: PlaybackSource[]) => void;
   rate: SpeechRate;
   changeRate: (rate: SpeechRate) => void;
+  online: boolean;
+  allowOnline: () => void;
 }
 
 const AudioContext = createContext<AudioContextValue | undefined>(undefined);
@@ -31,6 +33,7 @@ export function AudioPlaybackProvider({profile, children}: {profile: ReadingCont
   const [capabilities, setCapabilities] = useState<AudioContextValue['capabilities']>();
   const [rate, setRate] = useState<SpeechRate>(1);
   const [selected, setSelected] = useState<Record<string, string>>({});
+  const [online, setOnline] = useState(false);
   const [state, setState] = useState<PlaybackState>();
   const [controller] = useState(() => createPlaybackController(playBrowserAudio, setState));
 
@@ -38,6 +41,7 @@ export function AudioPlaybackProvider({profile, children}: {profile: ReadingCont
     const preferences = readPreferences(locales);
     setRate(preferences.speechRate ?? 1);
     setSelected(preferences.speechVoices ?? {});
+    setOnline(preferences.onlineVoices === true);
     const audio = document.createElement('audio');
     const formats = new Set(Object.entries(audioMimeTypes).filter(([, mime]) => audio.canPlayType(mime)).map(([extension]) => extension));
     const speech = typeof SpeechSynthesisUtterance === 'function' ? window.speechSynthesis : undefined;
@@ -61,7 +65,11 @@ export function AudioPlaybackProvider({profile, children}: {profile: ReadingCont
     };
   }, [controller, history, locales]);
 
-  return <AudioContext.Provider value={{state, capabilities, profile, rate, selected,
+  return <AudioContext.Provider value={{state, capabilities, profile, rate, selected, online,
+    allowOnline: () => {
+      setOnline(true);
+      rememberOnlineVoices(locales);
+    },
     play: (id, sources) => {void controller.toggle(id, sources, rate);},
     choose: (lang, voice) => {
       controller.stop();
@@ -81,8 +89,9 @@ function fileSources(expression: ReadableExpression, formats: Set<string>): Play
     .map(({path, kind, lang}) => ({kind: 'file', url: path, origin: kind, lang}));
 }
 
-function expressionVoices(expression: ReadableExpression, voices: SpeechSynthesisVoice[], profile: ReadingContent['audioProfile']) {
-  return expression.synthesisText === null ? [] : eligibleVoices(voices, expression.lang, profile.script, profile.voiceLocales);
+function expressionVoices(expression: ReadableExpression, voices: SpeechSynthesisVoice[], profile: ReadingContent['audioProfile'],
+  online: boolean) {
+  return expression.synthesisText === null ? [] : eligibleVoices(voices, expression.lang, profile.script, profile.voiceLocales, {online});
 }
 
 export function AudioSpeed({expressions}: {expressions: ReadableExpression[]}) {
@@ -91,7 +100,7 @@ export function AudioSpeed({expressions}: {expressions: ReadableExpression[]}) {
   const {locale} = useNavigation();
   if (!audio?.capabilities) return null;
   const {formats, voices} = audio.capabilities;
-  if (!expressions.some((expression) => fileSources(expression, formats).length || expressionVoices(expression, voices, audio.profile).length)) return null;
+  if (!expressions.some((expression) => fileSources(expression, formats).length || expressionVoices(expression, voices, audio.profile, audio.online).length)) return null;
   const format = new Intl.NumberFormat(locale);
   return <label className="idiom-audio-control">{text.audioRate}
     <select value={audio.rate} onChange={(event) => audio.changeRate(event.currentTarget.value === '0.75' ? 0.75 : 1)}>
@@ -105,18 +114,20 @@ export default function ExpressionAudio({expression}: {expression: ReadableExpre
   const text = useNavigationText();
   const id = useId();
   if (!audio?.capabilities) return null;
-  const voices = expressionVoices(expression, audio.capabilities.voices, audio.profile);
+  const voices = expressionVoices(expression, audio.capabilities.voices, audio.profile, audio.online);
   const voice = voices.find(({voiceURI}) => voiceURI === audio.selected[expression.lang]) ?? voices[0];
   const sources = fileSources(expression, audio.capabilities.formats);
-  if (voice) sources.push({kind: 'device', voice, text: expression.synthesisText ?? expression.text});
+  if (voice) sources.push({kind: 'device', voice, text: expression.synthesisText ?? expression.text, online: voice.localService === false});
+  const offerOnline = !audio.online && !sources.length &&
+    expressionVoices(expression, audio.capabilities.voices, audio.profile, true).length > 0;
 
   const state = audio.state?.controlId === id ? audio.state : undefined;
   const active = state?.status === 'loading' || state?.status === 'playing';
   const action = active ? text.stopAudio : state?.status === 'error' ? text.retryAudio : text.listen;
   const first = sources[0];
-  const origin = state?.origin ?? (first?.kind === 'file' ? first.origin : first?.kind);
+  const origin = state?.origin ?? (first?.kind === 'file' ? first.origin : first && (first.voice.localService === false ? 'online' : 'device'));
   const lang = state?.lang ?? (first?.kind === 'file' ? first.lang : voice?.lang);
-  const variant = lang && (origin === 'device' || lang !== expression.lang) ? ` · ${lang}` : '';
+  const variant = lang && (origin === 'device' || origin === 'online' || lang !== expression.lang) ? ` · ${lang}` : '';
   const status = state?.status === 'playing' ? text.audioPlaying : state?.status === 'loading' ? text.audioLoading : undefined;
   return <div className="idiom-audio-controls">
     <button type="button" className="idiom-button" aria-label={`${action} · ${expression.text}`} aria-pressed={active}
@@ -128,6 +139,9 @@ export default function ExpressionAudio({expression}: {expression: ReadableExpre
         {status && `${status} · `}{text.audioOrigin[origin]}{variant}
       </> : text.audioUnavailable}
     </span>
+    {offerOnline && <p className="idiom-audio-online">{text.audioOnlineNotice}{' '}
+      <button type="button" className="idiom-button" onClick={audio.allowOnline}>{text.audioOnline}</button>
+    </p>}
     {voices.length > 1 && <label className="idiom-audio-control">{text.audioVoice}
       <select value={voice.voiceURI} onChange={(event) => audio.choose(expression.lang, event.currentTarget.value)}>
         {voices.map((option) => <option key={option.voiceURI} value={option.voiceURI}>{option.name} · {option.lang}</option>)}
