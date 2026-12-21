@@ -52,8 +52,9 @@ test('el selector conserva la ficha, el original, el historial y las preferencia
   }, key);
   await page.goto(`${base}${entry}?ref=preview`);
   await expect(page.locator('html')).toHaveAttribute('lang', 'es');
-  const original = page.locator('.idiom-originals [lang="zh-Hans"][dir="ltr"]');
+  const original = page.locator('[data-layer="original"][lang="zh-Hans"][dir="ltr"]');
   await expect(original).toHaveText('你好');
+  await expect(page.locator('.idiom-block-translation')).toHaveText('Ficha de prueba');
   await page.getByRole('button', {name: 'Guardar en favoritos'}).click();
   await expect(page.getByRole('button', {name: 'Quitar de favoritos'})).toHaveAttribute('aria-pressed', 'true');
   await expect(localePicker(page)).toHaveText('Español');
@@ -61,7 +62,7 @@ test('el selector conserva la ficha, el original, el historial y las preferencia
   await page.getByRole('link', {name: 'English', exact: true}).click();
   await expect(page).toHaveURL(`${base}en/${entry}?ref=preview`);
   await expect(page.getByRole('heading', {name: 'Test entry'})).toBeVisible();
-  await expect(page.locator('.idiom-definition')).toHaveText('Test text.');
+  await expect(page.locator('.idiom-block-translation')).toHaveText('Test entry');
   await expect(page.getByRole('button', {name: 'Remove from favorites'})).toHaveAttribute('aria-pressed', 'true');
   await expect(original).toHaveText('你好');
   await localePicker(page).click();
@@ -87,7 +88,7 @@ test('las fichas y el selector se pueden leer y navegar sin JavaScript', async (
     await expect(page.locator('html')).toHaveAttribute('dir', 'ltr');
     await expect(page.getByRole('heading', {name: 'Test entry'})).toBeVisible();
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(360);
-    await expect(page.locator('.idiom-originals [lang="zh-Hans"]')).toHaveText('你好');
+    await expect(page.locator('[data-layer="original"][lang="zh-Hans"]')).toHaveText('你好');
     await localePicker(page).press('Enter');
     await page.getByRole('link', {name: 'Español', exact: true}).click();
     await expect(page).toHaveURL(`${base}${entry}`);

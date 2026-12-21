@@ -38,6 +38,27 @@ El artefacto separado `build-navigation/` combina los datos sintéticos de P05 y
 
 `npm run measure:static` midió cinco visitas a `/IDiom/` con Chromium, el perfil móvil de P04 y caché desactivada. Los LCP fueron 1 316, 1 188, 1 192, 1 192 y 1 196 ms. La mediana fue **1 192 ms** y el CLS fue **0** en las cinco visitas.
 
+## Ficha mínima alineada
+
+**Fecha** 2026-12-21. Base `88c7ba3`. Entorno Linux x86_64, Node 26.13.1, npm 11.20.0, TypeScript 7.0.2, Docusaurus 3.10.2 y Playwright 1.65.1 con Chrome for Testing 158.0.8127.88.
+
+El [ADR 0015](../adrs/0015-ficha-minima-alineada.md) cambia la ficha a petición del titular. Cada expresión es ahora un bloque centrado con cuatro filas: la traducción en grande, el original, la lectura y la glosa, alineadas por columna con un color por segmento. La ficha deja de mostrar definición, ejemplos titulados, recordatorio, notas, fuentes, ayudas, anotaciones y controles de lectura. `alignExpression` calcula las columnas, los colores y los grupos que se reparten en líneas. `ExpressionBlock` los dibuja.
+
+| Comprobación | Resultado observado |
+| --- | --- |
+| `node --test tests/reading.test.mjs` | Rojo en la base porque faltaba `alignExpression`. Verde con el cambio. Los tres casos añadidos después, la puntuación con su palabra, la puntuación de apertura con la palabra siguiente y la glosa que repite la traducción, fallaron antes de su cambio y pasan con él. |
+| `tests/ui/reading.spec.ts` | Rojo en la base: no había bloques. La prueba de aceptación sobre la ficha «Saludar: 你好 y 您好» publicada, a 360 px de ancho, comprueba lo siguiente: «Hola.» de al menos 28 px; 你 好 / nǐ hǎo / tú y «bien / bueno» en filas sucesivas con el mismo centro por columna, con un solo color por columna y colores distintos entre columnas; todo centrado en el contenido; sin definición, notas, fuentes, ejemplos, interruptores ni botón de consulta; y sin desbordamiento. También comprueba el icono de audio, que falló con 10 px de ancho y pasa con 18 px o más. |
+| Primera ejecución en el navegador | Error tras la hidratación: el build del cliente compila `[...new Set()]` como `[].concat(set)`. Se usa `Array.from`. |
+| `node --test tests/contextual.test.mjs` | Los enlaces de la consulta a expresiones y ejemplos apuntan a `#expression-…`. |
+| `npm run typecheck` y `npm test` | Tipos correctos y 108 de 108. |
+| `npm run verify:static` y `npm run verify:navigation` | Salida 0. Cinco pruebas de artefacto verdes por montaje. |
+| `npx playwright test` en Chromium con un config temporal no versionado | 79 verdes y 2 omitidas por diseño. Se actualizaron las pruebas que buscaban la línea continua, la definición o el botón de consulta de cada expresión. En una ejecución intermedia falló una vez la prueba de posición de desplazamiento del buscador móvil, con 292 en lugar de 300. Pasó en las tres ejecuciones siguientes. Firefox y WebKit no están instalados en este entorno y no se ejecutaron. |
+| `npm run verify:release`, `content:validate`, `content:generate -- --check` y `verify:dependencies` | Salida 0 en todos. |
+| `npm run measure:static -- --check` | Salida 0. LCP de 1 288, 1 228, 1 220, 1 204 y 1 208 ms. Mediana **1 220 ms** y CLS **0**. |
+| Pasos de publicación de la CI y `verify:artifact` sobre `build-pages` | Salida 0. 58 páginas, 181 archivos y 7 289 837 bytes, frente a 8 265 782 antes del cambio. |
+
+Se revisaron capturas en Pixel 7 de las fichas «Saludar: 你好 y 您好», «Los cuatro tonos» y «Conversación de presentación» en modo claro, y de «Saludar: 你好 y 您好» en modo oscuro y en escritorio. Las capturas son de trabajo y no se versionan.
+
 ## Dependencias pendientes
 
 - La publicación de fichas y la comprobación lingüística requieren los paquetes externos. Los originales y glosas de prueba se usan para validar el contrato y la interfaz.

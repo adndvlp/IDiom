@@ -74,17 +74,17 @@ test('abre la expresión activa y un ejemplo sin perder el borrador, con foco y 
   await page.keyboard.press('Escape');
   await expect(header).toBeFocused();
 
-  const trigger = page.getByRole('button', {name: 'Consultar contexto · 甲'});
-  await trigger.click();
-  await expect(panel.locator('.idiom-original-text')).toHaveText('甲');
+  await openContext(page);
+  await lookup(panel, '甲');
+  await expect(panel.locator('.idiom-contextual-result .idiom-original-text')).toHaveText('甲');
   await panel.getByRole('tab', {name: 'Libre'}).click();
   await expect(draft).toHaveValue('Borrador local\npara conservar');
   await panel.getByRole('tab', {name: 'Contextual', exact: true}).click();
   await panel.getByText('Ejemplos de las fichas', {exact: true}).click();
   await panel.getByRole('link', {name: 'Ejemplo de prueba', exact: true}).click();
-  await expect(page).toHaveURL(`${sample}render/#example-example`);
+  await expect(page).toHaveURL(`${sample}render/#expression-form`);
   await expect(panel).toBeHidden();
-  await expect(page.locator('#example-example')).toBeVisible();
+  await expect(page.locator('#expression-form')).toBeInViewport();
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(360);
 });
 

@@ -30,7 +30,14 @@ Favoritos y recientes se guardan por identidad `languageId/cardId`, no URL, loca
 
 ## 5. Render lingüístico
 
-Ficha compacta: breadcrumb, título/definición, expresión principal, guía estándar/ayuda opcional arriba, texto original central coloreado, glosa debajo, traducción natural aparte, ejemplos, regla para recordar, notas y fuentes; muestra variantes y paradigmas en tablas accesibles cuando sean útiles. Audio por expresión y oración; traducción no implica audio de la lengua de explicación. `AnnotatedExpression` consume datos validados, no HTML generado por traductor. Agrupar segmentos y glosas sin perder lectura natural, permitir colapso de ayudas y vista de texto continuo. No imponer ancho fijo a palabras, permitir wrap por grupos; en tablas amplias solo el contenedor desplaza. `lang` y `dir` explícitos, bdi para texto mixto. Lectura de pantalla: expresión continua y explicación alternativa, no tres capas repetidas caóticamente. Mostrar etiquetas gramaticales al foco/tap, leyenda y alto contraste; mantener categorías con todas las paletas. Botones de audio etiquetados por expresión, estados anunciados sin robar foco. No iconos decorativos como único control.
+Ficha mínima ([ADR 0015](../adrs/0015-ficha-minima-alineada.md)). Debajo de la ruta de navegación, cada expresión de la ficha y de sus ejemplos aparece una vez como bloque centrado:
+
+- la traducción natural en grande;
+- los segmentos del original;
+- la lectura de cada segmento;
+- la glosa de cada segmento.
+
+Cada segmento es una columna con un color propio de la paleta, que debe cumplir contraste AA en los dos modos. Una glosa que abarca varios segmentos los une en un mismo color. La puntuación va con su palabra y el bloque se reparte en líneas sin desalinear las filas. Solo los paradigmas se añaden después de los bloques, en tablas accesibles. No se muestran definición, ejemplos titulados, recordatorio, notas, fuentes, glosas implícitas, lecturas plegables, anotaciones ni controles de glosas y texto continuo. El `h1` con el título queda oculto visualmente. El botón de audio de cada bloque es un icono con nombre accesible por expresión. Su estado se anuncia sin robar el foco. La velocidad, la voz y el aviso de voz en línea aparecen una vez al final. La traducción no implica audio de la lengua de explicación. `ExpressionBlock` consume datos validados, no HTML generado por un traductor. `lang` y `dir` son explícitos por celda. El lector de pantalla recorre cada columna: original, lectura y glosa. En tablas amplias solo desplaza su contenedor. `AnnotatedExpression` se mantiene en la consulta contextual.
 
 ## 6. Aceptación
 
