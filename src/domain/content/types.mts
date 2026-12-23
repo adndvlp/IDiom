@@ -79,6 +79,8 @@ export interface Card {
   previousGroupIds?: Id[];
   exampleException?: string;
   paradigm?: Paradigm;
+  /** Turnos de un diálogo, en orden. Una expresión puede aparecer en más de un turno. */
+  lines?: {expressionId: Id; speaker?: Id}[];
   review?: Review;
 }
 
@@ -122,6 +124,7 @@ export interface CardLocalization extends Localization {
   searchTerms: string[];
   aliases?: string[];
   paradigm?: ParadigmLabels;
+  speakers?: Record<Id, string>;
 }
 
 export interface ExpressionLocalization extends Localization {
@@ -176,6 +179,38 @@ export interface PublicationSelection {
   audioSamples: {expression: Id; phrase: {exampleId: Id; audioId: Id}; contrast: Id[]};
 }
 
+export type LocalizedText = Record<Locale, string>;
+
+export interface Lesson {
+  id: Id;
+  /** Las lecciones con vocabulario se numeran dentro del nivel. */
+  number?: number;
+  title: LocalizedText;
+  goal: LocalizedText;
+  writing: string;
+  cardIds: Id[];
+}
+
+export interface Unit {
+  id: Id;
+  label: LocalizedText;
+  lessons: Lesson[];
+}
+
+export interface Level {
+  id: Id;
+  label: LocalizedText;
+  goal: LocalizedText;
+  target: {words: number; characters: number; writing: number};
+  complete?: boolean;
+  units: Unit[];
+}
+
+export interface Course {
+  syllabus: {title: string; edition: string; sourceIds: Id[]};
+  levels: Level[];
+}
+
 export interface LanguageBundle {
   profile: LanguageProfile;
   groups: Group[];
@@ -189,6 +224,7 @@ export interface LanguageBundle {
   exercises?: Exercise[];
   standards?: StandardsRegistry;
   publication?: PublicationSelection;
+  course?: Course;
   cardLocalizations: CardLocalization[];
   expressionLocalizations: ExpressionLocalization[];
   exampleLocalizations: ExampleLocalization[];

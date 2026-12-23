@@ -43,12 +43,19 @@ interface Course {
 
 ```markdown
 ---
-title: {es: Nombres, en: Names}
-goal: {es: Preguntar y decir cómo te llamas., en: Ask and say names.}
+title:
+  es: Nombres
+  en: Names
+goal:
+  es: Preguntar y decir cómo te llamas.
+  en: Ask and say names.
 writing: 他她叫什么
 sourceIds: [hsk-syllabus-2025]
 status: published
-review: {reviewer: Revisión con IA, date: '2026-12-23', evidence: specs/verification/P16-curso-hsk1.md}
+review:
+  reviewer: Revisión con IA
+  date: '2026-12-23'
+  evidence: specs/verification/P16-curso-hsk1.md
 ---
 
 ## words names-words
@@ -102,18 +109,20 @@ Bajo el encabezado de la ficha van sus atributos: el título en cada locale y, s
 
 ### Filas de palabras
 
-- `reading` separa con `·` las sílabas cuando hay `parts`. La lectura visible une las sílabas y añade el apóstrofo de pinyin donde corresponde.
+- `reading` separa con `·` las sílabas que se leen juntas y con un espacio las que se escriben aparte. Con `parts`, hay una lectura por parte. La lectura visible une las sílabas y añade el apóstrofo de pinyin donde corresponde.
 - `parts` descompone la palabra con `trozo=glosa_es/glosa_en`. Se usa solo si ayuda a recordar la palabra. El guion bajo representa un espacio.
 - Si la traducción tiene varias acepciones separadas por `;`, la primera es la glosa de la palabra en las frases.
 - `pos` usa las categorías de v1. Un `proper-noun` no cuenta en la cobertura del nivel.
+- Una palabra tiene una sola lectura en todo el curso. Un homógrafo con otra lectura requiere ampliar el formato.
 - Un `+` delante de `text` marca una palabra de apoyo que no pertenece al temario del nivel.
 
 ### Frases
 
 Las palabras y los signos se separan con espacios. Cada palabra toma lectura y glosa de su definición. Se puede precisar una palabra con `palabra=es/en`, o con `palabra=es` para cambiar solo la primera glosa.
 
+- `一·百` une las lecturas (yībǎi) y `第-一` las une con guion (dì-yī). Cada palabra conserva su columna.
 - `[correcta/otra/otra]` marca el hueco del ejercicio. La primera opción es la que se lee en la frase.
-- `~` al principio genera un ejercicio de ordenar. Se usa solo si la frase admite un único orden.
+- `~` al principio genera un ejercicio de ordenar, con tres palabras o más. Se usa solo si la frase admite un único orden.
 
 ## 4. Reglas
 
@@ -122,7 +131,7 @@ Las palabras y los signos se separan con espacios. Cada palabra toma lectura y g
 | `course/word` | Una palabra se define en una sola lección |
 | `course/unknown` | Una frase solo usa palabras de su lección o de lecciones anteriores |
 | `course/repeat` | Una frase de cuatro palabras o más aparece una sola vez en el curso. Una más corta puede aparecer hasta tres veces, con la misma traducción |
-| `course/unused` | Cada palabra nueva aparece en al menos una frase de su lección y en dos frases del nivel |
+| `course/unused` | Cada palabra nueva del temario aparece en al menos una frase de su lección. En un nivel completo, en al menos dos frases distintas del curso |
 | `course/load` | Una lección presenta 20 palabras como máximo |
 | `course/shape` | Una lección con palabras tiene una ficha de palabras, al menos una de gramática y al menos un diálogo o texto |
 | `course/writing` | Los caracteres para escribir aparecen en palabras ya presentadas y no se repiten entre lecciones |
@@ -142,7 +151,7 @@ Se genera al compilar, con orden estable:
 
 | Origen | Ejercicio |
 | --- | --- |
-| Fila de palabra | Elegir el significado entre cuatro palabras de la lección |
+| Fila de palabra, salvo partículas y nombres propios | Elegir el significado entre cuatro palabras de la lección |
 | Hueco `[…]` | Elegir la palabra que falta |
 | Frase con `~` | Ordenar las palabras |
 

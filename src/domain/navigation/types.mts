@@ -61,10 +61,23 @@ export interface GroupNavigation {
   label: string;
   path: string;
   cards: CardLink[];
+  /** Solo en lecciones de un curso. */
+  number?: number;
+  goal?: string;
+  writing?: string;
+}
+
+export interface CourseLevel {
+  id: string;
+  label: string;
+  goal: string;
+  words: number;
+  units: {id: string; label: string; lessons: string[]}[];
 }
 
 export interface LanguageNavigation extends LanguageLink {
   groups: GroupNavigation[];
+  course?: {levels: CourseLevel[]};
   direction: 'ltr' | 'rtl';
 }
 

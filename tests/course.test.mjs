@@ -1,0 +1,173 @@
+import assert from 'node:assert/strict';
+import {mkdir, mkdtemp, rm, writeFile} from 'node:fs/promises';
+import {tmpdir} from 'node:os';
+import {dirname, join} from 'node:path';
+import test from 'node:test';
+import {buildNavigation} from '../plugins/navigation-data.mts';
+import {compileCourse} from '../scripts/content/course.mts';
+import {readLanguage} from '../scripts/content/input.mts';
+import {compileContent} from '../src/domain/content/generate.mts';
+import {evaluateExercise} from '../src/learning/exercises.mts';
+import {course, digest, greetings, lessons, names, profile} from './fixtures/p16.mjs';
+
+const compile = (change = () => {}, sources = lessons()) => {
+  const input = course();
+  change(input);
+  return compileCourse(input, sources, profile, 'content/languages/fixture-zh');
+};
+const rejects = (code, changes, change) => assert.throws(() => compile(change, lessons(changes)), (error) => error.code === code,
+  `se esperaba ${code}`);
+const byText = (bundle, text) => bundle.expressions.find((row) => row.text === text);
+const localized = (bundle, text, locale = 'es') =>
+  bundle.expressionLocalizations.find((row) => row.expressionId === byText(bundle, text).id && row.locale === locale);
+
+test('una palabra se compila con su lectura, sus partes y su traducción', () => {
+  const bundle = compile();
+  const hello = byText(bundle, '你好');
+  assert.deepEqual(hello.segments.map(({text}) => text), ['你', '好']);
+  assert.deepEqual(hello.readings.map(({value}) => value), ['nǐ hǎo', 'nǐ', 'hǎo']);
+  assert.equal(localized(bundle, '你好').naturalTranslation, 'hola');
+  assert.deepEqual(localized(bundle, '你好', 'en').glosses.map(({text}) => text), ['you', 'well']);
+  assert.equal(byText(bundle, '女儿').readings[0].value, "nǚ'ér");
+  assert.equal(localized(bundle, '好').naturalTranslation, 'bien, bueno');
+});
+
+test('una frase toma lecturas y glosas de las palabras ya definidas y admite precisarlas', () => {
+  const bundle = compile();
+  const question = byText(bundle, '你叫什么名字？');
+  assert.equal(question.readings[0].value, 'Nǐ jiào shénme míngzi?');
+  assert.deepEqual(question.segments.map(({kind}) => kind), ['word', 'word', 'word', 'word', 'punctuation']);
+  assert.deepEqual(localized(bundle, '你叫什么名字？').glosses.map(({text}) => text), ['tú', 'te llamas', 'qué', 'nombre']);
+  assert.deepEqual(localized(bundle, '我叫安娜。', 'en').glosses.map(({text}) => text), ['I', 'to be called', 'Anna']);
+  assert.deepEqual(localized(bundle, '你女儿好吗？').glosses.map(({text, kind}) => [text, kind]),
+    [['tú', 'meaning'], ['hija', 'meaning'], ['bien', 'meaning'], ['¿…?', 'function']]);
+});
+
+test('la lección ordena sus fichas, conserva identidades y declara las retiradas', () => {
+  const bundle = compile();
+  assert.deepEqual(bundle.course.levels[0].units[0].lessons.map(({id, cardIds}) => [id, cardIds]),
+    [['greetings', ['greetings-words', 'hello', 'greetings-dialogue']], ['names', ['names-words', 'ask-name', 'names-dialogue']]]);
+  assert.deepEqual(bundle.groupOrder, ['greetings', 'names']);
+  const card = bundle.cards.find(({id}) => id === 'hello');
+  assert.deepEqual([card.kind, card.groupId, card.revision, card.previousGroupIds, card.conceptIds],
+    ['rule', 'greetings', 2, ['hello-world'], ['hello-world/greet-and-ask-wellbeing']]);
+  assert.deepEqual(bundle.mappings, [{conceptId: 'hello-world/greet-and-ask-wellbeing', relation: 'direct', cardIds: ['hello']}]);
+  assert.equal(bundle.cardLocalizations.find((row) => row.cardId === 'hello' && row.locale === 'en').definition, 'Say who you greet and add 好.');
+  const retired = bundle.cards.find(({id}) => id === 'old-hello');
+  assert.deepEqual([retired.status, retired.replacedBy, retired.groupId], ['retired', 'hello', 'hello-world']);
+});
+
+test('un diálogo conserva la línea repetida y su hablante', () => {
+  const bundle = compile();
+  const card = bundle.cards.find(({id}) => id === 'greetings-dialogue');
+  const greeting = byText(bundle, '你好！').id;
+  assert.deepEqual(card.lines.slice(0, 2), [{expressionId: greeting, speaker: 'ana'}, {expressionId: greeting, speaker: 'li'}]);
+  assert.equal(card.expressionIds.length, 3);
+  assert.deepEqual(bundle.cardLocalizations.find((row) => row.cardId === card.id && row.locale === 'en').speakers, {ana: 'Anne', li: 'Li'});
+});
+
+test('la práctica se deriva de la lección y cada ejercicio tiene una solución', () => {
+  const bundle = compile();
+  const of = (kind, card) => bundle.exercises.filter((row) => row.kind === kind && row.cardId === card && row.locale === 'es');
+  const meanings = of('choice', 'greetings-words');
+  assert.equal(meanings.length, 4, 'los nombres propios y las partículas no se preguntan');
+  const hello = meanings.find(({prompt}) => prompt.includes('你好'));
+  assert.deepEqual([hello.acceptedAnswers, hello.distractors.length], [['hola'], 3]);
+  const [gap] = of('choice', 'hello');
+  assert.match(gap.prompt, /你女儿___吗？/);
+  assert.deepEqual([gap.acceptedAnswers, gap.distractors], [['好'], ['吗']]);
+  const [order] = of('order', 'hello');
+  assert.notDeepEqual(order.tokens, ['你', '女儿', '好', '吗']);
+  assert.equal(order.acceptedOrders[0].map((index) => order.tokens[index]).join(''), '你女儿好吗');
+  assert.deepEqual(evaluateExercise({...order, answerLang: 'zh-Hans'}, '你女儿好吗'), {mode: 'graded', correct: true});
+  assert.deepEqual(compile().exercises, bundle.exercises, 'el orden es estable');
+});
+
+test('las reglas del curso rechazan contenido que el alumno no puede seguir', () => {
+  rejects('course/unknown', {greetings: greetings.replace('安娜 好 。', '我 好 。')});
+  rejects('course/unknown', {names: names.replace('我 叫=me_llamo 安娜', '我 是 安娜')});
+  rejects('course/word', {names: names.replace('| 名字 | míngzi | nombre | name | noun | |', '| 名字 | míngzi | nombre | name | noun | |\n| 好 | hǎo | bien | good | adjective | |')});
+  rejects('course/unused', {names: names.replace('你 叫=te_llamas/are_called 什么 名字 ？', '你 叫=te_llamas 什么 ？')});
+  rejects('course/repeat', {names: names.replace('我 叫=me_llamo 安娜 。 | Me llamo Ana. | My name is Anna.',
+    '你 叫=te_llamas/are_called 什么 名字 ？ | ¿Cómo te llamas? | What is your name?')});
+  rejects('course/writing', {greetings: greetings.replace('writing: 你', 'writing: 叫')});
+  rejects('course/writing', {names: names.replace('writing: 叫', 'writing: 叫你')});
+  rejects('course/shape', {names: names.slice(0, names.indexOf('## dialogue'))});
+  const load = Array.from({length: 21}, (_, index) => `| 词${String.fromCodePoint(0x4e00 + index)} | cí | p${index} | w${index} | noun | |`).join('\n');
+  rejects('course/load', {names: names.replace('| 我 | wǒ', `${load}\n| 我 | wǒ`)});
+});
+
+test('una frase corta puede repetirse solo con la misma traducción', () => {
+  rejects('course/repeat', {names: names.replace('我 叫=me_llamo 安娜 。 | Me llamo Ana.', '我 叫=me_llamo 安娜 。 | Me llamo Ana. | My name is Anna. |\n| li | 你好 ！ | Buenas.')});
+  assert.doesNotThrow(() => compile(undefined, lessons({names: names.replace('| ana | 我 叫', '| li | 你好 ！ | ¡Hola! | Hello! |\n| ana | 我 叫')})));
+});
+
+test('un nivel completo cubre exactamente las palabras de su temario', () => {
+  const words = ['你好', '你', '好', '吗', '女儿', '我', '叫', '什么', '名字'];
+  const complete = (input, list) => Object.assign(input.levels[0], {complete: true,
+    target: {...input.levels[0].target, words: list.length, wordsSha256: digest(list)}});
+  assert.throws(() => compile((input) => complete(input, words)), (error) => error.code === 'course/unused' && /我|叫|什么|名字/.test(error.message));
+  const reused = {names: names.replace('| ana | 我 叫', '| li | 我 女儿 叫=se_llama 什么 名字 ？ | ¿Cómo se llama mi hija? | What is my daughter called? |\n' +
+    '| li | 你好 ， 女儿 ！ | ¡Hola, hija! | Hello, daughter! |\n| ana | 我 叫')};
+  assert.doesNotThrow(() => compile((input) => complete(input, words), lessons(reused)));
+  rejects('course/coverage', reused, (input) => complete(input, [...words.slice(1), '她']));
+  rejects('course/coverage', reused, (input) => complete(input, words.slice(1)));
+});
+
+test('un error indica el archivo y la línea', () => {
+  const line = greetings.split('\n').findIndex((text) => text.includes('安娜 好 。')) + 1;
+  assert.throws(() => compile(undefined, lessons({greetings: greetings.replace('安娜 好 。', '名字 好 。')})),
+    (error) => error.message.includes(`lessons/greetings.md:${line}`) && error.message.includes('names'));
+});
+
+test('una lección sin revisión queda en borrador y no es pública', () => {
+  const bundle = compile(undefined, lessons({names: names.replace('status: published\n', '').replace(/review:.*\n/, '')}));
+  assert.equal(bundle.cards.find(({id}) => id === 'ask-name').status, 'draft');
+  assert.ok(bundle.exercises.filter(({cardId}) => cardId === 'ask-name' || cardId === 'names-words').every(({status}) => status === 'draft'));
+});
+
+async function published(t, sources = lessons()) {
+  const root = await mkdtemp(join(tmpdir(), 'idiom-course-'));
+  t.after(() => rm(root, {recursive: true, force: true}));
+  const files = {'profile.json': JSON.stringify(profile), 'course.json': JSON.stringify(course()),
+    'sources.json': JSON.stringify([{id: 'fixture-source', title: 'Fuente', checkedAt: '2026-12-23', scope: 'Prueba', evidence: 'Prueba'}])};
+  for (const [id, text] of sources) files[`lessons/${id}.md`] = text;
+  for (const [name, text] of Object.entries(files)) {
+    await mkdir(dirname(join(root, name)), {recursive: true});
+    await writeFile(join(root, name), text);
+  }
+  const language = await readLanguage(root, 'fixture-zh');
+  const content = {schemaVersion: 1, locales: ['es', 'en'], groups: [{id: 'hello-world', order: 1}],
+    concepts: [{id: 'greet-and-ask-wellbeing', groupId: 'hello-world', prerequisites: [], order: 1, kind: 'expression', intent: 'Saludar'}],
+    languages: [language], ui: {es: {}, en: {}}};
+  return compileContent(content, {includeFixtures: true});
+}
+
+test('el curso compilado llega a la navegación con niveles, lecciones y redirecciones', async (t) => {
+  const files = await published(t);
+  const manifest = JSON.parse(files.get('manifest.json'));
+  const paths = Object.fromEntries(manifest.routes.map((route) => [route.path, route]));
+  assert.deepEqual([paths['/apuntes/fixture-zh/hello-world/hello/'].kind, paths['/apuntes/fixture-zh/hello-world/hello/'].to],
+    ['redirect', '/apuntes/fixture-zh/greetings/hello/']);
+  assert.equal(paths['/apuntes/fixture-zh/hello-world/old-hello/'].to, '/apuntes/fixture-zh/greetings/hello/');
+
+  const {routes} = buildNavigation(files, 'en', '/en/', '/');
+  const {language} = routes.find(({kind}) => kind === 'language');
+  assert.deepEqual(language.course.levels.map(({label, units}) => [label, units.map(({label: unit, lessons: ids}) => [unit, ids])]),
+    [['Level 1', [['Meeting', ['greetings', 'names']]]], ['Level 2', []]]);
+  assert.deepEqual(language.groups.map(({id, label, goal, writing}) => [id, label, goal, writing]),
+    [['greetings', 'Saludos', 'Goal of Saludos.', '你'], ['names', 'Nombres', 'Goal of Nombres.', '叫']]);
+  assert.deepEqual(language.groups[0].cards.map(({title}) => title), ['Words', 'Person + 好', 'At the door']);
+  const dialogue = routes.find((route) => route.kind === 'card' && route.card.key === 'fixture-zh/greetings-dialogue');
+  assert.deepEqual(dialogue.lines.map(({speaker}) => speaker), ['Anne', 'Li', 'Anne', 'Li']);
+  assert.equal(dialogue.cardKind, 'dialogue');
+  assert.equal(dialogue.practice, undefined);
+  assert.equal(routes.find((route) => route.kind === 'card' && route.card.key === 'fixture-zh/hello').practice, true);
+});
+
+test('una lección en borrador no aparece en el curso público', async (t) => {
+  const files = await published(t, lessons({names: names.replace('status: published\n', '').replace(/review:.*\n/, '')}));
+  const manifest = JSON.parse(files.get('manifest.json'));
+  assert.deepEqual(manifest.courses['fixture-zh'].levels[0].units[0].lessons.map(({id}) => id), ['greetings']);
+  assert.ok(manifest.routes.every(({path}) => !path.includes('/names/')));
+});

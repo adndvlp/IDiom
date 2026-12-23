@@ -1,9 +1,11 @@
 import {createHash} from 'node:crypto';
-import {createRequire} from 'node:module';
 import {lstat, readFile, readdir} from 'node:fs/promises';
 import {join} from 'node:path';
 import {fromMarkdown} from 'mdast-util-from-markdown';
 import {compactCard, compactProfile} from './compact.mts';
+import {compileCourse} from './course.mts';
+import type {CourseSource} from './course.mts';
+import {frontmatter} from './frontmatter.mts';
 import {assertSchema, ContentError} from '../../src/domain/content/schema.mts';
 import {publicAudioPath} from '../../src/domain/audio/assets.mts';
 import type {Exercise} from '../../src/learning/types.mts';
@@ -15,36 +17,9 @@ import type {
 } from '../../src/domain/content/types.mts';
 
 type SchemaName = Parameters<typeof assertSchema>[1];
-const {load, JSON_SCHEMA} = createRequire(import.meta.url)('js-yaml') as {
-  load(source: string, options: {schema: unknown; maxDepth: number}): unknown;
-  JSON_SCHEMA: unknown;
-};
 const idPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const localePattern = /^[a-zA-Z0-9]+(?:-[a-zA-Z0-9]+)*$/;
 const decoder = new TextDecoder('utf-8', {fatal: true});
-
-function frontmatter(input: string, location: string) {
-  const match = /^---[ \t]*\r?\n([\s\S]*?)\r?\n---[ \t]*(?:\r?\n|$)/.exec(input);
-  if (!match) throw new ContentError('frontmatter', location, 'se requiere frontmatter delimitado por ---');
-  try {
-    const metadata = load(match[1], {schema: JSON_SCHEMA, maxDepth: 12});
-    if (!metadata || typeof metadata !== 'object' || Array.isArray(metadata)) {
-      throw new Error('se requiere un mapa YAML');
-    }
-    // YAML anchors share objects by reference. Reject them before schema validation.
-    const objects = new WeakSet<object>();
-    function check(value: unknown) {
-      if (value === null || typeof value !== 'object') return;
-      if (objects.has(value)) throw new Error('las referencias YAML compartidas no se admiten');
-      objects.add(value);
-      Object.values(value).forEach(check);
-    }
-    check(metadata);
-    return {metadata, body: input.slice(match[0].length)};
-  } catch (error) {
-    throw new ContentError('frontmatter', location, error instanceof Error ? error.message : String(error));
-  }
-}
 
 export function parseCard(input: string, location: string): Card {
   const {metadata, body} = frontmatter(input, location);
@@ -176,7 +151,7 @@ export async function readLanguage(path: string, id: string): Promise<LanguageBu
   validName(id, idPattern, path);
   const names = await entries(path);
   const {profile, sources: profileSources} = await readProfile(path, names, id);
-  const allowed = new Set(['idioma.md', 'fichas', 'profile.json', 'groups.json', 'concepts.json', 'mappings.json', 'sources.json',
+  const allowed = new Set(['idioma.md', 'fichas', 'course.json', 'lessons', 'profile.json', 'groups.json', 'concepts.json', 'mappings.json', 'sources.json',
     'audio.json', 'exercises.json', 'standards.json', 'publication.json', 'groups', 'expressions', 'examples', 'locales', 'media']);
   for (const name of names) {
     if (!allowed.has(name)) throw new ContentError('input', join(path, name), 'entrada ajena al contrato');
@@ -267,9 +242,30 @@ export async function readLanguage(path: string, id: string): Promise<LanguageBu
       return localized;
     }));
   }
-  return {profile, groups, concepts, mappings, cards, expressions, examples, sources: [...sources, ...profileSources], audio, exercises,
+  const bundle: LanguageBundle = {profile, groups, concepts, mappings, cards, expressions, examples,
+    sources: [...sources, ...profileSources], audio, exercises,
     ...(standards && {standards}), ...(publication && {publication}),
     cardLocalizations, expressionLocalizations, exampleLocalizations, mappingNotes};
+  if (names.includes('course.json') !== names.includes('lessons')) {
+    throw new ContentError('input', path, 'un curso requiere course.json y lessons');
+  }
+  return names.includes('course.json') ? addCourse(path, bundle) : bundle;
+}
+
+async function addCourse(path: string, bundle: LanguageBundle): Promise<LanguageBundle> {
+  const source = await readJson<CourseSource>(join(path, 'course.json'), 'courseSource');
+  const lessons = new Map(await readDirectory(join(path, 'lessons'), '.md',
+    async (file, id) => [id, await readText(file)] as const));
+  const {course, groupOrder, ...records} = compileCourse(source, lessons, bundle.profile, path);
+  const {profile} = bundle;
+  return {...bundle, course, profile: {...profile, groupOrder: [...groupOrder, ...profile.groupOrder]},
+    groups: [...bundle.groups, ...records.groups],
+    mappings: [...bundle.mappings, ...records.mappings],
+    cards: [...bundle.cards, ...records.cards],
+    expressions: [...bundle.expressions, ...records.expressions],
+    exercises: [...bundle.exercises ?? [], ...records.exercises],
+    cardLocalizations: [...bundle.cardLocalizations, ...records.cardLocalizations],
+    expressionLocalizations: [...bundle.expressionLocalizations, ...records.expressionLocalizations]};
 }
 
 export async function readContent(root: string): Promise<EditorialContent> {

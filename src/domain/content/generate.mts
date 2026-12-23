@@ -6,7 +6,7 @@ import {
 } from './relations.mts';
 import {ContentError} from './schema.mts';
 import type {
-  AudioAsset, Card, CardKey, ConceptMapping, EditorialContent, Example, Expression, ExpressionLocalization,
+  AudioAsset, Card, CardKey, ConceptMapping, Course, EditorialContent, Example, Expression, ExpressionLocalization,
   LanguageProfile, Locale, ParadigmLabels, Source,
 } from './types.mts';
 import {validateContent} from './validate.mts';
@@ -35,6 +35,7 @@ interface LocalizedCard {
   searchTerms: string[];
   aliases?: string[];
   paradigm?: ParadigmLabels;
+  speakers?: Record<string, string>;
   sourceRevision: number;
 }
 
@@ -89,6 +90,7 @@ export function compileContent(input: unknown, {includeFixtures = false} = {}): 
   const indexes = new Map<string, SearchEntry[]>();
   const profiles: Record<string, LanguageProfile> = {};
   const standards: Record<string, CompiledEdition[]> = {};
+  const courses: Record<string, Course> = {};
   const originals: CompiledOriginals = {cards: {}, expressions: {}, examples: {}, sources: {}, audio: {}};
 
   for (const locale of content.locales) {
@@ -122,6 +124,7 @@ export function compileContent(input: unknown, {includeFixtures = false} = {}): 
     if (publicCards.size) {
       const groups = new Set([...publicCards.values()].map((card) => card.groupId));
       profiles[profile.id] = {...profile, groupOrder: profile.groupOrder.filter((id) => groups.has(id))};
+      if (language.course) courses[profile.id] = publicCourse(language.course, isPublic);
       const editions = compileStandards(language, index, includeFixtures);
       if (editions.length) standards[profile.id] = editions;
     }
@@ -196,6 +199,7 @@ export function compileContent(input: unknown, {includeFixtures = false} = {}): 
           searchTerms: fields.searchTerms,
           aliases: fields.aliases,
           paradigm: fields.paradigm,
+          speakers: fields.speakers,
           sourceRevision: fields.sourceRevision,
         };
         const terms = new Set([card.id, fields.title, ...fields.searchTerms, ...(fields.aliases ?? [])]);
@@ -234,7 +238,8 @@ export function compileContent(input: unknown, {includeFixtures = false} = {}): 
   const conceptMappings = addPublishedMappings(content, publishedCards, locales);
   files.set('manifest.json', serialize({schemaVersion: content.schemaVersion, locales: content.locales,
     languages: profiles, languageOrder, plannedLanguages: plannedLanguages(content, new Set(languageOrder)),
-    conceptMappings, routes: [...routes.values()].sort(byPath), ...(Object.keys(standards).length ? {standards} : {})}));
+    conceptMappings, routes: [...routes.values()].sort(byPath), ...(Object.keys(standards).length ? {standards} : {}),
+    ...(Object.keys(courses).length ? {courses} : {})}));
   files.set('curriculum.json', serialize(compileCurriculum(content, publishedCards, includeFixtures)));
   files.set('originals.json', serialize(originals));
   for (const [locale, bundle] of locales) {
@@ -242,6 +247,17 @@ export function compileContent(input: unknown, {includeFixtures = false} = {}): 
     files.set(`search/${locale}.json`, serialize(indexes.get(locale)!.sort(byPath)));
   }
   return new Map([...files].sort(([a], [b]) => a < b ? -1 : a > b ? 1 : 0));
+}
+
+/** Conserva todos los niveles y solo las unidades, lecciones y fichas publicadas. */
+function publicCourse({syllabus, levels}: Course, isPublic: (id: string) => boolean): Course {
+  return {syllabus, levels: levels.map((level) => ({...level, units: level.units.flatMap((unit) => {
+    const lessons = unit.lessons.flatMap((lesson) => {
+      const cardIds = lesson.cardIds.filter(isPublic);
+      return cardIds.length ? [{...lesson, cardIds}] : [];
+    });
+    return lessons.length ? [{...unit, lessons}] : [];
+  })}))};
 }
 
 function addPublishedMappings(content: EditorialContent, publicCards: ReadonlySet<string>, locales: Map<Locale, LocalizedBundle>) {
