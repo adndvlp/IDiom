@@ -1,8 +1,10 @@
+import {readFileSync} from 'node:fs';
 import {expect} from '@playwright/test';
 import type {Locator} from '@playwright/test';
 import {staticTest} from '../support/static-test';
 
 const test = staticTest('build-navigation');
+const production = staticTest();
 const root = '/IDiom/apuntes/fixture-course/';
 const box = async (locator: Locator) => (await locator.boundingBox())!;
 
@@ -86,3 +88,29 @@ test('la práctica de la lección se responde sin escribir', async ({page}) => {
   await dialog.getByRole('button', {name: 'Comprobar'}).click();
   await expect(dialog.getByText('Respuesta aceptada.')).toBeVisible();
 });
+
+const {levels} = JSON.parse(readFileSync('content/languages/zh-hans/course.json', 'utf8')) as
+  {levels: {units: {lessons: string[]}[]}[]};
+
+for (const lesson of levels.flatMap(({units}) => units.flatMap(({lessons}) => lessons))) {
+  production(`las fichas de la lección ${lesson} caben en un móvil de 360 px`, async ({page}) => {
+    await page.setViewportSize({width: 360, height: 800});
+    const index = `/IDiom/apuntes/zh-hans/${lesson}/`;
+    await page.goto(index);
+    const main = page.getByRole('main');
+    const cards = await main.getByRole('listitem').getByRole('link').evaluateAll((links) => links.map((link) => link.getAttribute('href')!));
+    expect(cards.length).toBeGreaterThan(3);
+    for (const path of [index, ...cards]) {
+      if (path !== index) {
+        expect((await page.goto(path))!.status(), path).toBe(200);
+        await expect(main.getByRole('heading', {level: 1})).toHaveCount(1);
+        await expect(main.locator('.idiom-block').first(), path).toBeVisible();
+      }
+      const outside = await page.evaluate(() => [...document.querySelectorAll('main .idiom-block *')]
+        .filter((element) => {const {left, right} = element.getBoundingClientRect(); return left < -1 || right > innerWidth + 1;})
+        .map(({textContent}) => textContent));
+      expect(outside, path).toEqual([]);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth), path).toBeLessThanOrEqual(360);
+    }
+  });
+}
