@@ -264,6 +264,7 @@ preview('la búsqueda de la barra móvil conserva su lugar y devuelve el foco si
 preview('en móvil el índice lleva al grupo activo sin recorrer una ficha larga', async ({page}) => {
   await page.setViewportSize({width: 360, height: 800});
   await page.goto(language + 'sample/render/');
+  await expect(page.locator('html')).toHaveAttribute('data-has-hydrated', 'true');
   const jump = page.getByRole('link', {name: 'Ver grupos', exact: true});
   await expect(jump).toBeInViewport();
   await jump.press('Enter');

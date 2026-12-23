@@ -1,12 +1,22 @@
 import {readFileSync} from 'node:fs';
 import {expect} from '@playwright/test';
-import type {Locator} from '@playwright/test';
+import type {Locator, Page} from '@playwright/test';
 import {staticTest} from '../support/static-test';
 
 const test = staticTest('build-navigation');
 const production = staticTest();
 const root = '/IDiom/apuntes/fixture-course/';
 const box = async (locator: Locator) => (await locator.boundingBox())!;
+const hydrated = (page: Page) => expect(page.locator('html')).toHaveAttribute('data-has-hydrated', 'true');
+
+// React replaces the server HTML when it does not match; the site reports it only in the console.
+function hydrationErrors(page: Page) {
+  const errors: string[] = [];
+  page.on('console', (message) => {
+    if (message.type() === 'error' && message.text().includes('onRecoverableError')) errors.push(message.text());
+  });
+  return errors;
+}
 
 test('el idioma muestra niveles, unidades y lecciones con su objetivo, y anuncia los niveles siguientes', async ({page}) => {
   await page.setViewportSize({width: 360, height: 800});
@@ -44,6 +54,7 @@ test('la lección muestra objetivo, fichas en orden y caracteres para escribir',
 test('las palabras se reparten en columnas y no llevan texto añadido', async ({page}) => {
   await page.setViewportSize({width: 1280, height: 900});
   await page.goto(`${root}greetings/greetings-words/`);
+  await hydrated(page);
   const main = page.getByRole('main');
   const blocks = main.locator('.idiom-block');
   await expect(blocks).toHaveCount(6);
@@ -56,7 +67,9 @@ test('las palabras se reparten en columnas y no llevan texto añadido', async ({
 });
 
 test('la gramática muestra su título y una explicación breve antes de las frases', async ({page}) => {
+  const errors = hydrationErrors(page);
   await page.goto(`${root}greetings/hello/`);
+  await hydrated(page);
   const main = page.getByRole('main');
   const title = main.getByRole('heading', {level: 1, name: 'Persona + 好'});
   const explanation = main.getByText('Di a quién saludas y añade');
@@ -66,6 +79,7 @@ test('la gramática muestra su título y una explicación breve antes de las fra
   expect(heading.width).toBeGreaterThan(40);
   expect(heading.y).toBeLessThan(text.y);
   expect(text.y + text.height).toBeLessThanOrEqual(block.y);
+  expect(errors).toEqual([]);
 });
 
 test('el diálogo muestra cada turno con su hablante y continúa en la lección siguiente', async ({page}) => {
@@ -97,6 +111,7 @@ const {levels} = JSON.parse(readFileSync('content/languages/zh-hans/course.json'
 
 for (const lesson of levels.flatMap(({units}) => units.flatMap(({lessons}) => lessons))) {
   production(`las fichas de la lección ${lesson} caben en un móvil de 360 px`, async ({page}) => {
+    const errors = hydrationErrors(page);
     await page.setViewportSize({width: 360, height: 800});
     const index = `/IDiom/apuntes/zh-hans/${lesson}/`;
     await page.goto(index);
@@ -109,11 +124,13 @@ for (const lesson of levels.flatMap(({units}) => units.flatMap(({lessons}) => le
         await expect(main.getByRole('heading', {level: 1})).toHaveCount(1);
         await expect(main.locator('.idiom-block').first(), path).toBeVisible();
       }
+      await hydrated(page);
       const outside = await page.evaluate(() => [...document.querySelectorAll('main .idiom-block *')]
         .filter((element) => {const {left, right} = element.getBoundingClientRect(); return left < -1 || right > innerWidth + 1;})
         .map(({textContent}) => textContent));
       expect(outside, path).toEqual([]);
       expect(await page.evaluate(() => document.documentElement.scrollWidth), path).toBeLessThanOrEqual(360);
     }
+    expect(errors).toEqual([]);
   });
 }
