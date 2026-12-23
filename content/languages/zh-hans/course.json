@@ -76,6 +76,19 @@
             "shopping",
             "clothes"
           ]
+        },
+        {
+          "id": "places",
+          "label": {
+            "es": "Lugares",
+            "en": "Places"
+          },
+          "lessons": [
+            "rooms",
+            "city",
+            "transport",
+            "classroom"
+          ]
         }
       ]
     },
@@ -246,6 +259,11 @@
       "id": "script-sounds-overview",
       "groupId": "script-sounds",
       "replacedBy": "pinyin"
+    },
+    {
+      "id": "give-residence",
+      "groupId": "hello-world",
+      "replacedBy": "ask-residence"
     }
   ]
 }
