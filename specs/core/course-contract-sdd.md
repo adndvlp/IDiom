@@ -1,0 +1,160 @@
+# Contrato del curso — P16
+
+Amplía el [contrato de contenido v1](content-contract-sdd.md) según el [ADR 0016](../adrs/0016-curso-por-niveles-y-lecciones.md). Un curso se compila a las mismas fichas, expresiones y localizaciones de v1, así que búsqueda, audio, consulta contextual, práctica y publicación no cambian de contrato.
+
+## 1. Estructura
+
+```text
+content/languages/<idioma>/
+  course.json            niveles, unidades, orden de las lecciones, hablantes y fichas retiradas
+  lessons/<lección>.md   una lección
+```
+
+| Pieza | Qué es |
+| --- | --- |
+| Nivel | Un nivel de un temario oficial, con su objetivo y sus cifras. Puede no tener lecciones todavía |
+| Unidad | Tres o cuatro lecciones con un tema común |
+| Lección | Una sesión de estudio. Tiene título, objetivo, caracteres para escribir y fichas |
+| Ficha | Una página. Tiene un tipo y una tabla de filas |
+
+El identificador de la lección es el nombre del archivo y forma parte de la ruta: `/apuntes/<idioma>/<lección>/<ficha>/`. El nivel no aparece en la ruta, para que una revisión del temario no rompa enlaces.
+
+## 2. `course.json`
+
+```ts
+type Text = Record<Locale, string>; // una entrada por cada locale del perfil
+interface Course {
+  version: 1;
+  syllabus: {title: string; edition: string; sourceIds: Id[]};
+  levels: {
+    id: Id; label: Text; goal: Text;
+    target: {words: number; characters: number; writing: number; wordsSha256?: string};
+    complete?: boolean;
+    units: {id: Id; label: Text; lessons: Id[]}[];
+  }[];
+  speakers: Record<Id, Text>;
+  retired: {id: Id; groupId: Id; replacedBy: Id}[];
+}
+```
+
+`target` lleva las cifras del nivel, sin acumular. `wordsSha256` es el SHA-256 en hexadecimal de las palabras del nivel, ordenadas por punto de código Unicode y unidas con saltos de línea.
+
+## 3. Lección
+
+```markdown
+---
+title: {es: Nombres, en: Names}
+goal: {es: Preguntar y decir cómo te llamas., en: Ask and say names.}
+writing: 他她叫什么
+sourceIds: [hsk-syllabus-2025]
+status: published
+review: {reviewer: Revisión con IA, date: '2026-12-23', evidence: specs/verification/P16-curso-hsk1.md}
+---
+
+## words names-words
+
+- es: Palabras nuevas
+- en: New words
+
+| text | reading | es | en | pos | parts |
+| --- | --- | --- | --- | --- | --- |
+| 叫 | jiào | llamarse | to be called | verb | |
+| 学生 | xué·sheng | estudiante | student | noun | 学=estudiar/study 生=persona/person |
+
+## rule be-identity
+
+- es: A 是 B
+- en: A 是 B
+
+### es
+
+是 une dos nombres: «A es B». No cambia con la persona.
+
+### en
+
+是 links two nouns: “A is B”. It never changes form.
+
+| text | es | en |
+| --- | --- | --- |
+| 我 [是/叫/有]=soy/am 学生 。 | Soy estudiante. | I am a student. |
+
+## dialogue names-dialogue
+
+- es: En la puerta
+- en: At the door
+
+| who | text | es | en |
+| --- | --- | --- | --- |
+| mali | 你 叫=te_llamas/are_called 什么 名字 ？ | ¿Cómo te llamas? | What is your name? |
+```
+
+### Tipos de ficha
+
+| Tipo | Contenido | Se compila como |
+| --- | --- | --- |
+| `words` | Palabras nuevas. Una por lección | `lexeme` |
+| `rule` | Un punto de gramática con explicación y frases | `rule` |
+| `sound`, `script` | Pronunciación o escritura, con explicación y filas de palabra que no cuentan como vocabulario | `sound`, `script` |
+| `dialogue` | Conversación. `who` indica el hablante | `dialogue` |
+| `text` | Texto seguido, sin hablantes | `dialogue` |
+
+Bajo el encabezado de la ficha van sus atributos: el título en cada locale y, si hacen falta, `concepts` (claves del currículo común), `previous` (grupo anterior de la ficha) y `revision`.
+
+### Filas de palabras
+
+- `reading` separa con `·` las sílabas cuando hay `parts`. La lectura visible une las sílabas y añade el apóstrofo de pinyin donde corresponde.
+- `parts` descompone la palabra con `trozo=glosa_es/glosa_en`. Se usa solo si ayuda a recordar la palabra. El guion bajo representa un espacio.
+- Si la traducción tiene varias acepciones separadas por `;`, la primera es la glosa de la palabra en las frases.
+- `pos` usa las categorías de v1. Un `proper-noun` no cuenta en la cobertura del nivel.
+- Un `+` delante de `text` marca una palabra de apoyo que no pertenece al temario del nivel.
+
+### Frases
+
+Las palabras y los signos se separan con espacios. Cada palabra toma lectura y glosa de su definición. Se puede precisar una palabra con `palabra=es/en`, o con `palabra=es` para cambiar solo la primera glosa.
+
+- `[correcta/otra/otra]` marca el hueco del ejercicio. La primera opción es la que se lee en la frase.
+- `~` al principio genera un ejercicio de ordenar. Se usa solo si la frase admite un único orden.
+
+## 4. Reglas
+
+| Código | Regla |
+| --- | --- |
+| `course/word` | Una palabra se define en una sola lección |
+| `course/unknown` | Una frase solo usa palabras de su lección o de lecciones anteriores |
+| `course/repeat` | Una frase de cuatro palabras o más aparece una sola vez en el curso. Una más corta puede aparecer hasta tres veces, con la misma traducción |
+| `course/unused` | Cada palabra nueva aparece en al menos una frase de su lección y en dos frases del nivel |
+| `course/load` | Una lección presenta 20 palabras como máximo |
+| `course/shape` | Una lección con palabras tiene una ficha de palabras, al menos una de gramática y al menos un diálogo o texto |
+| `course/writing` | Los caracteres para escribir aparecen en palabras ya presentadas y no se repiten entre lecciones |
+| `course/coverage` | Un nivel completo tiene exactamente el número de palabras de su temario y su huella coincide |
+
+Las reglas se aplican también a los borradores. Una lección se puede entregar incompleta, pero no con frases imposibles de entender para quien ha seguido el curso.
+
+## 5. Identidad y revisión
+
+- El ID de una expresión se calcula a partir de su texto y su lectura. Cambiar el texto crea otra expresión.
+- El ID de la ficha es estable. Al mover una ficha publicada se declara `previous`. Al sustituirla se añade a `retired` con `replacedBy`.
+- El estado y la revisión de la lección se aplican a todas sus fichas, expresiones, traducciones y ejercicios. Una lección sin `review` queda en borrador.
+
+## 6. Práctica
+
+Se genera al compilar, con orden estable:
+
+| Origen | Ejercicio |
+| --- | --- |
+| Fila de palabra | Elegir el significado entre cuatro palabras de la lección |
+| Hueco `[…]` | Elegir la palabra que falta |
+| Frase con `~` | Ordenar las palabras |
+
+No se generan ejercicios de escucha sin audio revisado.
+
+## 7. Presentación
+
+- La página del idioma muestra los niveles, el objetivo de cada uno, sus unidades y sus lecciones numeradas. Los niveles sin lecciones aparecen como próximos, sin enlaces.
+- La página de la lección muestra su objetivo, sus fichas y los caracteres para escribir.
+- La ficha de palabras reparte los bloques en columnas. Las de gramática, sonidos y escritura muestran título y explicación. Las de diálogo muestran el hablante de cada línea.
+- «Anterior» y «Siguiente» recorren el curso completo, también entre lecciones.
+
+## 8. Aceptación
+
+Pruebas rojas mínimas: una por cada código de §4, lectura con apóstrofo, glosas derivadas, línea repetida en un diálogo, ejercicio con una sola solución y redirección de una ficha retirada. Se comprueba en 360 px y en escritorio, en `es` y `en`.
