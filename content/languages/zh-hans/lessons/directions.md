@@ -30,7 +30,7 @@ review:
 | 右 | yòu | derecha | right | noun |  |
 | 左边 | zuǒ·bian | el lado izquierdo | the left side | noun | 左=izquierda/left 边=lado/side |
 | 右边 | yòu·bian | el lado derecho | the right side | noun | 右=derecha/right 边=lado/side |
-| 旁边 | páng·bian | al lado | beside | noun | 旁=junto/beside 边=lado/side |
+| 旁边 | páng·biān | al lado | beside | noun | 旁=junto/beside 边=lado/side |
 | 面 | miàn | lado; en palabras de lugar | side; in place words | noun |  |
 | 前面 | qián·miàn | delante; adelante | in front; ahead | noun | 前=delante/front 面=lado/side |
 | 后面 | hòu·miàn | detrás | behind | noun | 后=detrás/back 面=lado/side |

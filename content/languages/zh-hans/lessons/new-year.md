@@ -211,6 +211,7 @@ When a guest leaves, people say 慢走, “take care on your way”, and invite 
 | 那 天 晚上 ， 一=una/one 家 人 一起 吃 饭 、 看 电视 ， 睡 得 很 晚 。 | Esa noche la familia cena junta, ve la televisión y se acuesta muy tarde. | That night the family eats together, watches TV and goes to bed very late. |
 | 有的 家 吃 饺子 ， 有的 家 吃 鱼 。 | En unas casas se comen empanadillas y en otras, pescado. | Some families eat dumplings, and some eat fish. |
 | 小孩儿 最 高兴 ， 因为 有=hay/there_are 新 衣服 、 好吃 的=cosas/things 和 红包 。 | Los más contentos son los niños, porque hay ropa nueva, comida rica y sobres rojos. | Children are the happiest, because there are new clothes, good food and red envelopes. |
+| 这=estos/these 几=unos/few 天 ， 大家 常 说 ： “ 新 的=enlace/link 一=un/one 年 ， 新 的=enlace/link 开始=comienzo/beginning ！ ” | En estos días se oye mucho: «¡Un año nuevo, un nuevo comienzo!». | During these days people often say, “A new year, a new beginning!” |
 
 ## text second-new-year
 

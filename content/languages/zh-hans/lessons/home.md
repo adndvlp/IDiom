@@ -209,7 +209,7 @@ The thing that receives the action can come first, without saying who did it: �
 | mali | 朋友·们 七 点 来 ， 我们 还=todavía/still 有 一=una/one 个 小时 。 谁 来 帮忙 ？ | Los amigos llegan a las siete, nos queda una hora. ¿Quién ayuda? | Our friends are coming at seven, so we have an hour left. Who will help? |
 | liming | 我 洗 水果 和 杯子 。 | Yo lavo la fruta y los vasos. | I will wash the fruit and the glasses. |
 | anna | 鱼 已经 做=hecho/made·好=listo/ready 了 ， 在=está/is 桌子 上面 。 | El pescado ya está hecho, está en la mesa. | The fish is already cooked. It is on the table. |
-| mali | 大卫 ， 椅子 都 在=están/are 外面 ， 你 拿 进来 吧 。 | David, las sillas están todas afuera, éntralas. | David, the chairs are all outside. Bring them in. |
+| mali | 大卫 ， 椅子 都 在=están/are 外面 ， 你 拿 进来 吧 。 | David, las sillas están todas afuera, mételas. | David, the chairs are all outside. Bring them in. |
 | dawei | 好 ， 我 去 打开 门 。 | Bien, voy a abrir la puerta. | OK, I will go and open the door. |
 | liming | 玛丽 ， 你=tu/your 的 小 猫 进来 了 ！ 它 上=se_subió_a/got_on 桌子 了 ！ | María, ¡entró tu gatito! ¡Se subió a la mesa! | María, your kitten came in! It is on the table! |
 | anna | 别 动=toques/touch 我=mi/my 的 鱼 ！ | ¡No toques mi pescado! | Don’t touch my fish! |

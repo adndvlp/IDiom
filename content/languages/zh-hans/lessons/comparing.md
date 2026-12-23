@@ -124,17 +124,18 @@ To say “not as… as”, use 没有, not 不比. 这么 or 那么 can go befor
 
 ### es
 
-这么 y 那么 dicen «tan» delante de una cualidad. 这么 señala lo cercano y 那么, lo lejano. Delante de un verbo, 这么 es «así».
+这么 y 那么 dicen «tan» delante de una cualidad. 这么 señala lo cercano y 那么, lo lejano. Delante de un verbo, 这么 es «así», y al principio de la frase, 那么 es «entonces», como 那.
 
 ### en
 
-这么 and 那么 mean “so” before a quality. 这么 points to something near and 那么 to something far. Before a verb, 这么 means “this way”.
+这么 and 那么 mean “so” before a quality. 这么 points to something near and 那么 to something far. Before a verb, 这么 means “this way”, and at the start of a sentence 那么 means “then”, like 那.
 
 | text | es | en |
 | --- | --- | --- |
 | 这么 贵 啊 ？ 我 不 要 了=ya/anymore 。 | ¿Tan caro? Ya no lo quiero. | That expensive? I don’t want it anymore. |
 | 商场 里 有=hay/there_are 那么 多 人 ， 我 不 想 去 。 | Hay tanta gente en el centro comercial que no quiero ir. | There are so many people at the mall that I do not want to go. |
 | 这个 字 [这么/那个/这些]=así/this_way 写 ， 对 吗 ？ | Este carácter se escribe así, ¿verdad? | You write this character this way, right? |
+| 你们 都=todos/all 吃·好=terminado/done 了 ？ 那么=entonces/then 我们 走 吧 。 | ¿Ya terminaron todos de comer? Entonces vámonos. | Have you all finished eating? Then let’s go. |
 
 ## rule reach-you
 
@@ -215,16 +216,17 @@ Chinese counts in groups of ten thousand. 两万 is twenty thousand and 十万 i
 
 ### es
 
-Para comparar cómo se hace algo, 比 puede ir delante del verbo o detrás de 得. Las dos frases dicen lo mismo.
+Para comparar cómo se hace algo, 比 puede ir delante del verbo o detrás de 得. Las dos frases dicen lo mismo. Solo, 比 es un verbo: 比一下, «comparar» o «ver quién gana».
 
 ### en
 
-To compare how things are done, 比 can go before the verb or after 得. Both sentences mean the same.
+To compare how things are done, 比 can go before the verb or after 得. Both sentences mean the same. On its own, 比 is a verb: 比一下, “compare” or “see who wins”.
 
 | text | es | en |
 | --- | --- | --- |
 | 李明 比 我 跑 得 快 。 | Li Ming corre más rápido que yo. | Li Ming runs faster than I do. |
 | 玛丽 写 汉字 写 得 比 我 好看 。 | María escribe los caracteres más bonito que yo. | María writes characters more beautifully than I do. |
+| 我们 比=comparemos/compare 一下 ， 看=a_ver/see 谁 跑 得 快 。 | Hagamos una carrera, a ver quién corre más rápido. | Let’s have a race and see who runs faster. |
 
 ## dialogue dawei-pants
 

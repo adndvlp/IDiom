@@ -196,7 +196,7 @@ With small numbers, 多 goes after the classifier: 两个多小时, “a little 
 | liming | 好 啊 ！ 你 想 去 哪儿 ？ | ¡Sí! ¿Adónde quieres ir? | Sure! Where do you want to go? |
 | mali | 西安 怎么样 ？ 我 看·了=completado/completed 天气 ， 周·三 、 周·四 都 晴 。 | ¿Qué tal Xi’an? Ya vi el tiempo: miércoles y jueves, despejado. | How about Xi’an? I checked the weather, and it will be clear on Wednesday and Thursday. |
 | liming | 不错 。 那=entonces/then 我们 坐 火车 还是=o/or 坐 飞机 ？ | Muy bien. ¿Y vamos en tren o en avión? | Nice. So do we take the train or fly? |
-| mali | 机票 比 火车·票 贵 一点儿 ， 但是 快 多 了=énfasis/emphasis 。 | El avión es un poco más caro que el tren, pero mucho más rápido. | Flying costs a little more than the train, but it is much faster. |
+| mali | 坐 飞机 比 坐 火车 贵 一点儿 ， 但是 快 多 了=énfasis/emphasis 。 | El avión es un poco más caro que el tren, pero mucho más rápido. | Flying costs a little more than the train, but it is much faster. |
 | liming | 好 ， 坐 飞机 吧 。 我 今天 晚上 买 票 。 | Bueno, en avión. Esta noche compro los boletos. | OK, let’s fly. I will buy the tickets tonight. |
 | mali | 我 昨天 已经 买·好=listos/done 了 ！ | ¡Yo ya los compré ayer! | I already bought them yesterday! |
 | liming | 那=entonces/then 你 今天 为什么 还=todavía/still 问 我 ？ | ¿Y entonces por qué me preguntas hoy? | Then why are you asking me today? |
@@ -225,7 +225,7 @@ With small numbers, 多 goes after the classifier: 两个多小时, “a little 
 | clerk | 你们 好 ！ 你们 是=énfasis/emphasis 从 哪儿 来 的=énfasis/emphasis ？ | ¡Hola! ¿De dónde vienen? | Hello! Where have you come from? |
 | liming | 从 北京 来 的=énfasis/emphasis 。 我们 住 三 天=días/days ， 要 两 个 房间 。 | De Beijing. Nos quedamos tres días y queremos dos habitaciones. | From Beijing. We are staying for three days, and we would like two rooms. |
 | clerk | 好 ， 你们=sus/your 的 房间 在=están/are 四 楼=piso/floor 。 明天 想 去 哪儿 玩 ？ | Muy bien, sus habitaciones están en el cuarto piso. ¿Qué quieren visitar mañana? | OK, your rooms are on the fourth floor. Where would you like to go tomorrow? |
-| liming | 我们 还=todavía/still 没 想·好=decidido/decided 。 门票 是=énfasis/emphasis 在=en/at 门口 买 吗 ？ | Todavía no lo decidimos. ¿Los boletos de entrada se compran en la puerta? | We have not decided yet. Do you buy entrance tickets at the gate? |
+| liming | 我们 还=todavía/still 没 想=pensar/think·好=decidido/decided 。 门票 可以 在=en/at 门口 买 吗 ？ | Todavía no lo decidimos. ¿Los boletos de entrada se pueden comprar en la puerta? | We have not decided yet. Can we buy entrance tickets at the gate? |
 | clerk | 可以 ， 但是 网上 买 比 门口 便宜 十 块 。 | Sí, pero en internet cuestan diez yuanes menos. | You can, but they are ten yuan cheaper online than at the gate. |
 | liming | 玛丽 ， 门票 你 也 已经 买·好=listos/done 了 吧=suposición/guess ？ | María, los boletos de entrada también los compraste ya, ¿verdad? | María, you have already bought the entrance tickets too, haven’t you? |
 | mali | 你 是=énfasis/emphasis 怎么 知道 的=énfasis/emphasis ？ | ¿Cómo lo supiste? | How did you know? |

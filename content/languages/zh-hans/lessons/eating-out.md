@@ -196,7 +196,7 @@ To say how often, the period comes first and the number of times goes after the 
 | waiter | 可以 ， 今天 的 鱼 和 牛肉 都 很 好 。 | Claro. Hoy el pescado y la carne de res están muy buenos. | Of course. The fish and the beef are both very good today. |
 | dawei | 好 ， 来=tráigame/bring_me 一=un/a 个 鱼 ， 一=uno/a 个 牛肉 ， 再 来=tráigame/bring_me 二·十 个 饺子 ！ | Bien, un pescado, una carne de res ¡y además veinte empanadillas! | Good. One fish, one beef, and twenty dumplings too! |
 | anna | 不好意思 ， 我 不 吃 肉 。 哪些 菜=platos/dishes 没有=no_llevan/don’t_have 肉 ？ | Perdón, yo no como carne. ¿Qué platos no llevan carne? | Excuse me, I don’t eat meat. Which dishes have no meat? |
-| waiter | 有 ， 我们=nuestros/our 的 鸡蛋 面条儿 很 不错 。 | Sí, nuestros fideos con huevo son muy buenos. | Yes, our egg noodles are very good. |
+| waiter | 我们=nuestros/our 的 鸡蛋 面条儿 没有 肉 ， 很 不错 。 | Nuestros fideos con huevo no llevan carne y son muy buenos. | Our egg noodles have no meat, and they are very good. |
 | anna | 那=entonces/then 我 点2 这个 ， 再 来=tráigame/bring_me 一 杯 绿茶 。 | Entonces pido eso y un té verde. | Then I will have that, and a green tea. |
 | liming | 大卫 ， 我们 是=somos/are 三 个 人=personas/people ， 不 是 八 个 人=personas/people ， 你 点2 得 太 多 了=énfasis/emphasis ！ | David, somos tres, no ocho. ¡Pediste demasiado! | David, there are three of us, not eight. You ordered too much! |
 | dawei | 不 多 ！ 饺子 你们 吃 三 个 ， 我 吃 十·七 个 。 | ¡No es mucho! De las empanadillas, ustedes comen tres y yo, diecisiete. | It’s not too much! You two eat three dumplings, and I will eat seventeen. |
