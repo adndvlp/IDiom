@@ -8,7 +8,6 @@ goal:
 writing: '一二三四五六七八九十'
 sourceIds:
   - hsk-3-syllabus-2025-11
-  - hsk30-word-list-2025
   - pinyin-gbt-16159-2012
   - chingram-numerals
   - msu-age

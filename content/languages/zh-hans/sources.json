@@ -59,9 +59,9 @@
     "url": "https://download.chinesetest.cn/newhsk-site/Syllabus/H_DG_1110.pdf",
     "author": "Center for Language Education and Cooperation / Chinese Testing International",
     "edition": "2025-11",
-    "checkedAt": "2026-12-12",
-    "scope": "Índice, apartado de tareas HSK 1, información personal.",
-    "evidence": "Extracción textual de índice y primera tarea, líneas 87–97; las capturas del PDF oficial devolvieron error de acceso. Correspondencia orientativa, no lista oficial reproducida."
+    "checkedAt": "2026-12-23",
+    "scope": "HSK 1 completo: tareas, temas, palabras, caracteres y gramática. De los demás niveles, solo los totales de palabras y caracteres.",
+    "evidence": "Leído en el texto extraído del PDF oficial que aportó la persona responsable del proyecto. Es la base del nivel; el curso contiene todo lo que pide HSK 1. El documento no se guarda ni se redistribuye."
   },
   {
     "id": "chingram-grammar-basics",
@@ -365,7 +365,7 @@
     "checkedAt": "2026-12-23",
     "license": "MIT",
     "scope": "Palabras, lecturas, categorías y caracteres por nivel del temario HSK de 2025.",
-    "evidence": "Paquete descargado para consulta; no se incorpora ni se reproduce la lista. Coincide con hsk3.1-syllabus en las 300 palabras de HSK 1."
+    "evidence": "Fuente complementaria, no oficial. Paquete descargado para consulta; no se incorpora ni se reproduce la lista. Sus 300 palabras de HSK 1 coinciden con las del temario oficial."
   },
   {
     "id": "hsk31-word-list-2025",
@@ -376,6 +376,6 @@
     "checkedAt": "2026-12-23",
     "license": "MIT",
     "scope": "Palabras por nivel del temario HSK de 2025, como contraste.",
-    "evidence": "Paquete descargado para consulta; no se incorpora ni se reproduce la lista."
+    "evidence": "Fuente complementaria, no oficial. Paquete descargado para consulta; no se incorpora ni se reproduce la lista. Sus 300 palabras de HSK 1 coinciden con las del temario oficial."
   }
 ]

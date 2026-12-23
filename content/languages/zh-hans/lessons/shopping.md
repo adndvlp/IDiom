@@ -8,7 +8,6 @@ goal:
 writing: '多少百了'
 sourceIds:
   - hsk-3-syllabus-2025-11
-  - hsk30-word-list-2025
   - pinyin-gbt-16159-2012
   - chingram-amounts-money
   - chingram-ji-duoshao

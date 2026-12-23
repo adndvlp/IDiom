@@ -8,7 +8,6 @@ goal:
 writing: '打没点两'
 sourceIds:
   - hsk-3-syllabus-2025-11
-  - hsk30-word-list-2025
   - pinyin-gbt-16159-2012
   - msu-phone
   - chingram-aspect-le

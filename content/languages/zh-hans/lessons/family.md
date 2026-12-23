@@ -8,7 +8,6 @@ goal:
 writing: '有几个口家'
 sourceIds:
   - hsk-3-syllabus-2025-11
-  - hsk30-word-list-2025
   - pinyin-gbt-16159-2012
   - msu-family-occupations
   - chingram-noun-classifiers

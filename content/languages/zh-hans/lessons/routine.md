@@ -8,7 +8,6 @@ goal:
 writing: '去来工学生'
 sourceIds:
   - hsk-3-syllabus-2025-11
-  - hsk30-word-list-2025
   - pinyin-gbt-16159-2012
   - msu-daily-actions
 status: published

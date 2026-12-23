@@ -8,7 +8,6 @@ goal:
 writing: '还岁文为地比过长'
 sourceIds:
   - hsk-3-syllabus-2025-11
-  - hsk30-word-list-2025
   - pinyin-gbt-16159-2012
   - chingram-adverb-hai
 status: published
@@ -147,27 +146,6 @@ review:
 | 我 觉得=creo/think 北京 很 好玩儿 ， 汉语 也 很 好听 ！ | ¡Creo que Beijing es muy divertido y que el chino suena muy bien! | I think Beijing is great fun, and Chinese sounds lovely! |
 | 爸爸 、 妈妈 ， 你们 什么 时候 来=vienen 看=ver/see 我=me/me ？ | Papá, mamá, ¿cuándo vienen a verme? | Mom, Dad, when are you coming to see me? |
 
-## script writing-hsk-2
-
-- es: Cinco caracteres más para escribir
-- en: Five more characters to write
-
-### es
-
-HSK 1 y HSK 2 comparten una lista de 100 caracteres que hay que saber escribir. Ya conoces 95. Estos cinco aparecen en palabras de HSK 2, como 为什么, «por qué», y 地铁, «metro».
-
-### en
-
-HSK 1 and HSK 2 share one list of 100 characters you should be able to write. You already know 95. These five appear in HSK 2 words, such as 为什么, “why”, and 地铁, “subway”.
-
-| text | reading | es | en | pos | parts |
-| --- | --- | --- | --- | --- | --- |
-| 为 | wèi | para; por | for | adposition |  |
-| 地 | dì | tierra; suelo | ground; land | noun |  |
-| 比 | bǐ | comparar | compare | verb |  |
-| 过 | guò | pasar | pass; go by | verb |  |
-| 长 | cháng | largo | long | adjective |  |
-
 ## text work-rest-text
 
 - es: Trabajar y descansar
@@ -193,3 +171,24 @@ HSK 1 and HSK 2 share one list of 100 characters you should be able to write. Yo
 | 大学 电影院 ， 二·十 元 | Cine de la universidad, 20 yuanes | University movie theater, 20 yuan |
 | 小朋友=niños/children 十 元 | Niños: 10 yuanes | Children: 10 yuan |
 | 请 早 一点儿 来=vengan/come 。 | Lleguen un poco antes, por favor. | Please come a little early. |
+
+## script writing-hsk-2
+
+- es: Cinco caracteres más para escribir
+- en: Five more characters to write
+
+### es
+
+HSK 1 y HSK 2 comparten una lista de 100 caracteres que hay que saber escribir. Ya conoces 95. Estos cinco aparecen en palabras de HSK 2, como 为什么, «por qué», y 地铁, «metro».
+
+### en
+
+HSK 1 and HSK 2 share one list of 100 characters you should be able to write. You already know 95. These five appear in HSK 2 words, such as 为什么, “why”, and 地铁, “subway”.
+
+| text | reading | es | en | pos | parts |
+| --- | --- | --- | --- | --- | --- |
+| 为 | wèi | para; por | for | adposition |  |
+| 地 | dì | tierra; suelo | ground; land | noun |  |
+| 比 | bǐ | comparar | compare | verb |  |
+| 过 | guò | pasar | pass; go by | verb |  |
+| 长 | cháng | largo | long | adjective |  |
