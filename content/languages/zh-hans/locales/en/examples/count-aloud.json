@@ -1,8 +1,0 @@
-{
-  "exampleId": "count-aloud",
-  "locale": "en",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Count from zero to ten",
-  "explanation": "Read the numbers in order. Then choose three characters from the table and say their values."
-}

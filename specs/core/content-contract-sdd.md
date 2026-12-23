@@ -4,6 +4,8 @@
 
 El currículo registra intenciones compartidas y familias lingüísticas; las fichas pertenecen a un idioma objetivo y variante. Las traducciones y glosas dependen del contexto y de la lengua de explicación; no se deduce una traducción exacta de un ID común. Un ID común no obliga a equivalencia morfológica. Los idiomas añaden extensiones con namespace propio. Los registros publicados no cambian de identidad al mover, renombrar, traducir o corregir una ficha. Las relaciones entre lenguas pueden ser 1:n, n:1 o ninguna. Distinguir concepto ausente como categoría, equivalente funcional, sin revisar y no aplicable. No hacer pasar una carencia editorial por ausencia lingüística.
 
+Un idioma organizado como curso se escribe con el [contrato del curso](course-contract-sdd.md), que se compila a los registros de este contrato.
+
 ## 2. Esquema normativo conceptual (TypeScript)
 
 ```ts

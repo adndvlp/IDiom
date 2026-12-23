@@ -1,8 +1,0 @@
-{
-  "exampleId": "read-words-in-pinyin",
-  "locale": "es",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Separar palabras y reconocer sílabas",
-  "explanation": "En Wǒ shì xuésheng identifica tres palabras. En liǎng běn shū separa la cantidad, el clasificador y el nombre. Xī’ān conserva dos sílabas dentro de un topónimo."
-}

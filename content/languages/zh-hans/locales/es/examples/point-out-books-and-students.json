@@ -1,8 +1,0 @@
-{
-  "exampleId": "point-out-books-and-students",
-  "locale": "es",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Señalar y elegir",
-  "explanation": "Imagina que señalas dos libros y luego a dos estudiantes. El primer elemento indica cuál señalas y el clasificador depende del sustantivo."
-}

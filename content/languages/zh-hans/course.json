@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "syllabus": {
+    "title": "中文水平考试 HSK 考试大纲",
+    "edition": "2025-11",
+    "sourceIds": ["hsk-3-syllabus-2025-11", "hsk30-word-list-2025", "hsk31-word-list-2025"]
+  },
+  "levels": [
+    {
+      "id": "hsk-1",
+      "label": {"es": "HSK 1", "en": "HSK 1"},
+      "goal": {
+        "es": "Presentarte y hablar con frases cortas de tu familia, tu horario, comidas, compras, lugares, salud y tiempo libre.",
+        "en": "Introduce yourself and use short sentences to talk about your family, your schedule, food, shopping, places, health and free time."
+      },
+      "target": {
+        "words": 300,
+        "characters": 246,
+        "writing": 100,
+        "wordsSha256": "3a32a82ff434ae27f3f7766a309a2372a6197b3b019ad78e58edf892f3e651b5"
+      },
+      "units": [
+        {"id": "start", "label": {"es": "Antes de empezar", "en": "Before you start"}, "lessons": ["sounds", "characters"]},
+        {
+          "id": "meeting-people",
+          "label": {"es": "Conocerse", "en": "Meeting people"},
+          "lessons": ["greetings", "names", "countries", "family"]
+        },
+        {
+          "id": "numbers-time",
+          "label": {"es": "Números y tiempo", "en": "Numbers and time"},
+          "lessons": ["age", "dates", "clock", "routine"]
+        },
+        {
+          "id": "food-shopping",
+          "label": {"es": "Comer y comprar", "en": "Eating and shopping"},
+          "lessons": ["food", "restaurant", "shopping", "clothes"]
+        },
+        {"id": "places", "label": {"es": "Lugares", "en": "Places"}, "lessons": ["rooms", "city", "transport", "classroom"]},
+        {
+          "id": "daily-life",
+          "label": {"es": "Vida diaria", "en": "Daily life"},
+          "lessons": ["phone", "weather", "health", "free-time"]
+        }
+      ],
+      "complete": true
+    },
+    {
+      "id": "hsk-2",
+      "label": {"es": "HSK 2", "en": "HSK 2"},
+      "goal": {
+        "es": "Contar qué hiciste, comparar, pedir ayuda y dar motivos sencillos.",
+        "en": "Say what you did, compare things, ask for help and give simple reasons."
+      },
+      "target": {"words": 200, "characters": 125, "writing": 0},
+      "units": []
+    },
+    {
+      "id": "hsk-3",
+      "label": {"es": "HSK 3", "en": "HSK 3"},
+      "goal": {
+        "es": "Resolver un viaje, un trámite o un problema cotidiano y contar una experiencia.",
+        "en": "Handle a trip, some paperwork or an everyday problem and describe an experience."
+      },
+      "target": {"words": 500, "characters": 284, "writing": 150},
+      "units": []
+    },
+    {
+      "id": "hsk-4",
+      "label": {"es": "HSK 4", "en": "HSK 4"},
+      "goal": {
+        "es": "Dar y defender opiniones sobre estudio, trabajo, salud y relaciones.",
+        "en": "Give and support opinions about study, work, health and relationships."
+      },
+      "target": {"words": 1000, "characters": 441, "writing": 150},
+      "units": []
+    },
+    {
+      "id": "hsk-5",
+      "label": {"es": "HSK 5", "en": "HSK 5"},
+      "goal": {
+        "es": "Leer prensa, seguir una charla y escribir un texto organizado.",
+        "en": "Read the news, follow a talk and write a well-organized text."
+      },
+      "target": {"words": 1600, "characters": 431, "writing": 150},
+      "units": []
+    },
+    {
+      "id": "hsk-6",
+      "label": {"es": "HSK 6", "en": "HSK 6"},
+      "goal": {
+        "es": "Resumir y discutir con matices temas sociales, económicos y culturales.",
+        "en": "Summarize and discuss social, economic and cultural topics in detail."
+      },
+      "target": {"words": 1800, "characters": 413, "writing": 150},
+      "units": []
+    },
+    {
+      "id": "hsk-7-9",
+      "label": {"es": "HSK 7–9", "en": "HSK 7–9"},
+      "goal": {
+        "es": "Leer textos académicos y literarios, traducir y exponer con precisión.",
+        "en": "Read academic and literary texts, translate and present ideas precisely."
+      },
+      "target": {"words": 5600, "characters": 1148, "writing": 500},
+      "units": []
+    }
+  ],
+  "speakers": {
+    "mali": {"es": "María", "en": "María"},
+    "liming": {"es": "Li Ming", "en": "Li Ming"},
+    "dawei": {"es": "David", "en": "David"},
+    "wang": {"es": "Profesora Wang", "en": "Ms. Wang"},
+    "waiter": {"es": "Mesera", "en": "Waiter"},
+    "clerk": {"es": "Vendedor", "en": "Store clerk"},
+    "passerby": {"es": "Transeúnte", "en": "Passer-by"},
+    "doctor": {"es": "Médica", "en": "Doctor"}
+  },
+  "retired": [
+    {"id": "hello-world-overview", "groupId": "hello-world", "replacedBy": "hello"},
+    {"id": "reply-wellbeing", "groupId": "hello-world", "replacedBy": "greet-and-ask-wellbeing"},
+    {"id": "interjections-overview", "groupId": "interjections", "replacedBy": "thanks"},
+    {"id": "dialogues-overview", "groupId": "dialogues", "replacedBy": "greetings-dialogue"},
+    {"id": "intro-dialogue", "groupId": "dialogues", "replacedBy": "names-dialogue"},
+    {"id": "script-sounds-overview", "groupId": "script-sounds", "replacedBy": "pinyin"},
+    {"id": "give-residence", "groupId": "hello-world", "replacedBy": "ask-residence"}
+  ]
+}

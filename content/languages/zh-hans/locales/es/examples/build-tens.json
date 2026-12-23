@@ -1,8 +1,0 @@
-{
-  "exampleId": "build-tens",
-  "locale": "es",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Forma números con 十",
-  "explanation": "En 十三, la decena se entiende como una. En 四十, 四 cuenta cuatro decenas. En 六十八, 八 añade ocho unidades a sesenta."
-}

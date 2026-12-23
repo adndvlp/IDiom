@@ -115,6 +115,9 @@ function checkCards(language: LanguageBundle, index: Index, groups: Map<string, 
         }
       }
     }
+    if (card.lines && !(card.kind === 'dialogue' && card.lines.every(({expressionId}) => card.expressionIds.includes(expressionId)))) {
+      throw new ContentError('reference', entry, 'los turnos pertenecen a un diálogo y usan sus expresiones');
+    }
     for (const id of card.exampleIds) required(index.examples, id, entry);
     for (const id of card.sourceIds) required(index.sources, id, entry);
     checkReview(card.status, card.review, entry);
@@ -193,6 +196,9 @@ function checkLocalizations(language: LanguageBundle, index: Index) {
     const entry = `${location}/${localization.locale}/cards/${localization.cardId}`;
     const card = required(index.cards, localization.cardId, entry);
     checkLocalization(localization, card.revision, language.profile, entry);
+    if (isReviewed(localization.status) && card.lines?.some(({speaker}) => speaker && !localization.speakers?.[speaker])) {
+      throw new ContentError('reference', entry, 'falta el nombre localizado de un hablante');
+    }
     const table = card.paradigm;
     const labels = localization.paradigm;
     if (labels || (table && isReviewed(localization.status))) {

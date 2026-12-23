@@ -1,8 +1,0 @@
-{
-  "exampleId": "distribute-books",
-  "locale": "en",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Checking the statement person by person",
-  "explanation": "In 每个学生都有书, the statement applies to each student. In 他们各有一本书, each group member has one book."
-}

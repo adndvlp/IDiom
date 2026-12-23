@@ -53,7 +53,8 @@ export function projectReading(cardKey: CardKey, profile: LanguageProfile, siteB
     }
   }
 
-  return {definition, remember, notes, audioProfile: {script: profile.script, voiceLocales: profile.voiceLocales},
+  const lines = card.lines?.map(({expressionId, speaker}) => ({expressionId, speaker: speaker && current.speakers?.[speaker]}));
+  return {cardKind: card.kind, lines, definition, remember, notes, audioProfile: {script: profile.script, voiceLocales: profile.voiceLocales},
     expressionIds: card.expressionIds, expressions: Object.fromEntries(expressions),
     expressionLocalizations: Object.fromEntries(expressionLocalizations), examples, lemmas: Object.fromEntries(lemmas),
     paradigm: card.paradigm && current.paradigm ? {structure: card.paradigm, labels: current.paradigm} : undefined,

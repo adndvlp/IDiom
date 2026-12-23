@@ -8,6 +8,8 @@ Finalidad: encontrar un concepto, entenderlo en pocas líneas, escucharlo y ver 
 
 Sigue el [contrato de entrega v1](contrato-de-entrega-v1.md) para preparar y verificar los archivos.
 
+El curso de mandarín usa el formato de lecciones del [contrato del curso](../core/course-contract-sdd.md). El ejemplo siguiente explica el formato de archivos separados.
+
 Ejemplo ilustrativo `zh-hans` / saludo simple; no es una ficha publicada, ni revisión lingüística independiente. El autor debe aportar fuentes concretas, revisión y archivos localizados antes de publicar.
 
 Ruta `content/languages/zh-hans/groups/hello-world/hello.md`:

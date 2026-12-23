@@ -1,8 +1,0 @@
-{
-  "exampleId": "count-containers-and-weights",
-  "locale": "es",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Recipientes y unidades de peso",
-  "explanation": "Identifica qué se sirve en un recipiente. Después compara 两斤大米 y 一公斤大米. Las dos medidas corresponden a la misma masa en China continental."
-}

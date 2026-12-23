@@ -1,8 +1,0 @@
-{
-  "exampleId": "echo-identity",
-  "locale": "es",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Responder sobre una ocupación",
-  "explanation": "Después de la pregunta, la segunda línea confirma que es docente. La tercera ofrece una respuesta alternativa que lo niega."
-}

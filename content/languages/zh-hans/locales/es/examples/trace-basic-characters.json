@@ -1,8 +1,0 @@
-{
-  "exampleId": "trace-basic-characters",
-  "locale": "es",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Cuatro secuencias cortas",
-  "explanation": "Traza 十 de izquierda a derecha y luego hacia abajo. En 人, haz primero el trazo hacia abajo a la izquierda y luego el derecho. En 口, traza primero el lado izquierdo. Luego dibuja el techo y el lado derecho en un solo trazo doblado. Cierra con la base. En 木, escribe la horizontal, la vertical y las dos diagonales, primero la izquierda."
-}

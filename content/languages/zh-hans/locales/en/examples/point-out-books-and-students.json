@@ -1,8 +1,0 @@
-{
-  "exampleId": "point-out-books-and-students",
-  "locale": "en",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Pointing and choosing",
-  "explanation": "Imagine pointing to two books, then to two students. The first element indicates which one and the classifier depends on the noun."
-}

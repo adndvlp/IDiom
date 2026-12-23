@@ -1,12 +1,14 @@
 # IDiom — SDD maestro
 
-**Versión:** 0.2 · **Fecha:** 2026-12-11 · **Estado:** diseño para implementación incremental; producto acordado en conversación, detalles técnicos propuestos y sujetos a pruebas. **Repositorio:** `adndvlp/IDiom`.
+**Versión:** 0.3 · **Fecha:** 2026-12-23 · **Estado:** diseño para implementación incremental; producto acordado en conversación, detalles técnicos propuestos y sujetos a pruebas. **Repositorio:** `adndvlp/IDiom`.
 
 ## 1. Producto y alcance
 
 IDiom aplica la metodología de consulta de AllDoc a idiomas naturales: aprender una expresión, recordar su estructura, escucharla, estudiar sus variantes y combinarla progresivamente con otras. No presupone conocimientos de lingüística formal ni obliga a completar un curso. La consulta libre es la función principal. El aprendizaje acumulativo forma parte del contenido; los ejercicios, tarjetas, comprensión auditiva y repaso espaciado son opcionales. No hay examen de acceso, bloqueo de fichas, rachas obligatorias ni penalizaciones.
 
-La navegación principal es idioma estudiado → grupo → ficha. Se admiten conceptos compartidos y estructuras específicas. Un selector global de lengua de explicación (llamada «lengua materna» en la interfaz, aunque el usuario puede elegir cualquier idioma que comprenda) cambia interfaz, títulos, definiciones, traducciones, glosas y ayudas fonéticas, sin alterar la expresión estudiada. El panel contextual permite consultar expresiones anotadas y también introducir texto libre como en el editor de AllDoc. Audio por expresión y ejemplo.
+Desde el 2026-12-23 cada idioma se organiza como un curso de cero a experto, basado en temarios oficiales y útil en clase o para estudio propio (D22). El curso propone un orden; la consulta sigue siendo libre.
+
+La navegación principal es idioma estudiado → nivel → unidad → lección → ficha. Un idioma sin curso conserva idioma → grupo → ficha y no se publica. Se admiten conceptos compartidos y estructuras específicas. Un selector global de lengua de explicación (llamada «lengua materna» en la interfaz, aunque el usuario puede elegir cualquier idioma que comprenda) cambia interfaz, títulos, definiciones, traducciones, glosas y ayudas fonéticas, sin alterar la expresión estudiada. El panel contextual permite consultar expresiones anotadas y también introducir texto libre como en el editor de AllDoc. Audio por expresión y ejemplo.
 
 ## 2. Decisiones y límites
 
@@ -33,6 +35,7 @@ La navegación principal es idioma estudiado → grupo → ficha. Se admiten con
 | D19 | Código fuente disponible, gratuito y sin explotación comercial por terceros; preferencia por dependencias permisivas, sin claves y evaluadas por calidad | Acordado; PolyForm Noncommercial 1.0.0 para código propio y CC BY-NC 4.0 para contenido propio, adoptadas el 2026-12-21 con su [registro de derechos](dependencies/distribution-rights.md); las aportaciones entran bajo las mismas licencias |
 | D20 | Marcos oficiales versionados, cobertura y progreso sin atribuir certificación | Acordado |
 | D21 | Revisión lingüística con IA admitida para publicar, declarada en el sitio; la revisión humana es opcional | Acordado el 2026-12-21; [ADR 0014](adrs/0014-revision-con-ia-y-voz-del-dispositivo.md) |
+| D22 | Curso por niveles, unidades y lecciones según temarios oficiales, con vocabulario controlado y sin frases repetidas; se valida con HSK 1 antes de seguir con otros idiomas | Encargado el 2026-12-23; [ADR 0016](adrs/0016-curso-por-niveles-y-lecciones.md), [contrato](core/course-contract-sdd.md) y [referencia HSK](curriculum/hsk-2025.md) |
 
 Fuera del mínimo: reconocimiento de voz, evaluación automática de acento, conversación generativa, sincronización multiusuario, cursos oficiales certificados, cobros, publicidad y backend obligatorio. El traductor libre y el repaso son compromisos funcionales, no bloquean las entregas de consulta. No se anuncia una función no acreditada.
 

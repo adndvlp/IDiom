@@ -1,8 +1,0 @@
-{
-  "exampleId": "compare-tea-habits",
-  "locale": "es",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "El mismo hábito con cuatro frecuencias",
-  "explanation": "Localiza el elemento que indica la frecuencia en cada frase. En 有时我喝茶, 有时 abre el enunciado."
-}

@@ -1,8 +1,0 @@
-{
-  "exampleId": "number-from-context",
-  "locale": "es",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Una forma y varias maneras de indicar cantidad",
-  "explanation": "Compara 学生 tras 我 y tras 我们. Busca después la cantidad explícita en 六个学生 y el grupo señalado por 学生们."
-}

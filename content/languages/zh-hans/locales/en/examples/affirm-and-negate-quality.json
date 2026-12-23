@@ -1,8 +1,0 @@
-{
-  "exampleId": "affirm-and-negate-quality",
-  "locale": "en",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Identifying the type of predicate",
-  "explanation": "In 很难 and 不难, the adjective 难 is the core of the predicate. In 是学生, 是 identifies someone’s role."
-}

@@ -1,8 +1,0 @@
-{
-  "exampleId": "locate-or-describe-action",
-  "locale": "es",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Ubicar a una persona y ubicar su actividad",
-  "explanation": "En 我今天在学校, 在学校 dice dónde estoy. En 我在教室里学习, 在教室里 dice dónde estudio."
-}

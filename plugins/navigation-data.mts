@@ -1,4 +1,4 @@
-import type {CardKey, LanguageProfile, Relation, UniversalConcept} from '../src/domain/content/types.mts';
+import type {CardKey, Course, LanguageProfile, Lesson, LocalizedText, Relation, UniversalConcept} from '../src/domain/content/types.mts';
 import type {CompiledOriginals, LocalizedBundle, PublicRoute} from '../src/domain/content/generate.mts';
 import type {CapabilityManifest, CardLink, LanguageNavigation, LocaleDestination, NavigationIndex, NavigationRoute, SearchDocument} from '../src/domain/navigation/types.mts';
 import type {TranslationRelease} from '../src/domain/translation/policy.mts';
@@ -14,6 +14,7 @@ interface Manifest {
   languageOrder: string[];
   plannedLanguages: string[];
   standards?: Record<string, CompiledEdition[]>;
+  courses?: Record<string, Course>;
   routes: PublicRoute[];
   conceptMappings: Record<string, Record<string, {relation: Relation; cardKeys: CardKey[]; noteKey?: string}>>;
 }
@@ -82,6 +83,20 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
     const tag = kind === 'language' ? manifest.languages[id]?.tag : undefined;
     return explicit ?? (tag ? languageNames.of(tag) : undefined) ?? id;
   }
+  const lessons = new Map<string, Lesson>();
+  const lessonOrder = new Map<string, number>();
+  for (const [id, {levels}] of Object.entries(manifest.courses ?? {})) {
+    for (const lesson of levels.flatMap(({units}) => units.flatMap((unit) => unit.lessons))) {
+      lessons.set(`${id}/${lesson.id}`, lesson);
+      for (const [index, cardId] of lesson.cardIds.entries()) lessonOrder.set(`${id}/${cardId}`, index);
+    }
+  }
+  // Un locale sin traducción del curso muestra el texto del idioma principal del sitio.
+  const localText = (text: LocalizedText) => text[locale] ?? text[manifest.locales[0]] ?? Object.values(text)[0];
+  function groupLabel(languageId: string, groupId: string) {
+    const lesson = lessons.get(`${languageId}/${groupId}`);
+    return lesson ? localText(lesson.title) : label('group', groupId);
+  }
   const languageIndex = (id: string) => `${base}apuntes/${id}/`;
   const sharedDestinations = (path: string): LocaleDestination[] => manifest.locales.map((target) => ({
     locale: target, path: mount(`${localePrefix(target)}${path.slice(base.length)}`, target), available: true,
@@ -111,9 +126,9 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
     if (!card || cards.has(route.cardKey)) throw new Error(`Identidad de navegación inválida: ${route.cardKey}`);
     const {languageId, groupId, id} = card;
     const link: CardLink = {key: route.cardKey, title: local.cards[route.cardKey]?.title ?? id, languageId,
-      language: label('language', languageId), group: label('group', groupId), path, fallback: route.kind === 'fallback'};
+      language: label('language', languageId), group: groupLabel(languageId, groupId), path, fallback: route.kind === 'fallback'};
     const groupOrder = card.conceptIds.map((key) => concepts[key]).filter((concept) => concept?.groupId === groupId);
-    order.set(link.key, card.kind === 'overview' ? -1 : Math.min(...groupOrder.map((concept) => concept.order)));
+    order.set(link.key, lessonOrder.get(link.key) ?? (card.kind === 'overview' ? -1 : Math.min(...groupOrder.map((concept) => concept.order))));
     cards.set(link.key, link);
     destinations.set(link.key, link);
     const groups = groupsByLanguage.get(languageId) ?? new Map<string, CardLink[]>();
@@ -130,10 +145,16 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
       const entries = byGroup?.get(groupId);
       if (!entries?.length) return [];
       entries.sort((a, b) => (order.get(a.key)! - order.get(b.key)!) || (a.key < b.key ? -1 : 1));
-      return [{id: groupId, label: label('group', groupId), path: `${languageIndex(id)}${groupId}/`, cards: entries}];
+      const lesson = lessons.get(`${id}/${groupId}`);
+      return [{id: groupId, label: groupLabel(id, groupId), path: `${languageIndex(id)}${groupId}/`, cards: entries,
+        ...(lesson && {number: lesson.number, goal: localText(lesson.goal), writing: lesson.writing || undefined})}];
     });
     const {direction, tag} = manifest.languages[id];
-    const language = {id, label: label('language', id), path: languageIndex(id), groups, direction, tag};
+    const course = manifest.courses?.[id];
+    const language = {id, label: label('language', id), path: languageIndex(id), groups, direction, tag,
+      ...(course && {course: {levels: course.levels.map((level) => ({id: level.id, label: localText(level.label), goal: localText(level.goal),
+        words: level.target.words, units: level.units.map((unit) => ({id: unit.id, label: localText(unit.label),
+          lessons: unit.lessons.map((lesson) => lesson.id)}))}))}})};
     languages.set(id, language);
     routes.push({kind: 'language', path: language.path, language, localeDestinations: sharedDestinations(language.path),
       ...(practiceLanguages.has(id) ? {practice: true as const} : {}),
@@ -147,6 +168,9 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
     const language = languages.get(route.cardKey.split('/')[0]);
     if (route.kind === 'redirect') {
       routes.push({kind: 'redirect', path, to: mount(route.to, locale)});
+      // El índice de un grupo que ya no existe lleva al curso.
+      const group = path.replace(/[^/]+\/$/, '');
+      if (language && !routes.some((entry) => entry.path === group)) routes.push({kind: 'redirect', path: group, to: language.path});
       continue;
     }
     const localeDestinations = localizedRoutes.get(route.cardKey)!;

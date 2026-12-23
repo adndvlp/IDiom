@@ -10,16 +10,6 @@
     "evidence": "Consulta de ficha institucional; no reproducción de la norma."
   },
   {
-    "id": "pinyin-orthography-text",
-    "title": "汉语拼音正词法基本规则 (GB/T 16159-2012)",
-    "url": "https://www.htu.edu.cn/yw/2018/1008/c14252a129573/page.htm",
-    "author": "Henan Normal University (reproducción de norma nacional)",
-    "edition": "2012",
-    "checkedAt": "2026-12-12",
-    "scope": "Reglas de escritura por palabras, nombres, tonos de cita de 一 y 不 y puntuación.",
-    "evidence": "HTML consultado, secciones 5.1–5.5, 6.2 y 7 de marcado, división y puntuación (numeración de la reproducción web); conserva tonos de 一/不 por defecto, permite sandhi en enseñanza."
-  },
-  {
     "id": "mit-wheatley-2011",
     "title": "Learning Chinese: A Foundation Course in Mandarin — Unit 1",
     "url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/e997e90bb0ac79ea7d75c3d2f5fcf8b7_MITRES_21G_003S11_unit01.pdf",
@@ -28,17 +18,6 @@
     "checkedAt": "2026-12-12",
     "scope": "Unidad 1: §1.1, §1.9.2–1.9.3, §1.10 y resumen de patrones; saludos, despedidas, predicados y tonos.",
     "evidence": "Extracción textual de las secciones y captura de p. PDF 1; Huítóu jiàn documentado separado. Sin importación de ejercicios ni audio.",
-    "license": "CC BY-NC-SA 4.0 general de OCW, con excepciones; consulta solamente."
-  },
-  {
-    "id": "mit-greetings",
-    "title": "Learning Chinese — Part I",
-    "url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/pages/online-textbook/part-i-introduction-units-1-4-character-lessons-1-3/",
-    "author": "Julian K. Wheatley / MIT OCW",
-    "edition": "2011",
-    "checkedAt": "2026-12-12",
-    "scope": "Índice de saludos, despedidas y fonología.",
-    "evidence": "Índice consultado; no se importaron lecciones ni grabaciones.",
     "license": "CC BY-NC-SA 4.0 general de OCW, con excepciones; consulta solamente."
   },
   {
@@ -53,28 +32,6 @@
     "license": "CC BY-NC 4.0, excepto donde se indique otra condición; consulta solamente, sin importar texto, tablas, imágenes ni audio."
   },
   {
-    "id": "msu-tones",
-    "title": "Elementary Chinese I — Tones",
-    "url": "https://openbooks.lib.msu.edu/chs101/chapter/tones/",
-    "author": "Wenying Zhou / Michigan State University",
-    "edition": "2022",
-    "checkedAt": "2026-12-12",
-    "scope": "Cuatro tonos y tono neutro.",
-    "evidence": "HTML: explicación de tonos y ausencia de marca del neutro; no se escucharon videos.",
-    "license": "CC BY-NC 4.0, excepto donde se indique otra condición; consulta solamente, sin importar texto, tablas, imágenes ni audio."
-  },
-  {
-    "id": "msu-finals",
-    "title": "Elementary Chinese I — Simple Finals and Initials",
-    "url": "https://openbooks.lib.msu.edu/chs101/chapter/basic-simple-vowels-finals/",
-    "author": "Wenying Zhou / Michigan State University",
-    "edition": "2022",
-    "checkedAt": "2026-12-12",
-    "scope": "Inventario introductorio de finales simples e iniciales.",
-    "evidence": "Resultado indexado e índice del libro; no se reprodujeron tablas ni videos.",
-    "license": "CC BY-NC 4.0, excepto donde se indique otra condición; consulta solamente, sin importar texto, tablas, imágenes ni audio."
-  },
-  {
     "id": "msu-age",
     "title": "Elementary Chinese I — Lesson 3 Dialogue 1: Schedule a time to meet",
     "url": "https://openbooks.lib.msu.edu/chs101/open/download?type=pdf",
@@ -83,48 +40,6 @@
     "checkedAt": "2026-12-12",
     "scope": "Páginas PDF 67, 70, 72 y 75 según índice de búsqueda: 多大, 几岁, 岁 y adecuación contextual.",
     "evidence": "Extractos textuales indexados de esas páginas, no lectura completa del capítulo ni escucha.",
-    "license": "CC BY-NC 4.0, excepto donde se indique otra condición; consulta solamente, sin importar texto, tablas, imágenes ni audio."
-  },
-  {
-    "id": "ucsd-mandarin-sandhi",
-    "title": "More Than You Want To Know About Chinese Tone",
-    "url": "https://pages.ucsd.edu/~dkjordan/chin/chin/pinyin3.html",
-    "author": "David K. Jordan / University of California San Diego",
-    "edition": "página web sin edición determinada",
-    "checkedAt": "2026-12-12",
-    "scope": "Cambio contextual de tono, dos terceros tonos consecutivos.",
-    "evidence": "Sección Tone Sandhi consultada para contrastar la realización de dos terceros tonos sin pausa. Consulta textual."
-  },
-  {
-    "id": "binus-zhu",
-    "title": "住 — Chinese Department",
-    "url": "https://chinese.binus.ac.id/glossary/%E4%BD%8F/",
-    "author": "BINUS University, Chinese Department",
-    "edition": "página web",
-    "checkedAt": "2026-12-12",
-    "scope": "Entrada 住 y ejemplo de pregunta de residencia.",
-    "evidence": "Página consultada y frase indexada; no se copió su ejemplo de vivienda."
-  },
-  {
-    "id": "msu-courtesy",
-    "title": "Elementary Chinese I — Chinese Characters",
-    "url": "https://openbooks.lib.msu.edu/chs101/open/download?type=pdf",
-    "author": "Wenying Zhou / Michigan State University",
-    "edition": "2022",
-    "checkedAt": "2026-12-12",
-    "scope": "Página PDF 23: fórmulas de disculpa y respuesta.",
-    "evidence": "Extracto textual indexado; no importación de ejercicios.",
-    "license": "CC BY-NC 4.0, excepto donde se indique otra condición; consulta solamente, sin importar texto, tablas, imágenes ni audio."
-  },
-  {
-    "id": "msu-characters",
-    "title": "Elementary Chinese I — Talking About a Photo",
-    "url": "https://openbooks.lib.msu.edu/chs101/chapter/lesson-3a-talking-about-a-photo/",
-    "author": "Wenying Zhou / Michigan State University",
-    "edition": "2022",
-    "checkedAt": "2026-12-12",
-    "scope": "Vocabulario de parentesco, lectura de sílabas átonas; 妈妈.",
-    "evidence": "HTML, vocabulario suplementario consultado.",
     "license": "CC BY-NC 4.0, excepto donde se indique otra condición; consulta solamente, sin importar texto, tablas, imágenes ni audio."
   },
   {
@@ -147,77 +62,6 @@
     "checkedAt": "2026-12-12",
     "scope": "Índice, apartado de tareas HSK 1, información personal.",
     "evidence": "Extracción textual de índice y primera tarea, líneas 87–97; las capturas del PDF oficial devolvieron error de acceso. Correspondencia orientativa, no lista oficial reproducida."
-  },
-  {
-    "id": "hsk-official-overview",
-    "title": "HSK — official overview",
-    "url": "https://www.chinesetest.cn/HSK",
-    "author": "Chinese Testing International",
-    "edition": "consulta 2026",
-    "checkedAt": "2026-12-12",
-    "scope": "Estructura del HSK 3.0, componentes y anuncio de transición.",
-    "evidence": "Resultado oficial indexado: lanzamiento mundial anunciado 2026-12-13; no se acredita lanzamiento futuro ni resultados de examen."
-  },
-  {
-    "id": "mit-wheatley-unit3-2011",
-    "title": "Learning Chinese: A Foundation Course in Mandarin — Unit 3",
-    "url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/7413ef603a88dea457928c1f6f8230bc_MITRES_21G_003S11_unit03.pdf",
-    "author": "Julian K. Wheatley / MIT OpenCourseWare",
-    "edition": "2007, OCW 2011",
-    "checkedAt": "2026-12-12",
-    "scope": "§3.6.1–3.6.2, agradecimiento, respuesta, disculpa y tonos neutros de kèqi, guānxi, duìbuqǐ.",
-    "evidence": "Texto de pp. impresas 102–103 y captura de p. PDF 15; referencia lingüística, sin reproducir texto explicativo, ejercicios o audio.",
-    "license": "CC BY-NC-SA 4.0 general de OCW, con excepciones; consulta solamente."
-  },
-  {
-    "id": "moe-gf-announcement",
-    "title": "《国际中文教育中文水平等级标准》发布",
-    "url": "https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202103/t20210329_523304.html",
-    "author": "Ministerio de Educación de China / Comisión Estatal de Lengua",
-    "edition": "GF 0025-2021",
-    "checkedAt": "2026-12-12",
-    "scope": "Anuncio oficial: entrada en vigor 2021-07-01, tres etapas/nueve niveles, elementos lingüísticos y cinco competencias.",
-    "evidence": "Anuncio institucional indexado; cotejo del marco y vigencia, no reproducción de inventarios."
-  },
-  {
-    "id": "openlearn-tones",
-    "title": "Beginners’ Chinese: a taster course — 1.3 Tones",
-    "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=106502&section=3.3",
-    "author": "The Open University",
-    "edition": "página web, edición no indicada",
-    "checkedAt": "2026-12-12",
-    "scope": "Marcación de tonos y comparación mā/má/mǎ/mà.",
-    "evidence": "Sección HTML y transcripción consultadas; no se escuchó ni importó audio. La descripción del neutro se contrasta con otras fuentes, no se adopta una altura fija."
-  },
-  {
-    "id": "openlearn-pinyin-spelling",
-    "title": "Getting started with Chinese 3 — 1.3 Pinyin spelling conventions",
-    "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=108700&section=1.3",
-    "author": "The Open University",
-    "checkedAt": "2026-12-12",
-    "scope": "Sección For ü sobre la escritura de ü tras j, q, x y en sílabas sin inicial.",
-    "evidence": "Sección HTML y agradecimientos del curso consultados para redactar una explicación propia.",
-    "license": "CC BY-NC-SA 4.0 según los agradecimientos del curso, con excepciones. Referencia de consulta."
-  },
-  {
-    "id": "csu-beginning-chinese",
-    "title": "Unit Plans on Selected Topics for Beginning Chinese",
-    "url": "https://www.csuohio.edu/sites/default/files/BOOK%20Unit%20Plans%20on%20Selected%20Topics%20for%20Beginning%20Chinese.pdf",
-    "author": "Cleveland State University (institución alojadora)",
-    "edition": "edición no determinada",
-    "checkedAt": "2026-12-12",
-    "scope": "P. impresa 6 (PDF 18), fórmulas de bienestar, 呢, 也, agradecimiento, saludo y despedida.",
-    "evidence": "Extracción textual consultada; captura PDF 18 no disponible. Fuente de contraste, no se reproduce diálogo ni canción."
-  },
-  {
-    "id": "chingram-personal-pronouns",
-    "title": "ChinGram: Personal pronouns",
-    "url": "https://chingram.upol.cz/grammar/personal-pronouns",
-    "author": "ChinGram / Palacký University",
-    "checkedAt": "2026-12-12",
-    "scope": "Referencia de los pronombres personales, las grafías de tā y tāmen y el contraste entre 我们 y 咱们.",
-    "evidence": "Consultado en el sitio institucional para contrastar patrones y redactar ejemplos propios.",
-    "license": "Referencia bibliográfica. Consulta del texto en el sitio institucional."
   },
   {
     "id": "chingram-grammar-basics",
@@ -288,17 +132,6 @@
     "evidence": "Explicación gramatical y tabla de referencia consultadas. Redacción y ejemplos del bloque elaborados para IDiom."
   },
   {
-    "id": "mit-wheatley-unit2-2011",
-    "title": "Learning Chinese: A Foundation Course in Mandarin — Unit 2",
-    "url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/533eaf6eb819cabf6473006586f6ab86_MITRES_21G_003S11_unit02.pdf",
-    "author": "Julian K. Wheatley / MIT OpenCourseWare",
-    "edition": "2007, OCW 2011",
-    "checkedAt": "2026-12-12",
-    "scope": "Unidad 2, §2.4.1 sobre clasificadores y §2.4.2 sobre posesión con 的.",
-    "evidence": "Se cotejaron el clasificador 本, el uso de 两 y el patrón posesivo para redactar explicaciones y ejemplos propios.",
-    "license": "CC BY-NC-SA 4.0 según MIT OpenCourseWare, con excepciones. Referencia bibliográfica."
-  },
-  {
     "id": "chingram-final-ma",
     "title": "ChinGram: Final particle ma 吗/嗎",
     "url": "https://chingram.upol.cz/grammar/final-particle-ma-%E5%90%97",
@@ -326,26 +159,6 @@
     "evidence": "Referencia institucional para el contraste de la explicación y los ejemplos propios."
   },
   {
-    "id": "liu-dong-le-bruyn-bare-nouns",
-    "title": "Mandarin bare indefinites",
-    "url": "https://ojs.ub.uni-konstanz.de/sub/index.php/sub/article/view/1018",
-    "author": "Jianan Liu, Xiaoli Dong y Bert Le Bruyn",
-    "edition": "Proceedings of Sinn und Bedeutung 26, 2022",
-    "checkedAt": "2026-12-12",
-    "scope": "Lecturas de los sustantivos sin determinante y límites de la interpretación indefinida.",
-    "evidence": "Resumen y referencia académica consultados para delimitar la explicación introductoria."
-  },
-  {
-    "id": "kansas-pinyin-aspiration",
-    "title": "Ting Yi Ting — Lesson 5: g and k",
-    "url": "https://opentext.ku.edu/tingyiting/chapter/lesson5/",
-    "author": "University of Kansas",
-    "checkedAt": "2026-12-12",
-    "scope": "Contraste de aspiración en g/k y analogía con b/p y d/t.",
-    "evidence": "Explicación de la posición y la salida de aire consultada. Ejercicios, tablas y audio del curso excluidos.",
-    "license": "CC BY-NC 4.0 general de Ting Yi Ting, con excepciones. Consulta solamente."
-  },
-  {
     "id": "openlearn-pinyin-initials",
     "title": "Getting started with Chinese 3 — Basic pronunciation",
     "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=108700&section=1.2",
@@ -354,15 +167,6 @@
     "scope": "Iniciales j/q/x, zh/ch/sh/r y z/c/s. Posición de la lengua e i tras sibilantes.",
     "evidence": "Explicación de las series consultada. Ejemplos y redacción de IDiom propios.",
     "license": "CC BY-NC-SA 4.0 general del curso, con excepciones. Consulta solamente."
-  },
-  {
-    "id": "openlearn-pinyin-finals",
-    "title": "Getting started with Chinese 2 — Finals",
-    "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=106435&section=1.1",
-    "author": "The Open University",
-    "checkedAt": "2026-12-12",
-    "scope": "Finales simples, diptongos y contraste de n y ng.",
-    "evidence": "Descripción textual de finales y posición lingual consultada. Sin incorporar materiales del curso."
   },
   {
     "id": "hunan-pinyin-scheme",
@@ -415,65 +219,6 @@
     "edition": "2009"
   },
   {
-    "id": "chinese-punctuation-gbt-15834-2011",
-    "title": "标点符号用法 (GB/T 15834-2011)",
-    "url": "https://www.moe.gov.cn/ewebeditor/uploadfile/2015/01/13/20150113091548267.pdf",
-    "author": "Ministerio de Educación de China, copia institucional de la norma nacional",
-    "checkedAt": "2026-12-12",
-    "scope": "Signos de cierre, coma, coma de enumeración, dos puntos y comillas en escritura horizontal.",
-    "evidence": "Sección 4 consultada. Se redactaron oraciones originales para ilustrar la enumeración y la cita.",
-    "edition": "2011"
-  },
-  {
-    "id": "mit-hanzi-components",
-    "title": "Course Notes on Chinese Characters 1",
-    "url": "https://ocw.mit.edu/courses/21g-107-chinese-i-streamlined-fall-2014/d235719790573ebbafbbb62c2f2b5407_MIT21G_107F14_CourseNote_1.pdf#page=6",
-    "author": "Haohsiang Liao / MIT OpenCourseWare",
-    "checkedAt": "2026-12-12",
-    "scope": "Tipos de componente y serie de 青, §II.2.",
-    "evidence": "Página 6 consultada para los componentes y §II.1 para la estructura. Glosas y práctica propias.",
-    "edition": "2014",
-    "license": "CC BY-NC-SA 4.0 general de OCW, con excepciones. Consulta solamente."
-  },
-  {
-    "id": "moe-simplified-forms-2013",
-    "title": "汉字规范的科学化",
-    "url": "https://www.moe.gov.cn/jyb_xwfb/xw_fbh/moe_2069/s7135/s7562/s7569/201308/t20130827_156343.html",
-    "author": "Zhang Wanbin / Ministerio de Educación de China",
-    "checkedAt": "2026-12-12",
-    "scope": "Explicación de la tabla oficial de 2013 y de las correspondencias de una forma simplificada con varias tradicionales.",
-    "evidence": "Apartado sobre 发, 發 y 髮 consultado. El contraste de lecturas se cotejó con el material continental de 现代汉语 alojado por la Universidad China de Ciencias Políticas y Derecho.",
-    "edition": "2013"
-  },
-  {
-    "id": "microsoft-pinyin-ime",
-    "title": "Microsoft Simplified Chinese IME",
-    "url": "https://support.microsoft.com/en-gb/windows/hardware/input-devices/microsoft-simplified-chinese-ime",
-    "author": "Microsoft Support",
-    "checkedAt": "2026-12-12",
-    "scope": "Composición y ventana de candidatos en un método pinyin de chino simplificado.",
-    "evidence": "Sección IME de pinyin y ventana de conversión consultadas. La ficha usa pasos genéricos."
-  },
-  {
-    "id": "oxford-resultative-complements",
-    "title": "Grammar database — Resultative verb complements",
-    "url": "https://www.ctcfl.ox.ac.uk/materials_lang-work_grammar-database_grammar-database1/",
-    "author": "University of Oxford, Centre for Teaching Chinese as a Foreign Language",
-    "checkedAt": "2026-12-12",
-    "scope": "Contraste de actividad y resultado. Lecturas de 看见 y 听见.",
-    "evidence": "Sección de complementos resultativos consultada. Enunciados y explicaciones de IDiom propios."
-  },
-  {
-    "id": "gf-0025-2021-word-forms",
-    "title": "国际中文教育中文水平等级标准 (GF 0025-2021)",
-    "url": "https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202103/W020210329527301787356.pdf",
-    "author": "Ministerio de Educación y Comisión Estatal de Lengua de China",
-    "checkedAt": "2026-12-12",
-    "scope": "Referencia de escritura y pinyin de vocabulario puntual.",
-    "evidence": "Consulta puntual de entradas de vocabulario como 买 y 拿. Los ejemplos son de redacción propia.",
-    "edition": "2021"
-  },
-  {
     "id": "cambridge-chinese-nominal-plural",
     "title": "A Student Grammar of Chinese — Glossary",
     "url": "https://assets.cambridge.org/97810092/33460/frontmatter/9781009233460_frontmatter.pdf#page=21",
@@ -481,16 +226,6 @@
     "checkedAt": "2026-12-12",
     "scope": "Sufijo nominal 们 en 学生们.",
     "evidence": "Glosario de términos gramaticales. Enunciados y práctica propios."
-  },
-  {
-    "id": "li-mandarin-gender",
-    "title": "Gender representation in Chinese language",
-    "url": "https://www.benjamins.com/catalog/scld.13.06li",
-    "author": "Lan Li / John Benjamins",
-    "checkedAt": "2026-12-12",
-    "scope": "Forma de los sustantivos y expresión léxica de género.",
-    "evidence": "Resumen editorial del capítulo consultado. Las frases de profesión se redactaron para el bloque.",
-    "edition": "2020"
   },
   {
     "id": "names-gbt-28039-2011",
@@ -501,26 +236,6 @@
     "scope": "Orden de apellido y nombre de pila, espacio y capitalización del nombre han.",
     "evidence": "§5.1.1–5.1.2 consultadas. El nombre de ejemplo se construyó para la ficha.",
     "edition": "2011"
-  },
-  {
-    "id": "mit-wheatley-address",
-    "title": "Learning Chinese: A Foundation Course in Mandarin — Unit 2",
-    "url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/533eaf6eb819cabf6473006586f6ab86_MITRES_21G_003S11_unit02.pdf#page=14",
-    "author": "Julian K. Wheatley / MIT OpenCourseWare",
-    "checkedAt": "2026-12-12",
-    "scope": "Tratamiento mediante apellido y título en un contexto profesional.",
-    "evidence": "Unidad 2, pasaje de preferencia por apellido y título consultado.",
-    "edition": "2007, OCW 2011",
-    "license": "CC BY-NC-SA 4.0 general de OCW, con excepciones. Consulta solamente."
-  },
-  {
-    "id": "cambridge-mandarin-omission",
-    "title": "Topic Structures, Phonetically (Un)Realised Subjects/Objects, and Ellipsis in L2 Chinese",
-    "url": "https://www.cambridge.org/core/books/abs/interlanguage-grammars-of-mandarin-chinese/topic-structures-phonetically-unrealised-subjectsobjects-and-ellipsis-in-l2-chinese/C365AF67928E6CC58F8C7A2763296606",
-    "author": "Cambridge University Press & Assessment",
-    "checkedAt": "2026-12-12",
-    "scope": "Omisión y recuperación contextual de sujetos y objetos.",
-    "evidence": "Resumen del capítulo consultado. El intercambio sobre el libro es de redacción propia."
   },
   {
     "id": "chingram-de-possession",
@@ -541,15 +256,6 @@
     "evidence": "Entrada sobre verbos modales. El ejemplo con 要 seguido de objeto presenta una elección de compra."
   },
   {
-    "id": "cambridge-mandarin-adjectives",
-    "title": "A Reference Grammar of Chinese — Adjectives and adjective phrases",
-    "url": "https://www.cambridge.org/core/books/abs/reference-grammar-of-chinese/adjectives-and-adjective-phrases/285850A5CB04C1791D8B82658C896C8D",
-    "author": "Cambridge University Press & Assessment",
-    "checkedAt": "2026-12-12",
-    "scope": "Categoría adjetival y función modificadora. Clasificación semántica con ejemplos de color y cualidades.",
-    "evidence": "Descripción de la categoría consultada. Se redactaron explicaciones y ejemplos propios."
-  },
-  {
     "id": "chingram-degree-adverbs",
     "title": "Degree adverbs hěn 很, fēicháng 非常, tài 太, zhēn 真, duō(me) 多(么), hǎo 好",
     "url": "https://chingram.upol.cz/grammar/degree-adverbs-hen-%E5%BE%88-feichang-%E9%9D%9E%E5%B8%B8-tai-%E5%A4%AA-zhen-%E7%9C%9F-duome-%E5%A4%9A%E4%B9%88-hao-%E5%A5%BD",
@@ -566,15 +272,6 @@
     "checkedAt": "2026-12-12",
     "scope": "Descripción nominal con 的, modificación con expresión de grado y posesión.",
     "evidence": "Secciones de modificadores descriptivos, grado y relaciones consultadas."
-  },
-  {
-    "id": "oxford-noun-modifier",
-    "title": "Grammar database — Noun qualifiers",
-    "url": "https://www.ctcfl.ox.ac.uk/materials_lang-work_grammar-database_grammar-database/",
-    "author": "University of Oxford, Centre for Teaching Chinese as a Foreign Language",
-    "checkedAt": "2026-12-12",
-    "scope": "Posición de la descripción ante un sustantivo. Combinación léxica 好书 sin 的.",
-    "evidence": "Sección de modificadores nominales consultada. 好书 se usa como unidad léxica básica."
   },
   {
     "id": "chingram-dates-times",
@@ -606,15 +303,6 @@
     "evidence": "Apartado sobre expresiones temporales y función locativa de 在."
   },
   {
-    "id": "umn-adverbs-frequency",
-    "title": "PPS K–12 Chinese Language Curriculum — Functions and Forms",
-    "url": "https://archive.carla.umn.edu/conferences/past/immersion2008/documents/Bacon_Hakam_Yin_FunctionsForms.pdf#page=9",
-    "author": "Portland Public Schools, archivo CARLA / University of Minnesota",
-    "checkedAt": "2026-12-12",
-    "scope": "Formas de frecuencia 总是, 常常, 有时 y 很少.",
-    "evidence": "Fila de frecuencia consultada como referencia lingüística. Las cuatro frases con 喝茶 se redactaron para la ficha."
-  },
-  {
     "id": "chingram-adverb-dou",
     "title": "Adverb dōu 都 “all, both”",
     "url": "https://chingram.upol.cz/grammar/adverb-dou-%E9%83%BD-all-both",
@@ -633,25 +321,6 @@
     "evidence": "Secciones de usos y comparación consultadas. Intercambios propios."
   },
   {
-    "id": "openlearn-time-reference",
-    "title": "Getting started with Chinese 2 — Week 2",
-    "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=106447&section=3",
-    "author": "The Open University",
-    "checkedAt": "2026-12-12",
-    "scope": "Expresión del tiempo mediante el contexto y formas temporales con verbo invariable.",
-    "evidence": "Recuadro de futuro inmediato consultado. Ejemplos propios con 在.",
-    "license": "CC BY-NC-SA 4.0 general del curso, con excepciones. Consulta solamente."
-  },
-  {
-    "id": "cambridge-mandarin-aspect",
-    "title": "A Reference Grammar of Chinese — Aspectual system",
-    "url": "https://www.cambridge.org/core/books/abs/reference-grammar-of-chinese/aspectual-system/921D0DF2AB7AB27A2A34510A1C080327",
-    "author": "Cambridge University Press & Assessment",
-    "checkedAt": "2026-12-12",
-    "scope": "Diferencia entre el desarrollo o presentación de un hecho y su ubicación temporal.",
-    "evidence": "Introducción del capítulo consultada como referencia para la ficha introductoria."
-  },
-  {
     "id": "chingram-ordinal-numbers",
     "title": "Ordinal number",
     "url": "https://chingram.upol.cz/grammar/ordinal-number",
@@ -659,24 +328,6 @@
     "checkedAt": "2026-12-12",
     "scope": "Formación con 第, segundo con 二 y posición del clasificador.",
     "evidence": "Sección de estructura y guía docente consultadas. Ortografía cotejada con GB/T 16159-2012 §6.1.5.4."
-  },
-  {
-    "id": "xinhua-pinyin-number-forms",
-    "title": "新华拼写词典 — 数词和量词",
-    "url": "https://pinyin.info/readings/xinhua_pinxie_cidian/b03_numbers_classifiers.html",
-    "author": "Xinhua Pinyin Cidian, extracto alojado en Pinyin.info",
-    "checkedAt": "2026-12-12",
-    "scope": "Escritura del año, día, mes y día de la semana en pinyin.",
-    "evidence": "Secciones de calendario y numerales consultadas. Fecha y ejemplos propios."
-  },
-  {
-    "id": "fujian-weights-measures",
-    "title": "农村社会经济综合统计报表制度",
-    "url": "https://tjj.fujian.gov.cn/xxgk/zdff/202410/P020241024592998124217.pdf#page=93",
-    "author": "Fujian Provincial Bureau of Statistics",
-    "checkedAt": "2026-12-12",
-    "scope": "Equivalencias de masa entre 市斤, 公斤 y gramos.",
-    "evidence": "Apéndice de equivalencias consultado. El alcance es China continental."
   },
   {
     "id": "chingram-amounts-money",
@@ -688,26 +339,6 @@
     "evidence": "Descripción de 元/块, 角/毛 y 分 consultada. Los importes son ejemplos didácticos."
   },
   {
-    "id": "china-rmb-denominations",
-    "title": "中华人民共和国人民币管理条例",
-    "url": "https://big5.www.gov.cn/gate/big5/www.gov.cn/gongbao/content/2019/content_5468922.htm",
-    "author": "Consejo de Estado de China",
-    "checkedAt": "2026-12-12",
-    "scope": "Denominaciones de yuan, jiao y fen.",
-    "evidence": "Artículo 4 consultado como referencia de las unidades."
-  },
-  {
-    "id": "mit-wheatley-phone-digits",
-    "title": "Learning Chinese: A Foundation Course in Mandarin — Unit 3",
-    "url": "https://ocw.mit.edu/courses/res-21g-003-learning-chinese-a-foundation-course-in-mandarin-spring-2011/7413ef603a88dea457928c1f6f8230bc_MITRES_21G_003S11_unit03.pdf#page=27",
-    "author": "Julian K. Wheatley / MIT OpenCourseWare",
-    "checkedAt": "2026-12-12",
-    "scope": "Lectura de números telefónicos con líng y yāo en China continental.",
-    "evidence": "Página 27 del PDF. Secuencias didácticas creadas para IDiom.",
-    "edition": "2007, OCW 2011",
-    "license": "CC BY-NC-SA 4.0 general de OCW, con excepciones. Consulta solamente."
-  },
-  {
     "id": "chingram-ji-duoshao",
     "title": "Interrogative pronouns jǐ 几 and duōshao 多少 — Teacher’s Guide",
     "url": "https://chingram.upol.cz/grammar/interrogative-pronouns-ji-%E5%87%A0-%E5%B9%BE-and-duoshao-%E5%A4%9A%E5%B0%91-how-many/teachers-guide-interrogative-pronouns-%E5%87%A0-%E5%B9%BE-and-%E5%A4%9A%E5%B0%91",
@@ -715,61 +346,6 @@
     "checkedAt": "2026-12-12",
     "scope": "Cantidad esperada con 几 y 多少, y uso del clasificador.",
     "evidence": "Secciones de uso y errores de aprendizaje consultadas. Preguntas propias."
-  },
-  {
-    "id": "chingram-huozhe-haishi",
-    "title": "Comparison between the conjunctions huòzhě 或者 and háishi 还是",
-    "url": "https://chingram.upol.cz/grammar/comparison-conjunctions-huozhe-%E6%88%96%E8%80%85-and-haishi-%E8%BF%98-%E6%98%AF-or",
-    "author": "ChinGram / Palacký University Olomouc",
-    "checkedAt": "2026-12-12",
-    "scope": "Enunciados con 或者 y preguntas de elección con 还是.",
-    "evidence": "Comparación consultada. Las fichas se centran en el patrón básico de pregunta directa."
-  },
-  {
-    "id": "ucl-mandarin-quantifiers",
-    "title": "Mandarin A-Level Book 1 — Quantifiers",
-    "url": "https://ci.ioe.ac.uk/wp-content/uploads/2023/09/Mandarin-A-Level-Book-1.pdf#page=52",
-    "author": "IOE, University College London",
-    "checkedAt": "2026-12-12",
-    "scope": "Lectura de 一些 y 几 con clasificador.",
-    "evidence": "Explicación de 一些 y 几 consultada. La construcción 有些学生 aparece en el informe de la Shanghai University of Traditional Chinese Medicine sobre escritura de caracteres."
-  },
-  {
-    "id": "chingram-terminology",
-    "title": "Terminology — Indefinite pronouns and prepositions",
-    "url": "https://chingram.upol.cz/terminology",
-    "author": "ChinGram / Palacký University Olomouc",
-    "checkedAt": "2026-12-12",
-    "scope": "Distribución de 每 y 各. Función de las adposiciones y sus complementos.",
-    "evidence": "Entradas terminológicas consultadas. El alcance de 都 se cotejó en su ficha particular."
-  },
-  {
-    "id": "chingram-cong-origin",
-    "title": "Preposition cóng 从 “from; since”",
-    "url": "https://chingram.upol.cz/grammar/preposition-cong-%E4%BB%8E-from-since",
-    "author": "ChinGram / Palacký University Olomouc",
-    "checkedAt": "2026-12-12",
-    "scope": "Origen con 从 y extremo con 到.",
-    "evidence": "Secciones de origen y combinación con 到 consultadas."
-  },
-  {
-    "id": "montreal-directional-prepositions",
-    "title": "Frame Semantics for the field of climate change: Discovering frames based on Chinese and English terms",
-    "url": "https://olst.ling.umontreal.ca/static/pdf/Zheng_Ying_2021_memoire-FINAL.pdf#page=122",
-    "author": "Ying Zheng / Université de Montréal",
-    "checkedAt": "2026-12-12",
-    "scope": "Dirección con 往 y 向 antes de verbos de movimiento.",
-    "evidence": "Página 122 del PDF consultada. Indicaciones de recorrido propias.",
-    "edition": "2021"
-  },
-  {
-    "id": "chingram-gen-companion",
-    "title": "Preposition gēn 跟 “with”",
-    "url": "https://chingram.upol.cz/grammar/preposition-gen-%E8%B7%9Fwith",
-    "author": "ChinGram / Palacký University Olomouc",
-    "checkedAt": "2026-12-12",
-    "scope": "Compañía con 跟 y contraste entre preposición y coordinación.",
-    "evidence": "Funciones de compañía cotejadas con la gramática de referencia de Cambridge para 和."
   },
   {
     "id": "cambridge-noun-coordination",
@@ -781,12 +357,25 @@
     "evidence": "Apartado de conectores consultado. Enunciados y título de práctica propios."
   },
   {
-    "id": "chingram-contrast-conjunctions",
-    "title": "Sentence with suīrán, dànshì, kěshì and búguò",
-    "url": "https://chingram.upol.cz/grammar/conjunctions-danshi-%E4%BD%86%E6%98%AF-keshi-%E5%8F%AF%E6%98%AF-and-buguo-%E4%B8%8D%E8%BF%87-but-however-and-the-construction-suirandanshi-%E8%99%BD",
-    "author": "ChinGram / Palacký University Olomouc",
-    "checkedAt": "2026-12-12",
-    "scope": "Usos de 但是, 可是 y 不过 y diferencia de registro.",
-    "evidence": "Sección de conectores en el segundo enunciado consultada. La lectura de cita de 不 sigue la convención de pinyin del perfil."
+    "id": "hsk30-word-list-2025",
+    "title": "hsk30 0.1.0 — HSK 3.0 exam syllabus data",
+    "url": "https://www.npmjs.com/package/hsk30/v/0.1.0",
+    "author": "Alvaro Serrano",
+    "edition": "0.1.0",
+    "checkedAt": "2026-12-23",
+    "license": "MIT",
+    "scope": "Palabras, lecturas, categorías y caracteres por nivel del temario HSK de 2025.",
+    "evidence": "Paquete descargado para consulta; no se incorpora ni se reproduce la lista. Coincide con hsk3.1-syllabus en las 300 palabras de HSK 1."
+  },
+  {
+    "id": "hsk31-word-list-2025",
+    "title": "hsk3.1-syllabus 0.1.0",
+    "url": "https://www.npmjs.com/package/hsk3.1-syllabus/v/0.1.0",
+    "author": "hsk3.1-syllabus",
+    "edition": "0.1.0",
+    "checkedAt": "2026-12-23",
+    "license": "MIT",
+    "scope": "Palabras por nivel del temario HSK de 2025, como contraste.",
+    "evidence": "Paquete descargado para consulta; no se incorpora ni se reproduce la lista."
   }
 ]

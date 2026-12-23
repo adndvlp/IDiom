@@ -5,8 +5,8 @@ import {useNavigation} from '../navigation/navigation';
 import ExpressionAudio from './ExpressionAudio';
 
 /** One expression as a centred block: translation, then each segment as a column of original, reading and gloss. */
-export default function ExpressionBlock({expression, localization, anchor}: {
-  expression: ReadableExpression; localization: ReadableLocalization; anchor: string;
+export default function ExpressionBlock({expression, localization, anchor, speaker}: {
+  expression: ReadableExpression; localization: ReadableLocalization; anchor?: string; speaker?: string;
 }) {
   const {locale} = useNavigation();
   const translated = new Intl.Locale(expression.lang).language !== new Intl.Locale(locale).language ||
@@ -16,6 +16,7 @@ export default function ExpressionBlock({expression, localization, anchor}: {
   const template = {gridTemplateRows: ['var(--original-row)', ...Array<string>(rows.readings).fill('var(--reading-row)'),
     ...Array<string>(rows.glosses).fill('var(--gloss-row)')].join(' ')};
   return <section className="idiom-block" id={anchor}>
+    {speaker && <p className="idiom-block-speaker">{speaker}</p>}
     {translated && <p className="idiom-block-translation" lang={localization.locale} dir="auto">{localization.naturalTranslation}</p>}
     <div className="idiom-block-align" dir={expression.direction}>
       {groups.map(({start, end, cells}) => <span key={start} className="idiom-block-group"
