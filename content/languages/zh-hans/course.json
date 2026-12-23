@@ -53,7 +53,12 @@
         "es": "Contar qué hiciste, comparar, pedir ayuda y dar motivos sencillos.",
         "en": "Say what you did, compare things, ask for help and give simple reasons."
       },
-      "target": {"words": 200, "characters": 125, "writing": 0},
+      "target": {
+        "words": 200,
+        "characters": 125,
+        "writing": 0,
+        "wordsSha256": "f9130283ae9dfd78516ab77e3f6b07fc270fc2db306c07e6037e2c393eb5f4fc"
+      },
       "units": [
         {
           "id": "people",
@@ -74,8 +79,14 @@
           "id": "shopping-food-home",
           "label": {"es": "Compras, comida y casa", "en": "Shopping, food and home"},
           "lessons": ["comparing", "eating-out", "home"]
+        },
+        {
+          "id": "health-travel-festivals",
+          "label": {"es": "Salud, viajes y fiestas", "en": "Health, travel and festivals"},
+          "lessons": ["feeling-ill", "travel", "new-year"]
         }
-      ]
+      ],
+      "complete": true
     },
     {
       "id": "hsk-3",
@@ -139,7 +150,9 @@
     "doctor": {"es": "Médica", "en": "Doctor"},
     "anna": {"es": "Anna", "en": "Anna"},
     "zhang": {"es": "Abuelo Zhang", "en": "Grandpa Zhang"},
-    "driver": {"es": "Taxista", "en": "Driver"}
+    "driver": {"es": "Taxista", "en": "Driver"},
+    "pharmacist": {"es": "Farmacéutica", "en": "Pharmacist"},
+    "grandma": {"es": "Abuela", "en": "Grandma"}
   },
   "retired": [
     {"id": "hello-world-overview", "groupId": "hello-world", "replacedBy": "hello"},
