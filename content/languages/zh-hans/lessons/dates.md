@@ -8,7 +8,6 @@ goal:
 writing: '年月日今天'
 sourceIds:
   - hsk-3-syllabus-2025-11
-  - hsk30-word-list-2025
   - pinyin-gbt-16159-2012
   - chingram-dates-times
   - chingram-ordinal-numbers
@@ -28,7 +27,7 @@ review:
 | --- | --- | --- | --- | --- | --- |
 | 年 | nián | año | year | noun |  |
 | 月 | yuè | mes; luna | month; moon | noun |  |
-| 日 | rì | día; sol | day; sun | noun |  |
+| 日 | rì | día; sol | day; sun | classifier |  |
 | 号 | hào | día del mes; número | day of the month; number | classifier |  |
 | 天 | tiān | día | day | noun |  |
 | 星期 | xīngqī | semana | week | noun |  |

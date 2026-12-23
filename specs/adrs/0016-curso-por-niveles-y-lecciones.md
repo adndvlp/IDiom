@@ -17,7 +17,7 @@ El titular pidió un recurso que sirva como curso de cero a experto en escuelas,
    - una frase repetida en otra ficha;
    - una palabra nueva que su lección no usa;
    - una lección con demasiadas palabras nuevas;
-   - un nivel que se declara completo sin cubrir exactamente las palabras de su temario.
+   - un nivel que se declara completo sin contener todas las palabras y caracteres de su temario oficial. El curso puede llevar más, marcado como añadido.
 4. **Explicación breve en gramática y pronunciación.** El ADR 0015 quitó todo el texto de las fichas. Una ficha de palabras o de diálogo sigue así. Una ficha de gramática, de sonidos o de escritura muestra su título y una explicación de una o dos frases, porque sin ella el alumno no puede deducir cuándo usar 了 o un clasificador.
 5. **Diálogos con hablantes.** Una ficha de diálogo muestra quién dice cada línea y admite una línea repetida.
 6. **Práctica derivada de la lección.** Los ejercicios se generan al compilar a partir de las palabras y frases revisadas. Siguen siendo opcionales.

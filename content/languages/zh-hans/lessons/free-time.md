@@ -5,10 +5,9 @@ title:
 goal:
   es: 'Hablar de lo que te gusta y quedar con alguien.'
   en: 'Talk about what you like and arrange to meet someone.'
-writing: '还岁文'
+writing: '还岁文为地比过长'
 sourceIds:
   - hsk-3-syllabus-2025-11
-  - hsk30-word-list-2025
   - pinyin-gbt-16159-2012
   - chingram-adverb-hai
 status: published
@@ -44,11 +43,11 @@ review:
 
 ### es
 
-还 añade una cosa más de la misma persona. Con 没 o con 不 significa «todavía».
+还 añade una cosa más de la misma persona. Si otra persona hace lo mismo, se usa 也. Con 没 o con 不, 还 significa «todavía».
 
 ### en
 
-还 adds one more thing about the same person. With 没 or 不 it means “still” or “yet”.
+还 adds one more thing about the same person. If another person does the same, use 也. With 没 or 不, 还 means “still” or “yet”.
 
 | text | es | en |
 | --- | --- | --- |
@@ -56,6 +55,7 @@ review:
 | 你 还=más/else 想=quieres/want_to 吃 什么 ？ | ¿Qué más quieres comer? | What else would you like to eat? |
 | ~ 她 还=todavía/still 没 起床=se_ha_levantado/gotten_up 。 | Todavía no se ha levantado. | She has not gotten up yet. |
 | 她=su/her 男朋友 还=todavía/still 没 来=ha_llegado/come 。 | Su novio todavía no ha llegado. | Her boyfriend is not here yet. |
+| 他 会=sabe/can 唱 歌 ， 我 也 会=sé/can 。 | Él sabe cantar y yo también. | He can sing, and so can I. |
 
 ## rule good-to-hao
 
@@ -76,6 +76,25 @@ review:
 | 中国=chinas/Chinese 电影=películas/movies 好看=buenas/good 吗 ？ | ¿Son buenas las películas chinas? | Are Chinese movies good? |
 | 那儿 很 好玩儿 ， 我们 去=vamos/go 吧 。 | Allí es muy divertido, vamos. | It is great fun there, let’s go. |
 | 今天 的 电视 不 好看=buena/good ， 我们 去=vamos/go 看=ver/watch 电影 吧 。 | Hoy no hay nada bueno en la televisión, vamos al cine. | There is nothing good on TV today, let’s go to the movies. |
+
+## rule not-bad
+
+- es: 还可以
+- en: 还可以
+
+### es
+
+还可以 valora algo sin entusiasmo: «no está mal». Aquí 可以 funciona como un adjetivo.
+
+### en
+
+还可以 rates something without enthusiasm: “not bad”. Here 可以 works like an adjective.
+
+| text | es | en |
+| --- | --- | --- |
+| 那个=esa/that 电影 怎么样 ？ | ¿Qué tal esa película? | How was that movie? |
+| 还=bastante/fairly 可以=bien/OK 。 | No está mal. | It is not bad. |
+| 学校 的 饭 还=bastante/fairly 可以=bien/OK ， 也 很 便宜=barata/cheap 。 | La comida de la escuela no está mal y es barata. | The school food is not bad, and it is cheap too. |
 
 ## rule little-xiao
 
@@ -126,3 +145,50 @@ review:
 | 我 还=todavía/still 没有=no_tengo/don’t_have 男朋友 ， 有=tengo 一=un/one 只 小 猫 。 | Todavía no tengo novio, pero tengo un gatito. | I do not have a boyfriend yet, but I have a kitten. |
 | 我 觉得=creo/think 北京 很 好玩儿 ， 汉语 也 很 好听 ！ | ¡Creo que Beijing es muy divertido y que el chino suena muy bien! | I think Beijing is great fun, and Chinese sounds lovely! |
 | 爸爸 、 妈妈 ， 你们 什么 时候 来=vienen 看=ver/see 我=me/me ？ | Papá, mamá, ¿cuándo vienen a verme? | Mom, Dad, when are you coming to see me? |
+
+## text work-rest-text
+
+- es: Trabajar y descansar
+- en: Work and rest
+
+| text | es | en |
+| --- | --- | --- |
+| 我=mi/my 姐姐 是=es/is 医生=doctora ， 在=en/at 一=un/one 个 大 医院 工作=trabaja/works 。 | Mi hermana mayor es doctora y trabaja en un hospital grande. | My older sister is a doctor and works at a big hospital. |
+| 她 早上 七 点 半 上班=entra/starts_work ， 下午 六 点 下班=sale/finishes_work 。 | Entra a las siete y media de la mañana y sale a las seis de la tarde. | She starts work at seven thirty in the morning and finishes at six. |
+| 我 问=pregunto/ask 她=le/her ： “ 你 喜欢=te_gusta 你=tu/your 的 工作=trabajo/job 吗 ？ ” | Le pregunto: «¿Te gusta tu trabajo?». | I ask her, “Do you like your job?” |
+| 她 说=dice/says ： “ 很 喜欢=me_gusta ！ ” | Dice: «¡Me gusta mucho!». | She says, “I love it!” |
+| 下班=trabajo/work 后 ， 她 在=en/at 家=casa/home 听=escucha/listens_to 歌=música/songs 、 看=ve/watches 电视 。 | Después del trabajo escucha música y ve la televisión en casa. | After work, she listens to music and watches television at home. |
+| 星期日 她 不 上班=trabaja/work ， 我们 去=vamos/go 唱 歌 。 | El domingo no trabaja y vamos a cantar. | On Sundays she does not work, and we go singing. |
+
+## text poster-text
+
+- es: En la cartelera
+- en: A movie poster
+
+| text | es | en |
+| --- | --- | --- |
+| 中国=china/Chinese 电影 ： 星期·六 晚上 七 点 半 | Película china: sábado, 7:30 de la noche | Chinese movie: Saturday, 7:30 p.m. |
+| 大学 电影院 ， 二·十 元 | Cine de la universidad, 20 yuanes | University movie theater, 20 yuan |
+| 小朋友=niños/children 十 元 | Niños: 10 yuanes | Children: 10 yuan |
+| 请 早 一点儿 来=vengan/come 。 | Lleguen un poco antes, por favor. | Please come a little early. |
+
+## script writing-hsk-2
+
+- es: Cinco caracteres más para escribir
+- en: Five more characters to write
+
+### es
+
+HSK 1 y HSK 2 comparten una lista de 100 caracteres que hay que saber escribir. Ya conoces 95. Estos cinco aparecen en palabras de HSK 2, como 为什么, «por qué», y 地铁, «metro».
+
+### en
+
+HSK 1 and HSK 2 share one list of 100 characters you should be able to write. You already know 95. These five appear in HSK 2 words, such as 为什么, “why”, and 地铁, “subway”.
+
+| text | reading | es | en | pos | parts |
+| --- | --- | --- | --- | --- | --- |
+| 为 | wèi | para; por | for | adposition |  |
+| 地 | dì | tierra; suelo | ground; land | noun |  |
+| 比 | bǐ | comparar | compare | verb |  |
+| 过 | guò | pasar | pass; go by | verb |  |
+| 长 | cháng | largo | long | adjective |  |

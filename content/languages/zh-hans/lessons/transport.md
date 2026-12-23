@@ -8,7 +8,6 @@ goal:
 writing: '以可同现'
 sourceIds:
   - hsk-3-syllabus-2025-11
-  - hsk30-word-list-2025
   - pinyin-gbt-16159-2012
   - chingram-aspect-le
   - chingram-modal-terminology
@@ -80,6 +79,24 @@ The vehicle comes first, then the destination. 坐 works for trains, planes and 
 | 太 晚 了=énfasis/emphasis ， 我们 坐=vamos_en/travel_by 出租车 吧 。 | Es muy tarde, vamos en taxi. | It is too late, let’s take a taxi. |
 | ~ 哥哥 开车=conduce/drives 去=a/to 上班=trabajar/work 。 | Mi hermano mayor va a trabajar en auto. | My older brother drives to work. |
 
+## rule get-on-off
+
+- es: 上车 y 下车
+- en: 上车 and 下车
+
+### es
+
+Delante de 车, 上 es «subir» y 下, «bajar». Valen para el auto, el taxi y el tren.
+
+### en
+
+Before 车, 上 means “get on” and 下 “get off”. They work for cars, taxis and trains.
+
+| text | es | en |
+| --- | --- | --- |
+| 火车 来=llegó/arrived 了 ， 我们 [上/下/开]=subamos/get_on 车=tren/train 吧 。 | Ya llegó el tren, subamos. | The train is here, let’s get on. |
+| 请问 ， 我们 在=en/at 哪儿 下=bajamos/get_off 车 ？ | Disculpe, ¿dónde bajamos? | Excuse me, where do we get off? |
+
 ## rule how-long
 
 - es: Hora y duración
@@ -142,11 +159,11 @@ The vehicle comes first, then the destination. 坐 works for trains, planes and 
 
 ### es
 
-上课, 开车 y 做饭 ya llevan su objeto dentro: «tener clase», «conducir un auto», «hacer comida». No admiten otro detrás. 了 y la duración van en medio.
+上课, 开车 y 做饭 ya llevan su objeto dentro: «tener clase», «conducir un auto», «hacer comida». No admiten otro detrás. Lo mismo pasa con 下课, 上班, 下班 y 睡觉. 了 y la duración van en medio.
 
 ### en
 
-上课, 开车 and 做饭 already have their object inside: “have class”, “drive a car”, “make food”. They cannot take another one after them. 了 and the duration go in the middle.
+上课, 开车 and 做饭 already have their object inside: “have class”, “drive a car”, “make food”. They cannot take another one after them. 下课, 上班, 下班 and 睡觉 work the same way. 了 and the duration go in the middle.
 
 | text | es | en |
 | --- | --- | --- |
@@ -182,3 +199,15 @@ The vehicle comes first, then the destination. 坐 works for trains, planes and 
 | 早上 车=autos/cars 很 多=muchos/many ， 她 要=necesita/needs 开=conducir/drive 三·十 分钟=minutos/minutes 。 | Por la mañana hay muchos autos y tarda treinta minutos. | There are many cars in the morning, and it takes her thirty minutes. |
 | 今天 她 开=condujo/drove 了=completado/completed 一=una/one 个 小时 ！ | ¡Hoy tardó una hora! | Today it took her an hour! |
 | 晚上 她 八 点 到=llegó/arrived 家=casa/home ， 太 晚 了=énfasis/emphasis ！ | Por la noche llegó a casa a las ocho. ¡Muy tarde! | In the evening she got home at eight. So late! |
+
+## text ticket-text
+
+- es: Un billete de tren
+- en: A train ticket
+
+| text | es | en |
+| --- | --- | --- |
+| 十·月 九 日 ， 星期·五 | Viernes 9 de octubre | Friday, October 9 |
+| 北京 ， 上午 九 点 十 分 开=sale/leaves | Beijing, salida a las 9:10 de la mañana | Beijing, departs 9:10 a.m. |
+| 上海 ， 下午 两 点 到=llega/arrives | Shanghái, llegada a las 2 de la tarde | Shanghai, arrives 2:00 p.m. |
+| 五·百 五·十 元 | 550 yuanes | 550 yuan |

@@ -8,7 +8,6 @@ goal:
 writing: '写习汉语对'
 sourceIds:
   - hsk-3-syllabus-2025-11
-  - hsk30-word-list-2025
   - pinyin-gbt-16159-2012
   - chingram-grammar-basics
 status: published
@@ -116,6 +115,7 @@ review:
 | 弟弟 是=es/is 中学生 ， 他 在=en/at 家=casa/home 学习=estudia/studies 。 | Mi hermano menor está en secundaria y estudia en casa. | My younger brother is in secondary school and studies at home. |
 | 我们=nuestro/our 大学 有=hay/there_are 很 多=muchos/many 外·国 学生=estudiantes/students 。 | En nuestra universidad hay muchos estudiantes extranjeros. | There are many foreign students at our university. |
 | 她=su/her 女儿 是=es/is 小学生 ， 很 喜欢=le_gusta/likes 读书 。 | Su hija está en primaria y le gusta mucho leer. | Her daughter is in elementary school and loves reading. |
+| 你 在=en/at 大学 学=estudias 什么 ？ | ¿Qué estudias en la universidad? | What do you study at university? |
 
 ## dialogue classroom-dialogue
 
@@ -146,3 +146,15 @@ review:
 | 妹妹 会=sabe/can 写 五·十 个 汉字=caracteres/characters 。 | Mi hermana menor sabe escribir cincuenta caracteres. | My younger sister can write fifty Chinese characters. |
 | 她 有=tiene/has 问题=preguntas/questions 都=siempre/always 来=viene/comes 问=a_preguntar/ask 我=me/me 。 | Cuando tiene preguntas, siempre viene a mí. | When she has questions, she always comes to ask me. |
 | 我们 晚上 在=en/at 房间 里 读书=leemos/read 。 | Por la noche leemos en la habitación. | In the evening we read in our room. |
+
+## text timetable-text
+
+- es: El horario
+- en: The timetable
+
+| text | es | en |
+| --- | --- | --- |
+| 星期·一 ： 上午 九 点 ， 汉语 课=clase/class | Lunes: 9 de la mañana, clase de chino | Monday: 9:00 a.m., Chinese class |
+| 星期·三 ： 下午 两 点 ， 汉字=caracteres/characters 课=clase/class | Miércoles: 2 de la tarde, clase de caracteres | Wednesday: 2:00 p.m., character class |
+| 星期·五 ： 上午 十 点 半 ， 听=escuchar/listening 说=hablar/speaking 课=clase/class | Viernes: 10:30 de la mañana, clase de comprensión y conversación | Friday: 10:30 a.m., listening and speaking class |
+| 星期·六 ： 没有=no_hay/no 课=clase/class | Sábado: no hay clase | Saturday: no class |

@@ -20,7 +20,7 @@ Completar un nivel del curso no acredita el nivel ni garantiza aprobar el examen
 
 | Nivel | Palabras nuevas | Lecciones previstas | Qué puede hacer el alumno al terminar | Textos |
 | --- | ---: | ---: | --- | --- |
-| HSK 1 | 300 | 20 y 2 previas | Presentarse, hablar de su familia, su horario, comidas, compras, lugares, salud y tiempo libre con frases cortas | Diálogos de 4 a 8 líneas |
+| HSK 1 | 300 | 20 y 2 previas | Presentarse, hablar de su familia, su horario, comidas, compras, lugares, salud y tiempo libre con frases cortas | Diálogos de 4 a 9 líneas y textos de la vida diaria: carta, cartel, horario, billete, mensaje |
 | HSK 2 | 200 | 13 | Contar qué hizo, comparar, pedir ayuda y explicar motivos sencillos | Diálogos y notas breves |
 | HSK 3 | 500 | 32 | Resolver un viaje, un trámite o un problema cotidiano y narrar una experiencia | Relatos de un párrafo |
 | HSK 4 | 1 000 | 50 | Dar y defender opiniones sobre estudio, trabajo, salud y relaciones | Artículos adaptados |
@@ -36,32 +36,32 @@ Las cifras de palabras vienen del temario. El número de lecciones es una previs
 
 Dos lecciones previas presentan los sonidos y los caracteres. Se pueden saltar y volver a ellas en cualquier momento. Las 20 lecciones siguientes reparten las 300 palabras.
 
-| Unidad | Lección | Tema | Gramática | Puntos HSK |
-| --- | --- | --- | --- | --- |
-| Antes de empezar | `sounds` | Sonidos y tonos | Sílaba, cuatro tonos, tono neutro, consonantes difíciles, ü, 儿 final; cambios del tercer tono, de 不 y de 一 | — |
-| | `characters` | Caracteres | Trazos, componentes, pistas de significado y sonido | — |
-| 1 Conocerse | `greetings` | Saludar | Persona + 好; 们; gracias y disculpas | 2, 9, 45 |
-| | `names` | Nombres | 是; 吗; 不; 呢 | 8, 20, 26, 47, 48, 52 |
-| | `countries` | Países | 也; 的; 很 + adjetivo; 会 | 4, 15, 19, 24, 29, 43, 60 |
-| | `family` | Familia | 有 y 没有; 几 y clasificador; 这 y 那; 和 | 10, 12, 23, 28, 53 |
-| 2 Números y tiempo | `age` | Edad | Números; 二 y 两; predicado con número | 11, 32, 44 |
-| | `dates` | Fechas | Orden de la fecha; 第 | 1, 14, 68, 69 |
-| | `clock` | Horas | Hora; tiempo antes del verbo; 什么时候 | 14, 39, 70 |
-| | `routine` | Un día normal | 去 y 来; verbos en serie; A不A | 49, 56 |
-| 3 Comer y comprar | `food` | Comida y bebida | 想 y 要; 喜欢; 杯 como medida | 5, 13, 37 |
-| | `restaurant` | En el restaurante | 请 y 吧; 都; 再; 一点儿 | 16, 18, 26, 50 |
-| | `shopping` | De compras | Precios; 百 y 千; 几 o 多少; 太…了 | 51, 67 |
-| | `clothes` | Ropa | 这件; adjetivo + 的 + nombre; 怎么样; 真 | 10, 24, 29, 38 |
-| 4 Lugares | `rooms` | En casa | 在 + lugar; 在 + lugar + verbo; lugar + 有 | 3, 21, 33, 34, 55 |
-| | `city` | En la ciudad | Lugar + 边; lugar + 是; 知道 + pregunta; momento + 前 o 后 | 2, 3, 54 |
-| | `transport` | Transporte | 怎么 + verbo; 坐 + vehículo; 能 y 可以; verbo + 了; verbos separables | 4, 6, 7, 25, 57, 62 |
-| | `classroom` | En clase | Verbo + 一下; dos objetos; 对 | 22, 41, 58 |
-| 5 Vida diaria | `phone` | Por teléfono | 喂; 在 y 正在; 给; 没有 + verbo | 17, 20, 22, 27, 64–66 |
-| | `weather` | Tiempo y mascotas | Frase + 了; 有点儿; 觉得; 只 con animales | 15, 26, 45, 63 |
-| | `health` | Salud | 不要; 有的…有的…; frases enlazadas; 男 y 女 | 20, 50, 59 |
-| | `free-time` | Tiempo libre | 还; 好 + verbo; 小 + nombre | 1, 19, 61 |
+| Unidad | Lección | Tema | Gramática |
+| --- | --- | --- | --- |
+| Antes de empezar | `sounds` | Sonidos y tonos | Sílaba, cuatro tonos, tono neutro, consonantes difíciles, ü, 儿 final; cambios del tercer tono, de 不 y de 一 |
+| | `characters` | Caracteres | Trazos, componentes, pistas de significado y sonido |
+| 1 Conocerse | `greetings` | Saludar | Persona + 好; 们; gracias y disculpas |
+| | `names` | Nombres | 是; 吗; 不; 呢 |
+| | `countries` | Países | 也; 的; 很 + adjetivo; 会 |
+| | `family` | Familia | 有 y 没有; 几 y clasificador; 这 y 那; 和 |
+| 2 Números y tiempo | `age` | Edad | Números; 二 y 两; predicado con número |
+| | `dates` | Fechas | Orden de la fecha; 第 |
+| | `clock` | Horas | Hora; tiempo antes del verbo; 什么时候 |
+| | `routine` | Un día normal | 去 y 来; verbos en serie; A不A; 和 + persona + verbo |
+| 3 Comer y comprar | `food` | Comida y bebida | 想 y 要; 喜欢; 杯 como medida |
+| | `restaurant` | En el restaurante | 请 y 吧; 都; 再; 一点儿 |
+| | `shopping` | De compras | Precios; 百 y 千; 几 o 多少; 太…了; 家 como clasificador; 多了 y 少了 |
+| | `clothes` | Ropa | 这件; adjetivo + 的 + nombre; 怎么样; 真 |
+| 4 Lugares | `rooms` | En casa | 在 + lugar; 在 + lugar o momento + verbo; lugar + 有; 呢 en preguntas |
+| | `city` | En la ciudad | Lugar + 边; lugar + 是; 知道 + pregunta; momento + 前 o 后 |
+| | `transport` | Transporte | 怎么 + verbo; 坐 + vehículo; 上车 y 下车; 能 y 可以; verbo + 了; verbos separables |
+| | `classroom` | En clase | Verbo + 一下; dos objetos; 对 |
+| 5 Vida diaria | `phone` | Por teléfono | 喂; 在 y 正在; 给; 没有 + verbo |
+| | `weather` | Tiempo y mascotas | Frase + 了; 有点儿; 觉得; 只 con animales |
+| | `health` | Salud | 不要; 多 y 少 + verbo; 有的…有的…; frases enlazadas; 了 dentro de un verbo separable; 男 y 女 |
+| | `free-time` | Tiempo libre | 还 y 也; 好 + verbo; 还可以; 小 + nombre; cinco caracteres más para escribir |
 
-Los puntos 30, 31, 35, 36, 40, 42 y 46 describen partes de la oración y tipos de frase que aparecen en todas las lecciones. No tienen ficha propia.
+La [referencia HSK](../curriculum/hsk-2025.md#gramática-de-hsk-1) dice en qué lección se enseña cada apartado de la gramática oficial.
 
 ### 3.2 Personajes
 
@@ -104,7 +104,7 @@ Los diálogos siguen a las mismas personas, para que el alumno reconozca la situ
 - La traducción es la frase que se diría en esa situación, no un calco. El español usa *ustedes* y vocabulario de América; el inglés, ortografía y vocabulario de Estados Unidos.
 - 你好吗 no se usa como saludo de relleno. Aparece solo en la ficha que explica cuándo preguntarlo; los diálogos abren con lo que se diría en esa situación.
 - Una palabra se descompone en partes solo si la descomposición ayuda: 电脑, «electricidad + cerebro». No se inventan etimologías.
-- Las palabras de apoyo fuera del nivel se limitan a nombres propios y a 没.
+- Las palabras de apoyo fuera de la lista del nivel se limitan a nombres propios y a piezas que la gramática del nivel necesita: 没, 杯, 前边, 后边, 里边, y 生 y 觉 cuando un verbo se separa.
 
 ## 6. Revisión y publicación
 
@@ -120,7 +120,7 @@ La revisión no incluye escucha ni sustituye a una persona nativa. El sitio lo d
 
 Traducciones, explicaciones, frases y diálogos son propios. Las obras citadas se usan para contrastar datos y no se copian. Las fuentes se registran en `content/languages/zh-hans/sources.json`:
 
-- temario HSK de 2025 y sus recopilaciones, descritas en la [referencia HSK](../curriculum/hsk-2025.md);
+- temario oficial del HSK de 2025, que es la base de los niveles. Las listas no oficiales son complementarias; las describe la [referencia HSK](../curriculum/hsk-2025.md);
 - GB/T 16159-2012, ortografía de pinyin;
 - 通用规范汉字表 (2013), caracteres normativos;
 - *Learning Chinese*, de Julian K. Wheatley (MIT OCW), contraste de fonética y fórmulas;

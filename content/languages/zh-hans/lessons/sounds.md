@@ -59,7 +59,7 @@ A syllable has an initial consonant, a final and a tone: mǎ is m + a + third to
 | 马 | mǎ | caballo | horse | noun |  |
 | 爱 | ài | amar; querer | love | verb |  |
 | 山 | shān | montaña | mountain | noun |  |
-| 上 | shàng | encima; arriba | on; up | noun |  |
+| 上 | shàng | encima; arriba; subir | on; up; get on | noun |  |
 
 ## sound lexical-tones
 
@@ -178,15 +178,15 @@ For ü, say “ee” and round your lips as if saying “oo”. After j, q, x an
 
 ### es
 
-Si hay dos terceros tonos seguidos, el primero sube como un segundo tono. 你好 se escribe nǐ hǎo y se dice «ní hǎo». El pinyin no cambia.
+Si hay dos terceros tonos seguidos, el primero sube como un segundo tono. 你好 se escribe nǐhǎo y se dice «níhǎo». El pinyin no cambia.
 
 ### en
 
-When two third tones come together, the first one rises like a second tone. 你好 is written nǐ hǎo and said “ní hǎo”. The pinyin does not change.
+When two third tones come together, the first one rises like a second tone. 你好 is written nǐhǎo and said “níhǎo”. The pinyin does not change.
 
 | text | reading | es | en | pos | parts |
 | --- | --- | --- | --- | --- | --- |
-| 你好 | nǐ hǎo | hola | hello | interjection | 你=tú/you 好=bien/good |
+| 你好 | nǐ·hǎo | hola | hello | interjection | 你=tú/you 好=bien/good |
 | 很好 | hěn hǎo | muy bien | very good | adjective | 很=muy/very 好=bien/good |
 | 水果 | shuǐ·guǒ | fruta | fruit | noun | 水=agua/water 果=fruto/fruit |
 

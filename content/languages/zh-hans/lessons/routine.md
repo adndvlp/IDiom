@@ -8,7 +8,6 @@ goal:
 writing: '去来工学生'
 sourceIds:
   - hsk-3-syllabus-2025-11
-  - hsk30-word-list-2025
   - pinyin-gbt-16159-2012
   - msu-daily-actions
 status: published
@@ -122,6 +121,25 @@ Repeat the verb or adjective with 不 in the middle to ask a yes-or-no question.
 | 他 白天 工作=trabaja/works ， 晚上 休息=descansa/rests 。 | Trabaja de día y descansa de noche. | He works during the day and rests in the evening. |
 | 我 今天 没有=no_tengo/don’t_have 事 。 | Hoy no tengo nada que hacer. | I have nothing to do today. |
 | 弟弟 星期·六 不 上学=va_a_la_escuela/go_to_school 。 | Mi hermano menor no va a la escuela los sábados. | My younger brother does not go to school on Saturdays. |
+
+## rule with-he
+
+- es: 和 + persona + verbo
+- en: 和 + person + verb
+
+### es
+
+Delante de una persona y un verbo, 和 es «con». Dice con quién haces algo. 不 va antes de 和.
+
+### en
+
+Before a person and a verb, 和 means “with”. It tells who you do something with. 不 goes before 和.
+
+| text | es | en |
+| --- | --- | --- |
+| 明天 你 [和/的/也]=con/with 谁 来=vienes/coming ？ | ¿Con quién vienes mañana? | Who are you coming with tomorrow? |
+| 我 和=con/with 朋友·们 来=vengo/coming 。 | Vengo con mis amigos. | I am coming with my friends. |
+| 他 今天 不 和=con/with 我们=nosotros/us 去=va/going 。 | Hoy no va con nosotros. | He is not going with us today. |
 
 ## dialogue routine-dialogue
 

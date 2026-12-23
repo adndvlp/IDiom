@@ -8,7 +8,6 @@ goal:
 writing: '书在间作'
 sourceIds:
   - hsk-3-syllabus-2025-11
-  - hsk30-word-list-2025
   - pinyin-gbt-16159-2012
   - chingram-zai-time-place
   - chingram-location-words
@@ -37,8 +36,8 @@ review:
 | 房间 | fáng·jiān | habitación | room | noun | 房=casa/house 间=espacio/space |
 | 桌子 | zhuōzi | mesa | table | noun |  |
 | 椅子 | yǐzi | silla | chair | noun |  |
-| 上 | shàng | encima; arriba | on; up | noun |  |
-| 下 | xià | debajo; abajo | under; down | noun |  |
+| 上 | shàng | encima; arriba; subir | on; up; get on | noun |  |
+| 下 | xià | debajo; abajo; bajar | under; down; get off | noun |  |
 | 里 | lǐ | dentro | inside | noun |  |
 | 书 | shū | libro | book | noun |  |
 | 本 | běn | ejemplar; clasificador de libros | copy; measure word for books | classifier |  |
@@ -125,21 +124,40 @@ To say what there is somewhere, start with the place and continue with 有. The 
 
 ## rule do-at-place
 
-- es: 在 + lugar + verbo
-- en: 在 + place + verb
+- es: 在 + lugar o momento + verbo
+- en: 在 + place or time + verb
 
 ### es
 
-El lugar de la acción va antes del verbo, no al final.
+El lugar de la acción va antes del verbo, no al final. 在 también puede ir delante de un momento, aunque muchas veces se omite.
 
 ### en
 
-The place of an action goes before the verb, not at the end.
+The place of an action goes before the verb, not at the end. 在 can also go before a time, though it is often left out.
 
 | text | es | en |
 | --- | --- | --- |
 | 爸爸 在=en/at 公司 工作=trabaja/works 。 | Papá trabaja en una empresa. | Dad works at a company. |
 | 我们 晚上 在=en/at 家=casa/home 吃=comemos/eat 饭 。 | Por la noche comemos en casa. | In the evening we eat at home. |
+| 他 在=en/in 九·月 来=viene/coming 北京 。 | Viene a Beijing en septiembre. | He is coming to Beijing in September. |
+
+## rule where-ne
+
+- es: 呢 al preguntar
+- en: 呢 in questions
+
+### es
+
+Una cosa o persona seguida de 呢 puede preguntar dónde está. Al final de otra pregunta, 呢 la hace más suave.
+
+### en
+
+A thing or person followed by 呢 can ask where it is. At the end of another question, 呢 makes it softer.
+
+| text | es | en |
+| --- | --- | --- |
+| 我=mi/my 的 书 [呢/很/是]=dónde_está/where_is ？ | ¿Y mi libro? | Where is my book? |
+| 妈妈 在=está/is_at 哪儿 呢=suaviza/softener ？ | ¿Dónde estará mamá? | Where could Mom be? |
 
 ## dialogue rooms-dialogue
 

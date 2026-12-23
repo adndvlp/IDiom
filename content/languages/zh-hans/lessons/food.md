@@ -8,7 +8,6 @@ goal:
 writing: '茶要子和'
 sourceIds:
   - hsk-3-syllabus-2025-11
-  - hsk30-word-list-2025
   - pinyin-gbt-16159-2012
   - msu-food-and-drink
 status: published
@@ -52,17 +51,18 @@ review:
 
 ### es
 
-想 va delante de un verbo y expresa ganas. 要 es más directo: sirve para pedir una cosa. La negación de los dos es 不想.
+想 va delante de un verbo y expresa ganas. 要 es más directo: sirve para pedir una cosa o, delante de un verbo, para decir lo que vas a hacer. La negación de los dos es 不想.
 
 ### en
 
-想 goes before a verb and expresses a wish. 要 is more direct: you use it to ask for something. The negative of both is 不想.
+想 goes before a verb and expresses a wish. 要 is more direct: you use it to ask for something or, before a verb, to say what you are going to do. The negative of both is 不想.
 
 | text | es | en |
 | --- | --- | --- |
 | ~ 你 [想/也/的]=quieres/would_like_to 喝 什么 ？ | ¿Qué quieres beber? | What would you like to drink? |
 | 我 要=quiero 两 个 包子=bollos_rellenos/stuffed_buns 。 | Quiero dos bollos rellenos. | I want two stuffed buns. |
 | 我 不 想=quiero/want_to 吃 米饭 。 | No quiero comer arroz. | I do not want to eat rice. |
+| 我 要=quiero/want_to 喝 茶 。 | Quiero beber té. | I want to drink tea. |
 
 ## rule like
 
@@ -147,3 +147,16 @@ Things you cannot count one by one are measured by their container. 一杯水 is
 | 我=mi/my 妈妈 早上 吃=come/eats 面包 ， 喝=bebe/drinks 牛奶 。 | Mi mamá come pan y bebe leche por la mañana. | My mom has bread and milk in the morning. |
 | 我 早上 吃=como 面条儿 ， 晚上 吃=como 一=una/one 个 苹果 。 | Yo como fideos por la mañana y una manzana por la noche. | I eat noodles in the morning and an apple in the evening. |
 | 星期天 我们 吃=comemos/eat 饺子 和 水果 ， 很 好吃=ricas/tasty ！ | Los domingos comemos empanadillas y fruta. ¡Están muy ricas! | On Sundays we eat dumplings and fruit. They are delicious! |
+
+## text chinese-food-text
+
+- es: Qué comen los chinos
+- en: What Chinese people eat
+
+| text | es | en |
+| --- | --- | --- |
+| 中国·人 喜欢=les_gusta/like 吃 什么 ？ | ¿Qué les gusta comer a los chinos? | What do Chinese people like to eat? |
+| 很 多=mucha/many 人=gente/people 早上 吃=come/eat 包子=bollos_rellenos/stuffed_buns 和 鸡蛋 。 | Mucha gente come bollos rellenos y huevo por la mañana. | Many people have stuffed buns and eggs in the morning. |
+| 他们 也 很 喜欢=les_gustan/like 吃 饺子 和 面条儿 。 | También les gustan mucho las empanadillas y los fideos. | They also really like dumplings and noodles. |
+| 他们 喜欢=les_gusta/like 喝 茶 ， 早上 喝=beben/drink ， 晚上 也 喝=beben/drink 。 | Les gusta el té: lo beben por la mañana y también por la noche. | They like tea: they drink it in the morning and in the evening too. |
+| 你 呢 ？ 你 喜欢=te_gusta 喝 茶 吗 ？ | ¿Y a ti? ¿Te gusta el té? | How about you? Do you like tea? |

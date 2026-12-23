@@ -8,7 +8,6 @@ goal:
 writing: '有几个口家'
 sourceIds:
   - hsk-3-syllabus-2025-11
-  - hsk30-word-list-2025
   - pinyin-gbt-16159-2012
   - msu-family-occupations
   - chingram-noun-classifiers
@@ -37,7 +36,7 @@ review:
 | 妹妹 | mèimei | hermana menor | younger sister | noun |  |
 | 有 | yǒu | tener; haber | have; there is | verb |  |
 | 没有 | méi·yǒu | no tener; no haber | not have; there is no | verb | 没=no/not 有=tener/have |
-| 几 | jǐ | cuántos | how many | pronoun |  |
+| 几 | jǐ | cuántos; unos pocos | how many; a few | pronoun |  |
 | 口 | kǒu | boca; miembro de la familia | mouth; family member | classifier |  |
 | 个 | gè | unidad; clasificador general | unit; general measure word | classifier |  |
 | 谁 | shéi | quién | who | pronoun |  |
@@ -72,11 +71,11 @@ review:
 
 ### es
 
-这 señala lo que está cerca y 那, lo que está más lejos. Con 是 van solos: 这是…, «este es…».
+这 señala lo que está cerca y 那, lo que está más lejos. Con 是 van solos: 这是…, «este es…». 谁, «quién», se lee shéi; también oirás shuí.
 
 ### en
 
-这 points to what is near and 那 to what is further away. With 是 they stand alone: 这是…, “this is…”.
+这 points to what is near and 那 to what is further away. With 是 they stand alone: 这是…, “this is…”. 谁, “who”, is read shéi; you will also hear shuí.
 
 | text | es | en |
 | --- | --- | --- |

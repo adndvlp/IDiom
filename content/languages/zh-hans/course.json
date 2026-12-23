@@ -3,7 +3,7 @@
   "syllabus": {
     "title": "中文水平考试 HSK 考试大纲",
     "edition": "2025-11",
-    "sourceIds": ["hsk-3-syllabus-2025-11", "hsk30-word-list-2025", "hsk31-word-list-2025"]
+    "sourceIds": ["hsk-3-syllabus-2025-11"]
   },
   "levels": [
     {
@@ -17,7 +17,8 @@
         "words": 300,
         "characters": 246,
         "writing": 100,
-        "wordsSha256": "3a32a82ff434ae27f3f7766a309a2372a6197b3b019ad78e58edf892f3e651b5"
+        "wordsSha256": "3a32a82ff434ae27f3f7766a309a2372a6197b3b019ad78e58edf892f3e651b5",
+        "writingSha256": "51792c0f414f4807e63a514cf6c955ee10a372c0d3c1bdbdcdf933afcd7135d4"
       },
       "units": [
         {"id": "start", "label": {"es": "Antes de empezar", "en": "Before you start"}, "lessons": ["sounds", "characters"]},

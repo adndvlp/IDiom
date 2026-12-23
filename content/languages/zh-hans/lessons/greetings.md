@@ -8,7 +8,6 @@ goal:
 writing: '你好大们不'
 sourceIds:
   - hsk-3-syllabus-2025-11
-  - hsk30-word-list-2025
   - pinyin-gbt-16159-2012
   - msu-first-contact
   - mit-wheatley-2011
@@ -27,7 +26,7 @@ review:
 
 | text | reading | es | en | pos | parts |
 | --- | --- | --- | --- | --- | --- |
-| 你好 | nǐ hǎo | hola | hello | interjection | 你=tú/you 好=bien/good |
+| 你好 | nǐ·hǎo | hola | hello | interjection | 你=tú/you 好=bien/good |
 | 你 | nǐ | tú | you | pronoun |  |
 | 您 | nín | usted | you; polite form | pronoun |  |
 | 好 | hǎo | bien; bueno | good; well | adjective |  |

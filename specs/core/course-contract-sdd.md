@@ -28,7 +28,7 @@ interface Course {
   syllabus: {title: string; edition: string; sourceIds: Id[]};
   levels: {
     id: Id; label: Text; goal: Text;
-    target: {words: number; characters: number; writing: number; wordsSha256?: string};
+    target: {words: number; characters: number; writing: number; wordsSha256?: string; writingSha256?: string};
     complete?: boolean;
     units: {id: Id; label: Text; lessons: Id[]}[];
   }[];
@@ -37,7 +37,14 @@ interface Course {
 }
 ```
 
-`target` lleva las cifras del nivel, sin acumular. `wordsSha256` es el SHA-256 en hexadecimal de las palabras del nivel, ordenadas por punto de código Unicode y unidas con saltos de línea.
+`target` lleva las cifras del nivel, sin acumular. `wordsSha256` es el SHA-256 en hexadecimal de las palabras del nivel, ordenadas por punto de código Unicode y unidas con saltos de línea. `writingSha256` resume igual los caracteres para escribir.
+
+### Criterio de fuentes
+
+1. La base de un nivel es el temario oficial que cita `syllabus.sourceIds`. Una lista no oficial solo complementa: sirve para contrastar o ampliar, nunca para decidir qué falta.
+2. El temario es un subconjunto del curso. Todo lo que pide para un nivel completo se enseña: palabras y sus usos, caracteres, gramática, temas y tareas.
+3. El curso puede llevar más. Lo que añade se marca (`+` o `proper-noun`) y no tiene límite, salvo el de palabras por lección.
+4. El repositorio no reproduce la lista oficial. Guarda cuántas palabras y caracteres tiene y su huella, y con eso la validación detecta si falta algo o si una fila propia quedó sin marcar.
 
 ## 3. Lección
 
@@ -114,7 +121,7 @@ Bajo el encabezado de la ficha van sus atributos: el título en cada locale y, s
 - Si la traducción tiene varias acepciones separadas por `;`, la primera es la glosa de la palabra en las frases.
 - `pos` usa las categorías de v1. Un `proper-noun` no cuenta en la cobertura del nivel.
 - Una palabra tiene una sola lectura en todo el curso. Un homógrafo con otra lectura requiere ampliar el formato.
-- Un `+` delante de `text` marca una palabra de apoyo que no pertenece al temario del nivel.
+- Un `+` delante de `text` marca una palabra que añade el curso y que no pertenece al temario del nivel.
 
 ### Frases
 
@@ -134,8 +141,8 @@ Las palabras y los signos se separan con espacios. Cada palabra toma lectura y g
 | `course/unused` | Cada palabra nueva del temario aparece en al menos una frase de su lección. En un nivel completo, en al menos dos frases distintas del curso |
 | `course/load` | Una lección presenta 20 palabras como máximo |
 | `course/shape` | Una lección con palabras tiene una ficha de palabras, al menos una de gramática y al menos un diálogo o texto |
-| `course/writing` | Los caracteres para escribir aparecen en palabras ya presentadas y no se repiten entre lecciones |
-| `course/coverage` | Un nivel completo tiene exactamente el número de palabras de su temario y su huella coincide |
+| `course/writing` | Los caracteres para escribir aparecen en palabras o fichas de escritura ya presentadas y no se repiten entre lecciones |
+| `course/coverage` | Un nivel completo contiene todas las palabras y todos los caracteres para escribir de su temario. Las filas sin marca son las oficiales, y su número y su huella coinciden con `target`. Las filas marcadas no cuentan y pueden crecer |
 
 Las reglas se aplican también a los borradores. Una lección se puede entregar incompleta, pero no con frases imposibles de entender para quien ha seguido el curso.
 
