@@ -64,6 +64,11 @@
           "id": "study-free-time",
           "label": {"es": "Estudio y tiempo libre", "en": "Study and free time"},
           "lessons": ["new-term", "reasons", "sports", "exams"]
+        },
+        {
+          "id": "around-the-city",
+          "label": {"es": "Por la ciudad", "en": "Around the city"},
+          "lessons": ["directions", "getting-around", "in-and-out"]
         }
       ]
     },
@@ -128,7 +133,8 @@
     "passerby": {"es": "Transeúnte", "en": "Passer-by"},
     "doctor": {"es": "Médica", "en": "Doctor"},
     "anna": {"es": "Anna", "en": "Anna"},
-    "zhang": {"es": "Abuelo Zhang", "en": "Grandpa Zhang"}
+    "zhang": {"es": "Abuelo Zhang", "en": "Grandpa Zhang"},
+    "driver": {"es": "Taxista", "en": "Driver"}
   },
   "retired": [
     {"id": "hello-world-overview", "groupId": "hello-world", "replacedBy": "hello"},
