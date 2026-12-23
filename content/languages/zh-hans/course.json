@@ -50,6 +50,19 @@
             "countries",
             "family"
           ]
+        },
+        {
+          "id": "numbers-time",
+          "label": {
+            "es": "Números y tiempo",
+            "en": "Numbers and time"
+          },
+          "lessons": [
+            "age",
+            "dates",
+            "clock",
+            "routine"
+          ]
         }
       ]
     },
