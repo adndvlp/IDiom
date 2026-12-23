@@ -69,6 +69,11 @@
           "id": "around-the-city",
           "label": {"es": "Por la ciudad", "en": "Around the city"},
           "lessons": ["directions", "getting-around", "in-and-out"]
+        },
+        {
+          "id": "shopping-food-home",
+          "label": {"es": "Compras, comida y casa", "en": "Shopping, food and home"},
+          "lessons": ["comparing", "eating-out", "home"]
         }
       ]
     },
