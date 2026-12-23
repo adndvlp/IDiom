@@ -54,7 +54,13 @@
         "en": "Say what you did, compare things, ask for help and give simple reasons."
       },
       "target": {"words": 200, "characters": 125, "writing": 0},
-      "units": []
+      "units": [
+        {
+          "id": "people",
+          "label": {"es": "Personas", "en": "People"},
+          "lessons": ["introductions", "appearance", "childhood"]
+        }
+      ]
     },
     {
       "id": "hsk-3",
@@ -115,7 +121,9 @@
     "waiter": {"es": "Mesera", "en": "Waiter"},
     "clerk": {"es": "Vendedor", "en": "Store clerk"},
     "passerby": {"es": "Transeúnte", "en": "Passer-by"},
-    "doctor": {"es": "Médica", "en": "Doctor"}
+    "doctor": {"es": "Médica", "en": "Doctor"},
+    "anna": {"es": "Anna", "en": "Anna"},
+    "zhang": {"es": "Abuelo Zhang", "en": "Grandpa Zhang"}
   },
   "retired": [
     {"id": "hello-world-overview", "groupId": "hello-world", "replacedBy": "hello"},
