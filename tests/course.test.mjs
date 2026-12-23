@@ -110,6 +110,50 @@ test('las reglas del curso rechazan contenido que el alumno no puede seguir', ()
   rejects('course/load', {names: names.replace('| 我 | wǒ', `${load}\n| 我 | wǒ`)});
 });
 
+test('dos palabras que se escriben igual conservan cada una su lectura, su glosa y su identidad', () => {
+  const twins = names
+    .replace('| +没 |', '| 花 | huā | gastar | spend | verb | |\n| 花2 | huā | flor | flower | noun | |\n| 你2 | nì | cansar | tire | verb | |\n| +没 |')
+    .replace('| ana | 我 叫=me_llamo', '| li | 我 花 [花2/好] 。 | Gasto en flores. | I spend on flowers. |\n| li | 我 你2 你 。 | Te canso. | I tire you. |\n| ana | 我 叫=me_llamo');
+  const bundle = compile(undefined, lessons({names: twins}));
+  const spend = byText(bundle, '我花花。');
+  assert.equal(spend.readings[0].value, 'Wǒ huā huā.');
+  assert.deepEqual(spend.segments.map(({text}) => text), ['我', '花', '花', '。']);
+  assert.deepEqual(localized(bundle, '我花花。').glosses.map(({text}) => text), ['yo', 'gastar', 'flor']);
+  assert.equal(byText(bundle, '我你你。').readings[0].value, 'Wǒ nì nǐ.');
+  assert.ok(!JSON.stringify(bundle).includes('花2') && !JSON.stringify(bundle).includes('你2'), 'el número no se publica');
+
+  const words = bundle.expressions.filter(({text}) => text === '花');
+  assert.equal(new Set(words.map(({id}) => id)).size, 2);
+  const [known, added] = ['你', '花'].map((text) => compile(undefined, lessons({names: twins.replace(/^\| (花2|你2) .*\n/gm, '')
+    .replace(/^\| li \| 我 (花|你2) .*\n/gm, '').replace('你 叫=te_llamas/are_called 什么 名字 ？', '你 叫=te_llamas/are_called 什么 名字 花 ？')}))
+    .expressions.find((row) => row.text === text).id);
+  assert.ok(bundle.expressions.some(({id}) => id === known) && words.some(({id}) => id === added), 'la primera conserva su identidad');
+
+  const gap = bundle.exercises.find(({kind, prompt, locale}) => kind === 'choice' && locale === 'es' && prompt.includes('我花___'));
+  assert.deepEqual([gap.acceptedAnswers, gap.distractors], [['花'], ['好']]);
+  const meanings = bundle.exercises.filter(({cardId, locale, prompt}) => cardId === 'names-words' && locale === 'es' && prompt.includes('花'));
+  assert.deepEqual(meanings.map(({acceptedAnswers}) => acceptedAnswers), [['gastar'], ['flor']]);
+  assert.ok(meanings.every(({distractors}) => !distractors.includes('flor') && !distractors.includes('gastar')), 'la otra acepción no es una opción falsa');
+
+  rejects('course/word', {names: names.replace('| 名字 |', '| 名2 | míng | fama | fame | noun | |\n| 名字 |')});
+  rejects('course/word', {names: twins.replace('| 花2 |', '| 花3 |').replace('花2/好', '花3/好')});
+  rejects('course/word', {names: twins.replace('| 花2 |', '| 花 |')});
+  rejects('course/unused', {names: twins.replace('[花2/好]', '花')});
+  rejects('markdown', {names: twins.replace('[花2/好]', '[花2/花]')});
+});
+
+test('la cobertura cuenta las palabras que se escriben igual con sus caracteres reales', () => {
+  const twins = names.replace('| +没 |', '| 花 | huā | gastar | spend | verb | |\n| 花2 | huā | flor | flower | noun | |\n| +没 |')
+    .replace('| ana | 我 叫=me_llamo', '| li | 我 花 花2 。 | Gasto en flores. | I spend on flowers. |\n| ana | 我 叫=me_llamo');
+  const official = ['你好', '你', '好', '吗', '女儿', '我', '叫', '什么', '名字', '花', '花'];
+  const complete = (words) => (input) => Object.assign(input.levels[0], {complete: true,
+    target: {words: words.length, characters: 9, writing: 2, wordsSha256: digest(words), writingSha256: digest(['你', '叫'])}});
+  rejects('course/coverage', {names: twins}, complete(official.slice(1)));
+  rejects('course/coverage', {names: twins}, complete([...official.slice(0, -1), '花2']));
+  assert.throws(() => compile(complete(official), lessons({names: twins})), (error) => error.code === 'course/unused' && /花/.test(error.message),
+    'cada una necesita dos frases');
+});
+
 test('una frase corta puede repetirse solo con la misma traducción', () => {
   rejects('course/repeat', {names: names.replace('我 叫=me_llamo 安娜 。 | Me llamo Ana.', '我 叫=me_llamo 安娜 。 | Me llamo Ana. | My name is Anna. |\n| li | 你好 ！ | Buenas.')});
   assert.doesNotThrow(() => compile(undefined, lessons({names: names.replace('| ana | 我 叫', '| li | 你好 ！ | ¡Hola! | Hello! |\n| ana | 我 叫')})));
