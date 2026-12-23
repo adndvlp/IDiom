@@ -1,10 +1,5 @@
-import {createRequire} from 'node:module';
+import {JSON_SCHEMA, load} from 'js-yaml';
 import {ContentError} from '../../src/domain/content/schema.mts';
-
-const {load, JSON_SCHEMA} = createRequire(import.meta.url)('js-yaml') as {
-  load(source: string, options: {schema: unknown; maxDepth: number}): unknown;
-  JSON_SCHEMA: unknown;
-};
 
 export function frontmatter(input: string, location: string) {
   const match = /^---[ \t]*\r?\n([\s\S]*?)\r?\n---[ \t]*(?:\r?\n|$)/.exec(input);

@@ -58,6 +58,7 @@ const es = {
     kinds: {flashcard: 'Tarjeta', choice: 'Selección múltiple', cloze: 'Completar', order: 'Ordenar',
       'guided-translation': 'Traducción guiada', listening: 'Comprensión auditiva'},
   },
+  course: {lessons: 'Lecciones', browse: 'Ver lecciones', words: 'palabras nuevas', writing: 'Caracteres para escribir'},
   homeTitle: 'Consulta de idiomas', catalog: 'Catálogo', catalogEmpty: 'Todavía no hay fichas publicadas.',
   capabilities: {
     title: 'Disponibilidad de funciones',
@@ -180,6 +181,7 @@ const en: typeof es = {
     kinds: {flashcard: 'Flashcard', choice: 'Multiple choice', cloze: 'Fill in the blank', order: 'Ordering',
       'guided-translation': 'Guided translation', listening: 'Listening'},
   },
+  course: {lessons: 'Lessons', browse: 'View lessons', words: 'new words', writing: 'Characters to write'},
   homeTitle: 'Language reference', catalog: 'Catalog', catalogEmpty: 'No entries have been published yet.',
   capabilities: {
     title: 'Feature availability',

@@ -1,4 +1,5 @@
 import {createHash} from 'node:crypto';
+import {compileCourse} from '../../scripts/content/course.mts';
 
 export const profile = {id: 'fixture-zh', tag: 'zh-Hans', voiceLocales: ['zh-CN'], script: 'Hans', direction: 'ltr',
   defaultReadingSystems: ['pinyin'], status: 'published', groupOrder: [], availableLocales: ['es', 'en']};
@@ -119,3 +120,15 @@ Ask the name with 什么.
 `;
 
 export const lessons = (changes = {}) => new Map(Object.entries({greetings, names, ...changes}));
+
+/** Curso sintético para las pruebas de interfaz, sin dependencias del currículo común. */
+export function courseFixture() {
+  const id = 'fixture-course';
+  const target = {...profile, id, tag: 'zh-Hant', script: 'Hant', voiceLocales: ['zh-TW']};
+  const source = {...course(), retired: []};
+  const local = (text) => text.replace(/^- (?:concepts|previous): .*\n/gm, '');
+  const texts = new Map([...lessons()].map(([lesson, text]) => [lesson, local(text)]));
+  const {course: compiled, groupOrder, ...records} = compileCourse(source, texts, target, id);
+  return {profile: {...target, groupOrder}, course: compiled, concepts: [], examples: [], audio: [], exampleLocalizations: [], ...records,
+    sources: [{id: 'fixture-source', title: 'Fuente de prueba', checkedAt: '2026-12-23', scope: 'Prueba', evidence: 'Prueba'}]};
+}

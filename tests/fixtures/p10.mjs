@@ -1,4 +1,5 @@
 import {practiceFixture} from './p09.mjs';
+import {courseFixture} from './p16.mjs';
 
 export function standardsFixture() {
   const fixture = practiceFixture();
@@ -55,5 +56,6 @@ export function standardsFixture() {
       scopes: [], requirements: [],
     },
   ]};
+  fixture.content.languages.push(courseFixture());
   return fixture;
 }

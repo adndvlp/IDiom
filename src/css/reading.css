@@ -98,6 +98,23 @@
 .idiom-index li a:hover { color: var(--accent); text-decoration: none; background: var(--paper); }
 .idiom-group-index a > span { color: var(--muted); font-size: .9rem; font-weight: 450; white-space: nowrap; }
 .idiom-index a > svg { color: var(--accent); }
+.idiom-goal, .idiom-level > p { color: var(--secondary); font-size: 1.1rem; max-width: 60ch; }
+.idiom-goal { margin-bottom: 0; }
+.idiom-level > h2 { font-size: 1.6rem; color: var(--ink); margin-bottom: .35rem; }
+.idiom-level h3 { font-size: 1.02rem; color: var(--secondary); margin: 1.8rem 0 .75rem; }
+.idiom-lessons li a::before { content: attr(data-number); }
+.idiom-lessons strong small { display: block; margin-top: .2rem; color: var(--muted); font-weight: 450; }
+.idiom-lessons a > svg { flex-shrink: 0; }
+.idiom-upcoming { margin-top: 3rem; }
+.idiom-upcoming ol { margin: 0; padding: 0; list-style: none; }
+.idiom-upcoming li { display: grid; grid-template-columns: 6rem minmax(0, 1fr) auto; gap: .2rem 1rem; padding: .85rem .2rem; margin: 0; align-items: baseline; }
+.idiom-upcoming span, .idiom-upcoming small { color: var(--muted); }
+.idiom-writing { display: flex; flex-wrap: wrap; gap: .6rem; margin: 0; }
+.idiom-writing span {
+  display: grid; place-items: center; width: 3.6rem; height: 3.6rem; font-size: 2rem; line-height: 1;
+  background: var(--surface); border: 1px solid var(--line); border-radius: .8rem;
+}
+.idiom-sidebar-unit { margin: .9rem .75rem .25rem; font-size: .78rem; font-weight: 600; color: var(--muted); }
 .idiom-index .idiom-card-list a > span, .idiom-index strong { flex: 1; }
 .idiom-card-heading {
   display: flex; flex-wrap: wrap; gap: .8rem 1rem; align-items: center; justify-content: flex-end;
@@ -163,6 +180,13 @@ html[data-theme="dark"] :is(.idiom-expression, .idiom-block) {
   padding: 1.5rem 1rem 1rem; text-align: center; background: var(--surface);
   border: 1px solid var(--line); border-radius: 1.12rem; scroll-margin-top: 5rem;
 }
+.idiom-definition { max-width: 62ch; margin: 0 auto 1.4rem; color: var(--secondary); font-size: 1.1rem; line-height: 1.6; text-align: center; }
+.idiom-definition > :last-child { margin-bottom: 0; }
+.idiom-card-heading h1:not(.idiom-visually-hidden) { flex: 1 1 auto; }
+.idiom-blocks[data-kind="lexeme"] { grid-template-columns: repeat(auto-fill, minmax(min(100%, 13.5rem), 1fr)); }
+.idiom-blocks[data-kind="lexeme"] .idiom-block-translation { font-size: 1.55rem; }
+.idiom-blocks[data-kind="lexeme"] .idiom-block { justify-content: space-between; }
+.idiom-block-speaker { margin: 0; color: var(--muted); font-size: .95rem; font-weight: 600; }
 .idiom-block-translation {
   margin: 0; max-width: 100%; color: var(--ink); font-size: clamp(1.9rem, 5vw, 2.6rem);
   font-weight: 680; line-height: 1.15; overflow-wrap: anywhere;
@@ -312,6 +336,8 @@ html[data-theme="dark"] :is(.idiom-expression, .idiom-block) {
   .idiom-index li a { padding: .9rem .85rem; gap: .6rem; font-size: 1rem; }
   .idiom-group-index li a::before { min-width: 2rem; height: 2rem; }
   .idiom-group-index li a > span { font-size: .82rem; }
+  .idiom-upcoming li { grid-template-columns: minmax(0, 1fr) auto; }
+  .idiom-upcoming span { grid-row: 2; grid-column: 1 / -1; }
   .idiom-reading-aids { gap: .45rem 1rem; }
   .idiom-reading-aids .idiom-reading-list li { flex-wrap: wrap; }
   .idiom-audio-controls { gap: .45rem .7rem; }
@@ -319,4 +345,8 @@ html[data-theme="dark"] :is(.idiom-expression, .idiom-block) {
   .idiom-block { --original-row: 2.75rem; --reading-row: 1.55rem; --gloss-row: 1.45rem; padding: 1.2rem .75rem .85rem; }
   .idiom-block [data-layer="original"] { font-size: 2.05rem; }
   .idiom-block-align, .idiom-block-group { column-gap: .95rem; }
+  .idiom-blocks[data-kind="lexeme"] { grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.4rem), 1fr)); gap: .7rem; }
+  .idiom-blocks[data-kind="lexeme"] .idiom-block { padding-inline: .5rem; }
+  .idiom-blocks[data-kind="lexeme"] .idiom-block-translation { font-size: 1.25rem; }
+  .idiom-blocks[data-kind="lexeme"] :is(.idiom-block-align, .idiom-block-group) { column-gap: .6rem; }
 }

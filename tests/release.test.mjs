@@ -163,12 +163,15 @@ test('el cierre comprueba rutas profundas, índices, audio y referencias en ambo
     new URL(url).pathname.endsWith('/navigation/cards.json')
       ? new Response('{}', {headers: {'content-type': 'application/json'}})
       : serve(url, options)), /cards\.json.*artefacto/);
+  const sample = (partition) => [...requested].find((path) => path.startsWith(mount + partition));
+  const practice = sample('en/navigation/practice/');
   await assert.rejects(verifyServed(async (url, options) =>
-    new URL(url).pathname === mount + 'en/navigation/practice/fixture-zh/render.json'
+    new URL(url).pathname === practice
       ? new Response('Página desconocida', {status: 404, headers: {'content-type': 'text/html'}})
       : serve(url, options)), /en\/navigation\/practice\/.*se recibió 404/);
+  const standards = sample('navigation/standards/');
   await assert.rejects(verifyServed(async (url, options) =>
-    new URL(url).pathname === mount + 'navigation/standards/fixture-zh.json'
+    new URL(url).pathname === standards
       ? new Response('[]', {headers: {'content-type': 'application/json'}})
       : serve(url, options)), /navigation\/standards\/.*artefacto/);
   for (const prefix of ['', 'en/']) {

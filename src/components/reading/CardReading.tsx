@@ -3,6 +3,7 @@ import type {ReadingContent} from '../../domain/reading/types.mts';
 import {useNavigationText} from '../navigation/navigation';
 import {AudioPlaybackProvider, AudioSettings} from './ExpressionAudio';
 import ExpressionBlock from './ExpressionBlock';
+import ReadingMarkdown from './ReadingMarkdown';
 
 const expressionAnchor = (id: string) => `expression-${id}`;
 
@@ -30,17 +31,25 @@ function ParadigmTable({paradigm, expressions}: {paradigm: NonNullable<ReadingCo
   </div>;
 }
 
+/** Kinds whose blocks need a sentence of explanation to be understood (ADR 0016). */
+export const isExplained = ({cardKind}: Pick<ReadingContent, 'cardKind'>) => ['rule', 'sound', 'script'].includes(cardKind);
+
 /** The card's expressions, then those its examples add, each shown once as a centred block (ADR 0015). */
 export function blockExpressionIds(content: Pick<ReadingContent, 'expressionIds' | 'examples'>): string[] {
   return Array.from(new Set([...content.expressionIds, ...content.examples.flatMap(({expressionIds}) => expressionIds)]));
 }
 
-export default function CardReading({content}: {content: ReadingContent}) {
+export default function CardReading({content, lang}: {content: ReadingContent; lang: string}) {
   const ids = blockExpressionIds(content);
+  const lines = content.lines ?? ids.map((expressionId) => ({expressionId, speaker: undefined}));
   return <AudioPlaybackProvider profile={content.audioProfile}>
-    <div className="idiom-blocks">
-      {ids.map((id) => <ExpressionBlock key={id} anchor={expressionAnchor(id)} expression={content.expressions[id]}
-        localization={content.expressionLocalizations[id]}/>)}
+    {isExplained(content) && <div className="idiom-definition">
+      <ReadingMarkdown nodes={content.definition} references={content.references} lang={lang}/>
+    </div>}
+    <div className="idiom-blocks" data-kind={content.cardKind}>
+      {lines.map(({expressionId: id, speaker}, index) => <ExpressionBlock key={index} speaker={speaker}
+        anchor={lines.findIndex((line) => line.expressionId === id) === index ? expressionAnchor(id) : undefined}
+        expression={content.expressions[id]} localization={content.expressionLocalizations[id]}/>)}
     </div>
     {content.paradigm && <ParadigmTable paradigm={content.paradigm} expressions={content.expressions}/>}
     <AudioSettings expressions={ids.map((id) => content.expressions[id])}/>
