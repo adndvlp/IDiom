@@ -77,6 +77,25 @@ review:
 | 那儿 很 好玩儿 ， 我们 去=vamos/go 吧 。 | Allí es muy divertido, vamos. | It is great fun there, let’s go. |
 | 今天 的 电视 不 好看=buena/good ， 我们 去=vamos/go 看=ver/watch 电影 吧 。 | Hoy no hay nada bueno en la televisión, vamos al cine. | There is nothing good on TV today, let’s go to the movies. |
 
+## rule not-bad
+
+- es: 还可以
+- en: 还可以
+
+### es
+
+还可以 valora algo sin entusiasmo: «no está mal». Aquí 可以 funciona como un adjetivo.
+
+### en
+
+还可以 rates something without enthusiasm: “not bad”. Here 可以 works like an adjective.
+
+| text | es | en |
+| --- | --- | --- |
+| 那个=esa/that 电影 怎么样 ？ | ¿Qué tal esa película? | How was that movie? |
+| 还=bastante/fairly 可以=bien/OK 。 | No está mal. | It is not bad. |
+| 学校 的 饭 还=bastante/fairly 可以=bien/OK ， 也 很 便宜=barata/cheap 。 | La comida de la escuela no está mal y es barata. | The school food is not bad, and it is cheap too. |
+
 ## rule little-xiao
 
 - es: 小 + nombre

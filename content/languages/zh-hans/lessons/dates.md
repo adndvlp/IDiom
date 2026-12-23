@@ -28,7 +28,7 @@ review:
 | --- | --- | --- | --- | --- | --- |
 | 年 | nián | año | year | noun |  |
 | 月 | yuè | mes; luna | month; moon | noun |  |
-| 日 | rì | día; sol | day; sun | noun |  |
+| 日 | rì | día; sol | day; sun | classifier |  |
 | 号 | hào | día del mes; número | day of the month; number | classifier |  |
 | 天 | tiān | día | day | noun |  |
 | 星期 | xīngqī | semana | week | noun |  |

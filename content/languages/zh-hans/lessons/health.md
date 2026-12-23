@@ -25,7 +25,7 @@ review:
 
 | text | reading | es | en | pos | parts |
 | --- | --- | --- | --- | --- | --- |
-| 病 | bìng | enfermedad | illness | noun |  |
+| 病 | bìng | enfermedad; estar enfermo | illness; be sick | noun |  |
 | 生病 | shēng·bìng | enfermarse | get sick | verb | 生=surgir/arise 病=enfermedad/illness |
 | 看病 | kàn·bìng | ir al médico | see a doctor | verb | 看=ver/see 病=enfermedad/illness |
 | 医生 | yī·shēng | médico | doctor | noun | 医=medicina/medicine 生=persona/person |
@@ -72,6 +72,7 @@ Chinese often does not need “because”, “so” or “and”. The clauses fo
 | 弟弟 生病=se_enfermó/got_sick 了=completado/completed ， 没 去=fue/go 上学=a_la_escuela/to_school 。 | Mi hermano menor se enfermó y no fue a la escuela. | My younger brother got sick, so he did not go to school. |
 | 外边 下雨=llueve/raining ， 我们 在=en/at 家=casa/home 吃=comamos/eat 饭 吧 。 | Está lloviendo, así que comamos en casa. | It is raining outside, so let’s eat at home. |
 | 我 上午 去=voy/go 医院 看病 ， 下午 休息=descanso/rest 。 | Por la mañana voy al médico y por la tarde descanso. | In the morning I go to the hospital to see a doctor, and in the afternoon I rest. |
+| 他 病=está_enfermo/is_sick 了=ya/now ， 在=en/at 家=casa/home 休息=descansa/resting 。 | Está enfermo y descansa en casa. | He is sick and resting at home. |
 
 ## rule some-others
 

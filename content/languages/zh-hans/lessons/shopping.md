@@ -41,7 +41,7 @@ review:
 | 超市 | chāoshì | supermercado | supermarket | noun |  |
 | 东西 | dōngxi | cosa | thing | noun |  |
 | 太 | tài | demasiado | too | adverb |  |
-| 少 | shǎo | poco | few; little | adjective |  |
+| 少 | shǎo | poco; faltar | few; little; be missing | adjective |  |
 | 了 | le | ya; cambio o énfasis | now; change or emphasis | particle |  |
 
 ## rule prices
@@ -90,16 +90,36 @@ Ask with 多少钱. The price does not need a verb. You say 块 and write 元.
 
 ### es
 
-几 pide una cantidad pequeña y lleva clasificador. 多少 vale para cualquier cantidad y puede ir sin clasificador.
+几 pide una cantidad pequeña y lleva clasificador. 多少 vale para cualquier cantidad y puede ir sin clasificador. En una frase que no pregunta, 几 es «unos pocos».
 
 ### en
 
-几 asks for a small number and takes a measure word. 多少 works for any amount and can go without one.
+几 asks for a small number and takes a measure word. 多少 works for any amount and can go without one. In a sentence that is not a question, 几 means “a few”.
 
 | text | es | en |
 | --- | --- | --- |
 | 你 买=compras [几/什么/少] 个 鸡蛋=huevos/eggs ？ | ¿Cuántos huevos compras? | How many eggs are you buying? |
 | ~ 你们=su/your 学校 有=tiene/has 多少=cuántos/how_many 学生=estudiantes/students ？ | ¿Cuántos estudiantes tiene tu escuela? | How many students does your school have? |
+| 我 想=quiero/want_to 买 几=unos/a_few 个 苹果=manzanas/apples 。 | Quiero comprar unas manzanas. | I want to buy a few apples. |
+
+## rule count-stores
+
+- es: 家 para contar tiendas
+- en: 家 for counting stores
+
+### es
+
+家 no es solo «casa» o «familia». También es el clasificador de tiendas, restaurantes y empresas.
+
+### en
+
+家 is not only “home” or “family”. It is also the measure word for stores, restaurants and companies.
+
+| text | es | en |
+| --- | --- | --- |
+| 学校 有=tiene/has 两 [家/口/杯]=locales/businesses 商店=tiendas/stores 。 | La escuela tiene dos tiendas. | The school has two stores. |
+| 你 去=vas/going 哪 家=local/business 店 ？ | ¿A qué tienda vas? | Which store are you going to? |
+| 那=ese/that 家=local/business 饭店 的 菜=platos/dishes 太 贵=caros/expensive 了=énfasis/emphasis 。 | Los platos de ese restaurante son demasiado caros. | The dishes at that restaurant are too expensive. |
 
 ## rule too-tai-le
 
@@ -120,6 +140,24 @@ Ask with 多少钱. The price does not need a verb. You say 块 and write 元.
 | 太=qué/so 好 了=énfasis/emphasis ！ | ¡Qué bien! | Great! |
 | 我=mi/my 的 钱 太 少 了=énfasis/emphasis 。 | Tengo muy poco dinero. | I have too little money. |
 | ~ 那=esa/that 家=local/business 店 的 东西=cosas/things 不 太 便宜=baratas/cheap 。 | Las cosas de esa tienda no son muy baratas. | The things in that store are not very cheap. |
+
+## rule extra-missing
+
+- es: 多了 y 少了
+- en: 多了 and 少了
+
+### es
+
+Con 了 detrás, 多 y 少 son verbos: 多了 dice que sobra algo y 少了, que falta. Sirven para revisar una cuenta o un pedido.
+
+### en
+
+With 了 after them, 多 and 少 are verbs: 多了 says there is too much of something, and 少了 that something is missing. Use them to check a bill or an order.
+
+| text | es | en |
+| --- | --- | --- |
+| [少/很/太]=faltan/missing 了=completado/completed 两 个 苹果=manzanas/apples 。 | Faltan dos manzanas. | Two apples are missing. |
+| 多=sobran/extra 了=completado/completed 五 块 钱 。 | Sobran cinco yuanes. | There are five yuan too many. |
 
 ## dialogue shopping-dialogue
 

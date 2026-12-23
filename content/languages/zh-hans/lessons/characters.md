@@ -53,7 +53,7 @@ A few characters come from drawings. Learn them early, because they appear insid
 | --- | --- | --- | --- | --- | --- |
 | 人 | rén | persona | person | noun |  |
 | 口 | kǒu | boca; miembro de la familia | mouth; family member | classifier |  |
-| 日 | rì | día; sol | day; sun | noun |  |
+| 日 | rì | día; sol | day; sun | classifier |  |
 | 月 | yuè | mes; luna | month; moon | noun |  |
 | 山 | shān | montaña | mountain | noun |  |
 | 木 | mù | árbol; madera | tree; wood | noun |  |

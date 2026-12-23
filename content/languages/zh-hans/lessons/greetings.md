@@ -27,7 +27,7 @@ review:
 
 | text | reading | es | en | pos | parts |
 | --- | --- | --- | --- | --- | --- |
-| 你好 | nǐ hǎo | hola | hello | interjection | 你=tú/you 好=bien/good |
+| 你好 | nǐ·hǎo | hola | hello | interjection | 你=tú/you 好=bien/good |
 | 你 | nǐ | tú | you | pronoun |  |
 | 您 | nín | usted | you; polite form | pronoun |  |
 | 好 | hǎo | bien; bueno | good; well | adjective |  |

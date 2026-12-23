@@ -80,6 +80,24 @@ The vehicle comes first, then the destination. 坐 works for trains, planes and 
 | 太 晚 了=énfasis/emphasis ， 我们 坐=vamos_en/travel_by 出租车 吧 。 | Es muy tarde, vamos en taxi. | It is too late, let’s take a taxi. |
 | ~ 哥哥 开车=conduce/drives 去=a/to 上班=trabajar/work 。 | Mi hermano mayor va a trabajar en auto. | My older brother drives to work. |
 
+## rule get-on-off
+
+- es: 上车 y 下车
+- en: 上车 and 下车
+
+### es
+
+Delante de 车, 上 es «subir» y 下, «bajar». Valen para el auto, el taxi y el tren.
+
+### en
+
+Before 车, 上 means “get on” and 下 “get off”. They work for cars, taxis and trains.
+
+| text | es | en |
+| --- | --- | --- |
+| 火车 来=llegó/arrived 了 ， 我们 [上/下/开]=subamos/get_on 车=tren/train 吧 。 | Ya llegó el tren, subamos. | The train is here, let’s get on. |
+| 请问 ， 我们 在=en/at 哪儿 下=bajamos/get_off 车 ？ | Disculpe, ¿dónde bajamos? | Excuse me, where do we get off? |
+
 ## rule how-long
 
 - es: Hora y duración

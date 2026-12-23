@@ -46,16 +46,17 @@ review:
 
 ### es
 
-Al contestar se dice 喂. El número se lee cifra a cifra y el 1 suele decirse yāo. Se pregunta con 多少.
+Al contestar se dice 喂. El número se lee cifra a cifra y el 1 suele decirse yāo. Se pregunta con 多少. 手机号 es el número de celular.
 
 ### en
 
-Answer the phone with 喂. Read the number digit by digit; 1 is usually said yāo. Ask for it with 多少.
+Answer the phone with 喂. Read the number digit by digit; 1 is usually said yāo. Ask for it with 多少. 手机号 is a cell phone number.
 
 | text | es | en |
 | --- | --- | --- |
 | 喂 ， 请问 王 老师=profesora 在=está/is_in 吗 ？ | ¿Bueno? ¿Está la profesora Wang? | Hello, may I ask if Ms. Wang is in? |
 | 你=tu/your 的 电话 是=es/is [多少/几/谁]=cuál/what ？ | ¿Cuál es tu número de teléfono? | What is your phone number? |
+| 你=tu/your 的 手机·号=número/number 是=es/is 多少=cuál/what ？ | ¿Cuál es tu número de celular? | What is your cell phone number? |
 | 房间 的 电话 是=es/is 八 零 二 六 。 | El teléfono de la habitación es el 8026. | The phone number of the room is 8026. |
 
 ## rule in-progress
@@ -74,6 +75,7 @@ Answer the phone with 喂. Read the number digit by digit; 1 is usually said yā
 | text | es | en |
 | --- | --- | --- |
 | 你 [在/有/是]=estás/are 做=haciendo/doing 什么 ？ | ¿Qué estás haciendo? | What are you doing? |
+| 你 在=estás/are 忙=ocupado/busy_with 什么 呢=ahora/now ？ | ¿En qué andas? | What are you busy with? |
 | ~ 妈妈 正在=está/is 打电话 。 | Mamá está hablando por teléfono. | Mom is on the phone. |
 | 我 在=estoy/am 看=mirando/looking 电脑 呢=ahora/now 。 | Estoy mirando la computadora. | I am looking at the computer. |
 
