@@ -115,16 +115,46 @@ test('una frase corta puede repetirse solo con la misma traducción', () => {
   assert.doesNotThrow(() => compile(undefined, lessons({names: names.replace('| ana | 我 叫', '| li | 你好 ！ | ¡Hola! | Hello! |\n| ana | 我 叫')})));
 });
 
-test('un nivel completo cubre exactamente las palabras de su temario', () => {
+test('una ficha de escritura presenta caracteres que ninguna palabra del nivel contiene', () => {
+  const later = `## script later-characters
+
+- es: Más caracteres
+- en: More characters
+
+### es
+
+Se usan en el nivel siguiente.
+
+### en
+
+They are used in the next level.
+
+| text | reading | es | en | pos | parts |
+| --- | --- | --- | --- | --- | --- |
+| 长 | cháng | largo | long | adjective | |
+`;
+  const written = names.replace('writing: 叫', 'writing: 叫长');
+  rejects('course/writing', {names: written});
+  const bundle = compile(undefined, lessons({names: `${written}\n${later}`}));
+  assert.equal(bundle.course.levels[0].units[0].lessons[1].writing, '叫长');
+});
+
+test('un nivel completo contiene todo su temario y puede enseñar más', () => {
   const words = ['你好', '你', '好', '吗', '女儿', '我', '叫', '什么', '名字'];
-  const complete = (input, list) => Object.assign(input.levels[0], {complete: true,
-    target: {...input.levels[0].target, words: list.length, wordsSha256: digest(list)}});
+  const complete = (input, list, characters = '你叫') => Object.assign(input.levels[0], {complete: true, target: {...input.levels[0].target,
+    words: list.length, wordsSha256: digest(list), writing: characters.length, writingSha256: digest(characters)}});
   assert.throws(() => compile((input) => complete(input, words)), (error) => error.code === 'course/unused' && /我|叫|什么|名字/.test(error.message));
   const reused = {names: names.replace('| ana | 我 叫', '| li | 我 女儿 叫=se_llama 什么 名字 ？ | ¿Cómo se llama mi hija? | What is my daughter called? |\n' +
     '| li | 你好 ， 女儿 ！ | ¡Hola, hija! | Hello, daughter! |\n| ana | 我 叫')};
   assert.doesNotThrow(() => compile((input) => complete(input, words), lessons(reused)));
   rejects('course/coverage', reused, (input) => complete(input, [...words.slice(1), '她']));
   rejects('course/coverage', reused, (input) => complete(input, words.slice(1)));
+  const more = {names: reused.names.replace('| 我 | wǒ', '| +茶 | chá | té | tea | noun | |\n| 我 | wǒ')};
+  assert.doesNotThrow(() => compile((input) => complete(input, words), lessons(more)), 'las palabras de apoyo amplían el temario');
+  rejects('course/coverage', reused, (input) => complete(input, words, '你叫长'));
+  rejects('course/coverage', reused, (input) => complete(input, words, '你长'));
+  const bundle = compile((input) => complete(input, words), lessons(reused));
+  assert.deepEqual(bundle.course.levels[0].target, {words: 9, characters: 9, writing: 2}, 'las huellas no se publican');
 });
 
 test('un error indica el archivo y la línea', () => {

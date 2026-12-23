@@ -5,7 +5,7 @@ title:
 goal:
   es: 'Hablar de lo que te gusta y quedar con alguien.'
   en: 'Talk about what you like and arrange to meet someone.'
-writing: '还岁文'
+writing: '还岁文为地比过长'
 sourceIds:
   - hsk-3-syllabus-2025-11
   - hsk30-word-list-2025
@@ -126,3 +126,24 @@ review:
 | 我 还=todavía/still 没有=no_tengo/don’t_have 男朋友 ， 有=tengo 一=un/one 只 小 猫 。 | Todavía no tengo novio, pero tengo un gatito. | I do not have a boyfriend yet, but I have a kitten. |
 | 我 觉得=creo/think 北京 很 好玩儿 ， 汉语 也 很 好听 ！ | ¡Creo que Beijing es muy divertido y que el chino suena muy bien! | I think Beijing is great fun, and Chinese sounds lovely! |
 | 爸爸 、 妈妈 ， 你们 什么 时候 来=vienen 看=ver/see 我=me/me ？ | Papá, mamá, ¿cuándo vienen a verme? | Mom, Dad, when are you coming to see me? |
+
+## script writing-hsk-2
+
+- es: Cinco caracteres más para escribir
+- en: Five more characters to write
+
+### es
+
+HSK 1 y HSK 2 comparten una lista de 100 caracteres que hay que saber escribir. Ya conoces 95. Estos cinco aparecen en palabras de HSK 2, como 为什么, «por qué», y 地铁, «metro».
+
+### en
+
+HSK 1 and HSK 2 share one list of 100 characters you should be able to write. You already know 95. These five appear in HSK 2 words, such as 为什么, “why”, and 地铁, “subway”.
+
+| text | reading | es | en | pos | parts |
+| --- | --- | --- | --- | --- | --- |
+| 为 | wèi | para; por | for | adposition |  |
+| 地 | dì | tierra; suelo | ground; land | noun |  |
+| 比 | bǐ | comparar | compare | verb |  |
+| 过 | guò | pasar | pass; go by | verb |  |
+| 长 | cháng | largo | long | adjective |  |

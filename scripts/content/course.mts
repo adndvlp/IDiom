@@ -13,7 +13,7 @@ export interface CourseSource {
   version: 1;
   syllabus: Course['syllabus'];
   levels: (Omit<Level, 'units' | 'target'> & {
-    target: Level['target'] & {wordsSha256?: string};
+    target: Level['target'] & {wordsSha256?: string; writingSha256?: string};
     units: (Omit<Unit, 'lessons'> & {lessons: Id[]})[];
   })[];
   speakers: Record<Id, LocalizedText>;
@@ -151,6 +151,9 @@ export function compileCourse(source: CourseSource, sources: ReadonlyMap<Id, str
       lexicon.set(word.text, word);
       for (const character of word.text) characters.add(character);
     }
+    for (const {rows} of lesson.cards.filter(({type}) => type === 'script')) {
+      for (const {cells} of rows) for (const character of cells.text) characters.add(character);
+    }
     const count = words.filter(({origin}) => origin !== 'name').length;
     if (count > maxWords) reject('course/load', lesson.file, `${count} palabras nuevas; el máximo es ${maxWords}`);
     const has = (...types: CardType[]) => lesson.cards.some(({type}) => types.includes(type));
@@ -158,7 +161,7 @@ export function compileCourse(source: CourseSource, sources: ReadonlyMap<Id, str
       reject('course/shape', lesson.file, 'una lección con vocabulario tiene una ficha de palabras, gramática y un diálogo o texto');
     }
     for (const character of lesson.meta.writing ?? '') {
-      if (!characters.has(character)) reject('course/writing', lesson.file, `${character} no aparece en ninguna palabra presentada`);
+      if (!characters.has(character)) reject('course/writing', lesson.file, `${character} no aparece en ninguna palabra ni ficha de escritura presentada`);
       if (written.has(character)) reject('course/writing', lesson.file, `${character} ya se escribe en otra lección`);
       written.add(character);
     }
@@ -342,12 +345,19 @@ export function compileCourse(source: CourseSource, sources: ReadonlyMap<Id, str
     const unused = words.filter(({text, origin}) => origin === 'syllabus' && !uses.get(text)!.own);
     if (unused.length) reject('course/unused', lessons[position].file, `ninguna frase de la lección usa ${unused.map(({text}) => text).join(', ')}`);
   }
+  // Cada huella resume una lista del temario. Las filas que el curso marca como propias (+ o nombre) quedan fuera y pueden crecer.
+  const covers = (items: readonly string[], total: number, digest?: string) =>
+    items.length === total && (!total || hash([...items].sort().join('\n')) === digest);
   for (const {id, target, complete} of source.levels) {
     if (!complete) continue;
+    const characters = lessons.filter(({level}) => level === id).flatMap(({meta}) => [...meta.writing ?? '']);
+    if (!covers(characters, target.writing, target.writingSha256)) {
+      reject('course/coverage', file, `${id}: los ${characters.length} caracteres para escribir no son los ${target.writing} del temario`);
+    }
     const words = vocabulary.flatMap((entries, position) => lessons[position].level === id ? entries : [])
       .filter(({origin}) => origin === 'syllabus').map(({text}) => text);
-    if (words.length !== target.words || hash([...words].sort().join('\n')) !== target.wordsSha256) {
-      reject('course/coverage', file, `${id}: las ${words.length} palabras de las lecciones no son las ${target.words} del temario`);
+    if (!covers(words, target.words, target.wordsSha256)) {
+      reject('course/coverage', file, `${id}: las ${words.length} palabras sin marca de apoyo no son las ${target.words} del temario`);
     }
     const rare = words.filter((text) => uses.get(text)!.sentences.size < 2);
     if (rare.length) reject('course/unused', file, `${id}: aparecen en una sola frase ${rare.join(', ')}`);
@@ -358,7 +368,7 @@ export function compileCourse(source: CourseSource, sources: ReadonlyMap<Id, str
       exampleIds: [], sourceIds: [], revision: 1, replacedBy});
   }
 
-  const levels = source.levels.map(({units, target: {wordsSha256: _, ...target}, ...level}): Level => {
+  const levels = source.levels.map(({units, target: {wordsSha256: _, writingSha256: __, ...target}, ...level}): Level => {
     let number = 0;
     return {...level, target, units: units.map((unit) => ({...unit, lessons: unit.lessons.map((id): Lesson => {
       const position = positions.get(id)!;
