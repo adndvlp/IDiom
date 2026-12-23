@@ -62,7 +62,8 @@ function Sidebar({language, groupId, cardKey}: {language: LanguageNavigation; gr
               </button>
               <Link to={group.path} autoAddBaseUrl={false} aria-label={group.label} title={group.label}><Icon name="arrow" size={17}/></Link>
             </div>
-            <div id={id} hidden={!expanded}><CardLinks cards={group.cards} active={cardKey}/></div>
+            {/* Cada página de un curso lleva solo las fichas de su lección, o su peso crecería con el curso entero. */}
+            <div id={id} hidden={!expanded}>{(expanded || !level) && <CardLinks cards={group.cards} active={cardKey}/>}</div>
           </div>;
         })}
       </div>)}

@@ -36,6 +36,9 @@ test('la lección muestra objetivo, fichas en orden y caracteres para escribir',
   const sidebar = page.getByRole('navigation', {name: 'Lecciones'});
   await expect(sidebar.getByText('Conocerse')).toBeVisible();
   await expect(sidebar.getByRole('link', {name: 'Persona + 好'})).toBeVisible();
+  await expect(sidebar.locator('a[href*="/names/"]')).toHaveCount(1);
+  await sidebar.getByRole('button', {name: 'Nombres'}).click();
+  await expect(sidebar.getByRole('link', {name: '叫什么'})).toBeVisible();
 });
 
 test('las palabras se reparten en columnas y no llevan texto añadido', async ({page}) => {

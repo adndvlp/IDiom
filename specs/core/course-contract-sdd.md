@@ -162,6 +162,7 @@ No se generan ejercicios de escucha sin audio revisado.
 - La página del idioma muestra los niveles, el objetivo de cada uno, sus unidades y sus lecciones numeradas. Los niveles sin lecciones aparecen como próximos, sin enlaces.
 - La página de la lección muestra su objetivo, sus fichas y los caracteres para escribir.
 - La ficha de palabras reparte los bloques en columnas. Las de gramática, sonidos y escritura muestran título y explicación. Las de diálogo muestran el hablante de cada línea.
+- El índice lateral lista las lecciones del nivel y solo incluye las fichas de la lección abierta. Así el peso de una página no crece con el curso entero.
 - «Anterior» y «Siguiente» recorren el curso completo, también entre lecciones.
 
 ## 8. Aceptación
