@@ -96,6 +96,8 @@ review:
 | --- | --- | --- |
 | ~ 我 觉得=creo/think 他 很 忙 。 | Creo que está muy ocupado. | I think he is very busy. |
 | 你 觉得=te_parece/think 这个=esta/this 房间 怎么样 ？ | ¿Qué te parece esta habitación? | What do you think of this room? |
+| 你 觉得=te_parece/think 上海 的 天气 怎么样 ？ | ¿Qué te parece el clima de Shanghái? | What do you think of the weather in Shanghai? |
+| 我 觉得=me_parece/think 很 好 ， 不 冷 也 不 热 。 | Me parece muy bueno, ni frío ni caluroso. | I think it is very good, neither cold nor hot. |
 
 ## rule animals-zhi
 

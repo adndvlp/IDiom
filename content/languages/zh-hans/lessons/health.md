@@ -35,6 +35,8 @@ review:
 | 有的 | yǒu·de | algunos; unos… otros… | some; some… others… | pronoun | 有=haber/there_are 的=partícula/particle |
 | 有些 | yǒu·xiē | algunos | some | pronoun | 有=haber/there_are 些=algunos/some |
 | 一半 | yí·bàn | la mitad | half | numeral | 一=uno/one 半=medio/half |
+| +生 | shēng | surgir; tener una enfermedad | arise; have an illness | verb |  |
+| +觉 | jiào | sueño; detrás de 睡 | sleep; after 睡 | noun |  |
 
 ## rule dont-buyao
 
@@ -53,6 +55,25 @@ review:
 | --- | --- | --- |
 | ~ 请 不要 说话=hablen/talk 。 | No hablen, por favor. | Please do not talk. |
 | 你 生病=enfermaste/are_sick 了=ya/now ， [不要/正在/知道]=no/don’t 去=vayas/go 上班=trabajar/work 。 | Estás enfermo, no vayas a trabajar. | You are sick, do not go to work. |
+
+## rule do-more-less
+
+- es: 多 y 少 + verbo
+- en: 多 and 少 + verb
+
+### es
+
+Delante de un verbo, 多 aconseja hacer algo más y 少, hacerlo menos.
+
+### en
+
+Before a verb, 多 advises doing something more and 少 doing it less.
+
+| text | es | en |
+| --- | --- | --- |
+| 你 病=estás_enfermo/are_sick 了=ya/now ， [多/太/很]=más/more 休息=descansa/rest 吧 。 | Estás enfermo, descansa más. | You are sick, so get more rest. |
+| 多=más/more 喝=beba/drink 水 ， 少=menos/less 说话=hable/talk 。 | Beba más agua y hable menos. | Drink more water and talk less. |
+| 晚上 少=menos/less 吃=come/eat 一点儿 。 | Por la noche come un poco menos. | Eat a little less in the evening. |
 
 ## rule linked-clauses
 
@@ -73,6 +94,25 @@ Chinese often does not need “because”, “so” or “and”. The clauses fo
 | 外边 下雨=llueve/raining ， 我们 在=en/at 家=casa/home 吃=comamos/eat 饭 吧 。 | Está lloviendo, así que comamos en casa. | It is raining outside, so let’s eat at home. |
 | 我 上午 去=voy/go 医院 看病 ， 下午 休息=descanso/rest 。 | Por la mañana voy al médico y por la tarde descanso. | In the morning I go to the hospital to see a doctor, and in the afternoon I rest. |
 | 他 病=está_enfermo/is_sick 了=ya/now ， 在=en/at 家=casa/home 休息=descansa/resting 。 | Está enfermo y descansa en casa. | He is sick and resting at home. |
+
+## rule split-verbs
+
+- es: 生病, 看病 y 睡觉 se separan
+- en: 生病, 看病 and 睡觉 split
+
+### es
+
+También son verbos con el objeto dentro. 了 y la duración van en medio: 生了两天病, «estuvo dos días enferma».
+
+### en
+
+These verbs also have their object inside. 了 and the duration go in the middle: 生了两天病, “was sick for two days”.
+
+| text | es | en |
+| --- | --- | --- |
+| 妹妹 生=estuvo/was 了=completado/completed 两 天=días/days 病=enferma/sick 。 | Mi hermana menor estuvo dos días enferma. | My younger sister was sick for two days. |
+| 他 昨天 去=fue/went 医院 看=vio/saw [了/吗/很]=completado/completed 病=enfermedad/illness 。 | Ayer fue al hospital a ver al médico. | He went to the hospital to see a doctor yesterday. |
+| 我 睡=dormí/slept 了=completado/completed 十 个 小时=horas/hours 觉 ， 现在 好=bien/well 了=ya/now 。 | Dormí diez horas y ya estoy bien. | I slept for ten hours, and now I am fine. |
 
 ## rule some-others
 
@@ -127,6 +167,23 @@ Chinese often does not need “because”, “so” or “and”. The clauses fo
 | doctor | 不要 去=vayas/go ， 在=en/at 家=casa/home 休息=descansa/rest 两 天=días/days 吧 。 | No vayas, descansa dos días en casa. | Do not go. Rest at home for two days. |
 | dawei | 好 ， 谢谢 医生=doctora 。 | Bien, gracias, doctora. | OK, thank you, doctor. |
 
+## dialogue visit-dialogue
+
+- es: Visitar a un amigo enfermo
+- en: Visiting a sick friend
+
+| who | text | es | en |
+| --- | --- | --- | --- |
+| liming | 喂 ， 大卫 ， 你 今天 没 来=viniste/come 上课=clase/class ， 怎么=qué/what 了=pasa/happened ？ | ¿Bueno? David, hoy no viniste a clase, ¿qué pasa? | Hello, David? You did not come to class today. What happened? |
+| dawei | 我 病=estoy_enfermo/am_sick 了=ya/now ， 在=en/at 家=casa/home 休息=descansando/resting 呢=ahora/now 。 | Estoy enfermo, descansando en casa. | I am sick and resting at home. |
+| liming | 你 去=fuiste/go 医院 了=ya/yet 吗 ？ | ¿Ya fuiste al hospital? | Have you been to the hospital? |
+| dawei | 去=fui/went 了=completado/completed ， 医生=doctora 说=dice/says 没事 。 | Sí, la doctora dice que no es nada. | Yes, the doctor says it is nothing. |
+| liming | 下课 后 ， 我 和 玛丽 想=queremos/would_like_to 去 看=visitar/visit 你=te/you ， 可以=está_bien/OK 吗 ？ | Después de clase, María y yo queremos ir a verte, ¿está bien? | After class, María and I would like to come and see you. Is that OK? |
+| dawei | 太=qué/so 好 了=énfasis/emphasis ！ | ¡Qué bien! | Great! |
+| liming | 你 想=quieres/would_like_to 吃 什么 ？ 我们 去=vamos/go 买=comprar/buy 。 | ¿Qué quieres comer? Vamos a comprarlo. | What would you like to eat? We will go and buy it. |
+| dawei | 水果 吧 。 谢谢 你们=les/you ！ | Fruta. ¡Gracias! | Some fruit. Thank you! |
+| liming | 不客气 。 你 多=más/more 休息=descansa/rest ， 我们 下午 见=nos_vemos/see_you ！ | De nada. Descansa mucho, ¡nos vemos en la tarde! | You are welcome. Get plenty of rest, and see you this afternoon! |
+
 ## text health-text
 
 - es: Un hospital grande
@@ -139,3 +196,15 @@ Chinese often does not need “because”, “so” or “and”. The clauses fo
 | 医生=médicos/doctors 有的=unos/some 白天 上班=trabajan/work ， 有的=otros/others 晚上 上班=trabajan/work 。 | Unos médicos trabajan de día y otros de noche. | Some doctors work during the day, others at night. |
 | 很 多=mucha/many 人=gente/people 不 知道=sabe/know 去=ir/go 哪儿 ， 要=necesita/need 问=preguntar/ask 一下 。 | Mucha gente no sabe adónde ir y tiene que preguntar. | Many people do not know where to go and have to ask. |
 | 有些 人=personas/people 没有=no_tienen/don’t_have 大=grave/big 病 ， 看病=ir_al_médico/seeing_a_doctor 后 回=vuelven/go_back 家=casa/home 休息=descansar/rest 。 | Algunas personas no tienen nada grave y, después de la consulta, vuelven a casa a descansar. | Some people are not seriously ill, and after seeing the doctor they go home to rest. |
+
+## text form-text
+
+- es: La hoja del médico
+- en: The doctor’s form
+
+| text | es | en |
+| --- | --- | --- |
+| 名字 ： 大卫 | Nombre: David | Name: David |
+| 男=hombre/male ， 二·十 岁 | Hombre, 20 años | Male, 20 years old |
+| 西班牙·人 ， 大学生 | Español, estudiante universitario | Spanish, university student |
+| 看病=consulta/appointment 时间=hora/time ： 十·月 九 日 上午 | Consulta: 9 de octubre por la mañana | Appointment: October 9, morning |

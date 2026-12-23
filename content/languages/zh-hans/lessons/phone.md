@@ -66,11 +66,11 @@ Answer the phone with 喂. Read the number digit by digit; 1 is usually said yā
 
 ### es
 
-在 delante del verbo dice que la acción está en marcha. 正在 insiste en «justo ahora». Puede terminar en 呢.
+在 delante del verbo dice que la acción está en marcha. 正在 insiste en «justo ahora». Puede terminar en 呢, y 呢 solo también basta.
 
 ### en
 
-在 before the verb says the action is under way. 正在 stresses “right now”. The sentence can end in 呢.
+在 before the verb says the action is under way. 正在 stresses “right now”. The sentence can end in 呢, and 呢 is enough on its own.
 
 | text | es | en |
 | --- | --- | --- |
@@ -78,6 +78,7 @@ Answer the phone with 喂. Read the number digit by digit; 1 is usually said yā
 | 你 在=estás/are 忙=ocupado/busy_with 什么 呢=ahora/now ？ | ¿En qué andas? | What are you busy with? |
 | ~ 妈妈 正在=está/is 打电话 。 | Mamá está hablando por teléfono. | Mom is on the phone. |
 | 我 在=estoy/am 看=mirando/looking 电脑 呢=ahora/now 。 | Estoy mirando la computadora. | I am looking at the computer. |
+| 妈妈 做饭=está_cocinando/cooking 呢=ahora/now 。 | Mamá está cocinando. | Mom is cooking. |
 
 ## rule give-gei
 
@@ -161,3 +162,16 @@ To ask whether something has happened, end with 了吗. Answer with the verb and
 | 玛丽 说=dice/says ： “ 喂 ， 我 没 听见=oí/hear ， 请 再 说=di/say 一下 。 ” | María dice: «¿Bueno? No te oí, dilo otra vez, por favor». | María says, “Hello? I did not hear you, please say it again.” |
 | 房间 里 有=hay/there_are 很 多=mucha/many 人=gente/people 在=están/are 说话=hablando/talking 。 | En la habitación hay mucha gente hablando. | Many people are talking in the room. |
 | 我 去=voy/go 外边 给=a/to 她=ella/her 打电话=llamar/call 。 | Voy afuera a llamarla. | I go outside to call her. |
+
+## text message-text
+
+- es: Un mensaje de Li Ming
+- en: A message from Li Ming
+
+| text | es | en |
+| --- | --- | --- |
+| 玛丽 、 大卫 ， 你们·好 ！ | María, David, ¡hola! | María, David, hello! |
+| 星期·五 晚上 我 想=quiero/would_like_to 请=invitar/invite 你们=los/you 吃 饭 。 | El viernes por la noche los quiero invitar a cenar. | I would like to invite you to dinner on Friday evening. |
+| 饭店 在=está/is_at 大学 前边=enfrente/front ， 我们 六 点 半 见=nos_vemos/meet 。 | El restaurante está enfrente de la universidad; nos vemos a las seis y media. | The restaurant is in front of the university. Let’s meet at six thirty. |
+| 你们 能=pueden/can 来 吗 ？ 请 给=a/to 我=mí/me 打电话=llamen/call 。 | ¿Pueden venir? Llámenme, por favor. | Can you come? Please call me. |
+| 李明 | Li Ming | Li Ming |

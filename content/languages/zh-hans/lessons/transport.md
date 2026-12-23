@@ -160,11 +160,11 @@ Before 车, 上 means “get on” and 下 “get off”. They work for cars, ta
 
 ### es
 
-上课, 开车 y 做饭 ya llevan su objeto dentro: «tener clase», «conducir un auto», «hacer comida». No admiten otro detrás. 了 y la duración van en medio.
+上课, 开车 y 做饭 ya llevan su objeto dentro: «tener clase», «conducir un auto», «hacer comida». No admiten otro detrás. Lo mismo pasa con 下课, 上班, 下班 y 睡觉. 了 y la duración van en medio.
 
 ### en
 
-上课, 开车 and 做饭 already have their object inside: “have class”, “drive a car”, “make food”. They cannot take another one after them. 了 and the duration go in the middle.
+上课, 开车 and 做饭 already have their object inside: “have class”, “drive a car”, “make food”. They cannot take another one after them. 下课, 上班, 下班 and 睡觉 work the same way. 了 and the duration go in the middle.
 
 | text | es | en |
 | --- | --- | --- |
@@ -200,3 +200,15 @@ Before 车, 上 means “get on” and 下 “get off”. They work for cars, ta
 | 早上 车=autos/cars 很 多=muchos/many ， 她 要=necesita/needs 开=conducir/drive 三·十 分钟=minutos/minutes 。 | Por la mañana hay muchos autos y tarda treinta minutos. | There are many cars in the morning, and it takes her thirty minutes. |
 | 今天 她 开=condujo/drove 了=completado/completed 一=una/one 个 小时 ！ | ¡Hoy tardó una hora! | Today it took her an hour! |
 | 晚上 她 八 点 到=llegó/arrived 家=casa/home ， 太 晚 了=énfasis/emphasis ！ | Por la noche llegó a casa a las ocho. ¡Muy tarde! | In the evening she got home at eight. So late! |
+
+## text ticket-text
+
+- es: Un billete de tren
+- en: A train ticket
+
+| text | es | en |
+| --- | --- | --- |
+| 十·月 九 日 ， 星期·五 | Viernes 9 de octubre | Friday, October 9 |
+| 北京 ， 上午 九 点 十 分 开=sale/leaves | Beijing, salida a las 9:10 de la mañana | Beijing, departs 9:10 a.m. |
+| 上海 ， 下午 两 点 到=llega/arrives | Shanghái, llegada a las 2 de la tarde | Shanghai, arrives 2:00 p.m. |
+| 五·百 五·十 元 | 550 yuanes | 550 yuan |

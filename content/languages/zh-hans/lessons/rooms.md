@@ -142,6 +142,24 @@ The place of an action goes before the verb, not at the end. 在 can also go bef
 | 我们 晚上 在=en/at 家=casa/home 吃=comemos/eat 饭 。 | Por la noche comemos en casa. | In the evening we eat at home. |
 | 他 在=en/in 九·月 来=viene/coming 北京 。 | Viene a Beijing en septiembre. | He is coming to Beijing in September. |
 
+## rule where-ne
+
+- es: 呢 al preguntar
+- en: 呢 in questions
+
+### es
+
+Una cosa o persona seguida de 呢 puede preguntar dónde está. Al final de otra pregunta, 呢 la hace más suave.
+
+### en
+
+A thing or person followed by 呢 can ask where it is. At the end of another question, 呢 makes it softer.
+
+| text | es | en |
+| --- | --- | --- |
+| 我=mi/my 的 书 [呢/很/是]=dónde_está/where_is ？ | ¿Y mi libro? | Where is my book? |
+| 妈妈 在=está/is_at 哪儿 呢=suaviza/softener ？ | ¿Dónde estará mamá? | Where could Mom be? |
+
 ## dialogue rooms-dialogue
 
 - es: ¿Dónde está mi libro?

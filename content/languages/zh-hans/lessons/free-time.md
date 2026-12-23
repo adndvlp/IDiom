@@ -44,11 +44,11 @@ review:
 
 ### es
 
-还 añade una cosa más de la misma persona. Con 没 o con 不 significa «todavía».
+还 añade una cosa más de la misma persona. Si otra persona hace lo mismo, se usa 也. Con 没 o con 不, 还 significa «todavía».
 
 ### en
 
-还 adds one more thing about the same person. With 没 or 不 it means “still” or “yet”.
+还 adds one more thing about the same person. If another person does the same, use 也. With 没 or 不, 还 means “still” or “yet”.
 
 | text | es | en |
 | --- | --- | --- |
@@ -56,6 +56,7 @@ review:
 | 你 还=más/else 想=quieres/want_to 吃 什么 ？ | ¿Qué más quieres comer? | What else would you like to eat? |
 | ~ 她 还=todavía/still 没 起床=se_ha_levantado/gotten_up 。 | Todavía no se ha levantado. | She has not gotten up yet. |
 | 她=su/her 男朋友 还=todavía/still 没 来=ha_llegado/come 。 | Su novio todavía no ha llegado. | Her boyfriend is not here yet. |
+| 他 会=sabe/can 唱 歌 ， 我 也 会=sé/can 。 | Él sabe cantar y yo también. | He can sing, and so can I. |
 
 ## rule good-to-hao
 
@@ -166,3 +167,29 @@ HSK 1 and HSK 2 share one list of 100 characters you should be able to write. Yo
 | 比 | bǐ | comparar | compare | verb |  |
 | 过 | guò | pasar | pass; go by | verb |  |
 | 长 | cháng | largo | long | adjective |  |
+
+## text work-rest-text
+
+- es: Trabajar y descansar
+- en: Work and rest
+
+| text | es | en |
+| --- | --- | --- |
+| 我=mi/my 姐姐 是=es/is 医生=doctora ， 在=en/at 一=un/one 个 大 医院 工作=trabaja/works 。 | Mi hermana mayor es doctora y trabaja en un hospital grande. | My older sister is a doctor and works at a big hospital. |
+| 她 早上 七 点 半 上班=entra/starts_work ， 下午 六 点 下班=sale/finishes_work 。 | Entra a las siete y media de la mañana y sale a las seis de la tarde. | She starts work at seven thirty in the morning and finishes at six. |
+| 我 问=pregunto/ask 她=le/her ： “ 你 喜欢=te_gusta 你=tu/your 的 工作=trabajo/job 吗 ？ ” | Le pregunto: «¿Te gusta tu trabajo?». | I ask her, “Do you like your job?” |
+| 她 说=dice/says ： “ 很 喜欢=me_gusta ！ ” | Dice: «¡Me gusta mucho!». | She says, “I love it!” |
+| 下班=trabajo/work 后 ， 她 在=en/at 家=casa/home 听=escucha/listens_to 歌=música/songs 、 看=ve/watches 电视 。 | Después del trabajo escucha música y ve la televisión en casa. | After work, she listens to music and watches television at home. |
+| 星期日 她 不 上班=trabaja/work ， 我们 去=vamos/go 唱 歌 。 | El domingo no trabaja y vamos a cantar. | On Sundays she does not work, and we go singing. |
+
+## text poster-text
+
+- es: En la cartelera
+- en: A movie poster
+
+| text | es | en |
+| --- | --- | --- |
+| 中国=china/Chinese 电影 ： 星期·六 晚上 七 点 半 | Película china: sábado, 7:30 de la noche | Chinese movie: Saturday, 7:30 p.m. |
+| 大学 电影院 ， 二·十 元 | Cine de la universidad, 20 yuanes | University movie theater, 20 yuan |
+| 小朋友=niños/children 十 元 | Niños: 10 yuanes | Children: 10 yuan |
+| 请 早 一点儿 来=vengan/come 。 | Lleguen un poco antes, por favor. | Please come a little early. |

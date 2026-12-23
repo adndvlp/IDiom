@@ -146,3 +146,14 @@ The whole question goes after 知道 and keeps its word order.
 | 前边 有=hay/there_is 一=un/one 个 电影院 ， 后边 有=hay/there_is 一=un/one 个 医院 ， 两 边=lados/sides 都=los_dos/both 是=son/are 书店=librerías/bookstores 。 | Delante hay un cine, detrás hay un hospital y a los dos lados hay librerías. | In front there is a movie theater, behind there is a hospital, and there are bookstores on both sides. |
 | 三 天=días/days 前=hace/ago ， 我 在=en/at 这边 找=busqué/looked_for 饭店 。 | Hace tres días busqué un restaurante por aquí. | Three days ago I looked for a restaurant around here. |
 | 现在 我 知道=sé/know ： 好=buenos/good 饭店=restaurantes/restaurants 都 在=están/are_at 那边 ！ | Ahora ya lo sé: ¡los buenos restaurantes están todos por allí! | Now I know: the good restaurants are all over there! |
+
+## text signs-text
+
+- es: Carteles
+- en: Signs
+
+| text | es | en |
+| --- | --- | --- |
+| 医院 ： 前边 | Hospital: adelante | Hospital: ahead |
+| 大学 书店 ： 那边 | Librería de la universidad: por allá | University bookstore: that way |
+| 今天 休息=cerrado/closed | Hoy, cerrado | Closed today |

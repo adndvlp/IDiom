@@ -185,3 +185,26 @@ With 了 after them, 多 and 少 are verbs: 多了 says there is too much of som
 | 超市 的 东西=cosas/things 很 多=muchas/many ， 也 很 便宜=baratas/cheap 。 | En el supermercado hay de todo y es barato. | The supermarket has lots of things, and they are cheap too. |
 | 我 和 妈妈 都=los_dos/both 喜欢=nos_gusta 去 超市 。 | A mi mamá y a mí nos gusta ir al supermercado. | My mom and I both like going to the supermarket. |
 | 那=esa/that 家=local/business 店 星期日 休息=cierra/closes ， 我们 去=vamos/go 超市 买 东西=cosas/things 。 | La tienda cierra los domingos, así que compramos en el supermercado. | That store is closed on Sundays, so we shop at the supermarket. |
+
+## text menu-text
+
+- es: La carta
+- en: The menu
+
+| text | es | en |
+| --- | --- | --- |
+| 包子=bollo_relleno/stuffed_bun ： 一=uno/one 个 三 元 | Bollo relleno: 3 yuanes cada uno | Stuffed bun: 3 yuan each |
+| 饺子 ： 二·十 元 | Empanadillas: 20 yuanes | Dumplings: 20 yuan |
+| 面条儿 ： 十·八 元 | Fideos: 18 yuanes | Noodles: 18 yuan |
+| 茶 ： 一=una/one 杯=taza/cup 十 元 | Té: 10 yuanes la taza | Tea: 10 yuan a cup |
+
+## text label-text
+
+- es: Precios y fecha en el supermercado
+- en: Prices and a date at the supermarket
+
+| text | es | en |
+| --- | --- | --- |
+| 鸡蛋=huevos/eggs ： 十 个 十·五 元 | Huevos: 15 yuanes los diez | Eggs: 15 yuan for ten |
+| 牛奶 ： 九 元 | Leche: 9 yuanes | Milk: 9 yuan |
+| 十·月 八 日 | 8 de octubre | October 8 |
