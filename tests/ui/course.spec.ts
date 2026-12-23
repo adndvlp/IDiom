@@ -106,6 +106,15 @@ test('la práctica de la lección se responde sin escribir', async ({page}) => {
   await expect(dialog.getByText('Respuesta aceptada.')).toBeVisible();
 });
 
+for (const path of ['', 'en/', 'apuntes/zh-hans/', 'en/apuntes/zh-hans/', 'en/apuntes/zh-hans/restaurant/restaurant-dialogue/']) {
+  production(`React conserva el HTML servido en /IDiom/${path}`, async ({page}) => {
+    const errors = hydrationErrors(page);
+    expect((await page.goto(`/IDiom/${path}`))!.status()).toBe(200);
+    await hydrated(page);
+    expect(errors).toEqual([]);
+  });
+}
+
 const {levels} = JSON.parse(readFileSync('content/languages/zh-hans/course.json', 'utf8')) as
   {levels: {units: {lessons: string[]}[]}[]};
 

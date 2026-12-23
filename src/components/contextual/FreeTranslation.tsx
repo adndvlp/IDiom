@@ -37,8 +37,9 @@ export default function FreeTranslation({active, studied, composing}: {
   ])).filter(Boolean);
   const names = typeof Intl.DisplayNames === 'function' ? new Intl.DisplayNames([locale], {type: 'language'}) : undefined;
   const languageName = (tag: string) => names?.of(tag) ?? tag;
+  // Language names vary between browsers. A mismatch would make React rebuild the whole page, so it keeps the served name.
   const languageOptions = <><option value="">{text.select}</option>
-    {languages.map((tag) => <option value={tag} key={tag}>{languageName(tag)}</option>)}
+    {languages.map((tag) => <option value={tag} key={tag} suppressHydrationWarning>{languageName(tag)}</option>)}
   </>;
 
   function changeDirection(source: string, target: string) {
