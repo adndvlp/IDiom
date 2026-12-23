@@ -59,6 +59,11 @@
           "id": "people",
           "label": {"es": "Personas", "en": "People"},
           "lessons": ["introductions", "appearance", "childhood"]
+        },
+        {
+          "id": "study-free-time",
+          "label": {"es": "Estudio y tiempo libre", "en": "Study and free time"},
+          "lessons": ["new-term", "reasons", "sports", "exams"]
         }
       ]
     },
