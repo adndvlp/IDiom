@@ -216,6 +216,21 @@ To say how often, the period comes first and the number of times goes after the 
 | dawei | 安娜 ！ 我 等·了=completado/completed 三·十 分钟=minutos/minutes 了 ， 我=mi/my 的 鱼 在=está/is 哪儿 ？ | ¡Anna! Llevo treinta minutos esperando, ¿dónde está mi pescado? | Anna! I have been waiting for thirty minutes. Where is my fish? |
 | anna | 在=está/is 我 这儿 。 你=tu/your 的 鱼 也 走·错 路 了 ！ | Aquí, conmigo. ¡Tu pescado también se equivocó de camino! | Right here with me. Your fish went the wrong way too! |
 
+## dialogue who-cooks
+
+- es: ¿Sabes cocinar?
+- en: Can you cook?
+
+| who | text | es | en |
+| --- | --- | --- | --- |
+| liming | 安娜 ， 你 觉得=te_parece/think 中国 菜=comida/food 怎么样 ？ | Anna, ¿qué te parece la comida china? | Anna, what do you think of Chinese food? |
+| anna | 很 好吃 ， 我 最 爱=me_encanta/love 吃 面条儿 。 你 会 做饭 吗 ？ | Muy rica, y lo que más me gusta son los fideos. ¿Tú sabes cocinar? | It is very good, and I love noodles most of all. Can you cook? |
+| liming | 会 一点儿 。 我 做 鱼 做 得 还=bastante/fairly 可以=bien/OK 。 | Un poco. El pescado no me queda mal. | A little. My fish is not bad. |
+| anna | 你 常 自己 做 吗 ？ | ¿Cocinas a menudo? | Do you often cook? |
+| liming | 一=una/a 个 星期 做 一 次 。 奶奶 做饭 做 得 比 我 好 多=mucho/much 了=énfasis/emphasis ！ | Una vez por semana. ¡Mi abuela cocina muchísimo mejor que yo! | Once a week. Grandma cooks much better than I do! |
+| anna | 那=entonces/then 我 可以 跟=con/from 她 学=aprender/learn 做 饺子 吗 ？ 没有=sin/without 肉 的=enlace/link ！ | ¿Entonces puedo aprender con ella a hacer empanadillas? ¡Sin carne! | Then can I learn to make dumplings from her? The kind without meat! |
+| liming | 可以 ！ 奶奶 爱=le_encanta/loves 教=enseñar/teaching 人=gente/people ， 也 爱=le_encanta/loves 看=ver/watching 大家 吃 ！ | ¡Claro! A mi abuela le encanta enseñar, ¡y también ver comer a todos! | Sure! Grandma loves teaching people, and she loves watching everyone eat too! |
+
 ## text tea-shop
 
 - es: Carta de una casa de té

@@ -148,6 +148,8 @@ When we already know that something happened, and the point is when, where, how 
 | --- | --- | --- |
 | 今天 阴 ， 可能 有=hay/there_is 雨 。 | Hoy está nublado, quizás llueva. | It is cloudy today, and it may rain. |
 | 天=cielo/sky [晴/坏/住] 了 ， 我们 出去 玩 吧 ！ | Ya se despejó, ¡salgamos a pasear! | The sky has cleared. Let’s go out! |
+| 你 最 喜欢 什么 天气 ？ | ¿Qué tiempo te gusta más? | What kind of weather do you like best? |
+| 晴·天=día/day ， 不 太 冷 ， 也 不 太 热 。 | Los días despejados, ni muy fríos ni muy calurosos. | Clear days, not too cold and not too hot. |
 
 ## rule more-than-two-hours
 

@@ -156,6 +156,10 @@ The direction and the point of view come together after the verb: 跑出去 is t
 | 猫 从 房间 里 跑 [出去/起来/上来] 了 。 | El gato salió corriendo de la habitación. | The cat ran out of the room. |
 | 你 看 ， 她 走 过来 了 ！ | ¡Mira, viene hacia acá! | Look, she is walking over here! |
 | 你=tu/your 的 手机 我 拿=traído/brought 上来 了 。 | Ya te subí el celular. | I have brought your phone up. |
+| 下雨 了=ya/now ， 快=rápido/quickly 跑 进去 ！ | Está lloviendo, ¡entra corriendo! | It is raining. Run inside, quick! |
+| 三 楼=piso/floor 不 高=alto/high ， 我们 走 上去 吧 。 | El tercer piso no está muy alto, subamos a pie. | The third floor is not that high. Let’s walk up. |
+| 猫 在=está/is 桌子 上 ， 不 想=quiere/want_to 跳=saltar/jump 下来 。 | El gato está en la mesa y no quiere bajar de un salto. | The cat is on the table, and it does not want to jump down. |
+| 没有=ya_no_hay/there_is_no 公交车 了=ya/anymore ， 我们 走 回去 吧 。 | Ya no hay autobuses, volvamos a pie. | There are no more buses. Let’s walk back. |
 
 ## rule qilai
 
