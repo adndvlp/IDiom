@@ -158,4 +158,4 @@ To ask whether something has happened, end with 了吗. Answer with the verb and
 | 现在 我 给=a/to 朋友·们 打电话=llamo/call 。 | Ahora llamo a mis amigos. | Now I call my friends. |
 | 玛丽 说=dice/says ： “ 喂 ， 我 没 听见=oí/hear ， 请 再 说=di/say 一下 。 ” | María dice: «¿Bueno? No te oí, dilo otra vez, por favor». | María says, “Hello? I did not hear you, please say it again.” |
 | 房间 里 有=hay/there_are 很 多=mucha/many 人=gente/people 在=están/are 说话=hablando/talking 。 | En la habitación hay mucha gente hablando. | Many people are talking in the room. |
-| 我 去=voy/go 外边 给=a/to 她=ella/her 打电话=llamar/call 。 | Salgo fuera para llamarla. | I go outside to call her. |
+| 我 去=voy/go 外边 给=a/to 她=ella/her 打电话=llamar/call 。 | Voy afuera a llamarla. | I go outside to call her. |

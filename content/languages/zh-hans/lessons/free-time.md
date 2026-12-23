@@ -92,7 +92,7 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 小朋友·们 在=están/are 外边 玩=jugando/playing 。 | Los niños están jugando fuera. | The children are playing outside. |
+| 小朋友·们 在=están/are 外边 玩=jugando/playing 。 | Los niños están jugando afuera. | The children are playing outside. |
 | 小=joven/young 王 ， 你 有=tienes 女朋友 吗 ？ | Wang, ¿tienes novia? | Wang, do you have a girlfriend? |
 | 小朋友 ， 你 几 岁 ？ | Pequeño, ¿cuántos años tienes? | How old are you, little one? |
 

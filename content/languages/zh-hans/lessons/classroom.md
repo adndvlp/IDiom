@@ -39,7 +39,7 @@ review:
 | 一下 | yí·xià | un momento; una vez | for a moment; a bit | numeral | 一=uno/one 下=vez/time |
 | 大学生 | dà·xué·shēng | estudiante universitario | university student | noun | 大=grande/big 学=estudio/study 生=alumno/student |
 | 中学生 | zhōng·xué·shēng | estudiante de secundaria | secondary school student | noun | 中=medio/middle 学=estudio/study 生=alumno/student |
-| 小学生 | xiǎo·xué·shēng | alumno de primaria | primary school pupil | noun | 小=pequeño/small 学=estudio/study 生=alumno/pupil |
+| 小学生 | xiǎo·xué·shēng | alumno de primaria | elementary school student | noun | 小=pequeño/small 学=estudio/study 生=alumno/student |
 
 ## rule a-moment-yixia
 
@@ -115,7 +115,7 @@ review:
 | 我 是=soy/am 大学生 ， 我 学=estudio 中文 。 | Soy universitaria y estudio chino. | I am a university student, and I study Chinese. |
 | 弟弟 是=es/is 中学生 ， 他 在=en/at 家=casa/home 学习=estudia/studies 。 | Mi hermano menor está en secundaria y estudia en casa. | My younger brother is in secondary school and studies at home. |
 | 我们=nuestro/our 大学 有=hay/there_are 很 多=muchos/many 外·国 学生=estudiantes/students 。 | En nuestra universidad hay muchos estudiantes extranjeros. | There are many foreign students at our university. |
-| 她=su/her 女儿 是=es/is 小学生 ， 很 喜欢=le_gusta/likes 读书 。 | Su hija está en primaria y le gusta mucho leer. | Her daughter is in primary school and loves reading. |
+| 她=su/her 女儿 是=es/is 小学生 ， 很 喜欢=le_gusta/likes 读书 。 | Su hija está en primaria y le gusta mucho leer. | Her daughter is in elementary school and loves reading. |
 
 ## dialogue classroom-dialogue
 
@@ -140,7 +140,7 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 我=mi/my 家=familia 有=hay/there_are 一=un/one 个 大学生 、 一=un/one 个 中学生 和 一=un/one 个 小学生 。 | En mi familia hay un universitario, uno de secundaria y otra de primaria. | In my family there is one university student, one secondary school student and one primary school pupil. |
+| 我=mi/my 家=familia 有=hay/there_are 一=un/one 个 大学生 、 一=un/one 个 中学生 和 一=un/one 个 小学生 。 | En mi familia hay un universitario, uno de secundaria y otra de primaria. | In my family there is one university student, one secondary school student and one elementary school student. |
 | 哥哥 学习=estudia/studies 很 忙 ， 晚上 十·二 点 睡觉=se_acuesta/goes_to_bed 。 | Mi hermano mayor está muy ocupado con los estudios y se acuesta a las doce. | My older brother is busy with his studies and goes to bed at twelve. |
 | 弟弟 的 中学 在=está/is_at 医院 后边 。 | La secundaria de mi hermano menor está detrás del hospital. | My younger brother’s secondary school is behind the hospital. |
 | 妹妹 会=sabe/can 写 五·十 个 汉字=caracteres/characters 。 | Mi hermana menor sabe escribir cincuenta caracteres. | My younger sister can write fifty Chinese characters. |

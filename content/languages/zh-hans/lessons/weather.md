@@ -123,7 +123,7 @@ Animals are counted with 只. To refer to them use 它, or 它们 for several.
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| mali | 李明 ， 外边 天气 怎么样 ？ | Li Ming, ¿qué tiempo hace fuera? | Li Ming, what is the weather like outside? |
+| mali | 李明 ， 外边 天气 怎么样 ？ | Li Ming, ¿qué tiempo hace afuera? | Li Ming, what is the weather like outside? |
 | liming | 有点儿 冷 ， 雨 很 大=fuerte/heavy 。 | Hace un poco de frío y llueve mucho. | It is a bit cold and raining hard. |
 | mali | 你 看=mira/look ， 那儿 有=hay/there_is 一=un/one 只 小 猫 ！ | Mira, ¡allí hay un gatito! | Look, there is a kitten over there! |
 | liming | 它 没有=no_tiene/does_not_have 家=casa/home 吗 ？ | ¿No tiene casa? | Does it not have a home? |

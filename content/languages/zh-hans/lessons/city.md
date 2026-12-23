@@ -30,17 +30,17 @@ review:
 | 电影院 | diànyǐng·yuàn | cine | movie theater | noun | 电影=película/movie 院=sala/hall |
 | 大学 | dà·xué | universidad | university | noun | 大=grande/big 学=estudio/study |
 | 中学 | zhōng·xué | escuela secundaria | secondary school | noun | 中=medio/middle 学=estudio/study |
-| 小学 | xiǎo·xué | escuela primaria | primary school | noun | 小=pequeño/small 学=estudio/study |
+| 小学 | xiǎo·xué | escuela primaria | elementary school | noun | 小=pequeño/small 学=estudio/study |
 | 前 | qián | antes; delante | before; in front | noun |  |
 | 后 | hòu | después; detrás | after; behind | noun |  |
 | 外 | wài | fuera | outside | noun |  |
 | 边 | biān | lado | side | noun |  |
-| 外边 | wàibian | fuera | outside | noun |  |
+| 外边 | wàibian | afuera | outside | noun |  |
 | 这边 | zhè·biān | por aquí | this way; over here | pronoun | 这=este/this 边=lado/side |
 | 那边 | nà·biān | por allí | that way; over there | pronoun | 那=ese/that 边=lado/side |
 | +前边 | qiánbian | delante | in front | noun |  |
 | +后边 | hòubian | detrás | behind | noun |  |
-| +里边 | lǐbian | dentro | inside | noun |  |
+| +里边 | lǐbian | adentro | inside | noun |  |
 | 找 | zhǎo | buscar | look for | verb |  |
 | 知道 | zhīdào | saber | know | verb |  |
 | 看 | kàn | ver; mirar; leer | look; watch; read | verb |  |
@@ -52,7 +52,7 @@ review:
 
 ### es
 
-边 significa «lado» y forma palabras de lugar: 前边, delante; 后边, detrás; 里边, dentro; 外边, fuera. Van detrás del sitio que sirve de referencia.
+边 significa «lado» y forma palabras de lugar: 前边, delante; 后边, detrás; 里边, adentro; 外边, afuera. Van detrás del sitio que sirve de referencia.
 
 ### en
 
@@ -61,7 +61,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 书店 在=está/is_at 大学 [后边/书店/看] 。 | La librería está detrás de la universidad. | The bookstore is behind the university. |
-| ~ 孩子·们 在=están/are_at 外边 。 | Los niños están fuera. | The children are outside. |
+| ~ 孩子·们 在=están/are_at 外边 。 | Los niños están afuera. | The children are outside. |
 | 学校 两 边=lados/sides 都=los_dos/both 有=hay/there_are 商店=tiendas/stores 。 | Hay tiendas a los dos lados de la escuela. | There are stores on both sides of the school. |
 | 大学 外 有=hay/there_are 很 多=muchos/many 饭店=restaurantes/restaurants 。 | Fuera de la universidad hay muchos restaurantes. | There are many restaurants outside the university. |
 
@@ -81,7 +81,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 医院 前边 [是/在/看]=está/is 电影院 。 | Delante del hospital está el cine. | In front of the hospital is the movie theater. |
-| 这边 是=está/is 小学 ， 那边 是=está/is 中学 。 | Por aquí está la primaria y por allí, la secundaria. | Over here is the primary school, and over there is the secondary school. |
+| 这边 是=está/is 小学 ， 那边 是=está/is 中学 。 | Por aquí está la primaria y por allí, la secundaria. | Over here is the elementary school, and over there is the secondary school. |
 
 ## rule know-question
 
@@ -130,9 +130,9 @@ The whole question goes after 知道 and keeps its word order.
 | dawei | 请问 ， 您 知道=sabe 书店 在=está/is_at 哪儿 吗 ？ | Disculpe, ¿sabe dónde está la librería? | Excuse me, do you know where the bookstore is? |
 | passerby | 你 找=buscas 哪个 书店 ？ | ¿Qué librería buscas? | Which bookstore are you looking for? |
 | dawei | 我 找=busco 大学 的 书店 。 | Busco la librería de la universidad. | I am looking for the university bookstore. |
-| passerby | 你 看=mira/look ， 那边 是=está/is 小学 ， 小学 后边 是=está/is 大学 。 | Mira, allí está la primaria, y detrás de la primaria está la universidad. | Look, over there is the primary school, and behind it is the university. |
+| passerby | 你 看=mira/look ， 那边 是=está/is 小学 ， 小学 后边 是=está/is 大学 。 | Mira, allí está la primaria, y detrás de la primaria está la universidad. | Look, over there is the elementary school, and behind it is the university. |
 | dawei | 书店 在=está/is_at 大学 里 吗 ？ | ¿La librería está dentro de la universidad? | Is the bookstore inside the university? |
-| passerby | 不 在=está/is_at 里边 ， 在=está/is_at 外边 。 | No está dentro, está fuera. | It is not inside, it is outside. |
+| passerby | 不 在=está/is_at 里边 ， 在=está/is_at 外边 。 | No está adentro, está afuera. | It is not inside, it is outside. |
 | dawei | 谢谢 您=a_usted/you ！ | ¡Gracias! (de usted) | Thank you! (polite) |
 
 ## text city-text

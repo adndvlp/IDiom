@@ -119,7 +119,7 @@ Chinese often does not need “because”, “so” or “and”. The clauses fo
 | --- | --- | --- | --- |
 | doctor | 你好 ， 你 怎么=qué/what 了=pasa/happened ？ | Hola, ¿qué te pasa? | Hello, what is the matter? |
 | dawei | 医生=doctora ， 我 生病=enfermé/am_sick 了=ya/now ， 觉得=me_siento/feel 很 冷 。 | Doctora, estoy enfermo y tengo mucho frío. | Doctor, I am sick, and I feel very cold. |
-| doctor | 你 今天 吃=comiste/eat 东西=algo/something 了=ya/yet 吗 ？ | ¿Has comido algo hoy? | Have you eaten anything today? |
+| doctor | 你 今天 吃=comiste/eat 东西=algo/something 了=ya/yet 吗 ？ | ¿Comiste algo hoy? | Have you eaten anything today? |
 | dawei | 没有=no/no 。 我 不 想=quiero/want_to 吃 。 | No. No tengo ganas. | No. I do not feel like eating. |
 | doctor | 没事 ， 是=es/is 小=pequeña/small 病 。 你 要=debes/should 多=más/more 喝 水 。 | No es nada grave. Tienes que beber mucha agua. | It is nothing serious. You should drink a lot of water. |
 | dawei | 我 明天 可以=puedo/may 去 上课=clase/class 吗 ？ | ¿Puedo ir a clase mañana? | May I go to class tomorrow? |
