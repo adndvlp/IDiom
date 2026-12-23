@@ -1,8 +1,0 @@
-{
-  "exampleId": "echo-possessive",
-  "locale": "es",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Dos respuestas a una pregunta",
-  "explanation": "La primera línea es la pregunta. Según el caso, se responde 有 o 没有. Las dos últimas líneas son respuestas alternativas."
-}

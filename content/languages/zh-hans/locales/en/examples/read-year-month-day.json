@@ -1,8 +1,0 @@
-{
-  "exampleId": "read-year-month-day",
-  "locale": "en",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Reading a calendar date",
-  "explanation": "Read 二〇二六 one digit at a time. Then find the month and day. 日 and 号 mark the day of the month in these two forms. 星期一 names Monday."
-}

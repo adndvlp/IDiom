@@ -1,8 +1,0 @@
-{
-  "exampleId": "current-location-residence",
-  "locale": "en",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Location and residence",
-  "explanation": "I’m in Beijing gives the person’s location. I live in Beijing describes where the person resides."
-}

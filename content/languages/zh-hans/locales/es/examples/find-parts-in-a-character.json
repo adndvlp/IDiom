@@ -1,8 +1,0 @@
-{
-  "exampleId": "find-parts-in-a-character",
-  "locale": "es",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Identificar piezas",
-  "explanation": "Localiza 亻 y 木 en 休, dos formas de 木 en 林 y 口 dentro de 问. Después compara la parte izquierda de 妈 con la de 吗."
-}

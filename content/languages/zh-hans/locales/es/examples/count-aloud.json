@@ -1,8 +1,0 @@
-{
-  "exampleId": "count-aloud",
-  "locale": "es",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Cuenta de cero a diez",
-  "explanation": "Lee los números en orden. Luego elige tres caracteres de la tabla y di cuánto vale cada uno."
-}

@@ -1,8 +1,0 @@
-{
-  "exampleId": "read-identifiers-as-digits",
-  "locale": "es",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Leer una extensión y una habitación",
-  "explanation": "En la extensión, lee 1, 0 y 6 por separado. En el número de habitación, conserva el cero. Para la cantidad 106, lee 一百零六."
-}

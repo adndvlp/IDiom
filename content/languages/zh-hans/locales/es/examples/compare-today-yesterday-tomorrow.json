@@ -1,8 +1,0 @@
-{
-  "exampleId": "compare-today-yesterday-tomorrow",
-  "locale": "es",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Mover el marco temporal",
-  "explanation": "Identifica 昨天, 今天 y 明天. En 明天我在学校, el tiempo abre el enunciado. En 我们明天去北京, va después del sujeto."
-}

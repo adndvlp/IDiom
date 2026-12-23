@@ -1,8 +1,0 @@
-{
-  "exampleId": "same-role-different-person",
-  "locale": "es",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Un cargo compartido y dos palabras que sí distinguen",
-  "explanation": "Subraya 老师 en los dos enunciados. La palabra permanece igual. En 男人 y 女人, 男 y 女 cambian la información sobre la persona."
-}

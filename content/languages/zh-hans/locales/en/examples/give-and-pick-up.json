@@ -1,8 +1,0 @@
-{
-  "exampleId": "give-and-pick-up",
-  "locale": "en",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Handing over a book and picking it up",
-  "explanation": "In 给她一本书, 她 receives the book and 一本书 is what is given. In 拿那本书, 那本书 is what gets picked up."
-}

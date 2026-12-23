@@ -1,8 +1,0 @@
-{
-  "exampleId": "count-volumes",
-  "locale": "en",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Counting books",
-  "explanation": "Find 本 immediately before 书. In the last sentence, 有 expresses possession and 两本书 tells you what is possessed."
-}

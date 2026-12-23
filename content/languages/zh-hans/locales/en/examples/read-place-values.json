@@ -1,8 +1,0 @@
-{
-  "exampleId": "read-place-values",
-  "locale": "en",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Finding the missing places",
-  "explanation": "一百零六 skips the tens place. 两千零八 skips hundreds and tens. In 一万零三, a single 零 signals the jump from 万 to the ones place."
-}

@@ -1,8 +1,0 @@
-{
-  "exampleId": "read-identifiers-as-digits",
-  "locale": "en",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Reading an extension and a room number",
-  "explanation": "Read the extension as 1, 0 and 6 separately. Keep the zero in the room number. For the quantity 106, read 一百零六."
-}

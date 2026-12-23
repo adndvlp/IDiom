@@ -1,8 +1,0 @@
-{
-  "exampleId": "recognise-book-colours",
-  "locale": "en",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Reading the colours of two covers",
-  "explanation": "Find 红 and 蓝 in 红色的书 and 蓝色的书. 色 indicates that the description is about colour. Then read 白, 黑 and 绿."
-}

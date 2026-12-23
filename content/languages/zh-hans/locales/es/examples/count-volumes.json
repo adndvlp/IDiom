@@ -1,8 +1,0 @@
-{
-  "exampleId": "count-volumes",
-  "locale": "es",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Contar libros",
-  "explanation": "Encuentra 本 justo antes de 书. En la oración final, 有 indica posesión y 两本书 dice qué se posee."
-}

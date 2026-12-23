@@ -1,8 +1,0 @@
-{
-  "exampleId": "count-people-and-students",
-  "locale": "en",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Counting people",
-  "explanation": "The number changes from 两 to 六. 个 stays in place because both phrases count people."
-}

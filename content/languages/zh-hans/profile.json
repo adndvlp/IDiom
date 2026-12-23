@@ -10,24 +10,7 @@
     "pinyin"
   ],
   "status": "published",
-  "groupOrder": [
-    "hello-world",
-    "script-sounds",
-    "pronouns",
-    "verbs",
-    "nouns",
-    "numbers-quantity",
-    "sentences",
-    "polarity-questions",
-    "adjectives",
-    "adverbs",
-    "determiners",
-    "adpositions",
-    "conjunctions",
-    "interjections",
-    "tense-aspect-mood",
-    "dialogues"
-  ],
+  "groupOrder": [],
   "availableLocales": [
     "es",
     "en"

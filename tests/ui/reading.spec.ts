@@ -12,16 +12,16 @@ const texts = (block: Locator, layer: string) => cells(block, layer).allTextCont
 
 production('la ficha muestra cada expresión centrada: traducción, original, lectura y glosa con un color por columna', async ({page}) => {
   await page.setViewportSize({width: 360, height: 800});
-  await page.goto('/IDiom/apuntes/zh-hans/hello-world/hello/');
+  await page.goto('/IDiom/apuntes/zh-hans/greetings/hello/');
   const main = page.getByRole('main');
-  await expect(main.getByRole('heading', {level: 1, name: 'Saludar: 你好 y 您好'})).toHaveCount(1);
-  await expect(main.locator('.idiom-block')).toHaveCount(3);
-  const block = main.locator('#expression-ni-hao');
+  await expect(main.getByRole('heading', {level: 1, name: 'Persona + 好'})).toBeVisible();
+  await expect(main.locator('.idiom-block')).toHaveCount(4);
+  const block = main.locator('.idiom-block').nth(1);
   const translation = block.locator('.idiom-block-translation');
-  await expect(translation).toHaveText('Hola.');
-  expect(await texts(block, 'original')).toEqual(['你', '好']);
-  expect(await texts(block, 'reading')).toEqual(['nǐ', 'hǎo']);
-  expect(await texts(block, 'gloss')).toEqual(['tú', 'bien / bueno']);
+  await expect(translation).toHaveText('¡Hola, profesor!');
+  expect(await texts(block, 'original')).toEqual(['老师', '好', '！']);
+  expect(await texts(block, 'reading')).toEqual(['lǎoshī', 'hǎo']);
+  expect(await texts(block, 'gloss')).toEqual(['profesor', 'bien']);
   await expect(cells(block, 'original').first()).toHaveAttribute('lang', 'zh-Hans');
   const box = async (locator: Locator) => (await locator.boundingBox())!;
   const center = ({x, width}: {x: number; width: number}) => x + width / 2;
@@ -45,7 +45,7 @@ production('la ficha muestra cada expresión centrada: traducción, original, le
   const original = await box(block.locator('.idiom-block-align'));
   expect(Math.abs(center(original) - center(article))).toBeLessThanOrEqual(2);
   expect(await translation.evaluate((element) => parseFloat(getComputedStyle(element).fontSize))).toBeGreaterThanOrEqual(28);
-  for (const text of ['你好 es un saludo general', 'Notas', 'Fuentes', 'Ejemplos', 'Para recordar', 'Lecturas', 'Traducción natural']) {
+  for (const text of ['Notas', 'Fuentes', 'Ejemplos', 'Para recordar', 'Lecturas', 'Traducción natural']) {
     await expect(main.getByText(text)).toHaveCount(0);
   }
   const icon = await box(block.getByRole('button', {name: /^Escuchar/}).locator('svg'));

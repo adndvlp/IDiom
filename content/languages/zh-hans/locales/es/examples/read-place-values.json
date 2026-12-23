@@ -1,8 +1,0 @@
-{
-  "exampleId": "read-place-values",
-  "locale": "es",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Encontrar las posiciones que faltan",
-  "explanation": "En 一百零六 falta la decena. En 两千零八 faltan cientos y decenas. En 一万零三, un solo 零 anuncia el salto desde 万 hasta las unidades."
-}

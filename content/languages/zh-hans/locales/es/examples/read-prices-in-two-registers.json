@@ -1,8 +1,0 @@
-{
-  "exampleId": "read-prices-in-two-registers",
-  "locale": "es",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Dos maneras de decir el mismo precio",
-  "explanation": "En 三元五角 y 三块五毛, localiza tres yuanes y cinco décimas. 六分 expresa seis centésimas de yuan."
-}

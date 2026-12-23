@@ -1,8 +1,0 @@
-{
-  "exampleId": "say-a-language-or-content",
-  "locale": "es",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Una lengua y el contenido de lo dicho",
-  "explanation": "La primera frase nombra la lengua. En la segunda, 什么 pide el contenido de lo que se dice. El tono de voz influye en cómo se percibe la pregunta."
-}

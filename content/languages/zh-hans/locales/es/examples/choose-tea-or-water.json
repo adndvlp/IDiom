@@ -1,8 +1,0 @@
-{
-  "exampleId": "choose-tea-or-water",
-  "locale": "es",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Elegir entre dos opciones",
-  "explanation": "En 你喝茶还是喝水, puedes responder 我喝水. En 你喝茶吗, la pregunta pide confirmar si la persona toma té."
-}

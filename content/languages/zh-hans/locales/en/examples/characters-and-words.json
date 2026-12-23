@@ -1,8 +1,0 @@
-{
-  "exampleId": "characters-and-words",
-  "locale": "en",
-  "status": "draft",
-  "sourceRevision": 1,
-  "title": "Counting characters and words",
-  "explanation": "人 is one character and is also a word here. 老师 has two characters and is learned as one word. 我是学生 has four characters and can be read as three words."
-}
