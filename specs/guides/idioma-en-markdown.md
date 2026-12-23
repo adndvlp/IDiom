@@ -1,5 +1,7 @@
 # Un idioma en dos archivos Markdown
 
+Esta guía sirve para fichas sueltas. Un curso por niveles, como el de mandarín, se escribe con `course.json` y un archivo por lección, según el [contrato del curso](../core/course-contract-sdd.md).
+
 Para empezar, copia la [plantilla](plantilla-idioma/). Contiene un borrador de portugués para practicar el formato. Puedes verificarlo desde la raíz de IDiom sin incorporarlo al catálogo.
 
 ```sh

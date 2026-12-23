@@ -13,6 +13,7 @@ Elige un solo perfil por idioma. Las [fichas compactas](idioma-en-markdown.md) p
 | `locales/<locale>/ui.json` | Diccionario opcional de mensajes de interfaz. |
 | `languages/<id>/idioma.md` o `languages/<id>/profile.json` | Perfil del idioma. El Markdown necesita `tag`, `groupOrder` y `availableLocales`. Admite fuentes en `sources`. |
 | `languages/<id>/fichas/<group>/<card>.md` | Ficha con originales, traducciones y explicaciones. El nombre fija el ID. [Plantilla](plantilla-idioma/fichas/hello-world/saludo.md). |
+| `languages/<id>/course.json`, `languages/<id>/lessons/<lesson>.md` | Curso por niveles. `course.json` fija niveles, unidades, orden de lecciones, hablantes y fichas retiradas. Cada lección reúne sus palabras, fichas, frases y diálogos en un archivo. Un idioma con curso deja vacío `groupOrder` y no usa `fichas/` ni `groups/`. [Contrato del curso](../core/course-contract-sdd.md). |
 | `languages/<id>/{groups,concepts,mappings,sources,audio}.json` | Arreglos opcionales. Un grupo local tiene ID y orden. Un concepto local usa `languageId/groupId/conceptId`. Un mapeo declara su relación y las fichas que le corresponden. |
 | `languages/<id>/groups/<group>/<card>.md` | Frontmatter YAML con metadatos de ficha. Escribe las explicaciones en su archivo localizado. |
 | `languages/<id>/expressions/<id>.json`, `examples/<id>.json` | Un registro por archivo. Los ejemplos referencian expresiones por ID. |
@@ -63,7 +64,7 @@ Por defecto, `src/generated/content/` recibe `manifest.json` con rutas, catálog
 
 ## Verificación del piloto P11
 
-La entrega de mandarín usa el perfil `zh-hans`, la escritura simplificada `zh-Hans` y la variante de voz `zh-CN`. Todas las fichas publicadas del bloque inicial deben tener ficha y expresiones vigentes y revisadas en español e inglés. La revisión puede hacerse con IA y lo indica en `review.reviewer` ([ADR 0014](../adrs/0014-revision-con-ia-y-voz-del-dispositivo.md)). El equipo editorial entrega el SDD particular y el bloque coherente de consulta. El audio es la voz del dispositivo, sin archivos.
+La entrega de mandarín usa el perfil `zh-hans`, la escritura simplificada `zh-Hans` y la variante de voz `zh-CN`. Todas las fichas publicadas del curso deben tener ficha y expresiones vigentes y revisadas en español e inglés. La revisión puede hacerse con IA y lo indica en `review.reviewer` ([ADR 0014](../adrs/0014-revision-con-ia-y-voz-del-dispositivo.md)). El equipo editorial entrega el SDD particular y el bloque coherente de consulta. El audio es la voz del dispositivo, sin archivos.
 
 Las grabaciones son opcionales. Si la entrega las incluye, `publication.json` usa `version: 1` y contiene `audioSamples`. Su campo `expression` identifica un audio asociado a una expresión principal de una ficha publicada. `phrase` identifica `exampleId` y `audioId`, vinculados a una expresión del ejemplo publicado. `contrast` enumera los IDs de audio que cubren el contraste revisado. Todos los archivos deben estar declarados en `audio.json` y formar parte del contenido publicable. La revisión lingüística acredita qué expresión, frase y contraste representan las grabaciones.
 

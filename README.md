@@ -21,6 +21,8 @@ La interfaz sigue el tema del dispositivo hasta que eliges modo claro u oscuro e
 
 Para empezar un idioma, copia la [plantilla de dos archivos Markdown](specs/guides/plantilla-idioma/). Añade las siguientes fichas con un archivo por tema en `fichas/<grupo>/<id>.md`. La [guía breve](specs/guides/idioma-en-markdown.md) incluye una instrucción para modelos y un ejemplo para verificar en local.
 
+El mandarín es un curso por niveles: `content/languages/zh-hans/course.json` ordena las unidades y cada lección está en `content/languages/zh-hans/lessons/<lección>.md`. La validación rechaza frases con palabras que aún no se han enseñado, frases repetidas y palabras sin uso. El formato y las reglas están en el [contrato del curso](specs/core/course-contract-sdd.md), y el temario, en la [referencia HSK](specs/curriculum/hsk-2025.md).
+
 Los paquetes editoriales siguen el [contrato de entrega v1](specs/guides/contrato-de-entrega-v1.md). El [currículo común](specs/curriculum/master-curriculum.md) fija las 25 claves que usarán esas entregas. La validación y compilación trabajan sobre Markdown y JSON en `content/`.
 
 ```sh

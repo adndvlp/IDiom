@@ -1,6 +1,6 @@
 # IDiom — SDD de chino mandarín simplificado
 
-**ID** `zh-hans` · **Versión** 1.0 · **Fecha** 2026-12-23 · **Estado** curso de HSK 1 en redacción.
+**ID** `zh-hans` · **Versión** 1.0 · **Fecha** 2026-12-23 · **Estado** HSK 1 completo y revisado con IA ([informe](../verification/P16-curso-hsk1.md)).
 
 Sustituye al inventario de 305 fichas por categoría gramatical de la versión 0.2, que queda en el historial de Git. El contenido sigue el [contrato del curso](../core/course-contract-sdd.md) y la [referencia HSK de 2025](../curriculum/hsk-2025.md).
 
@@ -38,27 +38,27 @@ Dos lecciones previas presentan los sonidos y los caracteres. Se pueden saltar y
 
 | Unidad | Lección | Tema | Gramática | Puntos HSK |
 | --- | --- | --- | --- | --- |
-| Antes de empezar | `sounds` | Sonidos y tonos | Sílaba, cuatro tonos, tono neutro, consonantes difíciles, ü | — |
+| Antes de empezar | `sounds` | Sonidos y tonos | Sílaba, cuatro tonos, tono neutro, consonantes difíciles, ü, 儿 final; cambios del tercer tono, de 不 y de 一 | — |
 | | `characters` | Caracteres | Trazos, componentes, pistas de significado y sonido | — |
-| 1 Conocerse | `greetings` | Saludar | Persona + 好; 们; cambio del tercer tono | 2, 9, 45 |
+| 1 Conocerse | `greetings` | Saludar | Persona + 好; 们; gracias y disculpas | 2, 9, 45 |
 | | `names` | Nombres | 是; 吗; 不; 呢 | 8, 20, 26, 47, 48, 52 |
 | | `countries` | Países | 也; 的; 很 + adjetivo; 会 | 4, 15, 19, 24, 29, 43, 60 |
 | | `family` | Familia | 有 y 没有; 几 y clasificador; 这 y 那; 和 | 10, 12, 23, 28, 53 |
 | 2 Números y tiempo | `age` | Edad | Números; 二 y 两; predicado con número | 11, 32, 44 |
 | | `dates` | Fechas | Orden de la fecha; 第 | 1, 14, 68, 69 |
 | | `clock` | Horas | Hora; tiempo antes del verbo; 什么时候 | 14, 39, 70 |
-| | `routine` | Un día normal | 去 y 来; verbos en serie; A不A; verbos separables | 7, 49, 56 |
+| | `routine` | Un día normal | 去 y 来; verbos en serie; A不A | 49, 56 |
 | 3 Comer y comprar | `food` | Comida y bebida | 想 y 要; 喜欢; 杯 como medida | 5, 13, 37 |
 | | `restaurant` | En el restaurante | 请 y 吧; 都; 再; 一点儿 | 16, 18, 26, 50 |
-| | `shopping` | De compras | Precios; 百 y 千; 太…了 | 51, 67 |
-| | `clothes` | Ropa | 这件; adjetivo + 的 + nombre; 怎么样 | 10, 24, 29, 38 |
+| | `shopping` | De compras | Precios; 百 y 千; 几 o 多少; 太…了 | 51, 67 |
+| | `clothes` | Ropa | 这件; adjetivo + 的 + nombre; 怎么样; 真 | 10, 24, 29, 38 |
 | 4 Lugares | `rooms` | En casa | 在 + lugar; 在 + lugar + verbo; lugar + 有 | 3, 21, 33, 34, 55 |
-| | `city` | En la ciudad | Lugar + 边; lugar + 是 | 2, 3, 54 |
-| | `transport` | Transporte | 怎么 + verbo; 坐 + vehículo; 能 y 可以; verbo + 了 | 4, 6, 25, 57, 62 |
+| | `city` | En la ciudad | Lugar + 边; lugar + 是; 知道 + pregunta; momento + 前 o 后 | 2, 3, 54 |
+| | `transport` | Transporte | 怎么 + verbo; 坐 + vehículo; 能 y 可以; verbo + 了; verbos separables | 4, 6, 7, 25, 57, 62 |
 | | `classroom` | En clase | Verbo + 一下; dos objetos; 对 | 22, 41, 58 |
 | 5 Vida diaria | `phone` | Por teléfono | 喂; 在 y 正在; 给; 没有 + verbo | 17, 20, 22, 27, 64–66 |
-| | `weather` | Tiempo y mascotas | Frase + 了; 有点儿; 觉得 | 15, 26, 45, 63 |
-| | `health` | Salud | 不要; 有的…有的…; frases enlazadas | 20, 50, 59 |
+| | `weather` | Tiempo y mascotas | Frase + 了; 有点儿; 觉得; 只 con animales | 15, 26, 45, 63 |
+| | `health` | Salud | 不要; 有的…有的…; frases enlazadas; 男 y 女 | 20, 50, 59 |
 | | `free-time` | Tiempo libre | 还; 好 + verbo; 小 + nombre | 1, 19, 61 |
 
 Los puntos 30, 31, 35, 36, 40, 42 y 46 describen partes de la oración y tipos de frase que aparecen en todas las lecciones. No tienen ficha propia.
@@ -73,8 +73,10 @@ Los diálogos siguen a las mismas personas, para que el alumno reconozca la situ
 | `liming` | 李明, Li Ming | Estudiante chino, amigo de María |
 | `dawei` | 大卫, David | Estudiante español, compañero de clase |
 | `wang` | 王老师, la profesora Wang | Profesora de chino |
-| `clerk` | 服务员, dependiente | Camareros, vendedores y otros |
-| `doctor` | 医生, médica | Aparece en salud |
+| `waiter` | mesera | Restaurante |
+| `clerk` | vendedor | Tiendas |
+| `passerby` | transeúnte | Calle |
+| `doctor` | 医生, médica | Salud |
 
 ### 3.3 Qué queda fuera de esta validación
 
@@ -98,7 +100,9 @@ Los diálogos siguen a las mismas personas, para que el alumno reconozca la situ
 - Caracteres simplificados, puntuación china de ancho completo, sin espacios en el texto visible.
 - Pinyin con tonos de diccionario. 不 y 一 conservan su tono en las frases (bù, yī). Las palabras que el temario escribe con el tono cambiado se respetan: 不要 búyào, 一下 yíxià, 一点儿 yìdiǎnr. Los cambios de tono se explican en fichas propias.
 - La glosa dice qué aporta la palabra en esa frase. En español se conjuga el verbo cuando ayuda: 我喝茶, «yo bebo té». Una partícula lleva una glosa breve de función.
-- La traducción es la frase que se diría en esa situación, no un calco.
+- En español, los adjetivos y demostrativos de la glosa concuerdan con el nombre de la frase: 新衣服, «nueva · ropa».
+- La traducción es la frase que se diría en esa situación, no un calco. El español usa *ustedes* y vocabulario de América; el inglés, ortografía y vocabulario de Estados Unidos.
+- 你好吗 no se usa como saludo de relleno. Aparece solo en la ficha que explica cuándo preguntarlo; los diálogos abren con lo que se diría en esa situación.
 - Una palabra se descompone en partes solo si la descomposición ayuda: 电脑, «electricidad + cerebro». No se inventan etimologías.
 - Las palabras de apoyo fuera del nivel se limitan a nombres propios y a 没.
 
