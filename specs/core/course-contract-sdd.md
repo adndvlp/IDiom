@@ -109,7 +109,7 @@ Bajo el encabezado de la ficha van sus atributos: el título en cada locale y, s
 
 ### Filas de palabras
 
-- `reading` separa con `·` las sílabas que se leen juntas y con un espacio las que se escriben aparte. Con `parts`, hay una lectura por parte. La lectura visible une las sílabas y añade el apóstrofo de pinyin donde corresponde.
+- `reading` separa con `·` las sílabas que se leen juntas y con un espacio las que se escriben aparte. Con `parts`, hay una lectura por parte. La lectura visible une las sílabas y añade el apóstrofo de pinyin donde corresponde. Una frase con punto final empieza en mayúscula; un fragmento, no.
 - `parts` descompone la palabra con `trozo=glosa_es/glosa_en`. Se usa solo si ayuda a recordar la palabra. El guion bajo representa un espacio.
 - Si la traducción tiene varias acepciones separadas por `;`, la primera es la glosa de la palabra en las frases.
 - `pos` usa las categorías de v1. Un `proper-noun` no cuenta en la cobertura del nivel.

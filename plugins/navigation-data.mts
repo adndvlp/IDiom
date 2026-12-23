@@ -168,6 +168,9 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
     const language = languages.get(route.cardKey.split('/')[0]);
     if (route.kind === 'redirect') {
       routes.push({kind: 'redirect', path, to: mount(route.to, locale)});
+      // El índice de un grupo que ya no existe lleva al curso.
+      const group = path.replace(/[^/]+\/$/, '');
+      if (language && !routes.some((entry) => entry.path === group)) routes.push({kind: 'redirect', path: group, to: language.path});
       continue;
     }
     const localeDestinations = localizedRoutes.get(route.cardKey)!;

@@ -87,7 +87,9 @@ function readSentence(pieces: readonly Piece[]) {
     else reading += (glued ? '' : joint) + word.reading;
     glued = false;
   }
-  return reading.replace(/(^"?|[.?!]"? )(\p{Ll})/gu, (_, before: string, letter: string) => before + letter.toUpperCase());
+  // Un fragmento sin punto final, como «七点半», no es una oración y conserva la minúscula.
+  if (!/[.?!]"?$/.test(reading)) return reading;
+  return reading.replace(/(^"?|[.?!]"? |: ")(\p{Ll})/gu, (_, before: string, letter: string) => before + letter.toUpperCase());
 }
 
 export function compileCourse(source: CourseSource, sources: ReadonlyMap<Id, string>, profile: LanguageProfile, directory: string) {

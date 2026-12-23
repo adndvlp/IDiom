@@ -43,6 +43,19 @@ test('una frase toma lecturas y glosas de las palabras ya definidas y admite pre
     [['tú', 'meaning'], ['hija', 'meaning'], ['bien', 'meaning'], ['¿…?', 'function']]);
 });
 
+test('el pinyin de una frase empieza en mayúscula y el de un fragmento sin punto final, no', () => {
+  const bundle = compile(undefined, lessons({greetings: greetings.replace('| li | 安娜 好 。 | Ana está bien. | Anna is well. |',
+    '| li | 你 女儿 | tu hija | your daughter |')}));
+  assert.equal(byText(bundle, '你叫什么名字？').readings[0].value, 'Nǐ jiào shénme míngzi?');
+  assert.equal(byText(bundle, '你女儿').readings[0].value, "nǐ nǚ'ér");
+});
+
+test('una cita después de dos puntos empieza en mayúscula en pinyin', () => {
+  const bundle = compile(undefined, lessons({greetings: greetings.replace('| li | 安娜 好 。 | Ana está bien. | Anna is well. |',
+    '| li | 安娜 ： “ 你 女儿 好 。 ” | Ana: «Tu hija está bien». | Anna: “Your daughter is well.” |')}));
+  assert.equal(byText(bundle, '安娜：“你女儿好。”').readings[0].value, "Ānnà: \"Nǐ nǚ'ér hǎo.\"");
+});
+
 test('la lección ordena sus fichas, conserva identidades y declara las retiradas', () => {
   const bundle = compile();
   assert.deepEqual(bundle.course.levels[0].units[0].lessons.map(({id, cardIds}) => [id, cardIds]),
@@ -158,6 +171,8 @@ test('el curso compilado llega a la navegación con niveles, lecciones y redirec
   assert.deepEqual(language.groups.map(({id, label, goal, writing}) => [id, label, goal, writing]),
     [['greetings', 'Saludos', 'Goal of Saludos.', '你'], ['names', 'Nombres', 'Goal of Nombres.', '叫']]);
   assert.deepEqual(language.groups[0].cards.map(({title}) => title), ['Words', 'Person + 好', 'At the door']);
+  assert.deepEqual(routes.filter(({path}) => path === '/en/apuntes/fixture-zh/hello-world/'),
+    [{kind: 'redirect', path: '/en/apuntes/fixture-zh/hello-world/', to: '/en/apuntes/fixture-zh/'}]);
   const dialogue = routes.find((route) => route.kind === 'card' && route.card.key === 'fixture-zh/greetings-dialogue');
   assert.deepEqual(dialogue.lines.map(({speaker}) => speaker), ['Anne', 'Li', 'Anne', 'Li']);
   assert.equal(dialogue.cardKind, 'dialogue');
