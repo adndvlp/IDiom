@@ -85,6 +85,11 @@ test('las visitas no marcan estudio y las marcas voluntarias persisten solo en s
   await expect(result(reading, 'Estudiados')).toHaveText('0 de 1');
   await reading.getByRole('link', {name: 'Render de prueba', exact: true}).first().click();
   await expect(page).toHaveURL(/sample\/render\/$/);
+  // Los recientes muestran la visita cuando ya está guardada; salir antes la cancelaría.
+  await page.getByRole('button', {name: 'Biblioteca personal'}).click();
+  const library = page.getByRole('dialog', {name: 'Biblioteca personal'});
+  await library.getByRole('button', {name: 'Recientes', exact: true}).click();
+  await expect(library.getByRole('link', {name: /Render de prueba/})).toHaveCount(1);
   await page.goto(route + 'sample/entry/');
   await expect(page.getByRole('heading', {name: 'Ficha de prueba', exact: true})).toBeVisible();
   await page.goto(route);
