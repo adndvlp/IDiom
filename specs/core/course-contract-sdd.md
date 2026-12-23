@@ -140,6 +140,7 @@ El temario de HSK 2 tiene tres casos: 过 (*guo* y *guò*), 花 («gastar» y «
 Las palabras y los signos se separan con espacios. Cada palabra toma lectura y glosa de su definición. Se puede precisar una palabra con `palabra=es/en`, o con `palabra=es` para cambiar solo la primera glosa.
 
 - `一·百` une las lecturas (yībǎi) y `第-一` las une con guion (dì-yī). Cada palabra conserva su columna.
+- El mandarín sigue GB/T 16159-2012: 着, 过 y 了 se unen al verbo (`去·过`, qùguo; `买·了`, mǎile), salvo el 了 que cierra la frase. Un verbo y su complemento se unen si cada uno tiene una sílaba (`听·懂`, tīngdǒng) y se separan en los demás casos (`拿 出来`, ná chūlái).
 - `[correcta/otra/otra]` marca el hueco del ejercicio. La primera opción es la que se lee en la frase.
 - `~` al principio genera un ejercicio de ordenar, con tres palabras o más. Se usa solo si la frase admite un único orden.
 

@@ -109,9 +109,9 @@ These verbs also have their object inside. 了 and the duration go in the middle
 
 | text | es | en |
 | --- | --- | --- |
-| 妹妹 生=estuvo/was 了=completado/completed 两 天=días/days 病=enferma/sick 。 | Mi hermana menor estuvo dos días enferma. | My younger sister was sick for two days. |
-| 他 昨天 去=fue/went 医院 看=vio/saw [了/吗/很]=completado/completed 病=enfermedad/illness 。 | Ayer fue al hospital a ver al médico. | He went to the hospital to see a doctor yesterday. |
-| 我 睡=dormí/slept 了=completado/completed 十 个 小时=horas/hours 觉 ， 现在 好=bien/well 了=ya/now 。 | Dormí diez horas y ya estoy bien. | I slept for ten hours, and now I am fine. |
+| 妹妹 生=estuvo/was·了=completado/completed 两 天=días/days 病=enferma/sick 。 | Mi hermana menor estuvo dos días enferma. | My younger sister was sick for two days. |
+| 他 昨天 去=fue/went 医院 看=vio/saw·[了/吗/很]=completado/completed 病=enfermedad/illness 。 | Ayer fue al hospital a ver al médico. | He went to the hospital to see a doctor yesterday. |
+| 我 睡=dormí/slept·了=completado/completed 十 个 小时=horas/hours 觉 ， 现在 好=bien/well 了=ya/now 。 | Dormí diez horas y ya estoy bien. | I slept for ten hours, and now I am fine. |
 
 ## rule some-others
 
