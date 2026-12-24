@@ -84,7 +84,11 @@ summary::-webkit-details-marker { display: none; }
 :where(.idiom-navbar, .idiom-home, .idiom-reading-layout, .idiom-dialog) :where(ul) { list-style: none; }
 :where(.idiom-navbar, .idiom-home, .idiom-reading-layout, .idiom-dialog) :where(li + li) { margin: 0; }
 :where(.idiom-navbar, .idiom-home, .idiom-reading-layout, .idiom-dialog) :where(dl, dd) { margin: 0; }
-.idiom-icon { flex: none; vertical-align: middle; pointer-events: none; }
+.idiom-icon {
+  flex: none; vertical-align: middle; pointer-events: none;
+  fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;
+}
+.idiom-icon[data-filled] { fill: currentColor; }
 .idiom-visually-hidden {
   position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap;
 }

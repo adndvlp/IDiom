@@ -29,8 +29,8 @@ const paths = {
 export default function Icon({name, size = 20, filled = false}: {
   name: keyof typeof paths; size?: number; filled?: boolean;
 }) {
-  return <svg className="idiom-icon" viewBox="0 0 24 24" width={size} height={size} aria-hidden="true" focusable="false"
-    fill={filled ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+  // The stroke is set in the stylesheet: a page has about 90 icons, and repeating it in each one made a fifth of its weight.
+  return <svg className="idiom-icon" viewBox="0 0 24 24" width={size} height={size} aria-hidden="true" data-filled={filled || undefined}>
     <path d={paths[name]}/>
   </svg>;
 }
