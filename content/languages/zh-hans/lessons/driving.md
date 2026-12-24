@@ -256,7 +256,7 @@ Besides “be afraid,” as an adverb it works like 恐怕: “I think,” “I�
 | --- | --- | --- |
 | 骑 电动车 很 方便 ， 可是 道路 交通 安全 不 能=puede/can 忘 。 | La moto eléctrica es práctica, pero no hay que olvidar la seguridad vial. | Electric bikes are handy, but don’t forget about road safety. |
 | 第-一 ， 十字路口 最 危险 ， 看见 红灯 一定 要=hay_que/have_to 停 。 | Primero: los cruces son lo más peligroso; en rojo, siempre párate. | First, intersections are the most dangerous spots. Always stop at a red light. |
-| 第 二 ， 要=ir_a/going_to 转 的 时候 ， 先 看看 后面 有=hay/there_is 没有 车 。 | Segundo: antes de dar vuelta, fíjate si viene alguien atrás. | Second, before you turn, check whether anyone’s behind you. |
+| 第 二 ， 往 左 、 往 右 转 以前 ， 先 看看 后面 有=hay/there_is 没有 车 。 | Segundo: antes de dar vuelta, fíjate si viene alguien atrás. | Second, before you turn, check whether anyone’s behind you. |
 | 第 三 ， 车速 不 要 超过 每 小时 二·十·五 公里 。 | Tercero: no pases de veinticinco kilómetros por hora. | Third, don’t go over twenty-five kilometers an hour. |
 | 第 四 ， 不 要=hay_que/have_to 把 车 停 在=en/at 楼梯 旁边 ， 否则 会=futuro/will 影响 邻居 出 门 。 | Cuarto: no la dejes junto a la escalera, porque les estorba el paso a los vecinos. | Fourth, don’t park next to the stairs, or your neighbors won’t be able to get out. |
 | 最后 ， 千万 别 一边 骑 一边 吃 面条儿 。 真 的 有=hay/there_is 人=gente/people 试·过 。 | Y por último, nunca comas fideos mientras manejas. De verdad hay quien lo ha intentado. | Finally, never eat noodles while you ride. Yes, someone has actually tried. |
