@@ -140,7 +140,9 @@
       },
       "units": [
         {"id": "new-faces", "label": {"es": "Gente nueva", "en": "New faces"},
-          "lessons": ["first-impressions", "filling-forms", "family-ties", "old-friends"]}
+          "lessons": ["first-impressions", "filling-forms", "family-ties", "old-friends"]},
+        {"id": "campus", "label": {"es": "La universidad", "en": "University"},
+          "lessons": ["choosing-major", "in-class", "language-tips", "scholarship", "campus-life"]}
       ]
     },
     {
@@ -193,7 +195,9 @@
     "teller": {"es": "Empleada del banco", "en": "Bank clerk"},
     "manager": {"es": "El gerente Liu", "en": "Mr. Liu"},
     "meina": {"es": "Mina", "en": "Mina"},
-    "chen": {"es": "Chen Yue", "en": "Chen Yue"}
+    "chen": {"es": "Chen Yue", "en": "Chen Yue"},
+    "professor": {"es": "El profesor Lin", "en": "Professor Lin"},
+    "dean": {"es": "El director", "en": "Dean"}
   },
   "retired": [
     {"id": "hello-world-overview", "groupId": "hello-world", "replacedBy": "hello"},
