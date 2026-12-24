@@ -1,6 +1,6 @@
 import {readFile} from 'node:fs/promises';
 import {expect} from '@playwright/test';
-import type {Page} from '@playwright/test';
+import type {Locator, Page} from '@playwright/test';
 import {localePicker, staticTest} from '../support/static-test';
 
 const test = staticTest('build-navigation');
@@ -31,6 +31,14 @@ test('la ruta profunda abre el ancestro correcto y el control de grupo conserva 
   await expect(group).toHaveAttribute('aria-expanded', 'false');
   await page.reload();
   await expect(group).toHaveAttribute('aria-expanded', 'true');
+  // Las flechas del índice son de la hoja de estilos: la del grupo abierto apunta hacia abajo.
+  const arrow = (control: Locator, side: string) => control.evaluate((node, pseudo) => {
+    const {width, maskImage, transform} = getComputedStyle(node, pseudo);
+    return {width, drawn: maskImage.startsWith('url('), turned: transform !== 'none'};
+  }, side);
+  expect(await arrow(group, '::before')).toEqual({width: '16px', drawn: true, turned: true});
+  expect(await arrow(other, '::before')).toEqual({width: '16px', drawn: true, turned: false});
+  expect(await arrow(sidebar.getByRole('link', {name: 'Otro grupo'}), '::after')).toEqual({width: '17px', drawn: true, turned: false});
   const canonical = page.locator('link[rel=canonical]');
   await expect(canonical).toHaveAttribute('href', `https://adndvlp.github.io${detail}`);
   await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveCount(0);
