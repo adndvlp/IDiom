@@ -110,7 +110,9 @@
         {"id": "on-a-trip", "label": {"es": "De viaje", "en": "On a trip"},
           "lessons": ["trip-plan", "trains", "pandas", "seasons"]},
         {"id": "work-leisure", "label": {"es": "Trabajo y tiempo libre", "en": "Work and free time"},
-          "lessons": ["job", "meeting", "match", "party"]}
+          "lessons": ["job", "meeting", "match", "party"]},
+        {"id": "life-today", "label": {"es": "La vida de hoy", "en": "Life today"},
+          "lessons": ["green-city", "modern-life", "festivals", "decision"]}
       ]
     },
     {
