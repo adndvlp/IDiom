@@ -70,10 +70,28 @@ Ejecutadas el 2026-12-24 sobre `14c95e93`, en Linux con Node 26.15.1 y las depen
 | [51671127031](https://github.com/adndvlp/IDiom/actions/runs/51671127031) | `7a171e08` | Falló el peso: la página media del curso pasaba de 48 KB. Las flechas del índice lateral pasaron a la hoja de estilos |
 | [51671714125](https://github.com/adndvlp/IDiom/actions/runs/51671714125) | `961e2be2` | Falló el ancho en móvil de dos fichas, en `choosing-major` y `graduation`: el significado bajo la palabra era demasiado largo |
 | [51673034391](https://github.com/adndvlp/IDiom/actions/runs/51673034391) | `14c95e93` | 645 pasan, 0 fallan, 6 omitidas |
+| [51675246627](https://github.com/adndvlp/IDiom/actions/runs/51675246627) | `f18df586`, en `main` | 645 pasan, 0 fallan, 6 omitidas; sitio publicado |
 
 Las pruebas abren en 360 px las 1 774 fichas y los 122 índices de lección en español, y comprueban que nada se salga de la pantalla. En inglés no se abre cada ficha a ese ancho; se calculó el de cada palabra con su significado y la más ancha también cabe.
 
 Con cuatro niveles, Chromium tarda 8 minutos, y Firefox y WebKit entre 10 y 15, contando la compilación. El límite de cada uno es de 25. Con HSK 5 conviene repartir las fichas entre varios trabajos por navegador.
+
+`npm run measure:static -- --check` solo corre en `main`. En `f18df586` pasó, con una mediana de LCP de 1220 ms y un CLS de 0. Con tres niveles eran 1448 ms.
+
+## Revisión en el sitio publicado
+
+El 24 de diciembre de 2026 se abrieron en un navegador, sobre `f18df586`:
+
+- el índice del curso, en español y en inglés: HSK 4 sale con sus 13 unidades y 52 lecciones, y «En preparación» empieza en HSK 5;
+- la ficha `graduation/getting-in` en español, con su práctica y la consulta contextual;
+- la ficha `choosing-major/masters-program-notice` en inglés;
+- la lección `renting` y su diálogo `david-calls-the-landlady` en español, en ventana estrecha y con el modo oscuro;
+- de los niveles anteriores, `names/names-dialogue` y la lección `eating-out` en español, `age/ask-age` en inglés y `moving/carry-the-sofa` en español;
+- dos direcciones antiguas de HSK 1, `dialogues/intro-dialogue` en español y `hello-world/ask-age` en inglés, que llevan a su ficha nueva.
+
+Ahí se vio que los resúmenes de las 52 lecciones de HSK 4 no llevaban punto final, como sí lo llevan los de HSK 1 a HSK 3. Se añadió en un commit aparte, que no toca fichas, frases ni ejercicios.
+
+Ese navegador no tiene voces, así que el sonido no se probó.
 
 ## Peso
 
