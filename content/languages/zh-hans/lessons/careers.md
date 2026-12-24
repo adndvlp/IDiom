@@ -261,7 +261,7 @@ It sums up “out of what I just said.” It goes before the verb: 从中学到,
 
 | text | es | en |
 | --- | --- | --- |
-| 每 次 失败 ， 她 都 能=puede/can [从中/从此/从小] 学·到=lograr/manage 一点儿 东西 。 | De cada fracaso saca alguna enseñanza. | She learns a little something from every failure. |
+| 这 几 本 书 都 不错 ， 你 可以 [从中/从此/从小] 选 一=un/a 本 。 | Estos libros son todos buenos. Puedes escoger uno. | These books are all good. You can pick one of them. |
 | 这 本 书 介绍·了=completado/completed 五·十 种 职业 ， 你 可以 从中 选 一=un/a 个 。 | Este libro presenta cincuenta profesiones; puedes elegir una de ahí. | This book covers fifty professions. You can pick one from it. |
 
 ## rule not-this-but-that

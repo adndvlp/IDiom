@@ -188,7 +188,7 @@ It says that something changed from that moment. It goes at the start of the sec
 | text | es | en |
 | --- | --- | --- |
 | 他 爱 说话 ， [而/或/才] 他 妻子 很 安静 。 | Él habla mucho y su esposa, en cambio, es muy callada. | He loves to talk, while his wife is very quiet. |
-| 北方 人 爱 吃 面条儿 ， 而 南方 人 爱 吃 米饭 。 | En el norte gustan los fideos y en el sur, el arroz. | People in the north love noodles, while people in the south love rice. |
+| 姐姐 爱 说话 ， 而 妹妹 特别 安静 。 | La mayor es platicadora; la menor, en cambio, es muy callada. | The older sister is a talker, while the younger one is really quiet. |
 
 ## rule back-then
 

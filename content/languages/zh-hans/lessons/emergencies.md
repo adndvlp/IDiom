@@ -318,7 +318,7 @@ It’s the 以后 of stories and news. It follows an event or a stretch of time:
 
 | text | es | en |
 | --- | --- | --- |
-| 吃·了=completado/completed 药 [之后/底下/夜晚] ， 你 感觉 怎么样 ？ | ¿Cómo te sientes después de tomarte la medicina? | How do you feel after taking the medicine? |
+| 喝·了=completado/completed 一=un/a 大 杯 热·水 [之后/底下/夜晚] ， 她 不 觉得 冷 了 。 | Después de tomarse una taza grande de agua caliente, se le quitó el frío. | After a big cup of hot water, she didn’t feel cold anymore. |
 | 三 天 之后 ， 猫 自己 回来 了 。 | A los tres días, el gato volvió solo. | Three days later, the cat came back on its own. |
 
 ## rule when-i-say-so

@@ -62,7 +62,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 河 上=en/on 有=hay/there_is 三 [座/幅/步] 桥 ， 最 老 的 那 座 有=tiene/has 六 百 多=más/more 年 的 历史 。 | Hay tres puentes sobre el río; el más antiguo tiene más de seiscientos años. | There are three bridges over the river. The oldest one goes back more than six hundred years. |
-| 车 上=en/on 没 座=asiento/seat 了 ， 我们 只好 站·着 。 | Ya no había asientos en el autobús y tuvimos que ir de pie. | There were no seats left on the bus, so we had to stand. |
+| 后边 还 有=hay/there_is 座=asiento/seat ， 我们 去 后边 坐 吧 。 | Atrás todavía hay lugar. Vamos a sentarnos allá. | There are still seats in the back. Let’s go sit there. |
 | 北京 是=es/is 中国 的 首都 。 | Beijing es la capital de China. | Beijing is the capital of China. |
 | 他们 住 在=en/at 城 外 ， 每 天 坐 公交车 进 城 上班 。 | Viven fuera de la ciudad y van a trabajar al centro en autobús. | They live outside the city and take the bus in to work every day. |
 
