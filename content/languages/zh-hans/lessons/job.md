@@ -145,7 +145,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 健康=salud/health 比 钱 [重要/主要/一样] 。 | La salud es más importante que el dinero. | Health is more important than money. |
-| 我=mi/my 工作=trabajo/work 主要=sobre_todo/mainly 是=es/is 帮 客人 找 书 。 | Mi trabajo consiste sobre todo en ayudar a los clientes a encontrar libros. | My job is mainly helping customers find books. |
+| 我=mi/my 的 工作=trabajo/work 主要=sobre_todo/mainly 是=es/is 帮 客人 找 书 。 | Mi trabajo consiste sobre todo en ayudar a los clientes a encontrar libros. | My job is mainly helping customers find books. |
 
 ## rule from-now-on
 
@@ -215,7 +215,7 @@ This is how you ask about someone’s job. You answer with 我是…… or 我�
 | liming | 不 会=futuro/will 的=énfasis/emphasis ！ 我 只2 在=en/at 休息 的 时候 看=leer/read 。 | ¡No, para nada! Yo solo leo en los descansos. | Not at all! I only read on my breaks. |
 | manager | 这儿 主要=sobre_todo/mainly 是=es/is 介绍 书 、 搬 书 ， 有时 很 累 。 | Aquí se trata sobre todo de recomendar libros y cargarlos. A veces cansa. | Here it’s mainly recommending books and carrying them. It can be tiring. |
 | liming | 没 问题 ！ 我 帮 朋友 搬·过=alguna_vez/before 家=casa/home ， 五 楼 ， 没有 电梯 。 | ¡No hay problema! Una vez ayudé a unas amigas a mudarse a un quinto piso sin elevador. | No problem! I once helped some friends move to the fifth floor, with no elevator. |
-| manager | 太 好 了=énfasis/emphasis ！ 从 星期·一 起=en_adelante/on ， 你 来 上班 吧 。 | ¡Perfecto! Empiezas el lunes. | Great! You can start on Monday. |
+| manager | 太 好 了=énfasis/emphasis ！ 下 个 星期·一 ， 你 来 上班 吧 。 | ¡Perfecto! Empiezas el próximo lunes. | Great! You can start next Monday. |
 
 ## dialogue the-best-book
 
@@ -228,7 +228,7 @@ This is how you ask about someone’s job. You answer with 我是…… or 我�
 | liming | 这 本 最 好 ， 是=es/is 一=un/a 位 有名 的 画家 写 的=énfasis/emphasis 。 | Este es el mejor, lo escribió un pintor famoso. | This is the best one. It’s by a famous painter. |
 | passerby | 这 本 啊 …… 在=para/to 我=mí/me 看来=ver/mind ， 他 画 得 很 一般=regular/nothing_special 。 | Ah, ese… En mi opinión, no pinta nada del otro mundo. | Oh, that one… In my opinion, his painting is nothing special. |
 | liming | 怎么 会=futuro/will ？ 我 看=leer/read·了=completado/completed 三 遍 ！ 您 也 懂 画=pintura/painting 吗 ？ | ¿Cómo cree? ¡Yo lo he leído tres veces! ¿Usted sabe de pintura? | What? I’ve read it three times! Do you know about painting? |
-| passerby | 懂 一点儿 。 你 看 一下=un_momento/briefly 最 后面 的 照片 。 | Un poco. Mira la foto de hasta atrás. | A little. Take a look at the photo at the very back. |
+| passerby | 懂 一点儿 。 你 看 一下=un_momento/briefly 最 后面 的 照片 。 | Un poco. Mira la foto que viene al final. | A little. Take a look at the photo at the very back. |
 | liming | …… 啊 ！ 这 不 是=es/is 您 吗 ？ | … ¡Ah! ¿No es usted? | … Oh! Isn’t this you? |
 | passerby | 是 我 。 你 说 得 对 ， 这 本 最 好 。 | Sí, soy yo. Tienes razón, este es el mejor. | It is. And you’re right, this is the best one. |
 

@@ -149,7 +149,7 @@ It denies something completely: 一点儿也不贵, “not expensive at all”. 
 | text | es | en |
 | --- | --- | --- |
 | 这 件=prenda/item 大衣 [一点儿/有点儿/一会儿]=nada/at_all 也=ni/even 不 贵 。 | Este abrigo no es nada caro. | This coat isn’t expensive at all. |
-| 我 一点儿=nada/at_all 都=ni/even 不 冷 ， 不用 穿 上衣 了=ya/anymore 。 | No tengo nada de frío, no necesito chamarra. | I’m not cold at all. I don’t need a jacket. |
+| 我 一点儿=nada/at_all 都=ni/even 不 冷 ， 不用 穿 大衣 了=ya/anymore 。 | No tengo nada de frío, no necesito abrigo. | I’m not cold at all. I don’t need a coat. |
 
 ## rule brushing-off
 
@@ -166,7 +166,7 @@ A quality followed by 什么 rejects what was just said: 贵什么！, “Expens
 
 | text | es | en |
 | --- | --- | --- |
-| “ 你=tu/your 上衣 真 好看 ！ ” “ 好看 什么 ， 都=ya/already 旧 了 。 ” | —¡Qué bonita chamarra! —Qué va, si ya está vieja. | “Your jacket is so nice!” “Nice? It’s old by now.” |
+| “ 你=tu/your 的 上衣 真 好看 ！ ” “ 好看 什么 ， 都=ya/already 旧 了 。 ” | —¡Qué bonita chamarra! —Qué va, si ya está vieja. | “Your jacket is so nice!” “Nice? It’s old by now.” |
 | 这 家=unidad/unit 店 的 衣服 不 [怎么样/什么/多少]=gran_cosa/great ， 又 贵 又 难看 。 | La ropa de esta tienda no vale la pena: es cara y fea. | The clothes in this store aren’t great. They’re expensive and ugly. |
 
 ## rule blue-and-yellow
@@ -221,7 +221,7 @@ Two opposites together name a measure: 大小, “size”. With 满意, what you
 | text | es | en |
 | --- | --- | --- |
 | 这 双 鞋·子 我 穿·了=completado/completed 三 年 ， 还=todavía/still 跟 新 的=uno/one 一样 。 | Llevo tres años usando estos zapatos y siguen como nuevos. | I’ve worn these shoes for three years, and they’re still like new. |
-| 他=su/his 车·子 就 在=está/is 路边 。 | Su auto está ahí, a la orilla de la calle. | His car is right there at the side of the road. |
+| 他=su/his 的 车·子 就 在=está/is 路边 。 | Su auto está ahí, a la orilla de la calle. | His car is right there at the side of the road. |
 
 ## rule right-to-wear
 

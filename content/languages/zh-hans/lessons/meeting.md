@@ -93,7 +93,7 @@ What you send goes after 把, and the person who gets it after 给. The same goe
 
 | text | es | en |
 | --- | --- | --- |
-| 你 [收到/经过/离开] 我=mi/my 邮件 了 吗 ？ | ¿Te llegó mi correo? | Did you get my email? |
+| 你 [收到/经过/离开] 我=mi/my 的 邮件 了 吗 ？ | ¿Te llegó mi correo? | Did you get my email? |
 | 对不起 ， 我们 不 收=aceptar/take 信用卡 。 | Disculpe, no aceptamos tarjetas de crédito. | Sorry, we don’t take credit cards. |
 | 生日 那 天 ， 弟弟 收·了=completado/completed 好多 礼物 。 | En su cumpleaños, mi hermano recibió un montón de regalos. | My brother got lots of presents on his birthday. |
 
@@ -114,7 +114,7 @@ What you send goes after 把, and the person who gets it after 给. The same goe
 | --- | --- | --- |
 | 爷爷 每 个 月=mes/month 写 两 [封/辆/层]=unidades/unit 信 。 | Mi abuelo escribe dos cartas al mes. | My grandpa writes two letters a month. |
 | 那 时候 没有 手机 ， 大家 都 写 信 。 | Entonces no había celulares y todos escribían cartas. | There were no cell phones then, and everyone wrote letters. |
-| 你=tu/your 邮箱 是=es/is 多少 ？ | ¿Cuál es tu correo? | What’s your email address? |
+| 你=tu/your 的 邮箱 是=es/is 多少 ？ | ¿Cuál es tu correo? | What’s your email address? |
 
 ## rule in-the-end
 
@@ -151,7 +151,7 @@ They are for phones, computers and other devices. For the light, use 开灯 and 
 | --- | --- | --- |
 | 开会 的 时候 请 [关机/关心/开学] 。 | Apaguen el celular durante la reunión, por favor. | Please turn off your phones during the meeting. |
 | 他 关机 了 ， 我 晚上 再 打=llamar/call 吧 。 | Tiene el celular apagado, llamaré otra vez en la noche. | His phone is off. I’ll call again this evening. |
-| 我=mi/my 电脑 开机 要=tomar/take 十 分钟=minutos/minutes ！ | ¡Mi computadora tarda diez minutos en encender! | My computer takes ten minutes to start up! |
+| 我=mi/my 的 电脑 开机 要=tomar/take 十 分钟=minutos/minutes ！ | ¡Mi computadora tarda diez minutos en encender! | My computer takes ten minutes to start up! |
 
 ## rule rooms-with-shi
 
@@ -204,7 +204,7 @@ It is a list of people. Someone on it is 在名单上.
 
 | text | es | en |
 | --- | --- | --- |
-| 你 看 一下=un_momento/briefly [名单/太阳/地图] ， 上面 有=hay/there_is 你=tu/your 名字 吗 ？ | Mira la lista, ¿está tu nombre? | Check the list. Is your name on it? |
+| 你 看 一下=un_momento/briefly [名单/太阳/地图] ， 上面 有=hay/there_is 你=tu/your 的 名字 吗 ？ | Mira la lista, ¿está tu nombre? | Check the list. Is your name on it? |
 | 请 把 名字 写·在=en/at 名单 上 。 | Escriban su nombre en la lista, por favor. | Please write your name on the list. |
 
 ## dialogue wrong-mailbox
@@ -246,7 +246,7 @@ It is a list of people. Someone on it is 在名单上.
 | 时间 ： 星期·四 下午 三 点 到=a/to 四 点 半 。 地点 ： 二 楼 会议·室 。 | Hora: jueves, de tres a cuatro y media de la tarde. Lugar: sala de reuniones del segundo piso. | Time: Thursday, three to half past four in the afternoon. Place: second-floor meeting room. |
 | 谁 要=tener_que/have_to 来 ， 请 看 下面 的 名单 。 | Las personas convocadas están en la lista de abajo. | See the list below for who needs to come. |
 | 开会 以前 请 关机 ， 结束 以后 再=luego/then 开机 。 | Apaguen el celular antes de empezar y enciéndanlo al terminar. | Please turn off your phones before the meeting and turn them on again after it ends. |
-| 不 能=puedo/can 来 的=que/who 同事 ， 请 今天 给=a/to 我 发 邮件 。 刘 经理 | Quien no pueda venir, mándeme hoy un correo. Gerente Liu | If you can’t come, please email me today. Mr. Liu |
+| 不 能=puedo/can 来 的=que/who 同事 ， 请 今天 给=a/to 我 发 邮件 。 刘 经理 | Quien no pueda venir, que me mande hoy un correo. Gerente Liu | If you can’t come, please email me today. Mr. Liu |
 
 ## text li-mings-email
 

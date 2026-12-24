@@ -234,7 +234,7 @@ They go after the number: 十岁以下, “ten and under”; 三天以上, “th
 | mali | 您 好 ， 我 想 借 书 。 | Buenos días, quisiera sacar unos libros. | Hello, I’d like to borrow some books. |
 | librarian | 你 有=tiene/has 图书馆 的 卡 吗 ？ | ¿Tienes tarjeta de la biblioteca? | Do you have a library card? |
 | mali | 还=todavía/still 没有 。 我 是 刚 来 的=enlace/link 留学生 。 | Todavía no. Soy estudiante internacional, acabo de llegar. | Not yet. I’m an international student and I’ve just arrived. |
-| librarian | 没关系 ， 请 在 这儿 写 姓名 和 电话 。 好=listo/done ， 这 是=es/is 你=tu/your 卡 。 | No hay problema, escribe aquí tu nombre y tu teléfono. Listo, esta es tu tarjeta. | No problem. Write your name and phone number here. There, this is your card. |
+| librarian | 没关系 ， 请 在 这儿 写 姓名 和 电话 。 好=listo/done ， 这 是=es/is 你=tu/your 的 卡 。 | No hay problema, escribe aquí tu nombre y tu teléfono. Listo, esta es tu tarjeta. | No problem. Write your name and phone number here. There, this is your card. |
 | mali | 一=una/one 次 可以 借 几 本 ？ | ¿Cuántos libros puedo llevar a la vez? | How many can I borrow at a time? |
 | librarian | 一共 十 本 ， 可以 借 一=un/a 个 月=mes/month 。 除了 词典 以外 ， 都 可以 借 。 | Diez en total, por un mes. Todos se prestan menos los diccionarios. | Ten altogether, for a month. You can borrow anything except the dictionaries. |
 | mali | 啊 ， 可是 我 只2 想 借 词典 ！ | Ay, ¡es que yo solo quería un diccionario! | Oh, but a dictionary is the only thing I wanted! |

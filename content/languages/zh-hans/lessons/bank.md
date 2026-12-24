@@ -201,12 +201,12 @@ You already know 站 as “station”. As a verb, it means “stand”. With 着
 
 ### en
 
-After a verb, 上 says that something ends up added or attached: 写上名字, 穿上衣服, 关上门.
+After a verb, 上 says that something ends up added or attached: 写上名字, 穿上衣服, 关上门, 带上伞.
 
 | text | es | en |
 | --- | --- | --- |
 | 外面 冷 ， 穿 [上/下/出]=puesto/on 衣服 再=luego/then 出去 。 | Afuera hace frío, ponte algo antes de salir. | It’s cold outside. Put something on before you go out. |
-| 请 在 这 张2 纸 上=en/on 写·上=puesto/down 您=su/your 电话 号码 。 | Escriba su teléfono en este papel, por favor. | Please write your phone number on this piece of paper. |
+| 请 在 这 张2 纸 上=en/on 写·上=puesto/down 您=su/your 的 电话 号码 。 | Escriba su teléfono en este papel, por favor. | Please write your phone number on this piece of paper. |
 
 ## rule only-jiu
 
@@ -239,7 +239,7 @@ Before a person or 有, 就 can mean “only”. In speech it is stressed: 就�
 | mali | 带 了 。 还=además/also 需要 什么 ？ | Sí. ¿Hace falta algo más? | Yes. Do you need anything else? |
 | teller | 请 在 纸 上=en/on 写·上=puesto/down 姓名 、 护照 号码 和 手机 号码 。 | Escriba en este papel su nombre, el número de pasaporte y su celular. | Please write down your name, passport number and cell phone number. |
 | mali | 这么 多=muchos/many 字 ， 我 写 得 慢 ， 不好意思 。 | Son muchos caracteres y escribo despacio, disculpe. | That’s a lot of characters, and I write slowly. Sorry. |
-| teller | 没事 ， 只要 写 得 清楚 就=entonces/then 行 。 …… 您=su/your 字 真 漂亮 ！ 可是 您 把 手机 号码 写·在=en/at 姓名 那儿 了 。 | No se preocupe, con que se lea basta. … ¡Qué bonita letra! Pero puso el celular donde va el nombre. | Don’t worry, as long as it’s clear. … Your handwriting is lovely! But you’ve put your phone number where your name goes. |
+| teller | 没事 ， 只要 写 得 清楚 就=entonces/then 行 。 …… 您=su/your 的 字 真 漂亮 ！ 可是 您 把 手机 号码 写·在=en/at 姓名 那儿 了 。 | No se preocupe, con que se lea basta. … ¡Qué bonita letra! Pero puso el celular donde va el nombre. | Don’t worry, as long as it’s clear. … Your handwriting is lovely! But you’ve put your phone number where your name goes. |
 
 ## dialogue free-money
 

@@ -58,7 +58,7 @@ Con 把 también se dice cómo queda algo después de la acción: 把手洗干�
 | text | es | en |
 | --- | --- | --- |
 | 吃 饭 以前 ， 先 把 手 洗 [干净/漂亮/安静] 。 | Antes de comer, lávate bien las manos. | Wash your hands well before eating. |
-| 他 把 我=mi/my 牛奶 喝·完 了 。 | Se acabó mi leche. | He drank all my milk. |
+| 他 把 我=mi/my 的 牛奶 喝·完 了 。 | Se acabó mi leche. | He drank all my milk. |
 | ~ 她 把 房间 打扫 得 很 干净 。 | Dejó el cuarto muy limpio. | She cleaned the room really well. |
 
 ## rule sweep-clean
@@ -113,8 +113,8 @@ Both go before the verb. 才 says something happens late or with effort; 就 say
 
 | text | es | en |
 | --- | --- | --- |
-| 我 六 点 就=ya/already 起床 了 ， 他 十 点 [才/就/都] 起床 。 | Yo me levanté a las seis; él, hasta las diez. | I got up at six. He didn’t get up until ten. |
-| 你 怎么 现在 才 来 ？ | ¿Por qué llegas hasta ahora? | Why are you only getting here now? |
+| 我 六 点 就=ya/already 起床 了 ， 他 十 点 [才/就/都] 起床 。 | Yo me levanté a las seis y él no se levantó hasta las diez. | I got up at six. He didn’t get up until ten. |
+| 你 怎么 现在 才 来 ？ | ¿Por qué llegas apenas ahora? | Why are you only getting here now? |
 | 这 个 题 我 想·了=completado/completed 半 个 小时 才 懂 。 | Tardé media hora en entender este ejercicio. | It took me half an hour to understand this exercise. |
 
 ## rule not-even-one
@@ -154,7 +154,7 @@ This denies something completely: “not a single one”. The noun comes before 
 | 睡觉 以前 要=hay_que/have_to 刷 [牙/牙刷/手] 。 | Antes de dormir hay que cepillarse los dientes. | You have to brush your teeth before bed. |
 | 太 热 了=énfasis/emphasis ， 我 去 洗 个 澡 。 | Qué calor, me voy a dar un baño. | It’s so hot. I’m going to have a shower. |
 | 妈妈 ， 我 已经 洗·了=completado/completed 澡 ， 能 看 电视 了 吗 ？ | Mamá, ya me bañé, ¿puedo ver la tele? | Mom, I’ve had my bath. Can I watch TV now? |
-| 这 是=es/is 你=tu/your 新 牙刷 ， 旧 的=uno/one 不 要 了=ya/anymore 。 | Este es tu cepillo nuevo, el viejo ya no sirve. | This is your new toothbrush. We don’t need the old one anymore. |
+| 这 是=es/is 你=tu/your 的 新 牙刷 ， 旧 的=uno/one 不 要 了=ya/anymore 。 | Este es tu cepillo nuevo, el viejo ya no sirve. | This is your new toothbrush. We don’t need the old one anymore. |
 
 ## rule use-yong
 
@@ -173,7 +173,7 @@ This denies something completely: “not a single one”. The noun comes before 
 | --- | --- | --- |
 | 你 会=sabe/can [用/拿/把] 筷子 吃 饭 吗 ？ | ¿Sabes comer con palillos? | Can you eat with chopsticks? |
 | 喝 牛奶 用 杯子 ， 吃 米饭 用 碗 。 | Para la leche, un vaso; para el arroz, un tazón. | Use a glass for milk and a bowl for rice. |
-| 我 能 用 一下 你=tu/your 电脑 吗 ？ | ¿Puedo usar un momento tu computadora? | Can I use your computer for a moment? |
+| 我 能 用 一下 你=tu/your 的 电脑 吗 ？ | ¿Puedo usar un momento tu computadora? | Can I use your computer for a moment? |
 
 ## rule at-the-table
 
@@ -201,15 +201,15 @@ Rice is eaten from the bowl with chopsticks, and soup with a spoon. Do not stand
 
 ### es
 
-Con 了 al final, 脏了 dice que algo se ensució. Detrás de un verbo, 脏 es el resultado: 弄脏, 穿脏.
+Con 了 al final, 脏了 dice que algo se ensució. Detrás de un verbo, 脏 es el resultado: 穿脏.
 
 ### en
 
-With 了 at the end, 脏了 says something got dirty. After a verb, 脏 is the result: 弄脏, 穿脏.
+With 了 at the end, 脏了 says something got dirty. After a verb, 脏 is the result: 穿脏.
 
 | text | es | en |
 | --- | --- | --- |
-| 你=tu/your 衣服 [脏/旧/干净] 了 ， 拿 去 洗·洗 吧 。 | Tu ropa se ensució, llévala a lavar. | Your clothes got dirty. Go and wash them. |
+| 你=tu/your 的 衣服 [脏/旧/干净] 了 ， 拿 去 洗·洗 吧 。 | Tu ropa se ensució, llévala a lavar. | Your clothes got dirty. Go and wash them. |
 | 新 裤子 才=apenas/only 穿·了=completado/completed 一 天 就=ya/already 脏 了 。 | El pantalón nuevo ya está sucio, y solo me lo puse un día. | I’ve only worn the new pants for a day, and they’re already dirty. |
 
 ## dialogue who-does-what
@@ -234,11 +234,11 @@ With 了 at the end, 脏了 says something got dirty. After a verb, 脏 is the r
 | who | text | es | en |
 | --- | --- | --- | --- |
 | liming | 大卫 ， 都=ya/already 十·一 点 了 ， 你 怎么 才 起床 ？ | David, ya son las once, ¿apenas te levantas? | David, it’s already eleven. Are you only getting up now? |
-| dawei | 昨天 我 三 点 才 睡 。 等·等 ， 我 去 刷 牙 、 洗 脸 。 | Es que ayer me dormí hasta las tres. Espera, me cepillo los dientes y me lavo la cara. | I didn’t get to sleep until three. Wait, I’ll brush my teeth and wash my face. |
-| liming | 你=tu/your 房间 真 脏 ！ 一=un/a 个 干净 的=enlace/link 碗 也=ni/even 没有 。 | ¡Qué sucio está tu cuarto! No hay ni un tazón limpio. | Your room is so dirty! There isn’t a single clean bowl. |
+| dawei | 昨天 我 三 点 才 睡 。 等·等 ， 我 去 刷 牙 、 洗 脸 。 | Es que ayer no me dormí hasta las tres. Espera, me cepillo los dientes y me lavo la cara. | I didn’t get to sleep until three. Wait, I’ll brush my teeth and wash my face. |
+| liming | 你=tu/your 的 房间 真 脏 ！ 一=un/a 个 干净 的=enlace/link 碗 也=ni/even 没有 。 | ¡Qué sucio está tu cuarto! No hay ni un tazón limpio. | Your room is so dirty! There isn’t a single clean bowl. |
 | dawei | 没关系 ， 我 可以 用 杯子 吃 面条儿 。 | No importa, puedo comer los fideos en un vaso. | That’s fine. I can eat noodles out of a cup. |
 | liming | 用 杯子 吃 ？ 筷子 呢 ？ | ¿En un vaso? ¿Y los palillos? | Out of a cup? And chopsticks? |
-| dawei | 啊 ， 筷子 …… 你 看见 我=mi/my 牙刷 了 吗 ？ | Ah, los palillos… ¿Has visto mi cepillo de dientes? | Ah, chopsticks… Have you seen my toothbrush? |
+| dawei | 啊 ， 筷子 …… 你 看见 我=mi/my 的 牙刷 了 吗 ？ | Ah, los palillos… ¿Has visto mi cepillo de dientes? | Ah, chopsticks… Have you seen my toothbrush? |
 | liming | 走 ， 咱们 出去 吃 ！ | ¡Vámonos, comemos fuera! | Come on, we’re eating out! |
 
 ## text house-rules

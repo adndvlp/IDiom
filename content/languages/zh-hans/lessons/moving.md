@@ -150,8 +150,8 @@ Between a verb and its result, 得 says it can be done and 不 that it cannot: �
 
 | text | es | en |
 | --- | --- | --- |
-| 我 找 [到/走/上] 你=tu/your 手表 了 ！ | ¡Encontré tu reloj! | I found your watch! |
-| 谁 把 我=mi/my 椅子 拿·走 了 ？ | ¿Quién se llevó mi silla? | Who took my chair away? |
+| 我 找 [到/走/上] 你=tu/your 的 手表 了 ！ | ¡Encontré tu reloj! | I found your watch! |
+| 谁 把 我=mi/my 的 椅子 拿·走 了 ？ | ¿Quién se llevó mi silla? | Who took my chair away? |
 | 那 个 洗衣机 我 没 买·到 ， 卖·完 了 。 | No conseguí esa lavadora, ya se agotó. | I couldn’t get that washing machine. It was sold out. |
 
 ## rule what-to-do

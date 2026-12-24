@@ -227,7 +227,7 @@ It joins a chore you no longer need with what you can still get done.
 | mali | 过去2 没有 手机 ， 您 不 觉得 不 方便 吗 ？ | Antes no había celular, ¿no le parecía poco práctico? | There were no cell phones in the past. Wasn’t that inconvenient? |
 | zhang | 不 觉得 。 过去2 ， 一=una/one 角 钱 就=entonces/then 能=puedes/can 买 一=un/a 个 冰激凌 ！ | Para nada. ¡Antes con un décimo de yuan te comprabas un helado! | Not at all. In the past, a tenth of a yuan bought you an ice cream! |
 | mali | 那=entonces/then 我 教 您 上网 吧 ， 很 简单 。 | Entonces le enseño a usar internet, es muy sencillo. | Then let me teach you to go online. It’s very simple. |
-| zhang | 好 啊 。 你 先 关注 一下=un_momento/briefly 我=mi/my 网站 。 | Bueno. Primero sigue mi sitio web. | All right. First, follow my website. |
+| zhang | 好 啊 。 你 先 关注 一下=un_momento/briefly 我=mi/my 的 网站 。 | Bueno. Primero sigue mi sitio web. | All right. First, follow my website. |
 | mali | 您 有=tiene/has 网站 ？ …… 有=tiene/has 三·万 人=personas/people 关注 ！ | ¿Tiene un sitio web? … ¡Lo siguen treinta mil personas! | You have a website? … Thirty thousand people follow it! |
 | zhang | 我 每 天 放=subir/post 一=una/a 张2 河 的 照片 。 | Todos los días subo una foto del río. | I post a photo of the river every day. |
 
@@ -242,7 +242,7 @@ It joins a chore you no longer need with what you can still get done.
 | liming | 问 我 奶奶 。 我 写·了=completado/completed 十 个 问题 ， 比如 “ 过去2 怎样 上学 ？ ” | A mi abuela. Escribí diez preguntas, por ejemplo: «¿Cómo se iba antes a la escuela?». | My grandma. I’ve written ten questions, like, “How did people get to school in the past?” |
 | anna | 她 怎么 回答 ？ | ¿Y qué respondió? | What did she answer? |
 | liming | 走路 。 我 问 “ 过去2 周末 做 什么 ” ， 她 说=dice/says “ 过去2 没有 周末 ” 。 | «A pie». Le pregunté qué hacían los fines de semana y dice que antes no había fines de semana. | “On foot.” I asked what they did on weekends, and she says there were no weekends. |
-| anna | 你们=su/your 对话 真 有意思 。 后来 呢 ？ | Qué interesante conversación. ¿Y luego? | What an interesting conversation. And then? |
+| anna | 你们=su/your 的 对话 真 有意思 。 后来 呢 ？ | Qué interesante conversación. ¿Y luego? | What an interesting conversation. And then? |
 | liming | 后来 她 开始 问 我 ： “ 你 跟 陈 同学 发展 得 怎么样 了 ？ ” | Luego empezó a preguntarme ella: «¿Y cómo va lo tuyo con la compañera Chen?». | Then she started asking me: “So how are things going with your classmate Chen?” |
 
 ## text then-and-now
@@ -267,7 +267,7 @@ It joins a chore you no longer need with what you can still get done.
 | text | es | en |
 | --- | --- | --- |
 | 前年 ， 这 条 街 上=en/on 只2 有=había/there_were 三 家=unidad/unit 饭馆 。 现在 有=hay/there_is 三·十 多=y_pico/plus 家=unidad/unit 。 | Hace dos años en esta calle solo había tres restaurantes. Ahora hay más de treinta. | The year before last, there were only three restaurants on this street. Now there are over thirty. |
-| 高铁 站 就 在=está/is 旁边 ， 不久 以前 ， 菜单 上=en/on 也 有·了=completado/completed 外语 。 | La estación de alta velocidad está al lado, y hace poco las cartas ya traen otros idiomas. | The high-speed rail station is right next door, and the menus recently added foreign languages. |
-| 在=en/at 这儿 开 店 的 年轻 人=personas/people 说=dice/says ， 他们=su/their 生活 水平 提高 了 。 | Los jóvenes que tienen negocio aquí dicen que viven mejor. | The young people who run stores here say their standard of living has improved. |
+| 高铁 站 就 在=está/is 旁边 ， 不久 以前 ， 菜单 上=en/on 也 有·了=completado/completed 外语 。 | La estación de alta velocidad está al lado, y desde hace poco las cartas también vienen en otros idiomas. | The high-speed rail station is right next door, and the menus recently added foreign languages. |
+| 在=en/at 这儿 开 店 的 年轻 人=personas/people 说=dice/says ， 他们=su/their 的 生活 水平 提高 了 。 | Los jóvenes que tienen negocio aquí dicen que viven mejor. | The young people who run stores here say their standard of living has improved. |
 | 可是 有些 老人 觉得 ， 街 上=en/on 没有 过去2 那么 安静 了 。 | Pero a algunos mayores les parece que la calle ya no es tan tranquila como antes. | But some older people feel the street isn’t as quiet as it used to be. |
 | 怎样 发展 城市 ， 又 不 影响 老人 的 生活 ？ 这 是=es/is 大家 都 关注 的 问题 。 | ¿Cómo desarrollar la ciudad sin afectar la vida de los mayores? Es algo que interesa a todos. | How can the city develop without affecting older people’s lives? It’s a question everyone is following. |

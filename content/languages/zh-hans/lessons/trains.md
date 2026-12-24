@@ -155,15 +155,16 @@ For two actions in a row: the first takes 了 and the second 就. It works for p
 
 ### es
 
-Detrás de un verbo, 起 es «hacia arriba»: 拿起. Solo, es levantarse de la cama: 早起.
+Detrás de un verbo, 起 es «hacia arriba»: 拿起. 想起 es acordarse de algo. Solo, es levantarse de la cama: 早起.
 
 ### en
 
-After a verb, 起 means “up”: 拿起. On its own, it means getting out of bed: 早起.
+After a verb, 起 means “up”: 拿起. 想起 is to remember something. On its own, it means getting out of bed: 早起.
 
 | text | es | en |
 | --- | --- | --- |
 | 他 拿 [起/完/见]=arriba/up 行李 就=entonces/then 走 了 。 | Tomó su equipaje y se fue. | He picked up his luggage and left. |
+| 上 车 以后 ， 她 才 想 起=a_la_memoria/to_mind 护照 还=todavía/still 在=está/is 家=casa/home 里 。 | Ya arriba del tren se acordó de que había dejado el pasaporte en casa. | Only after getting on the train did she remember that her passport was still at home. |
 | 明天 得2 早 起=levantarse/get_up ， 今天 早 一点儿=más/a_bit 睡 吧 。 | Mañana hay que madrugar, duérmete temprano hoy. | We have to get up early tomorrow, so go to bed early tonight. |
 
 ## rule delayed-or-late
@@ -248,7 +249,7 @@ The days go like this: 前天, 昨天, 今天, 明天, 后天.
 | mali | 大卫 ， 你 到 哪儿 了=ya/anymore ？ 已经 开始 检票 了=ya/anymore ！ | David, ¿por dónde vienes? ¡Ya empezaron a revisar los boletos! | David, where are you? They’ve already started checking tickets! |
 | dawei | 马上 就 到 ！ 我 在=en/at 出租车 里 ， 路上 车 太 多=muchos/many 。 | ¡Ya casi llego! Voy en un taxi y hay mucho tráfico. | I’m almost there! I’m in a taxi, and there’s too much traffic. |
 | mali | 我 告诉 过 你=te/you ， 最好 坐 地铁 ！ | ¡Te dije que lo mejor era venir en metro! | I told you, you’d better take the subway! |
-| dawei | 我=mi/my 行李 太 大 ， 坐 地铁 不 方便 。 | Mi equipaje es muy grande y en metro es incómodo. | My luggage is too big. The subway isn’t convenient. |
+| dawei | 我=mi/my 的 行李 太 大 ， 坐 地铁 不 方便 。 | Mi equipaje es muy grande y en metro es incómodo. | My luggage is too big. The subway isn’t convenient. |
 | anna | 咱们 就=solo/only 去 四 天 ， 你 带·了=completado/completed 什么 ？ | Vamos nada más cuatro días, ¿qué traes? | We’re only going for four days. What did you bring? |
 | dawei | 六 瓶 水 、 两 包 面包 …… 还=además/also 有=hay/there_is 一=un/a 个 西瓜 。 | Seis botellas de agua, dos paquetes de pan… y una sandía. | Six bottles of water, two packs of bread… and a watermelon. |
 | anna | 高铁 上 也 卖 水 ！ 快=rápido/quickly 跑 ， 还=todavía/still 有=hay/there_is 五 分钟=minutos/minutes 就 开 了=ya/anymore ！ | ¡En el tren también venden agua! ¡Corre, que sale en cinco minutos! | They sell water on the train too! Run, it leaves in five minutes! |
@@ -280,6 +281,7 @@ The days go like this: 前天, 昨天, 今天, 明天, 后天.
 | 请 准备 好 护照 ， 拿·好=bien/firmly 自己 的 行李 。 | Tengan listo su pasaporte y no olviden su equipaje. | Please have your passport ready and keep hold of your luggage. |
 | 带 小孩儿 的=que/who 客人 ， 请 从 左边 先 进 。 | Los pasajeros con niños pequeños pueden pasar primero, por la izquierda. | Passengers with small children, please enter first, on the left. |
 | 因为 天气 不 好 ， 去 上海 的 高铁 晚点 四·十 分钟=minutos/minutes 。 | Debido al mal tiempo, el tren a Shanghái tiene un retraso de cuarenta minutos. | Due to bad weather, the train to Shanghai is delayed by forty minutes. |
+| 一=una/one 个 小 男孩儿 不见 了 ： 七 岁 ， 头发 很 短 ， 穿·着 黄色 的 上衣 。 谁 看见 他 ， 请 带 他 到=a/to 一 号 门 ， 他=su/his 妈妈 在=en/at 那儿 等 他 。 | Se busca a un niño: siete años, pelo muy corto, camiseta amarilla. Quien lo vea, por favor, llévelo a la puerta uno, donde lo espera su mamá. | A little boy is missing: seven years old, very short hair, wearing a yellow top. If you see him, please bring him to gate one, where his mom is waiting for him. |
 
 ## text eight-hours
 

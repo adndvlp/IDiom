@@ -133,7 +133,7 @@ This is not a real question: it reminds the listener of something you both know,
 | --- | --- | --- |
 | 她 常 [帮助/帮忙/见面] 楼 里 的 老人 。 | Ella ayuda seguido a las personas mayores del edificio. | She often helps the older people in the building. |
 | 在=en/in 朋友·们 的 帮助=ayuda/help 下=con/with ， 我们 找·到 了 房子 。 | Con la ayuda de los amigos encontramos departamento. | With our friends’ help we found an apartment. |
-| 谢谢 您=su/your 帮助=ayuda/help ！ | ¡Gracias por su ayuda! | Thank you for your help! |
+| 谢谢 您=su/your 的 帮助=ayuda/help ！ | ¡Gracias por su ayuda! | Thank you for your help! |
 
 ## rule host-and-guest
 
@@ -271,7 +271,7 @@ When given a gift, it is common to say first that there was no need, and to open
 | dawei | 我 不 是 还2·给=a/to 你 了 吗 ？ | ¿No te lo devolví ya? | Didn’t I give it back to you? |
 | liming | 没有=o_no/or_not 啊 。 你 再 想·想 。 | No. Piénsalo bien. | No. Think again. |
 | dawei | 啊 ， 刚才 我 把 书 借·给=a/to 安娜 了 。 | Ah, hace un rato se lo presté a Anna. | Oh, a moment ago I lent it to Anna. |
-| liming | 安娜 ， 我=mi/my 书 在=está/is 你 那儿 吗 ？ | Anna, ¿tienes tú mi libro? | Anna, do you have my book? |
+| liming | 安娜 ， 我=mi/my 的 书 在=está/is 你 那儿 吗 ？ | Anna, ¿tienes tú mi libro? | Anna, do you have my book? |
 | anna | 我 刚刚 把 它 借·给=a/to 玛丽 了 ！ | ¡Se lo acabo de prestar a María! | I’ve just lent it to María! |
 | liming | 你们 怎么 都 喜欢 这 本 书 ？ 我 自己 还=todavía/still 没 看 呢=énfasis/emphasis ！ | ¿Por qué a todos les gusta tanto? ¡Yo todavía ni lo leo! | Why do you all like this book so much? I haven’t even read it yet! |
 

@@ -251,7 +251,7 @@ These qualities tell how something is done when 地 joins them to the verb. In c
 | who | text | es | en |
 | --- | --- | --- | --- |
 | dawei | 安娜 ， 你 哭 了 ？ 谁 让 你 难过 了 ？ | Anna, ¿estás llorando? ¿Quién te puso triste? | Anna, are you crying? Who made you sad? |
-| anna | 没有 人 。 我 在 看 一=un/a 个 电影 ， 里面 的 小 狗 等·了=completado/completed 他=su/his 朋友 九 年 。 | Nadie. Estoy viendo una película en la que un perrito espera nueve años a su amigo. | Nobody did. I’m watching a movie where a little dog waits nine years for his friend. |
+| anna | 没有 人 。 我 在 看 一=un/a 个 电影 ， 里面 的 小 狗 等·了=completado/completed 他=su/his 的 朋友 九 年 。 | Nadie. Estoy viendo una película en la que un perrito espera nueve años a su amigo. | Nobody did. I’m watching a movie where a little dog waits nine years for his friend. |
 | dawei | 是 电影 啊 ， 别 难过 了=ya/anymore 。 | Es una película, no te pongas triste. | It’s only a movie. Don’t be sad. |
 | anna | 你 坐·下 看=leer/read 一会儿 吧 。 | Siéntate y mírala un rato. | Sit down and watch for a while. |
 | dawei | 好 吧 ， 就 看 五 分钟=minutos/minutes 。 | Bueno, nada más cinco minutos. | All right, just five minutes. |
@@ -278,7 +278,7 @@ These qualities tell how something is done when 地 joins them to the verb. In c
 
 | text | es | en |
 | --- | --- | --- |
-| 玛丽 和 大卫 都 是 我=mi/my 好 朋友 ， 可是 他们 非常 不同 。 | María y David son muy buenos amigos míos, pero son muy distintos. | María and David are both good friends of mine, but they are very different. |
+| 玛丽 和 大卫 都 是 我=mi/my 的 好 朋友 ， 可是 他们 非常 不同 。 | María y David son muy buenos amigos míos, pero son muy distintos. | María and David are both good friends of mine, but they are very different. |
 | 玛丽 做=hace/does 事 特别 认真 ， 每 次 都 早 到 十 分钟=minutos/minutes 。 | María se esmera en todo y siempre llega diez minutos antes. | María takes everything seriously and always arrives ten minutes early. |
 | 大卫 比较 慢 ， 每 次 都 晚 到 半 个 小时 ， 可 他 很 关心 朋友 。 | David es más lento y siempre llega media hora tarde, pero está muy pendiente de sus amigos. | David is slower and always arrives half an hour late, but he cares about his friends. |
 | 上=pasada/last 个 星期 我 病 了 ， 玛丽 给=a/to 我 买 药 ， 大卫 给=a/to 我 唱 歌 。 | La semana pasada me enfermé. María me compró medicinas y David me cantó. | Last week I was ill. María bought me medicine, and David sang to me. |

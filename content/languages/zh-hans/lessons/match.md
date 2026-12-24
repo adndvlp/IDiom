@@ -190,7 +190,7 @@ Games played with the hands or a racket take 打: 打网球, 打羽毛球, 打�
 ## dialogue nine-nil
 
 - es: Nueve a cero
-- en: Nine–nil
+- en: Nine to nothing
 
 | who | text | es | en |
 | --- | --- | --- | --- |
@@ -211,7 +211,7 @@ Games played with the hands or a racket take 打: 打网球, 打羽毛球, 打�
 | who | text | es | en |
 | --- | --- | --- | --- |
 | wang | 下=próxima/next 个 星期 有=hay/there_is 运动会 ， 谁 想=quiere/wants_to 参加 ？ | La próxima semana es la jornada deportiva, ¿quién quiere participar? | Sports day is next week. Who wants to take part? |
-| anna | 老师 ， 我 参加 网球 比赛 。 | Profesora, yo me apunto al tenis. | Professor, I’ll do the tennis. |
+| anna | 老师 ， 我 参加 网球 比赛 。 | Profesora, yo me apunto al tenis. | Professor, I’ll play tennis. |
 | mali | 我 想=quiero/want_to 跑步 ， 五·千 米 。 | Yo quiero correr cinco mil metros. | I’d like to run five thousand meters. |
 | wang | 太 好 了=énfasis/emphasis ！ 大卫 ， 你 身高 多少 ？ | ¡Muy bien! David, ¿cuánto mides? | Great! David, how tall are you? |
 | dawei | 一 米 八 五 。 | Uno ochenta y cinco. | One meter eighty-five. |
@@ -228,7 +228,7 @@ Games played with the hands or a racket take 打: 打网球, 打羽毛球, 打�
 | 上=pasado/last 个 星期·六 ， 我们=nuestra/our 学校 开=celebrar/hold 运动会 ， 三·百 多=y_pico/plus 个 学生 参加 。 | El sábado pasado se celebró la jornada deportiva de nuestra escuela, con más de trescientos estudiantes. | Our school held its sports day last Saturday, with more than three hundred students taking part. |
 | 体育馆 里 的=de/of 女生 排球 比赛 最 好看 ， 打·了=completado/completed 两 个 小时 才 结束 。 | El partido más emocionante fue el de voleibol femenino en el gimnasio, que duró dos horas. | The best match was the women’s volleyball in the gym, which lasted two hours. |
 | 留学生 大卫 参加·了=completado/completed 跳=salto/jump·高=de_altura/high ， 他 跳=saltar/jump·了=completado/completed 一 米 二 。 | El estudiante extranjero David compitió en salto de altura y saltó un metro veinte. | International student David did the high jump and cleared one meter twenty. |
-| 虽然 得分=puntuación/score 不 高 ， 可是 大家 都 记·住=bien/firmly 了=completado/completed 他=lo/him ： 他=su/his 鞋 飞·到=a/to 了=completado/completed 老师 的 桌子 上 。 | Aunque su puntuación fue baja, nadie lo olvidará: su zapato fue a dar a la mesa de los profesores. | His score wasn’t high, but no one will forget him: his shoe landed on the teachers’ table. |
+| 虽然 得分=puntuación/score 不 高 ， 可是 大家 都 记·住=bien/firmly 了=completado/completed 他=lo/him ： 他=su/his 的 鞋 飞·到=a/to 了=completado/completed 老师 的 桌子 上 。 | Aunque su puntuación fue baja, nadie lo olvidará: su zapato fue a dar a la mesa de los profesores. | His score wasn’t high, but no one will forget him: his shoe landed on the teachers’ table. |
 
 ## text the-last-runner
 
@@ -239,6 +239,6 @@ Games played with the hands or a racket take 打: 打网球, 打羽毛球, 打�
 | --- | --- | --- |
 | 我 跑·了=completado/completed 五·千 米 ， 跑 得 很 慢 ， 是=fue/was 最后 一=una/one 个 。 | Corrí los cinco mil metros muy despacio y me quedé en último lugar. | I ran the five thousand meters very slowly and was in last place. |
 | 别人 都 跑·完 了 ， 几乎 只2 有=hay/there_is 我 一=una/one 个 人=persona/person 还=todavía/still 在=estoy/am 跑 。 | Todos los demás habían terminado y casi la única que seguía corriendo era yo. | Everyone else had finished, and I was almost the only one still running. |
-| 我 正 想=pensar/think “ 别 跑 了=ya/anymore 吧 ” ， 突然 听见 有=hay/there_is 人=alguien/someone 叫=llamar/call 我=mi/my 名字 。 | Estaba pensando «mejor ya no corro» cuando de repente oí mi nombre. | I was just thinking, “Maybe I should stop,” when I suddenly heard someone call my name. |
+| 我 正 想=pensar/think “ 别 跑 了=ya/anymore 吧 ” ， 突然 听见 有=hay/there_is 人=alguien/someone 叫=llamar/call 我=mi/my 的 名字 。 | Estaba pensando «mejor ya no corro» cuando de repente oí mi nombre. | I was just thinking, “Maybe I should stop,” when I suddenly heard someone call my name. |
 | 是=fue/was 安娜 、 大卫 和 李明 ， 他们 都 过来 跟 我 一起 跑 ！ | Eran Anna, David y Li Ming, ¡que venían a correr conmigo! | It was Anna, David and Li Ming, coming over to run with me! |
 | 王 老师=profesora/teacher 说=dice/says ： “ 这 是=es/is 今天 最 好看 的 比赛 。 ” | La profesora Wang dijo: «Esta fue la mejor carrera del día». | Professor Wang said, “That was the best race of the day.” |

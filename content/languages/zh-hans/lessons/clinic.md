@@ -221,7 +221,7 @@ After a verb, 住 says that something stays firm or still: 记住, 站住, 拿�
 
 | text | es | en |
 | --- | --- | --- |
-| 你=tu/your 蛋糕 我 能 吃 一 [口/层/遍]=bocado/bite 吗 ？ | ¿Me das una mordida de tu pastel? | Can I have a bite of your cake? |
+| 你=tu/your 的 蛋糕 我 能 吃 一 [口/层/遍]=bocado/bite 吗 ？ | ¿Me das una mordida de tu pastel? | Can I have a bite of your cake? |
 | 这 种 药 不 好喝 ， 他 一 口=trago/gulp 就 喝·完 了 。 | Esta medicina sabe mal, se la tomó de un trago. | This medicine tastes bad. He drank it in one gulp. |
 
 ## rule check-and-no-way
@@ -250,7 +250,7 @@ After a verb, 住 says that something stays firm or still: 记住, 站住, 拿�
 | who | text | es | en |
 | --- | --- | --- | --- |
 | doctor | 你 怎么 了 ？ 哪儿 不 舒服 ？ | ¿Qué te pasó? ¿Qué te duele? | What happened to you? Where does it hurt? |
-| dawei | 我 刚才 一边 骑 车 一边 看 手机 …… 车 没事 ， 我=mi/my 腿 有=tiene/has 事 。 | Hace un rato iba en bici viendo el celular… A la bici no le pasó nada, pero a mi pierna sí. | I was looking at my phone while riding my bike… The bike is fine, but my leg isn’t. |
+| dawei | 我 刚才 一边 骑 车 一边 看 手机 …… 车 没事 ， 我=mi/my 的 腿 有=tiene/has 事 。 | Hace un rato iba en bici viendo el celular… A la bici no le pasó nada, pero a mi pierna sí. | I was looking at my phone while riding my bike… The bike is fine, but my leg isn’t. |
 | doctor | 我 检查 一下=un_momento/briefly 。 这儿 疼 吗 ？ | Déjame revisar. ¿Te duele aquí? | Let me check. Does it hurt here? |
 | dawei | 啊 ， 疼 ！ 我 得2 住院 吗 ？ 我 有点儿 害怕 。 | ¡Ay, sí! ¿Me tengo que quedar internado? Me da un poco de miedo. | Ow, yes! Do I have to stay in the hospital? I’m a bit scared. |
 | doctor | 不用 。 可是 这 个 星期 不 能 骑 车 ， 也 不 能 踢 球 ， 只能 在=en/at 家=casa/home 休息 。 | No hace falta. Pero esta semana nada de bici ni de fútbol, solo reposo en casa. | No need. But no cycling and no soccer this week. You can only rest at home. |
@@ -267,7 +267,7 @@ After a verb, 住 says that something stays firm or still: 记住, 站住, 拿�
 | mali | 张 爷爷 ， 我们 来 看 您 了=énfasis/emphasis ！ 您 好 一点儿=más/a_bit 了 吗 ？ | Abuelo Zhang, ¡vinimos a verlo! ¿Ya se siente mejor? | Grandpa Zhang, we’ve come to see you! Are you feeling any better? |
 | zhang | 好 多 了 ！ 就=solo/only 是 感冒 ， 昨天 还=todavía/still 有点儿 发烧 ， 今天 没事 了=ya/anymore 。 | ¡Mucho mejor! Es solo un catarro. Ayer todavía tenía algo de fiebre, pero hoy ya no. | Much better! It’s only a cold. I still had a slight fever yesterday, but today I’m fine. |
 | anna | 这 是 送 您 的=que/that 香蕉 ， 很 新鲜 。 | Le trajimos plátanos, están muy frescos. | We brought you some bananas. They’re very fresh. |
-| zhang | 谢谢 ！ 陈 奶奶 天·天=todos_los_días/every_day 让 我 喝 水 、 吃 药 、 睡觉 ， 一 口=trago/sip 酒 都=ni/even 不 让 喝 。 | ¡Gracias! Chen me tiene todo el día tomando agua, medicina y durmiendo. No me deja ni un trago. | Thank you! Every day Chen makes me drink water, take medicine and sleep. She won’t let me have even a sip of liquor. |
+| zhang | 谢谢 ！ 陈 奶奶 天·天=todos_los_días/every_day 让 我 喝 水 、 吃 药 、 睡觉 ， 一 口=trago/sip 酒 都=ni/even 不 让 喝 。 | ¡Gracias! La abuela Chen me tiene todo el día con agua, medicinas y siestas. No me deja ni un trago de licor. | Thank you! Every day Grandma Chen makes me drink water, take medicine and sleep. She won’t let me have even a sip of liquor. |
 | mali | 她 是 关心 您 啊 。 您 什么 时候 能=puedes/can 出院 ？ | Es que se preocupa por usted. ¿Cuándo sale? | That’s because she cares about you. When can you leave the hospital? |
 | zhang | 明天 。 可是 回 家=casa/home 以后 ， 陈 “ 医生 ” 一=una/one 天 会=futuro/will 检查 我 十 次=veces/times ！ | Mañana. Pero en casa, la «doctora» Chen me va a revisar diez veces al día. | Tomorrow. But once I’m home, “Doctor” Chen will check on me ten times a day! |
 
@@ -292,5 +292,5 @@ After a verb, 住 says that something stays firm or still: 记住, 站住, 拿�
 | --- | --- | --- |
 | 我 从小 就 怕 看 牙 。 可是 上=pasado/last 个 星期 ， 我 牙 疼 得 吃 不 了=poder/able 东西 ， 只能 去 医院 。 | Desde niño me da miedo el dentista. Pero la semana pasada la muela me dolía tanto que no podía comer, y no tuve más remedio que ir al hospital. | I’ve been afraid of the dentist since I was little. But last week my tooth hurt so much that I couldn’t eat, so I had no choice but to go to the hospital. |
 | 医生 让 我 张2·开=abrir/open 嘴 ， 我 心里 害怕 极 了=énfasis/emphasis 。 她 说=dice/says ： “ 放心 ， 一点儿=nada/at_all 也=ni/even 不 疼 。 ” | La doctora me pidió que abriera la boca y yo estaba aterrado. Me dijo: «Tranquilo, no duele nada». | The dentist asked me to open my mouth, and I was terrified. She said, “Don’t worry, it won’t hurt at all.” |
-| 直到 她 说=dijo/said “ 好=listo/done 了 ” ， 我 才 发现 ， 她 说 得 对 。 | Hasta que dijo «listo» me di cuenta de que tenía razón. | It wasn’t until she said “All done” that I realized she was right. |
+| 直到 她 说=dijo/said “ 好=listo/done 了 ” ， 我 才 发现 ， 她 说 得 对 。 | Solo cuando dijo «listo» me di cuenta de que tenía razón. | It wasn’t until she said “All done” that I realized she was right. |
 | 旁边 一=un/a 个 小 女孩儿 看·着 我 说=dice/says ： “ 叔叔 ， 你 比 我 还=aún/even 怕 ！ ” | Una niñita que estaba al lado me miró y dijo: «Señor, ¡usted tiene más miedo que yo!». | A little girl next to me looked at me and said, “Mister, you’re even more scared than I am!” |

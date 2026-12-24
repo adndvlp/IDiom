@@ -46,22 +46,22 @@ review:
 
 ## rule able-to
 
-- es: 听得懂 y 听不懂
-- en: 听得懂 and 听不懂
+- es: 听不懂, no 不能听懂
+- en: 听不懂, not 不能听懂
 
 ### es
 
-Entre el verbo y su resultado, 得 dice que se puede lograr y 不, que no se puede: 听得懂, 听不懂.
+«No lo logro» se dice con 不 en medio: 听不懂. 不能 delante del verbo suena a prohibición: 不能看, «no se puede mirar». Para preguntar se unen las dos formas: 听得懂听不懂？
 
 ### en
 
-Between a verb and its result, 得 says the result can be reached and 不 that it cannot: 听得懂, 听不懂.
+“I can’t manage it” takes 不 in the middle: 听不懂. 不能 before the verb sounds like a ban: 不能看, “you may not look”. To ask, join both forms: 听得懂听不懂？
 
 | text | es | en |
 | --- | --- | --- |
 | 老师 讲 得 很 慢 ， 我 听 [得/在/过]=se_puede/able_to 懂 。 | La profesora explica despacio y la entiendo. | The teacher explains slowly, and I can understand her. |
 | 这么 多=muchos/many 作业 ， 今天 写 [不/没/别] 完 ！ | ¡Con tanta tarea, hoy no termino! | There’s so much homework that I can’t finish it today! |
-| 黑板 上=en/on 的 字 太 小 ， 你 看 得=se_puede/able_to 见 吗 ？ | Las letras del pizarrón son muy chicas, ¿alcanzas a verlas? | The writing on the board is so small. Can you see it? |
+| 黑板 上=en/on 的 字 太 小 ， 你 看 得=se_puede/able_to 见 看 不=no_se_puede/not_able_to 见 ？ | Las letras del pizarrón son muy chicas, ¿alcanzas a verlas? | The writing on the board is so small. Can you see it? |
 
 ## rule for-someone
 
@@ -117,7 +117,7 @@ As a noun, 分 is a point on a grade. It goes with 得, read dé, or with 考: �
 | --- | --- | --- |
 | 你 数学 考·了=completado/completed 多少 [分/节/页]=puntos/points ？ | ¿Cuánto sacaste en matemáticas? | What did you get in math? |
 | 我 历史 得3·了=completado/completed 九·十 分=puntos/points ！ | ¡Saqué noventa en historia! | I got ninety in history! |
-| 这 个 学期 ， 她=su/her 成绩 比 我 好 。 | Este semestre ella tiene mejores notas que yo. | This semester her grades are better than mine. |
+| 这 个 学期 ， 她=su/her 的 成绩 比 我 好 。 | Este semestre ella tiene mejores notas que yo. | This semester her grades are better than mine. |
 
 ## rule receive-dedao
 
@@ -188,7 +188,7 @@ As a noun, 分 is a point on a grade. It goes with 得, read dé, or with 考: �
 
 | text | es | en |
 | --- | --- | --- |
-| 你=tu/your 汉语 水平 [提高/完成/打开] 得 很 快 。 | Tu nivel de chino ha subido muy rápido. | Your Chinese has improved very quickly. |
+| 你=tu/your 的 汉语 水平 [提高/完成/打开] 得 很 快 。 | Tu nivel de chino ha subido muy rápido. | Your Chinese has improved very quickly. |
 | 想=quieres/want_to 提高 成绩 ， 就=entonces/then 得2 认真 听 课 。 | Si quieres mejorar tus notas, tienes que poner atención en clase. | If you want to improve your grades, you have to pay attention in class. |
 
 ## rule classes-schools

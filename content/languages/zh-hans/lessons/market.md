@@ -131,7 +131,7 @@ Two numbers in a row give an approximate amount: 两三个, 七八岁. You don�
 | --- | --- | --- |
 | 今天 有=hay/there_are 客人 ， 我们 [多/很/太]=más/more 买 两 斤 肉 吧 。 | Hoy hay invitados, compremos un kilo más de carne. | We have guests today. Let’s buy another kilo of meat. |
 | 请 少=menos/less 放 一点儿=un_poco/a_bit 糖 。 | Póngale menos azúcar, por favor. | Please put in less sugar. |
-| 今天 我 早 到·了=completado/completed 十 分钟=minutos/minutes 。 | Hoy llegué diez minutos antes. | Today I arrived ten minutes early. |
+| 今天 我 比 老师 早 到·了=completado/completed 十 分钟=minutos/minutes 。 | Hoy llegué diez minutos antes que el profesor. | Today I got here ten minutes before the teacher. |
 
 ## rule bargaining
 

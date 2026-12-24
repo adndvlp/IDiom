@@ -105,7 +105,7 @@ The number goes before 年级, and the class, 班, comes after: 二年级一班,
 
 ### es
 
-语言 es cualquier idioma y 外语, el que no es tuyo. Se cuentan con 门 o, más fácil, con 个. «Saber un idioma» se dice 会说.
+语言 es cualquier idioma y 外语, el que no es tuyo. «Saber un idioma» se dice 会说.
 
 ### en
 
@@ -151,7 +151,7 @@ This says that two things are the same. To deny it, put 不 before 一样, not b
 
 | text | es | en |
 | --- | --- | --- |
-| 我=mi/my 书包 跟 你=tu/your 的=uno/one 一样 。 | Mi mochila es igual a la tuya. | My school bag is the same as yours. |
+| 我=mi/my 的 书包 跟 你=tu/your 的=uno/one 一样 。 | Mi mochila es igual a la tuya. | My school bag is the same as yours. |
 | 这 两 个 字 不 [一样/一起/一些] ， 你 再 看·看 。 | Estos dos caracteres no son iguales, míralos otra vez. | These two characters are not the same. Look again. |
 | 今天 的 课 跟 昨天 的=uno/one 不 一样 。 | La clase de hoy no es como la de ayer. | Today’s class is different from yesterday’s. |
 

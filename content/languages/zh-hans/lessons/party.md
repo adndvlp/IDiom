@@ -93,7 +93,7 @@ A question word with 都 covers everything: 谁都, “everyone”. With 不 or 
 | --- | --- | --- |
 | 这个 故事 [谁/哪儿/多少]=todos/everyone 都 听·过 。 | Esta historia la conocen todos. | Everyone has heard this story. |
 | 我 今天 太 累 ， 什么=nada/anything 都=ni/even 不 想=quiero/want_to 做 。 | Hoy estoy agotado, no quiero hacer nada. | I’m too tired today. I don’t want to do anything. |
-| 我=mi/my 耳机 呢=ahora/now ？ 哪儿=ningún_lado/anywhere 都=ni/even 没有 ！ | ¿Y mis audífonos? ¡No están por ningún lado! | Where are my headphones? I can’t find them anywhere! |
+| 我=mi/my 的 耳机 呢=ahora/now ？ 哪儿=ningún_lado/anywhere 都=ni/even 没有 ！ | ¿Y mis audífonos? ¡No están por ningún lado! | Where are my headphones? I can’t find them anywhere! |
 
 ## rule one-and-all
 
@@ -128,7 +128,7 @@ A repeated measure word means “every single one”: 个个, 张张, 件件. It
 
 | text | es | en |
 | --- | --- | --- |
-| 你=tu/your [声音/名单/成绩] 怎么=qué/what 了=pasa/wrong ？ 感冒 了 吗 ？ | ¿Qué te pasa en la voz? ¿Estás resfriado? | What’s wrong with your voice? Do you have a cold? |
+| 你=tu/your 的 [声音/名单/成绩] 怎么=qué/what 了=pasa/wrong ？ 感冒 了 吗 ？ | ¿Qué te pasa en la voz? ¿Estás resfriado? | What’s wrong with your voice? Do you have a cold? |
 | 走 以前 ， 跟 我 说=avisar/tell 一=una/a 声 。 | Avísame antes de irte. | Let me know before you leave. |
 | 我 叫=llamar/call·了=completado/completed 你 三 声 ， 你 都=ni/even 没 听见 。 | Te llamé tres veces y ni me oíste. | I called you three times and you didn’t even hear me. |
 
@@ -215,7 +215,7 @@ It is in front of a person, with or without 的: 在大家面前. For a building
 | wang | 星期·五 是=son/are 晚会 。 每 个 人=personas/people 都 要=tener_que/have_to 表演 一=un/a 个 节目 。 | El viernes es la gala. Cada uno tiene que presentar un número. | The show is on Friday. Everyone has to do an act. |
 | anna | 我 跳舞 ， 玛丽 唱 歌 。 | Yo bailo y María canta. | I’ll dance, and María will sing. |
 | dawei | 老师 ， 我 也 想=quiero/want_to 唱 ！ | Profesora, ¡yo también quiero cantar! | Professor, I want to sing too! |
-| mali | 大卫 …… 你=tu/your 声音 很 特别 。 | David… Tu voz es muy especial. | David… Your voice is very special. |
+| mali | 大卫 …… 你=tu/your 的 声音 很 特别 。 | David… Tu voz es muy especial. | David… Your voice is very special. |
 | dawei | “ 特别 ” 是=es/is 好听 还是 难听 ？ | ¿«Especial» es bonita o fea? | Is “special” good or bad? |
 | anna | 就=entonces/then 是=son/are 听·过 一 次=veces/times ， 谁 都=ni/even 忘 不 了=poder/able 。 | Que quien la oye una vez ya no la olvida. | It means once you hear it, you never forget it. |
 | wang | 大卫 ， 你 来 介绍 节目 吧 。 只有 你 不 怕 在=en/at 大家 面前 说话 。 | David, mejor presenta tú los números. Eres el único que no teme hablar delante de todos. | David, you can introduce the acts. You’re the only one who’s not afraid of speaking in front of everyone. |

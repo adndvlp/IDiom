@@ -89,16 +89,17 @@ Repeating 一 + measure word means “one by one” and goes before the verb: �
 
 ### es
 
-Detrás de 写, 记 o 画, 下来 dice que algo queda guardado: 写下来, «anotar».
+Detrás de 写, 记 o 画, 下来 dice que algo queda guardado: 写下来, «anotar». Si lleva algo detrás, basta 下: 写下名字.
 
 ### en
 
-After 写, 记 or 画, 下来 says that something is kept for later: 写下来, “write it down”.
+After 写, 记 or 画, 下来 says that something is kept for later: 写下来, “write it down”. When something follows, 下 is enough: 写下名字.
 
 | text | es | en |
 | --- | --- | --- |
 | 请 把 作业 写 [下来/上来/出去]=para_guardarlo/down 。 | Anoten la tarea, por favor. | Please write down the homework. |
 | 他 说 得=tan/so 太 快 ， 我 没 记 下来=para_guardarlo/down 。 | Habló muy rápido y no lo anoté. | He spoke too fast, and I didn’t write it down. |
+| 他 写 下=en_el_papel/down 自己 的 名字 就=entonces/then 走 了 。 | Escribió su nombre y se fue. | He wrote down his name and left. |
 
 ## rule memorize-ji
 
@@ -117,7 +118,7 @@ After 写, 记 or 画, 下来 says that something is kept for later: 写下来, 
 | --- | --- | --- |
 | 上课 的 时候 ， 我 喜欢 [记/练/借] 笔记 。 | En clase me gusta tomar apuntes. | I like to take notes in class. |
 | 今天 的 词 你 都 记·住=retener/keep 了 吗 ？ | ¿Ya te aprendiste todas las palabras de hoy? | Have you learned all of today’s words? |
-| 我 记 不 住=retener/keep 他=su/his 名字 。 | No logro aprenderme su nombre. | I can never remember his name. |
+| 我 记 不 住=retener/keep 他=su/his 的 名字 。 | No logro aprenderme su nombre. | I can never remember his name. |
 
 ## rule how-long-doing
 
@@ -209,7 +210,7 @@ The number comes first: 第十页, “page ten”; 第二段, “the second para
 
 | text | es | en |
 | --- | --- | --- |
-| 你=tu/your 汉语 [越来越/特别/非常] 好 了 ！ | ¡Tu chino es cada vez mejor! | Your Chinese is getting better and better! |
+| 你=tu/your 的 汉语 [越来越/特别/非常] 好 了 ！ | ¡Tu chino es cada vez mejor! | Your Chinese is getting better and better! |
 | 天气 越来越 热 ， 教室 里 没有 空调 。 | Hace cada vez más calor y en el salón no hay aire acondicionado. | It’s getting hotter and hotter, and there’s no air conditioning in the classroom. |
 
 ## rule dictionary-points
@@ -254,7 +255,7 @@ The number comes first: 第十页, “page ten”; 第二段, “the second para
 | dawei | 玛丽 ， 你 每 次 都 考 得 那么 好 ， 有 什么 办法 ？ | María, siempre te va tan bien en los exámenes, ¿cómo le haces? | María, you always do so well on tests. How do you do it? |
 | mali | 我 把 新 词 写·在=en/at 笔记本 上 ， 每 天 复习 一=una/one 遍 。 | Anoto las palabras nuevas en una libreta y las repaso todos los días. | I write the new words in a notebook and go over them every day. |
 | dawei | 就 这样 ？ 我 也 记 笔记 啊 。 | ¿Nada más? Yo también tomo apuntes. | That’s all? I take notes too. |
-| mali | 我 看=a_ver/see 一下=un_momento/briefly 你=tu/your 笔记本 。 这 页 是 小 狗 ， 这 页 是 小 猫 …… 你 画 得 真 不错 。 | A ver tu libreta. En esta página hay un perrito, en esta un gatito… Dibujas muy bien. | Let me see your notebook. A puppy on this page, a kitten on this one… You draw really well. |
+| mali | 我 看=a_ver/see 一下=un_momento/briefly 你=tu/your 的 笔记本 。 这 页 是 小 狗 ， 这 页 是 小 猫 …… 你 画 得 真 不错 。 | A ver tu libreta. En esta página hay un perrito, en esta un gatito… Dibujas muy bien. | Let me see your notebook. A puppy on this page, a kitten on this one… You draw really well. |
 | dawei | 上课 的 时候 ， 我 越来越 会=sabe/can 画 了 。 | Es que en clase dibujo cada vez mejor. | I’ve been getting better and better at drawing in class. |
 | mali | 那=entonces/then 你 把 每 个 词 都 画 下来=para_guardarlo/down 吧 ， 这样 你 就=entonces/then 能 记·住=retener/keep 了 ！ | Entonces dibuja cada palabra, ¡así sí te las aprenderás! | Then draw every word. That way you’ll remember them! |
 
@@ -268,7 +269,7 @@ The number comes first: 第十页, “page ten”; 第二段, “the second para
 | 每 天 下课 以后 ， 我 先 写 作业 ， 再=luego/then 复习 。 | Todos los días, después de clase, primero hago la tarea y luego repaso. | Every day after class I first do my homework and then review. |
 | 我 把 课文 读 两 遍 ， 第-一=primera/first 遍 看 意思 ， 第-二=segunda/second 遍 练 说 。 | Leo el texto dos veces: la primera me fijo en el sentido y la segunda practico en voz alta. | I read the text twice: the first time for the meaning, and the second to practice speaking. |
 | 不 懂 的=enlace/link 句子 ， 我 用 铅笔 写 一=un/a 个 “ 问 ” 字 ， 第-二=segundo/next 天 问 老师 。 | En las oraciones que no entiendo escribo con lápiz el carácter 问 y al otro día le pregunto a la profesora. | Next to sentences I don’t understand I write the character 问 in pencil, and the next day I ask the teacher. |
-| 现在 我=mi/my 课本 上 “ 问 ” 字 越来越 少 了 。 | Ahora en mi libro hay cada vez menos 问. | Now there are fewer and fewer 问s in my textbook. |
+| 现在 我=mi/my 的 课本 上 “ 问 ” 字 越来越 少 了 。 | Ahora en mi libro hay cada vez menos 问. | Now there are fewer and fewer 问s in my textbook. |
 
 ## text li-mings-dictionary
 

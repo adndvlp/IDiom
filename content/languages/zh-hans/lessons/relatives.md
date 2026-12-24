@@ -285,7 +285,7 @@ The other person goes with 跟, and the relationship is 好 or 不好: 我跟她
 | --- | --- | --- |
 | 星期·六 我 去·了=completado/completed 李明 叔叔 家 。 他=su/his 爱人 姓 王 ， 大家 叫 她 小 王 。 | El sábado fui a casa del tío de Li Ming. Su esposa se apellida Wang y todos le dicen Xiao Wang. | On Saturday I went to Li Ming’s uncle’s home. His wife’s surname is Wang, and everyone calls her Xiao Wang. |
 | 他们 是=énfasis/emphasis 在=en/at 火车 上 认识 的=énfasis/emphasis ： 叔叔 坐·错 了 车 ， 她 帮 他 看·了=completado/completed 票 。 | Se conocieron en un tren: él se equivocó de tren y ella le revisó el boleto. | They met on a train: he got on the wrong one, and she checked his ticket for him. |
-| 结婚 这 天 ， 新 夫妻 都 穿·着 红色 的 衣服 ， 特别 好看 。 | El día de la boda los novios iban vestidos de rojo, guapísimos. | On their wedding day the couple both wore red and looked wonderful. |
+| 结婚 那 天 ， 夫妻 两 个 人 都 穿·着 红色 的 衣服 ， 特别 好看 。 | El día de la boda los novios iban vestidos de rojo, guapísimos. | On their wedding day the couple both wore red and looked wonderful. |
 | 老人 和 孩子 坐 在=en/at 前面 ， 年轻 人 在=en/at 后面 唱 歌 。 | Los mayores y los niños se sentaron adelante y los jóvenes cantaban atrás. | The elderly and the children sat in front, and the young people sang at the back. |
 | 李明 的 爷爷 又 哭 又 笑 ： “ 小 儿子 也 长2·大 了 ！ ” | El abuelo de Li Ming lloraba y reía: «¡El menor también se hizo grande!». | Li Ming’s grandpa was crying and laughing: “My little boy has grown up too!” |
 | 叔叔 今年 三·十·八 岁 。 | El tío tiene treinta y ocho años. | The uncle is thirty-eight. |

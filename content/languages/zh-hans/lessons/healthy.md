@@ -263,7 +263,7 @@ A whole action can be the subject without any change: 走路很健康, “walkin
 
 | text | es | en |
 | --- | --- | --- |
-| 一 、 早 睡 早 起床 ， 每 天 睡 七-八 个 小时=horas/hours 。 | 1. Acuéstate y levántate temprano, y duerme de siete a ocho horas al día. | 1. Go to bed early, get up early, and sleep seven to eight hours a day. |
+| 一 、 早 一点儿 睡觉 ， 早 一点儿 起床 ， 每 天 睡 七-八 个 小时=horas/hours 。 | 1. Acuéstate y levántate temprano, y duerme de siete a ocho horas al día. | 1. Go to bed early, get up early, and sleep seven to eight hours a day. |
 | 二 、 平时 多=más/more 走路 ， 少=menos/less 坐 车 ； 能 爬 楼梯 ， 就 别 坐 电梯 。 | 2. Camina más y usa menos el auto. Si puedes subir por las escaleras, no tomes el elevador. | 2. Walk more and drive less. If you can take the stairs, don’t take the elevator. |
 | 三 、 早饭 吃·好 ， 午饭 吃·饱 ， 晚饭 吃·少 。 | 3. Desayuna bien, come hasta llenarte y cena poco. | 3. Eat a good breakfast, a filling lunch and a light dinner. |
 | 四 、 别 总 生气 。 越 开心 ， 越 健康 ！ | 4. No te enojes siempre por todo. ¡Cuanto más contento, más sano! | 4. Don’t get angry all the time. The happier you are, the healthier you’ll be! |

@@ -130,7 +130,7 @@ As with 下雨 and 下雪, the verb comes first: 刮风了, “it’s windy”.
 | text | es | en |
 | --- | --- | --- |
 | 外面 [刮/下/开] 风 了=ya/anymore ， 把 门 关·上=bien/shut 吧 。 | Ya empezó a soplar el viento, cierra la puerta. | It’s getting windy outside. Shut the door. |
-| 风 太 大 了=énfasis/emphasis ， 我=mi/my 伞 都=hasta/even 坏 了 。 | Hay tanto viento que hasta se me rompió el paraguas. | The wind is so strong that it even broke my umbrella. |
+| 风 太 大 了=énfasis/emphasis ， 我=mi/my 的 伞 都=hasta/even 坏 了 。 | Hay tanto viento que hasta se me rompió el paraguas. | The wind is so strong that it even broke my umbrella. |
 
 ## rule cool-or-cold
 

@@ -113,7 +113,7 @@ Both say that something is not necessary. 不用 is normal in speech and 不必 
 
 | text | es | en |
 | --- | --- | --- |
-| 明天 没有 课 ， [不用/不行/不要] 早 起床 。 | Mañana no hay clase, no hace falta levantarse temprano. | There’s no class tomorrow, so no need to get up early. |
+| 明天 没有 课 ， [不用/不行/不错] 那么 早 起床 。 | Mañana no hay clase, no hace falta levantarse tan temprano. | There’s no class tomorrow, so there’s no need to get up so early. |
 | 这 是 小=pequeño/small 事 ， 您 不必 难过 。 | Es algo sin importancia, no tiene por qué ponerse triste. | It’s a small thing. There’s no need to be sad. |
 | “ 我 帮 你 拿 吧 。 ” “ 不用 ， 谢谢 。 ” | —¿Te ayudo a cargarlo? —No hace falta, gracias. | “Let me carry that for you.” “No need, thanks.” |
 

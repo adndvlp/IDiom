@@ -236,9 +236,9 @@ In speech it is shortened to 熊猫, “bear cat”. Early morning, when they ea
 | mali | 快=rápido/quickly 看 ， 树 上 有=hay/there_is 一=una/one 只 ！ | ¡Miren, hay uno en el árbol! | Look, there’s one in the tree! |
 | anna | 真 可爱 ！ 它 怎么=por_qué/how_come 一直 不 动 ？ | ¡Qué tierno! ¿Por qué no se mueve? | So cute! Why isn’t it moving? |
 | dawei | 因为 它 吃·饱 了 。 我 吃·饱 了 也 这样 。 | Porque ya se llenó. Yo también me pongo así. | Because it’s full. I’m the same when I’m full. |
-| mali | 大卫 ， 用=con/with 你=tu/your 相机 给 我们 照 一 张2 吧 。 | David, tómanos una con tu cámara. | David, take one of us with your camera. |
+| mali | 大卫 ， 用=con/with 你=tu/your 的 相机 给 我们 照 一 张2 吧 。 | David, tómanos una con tu cámara. | David, take one of us with your camera. |
 | dawei | 好 …… 往 左 一点儿=más/a_bit …… 笑 一下=un_momento/briefly …… 啊 ， 没 电 了=ya/anymore ！ | Va… Un poco a la izquierda… Sonrían… ¡Ay, se acabó la batería! | OK… A bit to the left… Smile… Oh no, the battery’s dead! |
-| anna | 那=entonces/then 用=con/with 我=mi/my 手机 照 。 | Entonces tómala con mi celular. | Then use my phone. |
+| anna | 那=entonces/then 用=con/with 我=mi/my 的 手机 照 。 | Entonces tómala con mi celular. | Then use my phone. |
 | mali | …… 大卫 ， 这 十 张2 照片 里 怎么=por_qué/how_come 只2 有=hay/there_is 你 自己 ？ | … David, ¿por qué en las diez fotos sales solo tú? | … David, why are you the only one in all ten photos? |
 
 ## dialogue panda-hours

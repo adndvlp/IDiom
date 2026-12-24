@@ -135,7 +135,7 @@ A verb + 起来 before a quality means “when it comes to” doing it: 说起�
 
 | text | es | en |
 | --- | --- | --- |
-| 早 睡 早 起床 ， 说 起来=al/when 容易 ， 做 [起来/进去/上来]=al/when 难 。 | Acostarse y levantarse temprano es fácil de decir y difícil de hacer. | Going to bed and getting up early is easier said than done. |
+| 早 睡 早 起 ， 说 起来=al/when 容易 ， 做 [起来/进去/上来]=al/when 难 。 | Acostarse y levantarse temprano es fácil de decir y difícil de hacer. | Going to bed and getting up early is easier said than done. |
 | 这 种 自行车 骑 起来=al/when 很 舒服 。 | Este tipo de bicicleta es muy cómoda de manejar. | This kind of bike is very comfortable to ride. |
 
 ## rule cheering-someone-on
@@ -222,6 +222,6 @@ To encourage someone: 别着急, “don’t worry”; 慢慢来, “take it one 
 | 昨天 下 雨 ， 我 在=en/at 学校 门口 遇见 一=un/a 个 新 来 的 留学生 。 | Ayer llovía, y en la entrada de la escuela me encontré a una estudiante extranjera recién llegada. | It was raining yesterday, and at the school entrance I ran into a newly arrived international student. |
 | 她 手 里=en/in 拿·着 地图 ， 用 很 慢 的 中文 问 我 ： “ 请问 ， 图书馆 怎么 走 ？ ” | Tenía un mapa en la mano y me preguntó en un chino muy lento: «Disculpe, ¿cómo se va a la biblioteca?». | She was holding a map and asked me in very slow Chinese, “Excuse me, how do I get to the library?” |
 | 一 年 以前 ， 我 也 是=énfasis/emphasis 这样 问 别人 的 。 | Hace un año, yo también preguntaba así. | A year ago, I was the one asking like that. |
-| 我 带 她=la/her 走·到=hasta/to 图书馆 ， 又 把 我=mi/my 伞 借·给=a/to 了=completado/completed 她=la/her 。 | La acompañé hasta la biblioteca y además le presté mi paraguas. | I walked her to the library and lent her my umbrella too. |
+| 我 带 她=la/her 走·到=hasta/to 图书馆 ， 又 把 我=mi/my 的 伞 借·给=a/to 了=completado/completed 她=la/her 。 | La acompañé hasta la biblioteca y además le presté mi paraguas. | I walked her to the library and lent her my umbrella too. |
 | 她 说=dice/says ： “ 您 中文 真 好 ！ 可是 这 把 伞 我 怎么 还2 您 呢=énfasis/emphasis ？ ” | Me dijo: «¡Qué bien habla chino! Pero ¿cómo le devuelvo el paraguas?». | She said, “Your Chinese is so good! But how do I give the umbrella back?” |
 | 我 笑 了 ： “ 别 担心 ， 它 自己 会=futuro/will 回来 的 。 ” | Me reí: «No te preocupes, el paraguas vuelve solo». | I laughed. “Don’t worry. It always comes back on its own.” |

@@ -231,7 +231,7 @@ Hair and clothes are 长 or 短, not 高 or 矮. To describe someone, name the p
 | text | es | en |
 | --- | --- | --- |
 | 我 想 跟 你 聊 ， 可是 我 要=tengo_que/have_to 去 上课 了 。 | Quiero platicar contigo, pero ya tengo que ir a clase. | I want to chat with you, but I have to go to class now. |
-| 虽然 我们 好久 没 见面 ， [可是/所以/因为] 他 还=todavía/still 记得 我=mi/my 名字 。 | Aunque hacía mucho que no nos veíamos, todavía se acuerda de mi nombre. | Although we hadn’t met in a long time, he still remembers my name. |
+| 虽然 我们 好久 没 见面 ， [可是/所以/因为] 他 还=todavía/still 记得 我=mi/my 的 名字 。 | Aunque hacía mucho que no nos veíamos, todavía se acuerda de mi nombre. | Although we hadn’t met in a long time, he still remembers my name. |
 | 他 说=dice/says 不 累 ， 可 一=en_cuanto/as_soon_as 上课 就=entonces/then 睡觉 了 。 | Dice que no está cansado, pero en cuanto empieza la clase se duerme. | He says he isn’t tired, but he falls asleep as soon as class starts. |
 
 ## rule chat-liao
