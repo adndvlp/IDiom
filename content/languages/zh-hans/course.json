@@ -144,7 +144,9 @@
         {"id": "campus", "label": {"es": "La universidad", "en": "University"},
           "lessons": ["choosing-major", "in-class", "language-tips", "scholarship", "campus-life"]},
         {"id": "housing", "label": {"es": "Vivir en un barrio", "en": "Living in a neighborhood"},
-          "lessons": ["renting", "repairs", "community", "daily-habits"]}
+          "lessons": ["renting", "repairs", "community", "daily-habits"]},
+        {"id": "eating", "label": {"es": "Comer bien", "en": "Eating well"},
+          "lessons": ["tastes", "cooking", "dining-out", "food-traditions"]}
       ]
     },
     {
