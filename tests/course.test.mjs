@@ -106,6 +106,7 @@ test('las reglas del curso rechazan contenido que el alumno no puede seguir', ()
   rejects('course/writing', {greetings: greetings.replace('writing: 你', 'writing: 叫')});
   rejects('course/writing', {names: names.replace('writing: 叫', 'writing: 叫你')});
   rejects('course/shape', {names: names.slice(0, names.indexOf('## dialogue'))});
+  rejects('course/title', {names: names.replace('Nombres', 'Saludos')});
   const load = Array.from({length: 21}, (_, index) => `| 词${String.fromCodePoint(0x4e00 + index)} | cí | p${index} | w${index} | noun | |`).join('\n');
   rejects('course/load', {names: names.replace('| 我 | wǒ', `${load}\n| 我 | wǒ`)});
 });

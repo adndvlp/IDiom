@@ -123,6 +123,14 @@ export function compileCourse(source: CourseSource, sources: ReadonlyMap<Id, str
     if (text === undefined) return reject('reference', file, `falta la lección ${lesson}`);
     return {...parseLesson(text, lesson, `${directory}/lessons/${lesson}.md`, locales), level};
   });
+  for (const locale of locales) {
+    const titles = new Map<string, string>();
+    for (const {file: location, meta} of lessons) {
+      const title = meta.title[locale];
+      if (titles.has(title)) reject('course/title', location, `«${title}» ya es el título de ${titles.get(title)}`);
+      titles.set(title, location);
+    }
+  }
 
   const lexicon = new Map<string, Word>();
   const written = new Set<string>();
