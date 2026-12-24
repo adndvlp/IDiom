@@ -28,7 +28,7 @@ review:
 | 送 | sòng | regalar; acompañar a alguien | give as a present; see someone to a place | verb |  |
 | 希望 | xīwàng | esperar, desear | hope | verb |  |
 | +新年 | xīn·nián | Año Nuevo | New Year | noun | 新=nuevo/new 年=año/year |
-| +春节 | Chūn·jié | Fiesta de la Primavera, el Año Nuevo chino | Spring Festival, Chinese New Year | proper-noun | 春=primavera/spring 节=fiesta/festival |
+| +春节 | Chūn·jié | Fiesta de la Primavera; Año Nuevo chino | Spring Festival; Chinese New Year | proper-noun | 春=primavera/spring 节=fiesta/festival |
 | +红包 | hóng·bāo | sobre rojo con dinero | red envelope with money | noun | 红=rojo/red 包=paquete/pack |
 
 ## rule good-wishes
