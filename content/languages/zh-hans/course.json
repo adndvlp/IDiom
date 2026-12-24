@@ -160,7 +160,9 @@
         {"id": "planet", "label": {"es": "El planeta y la ciencia", "en": "Our planet and science"},
           "lessons": ["climate", "wildlife", "environment", "technology"]},
         {"id": "society", "label": {"es": "La sociedad de hoy", "en": "Society today"},
-          "lessons": ["online-life", "changing-society", "emergencies", "regions"]}
+          "lessons": ["online-life", "changing-society", "emergencies", "regions"]},
+        {"id": "culture", "label": {"es": "Arte y tradición", "en": "Art and tradition"},
+          "lessons": ["novels", "on-stage", "wisdom", "customs"]}
       ]
     },
     {
