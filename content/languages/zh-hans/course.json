@@ -156,7 +156,9 @@
         {"id": "working", "label": {"es": "El primer empleo", "en": "A first job"},
           "lessons": ["job-interview", "office", "business-trip", "careers"]},
         {"id": "feelings", "label": {"es": "Lo que sentimos", "en": "How we feel"},
-          "lessons": ["love", "courtesy", "dreams", "growing-up"]}
+          "lessons": ["love", "courtesy", "dreams", "growing-up"]},
+        {"id": "planet", "label": {"es": "El planeta y la ciencia", "en": "Our planet and science"},
+          "lessons": ["climate", "wildlife", "environment", "technology"]}
       ]
     },
     {
