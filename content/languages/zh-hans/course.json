@@ -150,7 +150,9 @@
         {"id": "buying", "label": {"es": "Comprar y vender", "en": "Buying and selling"},
           "lessons": ["online-shopping", "discounts", "quality", "new-business"]},
         {"id": "on-the-road", "label": {"es": "En camino", "en": "On the road"},
-          "lessons": ["planning-trip", "at-the-airport", "driving", "sights"]}
+          "lessons": ["planning-trip", "at-the-airport", "driving", "sights"]},
+        {"id": "wellbeing", "label": {"es": "Sentirse bien", "en": "Feeling well"},
+          "lessons": ["seeing-doctor", "getting-fit", "stress", "sports-match"]}
       ]
     },
     {
@@ -213,7 +215,9 @@
     "reporter": {"es": "Reportera", "en": "Reporter"},
     "courier": {"es": "Mensajero", "en": "Courier"},
     "police": {"es": "Policía", "en": "Police officer"},
-    "consul": {"es": "Cónsul", "en": "Consul"}
+    "consul": {"es": "Cónsul", "en": "Consul"},
+    "nurse": {"es": "Enfermera", "en": "Nurse"},
+    "captain": {"es": "La capitana", "en": "Team captain"}
   },
   "retired": [
     {"id": "hello-world-overview", "groupId": "hello-world", "replacedBy": "hello"},

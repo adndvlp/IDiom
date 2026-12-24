@@ -193,7 +193,7 @@ It says what happens if the first part isn’t done.
 | text | es | en |
 | --- | --- | --- |
 | 开 慢 一点儿 ， [否则/不仅/尽管] 奶奶 会=futuro/will 不 舒服 。 | Maneja más despacio, si no la abuela se va a marear. | Drive a little slower, or Grandma will get carsick. |
-| 路 上=en/on 要是 看见 加油站 ， 就 停 一下 ， 否则 我们 到 不 了 目的地 。 | Si ves una gasolinera, párate; si no, no llegamos. | If you see a gas station, stop, or we won’t make it to our destination. |
+| 前面 要是 有=hay/there_is 加油站 就 停 一下 ， 否则 我们 得2 走·着 去 旅馆 。 | Si más adelante hay gasolinera, párate; si no, vamos a llegar al hotel a pie. | If there’s a gas station ahead, stop, or we’ll be walking to the hotel. |
 
 ## rule i-fear
 
