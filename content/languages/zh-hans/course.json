@@ -96,7 +96,10 @@
         "en": "Handle a trip, some paperwork or an everyday problem and describe an experience."
       },
       "target": {"words": 500, "characters": 284, "writing": 150},
-      "units": []
+      "units": [
+        {"id": "catching-up", "label": {"es": "Reencuentros", "en": "Catching up"},
+          "lessons": ["long-time", "new-class", "personality", "relatives"]}
+      ]
     },
     {
       "id": "hsk-4",
