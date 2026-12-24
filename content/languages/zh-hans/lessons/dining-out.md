@@ -3,8 +3,8 @@ title:
   es: 'Una cena con amigos'
   en: 'Dinner with friends'
 goal:
-  es: 'Reservar, pedir para varios y pagar la cuenta'
-  en: 'Book a table, order for a group and pay the bill'
+  es: 'Reservar, pedir para varios y pagar la cuenta.'
+  en: 'Book a table, order for a group and pay the bill.'
 writing: '餐队计'
 sourceIds:
   - hsk-3-syllabus-2025-11

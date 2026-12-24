@@ -3,8 +3,8 @@ title:
   es: 'Sabores'
   en: 'Flavors'
 goal:
-  es: 'Describir sabores y decir qué le falta a un plato'
-  en: 'Describe flavors and say what a dish needs'
+  es: 'Describir sabores y decir qué le falta a un plato.'
+  en: 'Describe flavors and say what a dish needs.'
 writing: '汤味'
 sourceIds:
   - hsk-3-syllabus-2025-11

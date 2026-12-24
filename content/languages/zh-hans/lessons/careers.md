@@ -3,8 +3,8 @@ title:
   es: 'Cada quien su oficio'
   en: 'All kinds of jobs'
 goal:
-  es: 'Hablar de profesiones, condiciones y vocación'
-  en: 'Talk about professions, conditions and vocation'
+  es: 'Hablar de profesiones, condiciones y vocación.'
+  en: 'Talk about professions, conditions and vocation.'
 writing: '技普术专'
 sourceIds:
   - hsk-3-syllabus-2025-11

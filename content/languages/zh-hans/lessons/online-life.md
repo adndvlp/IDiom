@@ -3,8 +3,8 @@ title:
   es: 'La vida en internet'
   en: 'Life online'
 goal:
-  es: 'Hablar de redes y videos y distinguir lo falso de lo cierto'
-  en: 'Talk about social media and videos and tell what is fake'
+  es: 'Hablar de redes y videos y distinguir lo falso de lo cierto.'
+  en: 'Talk about social media and videos and tell what is fake.'
 writing: '断广'
 sourceIds:
   - hsk-3-syllabus-2025-11

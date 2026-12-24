@@ -3,8 +3,8 @@ title:
   es: 'Ciudades hermanas'
   en: 'Sister cities'
 goal:
-  es: 'Contar un intercambio y presentarte a un concurso'
-  en: 'Talk about an exchange and enter a contest'
+  es: 'Contar un intercambio y presentarte a un concurso.'
+  en: 'Talk about an exchange and enter a contest.'
 writing: '际举组'
 sourceIds:
   - hsk-3-syllabus-2025-11

@@ -3,8 +3,8 @@ title:
   es: 'Preparar el viaje'
   en: 'Planning a trip'
 goal:
-  es: 'Organizar un viaje, pedir una visa y reservar'
-  en: 'Organize a trip, apply for a visa and book'
+  es: 'Organizar un viaje, pedir una visa y reservar.'
+  en: 'Organize a trip, apply for a visa and book.'
 writing: '导度划排'
 sourceIds:
   - hsk-3-syllabus-2025-11

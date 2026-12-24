@@ -3,8 +3,8 @@ title:
   es: 'Las palabras justas'
   en: 'The right words'
 goal:
-  es: 'Felicitar, agradecer, disculparse y escribir una tarjeta'
-  en: 'Congratulate, thank, apologize and write a card'
+  es: 'Felicitar, agradecer, disculparse y escribir una tarjeta.'
+  en: 'Congratulate, thank, apologize and write a card.'
 writing: '抱'
 sourceIds:
   - hsk-3-syllabus-2025-11

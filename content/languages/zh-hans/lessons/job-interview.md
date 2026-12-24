@@ -3,8 +3,8 @@ title:
   es: 'La entrevista'
   en: 'The interview'
 goal:
-  es: 'Presentarse a un empleo y responder en una entrevista'
-  en: 'Apply for a job and answer interview questions'
+  es: 'Presentarse a un empleo y responder en una entrevista.'
+  en: 'Apply for a job and answer interview questions.'
 writing: '标式验'
 sourceIds:
   - hsk-3-syllabus-2025-11

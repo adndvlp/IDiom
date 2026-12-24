@@ -3,8 +3,8 @@ title:
   es: 'Viaje de trabajo'
   en: 'Business trip'
 goal:
-  es: 'Preparar una reunión con otra empresa y contar el resultado'
-  en: 'Prepare a meeting with another company and report on it'
+  es: 'Preparar una reunión con otra empresa y contar el resultado.'
+  en: 'Prepare a meeting with another company and report on it.'
 writing: '取顺谈'
 sourceIds:
   - hsk-3-syllabus-2025-11

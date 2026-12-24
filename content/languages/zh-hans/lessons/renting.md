@@ -3,8 +3,8 @@ title:
   es: 'Alquilar'
   en: 'Renting'
 goal:
-  es: 'Preguntar por un alquiler, negociar condiciones y decidir'
-  en: 'Ask about a rental, negotiate the terms and decide'
+  es: 'Preguntar por un alquiler, negociar condiciones y decidir.'
+  en: 'Ask about a rental, negotiate the terms and decide.'
 writing: '够'
 sourceIds:
   - hsk-3-syllabus-2025-11

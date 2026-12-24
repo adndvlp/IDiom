@@ -3,8 +3,8 @@ title:
   es: 'Una historia de amor'
   en: 'A love story'
 goal:
-  es: 'Contar una relación y expresar dudas y emociones'
-  en: 'Tell the story of a relationship and express doubts and feelings'
+  es: 'Contar una relación y expresar dudas y emociones.'
+  en: 'Tell the story of a relationship and express doubts and feelings.'
 writing: '管许约'
 sourceIds:
   - hsk-3-syllabus-2025-11

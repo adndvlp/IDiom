@@ -3,8 +3,8 @@ title:
   es: 'Un día en la oficina'
   en: 'A day at the office'
 goal:
-  es: 'Repartir tareas, pedir ayuda y entregar a tiempo'
-  en: 'Share out tasks, ask for help and meet a deadline'
+  es: 'Repartir tareas, pedir ayuda y entregar a tiempo.'
+  en: 'Share out tasks, ask for help and meet a deadline.'
 writing: '利示资'
 sourceIds:
   - hsk-3-syllabus-2025-11

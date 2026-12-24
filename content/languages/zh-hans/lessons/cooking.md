@@ -3,8 +3,8 @@ title:
   es: 'En la cocina'
   en: 'In the kitchen'
 goal:
-  es: 'Explicar una receta paso a paso'
-  en: 'Explain a recipe step by step'
+  es: 'Explicar una receta paso a paso.'
+  en: 'Explain a recipe step by step.'
 writing: '刀克'
 sourceIds:
   - hsk-3-syllabus-2025-11

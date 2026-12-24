@@ -3,8 +3,8 @@ title:
   es: 'Cambian las costumbres'
   en: 'Changing customs'
 goal:
-  es: 'Comentar una encuesta y opinar sobre bodas y gastos'
-  en: 'Discuss a survey and give your view on weddings and spending'
+  es: 'Comentar una encuesta y opinar sobre bodas y gastos.'
+  en: 'Discuss a survey and give your view on weddings and spending.'
 writing: '反社'
 sourceIds:
   - hsk-3-syllabus-2025-11

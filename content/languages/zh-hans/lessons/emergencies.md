@@ -3,8 +3,8 @@ title:
   es: '¡Ayuda!'
   en: 'Help!'
 goal:
-  es: 'Pedir ayuda en una emergencia y contar qué pasó'
-  en: 'Ask for help in an emergency and tell what happened'
+  es: 'Pedir ayuda en una emergencia y contar qué pasó.'
+  en: 'Ask for help in an emergency and tell what happened.'
 writing: '掉喊压'
 sourceIds:
   - hsk-3-syllabus-2025-11

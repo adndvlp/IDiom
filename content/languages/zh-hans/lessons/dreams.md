@@ -3,8 +3,8 @@ title:
   es: 'Sueños y fracasos'
   en: 'Dreams and failures'
 goal:
-  es: 'Hablar de ideales, de fracasos y de cómo seguir adelante'
-  en: 'Talk about ideals, failures and how to keep going'
+  es: 'Hablar de ideales, de fracasos y de cómo seguir adelante.'
+  en: 'Talk about ideals, failures and how to keep going.'
 writing: '敢无至'
 sourceIds:
   - hsk-3-syllabus-2025-11

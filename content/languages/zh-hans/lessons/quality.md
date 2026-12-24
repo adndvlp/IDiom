@@ -3,8 +3,8 @@ title:
   es: 'Una reclamación'
   en: 'Making a complaint'
 goal:
-  es: 'Reclamar por un producto y responder a un cliente'
-  en: 'Complain about a product and respond to a customer'
+  es: 'Reclamar por un producto y responder a un cliente.'
+  en: 'Complain about a product and respond to a customer.'
 writing: '部达确态'
 sourceIds:
   - hsk-3-syllabus-2025-11

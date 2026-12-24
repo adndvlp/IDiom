@@ -3,8 +3,8 @@ title:
   es: 'En el hospital'
   en: 'At the hospital'
 goal:
-  es: 'Explicar síntomas con detalle y seguir las indicaciones'
-  en: 'Explain symptoms in detail and follow instructions'
+  es: 'Explicar síntomas con detalle y seguir las indicaciones.'
+  en: 'Explain symptoms in detail and follow instructions.'
 writing: '况痛血'
 sourceIds:
   - hsk-3-syllabus-2025-11

@@ -3,8 +3,8 @@ title:
   es: 'Demasiada presión'
   en: 'Under pressure'
 goal:
-  es: 'Decir qué te preocupa y ayudar a alguien a calmarse'
-  en: 'Say what is worrying you and help someone calm down'
+  es: 'Decir qué te preocupa y ayudar a alguien a calmarse.'
+  en: 'Say what is worrying you and help someone calm down.'
 writing: '烦深讨夜'
 sourceIds:
   - hsk-3-syllabus-2025-11

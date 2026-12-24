@@ -3,8 +3,8 @@ title:
   es: 'Avisos del barrio'
   en: 'Neighborhood notices'
 goal:
-  es: 'Entender normas y avisos de la comunidad y proponer cambios'
-  en: 'Understand community rules and notices and suggest changes'
+  es: 'Entender normas y avisos de la comunidad y proponer cambios.'
+  en: 'Understand community rules and notices and suggest changes.'
 writing: '此各使止'
 sourceIds:
   - hsk-3-syllabus-2025-11

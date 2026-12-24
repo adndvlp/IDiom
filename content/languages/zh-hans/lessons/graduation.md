@@ -3,8 +3,8 @@ title:
   es: 'La graduación'
   en: 'Graduation day'
 goal:
-  es: 'Despedirse, recordar lo vivido y dar un discurso breve'
-  en: 'Say goodbye, look back and give a short speech'
+  es: 'Despedirse, recordar lo vivido y dar un discurso breve.'
+  en: 'Say goodbye, look back and give a short speech.'
 writing: '入'
 sourceIds:
   - hsk-3-syllabus-2025-11

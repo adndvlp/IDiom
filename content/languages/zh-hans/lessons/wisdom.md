@@ -3,8 +3,8 @@ title:
   es: 'Palabras con historia'
   en: 'Words of wisdom'
 goal:
-  es: 'Explicar un refrán y una idea de Confucio o Laozi'
-  en: 'Explain a saying and an idea from Confucius or Laozi'
+  es: 'Explicar un refrán y una idea de Confucio o Laozi.'
+  en: 'Explain a saying and an idea from Confucius or Laozi.'
 writing: '例与指'
 sourceIds:
   - hsk-3-syllabus-2025-11

@@ -3,8 +3,8 @@ title:
   es: 'La mesa china'
   en: 'At a Chinese table'
 goal:
-  es: 'Contar costumbres de la mesa y platos de cada región'
-  en: 'Talk about table manners and regional dishes'
+  es: 'Contar costumbres de la mesa y platos de cada región.'
+  en: 'Talk about table manners and regional dishes.'
 writing: '连品'
 sourceIds:
   - hsk-3-syllabus-2025-11

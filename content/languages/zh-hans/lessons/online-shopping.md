@@ -3,8 +3,8 @@ title:
   es: 'Comprar en línea'
   en: 'Shopping online'
 goal:
-  es: 'Comprar en línea, pagar y recoger un paquete'
-  en: 'Shop online, pay and pick up a package'
+  es: 'Comprar en línea, pagar y recoger un paquete.'
+  en: 'Shop online, pay and pick up a package.'
 writing: '寄支装'
 sourceIds:
   - hsk-3-syllabus-2025-11

@@ -3,8 +3,8 @@ title:
   es: 'Lazos de familia'
   en: 'Family ties'
 goal:
-  es: 'Hablar de los parentescos y de lo que cada uno hace por su familia'
-  en: 'Talk about family relationships and what people do for one another'
+  es: 'Hablar de los parentescos y de lo que cada uno hace por su familia.'
+  en: 'Talk about family relationships and what people do for one another.'
 writing: '父俩庭兄'
 sourceIds:
   - hsk-3-syllabus-2025-11

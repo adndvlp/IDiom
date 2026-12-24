@@ -3,8 +3,8 @@ title:
   es: 'En el aeropuerto'
   en: 'At the airport'
 goal:
-  es: 'Moverse por un aeropuerto y resolver un retraso'
-  en: 'Get around an airport and handle a delay'
+  es: 'Moverse por un aeropuerto y resolver un retraso.'
+  en: 'Get around an airport and handle a delay.'
 writing: '推原转'
 sourceIds:
   - hsk-3-syllabus-2025-11

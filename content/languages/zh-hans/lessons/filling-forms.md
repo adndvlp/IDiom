@@ -3,8 +3,8 @@ title:
   es: 'Llenar un formulario'
   en: 'Filling in a form'
 goal:
-  es: 'Dar datos personales, llenar un formulario y pedir ayuda con un trámite'
-  en: 'Give personal details, fill in a form and ask for help with paperwork'
+  es: 'Dar datos personales, llenar un formulario y pedir ayuda con un trámite.'
+  en: 'Give personal details, fill in a form and ask for help with paperwork.'
 writing: '份性'
 sourceIds:
   - hsk-3-syllabus-2025-11

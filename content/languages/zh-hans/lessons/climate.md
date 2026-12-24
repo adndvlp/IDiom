@@ -3,8 +3,8 @@ title:
   es: 'El clima cambia'
   en: 'A changing climate'
 goal:
-  es: 'Entender un pronóstico y comparar climas con cifras'
-  en: 'Understand a forecast and compare climates with figures'
+  es: 'Entender un pronóstico y comparar climas con cifras.'
+  en: 'Understand a forecast and compare climates with figures.'
 writing: '吹温云'
 sourceIds:
   - hsk-3-syllabus-2025-11

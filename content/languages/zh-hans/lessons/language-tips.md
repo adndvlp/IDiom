@@ -3,8 +3,8 @@ title:
   es: 'Aprender un idioma'
   en: 'Learning a language'
 goal:
-  es: 'Contar cómo aprendes un idioma y dar consejos'
-  en: 'Describe how you learn a language and give advice'
+  es: 'Contar cómo aprendes un idioma y dar consejos.'
+  en: 'Describe how you learn a language and give advice.'
 writing: '基篇随章'
 sourceIds:
   - hsk-3-syllabus-2025-11

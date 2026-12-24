@@ -3,8 +3,8 @@ title:
   es: 'Lugares que no se olvidan'
   en: 'Unforgettable sights'
 goal:
-  es: 'Contar una visita a un lugar famoso y describirlo'
-  en: 'Describe a famous place and tell about a visit'
+  es: 'Contar una visita a un lugar famoso y describirlo.'
+  en: 'Describe a famous place and tell about a visit.'
 writing: '巴之座'
 sourceIds:
   - hsk-3-syllabus-2025-11

@@ -3,8 +3,8 @@ title:
   es: 'La vida en el campus'
   en: 'Campus life'
 goal:
-  es: 'Inscribirse en una actividad y opinar sobre los servicios de la escuela'
-  en: 'Sign up for an activity and comment on school services'
+  es: 'Inscribirse en una actividad y opinar sobre los servicios de la escuela.'
+  en: 'Sign up for an activity and comment on school services.'
 writing: '背量另食'
 sourceIds:
   - hsk-3-syllabus-2025-11

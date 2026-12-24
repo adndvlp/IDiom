@@ -3,8 +3,8 @@ title:
   es: 'Costumbres y tabúes'
   en: 'Customs and taboos'
 goal:
-  es: 'Explicar fiestas, regalos y lo que conviene evitar'
-  en: 'Explain festivals, gifts and what to avoid'
+  es: 'Explicar fiestas, regalos y lo que conviene evitar.'
+  en: 'Explain festivals, gifts and what to avoid.'
 writing: '美牌'
 sourceIds:
   - hsk-3-syllabus-2025-11

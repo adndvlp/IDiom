@@ -3,8 +3,8 @@ title:
   es: 'Algo se rompió'
   en: 'Something broke'
 goal:
-  es: 'Explicar una avería y pedir que la arreglen'
-  en: 'Explain what broke and get it fixed'
+  es: 'Explicar una avería y pedir que la arreglen.'
+  en: 'Explain what broke and get it fixed.'
 writing: '倒忽拉麻弄'
 sourceIds:
   - hsk-3-syllabus-2025-11

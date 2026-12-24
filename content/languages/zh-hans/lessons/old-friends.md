@@ -3,8 +3,8 @@ title:
   es: 'Amigos de siempre'
   en: 'Old friends'
 goal:
-  es: 'Contar una amistad, aclarar un malentendido y perdonar'
-  en: 'Tell the story of a friendship, clear up a misunderstanding and forgive'
+  es: 'Contar una amistad, aclarar un malentendido y perdonar.'
+  en: 'Tell the story of a friendship, clear up a misunderstanding and forgive.'
 writing: '联熟误'
 sourceIds:
   - hsk-3-syllabus-2025-11

@@ -3,8 +3,8 @@ title:
   es: 'Negocios nuevos'
   en: 'New businesses'
 goal:
-  es: 'Explicar cómo cambió un negocio y por qué funciona'
-  en: 'Explain how a business changed and why it works'
+  es: 'Explicar cómo cambió un negocio y por qué funciona.'
+  en: 'Explain how a business changed and why it works.'
 writing: '产厂济线'
 sourceIds:
   - hsk-3-syllabus-2025-11

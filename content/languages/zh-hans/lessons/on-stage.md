@@ -3,8 +3,8 @@ title:
   es: 'Sobre el escenario'
   en: 'On stage'
 goal:
-  es: 'Hablar de teatro, música y ópera de Beijing'
-  en: 'Talk about theater, music and Beijing opera'
+  es: 'Hablar de teatro, música y ópera de Beijing.'
+  en: 'Talk about theater, music and Beijing opera.'
 writing: '京众'
 sourceIds:
   - hsk-3-syllabus-2025-11

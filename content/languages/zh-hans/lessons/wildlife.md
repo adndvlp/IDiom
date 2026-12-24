@@ -3,8 +3,8 @@ title:
   es: 'Bosques y animales'
   en: 'Forests and wildlife'
 goal:
-  es: 'Describir animales y plantas y por qué hay que protegerlos'
-  en: 'Describe animals and plants and why they need protection'
+  es: 'Describir animales y plantas y por qué hay que protegerlos.'
+  en: 'Describe animals and plants and why they need protection.'
 writing: '虎江土亚'
 sourceIds:
   - hsk-3-syllabus-2025-11

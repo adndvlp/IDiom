@@ -3,8 +3,8 @@ title:
   es: 'Crecer'
   en: 'Growing up'
 goal:
-  es: 'Opinar sobre la educación en casa y contar tu infancia'
-  en: 'Give your view on raising children and talk about your childhood'
+  es: 'Opinar sobre la educación en casa y contar tu infancia.'
+  en: 'Give your view on raising children and talk about your childhood.'
 writing: '青'
 sourceIds:
   - hsk-3-syllabus-2025-11

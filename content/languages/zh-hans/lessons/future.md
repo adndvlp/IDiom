@@ -3,8 +3,8 @@ title:
   es: 'De ahora en adelante'
   en: 'From now on'
 goal:
-  es: 'Contar en qué crees y qué quieres hacer'
-  en: 'Say what you believe in and what you want to do'
+  es: 'Contar en qué crees y qué quieres hacer.'
+  en: 'Say what you believe in and what you want to do.'
 writing: '永'
 sourceIds:
   - hsk-3-syllabus-2025-11

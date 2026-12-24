@@ -3,8 +3,8 @@ title:
   es: 'Rebajas'
   en: 'Sales'
 goal:
-  es: 'Comparar precios y descuentos y decidir si vale la pena'
-  en: 'Compare prices and discounts and decide whether something is worth it'
+  es: 'Comparar precios y descuentos y decidir si vale la pena.'
+  en: 'Compare prices and discounts and decide whether something is worth it.'
 writing: '低流套'
 sourceIds:
   - hsk-3-syllabus-2025-11

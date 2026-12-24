@@ -3,8 +3,8 @@ title:
   es: 'Ciencia y tecnología'
   en: 'Science and technology'
 goal:
-  es: 'Explicar para qué sirve un invento y qué cambió'
-  en: 'Explain what an invention is for and what it changed'
+  es: 'Explicar para qué sirve un invento y qué cambió.'
+  en: 'Explain what an invention is for and what it changed.'
 writing: '将科台'
 sourceIds:
   - hsk-3-syllabus-2025-11

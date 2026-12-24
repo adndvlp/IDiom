@@ -3,8 +3,8 @@ title:
   es: 'Menos basura'
   en: 'Less trash'
 goal:
-  es: 'Proponer medidas contra la contaminación y el desperdicio'
-  en: 'Suggest ways to cut pollution and waste'
+  es: 'Proponer medidas contra la contaminación y el desperdicio.'
+  en: 'Suggest ways to cut pollution and waste.'
 writing: '保论任'
 sourceIds:
   - hsk-3-syllabus-2025-11

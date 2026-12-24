@@ -3,8 +3,8 @@ title:
   es: 'Un país enorme'
   en: 'A vast country'
 goal:
-  es: 'Situar regiones y ciudades de China y hablar de sus pueblos'
-  en: 'Place China’s regions and cities and talk about its peoples'
+  es: 'Situar regiones y ciudades de China y hablar de sus pueblos.'
+  en: 'Place China’s regions and cities and talk about its peoples.'
 writing: '村民农省'
 sourceIds:
   - hsk-3-syllabus-2025-11

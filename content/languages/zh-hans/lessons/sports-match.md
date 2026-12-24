@@ -3,8 +3,8 @@ title:
   es: 'Hasta el último punto'
   en: 'Down to the last point'
 goal:
-  es: 'Contar un partido y hablar de un deportista'
-  en: 'Tell the story of a match and talk about an athlete'
+  es: 'Contar un partido y hablar de un deportista.'
+  en: 'Tell the story of a match and talk about an athlete.'
 writing: '观输'
 sourceIds:
   - hsk-3-syllabus-2025-11

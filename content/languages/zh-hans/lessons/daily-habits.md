@@ -3,8 +3,8 @@ title:
   es: 'Buenas y malas costumbres'
   en: 'Good and bad habits'
 goal:
-  es: 'Hablar de costumbres en casa y de cómo cambiarlas'
-  en: 'Talk about habits at home and how to change them'
+  es: 'Hablar de costumbres en casa y de cómo cambiarlas.'
+  en: 'Talk about habits at home and how to change them.'
 writing: '晨挂扔'
 sourceIds:
   - hsk-3-syllabus-2025-11

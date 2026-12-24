@@ -3,8 +3,8 @@ title:
   es: 'En el salón'
   en: 'In the classroom'
 goal:
-  es: 'Seguir una clase, responder y opinar en un grupo de trabajo'
-  en: 'Follow a class, answer and give your view in group work'
+  es: 'Seguir una clase, responder y opinar en un grupo de trabajo.'
+  en: 'Follow a class, answer and give your view in group work.'
 writing: '并改堂'
 sourceIds:
   - hsk-3-syllabus-2025-11

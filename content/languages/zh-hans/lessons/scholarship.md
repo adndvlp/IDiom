@@ -3,8 +3,8 @@ title:
   es: 'Pedir una beca'
   en: 'Applying for a scholarship'
 goal:
-  es: 'Entender una convocatoria y prepararse para un examen'
-  en: 'Understand an announcement and get ready for an exam'
+  es: 'Entender una convocatoria y prepararse para un examen.'
+  en: 'Understand an announcement and get ready for an exam.'
 writing: '及金通'
 sourceIds:
   - hsk-3-syllabus-2025-11

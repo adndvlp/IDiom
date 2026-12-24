@@ -3,8 +3,8 @@ title:
   es: 'Libros y series'
   en: 'Books and series'
 goal:
-  es: 'Recomendar una novela y contar de qué trata'
-  en: 'Recommend a novel and say what it is about'
+  es: 'Recomendar una novela y contar de qué trata.'
+  en: 'Recommend a novel and say what it is about.'
 writing: '内志'
 sourceIds:
   - hsk-3-syllabus-2025-11

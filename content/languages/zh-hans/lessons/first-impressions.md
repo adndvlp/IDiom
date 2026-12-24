@@ -3,8 +3,8 @@ title:
   es: 'La primera impresión'
   en: 'First impressions'
 goal:
-  es: 'Describir el aspecto y el carácter de alguien y matizar la primera impresión'
-  en: 'Describe someone’s looks and character and rethink a first impression'
+  es: 'Describir el aspecto y el carácter de alguien y matizar la primera impresión.'
+  en: 'Describe someone’s looks and character and rethink a first impression.'
 writing: '象印'
 sourceIds:
   - hsk-3-syllabus-2025-11

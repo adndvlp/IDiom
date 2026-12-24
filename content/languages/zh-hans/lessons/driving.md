@@ -3,8 +3,8 @@ title:
   es: 'Al volante'
   en: 'Behind the wheel'
 goal:
-  es: 'Hablar del tráfico, dar indicaciones y entender reglas al manejar'
-  en: 'Talk about traffic, give directions and understand driving rules'
+  es: 'Hablar del tráfico, dar indicaciones y entender reglas al manejar.'
+  en: 'Talk about traffic, give directions and understand driving rules.'
 writing: '否停油'
 sourceIds:
   - hsk-3-syllabus-2025-11

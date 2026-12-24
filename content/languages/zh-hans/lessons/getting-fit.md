@@ -3,8 +3,8 @@ title:
   es: 'Ponerse en forma'
   en: 'Getting in shape'
 goal:
-  es: 'Seguir un plan de ejercicio y contar resultados'
-  en: 'Follow an exercise plan and describe the results'
+  es: 'Seguir un plan de ejercicio y contar resultados.'
+  en: 'Follow an exercise plan and describe the results.'
 writing: '困强增'
 sourceIds:
   - hsk-3-syllabus-2025-11

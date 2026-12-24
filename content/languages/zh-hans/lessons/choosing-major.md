@@ -3,8 +3,8 @@ title:
   es: 'Elegir carrera'
   en: 'Choosing a major'
 goal:
-  es: 'Comparar carreras y explicar qué quieres estudiar y por qué'
-  en: 'Compare majors and explain what you want to study and why'
+  es: 'Comparar carreras y explicar qué quieres estudiar y por qué.'
+  en: 'Compare majors and explain what you want to study and why.'
 writing: '程建究研由'
 sourceIds:
   - hsk-3-syllabus-2025-11
