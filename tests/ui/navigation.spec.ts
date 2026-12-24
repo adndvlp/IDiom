@@ -1,6 +1,6 @@
 import {readFile} from 'node:fs/promises';
 import {expect} from '@playwright/test';
-import type {Page} from '@playwright/test';
+import type {Locator, Page} from '@playwright/test';
 import {localePicker, staticTest} from '../support/static-test';
 
 const test = staticTest('build-navigation');
@@ -31,6 +31,14 @@ test('la ruta profunda abre el ancestro correcto y el control de grupo conserva 
   await expect(group).toHaveAttribute('aria-expanded', 'false');
   await page.reload();
   await expect(group).toHaveAttribute('aria-expanded', 'true');
+  // Las flechas del índice son de la hoja de estilos: la del grupo abierto apunta hacia abajo.
+  const arrow = (control: Locator, side: string) => control.evaluate((node, pseudo) => {
+    const {width, maskImage, transform} = getComputedStyle(node, pseudo);
+    return {width, drawn: maskImage.startsWith('url('), turned: transform !== 'none'};
+  }, side);
+  expect(await arrow(group, '::before')).toEqual({width: '16px', drawn: true, turned: true});
+  expect(await arrow(other, '::before')).toEqual({width: '16px', drawn: true, turned: false});
+  expect(await arrow(sidebar.getByRole('link', {name: 'Otro grupo'}), '::after')).toEqual({width: '17px', drawn: true, turned: false});
   const canonical = page.locator('link[rel=canonical]');
   await expect(canonical).toHaveAttribute('href', `https://adndvlp.github.io${detail}`);
   await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveCount(0);
@@ -52,6 +60,38 @@ test('catálogo, grupo y equivalencias usan enlaces independientes y mantienen e
   await expect(page).toHaveURL(entry);
   await page.getByRole('navigation', {name: 'Principal'}).getByRole('link', {name: 'Ruso de prueba'}).click();
   await expect(page).toHaveURL(ru);
+});
+
+test('cada ficha pide solo sus datos y cambia de página sin recargar el sitio', async ({page}) => {
+  const requests: string[] = [];
+  page.on('request', (request) => {
+    const {pathname} = new URL(request.url());
+    if (pathname.endsWith('.json')) requests.push(pathname);
+  });
+  await page.goto(entry);
+  await expect(page.locator('html')).toHaveAttribute('data-has-hydrated', 'true');
+  expect(requests.sort()).toEqual([`${entry}page.json`, `${base}navigation/languages/fixture-zh.json`].sort());
+  await page.evaluate(() => {document.documentElement.dataset.visit = 'one';});
+  await page.getByRole('navigation', {name: 'Grupos'}).getByRole('link', {name: 'Detalle de prueba'}).click();
+  await expect(page).toHaveURL(detail);
+  await expect(main(page).getByRole('heading', {name: 'Detalle de prueba'})).toBeVisible();
+  await page.goBack();
+  await expect(main(page).getByRole('heading', {name: 'Ficha de prueba'})).toBeVisible();
+  await expect(page.locator('html')).toHaveAttribute('data-visit', 'one');
+  expect(requests.filter((path) => path.endsWith('page.json'))).toEqual([`${entry}page.json`, `${detail}page.json`]);
+});
+
+test('una dirección que no existe conserva el aviso del sitio', async ({page}) => {
+  const errors: string[] = [];
+  page.on('pageerror', (error) => {errors.push(error.message);});
+  expect((await page.goto(`${zh}sample/missing/`))?.status()).toBe(404);
+  await expect(page.locator('html')).toHaveAttribute('data-has-hydrated', 'true');
+  await expect(main(page).getByRole('heading', {level: 1})).toBeVisible();
+  await main(page).getByRole('link').click();
+  await expect(page).toHaveURL(base);
+  await main(page).getByRole('link', {name: 'Mandarín de prueba'}).click();
+  await expect(page).toHaveURL(zh);
+  expect(errors).toEqual([]);
 });
 
 test('búsqueda multiescritura espera la composición, recorre resultados y filtra por idioma', async ({page}) => {

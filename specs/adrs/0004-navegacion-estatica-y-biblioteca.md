@@ -1,6 +1,6 @@
 # ADR 0004 · Navegación estática y biblioteca local
 
-**Estado** aceptada para P03 · **Fecha** 2026-12-11.
+**Estado** aceptada para P03 y ampliada por el [ADR 0018](0018-peso-del-sitio.md), que cambia cómo pide sus datos cada página · **Fecha** 2026-12-11.
 
 El plugin de Docusaurus proyecta los artefactos de P01 y P02 para cada locale. El manifiesto aporta rutas, identidades y el orden del catálogo. Los paquetes aportan títulos, fragmentos de búsqueda y pares de rutas equivalentes. Las rutas públicas renderizan HTML estático y las rutas de traslado incluyen un destino utilizable desde ese HTML. Las páginas de retiro y fallback se excluyen del sitemap. Las fichas exponen alternates únicamente para las explicaciones vigentes. La base de la configuración del sitio se aplica a los enlaces y recursos. [Ciclo de vida de los plugins de Docusaurus](https://docusaurus.io/docs/api/plugin-methods/lifecycle-apis).
 

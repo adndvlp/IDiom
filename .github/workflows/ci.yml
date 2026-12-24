@@ -57,7 +57,7 @@ jobs:
           include-hidden-files: true
   # Las pruebas abren todas las fichas del curso. Un trabajo por navegador evita que crezcan
   # hasta agotar el tiempo de uno solo. Si falla cualquiera, no se publica.
-  # Firefox, el más lento, tarda 11 minutos con tres niveles.
+  # Firefox y WebKit, los más lentos, tardan hasta 15 minutos con cuatro niveles.
   ui:
     runs-on: ubuntu-24.04
     timeout-minutes: 25

@@ -199,6 +199,7 @@ No se generan ejercicios de escucha sin audio revisado.
 - La página de la lección muestra su objetivo, sus fichas y los caracteres para escribir.
 - La ficha de palabras reparte los bloques en columnas. Las de gramática, sonidos y escritura muestran título y explicación. Las de diálogo muestran el hablante de cada línea.
 - El índice lateral lista las lecciones del nivel y solo incluye las fichas de la lección abierta. Así el peso de una página no crece con el curso entero.
+- Cada página lleva sus datos al lado, en `page.json`, y el JavaScript de entrada no enumera las fichas ([ADR 0018](../adrs/0018-peso-del-sitio.md)).
 - «Anterior» y «Siguiente» recorren el curso completo, también entre lecciones.
 
 ## 8. Aceptación

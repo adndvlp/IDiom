@@ -18,13 +18,13 @@ import {useNavigation, useNavigationText} from './navigation';
 
 type CardPage = Extract<NavigationPage, {kind: 'card'}>;
 
-function CardLinks({cards, active}: {cards: CardLink[]; active?: string}) {
+function CardLinks({cards, active, plain}: {cards: CardLink[]; active?: string; plain?: boolean}) {
   const text = useNavigationText();
   return <ul className="idiom-card-list">
     {cards.map((card) => <li key={card.key}><Link to={card.path} autoAddBaseUrl={false}
       aria-current={card.key === active ? 'page' : undefined}>
       <span>{card.title}{card.fallback && <small>{text.fallback}</small>}</span>
-      <Icon name="right" size={16}/>
+      {!plain && <Icon name="right" size={16}/>}
     </Link></li>)}
   </ul>;
 }
@@ -56,14 +56,13 @@ function Sidebar({language, groupId, cardKey}: {language: LanguageNavigation; gr
           const id = prefix + group.id;
           const expanded = open.has(group.id);
           return <div className="idiom-sidebar-group" key={group.id}>
+            {/* Las flechas están en la hoja de estilos: dos por lección pesaban más que los títulos en todas las páginas. */}
             <div className="idiom-sidebar-row">
-              <button type="button" aria-expanded={expanded} aria-controls={id} onClick={() => toggle(group.id)}>
-                <Icon name="right" size={16}/>{group.label}
-              </button>
-              <Link to={group.path} autoAddBaseUrl={false} aria-label={group.label} title={group.label}><Icon name="arrow" size={17}/></Link>
+              <button type="button" aria-expanded={expanded} aria-controls={id} onClick={() => toggle(group.id)}>{group.label}</button>
+              <Link to={group.path} autoAddBaseUrl={false} aria-label={group.label} title={group.label}/>
             </div>
             {/* Cada página de un curso lleva solo las fichas de su lección, o su peso crecería con el curso entero. */}
-            <div id={id} hidden={!expanded}>{(expanded || !level) && <CardLinks cards={group.cards} active={cardKey}/>}</div>
+            <div id={id} hidden={!expanded}>{(expanded || !level) && <CardLinks cards={group.cards} active={cardKey} plain/>}</div>
           </div>;
         })}
       </div>)}
