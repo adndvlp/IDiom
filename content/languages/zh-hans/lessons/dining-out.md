@@ -270,21 +270,22 @@ A place can measure what fills it: 一桌子菜, 一房间人, 一地水. Here �
 
 ## rule at-any-cost
 
-- es: 说什么也得……
-- en: 说什么也得……
+- es: 说什么也得……, 怎么也得……
+- en: 说什么也得……, 怎么也得……
 
 ### es
 
-«Pase lo que pase, hay que…». Detrás va lo que uno piensa hacer sí o sí. Con negación: 说什么也不…….
+«Pase lo que pase, hay que…»: detrás va lo que uno piensa hacer sí o sí. También 怎么也得 o 怎么着也得. Con negación: 说什么也不…….
 
 ### en
 
-“No matter what, I have to…” What follows is what you’re set on doing. In the negative: 说什么也不…….
+“No matter what, I have to…” What follows is what you’re set on doing. You’ll also hear 怎么也得 or 怎么着也得. In the negative: 说什么也不…….
 
 | text | es | en |
 | --- | --- | --- |
 | 你 帮·了=completado/completed 我 这么 多 ， 今天 说 [什么/怎么/哪儿] 也 得2 让 我 请客 。 | Me ayudaste tanto que hoy, digas lo que digas, invito yo. | You’ve helped me so much. Say what you like, dinner’s on me today. |
 | 他 喝·了=completado/completed 酒 ， 说 什么 也 不 能=puede/can 让 他 开车 。 | Bebió: por nada del mundo hay que dejarlo manejar. | He’s been drinking. There’s no way we can let him drive. |
+| 邻居 们 帮 我们 搬·家 ， 怎么 也 得2 请 他们 吃 顿 饭 。 | Los vecinos nos ayudaron a mudarnos: cómo no los vamos a invitar a comer. | The neighbors helped us move. The least we can do is buy them a meal. |
 
 ## dialogue booking-by-phone
 

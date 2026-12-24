@@ -214,8 +214,8 @@ What you carry on your back; for class it’s a 书包. Count it with 个.
 
 ## rule even-though-jinguan
 
-- es: 尽管……，但是……
-- en: 尽管……，但是……
+- es: 尽管……，但是/可是……
+- en: 尽管……，但是/可是……
 
 ### es
 
@@ -228,6 +228,7 @@ It is a stronger 虽然. Before a verb, with no contrast, it tells someone to go
 | text | es | en |
 | --- | --- | --- |
 | [尽管/由于/既] 下·着 大 雨 ， 但是 来 的 人=gente/people 还=todavía/still 是 很 多 。 | Aunque llovía a cántaros, vino muchísima gente. | Even though it was pouring, a lot of people still came. |
+| 尽管 只2 玩·了=completado/completed 两 天 ， 可是 孩子 们 都 不 想=quiero/want_to 回·家 了 。 | Aunque solo pasearon dos días, los niños ya no querían volver a casa. | Even though they only had two days there, the kids didn’t want to go home. |
 | 有 问题 尽管 问 ， 别 不好意思 。 | Si tienes dudas, pregunta con confianza, no te dé pena. | If you have any questions, go right ahead and ask. Don’t be shy. |
 
 ## dialogue seven-sights-in-a-day

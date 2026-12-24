@@ -145,16 +145,17 @@ It attaches to a period: 周末, 月末, 期末. 年末 is the same as 年底; i
 
 ### es
 
-全 abarca un grupo como una sola cosa: 全家, 全班, 全国. 各 en cambio lo mira uno por uno.
+全 abarca un grupo como una sola cosa: 全家, 全班, 全国; 各 lo mira uno por uno. Ante un verbo es «todos, por completo»: 全走了.
 
 ### en
 
-全 takes in a group as a single thing: 全家, 全班, 全国. 各, on the other hand, looks at it one by one.
+全 takes in a group as a single thing: 全家, 全班, 全国; 各 looks at it one by one. Before a verb it’s “all, completely”: 全走了.
 
 | text | es | en |
 | --- | --- | --- |
 | 春节 那 天 ， [全/各/每] 家 十·八 口=personas/people 人=personas/people 一起 吃 饭 。 | El día de Año Nuevo comemos juntos los dieciocho de la familia. | On New Year’s Day, all eighteen of us in the family eat together. |
 | 只2 用·了=completado/completed 一=una/a 天 ， 全 校园 都 知道 了 。 | En un solo día se enteró todo el campus. | In just one day, the whole campus knew. |
+| 客人 全 走 了 ， 只2 剩 一 桌子 盘子 。 | Se fueron todos los invitados y solo quedó una mesa llena de platos. | The guests have all left, and all that’s left is a table full of plates. |
 
 ## rule what-a-coincidence
 
@@ -303,21 +304,22 @@ In the first tone it’s “empty”: 空盒子. Turning up at someone’s home 
 
 ## rule to-recognize
 
-- es: 认, 认……为……
-- en: 认, 认……为……
+- es: 认, 认……为……, 收……当……
+- en: 认, 认……为……, 收……当……
 
 ### es
 
-认字 es saber leer caracteres; 认路, orientarse. 认A为B es aceptar a alguien como algo: 认他为老师.
+认字 es saber leer caracteres; 认路, orientarse. El alumno 认 al maestro 为老师, y el maestro 收 al alumno 当学生.
 
 ### en
 
-认字 is to be able to read characters; 认路, to know your way. 认A为B is to accept someone as something: 认他为老师.
+认字 is to be able to read characters; 认路, to know your way. A student can 认 someone 为老师, and a teacher can 收 someone 当学生.
 
 | text | es | en |
 | --- | --- | --- |
 | 这 个 字 你 会=sabe/can [认/气/指] 吗 ？ | ¿Sabes leer este carácter? | Can you read this character? |
 | 他 功夫 好 ， 大家 都 认 他 为2 老师=profesora/teacher 。 | Es tan bueno en kung-fu que todos lo reconocen como maestro. | He’s so good at kung fu that everyone accepts him as their teacher. |
+| 师傅 收·了=completado/completed 两 个 年轻 人=gente/people 当 学生 。 | El maestro aceptó a dos jóvenes como aprendices. | The master took on two young people as his students. |
 
 ## rule keeping-traditions
 

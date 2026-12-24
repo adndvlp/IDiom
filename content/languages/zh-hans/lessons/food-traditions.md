@@ -172,6 +172,7 @@ The number goes first, with no 第: 二十一世纪, the twenty-first century. D
 | --- | --- | --- |
 | 这 种 食品 是=énfasis/emphasis 十·八 [世纪/星期/学期] 从 外国 来 的=énfasis/emphasis 。 | Este alimento llegó del extranjero en el siglo dieciocho. | This food came from abroad in the eighteenth century. |
 | 二·十·一 世纪 的 人=gente/people 比 以前 更 关心 健康 。 | La gente del siglo veintiuno se preocupa más que antes por la salud. | People in the twenty-first century care more about their health than ever. |
+| 这 家 店 有=tiene/has 一·百 五·十 年 的 历史 ， 可是 包子 的 味道 一直 没 变 。 | Esta tienda tiene ciento cincuenta años de historia, pero sus bollos saben igual que siempre. | This shop goes back a hundred and fifty years, and its buns still taste the same. |
 
 ## rule manners-and-respect
 
@@ -226,6 +227,7 @@ It joins two qualities or actions of the same subject and is more formal than �
 | --- | --- | --- |
 | 他 忙 得3 [连/既/作为] 饭 都=ni/even 忘·了=completado/completed 吃 。 | Está tan ocupado que hasta se le olvida comer. | He’s so busy he even forgets to eat. |
 | 连 厨师 都 不 知道 怎么 做 ， 我 更 不 知道 了 。 | Si ni el cocinero sabe cómo se hace, yo menos. | If even the chef doesn’t know how to make it, I certainly don’t. |
+| 他 连 米饭 都 做 不 好 ， 更 不 会=sabe/can 做 鱼 了 。 | No le sale bien ni el arroz, mucho menos va a saber preparar pescado. | He can’t even get rice right, let alone cook fish. |
 
 ## rule not-just-buguang
 
@@ -318,7 +320,7 @@ It opens the sentence with the role of whoever acts: 作为老师, 我……. Th
 | text | es | en |
 | --- | --- | --- |
 | 中国 人=gente/people 喝 茶 ， 已经 喝·了=completado/completed 许多 个 世纪 。 | Los chinos llevan muchos siglos tomando té. | The Chinese have been drinking tea for many centuries. |
-| 各地 的 习惯 都 有=tiene/has 自己 的 特点 ： 北京 人=gente/people 爱 喝 花 茶 ， 有的 地方 还=además/also 往 茶 里=en/in 加 牛奶 和 盐 。 | Cada lugar tiene sus costumbres: a los de Pekín les gusta el té de flores, y hay regiones donde le ponen leche y sal. | Every place has its own ways. People in Beijing love flower tea, and in some places they even add milk and salt. |
+| 各地 的 习惯 都 有=tiene/has 自己 的 特点 ： 北京 人=gente/people 爱 喝 花 茶 ， 有的 地方 还=además/also 往 茶 里=en/in 加 牛奶 和 盐 。 | Cada lugar tiene sus costumbres: a los de Beijing les gusta el té de flores, y hay regiones donde le ponen leche y sal. | Every place has its own ways. People in Beijing love flower tea, and in some places they even add milk and salt. |
 | 客人 来 了 ， 先 送·上 一=un/a 杯 热 茶 ， 这 是=es/is 对=a/to 客人 的 尊重 。 | Cuando llega una visita, lo primero es ofrecerle una taza de té caliente: es una muestra de respeto. | When a guest arrives, the first thing you offer is a cup of hot tea. It’s a sign of respect. |
 | 给=a/to 客人 倒 茶 ， 别 倒 得3 太 多 ； 茶 太 多 ， 杯子 就 很 难 拿 起来 了 。 | No hay que servirla hasta el borde: con demasiado té, la taza quema y cuesta levantarla. | Don’t fill the cup to the top. With too much tea, it’s hard to pick up. |
 | 几 个 朋友 坐·下 ， 一边 喝 茶 一边 聊 ， 这 大概 就 是 茶 最 好 的 味道 。 | Unos amigos se sientan a platicar con una taza en la mano: quizá ese sea el mejor sabor del té. | A few friends sit down to chat over a cup. Maybe that’s what makes tea taste best. |

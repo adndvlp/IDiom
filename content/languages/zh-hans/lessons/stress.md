@@ -283,6 +283,7 @@ The thing that fills up becomes the measure: 一屋子人, 一脸汗. It means �
 | --- | --- | --- |
 | 他 打开 门 ， 看见 一 [屋子/次/双] 人=gente/people 在 等 他 ： 今天 是=es/is 他 的 生日 ！ | Abrió la puerta y la casa estaba llena de gente esperándolo: ¡era su cumpleaños! | He opened the door to a houseful of people waiting for him. It was his birthday! |
 | 孩子 吃 西瓜 ， 吃·得3 一 脸 都 是=son/are 。 | El niño comió sandía y quedó con la cara toda embarrada. | The kid ate watermelon and got it all over his face. |
+| 他 刚 从 健身房 回来 ， 一 脸 的 汗 。 | Acaba de volver del gimnasio con la cara llena de sudor. | He’s just back from the gym, his face dripping with sweat. |
 
 ## dialogue a-roomful-of-grandmas
 

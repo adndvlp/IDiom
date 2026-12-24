@@ -244,6 +244,7 @@ It encourages doing what you can: 学一点儿是一点儿, “every little bit 
 | --- | --- | --- |
 | 没 时间 跑 五 公里 ， 就 跑 一 公里 [是/有/在]=énfasis/emphasis 一 公里 吧 。 | Si no tienes tiempo de correr cinco kilómetros, corre uno: algo es algo. | If you don’t have time to run five kilometers, run one. Every kilometer counts. |
 | 存 一=un/a 块 是=énfasis/emphasis 一=un/a 块 ， 过 几=unos/a_few 年 就 多 了 。 | Cada yuan que ahorras cuenta; en unos años es bastante. | Every yuan you save counts. In a few years it’ll add up. |
+| 今天 能=puede/can 学 一=un/a 个 字 是=énfasis/emphasis 一=un/a 个 字 。 | Hoy, cada carácter que alcances a aprender ya es ganancia. | Every character you manage to learn today counts. |
 
 ## rule so-that-you-can
 

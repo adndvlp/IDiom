@@ -244,6 +244,7 @@ It goes before the verb: it isn’t what you wanted, but there’s no other way.
 | --- | --- | --- |
 | 公交车 已经 没有 了 ， 我们 [只好/最好/不断] 打车 回去 。 | Ya no había autobuses, así que tuvimos que volver en taxi. | There were no more buses, so we had to take a taxi back. |
 | 房间 里=en/in 没有 桌子 ， 他 只好 坐·在=en/at 床 上=en/on 吃 饭 。 | Como no había mesa en el cuarto, tenía que comer sentado en la cama. | There was no table in the room, so he had to eat sitting on the bed. |
+| 买 房子 太 贵 ， 他们 只好 先 租 一=un/a 个 小 的 。 | Comprar casa es carísimo; por ahora no les queda más que rentar una chica. | Buying a place costs too much, so for now they have to rent a small one. |
 
 ## rule granted-but
 

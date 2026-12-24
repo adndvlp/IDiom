@@ -79,6 +79,7 @@ They stand alone or before a noun: 多数人, 少数同学. 大多数 is “the 
 | --- | --- | --- |
 | 只2 有=hay/there_is [少数/多数/整个] 人=personas/people 不 同意 ， 所以 计划 通过 了 。 | Solo unos pocos no estuvieron de acuerdo, así que se aprobó el plan. | Only a few people disagreed, so the plan was approved. |
 | 多数 同学 觉得 笔试 比 面试 容易 。 | A la mayoría le parece más fácil el examen escrito que la entrevista. | Most of the students find the written test easier than the interview. |
+| 市 里=en/in 新 开·了=completado/completed 一=un/a 座 图书馆 ， 多数 人=personas/people 去 那儿 不 是=énfasis/emphasis 借 书 ， 是=énfasis/emphasis 睡觉 。 | Abrieron una biblioteca nueva en la ciudad; la mayoría no va a pedir libros, sino a dormir. | A new library has opened in the city. Most people don’t go there to borrow books. They go to sleep. |
 
 ## rule numbers-shu
 

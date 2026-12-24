@@ -284,21 +284,22 @@ It adds two things together, with more weight on the second. It means the same a
 
 ## rule cai-only
 
-- es: 才 con cantidades
-- en: 才 with amounts
+- es: 才: poco, temprano y «¡qué va!»
+- en: 才: so few, so early and “no way!”
 
 ### es
 
-Delante de una cantidad, 才 dice que es poca o que es temprano: 才三天, 才八点.
+Delante de una cantidad, 才 dice que es poca o que es temprano: 才三天, 才八点. Con 不……呢 niega con ganas: 我才不去呢!
 
 ### en
 
-Before an amount, 才 says that it is small or that it is early: 才三天, 才八点.
+Before an amount, 才 says that it is small or that it is early: 才三天, 才八点. With 不……呢 it’s a flat “no way”: 我才不去呢!
 
 | text | es | en |
 | --- | --- | --- |
 | 他 [才/都/就] 学·了=completado/completed 三 个 月 汉语 ， 口语 就 这么 好 。 | Apenas lleva tres meses estudiando chino y ya habla así de bien. | He’s only studied Chinese for three months and he already speaks this well. |
 | 现在 才 六 点 ， 再 睡 一会儿 吧 。 | Apenas son las seis, duerme otro rato. | It’s only six. Sleep a little longer. |
+| 我 才 不 怕 说·错 呢 ！ | ¡A mí qué me va a dar miedo equivocarme! | As if I’d be afraid of making mistakes! |
 
 ## rule rules-of-language
 

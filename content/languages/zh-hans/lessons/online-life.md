@@ -97,6 +97,7 @@ You shoot videos with 拍, post them with 发 and play them with 播放. A video
 | text | es | en |
 | --- | --- | --- |
 | 我 听·见 [广播/短信/网址] 说 ， 我们 的 飞机 推迟 了 。 | Anunciaron por el altavoz que nuestro vuelo se retrasa. | They just announced that our flight has been delayed. |
+| 超市 的 广播 说 ， 有=hay/there_is 一=un/a 个 五 岁 的 孩子 找 不 到=lograr/manage 妈妈 了 。 | Por el altavoz del súper avisaron que un niño de cinco años no encuentra a su mamá. | The supermarket loudspeaker said a five-year-old couldn’t find his mom. |
 | 欢迎 收听 今天 的 《 健康 生活 》 节目 ！ | ¡Bienvenidos a «Vida Sana»! | Welcome to today’s edition of “Healthy Living”! |
 
 ## rule messages-and-news

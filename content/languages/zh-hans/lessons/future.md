@@ -28,6 +28,7 @@ review:
 | 美好 | měi·hǎo | hermoso; feliz | wonderful; happy | adjective | 美=bello/beautiful 好=bueno/good |
 | +愿望 | yuànwàng | deseo | wish | noun |  |
 | +实现 | shíxiàn | cumplir; hacer realidad | come true; fulfill | verb |  |
+| +无人机 | wú·rén·jī | dron | drone | noun | 无=sin/without 人=persona/person 机=máquina/machine |
 
 ## rule starting-today
 
@@ -154,6 +155,24 @@ For talking about the future, from more to less certain: 肯定会, 会, 也许�
 | --- | --- | --- |
 | 他 准备 得3 这么 好 ， [肯定/从来/难道] 会=futuro/will 赢 。 | Se preparó tan bien que seguro gana. | He’s so well prepared that he’s sure to win. |
 | 现在 很 难 说 ， 也许 会=futuro/will 成功 ， 也许 不 会=futuro/will 。 | Es difícil saberlo: tal vez salga bien, tal vez no. | It’s hard to say. Maybe it’ll work, maybe it won’t. |
+
+## rule things-that-fly
+
+- es: 无人机
+- en: 无人机
+
+### es
+
+无 es el 没有 de las palabras escritas: una 无人机 es una «máquina sin persona». También se ve en 无人商店, tienda sin empleados.
+
+### en
+
+无 is the 没有 of written words, so a 无人机 is a “machine with no person.” You’ll also see 无人商店, a store with no staff.
+
+| text | es | en |
+| --- | --- | --- |
+| [无人机/动车/电梯] 会=sabe/can 飞 ， 送 外卖 不 怕 堵车 。 | Los drones vuelan, así que reparten comida sin miedo al tráfico. | Drones can fly, so they deliver food without worrying about traffic. |
+| 今后 ， 住·在=en/at 山 里=en/in 的 人=gente/people 也许 能=puede/can 用 无人机 收·到=lograr/manage 药 。 | Quizá en adelante la gente de las montañas reciba sus medicinas por dron. | In the future, people in the mountains may get their medicine by drone. |
 
 ## rule making-promises
 

@@ -162,21 +162,22 @@ Modern recipes use 克 and 千克; at markets people still say 斤 and 两. One 
 
 ## rule first-and-second
 
-- es: 首先……，其次……
-- en: 首先……，其次……
+- es: 首先……，其次/然后……
+- en: 首先……，其次/然后……
 
 ### es
 
-Ordena razones o pasos en un texto o una exposición. Para una secuencia de cocina, 首先……然后…… también sirve.
+首先……其次…… ordena razones en un texto o una exposición. Para pasos que van uno tras otro se usa 首先……然后…….
 
 ### en
 
-It orders reasons or steps in writing or a talk. For cooking steps, 首先……然后…… works too.
+首先……其次…… orders reasons in writing or a talk. For steps that follow one another, use 首先……然后…….
 
 | text | es | en |
 | --- | --- | --- |
-| 做 厨师 ， [首先/其次/终于] 要=hay_que/have_to 能=puede/can 吃 苦 ， 其次 要=hay_que/have_to 有 耐心 。 | Para ser cocinero, primero hay que aguantar lo duro y, segundo, tener paciencia. | To be a cook, first you need to be able to take hardship, and second, you need patience. |
+| 做 厨师 ， [首先/其次/终于] 要=hay_que/have_to 能=puede/can 吃 苦 ， 其次 要=hay_que/have_to 有 耐心 。 | Para ser cocinero, primero hay que aguantar el trabajo duro y, segundo, tener paciencia. | To be a cook, first you need to be able to take hardship, and second, you need patience. |
 | 首先 ， 我 想 谢谢 各位 老师 ； 其次 ， 我 要 谢谢 我 的 父母 。 | Primero quiero dar las gracias a los maestros y, en segundo lugar, a mis padres. | First, I’d like to thank my teachers. Second, I want to thank my parents. |
+| 首先 把 手 洗 干净 ， 然后 再 做 饭 。 | Primero lávate bien las manos y luego ponte a cocinar. | First wash your hands well, and then start cooking. |
 
 ## rule carrying-on
 

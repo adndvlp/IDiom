@@ -206,6 +206,7 @@ As a verb, to pass a test, a check or a place. As a preposition, “through, by 
 | text | es | en |
 | --- | --- | --- |
 | 电梯 里=en/in 人=gente/people 多 ， 你 能=puedes/can 帮 我=me/me [按/抬/擦] 一下 六 楼 吗 ？ | Hay mucha gente en el elevador, ¿me marcas el sexto piso? | It’s crowded in here. Could you press six for me? |
+| 按照 计划 ， 下=próximo/next 周·六 大家 一起 去 爬 山 。 | Según el plan, el próximo sábado vamos todos los de la oficina a subir un cerro. | According to the plan, the whole company is going hiking together next Saturday. |
 | [按照/随着/关于] 学校 的 规定 ， 考试 的 时候 不 能=puede/can 带 手机 。 | Según el reglamento de la escuela, no se puede llevar celular al examen. | According to school rules, you can’t bring a phone to an exam. |
 | 她 把 书 按 颜色 放 ， 好看 是=énfasis/emphasis 好看 ， 就是 找 不 到=lograr/manage 。 | Acomoda los libros por color: bonito sí se ve, pero no encuentra nada. | She shelves her books by color. It does look nice, but she can never find anything. |
 

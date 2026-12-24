@@ -43,6 +43,8 @@ review:
 | 之前 | zhīqián | antes de | before; prior to | noun |  |
 | 不得不 | bù·dé·bù | no tener más remedio que | have no choice but to | adverb | 不=no/not 得=poder/able 不=no/not |
 | 开玩笑 | kāi wánxiào | bromear | joke; kid | verb |  |
+| 长城 | Cháng·chéng | Gran Muralla China | Great Wall of China | proper-noun | 长=largo/long 城=muralla/city_wall |
+| 天安门 | Tiān’ānmén | Tiananmén | Tiananmen | proper-noun |  |
 
 ## rule capital-and-cities
 
@@ -60,7 +62,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 河 上=en/on 有=hay/there_is 三 [座/幅/步] 桥 ， 最 老 的 那 座 有=tiene/has 六 百 多=más/more 年 的 历史 。 | Hay tres puentes sobre el río; el más antiguo tiene más de seiscientos años. | There are three bridges over the river. The oldest one goes back more than six hundred years. |
-| 北京 是=es/is 中国 的 首都 。 | Pekín es la capital de China. | Beijing is the capital of China. |
+| 北京 是=es/is 中国 的 首都 。 | Beijing es la capital de China. | Beijing is the capital of China. |
 | 他们 住 在=en/at 城 外 ， 每 天 坐 公交车 进 城 上班 。 | Viven fuera de la ciudad y van a trabajar al centro en autobús. | They live outside the city and take the bus in to work every day. |
 
 ## rule visiting-a-place
@@ -80,6 +82,7 @@ You 参观 a place: a museum, a school, a factory. A person you 看. 景色 is t
 | --- | --- | --- |
 | 星期·三 下午 ， 学生·们 去 [参观/照顾/打扰] 了 一=un/a 家 汽车 工厂 。 | El miércoles por la tarde los alumnos visitaron una fábrica de coches. | On Wednesday afternoon the students toured a car factory. |
 | 下 雪 以后 ， 老 城 的 景色 特别 好看 。 | Después de nevar, el casco viejo se ve precioso. | The old town looks especially beautiful after it snows. |
+| 长城 太 长 了 ， 谁 也 没 办法 一=un/a 天 走·完 。 | La Gran Muralla es tan larga que nadie puede recorrerla en un día. | The Great Wall is so long that nobody could walk all of it in a day. |
 | 景区 里面 不 能=puede/can 开车 ， 只2 能=puede/can 走 路 。 | En la zona turística no entran coches; solo se puede caminar. | You can’t drive inside the scenic area. You have to walk. |
 
 ## rule getting-there
@@ -225,7 +228,7 @@ A double negative: “can’t not do it.” It is stronger than 只好, and usua
 
 | text | es | en |
 | --- | --- | --- |
-| 火车·票 都=ya/already 卖·完 了 ， 我们 [不得不/本来/多么] 坐 大巴 回 北京 。 | Se acabaron los boletos de tren y tuvimos que volver a Pekín en autobús. | The train tickets were sold out, so we had to take a coach back to Beijing. |
+| 火车·票 都=ya/already 卖·完 了 ， 我们 [不得不/本来/多么] 坐 大巴 回 北京 。 | Se acabaron los boletos de tren y tuvimos que volver a Beijing en autobús. | The train tickets were sold out, so we had to take a coach back to Beijing. |
 | 路 上=en/on 堵车 ， 我们 不得不 走·着 去 。 | Había tanto tráfico que no nos quedó más remedio que ir a pie. | Traffic was so bad that we had no choice but to walk. |
 
 ## rule just-kidding
@@ -289,7 +292,8 @@ It splits: 开个玩笑. The person you joke with takes 跟: 别跟我开玩笑.
 | 那 时候 没有 动车 ， 我 先 坐 大巴 ， 又 换乘 火车 ， 路 上=en/on 花·了=completado/completed 两 天 。 | No había tren rápido: vine en autobús, transbordé a un tren y tardé dos días. | There were no bullet trains then. I took a bus, changed to a regular train, and spent two days getting here. |
 | 到 北京 的 时候 ， 天 还=todavía/still 没 亮 ， 我 不 知道 去 哪儿 ， 不得不 问 一=un/a 位 售票员 。 | Llegué antes del amanecer; no sabía a dónde ir y tuve que preguntarle a una cobradora de autobús. | I got to Beijing before dawn. I had no idea where to go, so I had to ask a ticket seller on a bus. |
 | 她 笑·着 说 ： “ 上 来 吧 ， 我 带 你 看看 这 座 城 。 ” | Sonrió y me dijo: «Súbete, te voy a enseñar la ciudad». | She smiled and said, “Hop on. I’ll show you the city.” |
-| 那 天 ， 我 坐·着 她 的 车 ， 把 北京 看·了=completado/completed 一=un/a 遍 。 | Ese día, a bordo de su autobús, vi Pekín de punta a punta. | That day, I rode her bus and saw Beijing from one end to the other. |
+| 那 天 ， 我 坐·着 她 的 车 ， 把 天安门 看·了=completado/completed 三 遍 。 | Ese día, a bordo de su autobús, pasé tres veces frente a Tiananmén. | That day, I stayed on her bus and saw Tiananmen three times. |
+| 第 二 天 她 休息 ， 带 我 去 爬·了=completado/completed 长城 。 | Al día siguiente ella descansaba y me llevó a subir la Gran Muralla. | The next day was her day off, and she took me to climb the Great Wall. |
 | 现在 ， 她 是=son/are 我 孩子 的 妈妈 。 | Hoy es la mamá de mis hijos. | Today, she’s my children’s mother. |
 
 ## text the-painter-in-the-old-town
