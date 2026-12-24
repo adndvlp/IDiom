@@ -79,12 +79,20 @@ Ejecutadas el 2026-12-23 sobre `59ef0a63`, en Linux con Node 26.15.1 y las depen
 | [51468164236](https://github.com/adndvlp/IDiom/actions/runs/51468164236) | `8b72e397` | Cancelada a los 15 minutos, sin terminar WebKit |
 | [51470885831](https://github.com/adndvlp/IDiom/actions/runs/51470885831) | `b0c7d083` | 381 pasan, 3 fallan, 6 omitidas |
 | [51471888577](https://github.com/adndvlp/IDiom/actions/runs/51471888577) | `e3f09d08` | 384 pasan, 0 fallan, 6 omitidas |
+| [51473312234](https://github.com/adndvlp/IDiom/actions/runs/51473312234) | `1012c477`, en `main` | 384 pasan, 0 fallan, 6 omitidas; sitio publicado |
+| [51475182368](https://github.com/adndvlp/IDiom/actions/runs/51475182368) | `3d7ebf06` | 384 pasan, 0 fallan, 6 omitidas |
 
 La primera vuelta no cabía en el límite del trabajo, porque las pruebas abren todas las fichas y el curso tiene más del doble. Ahora cada navegador se prueba en su propio trabajo y el sitio solo se publica si pasan los tres. La segunda falló en los tres navegadores por la misma causa: la glosa de 春节 en `new-year-invitation` era tan larga que se salía de una pantalla de 360 px. La tercera incluye la glosa corregida.
 
 Las pruebas abren en 360 px las 384 fichas y los 38 índices de lección en español, y comprueban que nada se salga de la pantalla. En inglés no se abre cada ficha a ese ancho; su glosa más larga dentro de una frase es más corta que la más larga del español, que sí se comprueba.
 
-`npm run measure:static -- --check` no se ejecutó en la rama: necesita un navegador y el flujo solo lo corre en `main`.
+`npm run measure:static -- --check` solo corre en `main`. En `1012c477` pasó, con una mediana de LCP de 1296 ms y un CLS de 0.
+
+## Revisión en el sitio publicado
+
+El 24 de diciembre de 2026 se abrieron en un navegador, sobre `1012c477`, el índice del curso y la lección `eating-out` en español, una ficha suya en cada idioma y una dirección antigua de HSK 1 en español y en inglés, que lleva a la ficha nueva. Ese navegador no tiene voces, así que el sonido no se probó.
+
+La revisión encontró dos lecciones con el mismo título, `restaurant` en HSK 1 y `eating-out` en HSK 2. La segunda pasa a llamarse «Comer fuera» y la regla `course/title` impide que vuelva a ocurrir.
 
 ## Peso
 

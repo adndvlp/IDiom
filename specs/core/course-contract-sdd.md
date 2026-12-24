@@ -148,6 +148,7 @@ Las palabras y los signos se separan con espacios. Cada palabra toma lectura y g
 
 | Código | Regla |
 | --- | --- |
+| `course/title` | Dos lecciones no comparten título en ningún idioma de explicación |
 | `course/word` | Una palabra se define en una sola lección. Una palabra numerada exige que la anterior ya esté definida |
 | `course/unknown` | Una frase solo usa palabras de su lección o de lecciones anteriores |
 | `course/repeat` | Una frase de cuatro palabras o más aparece una sola vez en el curso. Una más corta puede aparecer hasta tres veces, con la misma traducción |

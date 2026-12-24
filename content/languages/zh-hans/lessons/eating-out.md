@@ -1,7 +1,7 @@
 ---
 title:
-  es: 'En el restaurante'
-  en: 'At the restaurant'
+  es: 'Comer fuera'
+  en: 'Eating out'
 goal:
   es: 'Pedir comida y bebida, resolver un error con cortesía y contar qué comes y dónde.'
   en: 'Order food and drinks, fix a mistake politely, and say what you eat and where.'
