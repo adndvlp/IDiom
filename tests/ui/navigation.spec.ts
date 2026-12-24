@@ -79,7 +79,9 @@ test('una dirección que no existe conserva el aviso del sitio', async ({page}) 
   expect((await page.goto(`${zh}sample/missing/`))?.status()).toBe(404);
   await expect(page.locator('html')).toHaveAttribute('data-has-hydrated', 'true');
   await expect(main(page).getByRole('heading', {level: 1})).toBeVisible();
-  await page.getByRole('link', {name: 'Mandarín de prueba'}).first().click();
+  await main(page).getByRole('link').click();
+  await expect(page).toHaveURL(base);
+  await main(page).getByRole('link', {name: 'Mandarín de prueba'}).click();
   await expect(page).toHaveURL(zh);
   expect(errors).toEqual([]);
 });
