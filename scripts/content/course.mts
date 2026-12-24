@@ -14,6 +14,8 @@ export interface CourseSource {
   syllabus: Course['syllabus'];
   levels: (Omit<Level, 'units' | 'target'> & {
     target: Level['target'] & {wordsSha256?: string; writingSha256?: string};
+    /** Palabras oficiales de este nivel que el curso ya presentó como propias en otro anterior. */
+    adopts?: string[];
     units: (Omit<Unit, 'lessons'> & {lessons: Id[]})[];
   })[];
   speakers: Record<Id, LocalizedText>;
@@ -194,7 +196,8 @@ export function compileCourse(source: CourseSource, sources: ReadonlyMap<Id, str
   const exercises: Exercise[] = [];
   const mappings = new Map<ConceptKey, Id[]>();
   const occurrences = new Map<Id, number>();
-  const uses = new Map<string, {own: boolean; sentences: Set<Id>}>([...lexicon.keys()].map((key) => [key, {own: false, sentences: new Set()}]));
+  const uses = new Map<string, {own: boolean; levels: Set<Id>; sentences: Set<Id>}>(
+    [...lexicon.keys()].map((key) => [key, {own: false, levels: new Set(), sentences: new Set()}]));
 
   const identify = (prefix: 'w' | 's', ...identity: string[]) => `${prefix}-${hash(identity.join('\n')).slice(0, 12)}`;
 
@@ -278,6 +281,7 @@ export function compileCourse(source: CourseSource, sources: ReadonlyMap<Id, str
     for (const word of spoken) {
       const use = uses.get(word.key)!;
       use.own ||= word.lesson === position;
+      use.levels.add(lessons[position].level);
       use.sentences.add(id);
     }
 
@@ -374,16 +378,28 @@ export function compileCourse(source: CourseSource, sources: ReadonlyMap<Id, str
   // Cada huella resume una lista del temario. Las filas que el curso marca como propias (+ o nombre) quedan fuera y pueden crecer.
   const covers = (items: readonly string[], total: number, digest?: string) =>
     items.length === total && (!total || hash([...items].sort().join('\n')) === digest);
-  for (const {id, target, complete} of source.levels) {
+  const adopted = new Set<string>();
+  for (const [index, {id, target, complete, adopts = []}] of source.levels.entries()) {
+    const earlier = new Set(source.levels.slice(0, index).map((level) => level.id));
+    const recovered = adopts.map((key) => {
+      const word = lexicon.get(key);
+      if (!word || word.origin !== 'support' || !earlier.has(lessons[word.lesson].level) || adopted.has(key)) {
+        return reject('course/adopts', file, `${id}: ${key} tiene que ser una palabra propia (+) de un nivel anterior y recogerse una sola vez`);
+      }
+      adopted.add(key);
+      return word;
+    });
     if (!complete) continue;
     const characters = lessons.filter(({level}) => level === id).flatMap(({meta}) => [...meta.writing ?? '']);
     if (!covers(characters, target.writing, target.writingSha256)) {
       reject('course/coverage', file, `${id}: los ${characters.length} caracteres para escribir no son los ${target.writing} del temario`);
     }
-    const words = vocabulary.flatMap((entries, position) => lessons[position].level === id ? entries : [])
-      .filter(({origin}) => origin === 'syllabus');
+    const idle = recovered.filter(({key}) => !uses.get(key)!.levels.has(id));
+    if (idle.length) reject('course/unused', file, `${id}: ninguna frase del nivel usa ${idle.map(({key}) => key).join(', ')}`);
+    const words = [...vocabulary.flatMap((entries, position) => lessons[position].level === id ? entries : [])
+      .filter(({origin}) => origin === 'syllabus'), ...recovered];
     if (!covers(words.map(({text}) => text), target.words, target.wordsSha256)) {
-      reject('course/coverage', file, `${id}: las ${words.length} palabras sin marca de apoyo no son las ${target.words} del temario`);
+      reject('course/coverage', file, `${id}: las ${words.length} palabras oficiales del curso no son las ${target.words} del temario`);
     }
     const rare = words.filter(({key}) => uses.get(key)!.sentences.size < 2);
     if (rare.length) reject('course/unused', file, `${id}: aparecen en una sola frase ${rare.map(({key}) => key).join(', ')}`);
@@ -394,7 +410,7 @@ export function compileCourse(source: CourseSource, sources: ReadonlyMap<Id, str
       exampleIds: [], sourceIds: [], revision: 1, replacedBy});
   }
 
-  const levels = source.levels.map(({units, target: {wordsSha256: _, writingSha256: __, ...target}, ...level}): Level => {
+  const levels = source.levels.map(({units, target: {wordsSha256: _, writingSha256: __, ...target}, adopts: ___, ...level}): Level => {
     let number = 0;
     return {...level, target, units: units.map((unit) => ({...unit, lessons: unit.lessons.map((id): Lesson => {
       const position = positions.get(id)!;
