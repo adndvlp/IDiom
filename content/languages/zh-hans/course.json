@@ -152,7 +152,9 @@
         {"id": "on-the-road", "label": {"es": "En camino", "en": "On the road"},
           "lessons": ["planning-trip", "at-the-airport", "driving", "sights"]},
         {"id": "wellbeing", "label": {"es": "Sentirse bien", "en": "Feeling well"},
-          "lessons": ["seeing-doctor", "getting-fit", "stress", "sports-match"]}
+          "lessons": ["seeing-doctor", "getting-fit", "stress", "sports-match"]},
+        {"id": "working", "label": {"es": "El primer empleo", "en": "A first job"},
+          "lessons": ["job-interview", "office", "business-trip", "careers"]}
       ]
     },
     {
@@ -217,7 +219,11 @@
     "police": {"es": "Policía", "en": "Police officer"},
     "consul": {"es": "Cónsul", "en": "Consul"},
     "nurse": {"es": "Enfermera", "en": "Nurse"},
-    "captain": {"es": "La capitana", "en": "Team captain"}
+    "captain": {"es": "La capitana", "en": "Team captain"},
+    "interviewer": {"es": "Entrevistadora", "en": "Interviewer"},
+    "coworker": {"es": "Compañera de trabajo", "en": "Coworker"},
+    "boss": {"es": "La jefa", "en": "The boss"},
+    "client": {"es": "La señora Gao", "en": "Ms. Gao"}
   },
   "retired": [
     {"id": "hello-world-overview", "groupId": "hello-world", "replacedBy": "hello"},
