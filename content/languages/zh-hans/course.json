@@ -130,8 +130,18 @@
         "es": "Dar y defender opiniones sobre estudio, trabajo, salud y relaciones.",
         "en": "Give and support opinions about study, work, health and relationships."
       },
-      "target": {"words": 1000, "characters": 441, "writing": 150},
-      "units": []
+      "adopts": ["保护", "不必", "红包", "垃圾", "辣", "排球", "月饼", "生"],
+      "target": {
+        "words": 1000,
+        "characters": 441,
+        "writing": 150,
+        "wordsSha256": "58d4412b152b75e4e00abb4cbf34f96e2be04b6ba34a1929d0a2121b75e5621e",
+        "writingSha256": "c00940fde0d4428c8b9b6e86e72ccf3c2b9dc30f70f215cb59c1d8b84520a410"
+      },
+      "units": [
+        {"id": "new-faces", "label": {"es": "Gente nueva", "en": "New faces"},
+          "lessons": ["first-impressions", "filling-forms", "family-ties", "old-friends"]}
+      ]
     },
     {
       "id": "hsk-5",
@@ -181,7 +191,9 @@
     "agent": {"es": "Agente inmobiliaria", "en": "Rental agent"},
     "librarian": {"es": "Bibliotecaria", "en": "Librarian"},
     "teller": {"es": "Empleada del banco", "en": "Bank clerk"},
-    "manager": {"es": "El gerente Liu", "en": "Mr. Liu"}
+    "manager": {"es": "El gerente Liu", "en": "Mr. Liu"},
+    "meina": {"es": "Mina", "en": "Mina"},
+    "chen": {"es": "Chen Yue", "en": "Chen Yue"}
   },
   "retired": [
     {"id": "hello-world-overview", "groupId": "hello-world", "replacedBy": "hello"},
