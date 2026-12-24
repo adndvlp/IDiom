@@ -104,7 +104,9 @@
         {"id": "study-better", "label": {"es": "Estudiar mejor", "en": "Studying better"},
           "lessons": ["study-habits", "asking-leave", "library", "schooling"]},
         {"id": "errands", "label": {"es": "Trámites y compras", "en": "Errands and shopping"},
-          "lessons": ["cycling", "bank", "trying-on", "lost-found"]}
+          "lessons": ["cycling", "bank", "trying-on", "lost-found"]},
+        {"id": "food-health", "label": {"es": "Comida y salud", "en": "Food and health"},
+          "lessons": ["ordering", "market", "clinic", "healthy"]}
       ]
     },
     {
