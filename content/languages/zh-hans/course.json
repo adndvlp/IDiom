@@ -162,7 +162,9 @@
         {"id": "society", "label": {"es": "La sociedad de hoy", "en": "Society today"},
           "lessons": ["online-life", "changing-society", "emergencies", "regions"]},
         {"id": "culture", "label": {"es": "Arte y tradición", "en": "Art and tradition"},
-          "lessons": ["novels", "on-stage", "wisdom", "customs"]}
+          "lessons": ["novels", "on-stage", "wisdom", "customs"]},
+        {"id": "farewell", "label": {"es": "Hasta pronto", "en": "See you soon"},
+          "lessons": ["exchange", "graduation", "future"]}
       ]
     },
     {
