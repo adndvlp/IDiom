@@ -28,7 +28,7 @@ review:
 | 降价 | jiàng·jià | bajar de precio | cut the price | verb | 降=bajar/lower 价=precio/price |
 | 低价 | dī·jià | precio bajo | low price | noun | 低=bajo/low 价=precio/price |
 | 高价 | gāo·jià | precio alto | high price | noun | 高=alto/high 价=precio/price |
-| 价钱 | jiàqian | precio | price | noun |  |
+| 价钱 | jiàqián | precio | price | noun |  |
 | +分之 | fēnzhī | parte de (fracción) | parts of (fraction) | particle |  |
 | 免费 | miǎn·fèi | gratis | free of charge | verb | 免=quitar/waive 费=costo/fee |
 | 广告 | guǎnggào | anuncio; publicidad | ad; advertising | noun |  |

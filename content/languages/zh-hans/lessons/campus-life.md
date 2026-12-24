@@ -30,7 +30,7 @@ review:
 | 表现 | biǎoxiàn | desempeño; mostrar | performance; show | noun |  |
 | 缺 | quē | faltar | lack; be short of | verb |  |
 | 缺少 | quē·shǎo | carecer de; faltar | lack; be missing | verb | 缺=faltar/lack 少=poco/little |
-| 量 | liàng | cantidad | amount; quantity | noun |  |
+| 量 | liáng | medir | measure | verb |  |
 | 少量 | shǎo·liàng | poca cantidad de | a small amount of | adjective | 少=poco/little 量=cantidad/amount |
 | 少见 | shǎo·jiàn | raro; poco visto | rare; uncommon | adjective | 少=poco/little 见=ver/see |
 | 不够 | bú·gòu | no alcanza; insuficiente | not enough | adjective | 不=no/not 够=bastar/enough |
@@ -39,7 +39,7 @@ review:
 | 费 | fèi | cuota; gastar mucho | fee; use a lot of | noun |  |
 | 入 | rù | entrar | enter | verb |  |
 | 以内 | yǐnèi | dentro de; menos de | within; less than | noun |  |
-| 背 | bèi | aprender de memoria; espalda | learn by heart; back | verb |  |
+| 背 | bēi | llevar a la espalda | carry on one’s back | verb |  |
 | 存 | cún | guardar; ahorrar | store; save | verb |  |
 | 纸巾 | zhǐ·jīn | pañuelo desechable; servilleta | tissue; paper napkin | noun | 纸=papel/paper 巾=paño/cloth |
 | 另 | lìng | otro; aparte | another; separately | determiner |  |
@@ -159,15 +159,16 @@ Alone or with a verb, it says there isn’t enough: 时间不够, 不够吃. Bef
 
 ### es
 
-量 cierra el nombre de lo que se mide: 学习量. 少量 va delante de un nombre, y 少见 describe lo que casi no se ve.
+量 (liáng) mide con un instrumento: 量身高. En 少量 se lee liàng, «cantidad». 少见 describe lo que casi no se ve.
 
 ### en
 
-量 ends the name of something measured: 学习量. 少量 goes before a noun, and 少见 describes what you hardly ever see.
+量 (liáng) measures with an instrument: 量身高. In 少量 it is read liàng, “amount.” 少见 describes what you hardly ever see.
 
 | text | es | en |
 | --- | --- | --- |
-| 这 个 学期 我们 的 作业 [量/篇/班] 很 大 。 | Este semestre nos dejan muchísima tarea. | We have a heavy homework load this semester. |
+| 开学 第-一 天 ， 学校 给=para/for 每 个 学生 [量/缺/存] 身高 。 | El primer día de clases la escuela mide la estatura de cada alumno. | On the first day of school, they measure every student’s height. |
+| 买 桌子 以前 ， 先 量·一·量 房间 有=tiene/has 多 大 。 | Antes de comprar el escritorio, mide el cuarto. | Before you buy the desk, measure the room. |
 | 医生 说 ， 他 每 天 只2 能=puede/can 喝 少量 的 咖啡 。 | El médico dice que solo puede tomar un poco de café al día. | The doctor says he can only have a small amount of coffee a day. |
 | 这么 大 的 雪 在 南方 很 少见 。 | Una nevada así es muy rara en el sur. | Snow this heavy is rare in the south. |
 
@@ -225,23 +226,23 @@ It means “enter” in compounds and signs: 入口, 入学. In conversation peo
 | 地铁 站 的 [入/出/过]·口 在 银行 旁边 ， 你 从 那儿 下去 。 | La entrada del metro está junto al banco; baja por ahí. | The subway entrance is next to the bank. Go down there. |
 | 新 学生 九 月 一 号 入·学 。 | Los alumnos nuevos ingresan el primero de septiembre. | New students start school on September 1. |
 
-## rule by-heart
+## rule on-your-back
 
 - es: 背
 - en: 背
 
 ### es
 
-Es aprender algo hasta decirlo sin mirar: 背课文, 背下来. Como nombre es la espalda, y entonces es otra cosa.
+背 lleva algo a la espalda: 背书包. En la mano se dice 拿, y en brazos, 抱.
 
 ### en
 
-It is learning something until you can say it without looking: 背课文, 背下来. As a noun it is your back.
+背 carries something on your back: 背书包. In your hand it is 拿, and in your arms, 抱.
 
 | text | es | en |
 | --- | --- | --- |
-| 老师 让 我们 把 这 段 课文 [背/举/缺]·下来 。 | La maestra quiere que nos aprendamos este párrafo de memoria. | The teacher wants us to learn this passage by heart. |
-| 昨天 搬 箱子 ， 今天 背 疼 得3 不 能=puedo/can 动 。 | Ayer cargué cajas y hoy me duele tanto la espalda que no puedo moverme. | I moved boxes yesterday, and today my back hurts so much I can’t move. |
+| 他 每 天 [背/举/缺]·着 一=un/a 个 大 书包 去 上课 。 | Va todos los días a clase con una mochila enorme a la espalda. | He goes to class every day with a huge backpack on his back. |
+| 奶奶 走 累 了 ， 爸爸 就 背·着 她 上 楼 。 | La abuela se cansó de caminar, y papá la subió cargando a la espalda. | Grandma was tired from walking, so Dad carried her up the stairs on his back. |
 
 ## rule saving-things
 
@@ -369,5 +370,5 @@ A short word after each 有 gives a lively list: there’s a bit of everything. 
 | 同学 们 ： 期末 考试 终于 考·完 了 ， 周末 我们 班 有 一=un/a 个 聚会 ！ | Compañeros: ¡por fin terminaron los exámenes y este fin de semana hay reunión del grupo! | Everyone, finals are finally over, and our class is having a party this weekend! |
 | 时间 是=es/is 星期 六 晚上 六 点 半 ， 地点 在 第 二 食堂 三 楼 。 | Es el sábado a las seis y media de la tarde, en el tercer piso del comedor dos. | It’s Saturday at 6:30 p.m., on the third floor of Dining Hall 2. |
 | 想 参加 的 同学 请 在=en/at 星期 四 以前 报名 ， 每 人=personas/people 交 二·十 块 聚会 费 。 | Quien quiera ir, inscríbase antes del jueves; son veinte yuanes por persona. | If you’d like to come, sign up before Thursday. It’s twenty yuan each. |
-| 请 准备 一=un/a 个 三 分钟 以内 的 节目 ， 可以 唱 歌 ， 可以 讲 故事 ， 不 可以 背 课文 。 | Preparen un número de menos de tres minutos: se vale cantar o contar cuentos; no se vale recitar la lección. | Prepare an act of three minutes or less. You can sing or tell a story. You can’t recite the textbook. |
-| 我们 买 的 水果 量 不 大 ， 早 到 的 人=gente/people 先 吃 ！ | Compramos poca fruta: ¡el que llega primero, come primero! | We only bought a small amount of fruit, so first come, first served! |
+| 请 准备 一=un/a 个 三 分钟 以内 的 节目 ， 可以 唱 歌 ， 可以 讲 故事 ， 不 可以 读 课文 。 | Preparen un número de menos de tres minutos: se vale cantar o contar cuentos; no se vale leer la lección. | Prepare an act of three minutes or less. You can sing or tell a story. You can’t read from the textbook. |
+| 我们 买 的 水果 不 多 ， 早 到 的 人=gente/people 先 吃 ！ | Compramos poca fruta: ¡el que llega primero, come primero! | We didn’t buy much fruit, so first come, first served! |

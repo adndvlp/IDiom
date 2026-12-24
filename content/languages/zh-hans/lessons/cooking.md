@@ -36,7 +36,7 @@ review:
 | 克 | kè | gramo | gram | classifier |  |
 | 千克 | qiān·kè | kilogramo | kilogram | classifier | 千=mil/thousand 克=gramo/gram |
 | 两2 | liǎng | cincuenta gramos | fifty grams | classifier |  |
-| 步 | bù | paso | step | classifier |  |
+| 步 | bù | paso | step | noun |  |
 | 过程 | guòchéng | proceso | process | noun |  |
 | 顺序 | shùnxù | orden; secuencia | order; sequence | noun |  |
 | 首先 | shǒu·xiān | primero; antes que nada | first; first of all | adverb | 首=cabeza/head 先=primero/first |
