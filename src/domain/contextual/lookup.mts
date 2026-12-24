@@ -13,13 +13,14 @@ export function mergeCorpus(shards: readonly (readonly CorpusEntry[])[]): Corpus
     merged.set(entry.key, known ? {
       ...known,
       localization: known.localization ?? entry.localization,
-      terms: [...new Set([...known.terms, ...entry.terms])],
+      terms: Array.from(new Set([...known.terms, ...entry.terms])),
       references: [...known.references, ...entry.references],
       examples: [...known.examples, ...entry.examples],
       alternatives: [...known.alternatives, ...entry.alternatives],
     } : entry);
   }
-  return [...merged.values()];
+  // Docusaurus transpila `[...iterable]` como `[].concat(iterable)`, que no recorre un Map ni un Set.
+  return Array.from(merged.values());
 }
 
 export function matchCorpus(entries: readonly CorpusEntry[], query: string, direction: ContextDirection): CorpusMatch[] {

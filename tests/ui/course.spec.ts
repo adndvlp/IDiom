@@ -22,7 +22,7 @@ test('el idioma muestra niveles, unidades y lecciones con su objetivo, y anuncia
   await page.setViewportSize({width: 360, height: 800});
   await page.goto(root);
   const main = page.getByRole('main');
-  const level = main.getByRole('region', {name: 'Nivel 1'});
+  const level = main.getByRole('region', {name: 'Nivel 1', exact: true});
   await expect(level.getByText('Empezar.')).toBeVisible();
   await expect(level.getByRole('heading', {level: 3, name: 'Conocerse'})).toBeVisible();
   const lessons = level.getByRole('listitem');
