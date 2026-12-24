@@ -83,6 +83,7 @@ To ask what someone is studying: 你学什么专业？ or 你是什么专业的�
 | “ 你 是 什么 [专业/方向/成绩] 的 ？ ” “ 我 是 数学 专业 的 。 ” | —¿Qué estudias? —Matemáticas. | “What’s your major?” “Math.” |
 | 学院 新=recién/newly 开·了=completado/completed 几=unos/a_few 个 有意思 的 课程 。 | La facultad abrió varios cursos nuevos interesantes. | The college has started some interesting new courses. |
 | 这个 专业 每 年 只2 要=aceptar/take 二·十 个 学生 。 | Esta carrera solo acepta a veinte estudiantes por año. | This program only takes twenty students a year. |
+| 你 唱 得3 真 专业=profesional/professional ！ | ¡Cantas como profesional! | You sing like a professional! |
 
 ## rule sit-the-entrance-exam
 
@@ -247,6 +248,7 @@ At the start of a sentence it adds another point: “also.” Before a noun it i
 | --- | --- | --- |
 | 这 本 书 不 贵 ， [另外/但是/究竟] ， 里面 的 照片 也 很 漂亮 。 | El libro no es caro; además, trae fotos muy bonitas. | This book isn’t expensive. Besides, the photos in it are beautiful. |
 | 两 个 孩子 ， 一=un/a 个 在=está/is 北京 ， 另外 一=un/a 个 在=está/is 法国 。 | De los dos hijos, uno está en Beijing y el otro, en Francia. | One of the two children is in Beijing, and the other is in France. |
+| 这 本 我 看·过 了 ， 你 另外 给=para/for 我 找 一=un/a 本 吧 。 | Este ya lo leí; búscame otro. | I’ve read this one. Could you find me another? |
 
 ## rule the-key-is
 

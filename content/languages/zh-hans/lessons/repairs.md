@@ -100,6 +100,7 @@ A person 敲s: 敲门. A thing 响s: the phone rings, the door makes a sound. It
 | 进 房间 以前 ， 要=hay_que/have_to 先 [敲/修/擦] 门 。 | Antes de entrar a un cuarto hay que tocar la puerta. | Knock before you enter a room. |
 | 手机 响·了=completado/completed 半天 ， 你 怎么=por_qué/how_come 不 接 ？ | El celular lleva rato sonando, ¿por qué no contestas? | Your phone’s been ringing forever. Why don’t you pick up? |
 | 这个 门 怎么=por_qué/how_come 总是 响 ？ 你 去 看·一·看 。 | ¿Por qué esa puerta hace tanto ruido? Ve a ver. | Why does that door keep making noise? Go take a look. |
+| 电视 的 声音 太 响 了 ， 楼 上=en/on 都 能=puedes/can 听·见 。 | La tele está tan fuerte que se oye hasta en el piso de arriba. | The TV is so loud that they can hear it upstairs. |
 
 ## rule wipe-and-pour
 
@@ -173,6 +174,7 @@ With a person after it, it asks a favor: 麻烦你……. It also describes some
 | --- | --- | --- |
 | [麻烦/讨论/批评] 您 帮 我 看·一·看 ， 这个 字 怎么 读 ？ | Disculpe la molestia, ¿cómo se lee este carácter? | Sorry to bother you, but could you tell me how to read this character? |
 | 办 护照 一点儿 也 不 麻烦 ， 网上 就 可以 申请 。 | Sacar el pasaporte no es ningún lío: se pide en línea. | Getting a passport is no trouble at all. You can apply online. |
+| 真 对不起 ， 我 给=a/to 你 带·来 这么 多=muchos/many 麻烦 。 | De veras perdón por causarte tantas molestias. | I’m so sorry to cause you so much trouble. |
 
 ## rule suddenly-huran
 
@@ -209,6 +211,7 @@ It says something came close to happening but didn’t. With bad things, 差点�
 | --- | --- | --- |
 | 考试 那 天 我 [差点儿/十分/千万] 忘·了=completado/completed 带 身份证 。 | El día del examen por poco olvido mi identificación. | On the day of the exam, I nearly forgot my ID. |
 | 今天 起·晚 了 ， 差点儿 没 坐·上=alcanzar/catch 高铁 。 | Hoy me levanté tarde y por poco pierdo el tren rápido. | I got up late today and nearly missed my train. |
+| 那个 冰箱 也 能=puedes/can 用 ， 可是 比 这个 差点儿=no_tan_bueno/not_as_good 。 | Aquel refrigerador también sirve, pero no es tan bueno como este. | That fridge works too, but it’s not quite as good as this one. |
 
 ## rule right-away-ganjin
 

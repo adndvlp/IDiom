@@ -150,6 +150,7 @@ They are 对 and 错 in writing and exams. 错误 is also a noun: 一个错误, 
 | --- | --- | --- |
 | 请 从 下面 选 出 [正确/积极/害羞] 的 答案 。 | Elija la respuesta correcta entre las siguientes. | Choose the correct answer from those below. |
 | 考试 的 时候 ， 最 常见 的 错误 是 忘·了=completado/completed 写 名字 。 | El error más común en los exámenes es olvidar poner el nombre. | The most common mistake in exams is forgetting to write your name. |
+| 他 发现 自己 写·了=completado/completed 一=un/a 个 错误 的 答案 。 | Se dio cuenta de que había escrito una respuesta equivocada. | He realized he had written down a wrong answer. |
 
 ## rule correct-gai
 
@@ -204,6 +205,7 @@ The person comes next and then the reason, without 因为: 老师表扬他认真
 | --- | --- | --- |
 | 这个 题 看 起来=al/when 很 难 ， 其实 [并/再/把] 不 难 。 | La pregunta parece difícil, pero en realidad no lo es. | The question looks hard, but it really isn’t. |
 | 我 并 没 生气 ， 只是 有点儿 累 。 | No estoy enojado, solo un poco cansado. | I’m not actually angry. I’m just a little tired. |
+| 人=gente/people 太 多 ， 把 两 张 桌子 并=juntar/put_together·在=en/at 一起 吧 。 | Somos muchos; juntemos dos mesas. | There are too many of us. Let’s push two tables together. |
 
 ## rule and-then-bing
 

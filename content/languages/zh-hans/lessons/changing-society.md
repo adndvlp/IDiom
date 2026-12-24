@@ -152,6 +152,7 @@ A是B的三倍: A is three times B. Careful: 增加了两倍 means two times mor
 | text | es | en |
 | --- | --- | --- |
 | 这些 是=es/is 做 菜 的 [基本/大约/整个] 方法 。 | Estos son los métodos básicos para cocinar. | These are the basic cooking methods. |
+| 作业 我 基本=casi_todo/basically 写·完 了 ， 就 剩 最后 一 页 。 | Ya casi terminé la tarea; solo me queda la última página. | I’ve basically finished my homework. There’s just the last page left. |
 | 他 说 得3 不 快 ， 我 基本上 都 能=puedo/can 听 懂 。 | No habla rápido; le entiendo casi todo. | He doesn’t speak fast. I can understand almost everything. |
 
 ## rule equally

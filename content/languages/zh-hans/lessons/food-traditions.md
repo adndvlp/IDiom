@@ -190,6 +190,7 @@ The number goes first, with no 第: 二十一世纪, the twenty-first century. D
 | text | es | en |
 | --- | --- | --- |
 | 老人 还=todavía/still 没 坐·下 你 就 吃 ， 太 没有 [礼貌/印象/特点] 了 。 | Empezaste a comer antes de que se sentaran los mayores: qué falta de educación. | You started eating before the older people sat down. That’s very bad manners. |
+| 他 说话 很 礼貌 ， 老人 们 都 喜欢 他 。 | Habla con mucha educación y les cae bien a todos los mayores. | He’s very polite when he speaks, and older people all like him. |
 | ~ 我们 要=hay_que/have_to 尊重 别人 的 习惯 。 | Hay que respetar las costumbres ajenas. | We should respect other people’s customs. |
 
 ## rule both-and-ji

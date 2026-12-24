@@ -211,6 +211,7 @@ The question everyone asks: A 和 B 有什么区别? As a verb it’s to tell ap
 | --- | --- | --- |
 | “ 听·见 ” 和 “ 听·到 ” 有=hay/there_is 什么 [区别/例子/办法] ？ 请 举例 。 | ¿Qué diferencia hay entre «听见» y «听到»? Pon ejemplos. | What’s the difference between “听见” and “听到”? Give examples. |
 | 这 两 张 照片 几乎 没有 区别 。 | Entre estas dos fotos casi no hay diferencia. | There’s almost no difference between these two photos. |
+| 这 两 个 字 太 像 了 ， 你 是=énfasis/emphasis 怎么 区别 的=énfasis/emphasis ？ | Estos dos caracteres se parecen muchísimo, ¿cómo los distingues? | These two characters look so alike. How do you tell them apart? |
 
 ## rule final-outcome
 

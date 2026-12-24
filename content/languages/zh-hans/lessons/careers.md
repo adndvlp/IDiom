@@ -226,6 +226,7 @@ It is becoming something after a process. 当 is the everyday job.
 | --- | --- | --- |
 | [真正/实际/共同] 的 朋友 会=futuro/will 告诉 你 ， 你 牙 上=en/on 有=hay/there_is 菜 。 | Un verdadero amigo te avisa que traes comida en los dientes. | A true friend will tell you there’s food in your teeth. |
 | 他 看=a_ver/see 起来=al/when 二·十 多=más/more 岁 ， 实际 年龄 是=es/is 四·十·五 。 | Parece de veintitantos, pero su edad real es de cuarenta y cinco. | He looks twenty-something, but his actual age is forty-five. |
+| 你=tu/your 的 想法 很 好 ， 可是 离 实际 有点儿 远 。 | Tu idea es muy buena, pero está un poco lejos de la realidad. | Your idea is great, but it’s a little far from reality. |
 
 ## rule shared-or-ordinary
 

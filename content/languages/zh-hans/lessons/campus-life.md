@@ -297,6 +297,7 @@ It joins a number and classifier: 另一个, 另一家. It means “the other on
 | --- | --- | --- |
 | [课/院长/学费] 间=entre/between 只2 有 十 分钟 ， 去 食堂 买 东西 不够 。 | Entre clase y clase solo hay diez minutos; no alcanza para comprar algo en el comedor. | There are only ten minutes between classes. That’s not enough to get something from the dining hall. |
 | 昨天 的 聚会 来·了=completado/completed 十 来=más_o_menos/or_so 个 老 同学 。 | A la reunión de ayer vinieron unos diez viejos compañeros. | About ten old classmates came to yesterday’s get-together. |
+| 我们 几=unos/a_few 个 老 同学 每 年 聚会 一=un/a 次 。 | Unos cuantos compañeros de antes nos reunimos una vez al año. | A few of us old classmates get together once a year. |
 
 ## rule both-this-and-that
 

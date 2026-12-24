@@ -153,6 +153,7 @@ Nature is 大自然 or 自然. 自然 also describes what comes without effort a
 | 手机 用=con/with 得3 太 久 ， 我 想 去 [大自然/数量/超市] 里=en/in 走·走 。 | Uso demasiado el celular; quiero salir a caminar en la naturaleza. | I’ve been on my phone too much. I want to go for a walk in nature. |
 | 她 拍照 的 时候 笑 得3 很 自然 。 | Sale muy natural cuando sonríe en las fotos. | Her smile looks very natural in photos. |
 | 每 天 说 一点儿 ， 中文 自然 会=futuro/will 越来越 好 。 | Si hablas un poco cada día, tu chino mejorará solo. | If you speak a little every day, your Chinese will naturally get better and better. |
+| 我们 应该 保护 自然=naturaleza/nature ， 也 保护 自己 。 | Debemos proteger la naturaleza, y así también a nosotros mismos. | We should protect nature, and that means protecting ourselves too. |
 
 ## rule sea-and-river
 
@@ -206,6 +207,7 @@ Nature is 大自然 or 自然. 自然 also describes what comes without effort a
 | text | es | en |
 | --- | --- | --- |
 | 这 只 猫 [活/住/过]·了=completado/completed 二·十 年 ， 真 不 容易 ！ | Este gato vivió veinte años, ¡nada mal! | This cat lived for twenty years. That’s quite something! |
+| 厨房 里=en/in 的 活=trabajo/work 都 让=hacer_que/make 我 来=para/to 做 吧 。 | Deja que yo me encargue de todo el trabajo de la cocina. | Let me do all the work in the kitchen. |
 | 每 个 生命 都 应该 得到 保护 。 | Toda vida merece ser protegida. | Every life deserves to be protected. |
 
 ## rule how-many-shuliang

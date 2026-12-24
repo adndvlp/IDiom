@@ -196,6 +196,7 @@ It joins two actions with no gap between them. Before a single verb it also mean
 | --- | --- | --- |
 | 他 先 看·了=completado/completed 一下 菜单 ， [接着/尤其/偶尔] 问·了=completado/completed 几=unos/a_few 个 问题 。 | Primero miró el menú y enseguida hizo unas preguntas. | He looked at the menu first and then asked a few questions. |
 | 对不起 ， 我 打扰 了 ， 你们 接着 说 。 | Perdón por interrumpir, sigan hablando. | Sorry to interrupt. Please go on. |
+| 客人 一=un/a 个 接着=tras/after 一=un/a 个 ， 厨师 没 时间 坐·下 。 | Llega un cliente tras otro, y el cocinero no tiene tiempo ni de sentarse. | Customers come one after another, and the cook has no time to sit down. |
 
 ## rule dry-gan
 

@@ -151,6 +151,7 @@ It counts machines: 一台电脑, 一台空调, 一台打印机. A cell phone is
 | --- | --- | --- |
 | 包子 太 好吃 了 ， 一会儿 就 被 大家 吃·[光/住/见] 了 。 | Los bollos estaban tan ricos que en un ratito nos los acabamos todos. | The buns were so good that we polished them all off in no time. |
 | 月亮 的 光 从 窗户 照 进来 ， 房间 里=en/in 不用 开 灯 。 | La luz de la luna entra por la ventana; no hace falta encender la lámpara. | Moonlight is coming in through the window. There’s no need to turn on the light. |
+| 别 光=desnudo/bare·着 脚 走 路 ， 太 凉 了 。 | No andes descalzo, está muy frío. | Don’t walk around barefoot. It’s too cold. |
 
 ## rule nothing-but-guang
 

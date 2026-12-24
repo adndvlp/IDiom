@@ -60,6 +60,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 她 的 [梦想/体重/笔试] 是=es/is 开 一=un/a 家 小 面包 店 。 | Su sueño es abrir una panadería pequeña. | Her dream is to open a little bakery. |
+| 他 从小 就 梦想=soñar_con/dream_of 开 一=un/a 家 饭馆 。 | Desde niño sueña con abrir un restaurante. | He’s dreamed of opening a restaurant since he was little. |
 | 这个 房间 离 学校 近 ， 房租 也 不 贵 ， 很 理想 。 | Este cuarto está cerca de la escuela y la renta no es cara: es ideal. | This room is close to school and the rent isn’t high. It’s ideal. |
 
 ## rule a-life-a-lifetime
@@ -114,6 +115,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 遇到 [困难/鲜花/爱情] 的 时候 ， 可以 找 老师 商量 。 | Cuando tengan dificultades, pueden hablarlo con un maestro. | When you run into difficulties, you can talk to a teacher. |
+| 他 小时候 ， 家=casa/home 里=en/in 很 困难 。 | Cuando era niño, en su casa había muchas carencias. | When he was little, his family had a hard time. |
 | 是=es/is 你 自己 的 错 ， 你 必须 自己 面对 。 | El error es tuyo y tienes que enfrentarlo tú. | It’s your own mistake, and you have to face it yourself. |
 
 ## rule brave-and-sure
@@ -151,6 +153,7 @@ review:
 | --- | --- | --- |
 | 得·了=completado/completed 第-一=primer/first 名 也 不 能=puede/can [骄傲/友好/勇敢] ， 要=hay_que/have_to 继续 努力 。 | Ni con el primer lugar hay que creerse mucho: a seguir esforzándose. | Even if you come first, don’t get cocky. Keep working hard. |
 | 奶奶 为 孙女 感到 骄傲 。 | La abuela se siente orgullosa de su nieta. | Grandma is proud of her granddaughter. |
+| 你 是=es/is 我们 家=casa/home 的 骄傲=orgullo/pride ！ | ¡Eres el orgullo de la familia! | You’re the pride of our family! |
 | 弟弟 得意 地2 说 ： “ 这 是=énfasis/emphasis 我 自己 做 的 ！ ” | Mi hermano dijo muy ufano: «¡Esto lo hice yo solo!». | “I made this all by myself!” my brother said smugly. |
 
 ## rule let-down-or-great

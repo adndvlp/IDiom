@@ -81,6 +81,7 @@ review:
 | 你 怎么 [证明/取消/达到] 这个 手机 是=es/is 你 的 ？ | ¿Cómo demuestras que este celular es tuyo? | How can you prove this phone is yours? |
 | 银行 要求 我 交 一=un/a 份 工作 证明 。 | El banco me pide una constancia de trabajo. | The bank wants a letter proving I have a job. |
 | 我 保证 明天 一定 还2 你 钱 。 | Te juro que mañana te pago sin falta. | I promise I’ll pay you back tomorrow. |
+| 努力 是=es/is 成功 的 保证 。 | El esfuerzo es la garantía del éxito. | Hard work is what guarantees success. |
 
 ## rule explain-and-show
 
@@ -100,6 +101,7 @@ review:
 | 迟到 了 就 要=hay_que/have_to 说 清楚 [原因/部分/顾客] 。 | Si uno llega tarde, tiene que explicar por qué. | If you’re late, you need to give a reason. |
 | 我 解释·了=completado/completed 三 遍 ， 他 还=todavía/still 是 没 懂 。 | Se lo expliqué tres veces y ni así entendió. | I explained it three times, and he still didn’t get it. |
 | 他 又 跟 你 说话 了 ， 说明 他 已经 原谅 你 了 。 | Si ya te volvió a hablar, es que te perdonó. | He’s talking to you again. That means he’s forgiven you. |
+| 吃 药 以前 ， 先 看看 盒 上=en/on 的 说明=indicaciones/directions 。 | Antes de tomar la medicina, lee las indicaciones de la caja. | Read the directions on the box before you take the medicine. |
 
 ## rule start-over-chongxin
 
@@ -135,6 +137,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 昨天 我 [实在/重新/互相] 太 累 了 ， 没 洗澡 就 睡 了 。 | Ayer no podía más de cansancio: me dormí sin bañarme. | I was just too tired yesterday. I went to bed without taking a shower. |
+| 刘 经理 很 实在=franco/straightforward ， 有=hay/there_is 什么 说 什么 。 | El gerente Liu es muy franco: dice las cosas como son. | Mr. Liu is very straightforward. He tells it like it is. |
 | 你 说 得3 对 ， 这 家 的 包子 确实 好吃 。 | Tienes razón: los bollos de aquí sí que son ricos. | You’re right, the buns here really are good. |
 
 ## rule in-charge-of

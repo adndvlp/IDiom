@@ -212,6 +212,7 @@ What remains, often with 下: 剩下三个. With no doer, the thing goes after i
 | text | es | en |
 | --- | --- | --- |
 | 这么 香 ， [肯定/随便/到底] 是=es/is 妈妈 在 烤 面包 。 | Con ese olor, seguro que mamá está horneando pan. | It smells so good. That has to be Mom baking bread. |
+| 老师 肯定=reconocer/recognize 了 他 的 努力 。 | El maestro le reconoció el esfuerzo. | The teacher recognized how hard he’d worked. |
 | 路上 车 很 多 ， 我 估计 他 八 点 以后 才 能=puede/can 到 。 | Hay mucho tráfico; calculo que llegará después de las ocho. | There’s a lot of traffic. I reckon he won’t be here until after eight. |
 
 ## rule help-yourself-suibian
@@ -231,6 +232,7 @@ What remains, often with 下: 剩下三个. With no doer, the thing goes after i
 | --- | --- | --- |
 | 都 是 自己 家 的 菜 ， 大家 [随便/千万/仍然] 吃 ！ | Todo es comida casera, ¡coman con confianza! | It’s all home cooking. Help yourselves! |
 | 今天 的 会2 很 重要 ， 不 能=puede/can 穿 得3 太 随便 。 | La reunión de hoy es importante; no se puede ir muy informal. | Today’s meeting is important. You can’t dress too casually. |
+| 随便 你 坐 哪儿 ， 都 能=puedes/can 看·见 窗户 外面 的 河 。 | Te sientes donde te sientes, se ve el río por la ventana. | Sit wherever you like. You can see the river through the window from every seat. |
 
 ## rule a-tableful
 

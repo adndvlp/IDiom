@@ -227,6 +227,7 @@ It goes before the verb, or links two clauses: “and at the same time.”
 | --- | --- | --- |
 | 她 能=puede/can [同时/忽然/终于] 做 三 件=unidad/unit 事 ： 打 电话 、 写 邮件 、 喝 咖啡 。 | Puede hacer tres cosas a la vez: hablar por teléfono, escribir correos y tomar café. | She can do three things at once: talk on the phone, write emails and drink coffee. |
 | 这 份 工作 很 累 ， 同时 也 很 有意思 。 | Este trabajo cansa mucho, y a la vez es muy interesante. | This job is tiring, but at the same time it’s really interesting. |
+| 他 上 大学 的 同时 ， 还=además/also 在=en/at 一=un/a 家 饭馆 工作 。 | A la vez que estudia la universidad, trabaja en un restaurante. | While going to college, he also works at a restaurant. |
 
 ## rule complete-smooth-exact
 

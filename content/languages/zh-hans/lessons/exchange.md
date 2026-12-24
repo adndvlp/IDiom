@@ -58,6 +58,7 @@ It goes straight before the noun, with no 的: 国际机场, 国际学生. It ca
 | --- | --- | --- |
 | 这 是=es/is 一=un/a 场 [国际/主意/能否] 比赛 ， 运动员·们 来自 十·六 个 国家 。 | Es una competencia internacional, con deportistas de dieciséis países. | It’s an international competition, with athletes from sixteen countries. |
 | 我们 学校 有=tiene/has 一·千 多=y_pico/plus 名 国际 学生 。 | Nuestra escuela tiene más de mil estudiantes internacionales. | Our school has over a thousand international students. |
+| 这 位 医生 在=en/at 国际 上=en/on 也 很 有名 。 | Este médico también es famoso en el extranjero. | This doctor is well known internationally too. |
 
 ## rule give-and-take
 

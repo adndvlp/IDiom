@@ -80,6 +80,7 @@ You shoot videos with 拍, post them with 发 and play them with 播放. A video
 | --- | --- | --- |
 | 大卫 每 天 拍 一=un/a 个 [视频/短信/广播] ， 讲 一=un/a 本 书 。 | David graba un video diario para hablar de un libro. | David makes a video every day about a book. |
 | 在=en/at 地铁 里=en/in 播放 视频 ， 请 戴 耳机 。 | Para ver videos en el metro, usen audífonos. | Please use headphones when playing videos on the subway. |
+| 他 拍·了=completado/completed 一=un/a 只 会=sabe/can 开 门 的 狗 ， 视频 一下 就 火=volverse_popular/take_off 了 。 | Grabó a un perro que sabe abrir puertas, y el video se hizo popular de golpe. | He filmed a dog that can open doors, and the video took off overnight. |
 
 ## rule radio-days
 
@@ -98,6 +99,7 @@ You shoot videos with 拍, post them with 发 and play them with 播放. A video
 | --- | --- | --- |
 | 我 听·见 [广播/短信/网址] 说 ， 我们 的 飞机 推迟 了 。 | Anunciaron por el altavoz que nuestro vuelo se retrasa. | They just announced that our flight has been delayed. |
 | 超市 的 广播 说 ， 有=hay/there_is 一=un/a 个 五 岁 的 孩子 找 不 到=lograr/manage 妈妈 了 。 | Por el altavoz del súper avisaron que un niño de cinco años no encuentra a su mamá. | The supermarket loudspeaker said a five-year-old couldn’t find his mom. |
+| 车站 广播=anunciar/announce·了=completado/completed 三 遍 ， 他 都 没 听·见 。 | Lo anunciaron tres veces en la estación y él ni se enteró. | The station announced it three times, and he still didn’t hear it. |
 | 欢迎 收听 今天 的 《 健康 生活 》 节目 ！ | ¡Bienvenidos a «Vida Sana»! | Welcome to today’s edition of “Healthy Living”! |
 
 ## rule messages-and-news

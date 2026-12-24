@@ -62,6 +62,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 河 上=en/on 有=hay/there_is 三 [座/幅/步] 桥 ， 最 老 的 那 座 有=tiene/has 六 百 多=más/more 年 的 历史 。 | Hay tres puentes sobre el río; el más antiguo tiene más de seiscientos años. | There are three bridges over the river. The oldest one goes back more than six hundred years. |
+| 车 上=en/on 没 座=asiento/seat 了 ， 我们 只好 站·着 。 | Ya no había asientos en el autobús y tuvimos que ir de pie. | There were no seats left on the bus, so we had to stand. |
 | 北京 是=es/is 中国 的 首都 。 | Beijing es la capital de China. | Beijing is the capital of China. |
 | 他们 住 在=en/at 城 外 ， 每 天 坐 公交车 进 城 上班 。 | Viven fuera de la ciudad y van a trabajar al centro en autobús. | They live outside the city and take the bus in to work every day. |
 
@@ -139,6 +140,7 @@ A 动车 is a fast train, a bit slower than a 高铁. A 大巴 is a large coach.
 | --- | --- | --- |
 | 这 [幅/座/顿] 画 是=énfasis/emphasis 我 爷爷 画 的=énfasis/emphasis 。 | Este cuadro lo pintó mi abuelo. | My grandfather painted this picture. |
 | 天 还=todavía/still 没 亮 ， 山 上=en/on 已经 有=hay/there_is 很 多 人=gente/people 在 拍 照片 了 。 | Todavía no amanecía y ya había mucha gente en el cerro tomando fotos. | It wasn’t light yet, and there were already lots of people on the hill taking pictures. |
+| 这 个 灯 太 亮 了 ， 能=puedes/can 不 能=puedes/can 关·了=completado/completed ？ | Esta lámpara alumbra demasiado, ¿la puedes apagar? | This lamp is too bright. Could you turn it off? |
 | 他 笑·着 拍·了=completado/completed 拍 我 ， 说 ： “ 没 问题 。 ” | Me dio una palmada, sonrió y me dijo: «No hay problema». | He smiled, gave me a pat, and said, “No problem.” |
 
 ## rule how-wonderful

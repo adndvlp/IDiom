@@ -80,6 +80,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 这 次 旅行 ， 你 [计划/入住/丰富] 去 几 天 ？ | ¿Cuántos días piensas quedarte en este viaje? | How many days are you planning to go for? |
+| 他们 计划 明年 春天 去 西北 旅游 。 | Tienen planeado viajar al noroeste la próxima primavera. | They’re planning to travel to the northwest next spring. |
 | 经理 给=para/for 他 安排·了=completado/completed 三 个 会2 ， 连 吃 饭 的 时间 都 没有=o_no/or_not 。 | El gerente le puso tres juntas, y no le quedó tiempo ni para comer. | The manager scheduled three meetings for him. He didn’t even have time to eat. |
 | 时间表 上=en/on 写·着 “ 六 点 起床 ” ， 可是 现在 已经 九 点 了 。 | El programa dice «Levantarse a las seis», pero ya son las nueve. | The schedule says “Up at six,” but it’s already nine. |
 

@@ -153,6 +153,7 @@ It is a good thing: people, noise and fun, as at a market or a party. The opposi
 | --- | --- | --- |
 | 过年 的 时候 ， 家 里=en/in 来·了=completado/completed 很 多 亲戚 ， 特别 [热闹/安静/仔细] 。 | En Año Nuevo vinieron muchos parientes y había un gran ambiente en casa. | Lots of relatives came for New Year, and the house was full of life. |
 | 这 条 街 白天 没有 人=gente/people ， 晚上 才 热闹 起来=empezar/start 。 | De día no hay nadie en esta calle; solo se anima de noche. | This street is empty by day. It only comes alive at night. |
+| 周末 来 我 家=casa/home 吧 ， 大家 一起 热闹·热闹 ！ | Vengan a mi casa el fin de semana, ¡a pasarla bien todos juntos! | Come over this weekend and let’s all have some fun together! |
 
 ## rule offering-tigong
 

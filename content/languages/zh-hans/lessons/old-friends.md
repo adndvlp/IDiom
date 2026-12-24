@@ -225,6 +225,7 @@ Before a verb it means “properly,” “nice and well”: 好好休息, 好好
 | --- | --- | --- |
 | 考·完 试 ， 我 要=ir_a/going_to [好好/常常/刚刚] 睡 一=un/a 天 。 | Cuando acaben los exámenes voy a dormir un día entero. | Once exams are over, I’m going to have a good long sleep, all day. |
 | 你 跟 他 好好 说 ， 别 生气 。 | Háblalo bien con él, no te enojes. | Talk it over with him properly. Don’t get angry. |
+| 昨天 电脑 还=todavía/still 好好=perfectamente/perfectly_fine 的=cosas/things ， 今天 就 坏 了 。 | Ayer la computadora estaba perfectamente, y hoy ya se descompuso. | The computer was perfectly fine yesterday, and today it’s broken. |
 
 ## rule arrange-to-meet
 
@@ -243,6 +244,7 @@ Before a verb it means “properly,” “nice and well”: 好好休息, 好好
 | --- | --- | --- |
 | 我 [约/借/抱]·了=completado/completed 两 个 老 朋友 星期·六 打 篮球 。 | Quedé con dos viejos amigos el sábado para jugar baloncesto. | I’ve arranged to play basketball with two old friends on Saturday. |
 | 我们 约·好=ya/set 三 点 在=en/at 书店 门口 见 。 | Quedamos de vernos a las tres en la entrada de la librería. | We agreed to meet outside the bookstore at three. |
+| 从 这儿 走·到=hasta/to 车站 约=unos/about 十·五 分钟 。 | De aquí a la estación son unos quince minutos a pie. | It’s about a fifteen-minute walk from here to the station. |
 
 ## rule same-xiangtong
 
@@ -279,7 +281,9 @@ Before a verb it means “properly,” “nice and well”: 好好休息, 好好
 | --- | --- | --- |
 | 司机 对=a/to 这里 的 路 很 [熟悉/诚实/着急] ， 不用 看 地图 。 | El chofer conoce muy bien las calles de aquí, no necesita mapa. | The driver knows the roads here well. He doesn’t need a map. |
 | 一 听见 熟悉 的 声音 ， 她 就 笑 了 。 | En cuanto oyó esa voz conocida, sonrió. | As soon as she heard the familiar voice, she smiled. |
+| 他 刚 来 ， 还=todavía/still 需要 时间 熟悉 新 环境 。 | Acaba de llegar y todavía necesita tiempo para conocer su nuevo entorno. | He just got here and still needs time to get to know his new surroundings. |
 | 看 这些 老 照片 ， 都 是=son/are 我 最 好 的 回忆 。 | Mira estas fotos viejas: son mis mejores recuerdos. | Look at these old photos. They’re my best memories. |
+| 爷爷 常常 回忆=recordar/look_back_on 年轻 时候 的 事 。 | El abuelo suele recordar cosas de su juventud. | Grandpa often looks back on his younger days. |
 
 ## dialogue wrong-day
 

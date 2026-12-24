@@ -155,6 +155,7 @@ To turn, say 往左转 or 左转. 信号 covers traffic lights and phones: 没�
 | text | es | en |
 | --- | --- | --- |
 | 机场 [距离/超过/经过] 我们 的 旅馆 不 到 五 公里 。 | El aeropuerto está a menos de cinco kilómetros de nuestro hotel. | The airport is less than five kilometers from our hotel. |
+| 开车 的 时候 ， 要=hay_que/have_to 跟 前面 的 车 有=hay/there_is 一定 的 距离 。 | Al manejar hay que guardar cierta distancia con el coche de adelante. | When you drive, keep some distance from the car in front. |
 | 过·了=completado/completed 桥 就 是 我 家=casa/home 。 | Pasando el puente está mi casa. | My house is just across the bridge. |
 | [前方/将来/最近] 有=hay/there_is 学校 ， 请 开 慢 一点儿 。 | Escuela adelante. Maneje despacio, por favor. | School ahead. Please slow down. |
 

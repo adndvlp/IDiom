@@ -187,6 +187,7 @@ It goes before another verb, or alone: 比赛继续.
 | text | es | en |
 | --- | --- | --- |
 | 今天 的 [重点/缺点/地点] 是=es/is 第 三 课 ， 考试 一定 有=hay/there_is 这 部分 。 | Lo más importante de hoy es la lección tres: seguro viene en el examen. | Today’s main point is Lesson 3. It’ll definitely be on the exam. |
+| 老师 今天 重点=sobre_todo/mainly 讲·了=completado/completed 第 三 课 的 语法 。 | Hoy el maestro se centró en la gramática de la lección tres. | Today the teacher focused on the grammar in Lesson 3. |
 | 现在 的 父母 越来越 重视 孩子 的 心情 。 | Los padres de ahora le dan cada vez más importancia a cómo se sienten sus hijos. | Parents today care more and more about how their children feel. |
 
 ## rule content-and-sending

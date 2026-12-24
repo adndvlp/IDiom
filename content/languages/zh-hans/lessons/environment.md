@@ -78,6 +78,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 自己 带 杯子 买 咖啡 ， 又 便宜 又 [环保/污染/浪费] 。 | Llevar tu propio vaso para el café es más barato y ecológico. | Bringing your own cup for coffee is cheaper and better for the environment. |
+| 环保 不 是=es/is 一=un/a 个 人=personas/people 的 事 。 | Cuidar el medio ambiente no es cosa de una sola persona. | Protecting the environment isn’t a job for just one person. |
 | 骑 自行车 上班 是=es/is 一=un/a 种 绿色=ecológico/green 的 出行 方法 。 | Ir en bici al trabajo es una forma ecológica de moverse. | Biking to work is a green way to get around. |
 
 ## rule what-a-waste

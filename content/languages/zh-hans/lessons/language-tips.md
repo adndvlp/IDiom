@@ -189,6 +189,7 @@ It goes before the verb: something keeps happening or keeps growing. It is more 
 | --- | --- | --- |
 | 城市 在 [不断/刚才/互相] 变化 ， 地图 也 要=hay_que/have_to 每 年 换 。 | La ciudad cambia sin parar y hay que actualizar el mapa cada año. | The city keeps changing, so the map needs updating every year. |
 | 只要 不断 练习 ， 你=tu/your 的 听力 一定 会=futuro/will 提高 。 | Si practicas sin parar, seguro que mejora tu comprensión auditiva. | As long as you keep practicing, your listening will improve. |
+| 今天 办公室 里=en/in 电话 不断 ， 我 没 时间 喝 水 。 | Hoy el teléfono de la oficina no dejó de sonar; no tuve tiempo ni de tomar agua. | The office phone never stopped today. I didn’t even have time for a glass of water. |
 
 ## rule daring
 

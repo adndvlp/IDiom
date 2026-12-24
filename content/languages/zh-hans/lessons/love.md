@@ -96,7 +96,9 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 孙女 用=con/with 第-一=primer/first 个 月 的 工资 给=para/for 奶奶 买·了=completado/completed 大衣 ， 奶奶 很 [感动/无聊/普通] 。 | La nieta le compró un abrigo a su abuela con su primer sueldo, y la abuela se conmovió. | She bought her grandma a coat with her first paycheck, and Grandma was very touched. |
+| 这 个 故事 感动 了 很 多=muchos/many 人=gente/people 。 | Esta historia conmovió a mucha gente. | This story moved a lot of people. |
 | 知道 自己 得·到=lograr/manage 奖学金 的 时候 ， 他 激动 得3 哭 了 。 | Cuando supo que le habían dado la beca, lloró de la emoción. | When he found out he’d gotten the scholarship, he was so thrilled he cried. |
+| 你 别 激动 ， 慢·慢 说 。 | No te alteres, cuéntamelo con calma. | Don’t get worked up. Take your time and tell me. |
 
 ## rule surprised
 
