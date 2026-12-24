@@ -165,7 +165,8 @@
           "lessons": ["novels", "on-stage", "wisdom", "customs"]},
         {"id": "farewell", "label": {"es": "Hasta pronto", "en": "See you soon"},
           "lessons": ["exchange", "graduation", "future"]}
-      ]
+      ],
+      "complete": true
     },
     {
       "id": "hsk-5",
