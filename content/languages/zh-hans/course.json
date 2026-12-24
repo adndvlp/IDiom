@@ -158,7 +158,9 @@
         {"id": "feelings", "label": {"es": "Lo que sentimos", "en": "How we feel"},
           "lessons": ["love", "courtesy", "dreams", "growing-up"]},
         {"id": "planet", "label": {"es": "El planeta y la ciencia", "en": "Our planet and science"},
-          "lessons": ["climate", "wildlife", "environment", "technology"]}
+          "lessons": ["climate", "wildlife", "environment", "technology"]},
+        {"id": "society", "label": {"es": "La sociedad de hoy", "en": "Society today"},
+          "lessons": ["online-life", "changing-society", "emergencies", "regions"]}
       ]
     },
     {
@@ -227,7 +229,8 @@
     "interviewer": {"es": "Entrevistadora", "en": "Interviewer"},
     "coworker": {"es": "Compañera de trabajo", "en": "Coworker"},
     "boss": {"es": "La jefa", "en": "The boss"},
-    "client": {"es": "La señora Gao", "en": "Ms. Gao"}
+    "client": {"es": "La señora Gao", "en": "Ms. Gao"},
+    "operator": {"es": "La operadora", "en": "Dispatcher"}
   },
   "retired": [
     {"id": "hello-world-overview", "groupId": "hello-world", "replacedBy": "hello"},
