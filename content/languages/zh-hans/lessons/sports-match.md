@@ -38,7 +38,6 @@ review:
 | 输 | shū | perder | lose | verb |  |
 | 打败 | dǎ·bài | derrotar | defeat | verb | 打=golpear/hit 败=derrota/defeat |
 | 奖 | jiǎng | premio | prize; award | noun |  |
-| 获奖 | huò·jiǎng | ganar un premio | win a prize | verb | 获=obtener/obtain 奖=premio/prize |
 | 优秀 | yōuxiù | excelente; sobresaliente | excellent; outstanding | adjective |  |
 | 厉害 | lìhai | buenísimo; fuerte | amazing; intense | adjective |  |
 | 受伤 | shòu·shāng | lastimarse | get hurt | verb | 受=sufrir/suffer 伤=herida/injury |
@@ -121,8 +120,8 @@ You 赢 or 输 a match, or to someone. Scores use 比: 三比二. 打败 takes t
 
 ## rule competing-for-prizes
 
-- es: 参赛, 获奖, 奖
-- en: 参赛, 获奖, 奖
+- es: 参赛, 奖
+- en: 参赛, 奖
 
 ### es
 
@@ -134,8 +133,8 @@ You 赢 or 输 a match, or to someone. Scores use 比: 三比二. 打败 takes t
 
 | text | es | en |
 | --- | --- | --- |
-| 今年 有=hay/there_is 四·十 个 国家 的 运动员 [参赛/获奖/受伤] 。 | Este año compiten atletas de cuarenta países. | Athletes from forty countries are competing this year. |
-| 他 参加·了=completado/completed 八 次 比赛 ， 只2 获奖 一=un/a 次 。 | Compitió ocho veces y ganó un solo premio. | He competed eight times and won only one prize. |
+| 今年 有=hay/there_is 四·十 个 国家 的 运动员 [参赛/打败/受伤] 。 | Este año compiten atletas de cuarenta países. | Athletes from forty countries are competing this year. |
+| 他 参加·了=completado/completed 八 次 比赛 ， 只2 得·过 一=un/a 个 奖 。 | Compitió ocho veces y ganó un solo premio. | He competed eight times and won only one prize. |
 | 这个 奖 是=es/is 大家 的 ， 不 是=es/is 我 一=un/a 个 人=personas/people 的 。 | Este premio es de todos, no solo mío. | This award belongs to all of us, not just me. |
 
 ## rule excellent-or-fierce
@@ -172,7 +171,7 @@ It splits: 受了伤, 受过伤. The injured part goes first: 腿受伤了.
 
 | text | es | en |
 | --- | --- | --- |
-| 他 踢 足球 的 时候 腿 [受伤/获奖/减轻] 了 ， 暂时 不 能=puede/can 参加 比赛 。 | Se lastimó la pierna jugando futbol y por ahora no puede competir. | He hurt his leg playing soccer and can’t compete for now. |
+| 他 踢 足球 的 时候 腿 [受伤/参赛/减轻] 了 ， 暂时 不 能=puede/can 参加 比赛 。 | Se lastimó la pierna jugando futbol y por ahora no puede competir. | He hurt his leg playing soccer and can’t compete for now. |
 | 运动 以前 先 动·一·动 ， 就 不 容易 受伤 。 | Si calientas antes del ejercicio, es más difícil que te lastimes. | If you warm up before exercising, you’re less likely to get hurt. |
 
 ## rule what-a-pity
@@ -287,4 +286,4 @@ You 打 it, like tennis and volleyball. In China people play it in almost every 
 | 她 个子 矮 ， 站 在=en/at 桌子 后面 ， 只2 能=puede/can 看见 半 张 脸 。 | Es tan bajita que detrás de la mesa solo se le ve media cara. | She’s so short that only half her face shows above the table. |
 | 可是 ， 她 一=un/a 场 接·着 一=un/a 场 地2 赢 ， 获得 了 第 三 名 ， 得 的 奖 比 她 的 头 还 大 。 | Pero fue ganando partido tras partido y quedó en tercer lugar: el premio era más grande que su cabeza. | But she won match after match and finished third. Her trophy was bigger than her head. |
 | 教练 说 ， 她 最 优秀 的 地方 不 是=es/is 力气 ， 是=es/is 冷静 。 | Su entrenadora dice que lo mejor que tiene no es la fuerza, sino la calma. | Her coach says her greatest strength isn’t power, but staying calm. |
-| 获奖 以后 ， 有=hay/there_is 人=gente/people 问 她 想 要 什么 礼物 。 她 说 ： “ 一 张 矮 一点儿 的 桌子 。 ” | Al ganar el premio le preguntaron qué quería de regalo. «Una mesa más bajita», contestó. | After she won her prize, someone asked what she wanted as a gift. “A shorter table,” she said. |
+| 比赛 以后 ， 有=hay/there_is 人=gente/people 问 她 想 要 什么 礼物 。 她 说 ： “ 一 张 矮 一点儿 的 桌子 。 ” | Al terminar le preguntaron qué quería de regalo. «Una mesa más bajita», contestó. | Afterward, someone asked what she wanted as a gift. “A shorter table,” she said. |
