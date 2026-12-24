@@ -13,7 +13,7 @@ Con tres niveles el sitio ocupaba 155 MB para 1 916 páginas, unos 81 KB por pá
 
 ## Decisión
 
-1. **El aspecto común vive en la hoja de estilos.** El HTML de un icono lleva su trazado y nada más. Un bloque de lectura solo declara su rejilla cuando no es la habitual.
+1. **El aspecto común vive en la hoja de estilos.** El HTML de un icono lleva su trazado y nada más. Un bloque de lectura solo declara su rejilla cuando no es la habitual. Las dos flechas que cada lección lleva en el índice lateral son máscaras de la hoja de estilos y no están en el HTML.
 2. **El navegador tiene una sola ruta para el contenido.** Al compilar se quitan las páginas de `apuntes/` de las tres listas. La ruta única pide `page.json`, que está junto al HTML de cada página, y el índice de su idioma, que se guarda durante la visita. El HTML de cada página se sigue generando entero en el servidor y se lee sin JavaScript.
 3. **Las direcciones no cambian.** Ninguna página se mueve. Las que no existen conservan el aviso 404.
 4. **La compilación se detiene si la sustitución no es exacta.** El número de páginas retiradas tiene que coincidir con el de páginas de contenido. Un cambio de Docusaurus en la forma de sus listas falla antes de publicar.
@@ -32,16 +32,23 @@ Medido en la compilación para `/IDiom/` con el contenido de HSK 1 a HSK 3:
 | JavaScript de entrada en español, con gzip | 267 KB | 189 KB |
 | Archivos de JavaScript | 1 934 | 18 |
 
+Con HSK 4 la página media del curso pasó de 48 KB y la prueba de peso detuvo la publicación. La causa era el índice lateral, que nombra las 52 lecciones del nivel y repetía dos iconos por cada una. Al llevarlos a la hoja de estilos, medido con HSK 1 a HSK 4:
+
+| | Con los iconos en el HTML | Con las flechas en la hoja de estilos |
+| --- | ---: | ---: |
+| Ficha de HSK 4, media sin comprimir | 60 KB | 45 KB |
+| Ficha de HSK 3, media sin comprimir | 46 KB | 36 KB |
+
 ## Cuánto cabe
 
-A unos 63 KB por página contando todo, y con unas dos páginas por palabra entre los dos idiomas de explicación, la estimación es esta:
+Las filas sin medir suponen unos 61 KB por página contando todo, que es lo que ocupa el sitio con HSK 4, y casi dos páginas por palabra entre los dos idiomas de explicación:
 
 | Alcance | Páginas | Peso estimado |
 | --- | ---: | ---: |
-| Hasta HSK 3 | 1 916 | 120 MB, medido |
-| Hasta HSK 4 | 3 300 | 210 MB |
-| Hasta HSK 6 | 9 500 | 600 MB |
-| Hasta HSK 7–9 | 21 000 | 1,3 GB |
+| Hasta HSK 3 | 1 916 | 120 MB, medido antes de aligerar el índice |
+| Hasta HSK 4 | 3 850 | 237 MB, medido |
+| Hasta HSK 6 | 10 400 | 630 MB |
+| Hasta HSK 7–9 | 21 200 | 1,3 GB |
 
 El curso cabe hasta HSK 6 junto con lo publicado. HSK 7–9 no, ni tampoco varios idiomas completos en el mismo sitio. Antes de llegar ahí hay que medir otra vez y elegir entre estas medidas, por orden de coste: reducir el índice lateral a la unidad abierta, compactar la consulta contextual y repartir los idiomas en varios sitios.
 
