@@ -1,6 +1,6 @@
 # IDiom — SDD de chino mandarín simplificado
 
-**ID** `zh-hans` · **Versión** 1.1 · **Fecha** 2026-12-23 · **Estado** HSK 1 y HSK 2 completos y revisados con IA ([informe de HSK 1](../verification/P16-curso-hsk1.md), [informe de HSK 2](../verification/P17-curso-hsk2.md)).
+**ID** `zh-hans` · **Versión** 1.1 · **Fecha** 2026-12-24 · **Estado** HSK 1, HSK 2 y HSK 3 completos y revisados con IA ([informe de HSK 1](../verification/P16-curso-hsk1.md), [informe de HSK 2](../verification/P17-curso-hsk2.md), [informe de HSK 3](../verification/P18-curso-hsk3.md)).
 
 Sustituye al inventario de 305 fichas por categoría gramatical de la versión 0.2, que queda en el historial de Git. El contenido sigue el [contrato del curso](../core/course-contract-sdd.md) y la [referencia HSK de 2025](../curriculum/hsk-2025.md).
 
@@ -150,7 +150,7 @@ Personajes nuevos:
 - La traducción es la frase que se diría en esa situación, no un calco. El español usa *ustedes* y vocabulario de América; el inglés, ortografía y vocabulario de Estados Unidos.
 - 你好吗 no se usa como saludo de relleno. Aparece solo en la ficha que explica cuándo preguntarlo; los diálogos abren con lo que se diría en esa situación.
 - Una palabra se descompone en partes solo si la descomposición ayuda: 电脑, «electricidad + cerebro». No se inventan etimologías.
-- Las palabras de apoyo fuera de la lista del nivel se limitan a nombres propios y a piezas que la gramática del nivel necesita: 没, 杯, 前边, 后边, 里边, y 生 y 觉 cuando un verbo se separa. En HSK 2 se añaden 常, 留学生, 跳 y 舞 sueltos, y lo que piden sus temas: 牛肉, 好喝, 新年, 春节 y 红包. En HSK 3, 不必 y 盘, que pide la gramática, y 排球, 中秋节, 月饼, 保护 y 垃圾, que piden los temas.
+- Las palabras de apoyo fuera de la lista del nivel se limitan a nombres propios y a piezas que la gramática del nivel necesita: 没, 杯, 前边, 后边, 里边, y 生 y 觉 cuando un verbo se separa. En HSK 2 se añaden 常, 留学生, 跳 y 舞 sueltos, y lo que piden sus temas: 牛肉, 好喝, 新年, 春节 y 红包. En HSK 3 son 17 y están en la [referencia HSK](../curriculum/hsk-2025.md#qué-no-está-entre-las-500-palabras).
 
 ## 8. Revisión y publicación
 
