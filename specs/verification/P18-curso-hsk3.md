@@ -81,14 +81,27 @@ Ejecutadas el 2026-12-24 sobre `361719af`, en Linux con Node 26.15.1 y las depen
 | [51635908480](https://github.com/adndvlp/IDiom/actions/runs/51635908480) | `6eaabf44` | 387 pasan, 0 fallan, 6 omitidas, antes de las lecciones de HSK 3 |
 | [51642567344](https://github.com/adndvlp/IDiom/actions/runs/51642567344) | `48fc519b` | 483 pasan, 0 fallan, 6 omitidas |
 | [51643838059](https://github.com/adndvlp/IDiom/actions/runs/51643838059) | `361719af` | 483 pasan, 0 fallan, 6 omitidas |
+| [51645440432](https://github.com/adndvlp/IDiom/actions/runs/51645440432) | `dedc11d8`, en `main` | 483 pasan, 0 fallan, 6 omitidas; sitio publicado |
 
 Las pruebas abren en 360 px las 859 fichas y los 70 índices de lección en español, y comprueban que nada se salga de la pantalla. En inglés no se abre cada ficha a ese ancho.
 
-Con tres niveles, cada navegador tarda entre 6 y 11 minutos, contando la compilación. El límite de cada uno pasa de 15 a 25 minutos.
+Con tres niveles, cada navegador tarda entre 6 y 13 minutos, contando la compilación. El límite de cada uno pasa de 15 a 25 minutos.
+
+`npm run measure:static -- --check` solo corre en `main`. En `dedc11d8` pasó, con una mediana de LCP de 1448 ms y un CLS de 0. Con dos niveles eran 1296 ms.
 
 ## Revisión en el sitio publicado
 
-Pendiente hasta que HSK 3 esté en `main`.
+El 24 de diciembre de 2026 se abrieron en un navegador, sobre `dedc11d8`:
+
+- el índice del curso en español: HSK 3 sale con sus 32 lecciones y «En preparación» empieza en HSK 4;
+- la lección `moving` y su ficha `carry-the-sofa`, en español y en inglés;
+- la ficha `ba-place` en español y, desde ella, la consulta contextual, que muestra sus tres frases con lecturas y glosas;
+- la lección `eating-out` de HSK 2 en español;
+- dos direcciones antiguas de HSK 1, `dialogues/intro-dialogue` en español y `hello-world/ask-age` en inglés, que llevan a su ficha nueva.
+
+Ese navegador no tiene voces, así que el sonido no se probó.
+
+Queda una observación de aspecto, anterior a HSK 3. En las listas de fichas, los títulos no marcan qué parte está en chino, así que el navegador puede elegir una forma regional del carácter, como en el 关 de «开 y 关». Dentro de la ficha se ve bien.
 
 ## Peso
 
