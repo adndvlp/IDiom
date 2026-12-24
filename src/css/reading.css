@@ -31,8 +31,16 @@
   justify-content: flex-start; gap: .5rem; text-align: start; font-size: .91rem;
   font-weight: 590; color: var(--ink); flex: 1; min-width: 0; line-height: 1.35;
 }
-.idiom-sidebar-row > button svg { color: var(--muted); transition: transform .15s; }
-.idiom-sidebar-row > button[aria-expanded="true"] svg { transform: rotate(90deg); color: var(--accent); }
+.idiom-sidebar-row > button::before, .idiom-sidebar-row > a::after {
+  content: ""; flex: none; width: 16px; aspect-ratio: 1; background: currentColor; forced-color-adjust: none;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m9 6 6 6-6 6'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.idiom-sidebar-row > a::after {
+  width: 17px;
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3.5 12H20m-6.5-6.5L20 12l-6.5 6.5'/%3E%3C/svg%3E");
+}
+.idiom-sidebar-row > button::before { color: var(--muted); transition: transform .15s; }
+.idiom-sidebar-row > button[aria-expanded="true"]::before { transform: rotate(90deg); color: var(--accent); }
 .idiom-sidebar-row > a { min-width: 2.45rem; }
 .idiom-sidebar-row > :is(a, button):hover, .idiom-sidebar .idiom-card-list a:hover {
   color: var(--accent); text-decoration: none; background: var(--paper);
@@ -47,7 +55,7 @@
   font-size: .89rem; color: var(--secondary); line-height: 1.35;
 }
 .idiom-sidebar .idiom-card-list a[aria-current] { font-weight: 620; color: var(--accent); background: var(--accent-soft); }
-.idiom-sidebar .idiom-card-list svg, .idiom-jump, .idiom-return { display: none; }
+.idiom-jump, .idiom-return { display: none; }
 .idiom-reading { grid-area: article; min-width: 0; overflow-wrap: anywhere; }
 .idiom-reading-layout:not(.idiom-has-sidebar), main.idiom-reading.container { max-width: 52rem; padding-block: 3rem; }
 .idiom-reading h1 { font-size: clamp(2rem, 3.5vw, 2.8rem); line-height: 1.13; margin: 0 0 1rem; }
