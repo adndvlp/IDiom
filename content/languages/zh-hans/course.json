@@ -100,7 +100,9 @@
         {"id": "catching-up", "label": {"es": "Reencuentros", "en": "Catching up"},
           "lessons": ["long-time", "new-class", "personality", "relatives"]},
         {"id": "new-home", "label": {"es": "Casa nueva", "en": "A new home"},
-          "lessons": ["apartment", "moving", "housework", "neighbors"]}
+          "lessons": ["apartment", "moving", "housework", "neighbors"]},
+        {"id": "study-better", "label": {"es": "Estudiar mejor", "en": "Studying better"},
+          "lessons": ["study-habits", "asking-leave", "library", "schooling"]}
       ]
     },
     {
@@ -158,7 +160,8 @@
     "driver": {"es": "Taxista", "en": "Driver"},
     "pharmacist": {"es": "Farmacéutica", "en": "Pharmacist"},
     "grandma": {"es": "Abuela", "en": "Grandma"},
-    "agent": {"es": "Agente inmobiliaria", "en": "Rental agent"}
+    "agent": {"es": "Agente inmobiliaria", "en": "Rental agent"},
+    "librarian": {"es": "Bibliotecaria", "en": "Librarian"}
   },
   "retired": [
     {"id": "hello-world-overview", "groupId": "hello-world", "replacedBy": "hello"},
