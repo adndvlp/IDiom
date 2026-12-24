@@ -1,6 +1,6 @@
 # IDiom — SDD de chino mandarín simplificado
 
-**ID** `zh-hans` · **Versión** 1.1 · **Fecha** 2026-12-24 · **Estado** HSK 1, HSK 2 y HSK 3 completos y revisados con IA ([informe de HSK 1](../verification/P16-curso-hsk1.md), [informe de HSK 2](../verification/P17-curso-hsk2.md), [informe de HSK 3](../verification/P18-curso-hsk3.md)).
+**ID** `zh-hans` · **Versión** 1.1 · **Fecha** 2026-12-24 · **Estado** HSK 1 a HSK 4 completos y revisados con IA ([informe de HSK 1](../verification/P16-curso-hsk1.md), [informe de HSK 2](../verification/P17-curso-hsk2.md), [informe de HSK 3](../verification/P18-curso-hsk3.md), [informe de HSK 4](../verification/P19-curso-hsk4.md)).
 
 Sustituye al inventario de 305 fichas por categoría gramatical de la versión 0.2, que queda en el historial de Git. El contenido sigue el [contrato del curso](../core/course-contract-sdd.md) y la [referencia HSK de 2025](../curriculum/hsk-2025.md).
 
@@ -23,7 +23,7 @@ Completar un nivel del curso no acredita el nivel ni garantiza aprobar el examen
 | HSK 1 | 300 | 20 y 2 previas | Presentarse, hablar de su familia, su horario, comidas, compras, lugares, salud y tiempo libre con frases cortas | Diálogos de 4 a 9 líneas y textos de la vida diaria: carta, cartel, horario, billete, mensaje |
 | HSK 2 | 200 | 16 | Contar qué hizo, comparar, pedir ayuda y explicar motivos sencillos | Diálogos y textos breves: formulario, anuncio, receta médica, tarjeta, mensaje |
 | HSK 3 | 500 | 32 | Resolver un viaje, un trámite o un problema cotidiano y narrar una experiencia | Relatos de un párrafo |
-| HSK 4 | 1 000 | 50 | Dar y defender opiniones sobre estudio, trabajo, salud y relaciones | Artículos adaptados |
+| HSK 4 | 1 000 | 52 | Dar y defender opiniones sobre estudio, trabajo, salud y relaciones | Artículos adaptados |
 | HSK 5 | 1 600 | 64 | Leer prensa y seguir una charla; escribir un texto organizado | Prensa y divulgación |
 | HSK 6 | 1 800 | 60 | Resumir y discutir temas sociales, económicos y culturales con matices | Ensayo, entrevista e informe |
 | HSK 7–9 | 5 600 | 140 | Leer textos académicos y literarios, traducir y exponer con precisión | Textos originales y especializados |
@@ -130,7 +130,40 @@ Personajes nuevos:
 | `teller` | empleada del banco | Banco |
 | `manager` | 刘经理, el gerente Liu | Jefe de Li Ming |
 
-## 6. Base lingüística
+## 6. HSK 4
+
+Las 52 lecciones cuentan el año siguiente, de septiembre a la graduación. María vive con Mina y prepara su entrada a una maestría en traducción, Li Ming empieza en una empresa, David aprende kung-fu con el abuelo Zhang y sube los videos, y entre todos salvan la librería del gerente Liu. Los textos crecen a relatos, artículos, avisos, reseñas, correos y discursos de uno o dos párrafos. La [referencia HSK](../curriculum/hsk-2025.md#plan-de-hsk-4) dice qué palabras, caracteres, gramática y tareas del temario enseña cada una.
+
+| Unidad | Lecciones |
+| --- | --- |
+| 1 Gente nueva | `first-impressions`, `filling-forms`, `family-ties`, `old-friends` |
+| 2 La universidad | `choosing-major`, `in-class`, `language-tips`, `scholarship`, `campus-life` |
+| 3 Vivir en un barrio | `renting`, `repairs`, `community`, `daily-habits` |
+| 4 Comer bien | `tastes`, `cooking`, `dining-out`, `food-traditions` |
+| 5 Comprar y vender | `online-shopping`, `discounts`, `quality`, `new-business` |
+| 6 En camino | `planning-trip`, `at-the-airport`, `driving`, `sights` |
+| 7 Sentirse bien | `seeing-doctor`, `getting-fit`, `stress`, `sports-match` |
+| 8 El primer empleo | `job-interview`, `office`, `business-trip`, `careers` |
+| 9 Lo que sentimos | `love`, `courtesy`, `dreams`, `growing-up` |
+| 10 El planeta y la ciencia | `climate`, `wildlife`, `environment`, `technology` |
+| 11 La sociedad de hoy | `online-life`, `changing-society`, `emergencies`, `regions` |
+| 12 Arte y tradición | `novels`, `on-stage`, `wisdom`, `customs` |
+| 13 Hasta pronto | `exchange`, `graduation`, `future` |
+
+Personajes nuevos con nombre o que salen en varias lecciones:
+
+| ID | Nombre | Quién es |
+| --- | --- | --- |
+| `meina` | 美娜, Mina | Compañera de cuarto de María |
+| `chen` | 陈月, Chen Yue | Novia de Li Ming |
+| `professor` | 林教授, el profesor Lin | Profesor de la universidad |
+| `landlord` | 房东, la casera | Casera de María y Mina |
+| `boss` | la jefa | Jefa de Li Ming en la empresa |
+| `client` | 高女士, la señora Gao | Clienta de la empresa |
+
+Los demás salen por su oficio: técnico, vigilante, reportera, mensajero, policía, cónsul, enfermera, entrevistadora.
+
+## 7. Base lingüística
 
 - Escritura morfosilábica: distinguir carácter 字, palabra 词, morfema y componente. Un carácter suele corresponder a una sílaba/morfema, pero no siempre a una palabra; 葡萄 no se glosa como dos palabras. No enseñar que todos son dibujos. Diferenciar componente gráfico, radical de índice, componente fonético y significado; no convertir caracteres tradicionales mecánicamente (发 puede corresponder a 發 o 髮).
 - Fonología: inicial, final, tono; no todas las combinaciones son posibles. Contraste de aspiración (b/p, d/t, g/k, j/q, zh/ch, z/c), no oposición española de sonoridad; distinción j/q/x frente a zh/ch/sh y z/c/s, n/ng, ü/u. Cuatro tonos léxicos y sílabas de tono neutro; el tercero no realiza siempre curva descendente-ascendente completa. Enseñar percepción, articulación y habla enlazada.
@@ -141,7 +174,7 @@ Personajes nuevos:
 - Negación: 不 para numerosos estados, hábitos e intenciones; 没(有) para ausencia y eventos no realizados según contexto; distinguir 不了 de 没…了. 了 perfectivo no es pasado ni siempre culminación, 了 final marca situación nueva según contexto; 过 experiencia, 着 estado durativo, 在/正在 progresión.
 - La cortesía depende del contexto: 你好吗 puede sonar formularia; 你好 es saludo útil, no traducir todo saludo español literalmente. 您, 请, 不好意思, 麻烦, títulos y formas de tratamiento con notas de registro. No enseñar 吃了吗 como saludo universal.
 
-## 7. Convenciones de escritura
+## 8. Convenciones de escritura
 
 - Caracteres simplificados, puntuación china de ancho completo, sin espacios en el texto visible.
 - Pinyin con tonos de diccionario. 不 y 一 conservan su tono en las frases (bù, yī). Las palabras que el temario escribe con el tono cambiado se respetan: 不要 búyào, 一下 yíxià, 一点儿 yìdiǎnr. Los cambios de tono se explican en fichas propias.
@@ -150,9 +183,9 @@ Personajes nuevos:
 - La traducción es la frase que se diría en esa situación, no un calco. El español usa *ustedes* y vocabulario de América; el inglés, ortografía y vocabulario de Estados Unidos.
 - 你好吗 no se usa como saludo de relleno. Aparece solo en la ficha que explica cuándo preguntarlo; los diálogos abren con lo que se diría en esa situación.
 - Una palabra se descompone en partes solo si la descomposición ayuda: 电脑, «electricidad + cerebro». No se inventan etimologías.
-- Las palabras de apoyo fuera de la lista del nivel se limitan a nombres propios y a piezas que la gramática del nivel necesita: 没, 杯, 前边, 后边, 里边, y 生 y 觉 cuando un verbo se separa. En HSK 2 se añaden 常, 留学生, 跳 y 舞 sueltos, y lo que piden sus temas: 牛肉, 好喝, 新年, 春节 y 红包. En HSK 3 son 17 y están en la [referencia HSK](../curriculum/hsk-2025.md#qué-no-está-entre-las-500-palabras).
+- Las palabras de apoyo fuera de la lista del nivel se limitan a nombres propios y a piezas que la gramática del nivel necesita: 没, 杯, 前边, 后边, 里边, y 生 y 觉 cuando un verbo se separa. En HSK 2 se añaden 常, 留学生, 跳 y 舞 sueltos, y lo que piden sus temas: 牛肉, 好喝, 新年, 春节 y 红包. Las 17 de [HSK 3](../curriculum/hsk-2025.md#qué-no-está-entre-las-500-palabras) y las 19 de [HSK 4](../curriculum/hsk-2025.md#qué-no-está-entre-las-1-000-palabras) están en la referencia HSK.
 
-## 8. Revisión y publicación
+## 9. Revisión y publicación
 
 Una lección pasa a `published` cuando:
 
@@ -162,7 +195,7 @@ Una lección pasa a `published` cuando:
 
 La revisión no incluye escucha ni sustituye a una persona nativa. El sitio lo declara.
 
-## 9. Derechos y fuentes
+## 10. Derechos y fuentes
 
 Traducciones, explicaciones, frases y diálogos son propios. Las obras citadas se usan para contrastar datos y no se copian. Las fuentes se registran en `content/languages/zh-hans/sources.json`:
 
