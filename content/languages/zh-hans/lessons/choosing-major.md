@@ -31,7 +31,7 @@ review:
 | 学院 | xué·yuàn | facultad; instituto | college; school | noun | 学=estudiar/study 院=institución/institution |
 | 教授 | jiàoshòu | profesor universitario; catedrático | professor | noun |  |
 | 课程 | kèchéng | curso; programa | course; program | noun |  |
-| 报考 | bào·kǎo | presentarse a un examen de ingreso | apply to take an entrance exam | verb | 报=inscribirse/sign_up 考=examinarse/take_a_test |
+| 报考 | bào·kǎo | presentarse; a un examen de ingreso | apply to take an entrance exam | verb | 报=inscribirse/sign_up 考=examinarse/take_a_test |
 | 考虑 | kǎolǜ | considerar; pensar bien | consider; think over | verb |  |
 | 将来 | jiānglái | futuro; en el futuro | future; in the future | noun |  |
 | 适合 | shìhé | ir bien a; ser adecuado para | suit; be right for | verb |  |

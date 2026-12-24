@@ -26,7 +26,7 @@ review:
 | 毕业 | bì·yè | graduarse | graduate | verb | 毕=terminar/finish 业=estudios/studies |
 | 毕业生 | bì·yè·shēng | graduado | graduate | noun | 毕=terminar/finish 业=estudios/studies 生=estudiante/student |
 | 入学 | rù·xué | entrar a la escuela | start school; enroll | verb | 入=entrar/enter 学=estudios/studies |
-| 高考 | gāo·kǎo | examen nacional de ingreso a la universidad | national college entrance exam | noun | 高=alto/high 考=examen/exam |
+| 高考 | gāo·kǎo | examen de ingreso; el nacional, para la universidad | national college entrance exam | noun | 高=alto/high 考=examen/exam |
 | 师生 | shī·shēng | maestros y alumnos | teachers and students | noun | 师=maestro/teacher 生=estudiante/student |
 | 难忘 | nán·wàng | inolvidable | unforgettable | verb | 难=difícil/hard 忘=olvidar/forget |
 | 迟 | chí | tarde | late | adjective |  |

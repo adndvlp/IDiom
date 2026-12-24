@@ -26,7 +26,7 @@ review:
 | 课堂 | kè·táng | clase; salón | classroom; class | noun | 课=clase/class 堂=sala/hall |
 | 点名 | diǎn·míng | pasar lista | take attendance | verb | 点=revisar_uno_a_uno/check_one_by_one 名=nombre/name |
 | 功课 | gōngkè | tarea; materias de la escuela | homework; schoolwork | noun |  |
-| 预习 | yù·xí | preparar la lección antes de clase | prepare a lesson before class | verb | 预=de_antemano/in_advance 习=practicar/practice |
+| 预习 | yù·xí | preparar la lección; antes de clase | prepare a lesson before class | verb | 预=de_antemano/in_advance 习=practicar/practice |
 | 讨论 | tǎolùn | discutir; debate | discuss; discussion | verb |  |
 | 小组 | xiǎo·zǔ | grupo de trabajo; equipo | small group; team | noun | 小=pequeño/small 组=grupo/group |
 | 举 | jǔ | levantar | raise | verb |  |
