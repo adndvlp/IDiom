@@ -106,7 +106,9 @@
         {"id": "errands", "label": {"es": "Trámites y compras", "en": "Errands and shopping"},
           "lessons": ["cycling", "bank", "trying-on", "lost-found"]},
         {"id": "food-health", "label": {"es": "Comida y salud", "en": "Food and health"},
-          "lessons": ["ordering", "market", "clinic", "healthy"]}
+          "lessons": ["ordering", "market", "clinic", "healthy"]},
+        {"id": "on-a-trip", "label": {"es": "De viaje", "en": "On a trip"},
+          "lessons": ["trip-plan", "trains", "pandas", "seasons"]}
       ]
     },
     {
