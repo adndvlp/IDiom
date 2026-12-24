@@ -1,7 +1,7 @@
 import {useEffect, useId, useMemo, useRef, useState} from 'react';
 import type {KeyboardEvent, ReactNode} from 'react';
 import {useHistory} from '@docusaurus/router';
-import {matchCorpus} from '../../domain/contextual/lookup.mts';
+import {matchCorpus, mergeCorpus} from '../../domain/contextual/lookup.mts';
 import type {CorpusMatch} from '../../domain/contextual/lookup.mts';
 import type {ContextDirection, ContextSeed, CorpusEntry} from '../../domain/contextual/types.mts';
 import {Modal, useModal} from '../navigation/Modal';
@@ -12,33 +12,35 @@ import FreeTranslation from './FreeTranslation';
 import Icon from '../Icon';
 
 type Tab = 'contextual' | 'free';
-type CorpusLoad = {path: string; entries: CorpusEntry[]; error: boolean};
+type CorpusLoad = {request: string; entries: CorpusEntry[]; error: boolean};
 
-function useCorpus(path: string | undefined, retry: number) {
+function useCorpus(assets: string, shards: readonly string[], retry: number) {
   const cache = useRef(new Map<string, CorpusEntry[]>());
   const [state, setState] = useState<CorpusLoad>();
+  const request = shards.join(' ');
   useEffect(() => {
-    if (!path) return;
-    const cached = cache.current.get(path);
-    if (cached) {
-      setState({path, entries: cached, error: false});
-      return;
-    }
+    if (!request) return;
     setState(undefined);
     const controller = new AbortController();
-    void fetch(path, {signal: controller.signal}).then(async (response) => {
+    const {signal} = controller;
+    async function load(shard: string) {
+      const cached = cache.current.get(shard);
+      if (cached) return cached;
+      const response = await fetch(`${assets}contextual/${shard}.json`, {signal});
       if (!response.ok) throw new Error('Corpus unavailable');
       const entries = await response.json() as CorpusEntry[];
       if (!Array.isArray(entries)) throw new Error('Invalid corpus');
-      if (controller.signal.aborted) return;
-      cache.current.set(path, entries);
-      setState({path, entries, error: false});
+      cache.current.set(shard, entries);
+      return entries;
+    }
+    void Promise.all(request.split(' ').map(load)).then((loaded) => {
+      if (!signal.aborted) setState({request, entries: mergeCorpus(loaded), error: false});
     }).catch(() => {
-      if (!controller.signal.aborted) setState({path, entries: [], error: true});
+      if (!signal.aborted) setState({request, entries: [], error: true});
     });
     return () => controller.abort();
-  }, [path, retry]);
-  return path && state?.path === path ? state : undefined;
+  }, [assets, request, retry]);
+  return request && state?.request === request ? state : undefined;
 }
 
 function seededMatches(entries: CorpusEntry[], seed?: ContextSeed): CorpusMatch[] {
@@ -65,8 +67,10 @@ export default function ContextualProvider({children}: {children: ReactNode}) {
   const [submitted, setSubmitted] = useState('');
   const [selected, setSelected] = useState<string>();
   const [retry, setRetry] = useState(0);
-  const path = open && tab === 'contextual' && language ? `${navigation.assets}contextual/${language}.json` : undefined;
-  const corpus = useCorpus(path, retry);
+  // Al abrir desde una ficha basta la partición de su nivel; una búsqueda consulta todas las del idioma.
+  const all = navigation.languages.find(({id}) => id === language)?.corpus ?? [];
+  const shards = seed?.shard ? [seed.shard] : all;
+  const corpus = useCorpus(navigation.assets, open && tab === 'contextual' ? shards : [], retry);
   const matches = useMemo(() => corpus?.entries ? submitted
     ? matchCorpus(corpus.entries, submitted, direction) : seededMatches(corpus.entries, seed) : [], [corpus, submitted, direction, seed]);
   const current = matches.find(({entry}) => entry.key === selected) ?? matches[0];

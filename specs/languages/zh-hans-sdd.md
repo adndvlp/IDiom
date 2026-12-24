@@ -1,6 +1,6 @@
 # IDiom — SDD de chino mandarín simplificado
 
-**ID** `zh-hans` · **Versión** 1.1 · **Fecha** 2026-12-23 · **Estado** HSK 1 y HSK 2 completos y revisados con IA ([informe de HSK 1](../verification/P16-curso-hsk1.md), [informe de HSK 2](../verification/P17-curso-hsk2.md)).
+**ID** `zh-hans` · **Versión** 1.1 · **Fecha** 2026-12-24 · **Estado** HSK 1, HSK 2 y HSK 3 completos y revisados con IA ([informe de HSK 1](../verification/P16-curso-hsk1.md), [informe de HSK 2](../verification/P17-curso-hsk2.md), [informe de HSK 3](../verification/P18-curso-hsk3.md)).
 
 Sustituye al inventario de 305 fichas por categoría gramatical de la versión 0.2, que queda en el historial de Git. El contenido sigue el [contrato del curso](../core/course-contract-sdd.md) y la [referencia HSK de 2025](../curriculum/hsk-2025.md).
 
@@ -106,7 +106,31 @@ A los personajes de HSK 1 se suman:
 | `pharmacist` | farmacéutica | Farmacia |
 | `grandma` | 奶奶, abuela | Familia |
 
-## 5. Base lingüística
+## 5. HSK 3
+
+Las 32 lecciones siguen a las mismas personas otro año: vuelven de las fiestas, María y Anna alquilan un departamento en el barrio del abuelo Zhang, viajan a Chengdu, Li Ming empieza a trabajar y María decide si se queda. Los textos son relatos de un párrafo, además de avisos, mensajes y correos. La [referencia HSK](../curriculum/hsk-2025.md#plan-de-hsk-3) dice qué palabras, caracteres, gramática y tareas del temario enseña cada una.
+
+| Unidad | Lecciones |
+| --- | --- |
+| 1 Reencuentros | `long-time`, `new-class`, `personality`, `relatives` |
+| 2 Casa nueva | `apartment`, `moving`, `housework`, `neighbors` |
+| 3 Estudiar mejor | `study-habits`, `asking-leave`, `library`, `schooling` |
+| 4 Trámites y compras | `cycling`, `bank`, `trying-on`, `lost-found` |
+| 5 Comida y salud | `ordering`, `market`, `clinic`, `healthy` |
+| 6 De viaje | `trip-plan`, `trains`, `pandas`, `seasons` |
+| 7 Trabajo y tiempo libre | `job`, `meeting`, `match`, `party` |
+| 8 La vida de hoy | `green-city`, `modern-life`, `festivals`, `decision` |
+
+Personajes nuevos:
+
+| ID | Nombre | Quién es |
+| --- | --- | --- |
+| `agent` | agente inmobiliaria | Alquiler |
+| `librarian` | bibliotecaria | Biblioteca |
+| `teller` | empleada del banco | Banco |
+| `manager` | 刘经理, el gerente Liu | Jefe de Li Ming |
+
+## 6. Base lingüística
 
 - Escritura morfosilábica: distinguir carácter 字, palabra 词, morfema y componente. Un carácter suele corresponder a una sílaba/morfema, pero no siempre a una palabra; 葡萄 no se glosa como dos palabras. No enseñar que todos son dibujos. Diferenciar componente gráfico, radical de índice, componente fonético y significado; no convertir caracteres tradicionales mecánicamente (发 puede corresponder a 發 o 髮).
 - Fonología: inicial, final, tono; no todas las combinaciones son posibles. Contraste de aspiración (b/p, d/t, g/k, j/q, zh/ch, z/c), no oposición española de sonoridad; distinción j/q/x frente a zh/ch/sh y z/c/s, n/ng, ü/u. Cuatro tonos léxicos y sílabas de tono neutro; el tercero no realiza siempre curva descendente-ascendente completa. Enseñar percepción, articulación y habla enlazada.
@@ -117,7 +141,7 @@ A los personajes de HSK 1 se suman:
 - Negación: 不 para numerosos estados, hábitos e intenciones; 没(有) para ausencia y eventos no realizados según contexto; distinguir 不了 de 没…了. 了 perfectivo no es pasado ni siempre culminación, 了 final marca situación nueva según contexto; 过 experiencia, 着 estado durativo, 在/正在 progresión.
 - La cortesía depende del contexto: 你好吗 puede sonar formularia; 你好 es saludo útil, no traducir todo saludo español literalmente. 您, 请, 不好意思, 麻烦, títulos y formas de tratamiento con notas de registro. No enseñar 吃了吗 como saludo universal.
 
-## 6. Convenciones de escritura
+## 7. Convenciones de escritura
 
 - Caracteres simplificados, puntuación china de ancho completo, sin espacios en el texto visible.
 - Pinyin con tonos de diccionario. 不 y 一 conservan su tono en las frases (bù, yī). Las palabras que el temario escribe con el tono cambiado se respetan: 不要 búyào, 一下 yíxià, 一点儿 yìdiǎnr. Los cambios de tono se explican en fichas propias.
@@ -126,9 +150,9 @@ A los personajes de HSK 1 se suman:
 - La traducción es la frase que se diría en esa situación, no un calco. El español usa *ustedes* y vocabulario de América; el inglés, ortografía y vocabulario de Estados Unidos.
 - 你好吗 no se usa como saludo de relleno. Aparece solo en la ficha que explica cuándo preguntarlo; los diálogos abren con lo que se diría en esa situación.
 - Una palabra se descompone en partes solo si la descomposición ayuda: 电脑, «electricidad + cerebro». No se inventan etimologías.
-- Las palabras de apoyo fuera de la lista del nivel se limitan a nombres propios y a piezas que la gramática del nivel necesita: 没, 杯, 前边, 后边, 里边, y 生 y 觉 cuando un verbo se separa. En HSK 2 se añaden 常, 留学生, 跳 y 舞 sueltos, y lo que piden sus temas: 牛肉, 好喝, 新年, 春节 y 红包.
+- Las palabras de apoyo fuera de la lista del nivel se limitan a nombres propios y a piezas que la gramática del nivel necesita: 没, 杯, 前边, 后边, 里边, y 生 y 觉 cuando un verbo se separa. En HSK 2 se añaden 常, 留学生, 跳 y 舞 sueltos, y lo que piden sus temas: 牛肉, 好喝, 新年, 春节 y 红包. En HSK 3 son 17 y están en la [referencia HSK](../curriculum/hsk-2025.md#qué-no-está-entre-las-500-palabras).
 
-## 7. Revisión y publicación
+## 8. Revisión y publicación
 
 Una lección pasa a `published` cuando:
 
@@ -138,7 +162,7 @@ Una lección pasa a `published` cuando:
 
 La revisión no incluye escucha ni sustituye a una persona nativa. El sitio lo declara.
 
-## 8. Derechos y fuentes
+## 9. Derechos y fuentes
 
 Traducciones, explicaciones, frases y diálogos son propios. Las obras citadas se usan para contrastar datos y no se copian. Las fuentes se registran en `content/languages/zh-hans/sources.json`:
 

@@ -202,6 +202,32 @@ test('un nivel completo contiene todo su temario y puede enseñar más', () => {
   assert.deepEqual(bundle.course.levels[0].target, {words: 9, characters: 9, writing: 2}, 'las huellas no se publican');
 });
 
+test('una palabra propia del curso pasa a ser oficial en un nivel posterior sin cambiar su enlace', () => {
+  const later = names.replaceAll('names', 'later').replace('title: {es: Nombres, en: Nombres}', 'title: {es: Más, en: More}').replace('writing: 叫\n', '')
+    .replace('ask-name', 'later-rule').replace(/\| 我 \| wǒ[^]*?\| \+没 .*\n/, '| 她 | tā | ella | she | pronoun | |\n')
+    .replace('| 你 叫=te_llamas/are_called 什么 名字 ？ | ¿Cómo te llamas? | What is your name? |', '| 她 没 名字 ！ | No tiene nombre. | She has no name. |')
+    .replace('| ana | 我 叫=me_llamo 安娜 。 | Me llamo Ana. | My name is Anna. |', '| ana | 她 没 女儿 。 | No tiene hija. | She has no daughter. |');
+  const second = (adopts, list = ['她', '没']) => (input) => {
+    input.levels[1] = {...input.levels[1], complete: true, adopts,
+      target: {words: list.length, characters: 2, writing: 0, wordsSha256: digest(list), writingSha256: digest([])},
+      units: [{id: 'more', label: {es: 'Más', en: 'More'}, lessons: ['later']}]};
+  };
+  const own = byText(compile(), '没');
+  const bundle = compile(second(['没']), lessons({later}));
+  assert.equal(byText(bundle, '没').id, own.id);
+  assert.deepEqual(bundle.cards.filter(({expressionIds}) => expressionIds.includes(own.id)).map(({id}) => id), ['names-words'], 'se presenta una sola vez');
+  assert.ok(!('adopts' in bundle.course.levels[1]), 'la lista es una regla de edición y no se publica');
+
+  rejects('course/coverage', {later}, second([]));
+  rejects('course/coverage', {later}, second(['没'], ['她']));
+  rejects('course/adopts', {later}, second(['名字'], ['她', '名字']));
+  rejects('course/adopts', {later}, second(['茶'], ['她', '茶']));
+  rejects('course/adopts', {later}, second(['没', '没'], ['她', '没', '没']));
+  rejects('course/adopts', {later: later.replace('| 她 | tā', '| +茶 | chá | té | tea | noun | |\n| 她 | tā')}, second(['茶'], ['她', '茶']));
+  assert.throws(() => compile(second(['没']), lessons({later: later.replace('她 没 名字', '她 叫 名字').replace('她 没 女儿', '她 叫 女儿')})),
+    (error) => error.code === 'course/unused' && /没/.test(error.message), 'el nivel que la recoge tiene que usarla');
+});
+
 test('un error indica el archivo y la línea', () => {
   const line = greetings.split('\n').findIndex((text) => text.includes('安娜 好 。')) + 1;
   assert.throws(() => compile(undefined, lessons({greetings: greetings.replace('安娜 好 。', '名字 好 。')})),

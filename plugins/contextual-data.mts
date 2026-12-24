@@ -5,15 +5,18 @@ import type {NavigationRoute} from '../src/domain/navigation/types.mts';
 type ReadingRoute = Extract<NavigationRoute, {kind: 'card' | 'fallback'}>;
 
 export function corpusPayload(routes: readonly NavigationRoute[], originals: CompiledOriginals, local: LocalizedBundle,
-  languageIds: Iterable<string>): Map<string, string> {
-  const shards = new Map(Array.from(languageIds, (languageId) => [languageId, new Map<string, CorpusEntry>()]));
+  languageIds: Iterable<string>): Map<string, Map<string, string>> {
+  const corpora = new Map(Array.from(languageIds, (languageId) => [languageId, new Map<string, Map<string, CorpusEntry>>()]));
   for (const page of routes) {
     if (page.kind !== 'card' && page.kind !== 'fallback') continue;
     const card = originals.cards[page.card.key];
     const key = (id: string) => `${card.languageId}/${id}`;
     const examples = card.exampleIds.map((id) => originals.examples[key(id)]);
     const expressionIds = new Set([...card.expressionIds, ...examples.flatMap(({expressionIds}) => expressionIds)]);
-    const shard = shards.get(card.languageId)!;
+    const corpus = corpora.get(card.languageId)!;
+    const shardId = page.contextual!.shard!;
+    const shard = corpus.get(shardId) ?? new Map<string, CorpusEntry>();
+    corpus.set(shardId, shard);
     for (const id of expressionIds) {
       const expressionKey = key(id);
       const expression = page.kind === 'card' ? page.expressions[id] :
@@ -33,8 +36,12 @@ export function corpusPayload(routes: readonly NavigationRoute[], originals: Com
       shard.set(expressionKey, entry);
     }
   }
-  return new Map(Array.from(shards, ([id, entries]) => [`navigation/contextual/${id}.json`, JSON.stringify(Array.from(entries.values()))]));
+  return new Map(Array.from(corpora, ([languageId, shards]) => [languageId, new Map(Array.from(
+    shards.size ? shards : new Map([[languageId, new Map<string, CorpusEntry>()]]),
+    ([id, entries]) => [id, JSON.stringify(Array.from(entries.values()))]))]));
 }
+
+export const corpusAsset = (shard: string) => `navigation/contextual/${shard}.json`;
 
 function addLocalizedReferences(entry: CorpusEntry, page: Extract<ReadingRoute, {kind: 'card'}>, local: LocalizedBundle,
   primary: boolean, anchor: string, revision: number) {

@@ -135,6 +135,20 @@ El temario de HSK 2 tiene tres casos: 过 (*guo* y *guò*), 花 («gastar» y «
 - Si las dos acepciones son la misma palabra con más usos, no hay número. Se amplía la traducción de la palabra o su glosa en la frase, y se explica en una ficha de gramática.
 - Un `+` delante de `text` marca una palabra que añade el curso y que no pertenece al temario del nivel.
 
+### Palabras propias que pasan a ser oficiales
+
+Una palabra marcada con `+` puede ser oficial en un nivel posterior. No se mueve ni se vuelve a definir: el nivel que la pide la declara en `course.json`.
+
+```json
+{"id": "hsk-3", "adopts": ["留学生", "常", "跳", "新年"], "target": {"words": 500}}
+```
+
+- La palabra conserva su lección, su identidad y sus enlaces.
+- Cuenta en la cobertura del nivel que la recoge, y ese nivel tiene que usarla en alguna frase.
+- Solo se recoge una palabra con `+` de un nivel anterior, y una sola vez.
+
+La razón está en el [ADR 0017](../adrs/0017-palabras-propias-que-pasan-a-ser-oficiales.md).
+
 ### Frases
 
 Las palabras y los signos se separan con espacios. Cada palabra toma lectura y glosa de su definición. Se puede precisar una palabra con `palabra=es/en`, o con `palabra=es` para cambiar solo la primera glosa.
@@ -152,11 +166,12 @@ Las palabras y los signos se separan con espacios. Cada palabra toma lectura y g
 | `course/word` | Una palabra se define en una sola lección. Una palabra numerada exige que la anterior ya esté definida |
 | `course/unknown` | Una frase solo usa palabras de su lección o de lecciones anteriores |
 | `course/repeat` | Una frase de cuatro palabras o más aparece una sola vez en el curso. Una más corta puede aparecer hasta tres veces, con la misma traducción |
-| `course/unused` | Cada palabra nueva del temario aparece en al menos una frase de su lección. En un nivel completo, en al menos dos frases distintas del curso |
+| `course/unused` | Cada palabra nueva del temario aparece en al menos una frase de su lección. En un nivel completo, en al menos dos frases distintas del curso. Una palabra recogida, además, en una frase del nivel que la recoge |
+| `course/adopts` | Un nivel solo recoge palabras propias del curso, marcadas con `+` en un nivel anterior, y cada una se recoge una vez |
 | `course/load` | Una lección presenta 20 palabras como máximo |
 | `course/shape` | Una lección con palabras tiene una ficha de palabras, al menos una de gramática y al menos un diálogo o texto |
 | `course/writing` | Los caracteres para escribir aparecen en palabras o fichas de escritura ya presentadas y no se repiten entre lecciones |
-| `course/coverage` | Un nivel completo contiene todas las palabras y todos los caracteres para escribir de su temario. Las filas sin marca son las oficiales, y su número y su huella coinciden con `target`. Las filas marcadas no cuentan y pueden crecer |
+| `course/coverage` | Un nivel completo contiene todas las palabras y todos los caracteres para escribir de su temario. Las oficiales son las filas sin marca del nivel y las palabras que recoge, y su número y su huella coinciden con `target`. Las filas marcadas no cuentan y pueden crecer |
 
 Las reglas se aplican también a los borradores. Una lección se puede entregar incompleta, pero no con frases imposibles de entender para quien ha seguido el curso.
 

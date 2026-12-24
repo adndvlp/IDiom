@@ -121,7 +121,7 @@ b, d and g are not voiced: they sound like the p, t and k in “spy”, “sty�
 | text | reading | es | en | pos | parts |
 | --- | --- | --- | --- | --- | --- |
 | 爸 | bà | papá | dad | noun |  |
-| 怕 | pà | temer | fear | verb |  |
+| 怕 | pà | temer; tener miedo de | fear; be afraid of | verb |  |
 | 肚 | dù | vientre | belly | noun |  |
 | 兔 | tù | conejo | rabbit | noun |  |
 | 个 | gè | unidad; clasificador general | unit; general measure word | classifier |  |

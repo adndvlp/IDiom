@@ -121,13 +121,54 @@ Ask the name with 什么.
 
 export const lessons = (changes = {}) => new Map(Object.entries({greetings, names, ...changes}));
 
+const family = `${meta('Familia', '妈')}
+## words family-words
+
+- es: Palabras
+- en: Words
+
+| text | reading | es | en | pos | parts |
+| --- | --- | --- | --- | --- | --- |
+| 妈妈 | māma | mamá | mom | noun | |
+
+## rule whose
+
+- es: 我妈妈
+- en: 我妈妈
+
+### es
+
+Con la familia no hace falta 的.
+
+### en
+
+With family you do not need 的.
+
+| text | es | en |
+| --- | --- | --- |
+| 我=mi/my 妈妈 叫=se_llama/is_called 安娜 。 | Mi mamá se llama Ana. | My mom is called Anna. |
+
+## dialogue family-dialogue
+
+- es: En casa
+- en: At home
+
+| who | text | es | en |
+| --- | --- | --- | --- |
+| li | 你好 ！ | ¡Hola! | Hello! |
+| ana | 妈妈 好 ！ | ¡Hola, mamá! | Hi, Mom! |
+`;
+
 /** Curso sintético para las pruebas de interfaz, sin dependencias del currículo común. */
 export function courseFixture() {
   const id = 'fixture-course';
   const target = {...profile, id, tag: 'zh-Hant', script: 'Hant', voiceLocales: ['zh-TW']};
-  const source = {...course(), retired: []};
+  const {levels: [first, ...upcoming], ...base} = course();
+  const second = {id: 'one-b', label: {es: 'Nivel 1B', en: 'Level 1B'}, goal: {es: 'Practicar.', en: 'Practice.'},
+    target: {words: 1, characters: 1, writing: 1}, units: [{id: 'home', label: {es: 'La casa', en: 'Home'}, lessons: ['family']}]};
+  const source = {...base, levels: [first, second, ...upcoming], retired: []};
   const local = (text) => text.replace(/^- (?:concepts|previous): .*\n/gm, '');
-  const texts = new Map([...lessons()].map(([lesson, text]) => [lesson, local(text)]));
+  const texts = new Map([...lessons({family})].map(([lesson, text]) => [lesson, local(text)]));
   const {course: compiled, groupOrder, ...records} = compileCourse(source, texts, target, id);
   return {profile: {...target, groupOrder}, course: compiled, concepts: [], examples: [], audio: [], exampleLocalizations: [], ...records,
     sources: [{id: 'fixture-source', title: 'Fuente de prueba', checkedAt: '2026-12-23', scope: 'Prueba', evidence: 'Prueba'}]};

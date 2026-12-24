@@ -95,8 +95,33 @@
         "es": "Resolver un viaje, un trámite o un problema cotidiano y contar una experiencia.",
         "en": "Handle a trip, some paperwork or an everyday problem and describe an experience."
       },
-      "target": {"words": 500, "characters": 284, "writing": 150},
-      "units": []
+      "adopts": ["留学生", "常", "跳", "新年"],
+      "target": {
+        "words": 500,
+        "characters": 284,
+        "writing": 150,
+        "wordsSha256": "2e03e6961e0c92383b94cb1d25ad07a82e060a044a9f6b561ff4725f728e0d92",
+        "writingSha256": "b3f1192a05e8055b9f0a62479eab0d83ba33aa001893c9461034d4688d08db4f"
+      },
+      "units": [
+        {"id": "catching-up", "label": {"es": "Reencuentros", "en": "Catching up"},
+          "lessons": ["long-time", "new-class", "personality", "relatives"]},
+        {"id": "new-home", "label": {"es": "Casa nueva", "en": "A new home"},
+          "lessons": ["apartment", "moving", "housework", "neighbors"]},
+        {"id": "study-better", "label": {"es": "Estudiar mejor", "en": "Studying better"},
+          "lessons": ["study-habits", "asking-leave", "library", "schooling"]},
+        {"id": "errands", "label": {"es": "Trámites y compras", "en": "Errands and shopping"},
+          "lessons": ["cycling", "bank", "trying-on", "lost-found"]},
+        {"id": "food-health", "label": {"es": "Comida y salud", "en": "Food and health"},
+          "lessons": ["ordering", "market", "clinic", "healthy"]},
+        {"id": "on-a-trip", "label": {"es": "De viaje", "en": "On a trip"},
+          "lessons": ["trip-plan", "trains", "pandas", "seasons"]},
+        {"id": "work-leisure", "label": {"es": "Trabajo y tiempo libre", "en": "Work and free time"},
+          "lessons": ["job", "meeting", "match", "party"]},
+        {"id": "life-today", "label": {"es": "La vida de hoy", "en": "Life today"},
+          "lessons": ["green-city", "modern-life", "festivals", "decision"]}
+      ],
+      "complete": true
     },
     {
       "id": "hsk-4",
@@ -152,7 +177,11 @@
     "zhang": {"es": "Abuelo Zhang", "en": "Grandpa Zhang"},
     "driver": {"es": "Taxista", "en": "Driver"},
     "pharmacist": {"es": "Farmacéutica", "en": "Pharmacist"},
-    "grandma": {"es": "Abuela", "en": "Grandma"}
+    "grandma": {"es": "Abuela", "en": "Grandma"},
+    "agent": {"es": "Agente inmobiliaria", "en": "Rental agent"},
+    "librarian": {"es": "Bibliotecaria", "en": "Librarian"},
+    "teller": {"es": "Empleada del banco", "en": "Bank clerk"},
+    "manager": {"es": "El gerente Liu", "en": "Mr. Liu"}
   },
   "retired": [
     {"id": "hello-world-overview", "groupId": "hello-world", "replacedBy": "hello"},
