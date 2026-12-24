@@ -108,7 +108,9 @@
         {"id": "food-health", "label": {"es": "Comida y salud", "en": "Food and health"},
           "lessons": ["ordering", "market", "clinic", "healthy"]},
         {"id": "on-a-trip", "label": {"es": "De viaje", "en": "On a trip"},
-          "lessons": ["trip-plan", "trains", "pandas", "seasons"]}
+          "lessons": ["trip-plan", "trains", "pandas", "seasons"]},
+        {"id": "work-leisure", "label": {"es": "Trabajo y tiempo libre", "en": "Work and free time"},
+          "lessons": ["job", "meeting", "match", "party"]}
       ]
     },
     {
@@ -168,7 +170,8 @@
     "grandma": {"es": "Abuela", "en": "Grandma"},
     "agent": {"es": "Agente inmobiliaria", "en": "Rental agent"},
     "librarian": {"es": "Bibliotecaria", "en": "Librarian"},
-    "teller": {"es": "Empleada del banco", "en": "Bank clerk"}
+    "teller": {"es": "Empleada del banco", "en": "Bank clerk"},
+    "manager": {"es": "El gerente Liu", "en": "Mr. Liu"}
   },
   "retired": [
     {"id": "hello-world-overview", "groupId": "hello-world", "replacedBy": "hello"},
