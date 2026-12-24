@@ -3,7 +3,7 @@ import type {CompiledOriginals, LocalizedBundle, PublicRoute} from '../src/domai
 import type {CapabilityManifest, CardLink, LanguageNavigation, LocaleDestination, NavigationIndex, NavigationRoute, SearchDocument} from '../src/domain/navigation/types.mts';
 import type {TranslationRelease} from '../src/domain/translation/policy.mts';
 import {projectReading} from './reading-data.mts';
-import {corpusPayload} from './contextual-data.mts';
+import {corpusAsset, corpusPayload} from './contextual-data.mts';
 import type {AgendaItem, PracticeExercise} from '../src/learning/types.mts';
 import type {CompiledEdition} from '../src/domain/standards/types.mts';
 import {projectCoverage} from './coverage-data.mts';
@@ -27,11 +27,11 @@ export const capabilityPath = 'navigation/capabilities.json';
 export function projectCapabilities(navigation: ReturnType<typeof buildNavigation>,
   releases: readonly TranslationRelease[]): CapabilityManifest {
   const {global, assets, routes} = navigation;
-  const languages = new Map(global.languages.map(({id}) => [id, {
+  const languages = new Map(global.languages.map(({id, corpus}) => [id, {
     entries: 0,
     fallbacks: 0,
     audio: new Set<string>(),
-    contextual: (JSON.parse(assets.get(`navigation/contextual/${id}.json`)!) as unknown[]).length > 0,
+    contextual: corpus.some((shard) => (JSON.parse(assets.get(corpusAsset(shard))!) as unknown[]).length > 0),
     practice: assets.has(`navigation/review/${id}.json`),
     standards: assets.has(`navigation/standards/${id}.json`),
   }]));
@@ -85,10 +85,14 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
   }
   const lessons = new Map<string, Lesson>();
   const lessonOrder = new Map<string, number>();
+  const lessonShard = new Map<string, string>();
   for (const [id, {levels}] of Object.entries(manifest.courses ?? {})) {
-    for (const lesson of levels.flatMap(({units}) => units.flatMap((unit) => unit.lessons))) {
-      lessons.set(`${id}/${lesson.id}`, lesson);
-      for (const [index, cardId] of lesson.cardIds.entries()) lessonOrder.set(`${id}/${cardId}`, index);
+    for (const level of levels) {
+      for (const lesson of level.units.flatMap((unit) => unit.lessons)) {
+        lessons.set(`${id}/${lesson.id}`, lesson);
+        lessonShard.set(`${id}/${lesson.id}`, `${id}/${level.id}`);
+        for (const [index, cardId] of lesson.cardIds.entries()) lessonOrder.set(`${id}/${cardId}`, index);
+      }
     }
   }
   // Un locale sin traducción del curso muestra el texto del idioma principal del sitio.
@@ -182,7 +186,8 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
     const link = cards.get(route.cardKey)!;
     const translations = localeDestinations.filter((item) => item.locale !== locale && item.available)
       .map(({locale: target, path: href}) => ({locale: target, path: href}));
-    const contextual = {languageId: card.languageId, cardKey: route.cardKey, expressionId: card.expressionIds[0] ??
+    const contextual = {languageId: card.languageId, cardKey: route.cardKey,
+      shard: lessonShard.get(`${card.languageId}/${card.groupId}`) ?? card.languageId, expressionId: card.expressionIds[0] ??
       card.exampleIds.map((id) => originals.examples[`${card.languageId}/${id}`].expressionIds[0]).find(Boolean)};
     const page = {path, language, card: link, groupId: card.groupId, alternates: translations, localeDestinations, contextual};
     if (route.kind === 'fallback') {
@@ -221,8 +226,11 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
       ...(exercises ? {practice: true as const} : {})});
   }
 
+  const corpora = corpusPayload(routes, originals, local, languages.keys());
+  const levelOrder = [...new Set(lessonShard.values())];
+  const corpus = (id: string) => [...corpora.get(id)!.keys()].sort((a, b) => levelOrder.indexOf(a) - levelOrder.indexOf(b));
   const global: Omit<NavigationIndex, 'translationReleases' | 'capabilities'> = {locale, home: base, homes: sharedDestinations(base), assets: `${base}navigation/`,
-    languages: [...languages.values()].map(({id, label, path, tag}) => ({id, label, path, tag})),
+    languages: [...languages.values()].map(({id, label, path, tag}) => ({id, label, path, tag, corpus: corpus(id)})),
     planned: manifest.plannedLanguages.map((id) => ({id, label: label('language', id)}))};
   const shards = new Map<string, SearchDocument[]>([...languages.keys()].map((id) => [id, []]));
   for (const {cardKey, terms, aliases} of read<{cardKey: CardKey; terms: string[]; aliases?: string[]}[]>(`search/${locale}.json`)) {
@@ -231,7 +239,7 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
   }
   const assets = new Map<string, string>([['navigation/cards.json', JSON.stringify(Object.fromEntries(cards))]]);
   for (const [id, entries] of shards) assets.set(`navigation/search/${id}.json`, JSON.stringify(entries));
-  for (const [path, payload] of corpusPayload(routes, originals, local, languages.keys())) assets.set(path, payload);
+  for (const [shard, payload] of [...corpora.values()].flatMap((shards) => [...shards])) assets.set(corpusAsset(shard), payload);
   for (const [path, payload] of practiceAssets) assets.set(path, payload);
   for (const [id, entries] of agenda) assets.set(`navigation/review/${id}.json`, JSON.stringify(entries));
   for (const id of languages.keys()) {

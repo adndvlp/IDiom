@@ -105,6 +105,24 @@ test('el locale sin traducción enlaza a la ficha revisada y la dirección inver
   await expect(panel.getByRole('status')).toHaveText('No hay coincidencias en el corpus.');
 });
 
+test('en un curso carga el nivel de la ficha y deja los demás para la búsqueda', async ({page}) => {
+  const requests: string[] = [];
+  page.on('request', (request) => {
+    const [, shard] = request.url().split(corpusRequests);
+    if (shard) requests.push(shard);
+  });
+  await page.goto(`${base}apuntes/fixture-course/family/whose/`);
+  const panel = await openContext(page);
+  await expect(panel.locator('.idiom-original-text')).toHaveText('我妈妈叫安娜。');
+  expect(requests).toEqual(['fixture-course/one-b.json']);
+
+  await lookup(panel, '你好！');
+  const result = panel.locator('.idiom-contextual-result');
+  await expect(result.getByRole('link', {name: 'En la puerta'})).toBeVisible();
+  await expect(result.getByRole('link', {name: 'En casa'})).toBeVisible();
+  expect(requests).toEqual(['fixture-course/one-b.json', 'fixture-course/one.json']);
+});
+
 test('un índice fallido puede reintentarse con la misma consulta', async ({page}) => {
   const asset = '**/navigation/contextual/fixture-zh.json';
   await page.route(asset, (route) => route.fulfill({status: 503}), {times: 1});

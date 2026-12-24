@@ -8,6 +8,8 @@ export interface ContextSeed {
   expressionId?: string;
   cardKey?: CardKey;
   exampleId?: string;
+  /** Partición del corpus que contiene la ficha. */
+  shard?: string;
 }
 
 export interface CorpusReference {

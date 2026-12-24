@@ -5,6 +5,23 @@ export type CorpusMatch = {entry: CorpusEntry; via: 'original' | 'reading' | 'tr
 const exact = (text: string) => text.normalize('NFC').trim();
 const folded = (text: string) => exact(text).toLowerCase();
 
+/** Reúne las particiones de un idioma: una expresión presente en varias conserva las referencias de todas. */
+export function mergeCorpus(shards: readonly (readonly CorpusEntry[])[]): CorpusEntry[] {
+  const merged = new Map<string, CorpusEntry>();
+  for (const entry of shards.flat()) {
+    const known = merged.get(entry.key);
+    merged.set(entry.key, known ? {
+      ...known,
+      localization: known.localization ?? entry.localization,
+      terms: [...new Set([...known.terms, ...entry.terms])],
+      references: [...known.references, ...entry.references],
+      examples: [...known.examples, ...entry.examples],
+      alternatives: [...known.alternatives, ...entry.alternatives],
+    } : entry);
+  }
+  return [...merged.values()];
+}
+
 export function matchCorpus(entries: readonly CorpusEntry[], query: string, direction: ContextDirection): CorpusMatch[] {
   const original = exact(query);
   if (!original) return [];

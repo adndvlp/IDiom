@@ -10,6 +10,11 @@ export interface LanguageLink {
   tag: string;
 }
 
+export interface StudiedLanguage extends LanguageLink {
+  /** Particiones del corpus de consulta, una por nivel publicado si el idioma tiene curso. */
+  corpus: string[];
+}
+
 export interface CardLink {
   key: CardKey;
   title: string;
@@ -29,7 +34,7 @@ export interface NavigationIndex {
   locale: string;
   home: string;
   homes: LocaleDestination[];
-  languages: LanguageLink[];
+  languages: StudiedLanguage[];
   planned: {id: string; label: string}[];
   assets: string;
   translationReleases: readonly TranslationRelease[];

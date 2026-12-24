@@ -1,9 +1,10 @@
 import assert from 'node:assert/strict';
 import {test} from 'node:test';
-import {matchCorpus} from '../src/domain/contextual/lookup.mts';
+import {matchCorpus, mergeCorpus} from '../src/domain/contextual/lookup.mts';
 import {buildNavigation} from '../plugins/navigation-data.mts';
 import {compileContent} from '../src/domain/content/generate.mts';
 import {contextualFixture} from './fixtures/p07.mjs';
+import {courseFixture} from './fixtures/p16.mjs';
 
 const makeEntry = (id, text, translation, readings = [], terms = []) => ({
   key: `fixture-zh/${id}`,
@@ -54,4 +55,31 @@ test('cada partición conserva referencias revisadas, ejemplos y destinos de fal
   assert.deepEqual(matchCorpus(index(en), 'Original de prueba', 'explanation'), []);
   const production = buildNavigation(compileContent(content), 'es', '/');
   assert.equal(production.assets.has(asset), false);
+});
+
+test('un idioma con curso reparte el corpus por nivel y las particiones se reúnen por expresión', () => {
+  const {content} = contextualFixture();
+  content.languages.push(courseFixture());
+  const {assets, global, routes} = buildNavigation(compileContent(content, {includeFixtures: true}), 'es', '/IDiom/');
+  const corpus = (id) => global.languages.find((language) => language.id === id).corpus;
+  assert.deepEqual(corpus('fixture-course'), ['fixture-course/one', 'fixture-course/one-b']);
+  assert.deepEqual(corpus('fixture-zh'), ['fixture-zh']);
+  assert.equal(assets.has('navigation/contextual/fixture-course.json'), false);
+  const [first, second] = corpus('fixture-course').map((id) => JSON.parse(assets.get(`navigation/contextual/${id}.json`)));
+  const levels = (entries) => new Set(entries.flatMap(({references}) => references.map(({path}) => path.split('/')[4])));
+  assert.deepEqual([...levels(first)], ['greetings', 'names']);
+  assert.deepEqual([...levels(second)], ['family']);
+
+  const shard = (path) => routes.find((route) => route.path === path).contextual.shard;
+  assert.equal(shard('/IDiom/apuntes/fixture-course/names/ask-name/'), 'fixture-course/one');
+  assert.equal(shard('/IDiom/apuntes/fixture-course/family/whose/'), 'fixture-course/one-b');
+  assert.equal(shard('/IDiom/apuntes/fixture-zh/sample/render/'), 'fixture-zh');
+
+  const hello = (entries) => matchCorpus(entries, '你好！', 'original')[0].entry;
+  const whole = mergeCorpus([first, second]);
+  assert.equal(new Set(whole.map(({key}) => key)).size, whole.length);
+  assert.deepEqual(hello(whole).references, [...hello(first).references, ...hello(second).references]);
+  assert.deepEqual(hello(whole).examples, [...hello(first).examples, ...hello(second).examples]);
+  assert.equal(matchCorpus(whole, '妈妈好！', 'original').length, 1);
+  assert.deepEqual(mergeCorpus([first]), first);
 });
