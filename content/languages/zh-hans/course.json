@@ -98,7 +98,9 @@
       "target": {"words": 500, "characters": 284, "writing": 150},
       "units": [
         {"id": "catching-up", "label": {"es": "Reencuentros", "en": "Catching up"},
-          "lessons": ["long-time", "new-class", "personality", "relatives"]}
+          "lessons": ["long-time", "new-class", "personality", "relatives"]},
+        {"id": "new-home", "label": {"es": "Casa nueva", "en": "A new home"},
+          "lessons": ["apartment", "moving", "housework", "neighbors"]}
       ]
     },
     {
@@ -155,7 +157,8 @@
     "zhang": {"es": "Abuelo Zhang", "en": "Grandpa Zhang"},
     "driver": {"es": "Taxista", "en": "Driver"},
     "pharmacist": {"es": "Farmacéutica", "en": "Pharmacist"},
-    "grandma": {"es": "Abuela", "en": "Grandma"}
+    "grandma": {"es": "Abuela", "en": "Grandma"},
+    "agent": {"es": "Agente inmobiliaria", "en": "Rental agent"}
   },
   "retired": [
     {"id": "hello-world-overview", "groupId": "hello-world", "replacedBy": "hello"},
