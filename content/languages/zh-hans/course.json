@@ -142,7 +142,9 @@
         {"id": "new-faces", "label": {"es": "Gente nueva", "en": "New faces"},
           "lessons": ["first-impressions", "filling-forms", "family-ties", "old-friends"]},
         {"id": "campus", "label": {"es": "La universidad", "en": "University"},
-          "lessons": ["choosing-major", "in-class", "language-tips", "scholarship", "campus-life"]}
+          "lessons": ["choosing-major", "in-class", "language-tips", "scholarship", "campus-life"]},
+        {"id": "housing", "label": {"es": "Vivir en un barrio", "en": "Living in a neighborhood"},
+          "lessons": ["renting", "repairs", "community", "daily-habits"]}
       ]
     },
     {
@@ -197,7 +199,11 @@
     "meina": {"es": "Mina", "en": "Mina"},
     "chen": {"es": "Chen Yue", "en": "Chen Yue"},
     "professor": {"es": "El profesor Lin", "en": "Professor Lin"},
-    "dean": {"es": "El director", "en": "Dean"}
+    "dean": {"es": "El director", "en": "Dean"},
+    "landlord": {"es": "La casera", "en": "Landlady"},
+    "repairman": {"es": "El técnico", "en": "Repairman"},
+    "committee": {"es": "La encargada", "en": "Complex manager"},
+    "guard": {"es": "Vigilante", "en": "Security guard"}
   },
   "retired": [
     {"id": "hello-world-overview", "groupId": "hello-world", "replacedBy": "hello"},
