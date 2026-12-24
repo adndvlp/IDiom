@@ -32,7 +32,7 @@ review:
 | 记 | jì | anotar; aprender de memoria | write down; memorize | verb |  |
 | 课本 | kè·běn | libro de texto | textbook | noun | 课=clase/class 本=libro/book |
 | 课文 | kè·wén | texto de la lección | lesson text | noun | 课=lección/lesson 文=texto/text |
-| 对话 | duì·huà | diálogo; dialogar | dialogue; talk | noun | 对=frente_a/facing 话=palabra/speech |
+| 对话 | duì·huà | conversar; diálogo | have a conversation; dialogue | verb | 对=frente_a/facing 话=palabra/speech |
 | 句子 | jùzi | oración | sentence | noun |  |
 | 句 | jù | frase; para contar lo que se dice | sentence; for counting what is said | classifier |  |
 | 段 | duàn | párrafo; tramo | paragraph; stretch | classifier |  |
@@ -237,7 +237,7 @@ The number comes first: 第十页, “page ten”; 第二段, “the second para
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| wang | 同学·们 ， 请 看 黑板 。 今天 我们 学 一=un/a 个 新 对话 。 | Miren el pizarrón, por favor. Hoy vamos a estudiar un diálogo nuevo. | Class, please look at the board. Today we’re learning a new dialogue. |
+| wang | 同学·们 ， 请 看 黑板 。 今天 我们 学 一=un/a 个 新 对话=diálogo/dialogue 。 | Miren el pizarrón, por favor. Hoy vamos a estudiar un diálogo nuevo. | Class, please look at the board. Today we’re learning a new dialogue. |
 | dawei | 老师 ， 在=está/is 课本 第-几 页 ？ | Profesora, ¿en qué página del libro está? | Ms. Wang, what page is it on? |
 | wang | 第-九 页 。 先 听 一=una/one 遍 ， 别 看 书 。 | En la página nueve. Primero lo escuchan una vez, sin ver el libro. | Page nine. First listen once, without looking at the book. |
 | wang | 听·懂 了 吗 ？ 大卫 ， 他们 在 说 什么 ？ | ¿Entendieron? David, ¿de qué hablan? | Did you understand? David, what are they talking about? |

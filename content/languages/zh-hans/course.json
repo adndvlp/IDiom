@@ -102,7 +102,9 @@
         {"id": "new-home", "label": {"es": "Casa nueva", "en": "A new home"},
           "lessons": ["apartment", "moving", "housework", "neighbors"]},
         {"id": "study-better", "label": {"es": "Estudiar mejor", "en": "Studying better"},
-          "lessons": ["study-habits", "asking-leave", "library", "schooling"]}
+          "lessons": ["study-habits", "asking-leave", "library", "schooling"]},
+        {"id": "errands", "label": {"es": "Trámites y compras", "en": "Errands and shopping"},
+          "lessons": ["cycling", "bank", "trying-on", "lost-found"]}
       ]
     },
     {
@@ -161,7 +163,8 @@
     "pharmacist": {"es": "Farmacéutica", "en": "Pharmacist"},
     "grandma": {"es": "Abuela", "en": "Grandma"},
     "agent": {"es": "Agente inmobiliaria", "en": "Rental agent"},
-    "librarian": {"es": "Bibliotecaria", "en": "Librarian"}
+    "librarian": {"es": "Bibliotecaria", "en": "Librarian"},
+    "teller": {"es": "Empleada del banco", "en": "Bank clerk"}
   },
   "retired": [
     {"id": "hello-world-overview", "groupId": "hello-world", "replacedBy": "hello"},
