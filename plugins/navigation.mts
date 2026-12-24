@@ -67,8 +67,15 @@ export default function navigation(context: LoadContext, rawOptions: unknown): P
       const cache = config.cache && typeof config.cache === 'object' && config.cache.type === 'filesystem'
         ? {...config.cache, name: `${config.cache.name}-idiom-${createHash('sha256').update(`${directory}\0${context.baseUrl}`).digest('hex').slice(0, 12)}`}
         : config.cache;
-      const module = {rules: [{test: /\.mts$/, include: resolve(context.siteDir, 'src'), use: getJSLoader({isServer})}]};
+      const module: {rules: object[]} = {rules: [{test: /\.mts$/, include: resolve(context.siteDir, 'src'), use: getJSLoader({isServer})}]};
       if (isServer) return {module, cache};
+      if (config.mode === 'production') {
+        const version = createHash('sha256').update(JSON.stringify([...content.assets.keys()].sort()));
+        for (const path of [...content.assets.keys()].sort()) version.update(content.assets.get(path)!);
+        module.rules.push({enforce: 'pre', test: /[\\/](?:routes\.js|registry\.js|routesChunkNames\.json)$/, include: context.generatedFilesDir,
+          use: {loader: resolve(context.siteDir, 'plugins/client-routes.mjs'),
+            options: {base: context.baseUrl, routes: content.routes.length, version: version.digest('hex').slice(0, 12)}}});
+      }
       return {module, cache, plugins: [{apply(compiler) {
         const name = 'IDiomNavigationAssets';
         compiler.hooks.thisCompilation.tap(name, (compilation) => {

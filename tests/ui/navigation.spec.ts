@@ -54,6 +54,36 @@ test('catálogo, grupo y equivalencias usan enlaces independientes y mantienen e
   await expect(page).toHaveURL(ru);
 });
 
+test('cada ficha pide solo sus datos y cambia de página sin recargar el sitio', async ({page}) => {
+  const requests: string[] = [];
+  page.on('request', (request) => {
+    const {pathname} = new URL(request.url());
+    if (pathname.endsWith('.json')) requests.push(pathname);
+  });
+  await page.goto(entry);
+  await expect(page.locator('html')).toHaveAttribute('data-has-hydrated', 'true');
+  expect(requests.sort()).toEqual([`${entry}page.json`, `${base}navigation/languages/fixture-zh.json`].sort());
+  await page.evaluate(() => {document.documentElement.dataset.visit = 'one';});
+  await page.getByRole('navigation', {name: 'Grupos'}).getByRole('link', {name: 'Detalle de prueba'}).click();
+  await expect(page).toHaveURL(detail);
+  await expect(main(page).getByRole('heading', {name: 'Detalle de prueba'})).toBeVisible();
+  await page.goBack();
+  await expect(main(page).getByRole('heading', {name: 'Ficha de prueba'})).toBeVisible();
+  await expect(page.locator('html')).toHaveAttribute('data-visit', 'one');
+  expect(requests.filter((path) => path.endsWith('page.json'))).toEqual([`${entry}page.json`, `${detail}page.json`]);
+});
+
+test('una dirección que no existe conserva el aviso del sitio', async ({page}) => {
+  const errors: string[] = [];
+  page.on('pageerror', (error) => {errors.push(error.message);});
+  expect((await page.goto(`${zh}sample/missing/`))?.status()).toBe(404);
+  await expect(page.locator('html')).toHaveAttribute('data-has-hydrated', 'true');
+  await expect(main(page).getByRole('heading', {level: 1})).toBeVisible();
+  await page.getByRole('link', {name: 'Mandarín de prueba'}).first().click();
+  await expect(page).toHaveURL(zh);
+  expect(errors).toEqual([]);
+});
+
 test('búsqueda multiescritura espera la composición, recorre resultados y filtra por idioma', async ({page}) => {
   const requests: URL[] = [];
   page.on('request', (request) => {

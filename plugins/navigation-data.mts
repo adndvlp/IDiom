@@ -23,6 +23,7 @@ export const navigationInputs = (locale: string) =>
   ['manifest.json', 'originals.json', 'curriculum.json', `locales/${locale}.json`, `search/${locale}.json`];
 
 export const capabilityPath = 'navigation/capabilities.json';
+export const languagePath = (id: string) => `navigation/languages/${id}.json`;
 
 export function projectCapabilities(navigation: ReturnType<typeof buildNavigation>,
   releases: readonly TranslationRelease[]): CapabilityManifest {
@@ -246,6 +247,12 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
     const editions = manifest.standards?.[id];
     if (editions?.length) assets.set(`navigation/standards/${id}.json`,
       JSON.stringify(projectCoverage(id, editions, local, cards, originals.audio)));
+  }
+  // El navegador pide los datos de cada página a su lado, y los de su idioma una vez (ADR 0018).
+  for (const [id, language] of languages) assets.set(languagePath(id), JSON.stringify(language));
+  for (const {language: _, ...page} of routes) {
+    if (!page.path.startsWith(`${base}apuntes/`)) throw new Error(`Página de contenido fuera de apuntes: ${page.path}`);
+    assets.set(`${page.path.slice(base.length)}page.json`, JSON.stringify(page));
   }
   const audio = [...new Map(Object.values(originals.audio).map(({path, sha256}) => [path, sha256])).entries()];
   return {global, routes, assets, audio};
