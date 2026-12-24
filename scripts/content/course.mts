@@ -21,6 +21,8 @@ export interface CourseSource {
 }
 
 interface Word {
+  /** Nombre en las lecciones: el texto y, si otra palabra se escribe igual, un número. */
+  key: string;
   text: string;
   reading: string;
   /** Acepciones por locale; la primera es la glosa en las frases. */
@@ -64,6 +66,12 @@ const prompts: Record<Locale, {meaning(text: string): string; gap(text: string, 
 
 const hash = (value: string) => createHash('sha256').update(value).digest('hex');
 const spaced = (value: string) => value.replaceAll('_', ' ');
+
+/** «过2» es la segunda palabra que se escribe 过. El número distingue palabras en las lecciones y no se publica. */
+function readKey(key: string) {
+  const [, text = key, number] = /^(.*\D)([2-9])$/u.exec(key) ?? [];
+  return {text, ...(number && {previous: number === '2' ? text : text + (Number(number) - 1)})};
+}
 
 /** Une sílabas de una palabra. El apóstrofo separa las que empiezan por a, o, e. */
 function join(first: string, next: string) {
@@ -122,7 +130,8 @@ export function compileCourse(source: CourseSource, sources: ReadonlyMap<Id, str
 
   function defineWord({location, cells}: LessonRow, lesson: number): Word {
     const support = cells.text.startsWith('+');
-    const text = support ? cells.text.slice(1) : cells.text;
+    const key = support ? cells.text.slice(1) : cells.text;
+    const {text} = readKey(key);
     const {pos} = cells;
     if (pos && !categories.has(pos)) reject('markdown', location, `categoría desconocida: ${pos}`);
     const senses = Object.fromEntries(locales.map((locale) => [locale, cells[locale].split(';').map((sense) => sense.trim())]));
@@ -138,7 +147,7 @@ export function compileCourse(source: CourseSource, sources: ReadonlyMap<Id, str
       return {text: part, reading: readings[index], gloss: Object.fromEntries(locales.map((locale, column) => [locale, spaced(glosses[column])]))};
     });
     if (parts.length && parts.map((part) => part.text).join('') !== text) reject('course/word', location, `las partes no forman ${text}`);
-    return {text, reading: visibleReading(cells.reading), senses, parts, lesson, location, ...(pos && {pos}),
+    return {key, text, reading: visibleReading(cells.reading), senses, parts, lesson, location, ...(pos && {pos}),
       origin: support ? 'support' : pos === 'proper-noun' ? 'name' : 'syllabus'};
   }
 
@@ -146,9 +155,11 @@ export function compileCourse(source: CourseSource, sources: ReadonlyMap<Id, str
     const tables = lesson.cards.filter(({type}) => type === 'words');
     const words = tables.flatMap(({rows}) => rows.map((row) => defineWord(row, index)));
     for (const word of words) {
-      const known = lexicon.get(word.text);
-      if (known) reject('course/word', word.location, `${word.text} ya se define en ${known.location}`);
-      lexicon.set(word.text, word);
+      const known = lexicon.get(word.key);
+      if (known) reject('course/word', word.location, `${word.key} ya se define en ${known.location}`);
+      const {previous} = readKey(word.key);
+      if (previous && !lexicon.has(previous)) reject('course/word', word.location, `${word.key} necesita que ${previous} ya esté definida`);
+      lexicon.set(word.key, word);
       for (const character of word.text) characters.add(character);
     }
     for (const {rows} of lesson.cards.filter(({type}) => type === 'script')) {
@@ -175,12 +186,13 @@ export function compileCourse(source: CourseSource, sources: ReadonlyMap<Id, str
   const exercises: Exercise[] = [];
   const mappings = new Map<ConceptKey, Id[]>();
   const occurrences = new Map<Id, number>();
-  const uses = new Map<string, {own: boolean; sentences: Set<Id>}>([...lexicon.keys()].map((text) => [text, {own: false, sentences: new Set()}]));
+  const uses = new Map<string, {own: boolean; sentences: Set<Id>}>([...lexicon.keys()].map((key) => [key, {own: false, sentences: new Set()}]));
 
-  function addExpression(prefix: 'w' | 's', text: string, reading: string, segments: Expression['segments'], readings: string[],
+  const identify = (prefix: 'w' | 's', ...identity: string[]) => `${prefix}-${hash(identity.join('\n')).slice(0, 12)}`;
+
+  function addExpression(id: Id, text: string, reading: string, segments: Expression['segments'], readings: string[],
     glosses: (locale: Locale) => ExpressionLocalization['glosses'], translation: (locale: Locale) => string, lesson: LessonSource, location: string) {
     const {status = 'draft', review, sourceIds} = lesson.meta;
-    const id = `${prefix}-${hash(`${text}\n${reading}`).slice(0, 12)}`;
     if (!expressions.has(id)) {
       const spoken = segments.filter(({kind}) => kind !== 'punctuation');
       expressions.set(id, {id, languageId, text, lang: profile.tag, revision: 1, segments, audioIds: [], sourceIds,
@@ -200,12 +212,16 @@ export function compileCourse(source: CourseSource, sources: ReadonlyMap<Id, str
   }
 
   function addWord(word: Word, lesson: LessonSource) {
-    const {text, reading, senses, parts, pos} = word;
+    const {key, text, reading, senses, parts, pos} = word;
+    // La primera palabra conserva su identidad. El número entra en la de otra con el mismo texto y la misma lectura.
+    let taken = false;
+    for (let {previous} = readKey(key); previous; ({previous} = readKey(previous))) taken ||= lexicon.get(previous)?.reading === reading;
+    const id = identify('w', text, reading, ...(taken ? [key] : []));
     const kind = pos === 'particle' ? 'function' as const : 'meaning' as const;
     const translation = (locale: Locale) => senses[locale].join(', ');
     const segments = parts.length ? parts.map((part, index) => ({id: `s${index + 1}`, text: part.text, kind: 'morpheme' as const})) :
       [{id: 's1', text, kind: 'word' as const, ...(pos && {pos})}];
-    return addExpression('w', text, reading, segments, parts.length ? parts.map((part) => part.reading) : [reading],
+    return addExpression(id, text, reading, segments, parts.length ? parts.map((part) => part.reading) : [reading],
       (locale) => parts.length ? parts.map(({gloss}, index) => ({segmentIds: [`s${index + 1}`], text: gloss[locale], kind: 'meaning'})) :
         [{segmentIds: ['s1'], text: translation(locale), kind}], translation, lesson, word.location);
   }
@@ -224,10 +240,12 @@ export function compileCourse(source: CourseSource, sources: ReadonlyMap<Id, str
         const [form, gloss = ''] = (joint === ' ' ? part : part.slice(1)).split('=');
         const [text, ...options] = form.startsWith('[') && form.endsWith(']') ? form.slice(1, -1).split('/') : [form];
         if (form.startsWith('[') && !options.length) reject('markdown', location, 'el hueco necesita al menos otra opción');
-        options.forEach(known);
+        const word = known(text);
+        const choices = options.map((option) => known(option).text);
+        if (choices.includes(word.text)) reject('markdown', location, `${text}: una opción se escribe igual que la respuesta`);
         const overrides = gloss ? gloss.split('/').map(spaced) : [];
         if (overrides.length > locales.length) reject('markdown', location, `${text}: sobran glosas`);
-        return {text, word: known(text), overrides, options, joint};
+        return {text: word.text, word, overrides, options: choices, joint};
       });
     });
   }
@@ -240,7 +258,7 @@ export function compileCourse(source: CourseSource, sources: ReadonlyMap<Id, str
     const reading = readSentence(pieces);
     const segments = pieces.map(({text: form, word}, index) => ({id: `s${index + 1}`, text: form,
       kind: word ? 'word' as const : 'punctuation' as const, ...(word?.pos && {pos: word.pos})}));
-    const id = addExpression('s', text, reading, segments, spoken.map((word) => word.reading),
+    const id = addExpression(identify('s', text, reading), text, reading, segments, spoken.map((word) => word.reading),
       (locale) => pieces.flatMap(({word, overrides}, index) => word ? [{segmentIds: [`s${index + 1}`],
         text: overrides[locales.indexOf(locale)] || word.senses[locale][0],
         kind: word.pos === 'particle' ? 'function' as const : 'meaning' as const}] : []),
@@ -250,7 +268,7 @@ export function compileCourse(source: CourseSource, sources: ReadonlyMap<Id, str
     occurrences.set(id, count);
     if (count > (spoken.length >= longSentence ? 1 : maxRepeats)) reject('course/repeat', location, `«${text}» se repite en el curso`);
     for (const word of spoken) {
-      const use = uses.get(word.text)!;
+      const use = uses.get(word.key)!;
       use.own ||= word.lesson === position;
       use.sentences.add(id);
     }
@@ -289,7 +307,7 @@ export function compileCourse(source: CourseSource, sources: ReadonlyMap<Id, str
     const eligible = words.filter(({origin, pos}) => origin !== 'name' && pos !== 'particle');
     for (const word of eligible) {
       const id = ids[words.indexOf(word)];
-      const others = eligible.filter((other) => other !== word && locales.every((locale) =>
+      const others = eligible.filter((other) => other.text !== word.text && locales.every((locale) =>
         !other.senses[locale].some((sense) => word.senses[locale].includes(sense))))
         .map((other) => ({other, rank: `${other.pos === word.pos ? 0 : 1}${hash(`${id}/${other.text}`)}`}))
         .sort((a, b) => a.rank < b.rank ? -1 : 1).map(({other}) => other);
@@ -342,8 +360,8 @@ export function compileCourse(source: CourseSource, sources: ReadonlyMap<Id, str
   for (const [position, lesson] of lessons.entries()) for (const card of lesson.cards) addCard(card, lesson, position);
 
   for (const [position, words] of vocabulary.entries()) {
-    const unused = words.filter(({text, origin}) => origin === 'syllabus' && !uses.get(text)!.own);
-    if (unused.length) reject('course/unused', lessons[position].file, `ninguna frase de la lección usa ${unused.map(({text}) => text).join(', ')}`);
+    const unused = words.filter(({key, origin}) => origin === 'syllabus' && !uses.get(key)!.own);
+    if (unused.length) reject('course/unused', lessons[position].file, `ninguna frase de la lección usa ${unused.map(({key}) => key).join(', ')}`);
   }
   // Cada huella resume una lista del temario. Las filas que el curso marca como propias (+ o nombre) quedan fuera y pueden crecer.
   const covers = (items: readonly string[], total: number, digest?: string) =>
@@ -355,12 +373,12 @@ export function compileCourse(source: CourseSource, sources: ReadonlyMap<Id, str
       reject('course/coverage', file, `${id}: los ${characters.length} caracteres para escribir no son los ${target.writing} del temario`);
     }
     const words = vocabulary.flatMap((entries, position) => lessons[position].level === id ? entries : [])
-      .filter(({origin}) => origin === 'syllabus').map(({text}) => text);
-    if (!covers(words, target.words, target.wordsSha256)) {
+      .filter(({origin}) => origin === 'syllabus');
+    if (!covers(words.map(({text}) => text), target.words, target.wordsSha256)) {
       reject('course/coverage', file, `${id}: las ${words.length} palabras sin marca de apoyo no son las ${target.words} del temario`);
     }
-    const rare = words.filter((text) => uses.get(text)!.sentences.size < 2);
-    if (rare.length) reject('course/unused', file, `${id}: aparecen en una sola frase ${rare.join(', ')}`);
+    const rare = words.filter(({key}) => uses.get(key)!.sentences.size < 2);
+    if (rare.length) reject('course/unused', file, `${id}: aparecen en una sola frase ${rare.map(({key}) => key).join(', ')}`);
   }
 
   for (const {id, groupId, replacedBy} of source.retired) {

@@ -53,8 +53,40 @@
         "es": "Contar qué hiciste, comparar, pedir ayuda y dar motivos sencillos.",
         "en": "Say what you did, compare things, ask for help and give simple reasons."
       },
-      "target": {"words": 200, "characters": 125, "writing": 0},
-      "units": []
+      "target": {
+        "words": 200,
+        "characters": 125,
+        "writing": 0,
+        "wordsSha256": "f9130283ae9dfd78516ab77e3f6b07fc270fc2db306c07e6037e2c393eb5f4fc"
+      },
+      "units": [
+        {
+          "id": "people",
+          "label": {"es": "Personas", "en": "People"},
+          "lessons": ["introductions", "appearance", "childhood"]
+        },
+        {
+          "id": "study-free-time",
+          "label": {"es": "Estudio y tiempo libre", "en": "Study and free time"},
+          "lessons": ["new-term", "reasons", "sports", "exams"]
+        },
+        {
+          "id": "around-the-city",
+          "label": {"es": "Por la ciudad", "en": "Around the city"},
+          "lessons": ["directions", "getting-around", "in-and-out"]
+        },
+        {
+          "id": "shopping-food-home",
+          "label": {"es": "Compras, comida y casa", "en": "Shopping, food and home"},
+          "lessons": ["comparing", "eating-out", "home"]
+        },
+        {
+          "id": "health-travel-festivals",
+          "label": {"es": "Salud, viajes y fiestas", "en": "Health, travel and festivals"},
+          "lessons": ["feeling-ill", "travel", "new-year"]
+        }
+      ],
+      "complete": true
     },
     {
       "id": "hsk-3",
@@ -115,7 +147,12 @@
     "waiter": {"es": "Mesera", "en": "Waiter"},
     "clerk": {"es": "Vendedor", "en": "Store clerk"},
     "passerby": {"es": "Transeúnte", "en": "Passer-by"},
-    "doctor": {"es": "Médica", "en": "Doctor"}
+    "doctor": {"es": "Médica", "en": "Doctor"},
+    "anna": {"es": "Anna", "en": "Anna"},
+    "zhang": {"es": "Abuelo Zhang", "en": "Grandpa Zhang"},
+    "driver": {"es": "Taxista", "en": "Driver"},
+    "pharmacist": {"es": "Farmacéutica", "en": "Pharmacist"},
+    "grandma": {"es": "Abuela", "en": "Grandma"}
   },
   "retired": [
     {"id": "hello-world-overview", "groupId": "hello-world", "replacedBy": "hello"},

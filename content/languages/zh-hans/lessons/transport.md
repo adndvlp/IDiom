@@ -149,8 +149,8 @@ Before 车, 上 means “get on” and 下 “get off”. They work for cars, ta
 
 | text | es | en |
 | --- | --- | --- |
-| 我 买=compré/bought [了/吗/的]=completado/completed 三 个 面包=panes/loaves 。 | Compré tres panes. | I bought three loaves of bread. |
-| 他 坐=fue_en/traveled_by 了=completado/completed 五 个 小时=horas/hours 火车 。 | Estuvo cinco horas en tren. | He spent five hours on the train. |
+| 我 买=compré/bought·[了/吗/的]=completado/completed 三 个 面包=panes/loaves 。 | Compré tres panes. | I bought three loaves of bread. |
+| 他 坐=fue_en/traveled_by·了=completado/completed 五 个 小时=horas/hours 火车 。 | Estuvo cinco horas en tren. | He spent five hours on the train. |
 
 ## rule separable-verbs
 
@@ -168,8 +168,8 @@ Before 车, 上 means “get on” and 下 “get off”. They work for cars, ta
 | text | es | en |
 | --- | --- | --- |
 | 你 会=sabes/can 开车 吗 ？ | ¿Sabes conducir? | Can you drive? |
-| 哥哥 开=condujo/drove 了=completado/completed 两 个 小时=horas/hours 车 。 | Mi hermano mayor condujo dos horas. | My older brother drove for two hours. |
-| 昨天 我 上=tuve/had [了/吗/的]=completado/completed 三 个 小时=horas/hours 课=clase/class 。 | Ayer tuve tres horas de clase. | Yesterday I had three hours of class. |
+| 哥哥 开=condujo/drove·了=completado/completed 两 个 小时=horas/hours 车 。 | Mi hermano mayor condujo dos horas. | My older brother drove for two hours. |
+| 昨天 我 上=tuve/had·[了/吗/的]=completado/completed 三 个 小时=horas/hours 课=clase/class 。 | Ayer tuve tres horas de clase. | Yesterday I had three hours of class. |
 
 ## dialogue transport-dialogue
 
@@ -197,7 +197,7 @@ Before 车, 上 means “get on” and 下 “get off”. They work for cars, ta
 | 我=mi/my 爸爸 不 会=sabe/know_how_to 开车 ， 他 坐=va_en/travels_by 出租车 去=a/to 公司 。 | Mi papá no sabe conducir y va a la empresa en taxi. | My dad does not know how to drive, so he takes a taxi to the company. |
 | 我=mi/my 妈妈 有=tiene/has 车 ， 她 七 点 开车=conduce/drives 去=a/to 学校 。 | Mi mamá tiene auto y va a la escuela a las siete. | My mom has a car, and she drives to school at seven. |
 | 早上 车=autos/cars 很 多=muchos/many ， 她 要=necesita/needs 开=conducir/drive 三·十 分钟=minutos/minutes 。 | Por la mañana hay muchos autos y tarda treinta minutos. | There are many cars in the morning, and it takes her thirty minutes. |
-| 今天 她 开=condujo/drove 了=completado/completed 一=una/one 个 小时 ！ | ¡Hoy tardó una hora! | Today it took her an hour! |
+| 今天 她 开=condujo/drove·了=completado/completed 一=una/one 个 小时 ！ | ¡Hoy tardó una hora! | Today it took her an hour! |
 | 晚上 她 八 点 到=llegó/arrived 家=casa/home ， 太 晚 了=énfasis/emphasis ！ | Por la noche llegó a casa a las ocho. ¡Muy tarde! | In the evening she got home at eight. So late! |
 
 ## text ticket-text

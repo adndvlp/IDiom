@@ -155,8 +155,8 @@ With 了 after them, 多 and 少 are verbs: 多了 says there is too much of som
 
 | text | es | en |
 | --- | --- | --- |
-| [少/很/太]=faltan/missing 了=completado/completed 两 个 苹果=manzanas/apples 。 | Faltan dos manzanas. | Two apples are missing. |
-| 多=sobran/extra 了=completado/completed 五 块 钱 。 | Sobran cinco yuanes. | There are five yuan too many. |
+| [少/很/太]=faltan/missing·了=completado/completed 两 个 苹果=manzanas/apples 。 | Faltan dos manzanas. | Two apples are missing. |
+| 多=sobran/extra·了=completado/completed 五 块 钱 。 | Sobran cinco yuanes. | There are five yuan too many. |
 
 ## dialogue shopping-dialogue
 

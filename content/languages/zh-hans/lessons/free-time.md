@@ -189,6 +189,6 @@ HSK 1 and HSK 2 share one list of 100 characters you should be able to write. Yo
 | --- | --- | --- | --- | --- | --- |
 | 为 | wèi | para; por | for | adposition |  |
 | 地 | dì | tierra; suelo | ground; land | noun |  |
-| 比 | bǐ | comparar | compare | verb |  |
+| 比 | bǐ | comparado con; comparar | than; compare | adposition |  |
 | 过 | guò | pasar | pass; go by | verb |  |
 | 长 | cháng | largo | long | adjective |  |

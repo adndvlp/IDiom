@@ -120,7 +120,19 @@ Bajo el encabezado de la ficha van sus atributos: el título en cada locale y, s
 - `parts` descompone la palabra con `trozo=glosa_es/glosa_en`. Se usa solo si ayuda a recordar la palabra. El guion bajo representa un espacio.
 - Si la traducción tiene varias acepciones separadas por `;`, la primera es la glosa de la palabra en las frases.
 - `pos` usa las categorías de v1. Un `proper-noun` no cuenta en la cobertura del nivel.
-- Una palabra tiene una sola lectura en todo el curso. Un homógrafo con otra lectura requiere ampliar el formato.
+- Una palabra tiene una sola lectura y un solo significado de partida en todo el curso. Otra palabra que se escribe igual lleva un número al final de `text`: `过` es la partícula de experiencia y `过2`, el verbo «pasar».
+
+### Palabras que se escriben igual
+
+El temario de HSK 2 tiene tres casos: 过 (*guo* y *guò*), 花 («gastar» y «flor») y 点 («en punto», de HSK 1, y «pedir»). El formato los separa así:
+
+- La primera palabra que presenta el curso no lleva número. Las siguientes llevan `2`, `3`…, sin saltos. No depende de la lectura ni del nivel.
+- El número se usa en la fila de la palabra, en las frases y en las opciones de un hueco: `点2=pedimos/ordered`, `[过/了/着]`.
+- El número nunca se muestra. Las frases, los ejercicios, la búsqueda y la consulta contextual ven los caracteres reales.
+- La palabra sin número conserva su identidad y sus enlaces. En una palabra numerada, el número entra en el cálculo de su ID solo si otra anterior ya tiene el mismo texto y la misma lectura.
+- En la cobertura cada palabra cuenta una vez con sus caracteres reales. Una lista con dos 花 pide dos.
+- Un ejercicio de significado no ofrece como opción falsa el significado de otra palabra que se escribe igual.
+- Si las dos acepciones son la misma palabra con más usos, no hay número. Se amplía la traducción de la palabra o su glosa en la frase, y se explica en una ficha de gramática.
 - Un `+` delante de `text` marca una palabra que añade el curso y que no pertenece al temario del nivel.
 
 ### Frases
@@ -128,6 +140,7 @@ Bajo el encabezado de la ficha van sus atributos: el título en cada locale y, s
 Las palabras y los signos se separan con espacios. Cada palabra toma lectura y glosa de su definición. Se puede precisar una palabra con `palabra=es/en`, o con `palabra=es` para cambiar solo la primera glosa.
 
 - `一·百` une las lecturas (yībǎi) y `第-一` las une con guion (dì-yī). Cada palabra conserva su columna.
+- El mandarín sigue GB/T 16159-2012: 着, 过 y 了 se unen al verbo (`去·过`, qùguo; `买·了`, mǎile), salvo el 了 que cierra la frase. Un verbo y su complemento se unen si cada uno tiene una sílaba (`听·懂`, tīngdǒng) y se separan en los demás casos (`拿 出来`, ná chūlái).
 - `[correcta/otra/otra]` marca el hueco del ejercicio. La primera opción es la que se lee en la frase.
 - `~` al principio genera un ejercicio de ordenar, con tres palabras o más. Se usa solo si la frase admite un único orden.
 
@@ -135,7 +148,7 @@ Las palabras y los signos se separan con espacios. Cada palabra toma lectura y g
 
 | Código | Regla |
 | --- | --- |
-| `course/word` | Una palabra se define en una sola lección |
+| `course/word` | Una palabra se define en una sola lección. Una palabra numerada exige que la anterior ya esté definida |
 | `course/unknown` | Una frase solo usa palabras de su lección o de lecciones anteriores |
 | `course/repeat` | Una frase de cuatro palabras o más aparece una sola vez en el curso. Una más corta puede aparecer hasta tres veces, con la misma traducción |
 | `course/unused` | Cada palabra nueva del temario aparece en al menos una frase de su lección. En un nivel completo, en al menos dos frases distintas del curso |
@@ -174,4 +187,4 @@ No se generan ejercicios de escucha sin audio revisado.
 
 ## 8. Aceptación
 
-Pruebas rojas mínimas: una por cada código de §4, lectura con apóstrofo, glosas derivadas, línea repetida en un diálogo, ejercicio con una sola solución y redirección de una ficha retirada. Se comprueba en 360 px y en escritorio, en `es` y `en`.
+Pruebas rojas mínimas: una por cada código de §4, dos palabras que se escriben igual, lectura con apóstrofo, glosas derivadas, línea repetida en un diálogo, ejercicio con una sola solución y redirección de una ficha retirada. Se comprueba en 360 px y en escritorio, en `es` y `en`.
