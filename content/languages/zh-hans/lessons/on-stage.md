@@ -23,26 +23,26 @@ review:
 
 | text | reading | es | en | pos | parts |
 | --- | --- | --- | --- | --- | --- |
-| 话剧 | huà·jù | teatro hablado | spoken drama, play | noun | 话=palabra/word 剧=drama/drama |
+| 话剧 | huà·jù | teatro hablado | spoken drama; play | noun | 话=palabra/word 剧=drama/drama |
 | 剧院 | jù·yuàn | teatro, el edificio | theater | noun | 剧=drama/drama 院=recinto/venue |
 | 京剧 | jīng·jù | ópera de Beijing | Beijing opera | noun | 京=Beijing/Beijing 剧=drama/drama |
-| 演 | yǎn | actuar; hacer el papel de | act, play; put on | verb |  |
-| 演员 | yǎn·yuán | actor, actriz | actor | noun | 演=actuar/act 员=miembro/member |
+| 演 | yǎn | actuar; hacer el papel de | act; play; put on | verb |  |
+| 演员 | yǎn·yuán | actor; actriz | actor | noun | 演=actuar/act 员=miembro/member |
 | 演出 | yǎn·chū | dar función; función | perform; performance | verb | 演=actuar/act 出=sacar/out |
-| 观众 | guān·zhòng | público que ve | audience, viewers | noun | 观=mirar/watch 众=multitud/crowd |
+| 观众 | guān·zhòng | público que ve | audience; viewers | noun | 观=mirar/watch 众=multitud/crowd |
 | 歌手 | gē·shǒu | cantante | singer | noun | 歌=canción/song 手=especialista/expert |
-| 演唱 | yǎn·chàng | cantar en público | sing, perform a song | verb | 演=actuar/act 唱=cantar/sing |
-| 歌声 | gē·shēng | canto, voz al cantar | singing | noun | 歌=canción/song 声=sonido/sound |
-| 听众 | tīng·zhòng | público que escucha | audience, listeners | noun | 听=escuchar/listen 众=multitud/crowd |
+| 演唱 | yǎn·chàng | cantar en público | sing; perform a song | verb | 演=actuar/act 唱=cantar/sing |
+| 歌声 | gē·shēng | canto; voz al cantar | singing | noun | 歌=canción/song 声=sonido/sound |
+| 听众 | tīng·zhòng | público que escucha | audience; listeners | noun | 听=escuchar/listen 众=multitud/crowd |
 | 首 | shǒu | canción o poema | song or poem | classifier |  |
 | 琴 | qín | instrumento de cuerda o teclas | stringed or keyed instrument | noun |  |
 | 钢琴 | gāng·qín | piano | piano | noun | 钢=acero/steel 琴=instrumento/instrument |
 | 弹 | tán | tocar con los dedos | play with one’s fingers | verb |  |
 | 艺术 | yìshù | arte | art | noun |  |
-| 暂停 | zàn·tíng | pausar, suspender | pause, suspend | verb | 暂=por_ahora/for_now 停=detener/stop |
+| 暂停 | zàn·tíng | pausar; suspender | pause; suspend | verb | 暂=por_ahora/for_now 停=detener/stop |
 | 列 | liè | hacer una lista; tren | list; train | verb |  |
-| 内 | nèi | dentro de | within, inside | noun |  |
-| 前后 | qián·hòu | hacia, alrededor de; en total | around a date; in all | noun | 前=antes/before 后=después/after |
+| 内 | nèi | dentro de | within; inside | noun |  |
+| 前后 | qián·hòu | hacia; alrededor de; en total | around a date; in all | noun | 前=antes/before 后=después/after |
 | 老舍 | Lǎo Shě | Lao She | Lao She | proper-noun |  |
 | 茶馆 | Chá·guǎn | Casa de té | Teahouse | proper-noun | 茶=té/tea 馆=casa/house |
 
@@ -126,7 +126,7 @@ It’s to give a performance, and also the performance itself, counted with 场.
 
 ### es
 
-演唱 es cantar para un público; en la regadera solo se 唱歌. 歌声 es la voz que se oye cantar.
+演唱 es cantar para un público; en la ducha solo se 唱歌. 歌声 es la voz que se oye cantar.
 
 ### en
 

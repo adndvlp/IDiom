@@ -62,7 +62,7 @@ For food, 生 is raw and 熟 is cooked; for fruit, unripe and ripe. 熟 also goe
 | 这 块 肉 还=todavía/still 是 [生2/熟/甜] 的 ， 不 能=puede/can 吃 。 | Esta carne todavía está cruda, no se puede comer. | This meat is still raw. You can’t eat it. |
 | 鱼 要=hay_que/have_to 做·熟 再=luego/then 吃 。 | El pescado hay que cocerlo bien antes de comerlo. | Cook fish through before you eat it. |
 | 葡萄 熟 了 ， 又 大 又 甜 。 | Las uvas ya maduraron: están grandes y dulces. | The grapes are ripe, big and sweet. |
-| 生2 的 西红柿 可以 吃 ， 生2 的 鸡 肉 千万 不 能=puede/can 吃 。 | El jitomate se puede comer crudo; el pollo crudo, jamás. | You can eat tomatoes raw, but never raw chicken. |
+| 生2 的 西红柿 可以 吃 ， 生2 的 鸡 肉 千万 不 能=puede/can 吃 。 | El tomate se puede comer crudo; el pollo crudo, jamás. | You can eat tomatoes raw, but never raw chicken. |
 
 ## rule knife-and-fire
 
@@ -81,7 +81,7 @@ A knife is counted with 把: 一把刀. 大火 and 小火 are high and low heat.
 | --- | --- | --- |
 | 小心 ！ 这 把 [刀/火/袋] 是=énfasis/emphasis 新 买 的=énfasis/emphasis ， 特别 快=filoso/sharp 。 | ¡Cuidado! Este cuchillo es nuevo y corta mucho. | Careful! This knife is new and very sharp. |
 | 先 用=con/with 大 火 做 五 分钟 ， 再=luego/then 用=con/with 小 火 做 半 个 小时 。 | Primero cinco minutos a fuego alto y luego media hora a fuego bajo. | Cook it on high heat for five minutes, then on low for half an hour. |
-| 他 是=es/is 一=un/a 家 有名 饭店 的 厨师 。 | Es cocinero de un restaurante famoso. | He’s a chef at a famous restaurant. |
+| ~ 他 是=es/is 一=un/a 家 有名 饭店 的 厨师 。 | Es cocinero de un restaurante famoso. | He’s a chef at a famous restaurant. |
 
 ## rule roasting-and-baking
 
@@ -246,14 +246,14 @@ Read gān, it means “dry”: 口干, 干毛巾. Read gàn, it is the “do” 
 
 ## text tomato-egg-soup
 
-- es: La sopa de jitomate, ahora sí
+- es: La sopa de tomate, ahora sí
 - en: Tomato soup, done right
 
 | text | es | en |
 | --- | --- | --- |
-| 准备 ： 西红柿 三 个 ， 鸡蛋 两 个 ， 油 十·五 克 ， 盐 五 克 。 | Ingredientes: tres jitomates, dos huevos, quince gramos de aceite y cinco de sal. | You’ll need: three tomatoes, two eggs, fifteen grams of oil and five grams of salt. |
-| 第-一=primer/first 步 ， 把 西红柿 洗 干净 ， 用=con/with 刀 把 它们 变成 小 块 。 | Primer paso: lava los jitomates y pícalos en trozos pequeños con un cuchillo. | Step one: wash the tomatoes and cut them into small pieces with a knife. |
-| 第 二 步 ， 先 放 油 ， 开 大 火 ， 油 热 了 就 放 西红柿 。 | Segundo paso: pon primero el aceite a fuego alto y, cuando esté caliente, agrega el jitomate. | Step two: heat the oil on high. When it’s hot, add the tomatoes. |
+| 准备 ： 西红柿 三 个 ， 鸡蛋 两 个 ， 油 十·五 克 ， 盐 五 克 。 | Ingredientes: tres tomates, dos huevos, quince gramos de aceite y cinco de sal. | You’ll need: three tomatoes, two eggs, fifteen grams of oil and five grams of salt. |
+| 第-一=primer/first 步 ， 把 西红柿 洗 干净 ， 再 用=con/with 刀 把 它们 变成 小 块 。 | Primer paso: lava los tomates y pícalos en trozos pequeños con un cuchillo. | Step one: wash the tomatoes and cut them into small pieces with a knife. |
+| 第 二 步 ， 先 放 油 ， 开 大 火 ， 油 热 了 就 放 西红柿 。 | Segundo paso: pon primero el aceite a fuego alto y, cuando esté caliente, agrega el tomate. | Step two: heat the oil on high. When it’s hot, add the tomatoes. |
 | 第 三 步 ， 接着 倒 三 碗 水 ， 用=con/with 小 火 做 十 分钟 。 | Tercer paso: agrega enseguida tres tazones de agua y cocina diez minutos a fuego bajo. | Step three: then pour in three bowls of water and simmer for ten minutes on low. |
 | 最后 ， 把 打·好 的 鸡蛋 倒 进去 ， 放 盐 ， 关 火 。 看 清楚 ： 是=es/is 盐 ， 不 是=es/is 糖 ！ | Al final vierte el huevo batido, ponle la sal y apaga el fuego. Fíjate bien: ¡es sal, no azúcar! | Last, pour in the beaten eggs, add the salt and turn off the heat. Look closely: it’s salt, not sugar! |
 

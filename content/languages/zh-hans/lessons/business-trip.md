@@ -78,7 +78,7 @@ It is going out to take care of things. It also describes how someone works: 办
 
 | text | es | en |
 | --- | --- | --- |
-| 经理 出去 [办事/登机/降落] 了 ， 下午 三 点 才 回来 。 | La gerente salió a hacer unos trámites y vuelve hasta las tres. | The manager is out on business and won’t be back until three. |
+| 经理 出去 [办事/登机/降落] 了 ， 下午 三 点 才 回来 。 | La gerente salió a hacer unos trámites y no vuelve hasta las tres. | The manager is out on business and won’t be back until three. |
 | 小 李 办事 很 快 ， 就是 有时 太 着急 。 | El joven Li resuelve todo rápido, solo que a veces se apura demasiado. | Young Li gets things done fast; he’s just a bit hasty at times. |
 
 ## rule what-for
@@ -115,7 +115,7 @@ The person on the other side: of the phone, the table, the court or the deal.
 | text | es | en |
 | --- | --- | --- |
 | 打 电话 的 时候 ， 先 让=hacer_que/make [对方/目标/亲戚] 知道 你 是=es/is 谁 。 | Al llamar por teléfono, primero dile a la otra persona quién eres. | When you make a call, first let the other person know who you are. |
-| 夫妻 俩 都 觉得 对方 更 累 。 | Marido y mujer piensan los dos que el otro está más cansado. | Each of them thinks the other one is more tired. |
+| 夫妻 俩 都 觉得 对方 更 累 。 | Marido y mujer piensan los dos que el otro está más cansado. | Husband and wife each think the other one is more tired. |
 
 ## rule talking-it-over
 

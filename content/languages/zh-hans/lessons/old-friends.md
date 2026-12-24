@@ -183,7 +183,7 @@ It says that something changed from that moment. It goes at the start of the sec
 
 ### en
 
-而 joins two clauses and contrasts them without saying one is better: “while”. It is more formal than 可是.
+而 joins two clauses and contrasts them without saying one is better: “while.” It is more formal than 可是.
 
 | text | es | en |
 | --- | --- | --- |
@@ -219,7 +219,7 @@ Delante de un verbo es «como se debe», «a gusto»: 好好休息, 好好学习
 
 ### en
 
-Before a verb it means “properly”, “nice and well”: 好好休息, 好好学习. In conversation it sounds like hǎohāor.
+Before a verb it means “properly,” “nice and well”: 好好休息, 好好学习. In conversation it sounds like hǎohāor.
 
 | text | es | en |
 | --- | --- | --- |

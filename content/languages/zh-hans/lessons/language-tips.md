@@ -207,7 +207,7 @@ It is having the nerve to do something. It goes before the verb; the negative is
 | --- | --- | --- |
 | 我 一=un/a 个 人 不 [敢/越/像] 看 这样 的 电影 ， 太 害怕 了 。 | No me atrevo a ver sola una película así, me da muchísimo miedo. | I don’t dare watch movies like that alone. They’re too scary. |
 | 小时候 我 没 敢 告诉 妈妈 ， 碗 是=énfasis/emphasis 我 打·坏 的 。 | De chico no me atreví a decirle a mamá que yo había roto el tazón. | As a kid I didn’t dare tell Mom I was the one who’d broken the bowl. |
-| 谁 敢 第-一 个 上去 唱 ？ | ¿Quién se anima a subir primero a cantar? | Who’s brave enough to go up and sing first? |
+| ~ 谁 敢 第-一 个 上去 唱 ？ | ¿Quién se anima a subir primero a cantar? | Who’s brave enough to go up and sing first? |
 
 ## rule as-things-change
 

@@ -60,7 +60,7 @@ A 食堂 is the dining hall of a school or company, not a restaurant. The 操场
 | text | es | en |
 | --- | --- | --- |
 | 中午 在 [食堂/操场/教室] 吃 饭 的 人=gente/people 太 多 ， 我们 十·一 点 半 就 去 吧 。 | A mediodía el comedor está llenísimo; vamos desde las once y media. | The dining hall is packed at noon. Let’s go at eleven thirty. |
-| 下·了=completado/completed 课 ， 同学 们 都 跑·到=hasta/to 操场 上=en/on 踢 球 。 | Al salir de clase todos corren al patio a jugar futbol. | After class, everyone runs out to the field to play soccer. |
+| 下·了=completado/completed 课 ， 同学 们 都 跑·到=hasta/to 操场 上=en/on 踢 球 。 | Al salir de clase todos corren al patio a jugar fútbol. | After class, everyone runs out to the field to play soccer. |
 
 ## rule studying-alone
 
@@ -206,7 +206,7 @@ It ends the name of a charge: 学费, 电费, 报名费. As a verb it means to u
 | text | es | en |
 | --- | --- | --- |
 | 参加 这 次 考试 ， 报名 [费/钱/量] 是=es/is 一·百 块 。 | La inscripción a este examen cuesta cien yuanes. | The registration fee for this exam is a hundred yuan. |
-| 这 个 旧 空调 很 费 电 。 | Este aire acondicionado viejo gasta mucha luz. | This old air conditioner uses a lot of electricity. |
+| ~ 这 个 旧 空调 很 费 电 。 | Este aire acondicionado viejo gasta mucha luz. | This old air conditioner uses a lot of electricity. |
 
 ## rule entry
 
@@ -314,7 +314,7 @@ A short word after each 有 gives a lively list: there’s a bit of everything. 
 | text | es | en |
 | --- | --- | --- |
 | 报名 学 跳舞 的 人=gente/people 有 [男/坏/慢] 有 女 ， 一共 三·十 个 。 | Entre los inscritos a las clases de baile hay hombres y mujeres, treinta en total. | Men and women alike have signed up for the dance class, thirty in all. |
-| 聚会 的 时候 ， 他们 有 说 有 笑 ， 十·一 点 才 回 家 。 | En la reunión platicaron y se rieron mucho; volvieron a casa hasta las once. | They chatted and laughed at the get-together and didn’t go home until eleven. |
+| 聚会 的 时候 ， 他们 有 说 有 笑 ， 十·一 点 才 回 家 。 | En la reunión platicaron y se rieron mucho; no volvieron a casa hasta las once. | They chatted and laughed at the get-together and didn’t go home until eleven. |
 
 ## dialogue signing-up-for-the-meet
 
@@ -370,5 +370,5 @@ A short word after each 有 gives a lively list: there’s a bit of everything. 
 | 同学 们 ： 期末 考试 终于 考·完 了 ， 周末 我们 班 有 一=un/a 个 聚会 ！ | Compañeros: ¡por fin terminaron los exámenes y este fin de semana hay reunión del grupo! | Everyone, finals are finally over, and our class is having a party this weekend! |
 | 时间 是=es/is 星期 六 晚上 六 点 半 ， 地点 在 第 二 食堂 三 楼 。 | Es el sábado a las seis y media de la tarde, en el tercer piso del comedor dos. | It’s Saturday at 6:30 p.m., on the third floor of Dining Hall 2. |
 | 想 参加 的 同学 请 在=en/at 星期 四 以前 报名 ， 每 人=personas/people 交 二·十 块 聚会 费 。 | Quien quiera ir, inscríbase antes del jueves; son veinte yuanes por persona. | If you’d like to come, sign up before Thursday. It’s twenty yuan each. |
-| 请 准备 一=un/a 个 三 分钟 以内 的 节目 ， 可以 唱 歌 ， 可以 讲 故事 ， 不 可以 读 课文 。 | Preparen un número de menos de tres minutos: se vale cantar o contar cuentos; no se vale leer la lección. | Prepare an act of three minutes or less. You can sing or tell a story. You can’t read from the textbook. |
+| 请 准备 一=un/a 个 三 分钟 以内 的 节目 ， 可以 唱 歌 ， 可以 讲 故事 ， 不 可以 读 课文 。 | Preparen un número de menos de tres minutos: pueden cantar o contar cuentos, pero no leer la lección. | Prepare an act of three minutes or less. You can sing or tell a story. You can’t read from the textbook. |
 | 我们 买 的 水果 不 多 ， 早 到 的 人=gente/people 先 吃 ！ | Compramos poca fruta: ¡el que llega primero, come primero! | We didn’t buy much fruit, so first come, first served! |

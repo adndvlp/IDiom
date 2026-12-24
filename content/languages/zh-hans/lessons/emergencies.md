@@ -24,20 +24,20 @@ review:
 | text | reading | es | en | pos | parts |
 | --- | --- | --- | --- | --- | --- |
 | 着火 | zháo·huǒ | incendiarse | catch fire | verb | 着=prender/catch 火=fuego/fire |
-| 着2 | zháo | prender, encenderse; lograr dormirse | light, catch fire; get to sleep | verb |  |
+| 着2 | zháo | prender; encenderse; lograr dormirse | light; catch fire; get to sleep | verb |  |
 | 喊 | hǎn | gritar; llamar a voces | shout; call out to | verb |  |
 | 猜 | cāi | adivinar | guess | verb |  |
-| 掉 | diào | caerse; perderse del todo | fall, drop; be gone | verb |  |
+| 掉 | diào | caerse; perderse del todo | fall; drop; be gone | verb |  |
 | 推 | tuī | empujar | push | verb |  |
-| 赶快 | gǎn·kuài | rápido, enseguida | quickly, at once | adverb | 赶=apurar/hurry 快=rápido/fast |
-| 错过 | cuò·guò | perder, dejar pasar | miss, let slip | verb | 错=fallar/miss 过=pasar/pass |
+| 赶快 | gǎn·kuài | rápido; enseguida | quickly; at once | adverb | 赶=apurar/hurry 快=rápido/fast |
+| 错过 | cuò·guò | perder; dejar pasar | miss; let slip | verb | 错=fallar/miss 过=pasar/pass |
 | 赶上 | gǎn·shàng | alcanzar; coincidir con | catch; happen on | verb | 赶=apurar/hurry 上=alcanzar/reach |
 | 路过 | lù·guò | pasar por | pass by | verb | 路=camino/road 过=pasar/pass |
-| 留 | liú | quedarse; dejar, guardar | stay; leave, save | verb |  |
+| 留 | liú | quedarse; dejar; guardar | stay; leave; save | verb |  |
 | 稍 | shāo | un poco | a little | adverb |  |
-| 压 | yā | aplastar, tener encima | press down on, crush | verb |  |
-| 底下 | dǐxia | debajo | under, underneath | noun |  |
-| 流 | liú | correr un líquido | flow, run | verb |  |
+| 压 | yā | aplastar; tener encima | press down on; crush | verb |  |
+| 底下 | dǐxia | debajo | under; underneath | noun |  |
+| 流 | liú | correr un líquido | flow; run | verb |  |
 | 全都 | quán·dōu | todos sin excepción | every single one | adverb | 全=entero/whole 都=todo/all |
 | 不便 | bú·biàn | incómodo; molestia | inconvenient; inconvenience | adjective | 不=no/not 便=cómodo/handy |
 | 之后 | zhī·hòu | después de | after | noun | 之=de/of 后=después/after |
@@ -61,7 +61,7 @@ What’s burning goes first: 厨房着火了. On its own, 着 is to light, and a
 | --- | --- | --- |
 | 厨房 [着火/流/掉] 了 ， 快 出去 ！ | ¡Se está incendiando la cocina, salgan rápido! | The kitchen’s on fire! Get out, quick! |
 | 火 已经 着2 了 ， 可以 烤 肉 了 。 | Ya prendió el fuego; podemos asar la carne. | The fire’s going now. We can grill the meat. |
-| 昨天 晚上 太 热 ， 我 三 点 才 睡·着2 。 | Anoche hizo tanto calor que me dormí hasta las tres. | It was so hot last night that I didn’t get to sleep until three. |
+| 昨天 晚上 太 热 ， 我 三 点 才 睡·着2 。 | Anoche hizo tanto calor que no me dormí hasta las tres. | It was so hot last night that I didn’t get to sleep until three. |
 
 ## rule three-numbers
 
@@ -150,7 +150,7 @@ It’s the opposite of 拉. Both characters are on nearly every door in China: �
 
 | text | es | en |
 | --- | --- | --- |
-| 我=mi/my 的 车 坏 了 ， 你们 帮 我 [推/猜/留] 一下=un_momento/briefly 吧 。 | Se me descompuso el carro. ¿Me ayudan a empujarlo? | My car broke down. Could you help me push it? |
+| 我=mi/my 的 车 坏 了 ， 你们 帮 我 [推/猜/留] 一下=un_momento/briefly 吧 。 | Se me descompuso el coche. ¿Me ayudan a empujarlo? | My car broke down. Could you help me push it? |
 | 门 上=en/on 写·着 “ 推 ” ， 你 怎么 一直 在 拉 ？ | La puerta dice «Empuje», ¿por qué sigues jalando? | The door says “Push.” Why do you keep pulling? |
 
 ## rule fast-or-slow
@@ -168,7 +168,7 @@ It’s the opposite of 拉. Both characters are on nearly every door in China: �
 
 | text | es | en |
 | --- | --- | --- |
-| 水 开=hervir/boil 了 ， [赶快/稍/全都] 去 关 火 ！ | ¡Ya hirvió el agua, corre a apagar la lumbre! | The water’s boiling. Go turn off the stove, quick! |
+| 水 开=hervir/boil 了 ， [赶快/稍/全都] 去 关 火 ！ | ¡Ya hirvió el agua, corre a apagar el fuego! | The water’s boiling. Go turn off the stove, quick! |
 | 请 您 [稍/赶快/之后] 等 一下=un_momento/briefly ， 医生 马上 就 来 。 | Espere un momento, por favor; el médico viene enseguida. | Please wait just a moment. The doctor will be right here. |
 | 这 条=prenda/pair 裤子 稍 长 了 一点儿=un_poco/a_bit 。 | Este pantalón queda un poquito largo. | These pants are a little too long. |
 
@@ -301,7 +301,7 @@ These are words for signs; in speech it’s 不方便, 晚上 and 出去. Most n
 | --- | --- | --- |
 | 电梯 坏 了 ， 给=a/to 大家 带·来 [不便/夜晚/之后] ， 请 原谅 。 | El elevador está descompuesto. Disculpen las molestias. | The elevator is out of order. We apologize for the inconvenience. |
 | 夜晚 [外出/着火/错过] ， 最好 走 有=hay/there_is 灯 的 路 。 | Si sale de noche, prefiera las calles iluminadas. | When going out at night, stick to well-lit streets. |
-| 爷爷 走路 不便 ， 我们 开 车 去 接 他 吧 。 | Al abuelo le cuesta caminar; vamos por él en carro. | Grandpa has trouble walking. Let’s go pick him up by car. |
+| 爷爷 走路 不便 ， 我们 开 车 去 接 他 吧 。 | Al abuelo le cuesta caminar; vamos por él en coche. | Grandpa has trouble walking. Let’s go pick him up by car. |
 
 ## rule after-zhihou
 
@@ -401,7 +401,7 @@ In spoken Chinese, “if,” “when” and “even if” often go unsaid: 着�
 | 之后 我们 才 知道 ， 着火 的 是=es/is 房东 阿姨 的 厨房 。 | Después supimos que lo que se había incendiado era la cocina de la casera. | Afterward we found out that it was our landlady’s kitchen. |
 | 那 天 她 在 做 包子 ， 忽然 想=pensar/think 到 应该 给=para/for 张 爷爷 留 几=unos/a_few 个 ， 就 下 楼 去 问 他 。 | Estaba haciendo bollos y de pronto pensó en guardarle unos al abuelo Zhang, así que bajó a preguntarle. | She was making buns that day and suddenly thought of saving a few for Grandpa Zhang, so she went downstairs to ask him. |
 | 他们 从 包子 聊·到=hasta/to 天气 ， 又 从 天气 聊·到=hasta/to 三·十 年 前 ， 一共 聊·了=completado/completed 一=un/a 个 半 小时 。 | De los bollos pasaron al clima y del clima a treinta años atrás: platicaron hora y media. | They went from buns to the weather, and from the weather to thirty years ago. In all, they chatted for an hour and a half. |
-| 厨房 里=en/in 的 火 ， 她 完全 忘 了 。 | De la lumbre de la cocina se olvidó por completo. | She completely forgot about the stove. |
+| 厨房 里=en/in 的 火 ， 她 完全 忘 了 。 | Del fuego de la cocina se olvidó por completo. | She completely forgot about the stove. |
 | 第 二 天 ， 门口 有=hay/there_is 一=un/a 张2 纸 ： “ 给=a/to 大家 带·来 不便 ， 我 很 抱歉 。 周·六 请 你们 吃 包子 。 这 次 我 不 聊天儿 。 ” | Al día siguiente había un papel en la entrada: «Lamento las molestias. El sábado los invito a comer bollos. Esta vez no voy a platicar». | The next day there was a note by the door: “I’m very sorry for the inconvenience. Buns on me this Saturday. This time, no chatting.” |
 
 ## text notice-to-residents

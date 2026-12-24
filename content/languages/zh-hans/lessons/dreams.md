@@ -205,7 +205,7 @@ It is the result of something: 考试结果. Between two clauses it tells how th
 | text | es | en |
 | --- | --- | --- |
 | 他 没 看 天气 就 去 爬 山 ， [结果/为了/或者] 感冒 了 。 | Se fue a la montaña sin ver el clima, y acabó resfriado. | He went hiking without checking the weather, and ended up with a cold. |
-| 体检 的 结果 下=próximo/next 周 才 能=puede/can 知道 。 | Los resultados del chequeo estarán hasta la próxima semana. | We won’t have the checkup results until next week. |
+| 体检 的 结果 下=próximo/next 周 才 能=puede/can 知道 。 | Los resultados del chequeo no estarán hasta la próxima semana. | We won’t have the checkup results until next week. |
 
 ## rule even-shenzhi
 
@@ -222,7 +222,7 @@ It adds the most extreme case in a series. It often takes 都 or 也 after it.
 
 | text | es | en |
 | --- | --- | --- |
-| 这个 菜 大人 、 孩子 都 喜欢 ， [甚至/不管/从此] 我 家=casa/home 的 猫 也=hasta/even 喜欢 。 | Este platillo les gusta a grandes y chicos, y hasta a mi gato. | Grown-ups and kids all love this dish. Even my cat likes it. |
+| 这个 菜 大人 、 孩子 都 喜欢 ， [甚至/不管/从此] 我 家=casa/home 的 猫 也=hasta/even 喜欢 。 | Este plato les gusta a grandes y chicos, y hasta a mi gato. | Grown-ups and kids all love this dish. Even my cat likes it. |
 | 他 忙 得3 没有=no_tener/not_have 时间 吃 饭 ， 甚至 没有=no_tener/not_have 时间 喝 水 。 | Está tan ocupado que no tiene tiempo de comer, ni siquiera de tomar agua. | He’s too busy to eat, or even to drink water. |
 
 ## rule against-all-odds

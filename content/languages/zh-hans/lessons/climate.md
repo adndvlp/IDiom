@@ -32,7 +32,7 @@ review:
 | 摄氏度 | shèshìdù | grado Celsius | degree Celsius | classifier |  |
 | 降温 | jiàng·wēn | bajar la temperatura | get colder | verb | 降=bajar/lower 温=temperatura/temperature |
 | 寒冷 | hán·lěng | muy frío | bitterly cold | adjective | 寒=helado/freezing 冷=frío/cold |
-| 暖和 | nuǎnhuo | cálido, agradable | nice and warm | adjective |  |
+| 暖和 | nuǎnhuo | cálido; agradable | nice and warm | adjective |  |
 | 吹 | chuī | soplar | blow | verb |  |
 | 云 | yún | nube | cloud | noun |  |
 | 阳光 | yáng·guāng | luz del sol | sunlight | noun | 阳=sol/sun 光=luz/light |
@@ -41,7 +41,7 @@ review:
 | 下降 | xià·jiàng | bajar | go down | verb | 下=abajo/down 降=bajar/lower |
 | 降低 | jiàng·dī | reducir | reduce | verb | 降=bajar/lower 低=bajo/low |
 | 降 | jiàng | bajar | drop | verb |  |
-| 大约 | dàyuē | aproximadamente | about, roughly | adverb |  |
+| 大约 | dàyuē | aproximadamente | about; roughly | adverb |  |
 | +度 | dù | grado | degree | classifier |  |
 | 哈尔滨 | Hā’ěrbīn | Harbin | Harbin | proper-noun |  |
 
@@ -234,11 +234,11 @@ It is a verb and object in one: “the temperature drops.” It takes no other o
 
 ### es
 
-太阳 es el sol; 阳光, su luz. El viento 刮 cuando es fuerte y 吹 siempre.
+太阳 es el sol; 阳光, su luz. El viento fuerte puede 刮 o 吹; la brisa, o quien sopla, solo 吹.
 
 ### en
 
-太阳 is the sun; 阳光 is its light. Strong wind 刮s; any wind 吹s, and so do you when you blow.
+太阳 is the sun; 阳光 is its light. A strong wind can 刮 or 吹; a breeze, or your own breath, only 吹.
 
 | text | es | en |
 | --- | --- | --- |

@@ -130,7 +130,7 @@ Es un «pero» suave, muy de la conversación: matiza lo que se acaba de decir. 
 
 ### en
 
-It is a soft “but”, very conversational: it tones down what was just said. A comma often follows.
+It is a soft “but,” very conversational: it tones down what was just said. A comma often follows.
 
 | text | es | en |
 | --- | --- | --- |
@@ -166,7 +166,7 @@ It is a soft “but”, very conversational: it tones down what was just said. A
 
 ### en
 
-生 is also to give birth: 生孩子, “have a baby”. For the children someone already has, use 有.
+生 is also to give birth: 生孩子, “have a baby.” For the children someone already has, use 有.
 
 | text | es | en |
 | --- | --- | --- |
@@ -190,7 +190,7 @@ It is a soft “but”, very conversational: it tones down what was just said. A
 | --- | --- | --- |
 | 妈妈 住院 了 ， 我 要=tengo_que/have_to 去 医院 [陪/抱/骑] 她 。 | Mi mamá está en el hospital y voy a acompañarla. | Mom is in the hospital, and I’m going to keep her company. |
 | 爸爸 每 天 陪 女儿 跑步 ， 父女 俩 越 跑 越 快 。 | El papá sale a correr con su hija todos los días, y los dos corren cada vez más rápido. | Dad goes running with his daughter every day, and the two of them keep getting faster. |
-| 谁 能=puede/can 陪 我 去 买 鞋 ？ | ¿Quién me acompaña a comprar zapatos? | Who can come shoe shopping with me? |
+| ~ 谁 能=puede/can 陪 我 去 买 鞋 ？ | ¿Quién me acompaña a comprar zapatos? | Who can come shoe shopping with me? |
 
 ## rule hold-and-hug
 
@@ -221,7 +221,7 @@ Describe un esfuerzo largo, y también se agradece con él: 辛苦了, «gracias
 
 ### en
 
-It describes long, hard effort, and it is also a way to say thanks: 辛苦了, “thanks for all your hard work”.
+It describes long, hard effort, and it is also a way to say thanks: 辛苦了, “thanks for all your hard work.”
 
 | text | es | en |
 | --- | --- | --- |
@@ -278,7 +278,7 @@ A question can be a way of saying the opposite: 我哪儿有时间？, “where 
 | mali | 你 爷爷 有 孙子 ， 也 有 孙女 了 ， 他 一定 很 高兴 。 | Tu abuelo ya tiene nieto y nieta. Debe de estar feliz. | So your grandpa has a grandson and a granddaughter now. He must be so happy. |
 | liming | 他 抱·着 孙女 ， 谁 要=querer/want 抱 他 都=ni/even 不 给 。 | Tiene a la nieta en brazos y no se la da a nadie. | He’s holding his granddaughter and won’t hand her to anyone. |
 | mali | 大家 怎么 叫 他们 ？ 你 爷爷 是 “ 老 老 李 ” …… | ¿Y cómo les dicen? Tu abuelo es «Lao Lao Li»… | What does everyone call them? Your grandpa is “Old Old Li”… |
-| liming | 哥哥 叫 “ 小 小 李 ” 。 妹妹 晚 十 分钟 ， 叫 “ 小 小 小 李 ” ！ | Al hermano, «Xiao Xiao Li». La hermana nació diez minutos después, así que «¡Xiao Xiao Xiao Li!». | The brother is “Little Little Li”. The sister came ten minutes later, so she’s “Little Little Little Li”! |
+| liming | 哥哥 叫 “ 小 小 李 ” 。 妹妹 晚 十 分钟 ， 叫 “ 小 小 小 李 ” ！ | Al hermano, «Xiao Xiao Li». La hermana nació diez minutos después, así que «¡Xiao Xiao Xiao Li!». | The brother is “Little Little Li.” The sister came ten minutes later, so she’s “Little Little Little Li”! |
 
 ## dialogue full-house
 

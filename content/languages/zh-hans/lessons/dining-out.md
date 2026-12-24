@@ -27,7 +27,7 @@ review:
 | 中餐 | zhōng·cān | comida china | Chinese food | noun | 中=China/China 餐=comida/meal |
 | 快餐 | kuài·cān | comida rápida | fast food | noun | 快=rápido/fast 餐=comida/meal |
 | 美食 | měi·shí | comida deliciosa | good food; delicacy | noun | 美=hermoso/beautiful 食=comida/food |
-| 小吃 | xiǎo·chī | antojito; bocadillo | snack; street food | noun | 小=pequeño/small 吃=comer/eat |
+| 小吃 | xiǎo·chī | bocadillo; comida callejera | snack; street food | noun | 小=pequeño/small 吃=comer/eat |
 | 聚餐 | jù·cān | comer juntos; comida de grupo | eat out together; group meal | verb | 聚=reunirse/gather 餐=comida/meal |
 | 座位 | zuòwèi | asiento; lugar | seat | noun |  |
 | 订 | dìng | reservar; encargar | book; order | verb |  |
@@ -60,8 +60,8 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 中午 时间 很 短 ， 我 常常 吃 [快餐/美食/餐厅] 。 | A mediodía tengo poco tiempo y casi siempre como comida rápida. | I don’t have much time at noon, so I often have fast food. |
-| 去 西安 旅游 ， 一定 要=hay_que/have_to 尝·一·尝 那里 的 小吃 和 美食 。 | Si van de viaje a Xi’an, tienen que probar los antojitos y la comida de allá. | If you visit Xi’an, be sure to try the street food and local dishes. |
-| 这 条 街 上=en/on 都 是 小吃 ， 什么 都 有 ： 烤 肉 、 包子 、 饺子 。 | En esta calle hay puro antojito, de todo: carne asada, bollos, empanadillas. | This street is all street food. They’ve got everything: grilled meat, stuffed buns, dumplings. |
+| 去 西安 旅游 ， 一定 要=hay_que/have_to 尝·一·尝 那里 的 小吃 和 美食 。 | Si van de viaje a Xi’an, tienen que probar la comida callejera y los platos de allá. | If you visit Xi’an, be sure to try the street food and local dishes. |
+| 这 条 街 上=en/on 都 是 小吃 ， 什么 都 有 ： 烤 肉 、 包子 、 饺子 。 | En esta calle todo es comida callejera, y hay de todo: carne asada, bollos, empanadillas. | This street is all street food. They’ve got everything: grilled meat, stuffed buns, dumplings. |
 | 弟弟 只2 喜欢 吃 快餐 ， 妈妈 只2 喜欢 做 中餐 。 | A mi hermano solo le gusta la comida rápida, y a mamá solo le gusta cocinar comida china. | My brother only likes fast food, and my mom only likes cooking Chinese food. |
 | 外国 朋友 来 了 ， 我们 请 他 吃 中餐 吧 。 | Vino un amigo extranjero; invitémoslo a comer comida china. | A friend from abroad is here. Let’s take him out for Chinese food. |
 | 那 家 餐厅 在 三·十 层 ， 从 窗户 可以 看见 半 个 城市 。 | Ese restaurante está en el piso treinta; desde la ventana se ve media ciudad. | That restaurant is on the thirtieth floor. You can see half the city from the window. |
@@ -82,7 +82,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 我 想 [订/租/存] 一=un/a 个 今天 晚上 六 点 的 座位 。 | Quiero reservar una mesa para hoy a las seis. | I’d like to book a table for six tonight. |
-| 车 上=en/on 没有 座位 了 ， 我们 只好 站·着 。 | Ya no había asientos en el camión y tuvimos que ir de pie. | There were no seats left on the bus, so we had to stand. |
+| 车 上=en/on 没有 座位 了 ， 我们 只好 站·着 。 | Ya no había asientos en el autobús y tuvimos que ir de pie. | There were no seats left on the bus, so we had to stand. |
 
 ## rule waiting-in-line
 
@@ -120,6 +120,7 @@ It already contains its object. The time goes in the middle: 排了一个小时�
 | 你 好 ， 我 要 两 [份/家/顿] 牛 肉 和 一=un/a 碗 米饭 。 | Buenas, quiero dos órdenes de carne de res y un tazón de arroz. | Hi, I’d like two servings of beef and a bowl of rice. |
 | 医生 说 ， 一=un/a 天 三 顿 饭 要=hay_que/have_to 按时 吃 。 | El médico dice que hay que hacer las tres comidas a sus horas. | The doctor says to eat three meals a day at regular times. |
 | 晚会 上=en/on 要=ir_a/going_to 喝 啤酒 ， 他 买·了=completado/completed 两 打2 。 | Para la fiesta compró dos docenas de cervezas. | He bought two dozen beers for the party. |
+| ~ 弟弟 一=un/a 顿 能=puede/can 吃 三 份 快餐 。 | Mi hermano se come tres porciones de comida rápida de una sentada. | My brother can eat three orders of fast food in one sitting. |
 
 ## rule eating-as-a-group
 
@@ -278,7 +279,7 @@ A place can measure what fills it: 一桌子菜, 一房间人, 一地水. Here �
 
 ### en
 
-“No matter what, I have to….” What follows is what you’re set on doing. In the negative: 说什么也不…….
+“No matter what, I have to…” What follows is what you’re set on doing. In the negative: 说什么也不…….
 
 | text | es | en |
 | --- | --- | --- |
@@ -322,7 +323,7 @@ A place can measure what fills it: 一桌子菜, 一房间人, 一地水. Here �
 | --- | --- | --- |
 | 我 刚 到 中国 的 时候 ， 不 认识 菜单 上=en/on 的 字 ， 只好 随便 点2 。 | Recién llegado a China no entendía los menús, así que pedía al azar. | When I first came to China, I couldn’t read menus, so I just ordered at random. |
 | 有 一=un/a 天 ， 我 点2·了=completado/completed 三 个 菜 ， 估计 有 肉 、 有 鱼 、 有 饭 。 | Un día pedí tres platos; calculaba que habría carne, pescado y arroz. | One day I ordered three things. I figured I’d get meat, fish and rice. |
-| 等·了=completado/completed 一会儿 ， 来·了=completado/completed 三 碗 汤 。 | Al rato llegaron tres sopas. | A little later, three bowls of soup arrived. |
+| 等·了=completado/completed 一会儿 ， 来·了=completado/completed 三 碗 汤 。 | Al poco tiempo llegaron tres sopas. | A little later, three bowls of soup arrived. |
 | 旁边 的 先生 笑 了 ， 他 把 自己 的 饺子 给=a/to 了 我 一半 ， 我 给=a/to 了 他 一=un/a 碗 汤 。 | El señor de al lado se rio, me dio la mitad de sus empanadillas y yo le di una sopa. | The man next to me laughed. He gave me half his dumplings, and I gave him a bowl of soup. |
 | 那 顿 饭 ， 我 学·到=lograr/manage 了 两 个 词 ： “ 饺子 ” 和 “ 朋友 ” 。 | En esa comida aprendí dos palabras: «empanadilla» y «amigo». | At that meal I learned two words: “dumpling” and “friend.” |
 

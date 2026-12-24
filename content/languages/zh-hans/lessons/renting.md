@@ -78,7 +78,7 @@ You 付 the 房租 to the 房东. 付 is more formal than 给钱 and also works 
 | text | es | en |
 | --- | --- | --- |
 | 房东 说 每 个 月=mes/month 五 号 以前 要=hay_que/have_to [付/买/放] 房租 。 | La casera dice que la renta se paga antes del día cinco de cada mes. | The landlady says rent is due by the fifth of each month. |
-| 这里 的 房租 一=un/a 年 比 一=un/a 年 贵 。 | Aquí la renta sube año con año. | Rent here goes up every year. |
+| ~ 这里 的 房租 一=un/a 年 比 一=un/a 年 贵 。 | Aquí la renta sube año con año. | Rent here goes up every year. |
 
 ## rule rooms-and-openings
 
@@ -114,7 +114,7 @@ These are the parts of a home you’ll see in an ad. The ones with 房 or 厅 ar
 
 | text | es | en |
 | --- | --- | --- |
-| 我们 小区 [周围/以内/另外] 有 三 家 超市 ， 买 菜 很 方便 。 | Alrededor de nuestro conjunto hay tres supermercados; hacer el mandado es muy cómodo. | There are three supermarkets around our complex, so shopping is easy. |
+| 我们 小区 [周围/以内/另外] 有 三 家 超市 ， 买 菜 很 方便 。 | Alrededor de nuestro conjunto hay tres supermercados; hacer las compras es muy cómodo. | There are three supermarkets around our complex, so shopping is easy. |
 | 你 在 银行 对面 等 我 ， 我 马上 到 。 | Espérame enfrente del banco, ya casi llego. | Wait for me across from the bank. I’ll be right there. |
 | 请 把 你=tu/your 的 地址 发·给 我 ， 我 打车 过去 。 | Mándame tu dirección y voy en taxi. | Send me your address, and I’ll take a taxi over. |
 
@@ -152,7 +152,7 @@ It is a good thing: people, noise and fun, as at a market or a party. The opposi
 | text | es | en |
 | --- | --- | --- |
 | 过年 的 时候 ， 家 里=en/in 来·了=completado/completed 很 多 亲戚 ， 特别 [热闹/安静/仔细] 。 | En Año Nuevo vinieron muchos parientes y había un gran ambiente en casa. | Lots of relatives came for New Year, and the house was full of life. |
-| 这 条 街 白天 没有 人=gente/people ， 晚上 才 热闹 起来=empezar/start 。 | De día no hay nadie en esta calle; se anima hasta la noche. | This street is empty by day. It only comes alive at night. |
+| 这 条 街 白天 没有 人=gente/people ， 晚上 才 热闹 起来=empezar/start 。 | De día no hay nadie en esta calle; solo se anima de noche. | This street is empty by day. It only comes alive at night. |
 
 ## rule offering-tigong
 
@@ -256,7 +256,7 @@ Repetir la palabra con 是 en medio concede algo antes del pero: «barato sí es
 
 ### en
 
-Repeating a word around 是 grants a point before the “but”: “it’s cheap, all right, but…”.
+Repeating a word around 是 grants a point before the “but”: “it’s cheap, all right, but…”
 
 | text | es | en |
 | --- | --- | --- |

@@ -243,7 +243,7 @@ It means to win something of value and is more formal than 得到: 获得成功,
 | text | es | en |
 | --- | --- | --- |
 | 她 [获得/熟悉/填写]·了=completado/completed 去 北京 比赛 的 机会 。 | Consiguió la oportunidad de ir a competir a Beijing. | She earned the chance to compete in Beijing. |
-| 我们 班 获得·了=completado/completed 篮球 比赛 第-一 名 。 | Nuestro grupo quedó en primer lugar en el torneo de básquetbol. | Our class took first place in the basketball tournament. |
+| ~ 我们 班 获得·了=completado/completed 篮球 比赛 第-一 名 。 | Nuestro grupo quedó en primer lugar en el torneo de básquetbol. | Our class took first place in the basketball tournament. |
 
 ## rule on-time-in-time
 

@@ -35,7 +35,7 @@ review:
 | 汤 | tāng | sopa; caldo | soup | noun |  |
 | 盐 | yán | sal | salt | noun |  |
 | 油 | yóu | aceite; gasolina | oil; gas | noun |  |
-| 西红柿 | xīhóngshì | jitomate; tomate | tomato | noun |  |
+| 西红柿 | xīhóngshì | tomate | tomato | noun |  |
 | 汽水 | qì·shuǐ | refresco | soda | noun | 汽=gas/gas 水=agua/water |
 | 果汁 | guǒ·zhī | jugo | juice | noun | 果=fruta/fruit 汁=jugo/juice |
 | 酸奶 | suān·nǎi | yogur | yogurt | noun | 酸=agrio/sour 奶=leche/milk |
@@ -93,7 +93,7 @@ It covers both what your tongue tastes and what your nose smells. Say 味道很�
 
 ### en
 
-香 comes through the nose; 鲜 is the rich, savory taste of good broth or fresh fish. With 闻 you say 闻起来, “it smells…”.
+香 comes through the nose; 鲜 is the rich, savory taste of good broth or fresh fish. With 闻 you say 闻起来, “it smells…”
 
 | text | es | en |
 | --- | --- | --- |
@@ -154,7 +154,7 @@ It is food in general, for people or animals, and sounds written. At the table p
 | text | es | en |
 | --- | --- | --- |
 | 大熊猫 每 天 要=necesitar/need 吃 几·十 公斤 [食物/作业/家具] 。 | Un panda gigante come decenas de kilos de comida al día. | A giant panda eats dozens of kilos of food a day. |
-| 冰箱 里=en/in 的 食物 只2 够 吃 两 天 。 | La comida del refrigerador alcanza solo para dos días. | There’s only enough food in the fridge for two days. |
+| ~ 冰箱 里=en/in 的 食物 只2 够 吃 两 天 。 | La comida del refrigerador alcanza solo para dos días. | There’s only enough food in the fridge for two days. |
 
 ## rule cold-drinks
 
@@ -289,7 +289,7 @@ Entre el número y la medida caben 大 y 小 para exagerar: 一大口, 一小袋
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| mali | 李明 ， 你 来 尝·一·尝 我 做 的 西红柿 鸡蛋 汤 。 | Li Ming, ven a probar mi sopa de jitomate con huevo. | Li Ming, come and try my tomato and egg soup. |
+| mali | 李明 ， 你 来 尝·一·尝 我 做 的 西红柿 鸡蛋 汤 。 | Li Ming, ven a probar mi sopa de tomate con huevo. | Li Ming, come and try my tomato and egg soup. |
 | liming | 闻 起来=al/when 很 香 ！ 嗯 …… 味道 有点儿 …… 奇怪 。 | ¡Huele muy rico! Mmm… el sabor es un poco… raro. | It smells great! Hmm… it tastes a little… strange. |
 | mali | 咸 了 ？ | ¿Quedó salada? | Too salty? |
 | liming | 不 咸 ， 甜 的 。 你 放·了=completado/completed 什么 ？ | No, dulce. ¿Qué le pusiste? | Not salty. Sweet. What did you put in it? |
@@ -334,6 +334,6 @@ Entre el número y la medida caben 大 y 小 para exagerar: 一大口, 一小袋
 | --- | --- | --- |
 | 我 七 岁 的 时候 ， 第-一=primer/first 次 喝 爷爷 的 茶 。 | A los siete años probé por primera vez el té de mi abuelo. | I was seven when I first tried my grandpa’s tea. |
 | 闻·着 很 香 ， 我 就 喝·了=completado/completed 一 大 口 ， 啊 ， 苦 得3 我 差点儿 哭 了 ！ | Olía tan rico que le di un gran trago. ¡Ay, estaba tan amargo que por poco lloro! | It smelled wonderful, so I took a big gulp. Ugh! It was so bitter I nearly cried! |
-| 爷爷 笑·着 说 ： “ 别 急 ， 等 一会儿 。 ” | El abuelo dijo riendo: «No te apures, espera un poco». | Grandpa laughed and said, “Don’t rush. Give it a moment.” |
+| 爷爷 笑·着 说 ： “ 别 急 ， 等 一会儿 。 ” | El abuelo dijo riendo: «Tranquilo, espera un poco». | Grandpa laughed and said, “Don’t rush. Give it a moment.” |
 | 等·了=completado/completed 一会儿 ， 嘴 里=en/in 真 的 有 一点儿 甜 。 | Esperé, y de veras sentí algo dulce en la boca. | I waited, and sure enough, there was a little sweetness in my mouth. |
 | 他 说 ： “ 茶 是=es/is 先 苦 后 甜 ， 学习 也 是 。 ” 说·完 就 让 我 去 写 作业 。 | Me dijo: «El té es primero amargo y luego dulce, igual que el estudio». Y me mandó a hacer la tarea. | “Tea is bitter first and sweet after,” he said, “and so is studying.” Then he sent me off to do my homework. |

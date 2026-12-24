@@ -25,9 +25,9 @@ review:
 | --- | --- | --- | --- | --- | --- |
 | 今后 | jīn·hòu | de ahora en adelante | from now on | noun | 今=ahora/now 后=después/after |
 | 永远 | yǒng·yuǎn | para siempre; siempre | forever; always | adverb | 永=eterno/eternal 远=lejos/far |
-| 美好 | měi·hǎo | hermoso, feliz | wonderful, happy | adjective | 美=bello/beautiful 好=bueno/good |
+| 美好 | měi·hǎo | hermoso; feliz | wonderful; happy | adjective | 美=bello/beautiful 好=bueno/good |
 | +愿望 | yuànwàng | deseo | wish | noun |  |
-| +实现 | shíxiàn | cumplir, hacer realidad | come true, fulfill | verb |  |
+| +实现 | shíxiàn | cumplir; hacer realidad | come true; fulfill | verb |  |
 
 ## rule starting-today
 
@@ -134,8 +134,8 @@ At the end of a sentence it makes light of things: “that’s all,” “just d
 
 | text | es | en |
 | --- | --- | --- |
-| 有=tiene/has 问题 给=a/to 我 打 电话 [就是/结束/而且] 了 。 | Si tienes alguna duda, háblame y ya. | If you have any questions, just give me a call. |
-| 别 着急 ， 我 等 你 就是 了 。 | No te apures, yo te espero y ya. | No rush. I’ll just wait for you. |
+| 有=tiene/has 问题 给=a/to 我 打 电话 [就是/结束/而且] 了 。 | Si tienes alguna duda, llámame y ya. | If you have any questions, just give me a call. |
+| 别 着急 ， 我 等 你 就是 了 。 | Sin prisa, yo te espero y ya. | No rush. I’ll just wait for you. |
 
 ## rule how-sure-are-you
 

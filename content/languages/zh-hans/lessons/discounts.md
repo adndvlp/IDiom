@@ -77,7 +77,7 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 西红柿 太 多 ， 卖 不 完 ， 只好 [降价/值得/流行] 。 | Hay demasiado jitomate y no se vende todo; no queda más que bajarle el precio. | There are too many tomatoes to sell, so they have to cut the price. |
+| 西红柿 太 多 ， 卖 不 完 ， 只好 [降价/值得/流行] 。 | Hay demasiado tomate y no se vende todo; no queda más que bajarle el precio. | There are too many tomatoes to sell, so they have to cut the price. |
 | 这 家 店 的 衣服 不错 ， 价钱 也 合适 。 | La ropa de esta tienda es buena y el precio, razonable. | The clothes in this shop are nice, and the prices are reasonable. |
 | 这 张2 画 ， 有 人=gente/people 愿意 出 高价 买 ， 他 就 是 不 卖 。 | Hay quien pagaría una fortuna por ese cuadro, pero él no lo vende por nada. | Someone’s willing to pay a high price for that painting, but he just won’t sell it. |
 | 有的 人=gente/people 低价 买 进来 ， 再=luego/then 高价 卖 出去 。 | Hay quien compra barato y luego revende caro. | Some people buy low and then sell high. |
@@ -240,7 +240,7 @@ Se concede algo y se pone el pero: «caro es, pero…». Tras 就是 o 不过 va
 
 ### en
 
-You grant one point and then object: “it’s nice, all right, but….” The objection follows 就是 or 不过.
+You grant one point and then object: “it’s nice, all right, but…” The objection follows 就是 or 不过.
 
 | text | es | en |
 | --- | --- | --- |
@@ -280,7 +280,7 @@ It says there is more than enough: 有的是时间, “we have all the time in t
 
 | text | es | en |
 | --- | --- | --- |
-| 别 着急 ， 我们 有的=haber/have [是/有/会]=de_sobra/plenty 时间 。 | No te apures, tenemos tiempo de sobra. | No hurry. We’ve got plenty of time. |
+| 别 着急 ， 我们 有的=haber/have [是/有/会]=de_sobra/plenty 时间 。 | Tranquilo, tenemos tiempo de sobra. | No hurry. We’ve got plenty of time. |
 | 好看 的 衣服 有的=haber/have 是=de_sobra/plenty ， 不 一定 要=hay_que/have_to 买 这 件 。 | Ropa bonita hay de sobra; no tiene por qué ser esta. | There are plenty of nice clothes. It doesn’t have to be this one. |
 
 ## dialogue seventy-percent-off

@@ -29,7 +29,7 @@ review:
 | 视频 | shìpín | video | video | noun |  |
 | 短信 | duǎn·xìn | mensaje de texto | text message | noun | 短=corto/short 信=mensaje/message |
 | 消息 | xiāoxi | mensaje; noticia | message; news | noun |  |
-| 转发 | zhuǎn·fā | reenviar, compartir | forward, share | verb | 转=pasar/pass_on 发=enviar/send |
+| 转发 | zhuǎn·fā | reenviar; compartir | forward; share | verb | 转=pasar/pass_on 发=enviar/send |
 | 获取 | huò·qǔ | obtener | obtain | verb | 获=lograr/gain 取=tomar/take |
 | 假2 | jiǎ | falso | fake | adjective |  |
 | 怀疑 | huáiyí | dudar; sospechar | doubt; suspect | verb |  |
@@ -38,11 +38,11 @@ review:
 | 播放 | bō·fàng | reproducir; transmitir | play; broadcast | verb | 播=transmitir/broadcast 放=poner/play |
 | 收听 | shōu·tīng | escuchar una transmisión | listen in | verb | 收=recibir/receive 听=escuchar/listen |
 | 广播 | guǎng·bō | radio; anuncio por altavoz | radio; announcement | noun | 广=amplio/wide 播=transmitir/broadcast |
-| 看法 | kàn·fǎ | opinión | view, opinion | noun | 看=ver/see 法=manera/way |
+| 看法 | kàn·fǎ | opinión | view; opinion | noun | 看=ver/see 法=manera/way |
 | 会员 | huì·yuán | socio | member | noun | 会=asociación/association 员=miembro/member |
 | 收费 | shōu·fèi | cobrar | charge a fee | verb | 收=recibir/receive 费=cuota/fee |
 | 加入 | jiā·rù | unirse a | join | verb | 加=sumar/add 入=entrar/enter |
-| 通 | tōng | comunicar, estar libre | get through, be open | verb |  |
+| 通 | tōng | comunicar; estar libre | get through; be open | verb |  |
 
 ## rule pages-and-addresses
 
@@ -277,7 +277,7 @@ It is to become part of a group: 加入球队. For an activity, use 参加: 参�
 | text | es | en |
 | --- | --- | --- |
 | 欢迎 你 [加入/进行/通过] 我们 的 球队 ！ | ¡Bienvenido a nuestro equipo! | Welcome to our team! |
-| 今年 ， 书店 的 会员 增加 了 一半 。 | Este año los socios de la librería aumentaron en la mitad. | This year, the bookshop’s membership grew by half. |
+| 今年 ， 书店 的 会员 增加 了 一半 。 | Este año los socios de la librería aumentaron un cincuenta por ciento. | This year, the bookshop’s membership grew by half. |
 
 ## rule getting-through
 
@@ -294,7 +294,7 @@ It’s when something gets through: roads, water, the internet, calls. After 打
 
 | text | es | en |
 | --- | --- | --- |
-| 我 给=a/to 他 打·了=completado/completed 三 次 电话 ， 都 没 打·[通/见/住] 。 | Le hablé tres veces y no entró la llamada. | I called him three times but couldn’t get through. |
+| 我 给=a/to 他 打·了=completado/completed 三 次 电话 ， 都 没 打·[通/见/住] 。 | Lo llamé tres veces y no entró la llamada. | I called him three times but couldn’t get through. |
 | 路 通 了 以后 ， 山 里=en/in 的 水果 一=un/a 天 就 能=puede/can 到=hasta/to 上海 。 | Desde que abrieron el camino, la fruta de la sierra llega a Shanghái en un día. | Now that the road is open, fruit from the mountains can reach Shanghai in a day. |
 | ~ 这 条 路 通 火车 站 。 | Este camino lleva a la estación de trenes. | This road leads to the train station. |
 

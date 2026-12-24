@@ -78,7 +78,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 他 第-一=primer/first 次 [约会/加班/体检] 就 迟到 了 ， 还=además/also 忘·了=completado/completed 对方 的 名字 。 | En su primera cita llegó tarde, y encima olvidó el nombre de ella. | He was late to his very first date, and he forgot her name too. |
-| 我们 想 邀请 您 参加 下=próximo/next 周 的 晚会 。 | Queremos invitarlo a la gala de la próxima semana. | We’d like to invite you to next week’s gala. |
+| ~ 我们 想 邀请 您 参加 下=próximo/next 周 的 晚会 。 | Queremos invitarlo a la gala de la próxima semana. | We’d like to invite you to next week’s gala. |
 
 ## rule touched-or-thrilled
 
@@ -188,7 +188,7 @@ The cause can go with 让: 让我吃惊. It splits: 吃了一惊.
 | --- | --- | --- |
 | 山 上=en/on 有=hay/there_is 一 [片/辆/顿] 草地 ， 晚上 可以 在=en/at 那儿 看 星星 。 | En la montaña hay un prado desde donde de noche se ven las estrellas. | There’s a meadow up on the mountain where you can watch the stars at night. |
 | 这 种 药 一=un/a 天 吃 三 次 ， 每 次 两 片 。 | De esta medicina se toman dos pastillas, tres veces al día. | Take two tablets of this medicine three times a day. |
-| 别人 约会 送 鲜花 ， 他 送·了=completado/completed 三 斤 西红柿 。 | Otros llevan flores a una cita; él llevó kilo y medio de jitomates. | Other people bring flowers on a date. He brought three pounds of tomatoes. |
+| 别人 约会 送 鲜花 ， 他 送·了=completado/completed 三 斤 西红柿 。 | Otros llevan flores a una cita; él llevó kilo y medio de tomates. | Other people bring flowers on a date. He brought three pounds of tomatoes. |
 
 ## rule on-purpose
 
@@ -237,7 +237,7 @@ Pregunta algo que cuesta creer: «¿acaso…?», «¿no me digas que…?».
 
 ### en
 
-It asks about something hard to believe: “Could it be…?” “Don’t tell me…?”
+It asks about something hard to believe: “Could it be…” “Don’t tell me…”
 
 | text | es | en |
 | --- | --- | --- |

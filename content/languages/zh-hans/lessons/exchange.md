@@ -24,20 +24,20 @@ review:
 | text | reading | es | en | pos | parts |
 | --- | --- | --- | --- | --- | --- |
 | 国际 | guó·jì | internacional | international | adjective | 国=país/country 际=entre/between |
-| 交流 | jiāo·liú | intercambiar; intercambio | exchange, share | verb | 交=cruzarse/cross 流=fluir/flow |
-| 举办 | jǔ·bàn | organizar | host, hold | verb | 举=alzar/raise 办=hacer/do |
-| 大赛 | dà·sài | gran concurso | contest, tournament | noun | 大=grande/big 赛=competencia/match |
-| 赢得 | yíng·dé | ganar, ganarse | win, earn | verb | 赢=ganar/win 得=obtener/get |
+| 交流 | jiāo·liú | intercambiar; intercambio | exchange; share | verb | 交=cruzarse/cross 流=fluir/flow |
+| 举办 | jǔ·bàn | organizar | host; hold | verb | 举=alzar/raise 办=hacer/do |
+| 大赛 | dà·sài | gran concurso | contest; tournament | noun | 大=grande/big 赛=competencia/match |
+| 赢得 | yíng·dé | ganar; ganarse | win; earn | verb | 赢=ganar/win 得=obtener/get |
 | 获奖 | huò·jiǎng | recibir un premio | win an award | verb | 获=obtener/obtain 奖=premio/prize |
 | 暑假 | shǔ·jià | vacaciones de verano | summer break | noun | 暑=calor/heat 假=vacaciones/holiday |
 | 寒假 | hán·jià | vacaciones de invierno | winter break | noun | 寒=frío/cold 假=vacaciones/holiday |
 | 等2 | děng | etcétera | and so on, etc. | particle |  |
-| 组 | zǔ | grupo, equipo | group, team | noun |  |
+| 组 | zǔ | grupo; equipo | group; team | noun |  |
 | 此次 | cǐ cì | esta vez, este (formal) | this (formal) | pronoun | 此=este/this 次=vez/time |
 | 能否 | néng fǒu | se puede o no (formal) | whether one can (formal) | auxiliary | 能=poder/can 否=no/not |
-| 主意 | zhǔyi | idea, ocurrencia | idea | noun |  |
-| 查看 | chá·kàn | revisar, consultar | check, look over | verb | 查=revisar/check 看=ver/look |
-| 查找 | chá·zhǎo | buscar | search for, look up | verb | 查=revisar/check 找=buscar/look_for |
+| 主意 | zhǔyi | idea; ocurrencia | idea | noun |  |
+| 查看 | chá·kàn | revisar; consultar | check; look over | verb | 查=revisar/check 看=ver/look |
+| 查找 | chá·zhǎo | buscar | search for; look up | verb | 查=revisar/check 找=buscar/look_for |
 | +演讲 | yǎnjiǎng | dar un discurso; discurso | give a speech; speech | verb |  |
 | 巴黎 | Bālí | París | Paris | proper-noun |  |
 
@@ -265,7 +265,7 @@ It’s an idea for solving something: 好主意, 出主意, “to come up with a
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| mali | 安娜 ！ 你 怎么=por_qué/how_come 回来 了 ？ 不 是=es/is 刚 放 寒假 吗 ？ | ¡Anna! ¿Cómo que volviste? ¿Qué no acaban de empezar las vacaciones de invierno? | Anna! What are you doing back here? Didn’t winter break just start? |
+| mali | 安娜 ！ 你 怎么=por_qué/how_come 回来 了 ？ 不 是=es/is 刚 放 寒假 吗 ？ | ¡Anna! ¿Cómo que volviste? ¿No acaban de empezar las vacaciones de invierno? | Anna! What are you doing back here? Didn’t winter break just start? |
 | anna | 巴黎 和 北京 是=son/are 友好 城市 ， 每 年 都 举办 学生 交流 活动 。 今年 我 带 队 ， 要=ir_a/going_to 住 两 个 月 ！ | París y Beijing son ciudades hermanas y cada año organizan un intercambio de estudiantes. ¡Este año vengo yo a cargo, y por dos meses! | Paris and Beijing are sister cities, and they hold a student exchange every year. This year I’m in charge, and we’re here for two months! |
 | mali | 太 棒 了 ！ 你们=su/your 组 有=tiene/has 多少 人=personas/people ？ | ¡Genial! ¿Cuántos son en tu grupo? | That’s awesome! How many people are in your group? |
 | anna | 十·二 个 。 一=en_cuanto/as_soon_as 下 飞机 ， 他们 就 问 了 我 一=un/a 个 问题 。 | Doce. Apenas bajaron del avión, me hicieron una pregunta. | Twelve. As soon as they got off the plane, they asked me a question. |

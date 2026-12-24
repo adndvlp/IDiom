@@ -58,7 +58,7 @@ La persona o el lugar va con 对: 我对他的印象, «la impresión que tengo 
 
 ### en
 
-The person or place goes with 对: 我对他的印象, “my impression of him”. 第一印象 is a first impression.
+The person or place goes with 对: 我对他的印象, “my impression of him.” 第一印象 is a first impression.
 
 | text | es | en |
 | --- | --- | --- |
@@ -76,7 +76,7 @@ The person or place goes with 对: 我对他的印象, “my impression of him�
 
 ### en
 
-性格 is what someone is like. It goes before the quality, without 是: 她性格很活泼, “she’s very lively”.
+性格 is what someone is like. It goes before the quality, without 是: 她性格很活泼, “she’s very lively.”
 
 | text | es | en |
 | --- | --- | --- |
@@ -118,7 +118,7 @@ Clothes and shoes go with 穿. Glasses, watches and things for the head or hands
 | text | es | en |
 | --- | --- | --- |
 | 他 [戴/穿/骑]·着 一=un/a 块 很 旧 的 手表 。 | Lleva un reloj muy viejo. | He’s wearing a very old watch. |
-| 奶奶 看=leer/read 报纸 的 时候 才 戴 眼镜 。 | Mi abuela solo se pone los lentes para leer el periódico. | Grandma only puts on her glasses to read the paper. |
+| ~ 奶奶 看=leer/read 报纸 的 时候 才 戴 眼镜 。 | Mi abuela solo se pone los lentes para leer el periódico. | Grandma only puts on her glasses to read the paper. |
 
 ## rule young-people
 
@@ -149,7 +149,7 @@ Older people use these words warmly for a young man or woman. Young people say �
 
 ### en
 
-脾气 is how someone reacts: 脾气好, “easygoing”; 脾气不好, “quick to get angry”. 发脾气 is to lose your temper.
+脾气 is how someone reacts: 脾气好, “easygoing”; 脾气不好, “quick to get angry.” 发脾气 is to lose your temper.
 
 | text | es | en |
 | --- | --- | --- |
@@ -167,7 +167,7 @@ Sirven para personas y para cosas. Se construyen con 是: 他的优点是……,
 
 ### en
 
-They work for people and things. They are followed by 是: 他的优点是……, “his strength is…”.
+They work for people and things. They are followed by 是: 他的优点是……, “his strength is…”
 
 | text | es | en |
 | --- | --- | --- |
@@ -186,7 +186,7 @@ Es nombre y cualidad: 有耐心, «tener paciencia»; 很耐心, «muy paciente�
 
 ### en
 
-It is a noun and a quality: 有耐心, “have patience”; 很耐心, “very patient”. The person goes with 对: 对孩子很有耐心.
+It is a noun and a quality: 有耐心, “have patience”; 很耐心, “very patient.” The person goes with 对: 对孩子很有耐心.
 
 | text | es | en |
 | --- | --- | --- |
@@ -204,7 +204,7 @@ It is a noun and a quality: 有耐心, “have patience”; 很耐心, “very p
 
 ### en
 
-……的样子 is the look someone has: 很累的样子. 看样子, at the start, means “by the look of it”.
+……的样子 is the look someone has: 很累的样子. 看样子, at the start, means “by the look of it.”
 
 | text | es | en |
 | --- | --- | --- |
@@ -222,7 +222,7 @@ Con 长得 se describe la cara: 长得很帅, «es guapo». 帅 se dice de hombr
 
 ### en
 
-长得 describes someone’s looks: 长得很帅, “he’s handsome”. 帅 is for men; for a woman, use 漂亮.
+长得 describes someone’s looks: 长得很帅, “he’s handsome.” 帅 is for men; for a woman, use 漂亮.
 
 | text | es | en |
 | --- | --- | --- |
@@ -270,7 +270,7 @@ It is 有 in careful writing. What follows is not a physical thing: a history, a
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| mali | 李明 ， 你 跟 陈月 见面 半 年 了 ， 她 性格 怎么样 ？ | Li Ming, llevas medio año saliendo con Chen Yue. ¿Cómo es? | Li Ming, you’ve been seeing Chen Yue for six months. What’s she like? |
+| mali | 李明 ， 你 跟 陈月 在=en/at 一起 半 年 了 ， 她 性格 怎么样 ？ | Li Ming, llevas medio año saliendo con Chen Yue. ¿Cómo es? | Li Ming, you’ve been seeing Chen Yue for six months. What’s she like? |
 | liming | 活泼 、 幽默 ， 长2 得 也 好看 。 她 的 优点 太 多 了 ！ | Alegre, graciosa y además bonita. ¡Tiene demasiadas virtudes! | Lively, funny, and pretty too. She has so many good points! |
 | dawei | 有 没有=o_no/or_not 缺点 ？ | ¿Y algún defecto? | Any flaws? |
 | liming | 嗯 …… 有 一=un/a 个 。 她 太 诚实 了 。 | Mmm… sí, uno. Es demasiado sincera. | Hmm… there is one. She’s too honest. |

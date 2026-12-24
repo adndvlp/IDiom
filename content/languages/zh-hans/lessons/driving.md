@@ -27,10 +27,10 @@ review:
 | 公路 | gōng·lù | carretera | highway; road | noun | 公=público/public 路=camino/road |
 | 高速 | gāo·sù | de alta velocidad | high-speed | adjective | 高=alto/high 速=velocidad/speed |
 | 交通 | jiāotōng | tránsito; transporte | traffic; transportation | noun |  |
-| 堵车 | dǔ·chē | haber embotellamiento | be stuck in traffic | verb | 堵=tapar/block 车=carro/car |
+| 堵车 | dǔ·chē | haber embotellamiento | be stuck in traffic | verb | 堵=tapar/block 车=coche/car |
 | 停 | tíng | parar; detenerse | stop; park | verb |  |
 | 交警 | jiāo·jǐng | agente de tránsito | traffic police | noun | 交=tránsito/traffic 警=policía/police |
-| 车速 | chē·sù | velocidad del vehículo | driving speed | noun | 车=carro/car 速=velocidad/speed |
+| 车速 | chē·sù | velocidad del vehículo | driving speed | noun | 车=coche/car 速=velocidad/speed |
 | 公里 | gōnglǐ | kilómetro | kilometer | classifier |  |
 | 超过 | chāo·guò | pasar de; rebasar | exceed; overtake | verb | 超=superar/surpass 过=pasar/pass |
 | 十字路口 | shí·zì lù·kǒu | cruce; intersección | intersection | noun | 十=diez/ten 字=carácter/character 路=camino/road 口=boca/mouth |
@@ -61,7 +61,7 @@ A 公路 links towns; a 高速公路 is an expressway, 高速 for short. 道路 
 | --- | --- | --- |
 | 走 高速 [公路/桥/大厅] 比较 快 ， 不过 要=hay_que/have_to 付 钱 。 | Por la autopista es más rápido, pero hay que pagar. | The expressway is faster, but there’s a toll. |
 | 那 条 小 公路 旁边 都 是=son/are 花 。 | A la orilla de esa carretera hay flores por todos lados. | That little road is lined with flowers. |
-| 为了 大家 的 安全 ， 请 不要 在=en/at 道路 上=en/on 踢 球 。 | Por la seguridad de todos, no jueguen futbol en la vía pública. | For everyone’s safety, please don’t play ball in the road. |
+| 为了 大家 的 安全 ， 请 不要 在=en/at 道路 上=en/on 踢 球 。 | Por la seguridad de todos, no jueguen fútbol en la vía pública. | For everyone’s safety, please don’t play ball in the road. |
 
 ## rule traffic-jams
 
@@ -98,8 +98,8 @@ A 公路 links towns; a 高速公路 is an expressway, 高速 for short. 道路 
 | text | es | en |
 | --- | --- | --- |
 | 雨 [停/修/转] 了 ， 我们 走 吧 。 | Ya paró de llover, vámonos. | The rain’s stopped. Let’s go. |
-| 交警 让=hacer_que/make 那 辆 红色 的 车 停 下来 。 | El agente de tránsito hizo parar al carro rojo. | The traffic officer had the red car pull over. |
-| 你 的 车 停 在=en/at 哪儿 了 ？ | ¿Dónde dejaste estacionado el carro? | Where did you park? |
+| 交警 让=hacer_que/make 那 辆 红色 的 车 停 下来 。 | El agente de tránsito hizo parar al coche rojo. | The traffic officer had the red car pull over. |
+| 你 的 车 停 在=en/at 哪儿 了 ？ | ¿Dónde dejaste estacionado el coche? | Where did you park? |
 
 ## rule speed-and-limits
 
@@ -165,7 +165,7 @@ To turn, say 往左转 or 左转. 信号 covers traffic lights and phones: 没�
 
 ### es
 
-电动车 suele ser la moto o la bici eléctrica, aunque también se dice del carro.
+电动车 suele ser la moto o la bici eléctrica, aunque también se dice del coche.
 
 ### en
 
@@ -188,7 +188,7 @@ Dice qué pasa si no se hace lo primero. A veces lo primero lleva 要是 o 除�
 
 ### en
 
-It says what happens if the first part isn’t done.
+It says what happens if the first part isn’t done. That part may start with 要是 or 除非.
 
 | text | es | en |
 | --- | --- | --- |
@@ -221,12 +221,12 @@ Besides “be afraid,” as an adverb it works like 恐怕: “I think,” “I�
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| liming | 大卫 ， 你 看=a_ver/see 地图 ， 到·了=completado/completed 十字路口 往 左 还是 往 右 ？ | David, checa el mapa: ¿en el cruce, a la izquierda o a la derecha? | David, check the map. Left or right at the intersection? |
+| liming | 大卫 ， 你 看=a_ver/see 地图 ， 到·了=completado/completed 十字路口 往 左 还是 往 右 ？ | David, fíjate en el mapa: ¿en el cruce, a la izquierda o a la derecha? | David, check the map. Left or right at the intersection? |
 | dawei | 往 左 …… 不 对 ， 往 右 …… 对不起 ， 我 上 下 看 错 了 。 | A la izquierda… no, a la derecha… Perdón, tenía el mapa de cabeza. | Left… no, right… Sorry, I had the map upside down. |
-| liming | 快 说 ， 后面 的 车 都 在=está/is 等 我 ！ | ¡Rápido, los carros de atrás me están esperando! | Hurry up, all the cars behind me are waiting! |
+| liming | 快 说 ， 后面 的 车 都 在=está/is 等 我 ！ | ¡Rápido, los coches de atrás me están esperando! | Hurry up, all the cars behind me are waiting! |
 | dawei | 往 右 转 ， 过 桥 ， 再=luego/then 开 三 公里 。 | A la derecha, cruza el puente y sigue tres kilómetros. | Turn right, cross the bridge, and keep going for three kilometers. |
-| chen | 前方 没有 桥 ， 只2 有=hay/there_is 十 几 只 羊 。 | Ahí adelante no hay puente, solo unos diez borregos. | There’s no bridge ahead, just a dozen or so sheep. |
-| dawei | 奇怪 ， 地图 上=en/on 没有 羊 啊 。 | Qué raro, en el mapa no salen los borregos. | That’s weird. The sheep aren’t on the map. |
+| chen | 前方 没有 桥 ， 只2 有=hay/there_is 十 几 只 羊 。 | Ahí adelante no hay puente, solo unas diez ovejas. | There’s no bridge ahead, just a dozen or so sheep. |
+| dawei | 奇怪 ， 地图 上=en/on 没有 羊 啊 。 | Qué raro, en el mapa no salen las ovejas. | That’s weird. The sheep aren’t on the map. |
 | liming | 大卫 ， 这 是=es/is 哪 年 的 地图 ？ | David, ¿de qué año es ese mapa? | David, what year is that map from? |
 | dawei | 张 爷爷 送 给=a/to 我 的=énfasis/emphasis …… 一 九 六 二 年 。 | Me lo regaló el abuelo Zhang… Es de 1962. | Grandpa Zhang gave it to me… It’s from 1962. |
 
@@ -267,9 +267,9 @@ Besides “be afraid,” as an adverb it works like 恐怕: “I think,” “I�
 
 | text | es | en |
 | --- | --- | --- |
-| 上=pasado/last 个 周末 ， 高速 上=en/on 堵车 ， 车 停·了=completado/completed 四 个 小时 。 | El fin de semana pasado hubo un embotellamiento y los carros estuvieron cuatro horas parados en la autopista. | Last weekend there was a traffic jam on the expressway, and cars sat there for four hours. |
-| 有 一=un/a 辆 车 里=en/in 坐·着 一 对=pareja/pair 要=ir_a/going_to 结婚 的 年轻 人=gente/people 。 | En uno de los carros iba una pareja de jóvenes que estaba por casarse. | In one of the cars was a young couple on their way to get married. |
+| 上=pasado/last 个 周末 ， 高速 上=en/on 堵车 ， 车 停·了=completado/completed 四 个 小时 。 | El fin de semana pasado hubo un embotellamiento y los coches estuvieron cuatro horas parados en la autopista. | Last weekend there was a traffic jam on the expressway, and cars sat there for four hours. |
+| 有 一=un/a 辆 车 里=en/in 坐·着 一 对=pareja/pair 要=ir_a/going_to 结婚 的 年轻 人=gente/people 。 | En uno de los coches iba una pareja de jóvenes que estaba por casarse. | In one of the cars was a young couple on their way to get married. |
 | 距离 酒店 还=todavía/still 有=hay/there_is 六·十 公里 ， 怕 是=énfasis/emphasis 赶 不 上 了 。 | Faltaban sesenta kilómetros para el hotel y ya no iban a llegar. | They were still sixty kilometers from the hotel, and there was no way they’d make it. |
-| 旁边 车 里=en/in 的 人=gente/people 知道 以后 ， 有的 送·来 水果 ， 有的 打开 了 音乐 。 | Al enterarse, la gente de los otros carros llevó fruta y puso música. | When people in the other cars heard, some brought fruit and others turned on music. |
+| 旁边 车 里=en/in 的 人=gente/people 知道 以后 ， 有的 送·来 水果 ， 有的 打开 了 音乐 。 | Al enterarse, la gente de los otros coches llevó fruta y puso música. | When people in the other cars heard, some brought fruit and others turned on music. |
 | 交警 也 来 了 ， 他 说 ： “ 今天 这里 可以 停车 ， 也 可以 跳舞 。 ” | También llegó un agente de tránsito, que dijo: «Hoy aquí se permite estacionarse y también bailar». | Then a traffic officer showed up and said, “Today, parking is allowed here. So is dancing.” |
 | 他们 就 在=en/at 高速 公路 上=en/on 结婚 了 ， 客人 比 原来 多·了=completado/completed 三 百 个 。 | Así que se casaron en plena autopista, con trescientos invitados más de lo previsto. | So they got married right there on the expressway, with three hundred more guests than planned. |

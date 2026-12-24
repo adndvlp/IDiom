@@ -25,16 +25,16 @@ review:
 | --- | --- | --- | --- | --- | --- |
 | 毕业 | bì·yè | graduarse | graduate | verb | 毕=terminar/finish 业=estudios/studies |
 | 毕业生 | bì·yè·shēng | graduado | graduate | noun | 毕=terminar/finish 业=estudios/studies 生=estudiante/student |
-| 入学 | rù·xué | entrar a la escuela | start school, enroll | verb | 入=entrar/enter 学=estudios/studies |
+| 入学 | rù·xué | entrar a la escuela | start school; enroll | verb | 入=entrar/enter 学=estudios/studies |
 | 高考 | gāo·kǎo | examen nacional de ingreso a la universidad | national college entrance exam | noun | 高=alto/high 考=examen/exam |
 | 师生 | shī·shēng | maestros y alumnos | teachers and students | noun | 师=maestro/teacher 生=estudiante/student |
 | 难忘 | nán·wàng | inolvidable | unforgettable | verb | 难=difícil/hard 忘=olvidar/forget |
 | 迟 | chí | tarde | late | adjective |  |
-| 定 | dìng | fijar, decidir | set, decide | verb |  |
-| 帽子 | màozi | gorro, sombrero | hat, cap | noun |  |
+| 定 | dìng | fijar; decidir | set; decide | verb |  |
+| 帽子 | màozi | gorro; sombrero | hat; cap | noun |  |
 | 皮鞋 | pí·xié | zapatos de piel | leather shoes | noun | 皮=piel/leather 鞋=zapato/shoe |
 | +典礼 | diǎnlǐ | ceremonia | ceremony | noun |  |
-| +说不定 | shuōbudìng | a lo mejor, quién sabe si | maybe, perhaps | adverb |  |
+| +说不定 | shuōbudìng | a lo mejor; quién sabe si | maybe; perhaps | adverb |  |
 
 ## rule to-graduate
 
@@ -195,7 +195,7 @@ It’s a conversational 也许: something might well happen. It goes before the 
 
 | text | es | en |
 | --- | --- | --- |
-| 带·上 伞 吧 ， [说不定/不得不/来不及] 一会儿 要=ir_a/going_to 下雨 。 | Llévate el paraguas, a lo mejor al rato llueve. | Take an umbrella. It might rain later. |
+| 带·上 伞 吧 ， [说不定/不得不/来不及] 一会儿 要=ir_a/going_to 下雨 。 | Llévate el paraguas, a lo mejor llueve más tarde. | Take an umbrella. It might rain later. |
 | 他 没 接 电话 ， 说不定 还=todavía/still 在=en/at 睡·觉 呢=énfasis/emphasis 。 | No contestó el teléfono; a lo mejor sigue dormido. | He didn’t answer his phone. Maybe he’s still asleep. |
 
 ## rule two-different-things

@@ -26,22 +26,22 @@ review:
 | +成语 | chéngyǔ | dicho de cuatro caracteres | four-character idiom | noun |  |
 | +蛇 | shé | serpiente | snake | noun |  |
 | 之 | zhī | de; partícula clásica | of; classical particle | particle |  |
-| 者 | zhě | el que, persona que | one who | particle |  |
-| 与 | yǔ | y, con | and, with | conjunction |  |
-| 此 | cǐ | este, esto | this | pronoun |  |
-| 自 | zì | desde, de | from | adposition |  |
-| 无 | wú | sin, no haber | without, have no | verb |  |
+| 者 | zhě | el que; persona que | one who | particle |  |
+| 与 | yǔ | y; con | and; with | conjunction |  |
+| 此 | cǐ | este; esto | this | pronoun |  |
+| 自 | zì | desde; de | from | adposition |  |
+| 无 | wú | sin; no haber | without; have no | verb |  |
 | 指 | zhǐ | señalar; referirse a | point at; refer to | verb |  |
-| 指出 | zhǐ·chū | señalar, hacer notar | point out | verb | 指=señalar/point 出=sacar/out |
+| 指出 | zhǐ·chū | señalar; hacer notar | point out | verb | 指=señalar/point 出=sacar/out |
 | 例子 | lìzi | ejemplo | example | noun |  |
 | 举例 | jǔ·lì | poner un ejemplo | give an example | verb | 举=levantar/raise 例=ejemplo/example |
 | 例如 | lì·rú | por ejemplo | for example | verb | 例=ejemplo/example 如=como/like |
 | 区别 | qūbié | diferencia; distinguir | difference; distinguish | noun |  |
-| 最终 | zuìzhōng | al final, por fin | in the end, final | noun |  |
+| 最终 | zuìzhōng | al final; por fin | in the end; final | noun |  |
 | 算 | suàn | calcular; contar como | calculate; count as | verb |  |
 | 满 | mǎn | lleno; cumplir | full; reach | adjective |  |
-| 加上 | jiā·shàng | más, sumado a que | plus, on top of that | conjunction | 加=sumar/add 上=encima/on |
-| 道 | dào | platillo o ejercicio; camino | dish or problem; way | classifier |  |
+| 加上 | jiā·shàng | más; sumado a que | plus; on top of that | conjunction | 加=sumar/add 上=encima/on |
+| 道 | dào | plato o ejercicio; camino | dish or problem; way | classifier |  |
 | 底 | dǐ | fondo; fin de un periodo | bottom; end of a period | noun |  |
 | 孔子 | Kǒngzǐ | Confucio | Confucius | proper-noun |  |
 | 老子 | Lǎozǐ | Laozi | Laozi | proper-noun |  |
@@ -143,7 +143,7 @@ It’s the 从 of written texts. After 来 it gives the origin: 来自. Before a
 
 ### es
 
-Es 没有 en etiquetas y dichos: 无糖 «sin azúcar». Repetido, 无……无…… niega dos cosas de un jalón.
+Es 没有 en etiquetas y dichos: 无糖 «sin azúcar». Repetido, 无……无…… niega dos cosas a la vez.
 
 ### en
 
@@ -292,7 +292,7 @@ It adds another reason or amount to the one before. Between two clauses it’s �
 
 ### es
 
-Cuenta platillos y ejercicios. Como nombre es «camino»: el 道 de Laozi es el camino por el que va todo.
+Cuenta platos y ejercicios. Como nombre es «camino»: el 道 de Laozi es el camino por el que va todo.
 
 ### en
 
@@ -301,7 +301,7 @@ It counts dishes and exam problems. As a noun it’s “way”: Laozi’s 道 is
 | text | es | en |
 | --- | --- | --- |
 | 最后 一=una/a [道/首/期] 题 太 难 了 ， 谁 都=nadie/nobody 没 做·出来 。 | El último problema era dificilísimo: nadie lo resolvió. | The last problem was so hard that nobody could solve it. |
-| 今天 我 做 两 道 菜 ， 你 做 一=una/a 道 汤 。 | Hoy yo hago dos platillos y tú, una sopa. | Today I’ll make two dishes, and you make a soup. |
+| 今天 我 做 两 道 菜 ， 你 做 一=una/a 道 汤 。 | Hoy yo hago dos platos y tú, una sopa. | Today I’ll make two dishes, and you make a soup. |
 
 ## rule the-very-bottom
 

@@ -28,18 +28,18 @@ review:
 | 南部 | nán·bù | la parte sur | the southern part | noun | 南=sur/south 部=parte/part |
 | 北部 | běi·bù | la parte norte | the northern part | noun | 北=norte/north 部=parte/part |
 | 省 | shěng | provincia | province | noun |  |
-| 市区 | shì·qū | zona urbana | city proper, urban area | noun | 市=ciudad/city 区=zona/area |
+| 市区 | shì·qū | zona urbana | city proper; urban area | noun | 市=ciudad/city 区=zona/area |
 | 区 | qū | distrito; zona | district; area | noun |  |
 | 街道 | jiēdào | calle | street | noun |  |
-| 农村 | nóng·cūn | el campo, zona rural | countryside | noun | 农=agricultura/farming 村=pueblo/village |
-| 村 | cūn | pueblo, aldea | village | noun |  |
+| 农村 | nóng·cūn | el campo; zona rural | countryside | noun | 农=agricultura/farming 村=pueblo/village |
+| 村 | cūn | pueblo; aldea | village | noun |  |
 | 家乡 | jiāxiāng | lugar natal | hometown | noun |  |
-| 民族 | mínzú | pueblo, etnia | ethnic group, people | noun |  |
+| 民族 | mínzú | pueblo; etnia | ethnic group; people | noun |  |
 | +少数民族 | shǎo·shù·mín·zú | minoría étnica | ethnic minority | noun | 少=poco/few 数=número/number 民=gente/people 族=grupo/group |
 | 分为 | fēn·wéi | dividirse en | be divided into | verb | 分=dividir/divide 为=ser/be |
 | 之间 | zhī·jiān | entre | between | noun | 之=de/of 间=entre/between |
-| 之中 | zhī·zhōng | entre, dentro de | among, in | noun | 之=de/of 中=dentro/within |
-| 其中 | qí·zhōng | de los cuales, entre ellos | of which, among them | noun | 其=eso/that 中=dentro/within |
+| 之中 | zhī·zhōng | entre; dentro de | among; in | noun | 之=de/of 中=dentro/within |
+| 其中 | qí·zhōng | de los cuales; entre ellos | of which; among them | noun | 其=eso/that 中=dentro/within |
 | 所有 | suǒyǒu | todos | all | adjective |  |
 | 美丽 | měilì | bello | beautiful | adjective |  |
 | 多样 | duō·yàng | diverso | diverse | adjective | 多=mucho/many 样=tipo/kind |
@@ -324,7 +324,7 @@ It rarely stands alone: 多种多样 is “of every kind,” and 丰富多样 is
 | 冬天 早上 八 点 ， 东部 的 人=gente/people 已经 在=en/at 上班 的 路 上=en/on 了 。 | En invierno, a las ocho de la mañana, la gente del este ya va camino al trabajo. | At eight on a winter morning, people in the east are already on their way to work. |
 | 而 在=en/at 最 西部 的 城市 ， 天=cielo/sky 还=todavía/still 没 亮 ， 街道 上=en/on 一=un/a 个 人=personas/people 也=ni/even 没有 。 | En cambio, en las ciudades más occidentales todavía no amanece y no hay un alma en la calle. | But in the westernmost cities it’s still dark, and there isn’t a soul on the streets. |
 | 那儿 的 学生 十 点 左右 才 上 第-一=primer/first 节 课 ， 下午 两 点 吃 午饭 。 | Allá los estudiantes empiezan la primera clase como a las diez y comen a las dos de la tarde. | Students there start their first class around ten and have lunch at two in the afternoon. |
-| 夏天 晚上 十 点 ， 东部 的 孩子 已经 睡 了 ， 西部 的 孩子 还=todavía/still 在 太阳 下 踢 足球 。 | En verano, a las diez de la noche, los niños del este ya duermen y los del oeste siguen jugando futbol bajo el sol. | At ten on a summer night, children in the east are asleep, while children in the west are still playing soccer in the sun. |
+| 夏天 晚上 十 点 ， 东部 的 孩子 已经 睡 了 ， 西部 的 孩子 还=todavía/still 在 太阳 下 踢 足球 。 | En verano, a las diez de la noche, los niños del este ya duermen y los del oeste siguen jugando fútbol bajo el sol. | At ten on a summer night, children in the east are asleep, while children in the west are still playing soccer in the sun. |
 | 所以 ， 在=en/at 中国 问 “ 几 点 了 ” 很 简单 ， 问 “ 是=es/is 早上 还是 晚上 ” 就 不 简单 了 。 | Por eso, en China es fácil preguntar qué hora es; lo difícil es saber si ya es de día. | So in China, “What time is it?” is an easy question. “Is it morning yet?” isn’t so easy. |
 
 ## text a-village-in-yunnan
@@ -336,6 +336,6 @@ It rarely stands alone: 多种多样 is “of every kind,” and 丰富多样 is
 | --- | --- | --- |
 | 云南 在=está/is 中国 的 西南 ， 是=es/is 少数民族 最 多=más/more 的 省 ， 其中 傣族 主要 生活 在=en/at 南部 。 | Yunnan está en el suroeste de China y es la provincia con más minorías étnicas. Una de ellas, los dai, vive sobre todo en el sur. | Yunnan is in southwest China and has more ethnic minorities than any other province. One of them, the Dai, live mainly in the south. |
 | 我=mi/my 的 家乡 就 是=es/is 一=un/a 个 傣族 村 ， 在=está/is 河 和 树林 之间 。 | Mi tierra es un pueblo dai, entre el río y el bosque. | My hometown is a Dai village between a river and a forest. |
-| 四 月 过=celebrar/celebrate 新年 的 时候 ， 我们 用 水 庆祝 ： 别人 倒=echar/pour·在=en/at 你 衣服 上=en/on 的 水 越 多=más/more ， 你 这 一=un/a 年 就 越 幸福 。 | En abril celebramos el Año Nuevo con agua: entre más te echen en la ropa, más feliz serás ese año. | In April we celebrate the New Year with water: the more people pour on your clothes, the happier your year will be. |
+| 四 月 过=celebrar/celebrate 新年 的 时候 ， 我们 用 水 庆祝 ： 别人 倒=echar/pour·在=en/at 你 衣服 上=en/on 的 水 越 多=más/more ， 你 这 一=un/a 年 就 越 幸福 。 | En abril celebramos el Año Nuevo con agua: cuanta más te echen en la ropa, más feliz serás ese año. | In April we celebrate the New Year with water: the more people pour on your clothes, the happier your year will be. |
 | 去年 ， 一=un/a 位 北京 来 的 游客 问 我 ： “ 我 只2 看 ， 不 参加 ， 可以 吗 ？ ” 我 说 当然 可以 。 | El año pasado, un turista de Beijing me preguntó: «¿Puedo solo mirar, sin participar?». Le dije que claro. | Last year, a tourist from Beijing asked me, “Can I just watch and not join in?” I said of course. |
 | 两 分钟 之后 ， 他 跑 回来 问 ： “ 哪儿 有=hay/there_is 卖 桶 的=de/of ？ 要=necesitar/need 最 大 的 ！ ” | A los dos minutos regresó corriendo: «¿Dónde venden cubetas? ¡Quiero la más grande!». | Two minutes later he came running back. “Where can I buy a bucket? The biggest one there is!” |

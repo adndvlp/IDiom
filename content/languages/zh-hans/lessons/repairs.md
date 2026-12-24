@@ -41,7 +41,7 @@ review:
 | 窗 | chuāng | ventana | window | noun |  |
 | 差点儿 | chàdiǎnr | por poco; casi | nearly; almost | adverb |  |
 | 赶紧 | gǎnjǐn | rápido; enseguida | quickly; right away | adverb |  |
-| 说明书 | shuōmíng·shū | instructivo; manual | instructions; manual | noun | 说明=explicar/explain 书=libro/book |
+| 说明书 | shuōmíng·shū | manual; instrucciones | instructions; manual | noun | 说明=explicar/explain 书=libro/book |
 | 拉 | lā | jalar; tirar de | pull | verb |  |
 
 ## rule getting-it-fixed
@@ -244,7 +244,7 @@ In conversation they do the job of 被, but the doer can’t be left out: 让他
 | text | es | en |
 | --- | --- | --- |
 | 我 的 伞 [叫/把/跟]=por/by 风 刮·坏 了 。 | El viento me rompió el paraguas. | The wind broke my umbrella. |
-| 最后 一=un/a 块 蛋糕 让=por/by 弟弟 吃·了=completado/completed 。 | Mi hermano se comió el último trozo de pastel. | My brother ate the last piece of cake. |
+| ~ 最后 一=un/a 块 蛋糕 让=por/by 弟弟 吃·了=completado/completed 。 | Mi hermano se comió el último trozo de pastel. | My brother ate the last piece of cake. |
 
 ## rule no-matter-how
 
@@ -279,8 +279,8 @@ It comes with devices and medicines. On a sign or a box it is shortened to 说�
 
 | text | es | en |
 | --- | --- | --- |
-| 新 买 的 空调 ， 你 看·过 [说明书/通知/地址] 没有 ？ | ¿Ya leíste el instructivo del aire acondicionado nuevo? | Have you read the manual for the new air conditioner? |
-| 这 本 说明书 有 五·十 页 ， 可是 没有 中文 。 | Este instructivo tiene cincuenta páginas, y ninguna en chino. | This manual is fifty pages long, and there’s no Chinese in it. |
+| 新 买 的 空调 ， 你 看·过 [说明书/通知/地址] 没有 ？ | ¿Ya leíste el manual del aire acondicionado nuevo? | Have you read the manual for the new air conditioner? |
+| 这 本 说明书 有 五·十 页 ， 可是 没有 中文 。 | Este manual tiene cincuenta páginas, y ninguna en chino. | This manual is fifty pages long, and there’s no Chinese in it. |
 
 ## rule keys-and-buckets
 
@@ -311,7 +311,7 @@ It comes with devices and medicines. On a sign or a box it is shortened to 说�
 | dawei | 师傅 ， 麻烦 您 赶紧 来 一下 ， 我 家 的 冰箱 坏 了 ！ | Maestro, disculpe, ¿puede venir rápido? ¡Se me descompuso el refrigerador! | Sorry to bother you, but could you come right away? My fridge is broken! |
 | repairman | 什么 问题 ？ 总是 响 吗 ？ | ¿Qué tiene? ¿Hace ruido? | What’s wrong with it? Is it making noise? |
 | dawei | 不 响 ， 一点儿 声音 都=ni/even 没有 ， 里面 比 外面 还 热 。 我 怎么 弄 都 不 行 。 | No, ni un ruido, y adentro está más caliente que afuera. Le hago de todo y nada. | No, there’s no sound at all, and it’s hotter inside than out. Nothing I do works. |
-| repairman | 你 看 说明书 了 吗 ？ | ¿Leyó el instructivo? | Did you read the manual? |
+| repairman | 你 看 说明书 了 吗 ？ | ¿Leyó el manual? | Did you read the manual? |
 | dawei | 看 了 ， 一共 八 种 语言 ， 我 都 看 了 。 | Sí, viene en ocho idiomas y los leí todos. | Yes. It’s in eight languages, and I read them all. |
 | repairman | 那=entonces/then 你 看·一·看 冰箱 后面 ： 电 接·上 了 吗 ？ | Entonces mire detrás del refrigerador: ¿está conectado? | Then look behind the fridge. Is it plugged in? |
 | dawei | …… 师傅 ， 忽然 好 了 。 谢谢 您 ！ | …Maestro, de pronto ya funciona. ¡Gracias! | … It’s suddenly working. Thank you! |

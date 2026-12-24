@@ -26,7 +26,7 @@ review:
 | 表格 | biǎogé | formulario; tabla | form; table | noun |  |
 | 表 | biǎo | formulario corto; lista | form; chart | noun |  |
 | 填写 | tián·xiě | llenar; un documento | fill in; a document | verb | 填=rellenar/fill 写=escribir/write |
-| 性 | xìng | -idad; hace nombres de cualidades | -ness, -ity; turns qualities into nouns | noun |  |
+| 性 | xìng | -idad; hace nombres de cualidades | -ness; -ity; turns qualities into nouns | noun |  |
 | 性别 | xìngbié | sexo; en documentos | sex; on documents | noun |  |
 | 年龄 | niánlíng | edad | age | noun |  |
 | 国籍 | guójí | nacionalidad | nationality | noun |  |
@@ -78,7 +78,7 @@ A form uses more formal words than conversation: 年龄 for 多大, 国籍 for �
 | text | es | en |
 | --- | --- | --- |
 | 国籍 ： 墨西哥 ， 性别 ： 女 ， 年龄 ： 二·十·四 岁 。 | Nacionalidad: mexicana; sexo: F; edad: 24 años | Nationality: Mexican; sex: F; age: 24 |
-| “ [职业/年龄/日期] ” 这里 ， 写 “ 学生 ” 就 行 。 | En «ocupación», basta con poner «estudiante». | Under “occupation”, just put “student”. |
+| “ [职业/年龄/日期] ” 这里 ， 写 “ 学生 ” 就 行 。 | En «ocupación», basta con poner «estudiante». | Under “occupation,” just put “student.” |
 | 别 问 女士 的 年龄 。 | A las señoras no se les pregunta la edad. | Never ask a lady her age. |
 
 ## rule men-and-women
@@ -112,7 +112,7 @@ A form uses more formal words than conversation: 年龄 for 多大, 国籍 for �
 
 ### en
 
-性 turns a word into the name of a quality: 重要性, “importance”; 可能性, “possibility”.
+性 turns a word into the name of a quality: 重要性, “importance”; 可能性, “possibility.”
 
 | text | es | en |
 | --- | --- | --- |
@@ -221,7 +221,7 @@ Con 把, el verbo corto no puede ir solo: se repite con 一 o lleva 一下. 把�
 
 ### en
 
-With 把, a short verb can’t stand alone: repeat it with 一 or add 一下. 把表看一看, “take a look at the form”.
+With 把, a short verb can’t stand alone: repeat it with 一 or add 一下. 把表看一看, “take a look at the form.”
 
 | text | es | en |
 | --- | --- | --- |
@@ -237,8 +237,8 @@ With 把, a short verb can’t stand alone: repeat it with 一 or add 一下. �
 | --- | --- | --- | --- |
 | meina | 您 好 ， 我 和 朋友 想 一起 住·在=en/at 学校 外边 ， 要=tengo_que/have_to 办理 什么 ？ | Buenos días. Mi amiga y yo queremos vivir fuera de la escuela. ¿Qué hay que tramitar? | Hello. My friend and I want to live off campus. What do we need to do? |
 | clerk | 先 填写 这 张2 表 。 护照 带 了 吗 ？ | Primero llene este formulario. ¿Trajo el pasaporte? | Fill in this form first. Did you bring your passport? |
-| meina | 带 了 。 “ 性别 ” 我 会=sé/can 写 ， “ 职业 ” 写 什么 ？ | Sí. «Sexo» sé llenarlo, pero ¿qué pongo en «ocupación»? | Yes. I can fill in “sex”, but what do I put for “occupation”? |
-| clerk | 您 是 来=para/to 学习 的 ， 写 “ 学生 ” 。 日期 别 忘 了 。 | Vino a estudiar, así que ponga «estudiante». Y no olvide la fecha. | You’re here to study, so put “student”. And don’t forget the date. |
+| meina | 带 了 。 “ 性别 ” 我 会=sé/can 写 ， “ 职业 ” 写 什么 ？ | Sí. «Sexo» sé llenarlo, pero ¿qué pongo en «ocupación»? | Yes. I can fill in “sex,” but what do I put for “occupation”? |
+| clerk | 您 是 来=para/to 学习 的 ， 写 “ 学生 ” 。 日期 别 忘 了 。 | Vino a estudiar, así que ponga «estudiante». Y no olvide la fecha. | You’re here to study, so put “student.” And don’t forget the date. |
 | meina | 这里 还=además/also 问 “ 是否 结婚 ” ， 为什么 要=necesitar/need 知道 这个 ？ | También pregunta si estoy casada. ¿Para qué quieren saberlo? | It also asks whether I’m married. Why do you need to know that? |
 | clerk | 我 也 不 知道 ， 这 张2 表 比 我 的 年龄 都=hasta/even 大 。 | Yo tampoco lo sé, este formulario tiene más años que yo. | I don’t know either. This form is older than I am. |
 | meina | 写·好 了 。 护照 要 复印 吗 ？ | Ya está. ¿Hay que fotocopiar el pasaporte? | All done. Do you need a copy of my passport? |

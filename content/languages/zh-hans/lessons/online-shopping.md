@@ -78,9 +78,9 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 这 种 大衣 已经 没有 [货/盒子/图片] 了 ， 下=próximo/next 个 月=mes/month 才 有 。 | Ese abrigo está agotado; llega hasta el mes que viene. | That coat’s out of stock. We won’t have it again until next month. |
+| 这 种 大衣 已经 没有 [货/盒子/图片] 了 ， 下=próximo/next 个 月=mes/month 才 有 。 | Ese abrigo está agotado; no llega hasta el mes que viene. | That coat’s out of stock. We won’t have it again until next month. |
 | 要是 图片 和 商品 不 一样 ， 可以 要求 换 货 。 | Si el artículo no se parece a la foto, se puede pedir un cambio. | If the item doesn’t match the picture, you can ask for an exchange. |
-| 这 家 店 一共 有=tiene/has 一 万 多=más/more 种 商品 。 | Esta tienda tiene más de diez mil artículos. | This store carries more than ten thousand products. |
+| ~ 这 家 店 一共 有=tiene/has 一 万 多=más/more 种 商品 。 | Esta tienda tiene más de diez mil artículos. | This store carries more than ten thousand products. |
 
 ## rule price-in-detail
 
@@ -205,15 +205,15 @@ Before a verb, “with no steps in between”: 直接回家. As an adjective it 
 | --- | --- | --- | --- |
 | mali | 我们 网购 的 沙发 到 了 ！ | ¡Llegó el sofá que compramos en línea! | The sofa we ordered online is here! |
 | meina | 沙发 ？ 可是 这个 盒子 比 我 的 书包 还=además/also 小 。 | ¿El sofá? Pero si la caja es más chica que mi mochila. | The sofa? But this box is smaller than my backpack. |
-| mali | 打开 看看 。 你 看 ， 跟 图片 上=en/on 的 一样 啊 ， 就 是 小·了=completado/completed 一点儿 。 | A ver, ábrela. Mira, es igualito al de la foto, nomás que un poco más chico. | Let’s open it. Look, it’s just like the one in the picture, only a little smaller. |
+| mali | 打开 看看 。 你 看 ， 跟 图片 上=en/on 的 一样 啊 ， 就 是 小·了=completado/completed 一点儿 。 | A ver, ábrela. Mira, es igualito al de la foto, solo que un poco más chico. | Let’s open it. Look, it’s just like the one in the picture, only a little smaller. |
 | meina | 小·了=completado/completed “ 一点儿 ” ？ 这 是=es/is 给=para/for 猫 坐 的 ！ | ¿«Un poco»? ¡Esto es para un gato! | “A little”? This is for a cat! |
 | mali | 上面 其实 写·着 ： “ 购买 前 请 看 清楚 大小 。 ” | La verdad, ahí decía: «Antes de comprar, revise bien las medidas». | Actually, it did say, “Please check the size carefully before purchasing.” |
 | meina | 没关系 。 沙发 有·了=completado/completed ， 我们 就 差 一=un/a 只 猫 了 。 | No importa. Ya tenemos el sofá; ahora solo nos falta el gato. | Never mind. We’ve got the sofa. Now all we need is a cat. |
 
 ## dialogue at-the-pickup-point
 
-- es: Doce cajas para David
-- en: Twelve boxes for David
+- es: Once paquetes para David
+- en: Eleven packages for David
 
 | who | text | es | en |
 | --- | --- | --- | --- |
@@ -247,6 +247,6 @@ Before a verb, “with no steps in between”: 直接回家. As an adjective it 
 | --- | --- | --- |
 | 这个 灯 ， 我 给=para/for 五 分 。 商品 跟 图片 一样 漂亮 ， 快递 也 很 快 。 | A esta lámpara le doy cinco estrellas. Es tan bonita como en la foto y llegó muy rápido. | I’m giving this lamp five stars. It’s as pretty as the picture, and it came fast. |
 | 装 在=en/at 一=un/a 个 大 盒子 里=en/in ， 一点儿 都=ni/even 没 坏 。 | Venía en una caja grande, sin un solo rasguño. | It came in a big box without a scratch. |
-| 说明书 写 得3 太 详细 了 ， 有 四·十 页 ， 我 看 了 半天 才 看 懂 。 | El instructivo es demasiado detallado: cuarenta páginas que tardé un buen rato en entender. | The manual is a little too detailed. It’s forty pages long, and it took me ages to figure out. |
+| 说明书 写 得3 太 详细 了 ， 有 四·十 页 ， 我 看 了 半天 才 看 懂 。 | El manual es demasiado detallado: cuarenta páginas que tardé un buen rato en entender. | The manual is a little too detailed. It’s forty pages long, and it took me ages to figure out. |
 | 等到 我 把 灯 装·好=listo/done ， 已经 是=es/is 早上 了 ， 不用 开 灯 了 。 | Cuando por fin la instalé ya había amanecido y no hacía falta encenderla. | By the time I had it installed, it was morning and I didn’t need a light. |
 | 不过 ， 下=próximo/next 次 购物 我 还=todavía/still 会=futuro/will 选 你们 家 。 | Aun así, en mi próxima compra los vuelvo a elegir. | Even so, I’ll choose your store again next time I shop. |

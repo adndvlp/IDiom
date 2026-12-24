@@ -93,7 +93,7 @@ review:
 
 ### en
 
-解释 clears up what isn’t understood; 说明 sets out the facts. 这说明…… is “that means….”
+解释 clears up what isn’t understood; 说明 sets out the facts. 这说明…… is “that means…”
 
 | text | es | en |
 | --- | --- | --- |
@@ -246,7 +246,7 @@ Two ways to say who is in charge: 他负责这件事 or 这件事由他负责. A
 | 这 种 [做法/质量/顾客] 不 对 ， 你 应该 先 听·一·听 大家 的 意见 。 | Así no se hacen las cosas: primero tenías que oír la opinión de todos. | That’s not the way to do it. You should have listened to everyone first. |
 | 冰箱 里=en/in 的 蛋糕 哪儿 去 了 ？ 请 你 解释 一下 。 | ¿Dónde está el pastel que había en el refrigerador? Explícamelo, por favor. | Where’s the cake that was in the fridge? Explain yourself, please. |
 | 参加 晚会 的 人=gente/people 达到·了=completado/completed 五·百 人=personas/people ， 椅子 都 不 够 坐 了 。 | Los asistentes a la fiesta llegaron a quinientos y ya no alcanzaban las sillas. | Five hundred people came to the party, and there weren’t enough chairs. |
-| 她 的 普通话 已经 达到·了=completado/completed 很 高 的 水平 。 | Su mandarín ya alcanzó un nivel muy alto. | Her Mandarin has reached a very high level. |
+| ~ 她 的 普通话 已经 达到·了=completado/completed 很 高 的 水平 。 | Su mandarín ya alcanzó un nivel muy alto. | Her Mandarin has reached a very high level. |
 
 ## rule real-zhen
 

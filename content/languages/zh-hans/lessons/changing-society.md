@@ -29,16 +29,16 @@ review:
 | 少数 | shǎo·shù | la minoría | the minority | noun | 少=poco/few 数=número/number |
 | 人数 | rén·shù | número de personas | number of people | noun | 人=persona/person 数=número/number |
 | 数 | shù | número; varios | number; several | noun |  |
-| 数字 | shù·zì | cifra, número | figure, digit | noun | 数=número/number 字=carácter/character |
+| 数字 | shù·zì | cifra; número | figure; digit | noun | 数=número/number 字=carácter/character |
 | 说法 | shuō·fǎ | manera de decir; versión | way of putting it; claim | noun | 说=decir/say 法=manera/way |
 | 反对 | fǎnduì | oponerse | oppose | verb |  |
 | 支持 | zhīchí | apoyar | support | verb |  |
 | 倍 | bèi | veces (multiplicación) | times (as many) | classifier |  |
 | 基本 | jīběn | básico | basic | adjective |  |
-| 基本上 | jīběn·shàng | en general, casi | basically | adverb | 基本=básico/basic 上=en/on |
-| 同样 | tóngyàng | igual, mismo | the same, equal | adjective |  |
+| 基本上 | jīběn·shàng | en general; casi | basically | adverb | 基本=básico/basic 上=en/on |
+| 同样 | tóngyàng | igual; mismo | the same; equal | adjective |  |
 | 相反 | xiāng·fǎn | contrario; al contrario | opposite; on the contrary | adjective | 相=mutuamente/mutually 反=contrario/opposite |
-| 现有 | xiàn·yǒu | existente, actual | existing, current | adjective | 现=ahora/now 有=haber/have |
+| 现有 | xiàn·yǒu | existente; actual | existing; current | adjective | 现=ahora/now 有=haber/have |
 | 月份 | yuè·fèn | mes | month | noun | 月=mes/month 份=parte/part |
 | 年底 | nián·dǐ | fin de año | end of the year | noun | 年=año/year 底=final/end |
 | 然而 | rán’ér | sin embargo | however | conjunction |  |
@@ -168,7 +168,7 @@ It is 一样 before something: 同样的问题. On its own, it opens the sentenc
 
 | text | es | en |
 | --- | --- | --- |
-| [同样/相反/共同] 的 菜 ， 妈妈 做 的 就是 更 好吃 。 | El mismo platillo, pero hecho por mamá, sabe mejor. | It’s the same dish, but Mom’s just tastes better. |
+| [同样/相反/共同] 的 菜 ， 妈妈 做 的 就是 更 好吃 。 | El mismo plato, pero hecho por mamá, sabe mejor. | It’s the same dish, but Mom’s just tastes better. |
 | 男人 和 女人 同样 可以 照顾 孩子 。 | Los hombres pueden cuidar a los hijos igual que las mujeres. | Men can take care of children just as well as women can. |
 
 ## rule on-the-contrary
@@ -287,7 +287,7 @@ It is the way something is said or told; it doesn’t claim it’s true: 有一�
 | who | text | es | en |
 | --- | --- | --- | --- |
 | chen | 您 好 ！ 我们 在 做 一=un/a 个 社会 调查 ： 结婚 的 时候 ， 应该 请 多少 客人 ？ | ¡Buenos días! Estamos haciendo una encuesta: ¿a cuántos invitados hay que llamar para una boda? | Hello! We’re doing a survey: how many guests should you invite to a wedding? |
-| landlord | 两·百 位 ！ 人数 越 多 越 好 。 | ¡Doscientos! Entre más gente, mejor. | Two hundred! The more people, the better. |
+| landlord | 两·百 位 ！ 人数 越 多 越 好 。 | ¡Doscientos! Cuanta más gente, mejor. | Two hundred! The more people, the better. |
 | zhang | 我 反对 。 两 位 就 够 了 。 | Yo no estoy de acuerdo. Con dos basta. | I disagree. Two is enough. |
 | chen | 两 位 ？ 哪 两 位 ？ | ¿Dos? ¿Cuáles dos? | Two? Which two? |
 | zhang | 丈夫 和 妻子 。 | El esposo y la esposa. | The husband and the wife. |

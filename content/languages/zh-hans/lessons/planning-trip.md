@@ -99,7 +99,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 坐 火车 可以 一边 休息 一边 看 窗 外 的 [风景/费用/导游] 。 | En tren uno descansa y va viendo el paisaje. | On the train you can relax and watch the scenery go by. |
-| 这个 城市 有=tiene/has 十 几 个 有名 的 景点 。 | Esta ciudad tiene más de diez lugares famosos. | This city has more than ten famous sights. |
+| ~ 这个 城市 有=tiene/has 十 几 个 有名 的 景点 。 | Esta ciudad tiene más de diez lugares famosos. | This city has more than ten famous sights. |
 | 为了 看 早晨 的 美景 ， 她 四 点 就 起床 了 。 | Para ver el amanecer se levantó a las cuatro. | She got up at four to catch the beautiful view at dawn. |
 
 ## rule visa-and-embassy

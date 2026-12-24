@@ -79,7 +79,7 @@ All three appear in regulations. 禁止 and 允许 take a verb; 规定 is the ru
 | text | es | en |
 | --- | --- | --- |
 | 飞机 上=en/on [禁止/允许/打扰] 打 电话 ， 请 关机 。 | En el avión está prohibido hablar por teléfono; apaguen el celular. | Phone calls are prohibited on the plane. Please turn off your phone. |
-| 医生 不 允许 我 吃 辣 的 。 | El médico no me permite comer picante. | The doctor won’t let me eat spicy food. |
+| ~ 医生 不 允许 我 吃 辣 的 。 | El médico no me permite comer picante. | The doctor won’t let me eat spicy food. |
 | 公司 规定 ， 九 点 以前 必须 到 。 | La empresa establece que hay que llegar antes de las nueve. | Company rules say we must be in by nine. |
 | 这 是=es/is 学校 的 新 规定 ， 大家 都 要=hay_que/have_to 知道 。 | Es una nueva regla de la escuela y todos deben conocerla. | It’s a new school rule, and everyone needs to know it. |
 

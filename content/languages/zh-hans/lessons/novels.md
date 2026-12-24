@@ -29,18 +29,18 @@ review:
 | 作品 | zuò·pǐn | obra | work of art or literature | noun | 作=crear/create 品=producto/product |
 | 读者 | dú·zhě | lector | reader | noun | 读=leer/read 者=el_que/one_who |
 | 杂志 | zázhì | revista | magazine | noun |  |
-| 期 | qī | número, edición | issue | classifier |  |
+| 期 | qī | número; edición | issue | classifier |  |
 | 日记 | rì·jì | diario | diary | noun | 日=día/day 记=anotar/note_down |
 | 电视剧 | diànshì·jù | serie de televisión | TV series | noun | 电视=televisión/television 剧=drama/drama |
 | 文字 | wén·zì | escritura; texto | writing; text | noun | 文=escrito/writing 字=letra/character |
-| 图 | tú | imagen, dibujo | picture, drawing | noun |  |
-| 感人 | gǎn·rén | conmovedor | moving, touching | adjective | 感=conmover/move 人=persona/person |
-| 有趣 | yǒu·qù | divertido, interesante | fun, interesting | adjective | 有=tener/have 趣=interés/interest |
+| 图 | tú | imagen; dibujo | picture; drawing | noun |  |
+| 感人 | gǎn·rén | conmovedor | moving; touching | adjective | 感=conmover/move 人=persona/person |
+| 有趣 | yǒu·qù | divertido; interesante | fun; interesting | adjective | 有=tener/have 趣=interés/interest |
 | 内心 | nèi·xīn | fuero interno | one’s inner self | noun | 内=dentro/inside 心=corazón/heart |
 | 感受 | gǎnshòu | lo que se siente; sentir | feeling; feel | noun |  |
 | 感 | gǎn | sensación de | sense of | noun |  |
 | 眼前 | yǎn·qián | ante los ojos; ahora mismo | before one’s eyes; right now | noun | 眼=ojo/eye 前=delante/front |
-| 对于 | duìyú | en cuanto a, para | as for, to | adposition |  |
+| 对于 | duìyú | en cuanto a; para | as for; to | adposition |  |
 | 整 | zhěng | entero; en punto | whole; exactly | adjective |  |
 | 并且 | bìngqiě | y además | and also | conjunction |  |
 | 鲁迅 | Lǔ Xùn | Lu Xun | Lu Xun | proper-noun |  |
@@ -135,7 +135,7 @@ To keep a diary is 写日记. Modern Chinese literature begins with one: Lu Xun�
 | --- | --- | --- |
 | 这 本 书 [图/期/作者] 多=muchos/many 字 少 ， 小孩儿 也 看 得3 懂 。 | Este libro tiene muchos dibujos y poca letra; hasta un niño lo entiende. | This book has lots of pictures and few words. Even a small child can follow it. |
 | 有些 感情 很 难 用=con/with 文字 写 出来 。 | Hay sentimientos muy difíciles de poner por escrito. | Some feelings are very hard to put into writing. |
-| 看·了=completado/completed 这 张2 图 ， 我 才 明白 怎么 走 。 | Hasta que vi este mapa entendí por dónde ir. | I didn’t understand how to get there until I saw this map. |
+| 看·了=completado/completed 这 张2 图 ， 我 才 明白 怎么 走 。 | Solo cuando vi este mapa entendí por dónde ir. | I didn’t understand how to get there until I saw this map. |
 
 ## rule praising-a-story
 
@@ -292,7 +292,7 @@ It adds something of equal weight: two actions or two qualities. It’s more for
 | landlord | 大卫 ， 你 给=a/to 我 介绍 一=un/a 本 感人 的 小说 吧 。 | David, recomiéndame una novela conmovedora. | David, recommend me a novel that’ll move me. |
 | dawei | 这 本 ！ 讲 的 是=es/is 一=un/a 位 老人 ， 每 天 去 火车 站 等 他=su/his 的 妻子 ， 等·了=completado/completed 四·十 年 。 | ¡Esta! Trata de un anciano que va todos los días a la estación a esperar a su esposa. La espera cuarenta años. | This one! It’s about an old man who goes to the train station every day to wait for his wife. He waits forty years. |
 | landlord | 四·十 年 ！ 后来 她 回来 了 吗 ？ | ¡Cuarenta años! ¿Y ella regresó? | Forty years! Did she ever come back? |
-| dawei | 我 不 能=puedo/can 说 ， 作者 最后 一 页 才 告诉 读者 。 | No puedo decirlo: el autor lo cuenta hasta la última página. | I can’t say. The author doesn’t tell readers until the last page. |
+| dawei | 我 不 能=puedo/can 说 ， 作者 最后 一 页 才 告诉 读者 。 | No puedo decirlo: el autor lo revela en la última página. | I can’t say. The author doesn’t tell readers until the last page. |
 | landlord | 快 告诉 我 吧 ， 否则 我 今天 晚上 睡 不 着2 。 | Dímelo ya, o esta noche no duermo. | Come on, tell me, or I won’t sleep tonight. |
 | dawei | 好 …… 她 回来 了 。 她 说 ： “ 对不起 ， 车 晚点 了 。 ” | Está bien… Sí regresó. Y le dijo: «Perdón, venía retrasado el tren». | All right… She came back. She said, “Sorry, the train was late.” |
 | landlord | 太 感人 了 ！ | ¡Qué conmovedor! | That’s so moving! |

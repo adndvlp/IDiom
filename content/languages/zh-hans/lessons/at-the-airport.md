@@ -151,7 +151,7 @@ They say whether there is enough time, alone or with a verb after: 来不及吃�
 
 | text | es | en |
 | --- | --- | --- |
-| 电影 七 点 才 开始 ， 别 着急 ， [来得及/来不及/推迟] 。 | La película empieza hasta las siete. Tranquilo, sí llegamos. | The movie doesn’t start until seven. Don’t worry, we’ll make it. |
+| 电影 七 点 才 开始 ， 别 着急 ， [来得及/来不及/推迟] 。 | La película no empieza hasta las siete. Tranquilo, sí llegamos. | The movie doesn’t start until seven. Don’t worry, we’ll make it. |
 | 我 早上 起 晚 了 ， 来不及 吃 早饭 。 | Me levanté tarde y no me dio tiempo de desayunar. | I got up late and didn’t have time for breakfast. |
 
 ## rule originally-or-turns-out

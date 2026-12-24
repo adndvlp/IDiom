@@ -25,8 +25,8 @@ review:
 | --- | --- | --- | --- | --- | --- |
 | 老虎 | lǎohǔ | tigre | tiger | noun |  |
 | 熊 | xióng | oso | bear | noun |  |
-| 森林 | sēn·lín | selva, bosque grande | forest | noun | 森=espesura/dense_woods 林=bosque/woods |
-| 树林 | shù·lín | arboleda | woods, grove | noun | 树=árbol/tree 林=bosque/woods |
+| 森林 | sēn·lín | bosque; selva | forest | noun | 森=espesura/dense_woods 林=bosque/woods |
+| 树林 | shù·lín | arboleda | woods; grove | noun | 树=árbol/tree 林=bosque/woods |
 | 植物 | zhí·wù | planta | plant | noun | 植=plantar/plant 物=cosa/thing |
 | 棵 | kē | clasif. de plantas y árboles | for trees and plants | classifier |  |
 | 叶子 | yè·zi | hoja | leaf | noun | 叶=hoja/leaf 子=sufijo/suffix |
@@ -37,11 +37,11 @@ review:
 | 亚洲 | Yà·zhōu | Asia | Asia | noun | 亚=Asia/Asia 洲=continente/continent |
 | 生命 | shēng·mìng | vida | life | noun | 生=vida/life 命=vida/life |
 | 落 | luò | caer | fall | verb |  |
-| 土 | tǔ | tierra, suelo | soil, dirt | noun |  |
+| 土 | tǔ | tierra; suelo | soil; dirt | noun |  |
 | 江 | jiāng | río grande | large river | noun |  |
 | 活 | huó | vivir; vivo | live; alive | verb |  |
-| 种2 | zhòng | sembrar, plantar | plant | verb |  |
-| 数量 | shù·liàng | cantidad | quantity, number | noun | 数=número/number 量=cantidad/amount |
+| 种2 | zhòng | sembrar; plantar | plant | verb |  |
+| 数量 | shù·liàng | cantidad | quantity; number | noun | 数=número/number 量=cantidad/amount |
 | 仍 | réng | aún, formal | still, formal | adverb |  |
 | 长江 | Cháng·jiāng | el río Yangtsé | the Yangtze | proper-noun | 长=largo/long 江=río/river |
 
@@ -115,7 +115,7 @@ In the fourth tone, 种 is to plant: 种树, 种花. 土 is the dirt you get on 
 | text | es | en |
 | --- | --- | --- |
 | 春天 ， 奶奶 在=en/at 院子 里=en/in [种2/落/活]·了=completado/completed 很 多=muchos/many 花 。 | En primavera mi abuela sembró muchas flores en el patio. | In spring, my grandma planted a lot of flowers in the yard. |
-| 孩子 们 踢·完 球 ， 鞋 上=en/on 都 是=son/are 土 。 | Después de jugar fut, los niños traían los zapatos llenos de tierra. | After playing soccer, the kids had dirt all over their shoes. |
+| 孩子 们 踢·完 球 ， 鞋 上=en/on 都 是=son/are 土 。 | Después de jugar fútbol, los niños traían los zapatos llenos de tierra. | After playing soccer, the kids had dirt all over their shoes. |
 
 ## rule falling-leaves
 

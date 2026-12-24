@@ -113,7 +113,7 @@ En una pregunta piden la respuesta de verdad: «¿pero… por fin?». 到底 es 
 
 ### en
 
-In a question they press for the real answer: “so what exactly…?” 到底 is conversational; 究竟 is for writing. They don’t go with 吗.
+In a question they press for the real answer: “so what exactly…” 到底 is conversational; 究竟 is for writing. They don’t go with 吗.
 
 | text | es | en |
 | --- | --- | --- |
@@ -131,7 +131,7 @@ A不如B dice que A vale menos que B; se puede añadir en qué: 我不如你高.
 
 ### en
 
-A不如B says A falls short of B; you can add in what: 我不如你高. On its own, 不如 suggests something better: 不如明天去, “we’d better go tomorrow”.
+A不如B says A falls short of B; you can add in what: 我不如你高. On its own, 不如 suggests something better: 不如明天去, “we’d better go tomorrow.”
 
 | text | es | en |
 | --- | --- | --- |
@@ -149,7 +149,7 @@ Solo hay dos posibilidades, y una de ellas es cierta: «si no es una, es la otra
 
 ### en
 
-There are only two possibilities, and one of them is true: “it’s either… or…”. It works with nouns and verbs.
+There are only two possibilities, and one of them is true: “it’s either… or…” It works with nouns and verbs.
 
 | text | es | en |
 | --- | --- | --- |
@@ -167,7 +167,7 @@ There are only two possibilities, and one of them is true: “it’s either… o
 
 ### en
 
-由 marks who is in charge of doing or deciding something: 由你决定, “it’s up to you”. It is not a passive.
+由 marks who is in charge of doing or deciding something: 由你决定, “it’s up to you.” It is not a passive.
 
 | text | es | en |
 | --- | --- | --- |
@@ -185,7 +185,7 @@ Presenta un ejemplo concreto: 拿我来说, «en mi caso». Detrás va lo que se
 
 ### en
 
-It introduces a specific example: 拿我来说, “take me, for example”. What you say about it comes next.
+It introduces a specific example: 拿我来说, “take me, for example.” What you say about it comes next.
 
 | text | es | en |
 | --- | --- | --- |
@@ -226,7 +226,7 @@ It introduces a specific example: 拿我来说, “take me, for example”. What
 | text | es | en |
 | --- | --- | --- |
 | 这 件=cosa/thing 事 我 再 [考虑/出发/参加] 一下 。 | Lo voy a pensar un poco más. | Let me think it over a little longer. |
-| 医生 建议 他 每 天 走路 上班 。 | El médico le aconsejó ir a pie al trabajo. | The doctor suggested that he walk to work every day. |
+| ~ 医生 建议 他 每 天 走路 上班 。 | El médico le aconsejó ir a pie al trabajo. | The doctor suggested that he walk to work every day. |
 | 你们 有 什么 想法 ， 都 可以 说·出来 。 | Si tienen alguna idea, pueden decirla. | If you have any ideas, feel free to share them. |
 | 谢谢 你=tu/your 的 建议 ， 很 有用 。 | Gracias por tu consejo, es muy útil. | Thanks for your suggestion. It’s really helpful. |
 
@@ -241,7 +241,7 @@ Al principio de la frase añade otro punto: «además». Delante de un nombre es
 
 ### en
 
-At the start of a sentence it adds another point: “also”. Before a noun it is “the other”: 另外一个人.
+At the start of a sentence it adds another point: “also.” Before a noun it is “the other”: 另外一个人.
 
 | text | es | en |
 | --- | --- | --- |
@@ -259,7 +259,7 @@ Señala lo que de verdad decide: 关键是……, «lo importante es…». Tambi
 
 ### en
 
-It points to what really matters: 关键是……, “the key is…”. It also goes before a noun: 关键问题.
+It points to what really matters: 关键是……, “the key is…” It also goes before a noun: 关键问题.
 
 | text | es | en |
 | --- | --- | --- |

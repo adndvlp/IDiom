@@ -150,8 +150,8 @@ It says exactly what it is: 零 “loose,” 花 “spend,” 钱 “money.”
 
 | text | es | en |
 | --- | --- | --- |
-| 妈妈 每 个 星期 给=a/to 他 二·十 块 [零花钱/学费/房租] 。 | Su mamá le da veinte yuanes de gasto a la semana. | His mom gives him twenty yuan a week in pocket money. |
-| 她 把 零花钱 都 存 起来=al/when ， 想 买 一=un/a 辆 自行车 。 | Ahorra todo lo que le dan de gasto porque quiere una bicicleta. | She’s saving all her pocket money to buy a bike. |
+| 妈妈 每 个 星期 给=a/to 他 二·十 块 [零花钱/学费/房租] 。 | Su mamá le da veinte yuanes a la semana para sus gastos. | His mom gives him twenty yuan a week in pocket money. |
+| 她 把 零花钱 都 存 起来=al/when ， 想 买 一=un/a 辆 自行车 。 | Ahorra todo el dinero que le dan para sus gastos porque quiere una bicicleta. | She’s saving all her pocket money to buy a bike. |
 
 ## rule clumsy-careless-careful
 
@@ -255,7 +255,7 @@ Reprocha con una sonrisa que alguien no esté a la altura: «¡y eso que es…!�
 
 ### en
 
-It teases someone for falling short: “And he calls himself…!” “So much for…!”
+It teases someone for falling short: “And he calls himself…” “So much for…”
 
 | text | es | en |
 | --- | --- | --- |
@@ -290,7 +290,7 @@ Before 到, 过 or another verb, 每 means “every time”: 每到春天. The s
 | wang | 张 爷爷 ， 我 儿子 八 岁 了 ， 应该 给=a/to 他 零花钱 吗 ？ | Abuelo Zhang, mi hijo ya tiene ocho años. ¿Debo darle dinero para sus gastos? | Grandpa Zhang, my son is eight. Should I give him pocket money? |
 | zhang | 应该 。 我 八 岁 的 时候 ， 每 个 月 有=tiene/has 一 毛 钱 。 | Claro. Yo a los ocho tenía diez centavos al mes. | Yes. When I was eight, I had ten cents a month. |
 | wang | 一 毛 钱 能=puede/can 买 什么 ？ 您=su/your 的 童年 真 不 容易 。 | ¿Y qué se compraba con diez centavos? Qué infancia tan difícil. | What could you buy with ten cents? Your childhood sure wasn’t easy. |
-| zhang | 两 块 糖 。 我 只2 看 不 吃 ， 看·了=completado/completed 三·十 天 。 | Dos caramelos. Nomás los miraba, sin comérmelos, treinta días. | Two pieces of candy. I didn’t eat them. I just looked at them for thirty days. |
+| zhang | 两 块 糖 。 我 只2 看 不 吃 ， 看·了=completado/completed 三·十 天 。 | Dos caramelos. Solo los miraba, sin comérmelos, treinta días. | Two pieces of candy. I didn’t eat them. I just looked at them for thirty days. |
 | wang | 现在 的 儿童 不 一样 了 。 我 上=pasado/last 周 给=a/to 他 十 块 ， 他 请 同学 们 吃·了=completado/completed 冰激凌 。 | Los niños de hoy son distintos. La semana pasada le di diez yuanes y les invitó helados a sus compañeros. | Kids are different now. Last week I gave him ten yuan, and he bought ice cream for his classmates. |
 | zhang | 那=entonces/then 很 好 啊 ！ 别 管 得3 太 严格 。 | ¡Pues qué bien! No sea tan estricta. | Well, that’s nice! Don’t be too strict. |
 | wang | 我 一 方面 觉得 他 有=tiene/has 爱心 ， 另 一 方面 又 有点儿 担心 。 | Por un lado me parece que tiene buen corazón; por otro, me preocupa un poco. | On the one hand, I think he’s kind. On the other, I’m a little worried. |

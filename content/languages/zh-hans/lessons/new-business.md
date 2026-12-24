@@ -174,6 +174,7 @@ It takes whoever is attracted, or 注意 for “catch attention”: 吸引顾客
 | --- | --- | --- |
 | 这 家 店 用=con/with 音乐 [吸引/拒绝/打扰] 顾客 。 | Esta tienda atrae a los clientes con música. | This shop uses music to draw in customers. |
 | 一=un/a 只 猫 走·进 教室 ， 吸引·了=completado/completed 大家 的 注意 。 | Un gato entró al salón y llamó la atención de todos. | A cat walked into the classroom and got everyone’s attention. |
+| ~ 这 家 店 的 蛋糕 吸引·了=completado/completed 很 多 客人 。 | Los pasteles de esta tienda han atraído a muchos clientes. | This shop’s cakes have drawn a lot of customers. |
 
 ## rule common-and-arising
 

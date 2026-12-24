@@ -33,7 +33,7 @@ review:
 | 远离 | yuǎn·lí | alejarse de | stay away from | verb | 远=lejos/far 离=separarse/part |
 | 责任 | zérèn | responsabilidad | responsibility | noun |  |
 | 改变 | gǎi·biàn | cambiar | change | verb | 改=corregir/alter 变=cambiar/change |
-| 出行 | chū·xíng | desplazarse | travel, get around | verb | 出=salir/go_out 行=ir/go |
+| 出行 | chū·xíng | desplazarse | travel; get around | verb | 出=salir/go_out 行=ir/go |
 | 已 | yǐ | ya, formal | already, formal | adverb |  |
 | 仅 | jǐn | solo, formal | only, formal | adverb |  |
 | 大量 | dà·liàng | gran cantidad de | a large amount of | adjective | 大=grande/big 量=cantidad/amount |
@@ -321,7 +321,7 @@ It is cleanliness that protects health. As an adjective: 不卫生. 打扫卫生
 | who | text | es | en |
 | --- | --- | --- | --- |
 | liming | 陈月 ， 从 下=próximo/next 个 月 开始 ， 我们 要=ir_a/going_to 改变 生活 习惯 ： 节=ahorrar/save 水 、 节=ahorrar/save 电 、 绿色=ecológico/green 出行 ！ | Chen Yue, a partir del próximo mes cambiamos de hábitos: ¡ahorrar agua, ahorrar luz y movernos de forma ecológica! | Chen Yue, starting next month, we’re changing our habits: save water, save electricity and get around the green way! |
-| chen | 好 啊 ！ 从 什么 开始 ？ | ¡Va! ¿Por dónde empezamos? | Sounds good! Where do we start? |
+| chen | 好 啊 ！ 从 什么 开始 ？ | ¡Dale! ¿Por dónde empezamos? | Sounds good! Where do we start? |
 | liming | 比如 ， 洗澡 仅 用 四 分钟 。 我 进行·了=completado/completed 三 次 练习 ， 没 问题 。 | Por ejemplo, bañarse en solo cuatro minutos. Ya practiqué tres veces y se puede. | For example, showers take only four minutes. I’ve practiced three times, and it works. |
 | chen | 你 洗·完 头发 了 吗 ？ | ¿Y alcanzaste a lavarte el pelo? | Did you get to finish washing your hair? |
 | liming | …… 第 四 次 会=futuro/will 更 好 。 你 看 ， 整个 计划 都 在=está/is 这里 。 | …A la cuarta me saldrá mejor. Mira, aquí está todo el plan. | …The fourth time will go better. Look, here’s the whole plan. |

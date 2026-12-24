@@ -32,7 +32,7 @@ review:
 | 收拾 | shōushi | recoger; arreglar | tidy up; clear away | verb |  |
 | 脱 | tuō | quitarse la ropa | take off clothes | verb |  |
 | 挂 | guà | colgar | hang | verb |  |
-| 扔 | rēng | tirar; aventar | throw; throw away | verb |  |
+| 扔 | rēng | tirar; lanzar | throw; throw away | verb |  |
 | 袜子 | wàzi | calcetines | socks | noun |  |
 | 毛巾 | máo·jīn | toalla | towel | noun | 毛=pelo/fluff 巾=paño/cloth |
 | 牙膏 | yá·gāo | pasta de dientes | toothpaste | noun | 牙=diente/tooth 膏=pasta/paste |
@@ -59,7 +59,7 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 我 六 点 就 [醒/挂/脱] 了 ， 可是 七 点 才 起床 。 | Desperté a las seis, pero me levanté hasta las siete. | I woke up at six, but I didn’t get up until seven. |
+| 我 六 点 就 [醒/挂/脱] 了 ， 可是 七 点 才 起床 。 | Desperté a las seis, pero no me levanté hasta las siete. | I woke up at six, but I didn’t get up until seven. |
 | 早晨 的 公园 里=en/in 有 很 多 老人 在 锻炼 。 | Temprano en la mañana hay muchos mayores haciendo ejercicio en el parque. | In the early morning, the park is full of older people exercising. |
 | 别 说话 ， 会=futuro/will 把 孩子 叫·醒 的=énfasis/emphasis 。 | No hablen, que van a despertar al niño. | Don’t talk. You’ll wake the baby. |
 
@@ -134,7 +134,7 @@ A person is 懒; a room is 乱. Before a verb, 乱 means doing it carelessly: �
 | text | es | en |
 | --- | --- | --- |
 | 进 门 以后 请 [脱/戴/挂] 鞋 。 | Al entrar, quítense los zapatos. | Please take off your shoes when you come in. |
-| 他 把 大衣 挂·在=en/at 门 后面 。 | Colgó el abrigo detrás de la puerta. | He hung his coat behind the door. |
+| ~ 他 把 大衣 挂·在=en/at 门 后面 。 | Colgó el abrigo detrás de la puerta. | He hung his coat behind the door. |
 | 这些 旧 报纸 还=todavía/still 要=necesitar/need 吗 ？ 不 要=necesitar/need 就 扔 了 吧 。 | ¿Todavía quieres estos periódicos viejos? Si no, tíralos. | Do you still want these old newspapers? If not, throw them out. |
 
 ## rule bathroom-things
@@ -262,7 +262,7 @@ With verbs that make something disappear, such as 吃, 喝, 扔 or 忘, 了 alon
 
 | text | es | en |
 | --- | --- | --- |
-| 快 [把/被/让] 药 喝 了 ， 水 要=ir_a/going_to 冷 了 。 | Tómate la medicina, que se enfría el agua. | Take your medicine before the water gets cold. |
+| 快 [把/被/让] 药 喝 了 ， 冷 了 更 不 好喝 。 | Tómate la medicina; fría sabe peor. | Take your medicine. It tastes even worse cold. |
 | 他 把 我 的 生日 忘 了 ！ | ¡Se le olvidó mi cumpleaños! | He forgot my birthday! |
 
 ## rule a-good-hand

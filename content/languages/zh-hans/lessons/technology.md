@@ -25,11 +25,11 @@ review:
 | --- | --- | --- | --- | --- | --- |
 | 科技 | kē·jì | tecnología | technology | noun | 科=ciencia/science 技=técnica/skill |
 | 科学 | kē·xué | ciencia; científico | science; scientific | noun | 科=ciencia/science 学=estudio/study |
-| 研究 | yánjiū | investigar | research, study | verb |  |
+| 研究 | yánjiū | investigar | research; study | verb |  |
 | 互联网 | hùliánwǎng | internet | the internet | noun |  |
 | 速度 | sùdù | velocidad | speed | noun |  |
 | 发出 | fā·chū | emitir; enviar | give off; send out | verb | 发=emitir/emit 出=hacia_fuera/out |
-| 光 | guāng | luz; acabado, vacío | light; used up | noun |  |
+| 光 | guāng | luz; acabado; vacío | light; used up | noun |  |
 | 台 | tái | clasif. de máquinas | for machines | classifier |  |
 | 将 | jiāng | futuro formal | will, formal | adverb |  |
 | 将要 | jiāng·yào | estar por, formal | be about to, formal | adverb | 将=futuro/will 要=ir_a/going_to |
@@ -168,7 +168,7 @@ Before a verb or a noun, it’s 只 with a complaint: “nothing but.” 光说�
 | text | es | en |
 | --- | --- | --- |
 | 别 [光/才/刚] 看 手机 ， 菜 都=ya/already 凉 了 。 | No te la pases viendo el celular, que se enfría la comida. | Stop staring at your phone. The food’s getting cold. |
-| 光 袜子 他 就 带·了=completado/completed 十 双 ！ | ¡Nada más de calcetines llevó diez pares! | He packed ten pairs of socks alone! |
+| 光 袜子 他 就 带·了=completado/completed 十 双 ！ | ¡Tan solo de calcetines llevó diez pares! | He packed ten pairs of socks alone! |
 
 ## rule jiang-for-ba
 
@@ -239,7 +239,7 @@ The opposite of 简单: for problems, relationships, characters, devices. It isn
 
 | text | es | en |
 | --- | --- | --- |
-| 这 台 空调 的 说明书 太 [复杂/简单/清楚] 了 ， 我 看·了=completado/completed 三 遍 也 不 懂 。 | El instructivo de este aire acondicionado es complicadísimo: lo leí tres veces y no le entiendo. | The manual for this air conditioner is too complicated. I’ve read it three times, and I still don’t get it. |
+| 这 台 空调 的 说明书 太 [复杂/简单/清楚] 了 ， 我 看·了=completado/completed 三 遍 也 不 懂 。 | El manual de este aire acondicionado es complicadísimo: lo leí tres veces y no le entiendo. | The manual for this air conditioner is too complicated. I’ve read it three times, and I still don’t get it. |
 | 把 复杂 的 事 说 简单 ， 是=es/is 一=un/a 种 能力 。 | Explicar con sencillez lo complicado es un talento. | Making complicated things simple is a skill. |
 
 ## rule used-for-easy-to
@@ -338,7 +338,7 @@ What comes out of something: 发出声音, 发出光. You can also “send out�
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| coworker | 李明 ， 新 打印机 到=hasta/to 了 ！ 说明书 上=en/on 说 ， 它 一 秒 能=puede/can 打印 两 页 。 | ¡Li Ming, llegó la impresora nueva! El instructivo dice que imprime dos páginas por segundo. | Li Ming, the new printer’s here! The manual says it can print two pages a second. |
+| coworker | 李明 ， 新 打印机 到=hasta/to 了 ！ 说明书 上=en/on 说 ， 它 一 秒 能=puede/can 打印 两 页 。 | ¡Li Ming, llegó la impresora nueva! El manual dice que imprime dos páginas por segundo. | Li Ming, the new printer’s here! The manual says it can print two pages a second. |
 | liming | 这 速度 太 棒 了 ！ 快 试·试 。 | ¡Qué velocidad! Pruébala. | What speed! Go on, try it. |
 | coworker | 请 进入 互联网 …… 请 填写 您=su/your 的 信息 …… 请 再 等 三·十 分钟 …… | «Conéctese a internet… Llene sus datos… Espere treinta minutos más…». | “Please connect to the internet… Please enter your information… Please wait another thirty minutes…” |
 | liming | 等 三·十 分钟 ？ 会议 五 分钟 后=después/after 就 开始 了 ！ | ¿Treinta minutos? ¡La reunión empieza en cinco! | Thirty minutes? The meeting starts in five! |

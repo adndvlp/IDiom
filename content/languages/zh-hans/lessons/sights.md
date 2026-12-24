@@ -78,9 +78,9 @@ You 参观 a place: a museum, a school, a factory. A person you 看. 景色 is t
 
 | text | es | en |
 | --- | --- | --- |
-| 星期·三 下午 ， 学生·们 去 [参观/照顾/打扰] 了 一=un/a 家 汽车 工厂 。 | El miércoles por la tarde los alumnos visitaron una fábrica de carros. | On Wednesday afternoon the students toured a car factory. |
+| 星期·三 下午 ， 学生·们 去 [参观/照顾/打扰] 了 一=un/a 家 汽车 工厂 。 | El miércoles por la tarde los alumnos visitaron una fábrica de coches. | On Wednesday afternoon the students toured a car factory. |
 | 下 雪 以后 ， 老 城 的 景色 特别 好看 。 | Después de nevar, el casco viejo se ve precioso. | The old town looks especially beautiful after it snows. |
-| 景区 里面 不 能=puede/can 开车 ， 只2 能=puede/can 走 路 。 | En la zona turística no entran carros; solo se puede caminar. | You can’t drive inside the scenic area. You have to walk. |
+| 景区 里面 不 能=puede/can 开车 ， 只2 能=puede/can 走 路 。 | En la zona turística no entran coches; solo se puede caminar. | You can’t drive inside the scenic area. You have to walk. |
 
 ## rule getting-there
 

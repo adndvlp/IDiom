@@ -26,7 +26,7 @@ review:
 | 早餐 | zǎo·cān | desayuno | breakfast | noun | 早=temprano/early 餐=comida/meal |
 | 午餐 | wǔ·cān | comida del mediodía | lunch | noun | 午=mediodía/noon 餐=comida/meal |
 | 晚餐 | wǎn·cān | cena | dinner | noun | 晚=noche/evening 餐=comida/meal |
-| 零食 | líng·shí | botana; golosina | snack | noun | 零=suelto/odd 食=comida/food |
+| 零食 | líng·shí | golosina; algo para picar | snack | noun | 零=suelto/odd 食=comida/food |
 | 食品 | shí·pǐn | alimentos; productos | food products | noun | 食=comida/food 品=producto/product |
 | 茶叶 | chá·yè | hojas de té | tea leaves | noun | 茶=té/tea 叶=hoja/leaf |
 | 味 | wèi | sabor; olor | taste; smell | noun |  |
@@ -152,7 +152,7 @@ It is 很多 in a more written tone. It needs no 的 or classifier, though it al
 | text | es | en |
 | --- | --- | --- |
 | 这里 的 菜 最 大 的 [特点/缺点/地点] 就 是 辣 ， 所以 才 这么 有名 。 | Lo más característico de la comida de aquí es que pica; por eso es tan famosa. | The best-known feature of the food here is that it’s spicy. That’s why it’s so famous. |
-| 西安 最 著名 的 小吃 是=es/is 什么 ？ | ¿Cuál es el antojito más famoso de Xi’an? | What’s the most famous street food in Xi’an? |
+| 西安 最 著名 的 小吃 是=es/is 什么 ？ | ¿Cuál es la comida callejera más famosa de Xi’an? | What’s the most famous street food in Xi’an? |
 | 他 写·过 一=un/a 本 关于 茶 的 书 ， 是=es/is 一=un/a 位 著名 的 教授 。 | Es un profesor famoso, autor de un libro sobre el té. | He’s a renowned professor who wrote a book about tea. |
 
 ## rule centuries
@@ -166,7 +166,7 @@ Van con número de orden: 二十一世纪. Los decenios llevan 年代: 八十年
 
 ### en
 
-They take an ordinal-like number: 二十一世纪, the twenty-first century.
+The number goes first, with no 第: 二十一世纪, the twenty-first century. Decades take 年代: 八十年代.
 
 | text | es | en |
 | --- | --- | --- |
@@ -189,7 +189,7 @@ They take an ordinal-like number: 二十一世纪, the twenty-first century.
 | text | es | en |
 | --- | --- | --- |
 | 老人 还=todavía/still 没 坐·下 你 就 吃 ， 太 没有 [礼貌/印象/特点] 了 。 | Empezaste a comer antes de que se sentaran los mayores: qué falta de educación. | You started eating before the older people sat down. That’s very bad manners. |
-| 我们 要=hay_que/have_to 尊重 别人 的 习惯 。 | Hay que respetar las costumbres ajenas. | We should respect other people’s customs. |
+| ~ 我们 要=hay_que/have_to 尊重 别人 的 习惯 。 | Hay que respetar las costumbres ajenas. | We should respect other people’s customs. |
 
 ## rule both-and-ji
 
@@ -243,7 +243,7 @@ It is the conversational 不仅. The second part takes 还, 也 or 而且.
 | text | es | en |
 | --- | --- | --- |
 | 这里 的 饭馆 [不光/不过/不如] 便宜 ， 服务 还=además/also 特别 好 。 | Aquí los restaurantes no solo son baratos: también atienden muy bien. | The restaurants here aren’t just cheap. The service is excellent too. |
-| 不光 是=es/is 孩子 ， 大人 也 爱 吃 零食 。 | No solo los niños: a los adultos también les gusta la botana. | It’s not just kids. Grown-ups love snacks too. |
+| 不光 是=es/is 孩子 ， 大人 也 爱 吃 零食 。 | No solo los niños: a los adultos también les gusta picar entre comidas. | It’s not just kids. Grown-ups love snacks too. |
 
 ## rule give-or-take-zuoyou
 

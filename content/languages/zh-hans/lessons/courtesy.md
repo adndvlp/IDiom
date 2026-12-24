@@ -315,9 +315,9 @@ It is a more courteous 不用: “there’s no need to…”
 
 | text | es | en |
 | --- | --- | --- |
-| 几=unos/a_few 个 孩子 在=en/at 楼 下 踢 球 ， 把 一 楼 的 窗户 踢·坏 了 。 | Unos niños jugaban futbol abajo y rompieron de un pelotazo la ventana de la planta baja. | Some kids playing soccer outside broke a ground-floor window. |
+| 几=unos/a_few 个 孩子 在=en/at 楼 下 踢 球 ， 把 一 楼 的 窗户 踢·坏 了 。 | Unos niños jugaban fútbol abajo y rompieron de un pelotazo la ventana de la planta baja. | Some kids playing soccer outside broke a ground-floor window. |
 | 别的 孩子 都 跑 了 ， 只2 有=hay/there_is 小 李 没 走 。 他 才 八 岁 。 | Todos corrieron menos el pequeño Li, que tenía apenas ocho años. | The others all ran, except for little Li. He was only eight. |
-| 他 敲·开 门 ， 不 敢 抬头 ： “ 爷爷 ， 很 抱歉 。 我 有=tengo/have 二·十 块 钱 …… ” | Tocó la puerta sin atreverse a levantar la mirada: «Señor, lo siento mucho. Tengo veinte yuanes…». | He knocked and didn’t dare look up. “Sir, I’m very sorry. I have twenty yuan…” |
+| 他 敲·开 门 ， 不 敢 抬头 ： “ 爷爷 ， 很 抱歉 。 我 有=tengo/have 二·十 块 钱 ……” | Tocó la puerta sin atreverse a levantar la mirada: «Señor, lo siento mucho. Tengo veinte yuanes…». | He knocked and didn’t dare look up. “Sir, I’m very sorry. I have twenty yuan…” |
 | 老人 点·了=completado/completed 点头 ， 说 ： “ 我 小时候 也 踢·坏·过 别人 的 窗户 。 当时 我 跑 了 。 ” | El anciano asintió y dijo: «De niño yo también rompí una ventana ajena. Pero yo corrí». | The old man nodded. “When I was a boy, I broke someone’s window too. But I ran.” |
 | “ 后来 呢=énfasis/emphasis ？ ” “ 后来 ， 我 后悔·了=completado/completed 六·十 年 。 你 比 我 强 。 ” | —¿Y luego? —Luego me arrepentí sesenta años. Tú eres mejor que yo. | “And then?” “And then I regretted it for sixty years. You’re better than I was.” |
 | 第 二 天 ， 别的 孩子 也 都 来 道歉 了 。 老人 很 客气 ， 请 他们 每 个 人=personas/people 吃·了=completado/completed 一=un/a 块 西瓜 。 | Al día siguiente vinieron los demás a disculparse. El anciano, muy amable, le invitó a cada uno una rebanada de sandía. | The next day the other kids came to apologize too. The old man was very gracious and gave each of them a slice of watermelon. |

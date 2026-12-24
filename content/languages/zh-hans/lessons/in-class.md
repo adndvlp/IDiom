@@ -144,7 +144,7 @@ Son 对 y 错 en textos y exámenes. 错误 es también un nombre: 一个错误,
 
 ### en
 
-They are 对 and 错 in writing and exams. 错误 is also a noun: 一个错误, “a mistake”.
+They are 对 and 错 in writing and exams. 错误 is also a noun: 一个错误, “a mistake.”
 
 | text | es | en |
 | --- | --- | --- |
@@ -198,7 +198,7 @@ The person comes next and then the reason, without 因为: 老师表扬他认真
 
 ### en
 
-并 before 不 or 没 corrects what the other person assumes: “not actually”. Without an idea to correct, leave it out.
+并 before 不 or 没 corrects what the other person assumes: “not actually.” Without an idea to correct, leave it out.
 
 | text | es | en |
 | --- | --- | --- |
@@ -239,7 +239,7 @@ You put something new on the table: 提出问题, 提出建议, 提出要求. Fo
 | text | es | en |
 | --- | --- | --- |
 | 一=un/a 位 同学 [提出/照顾/失去]·了=completado/completed 很 有意思 的 问题 。 | Un compañero planteó una pregunta muy interesante. | One student raised a very interesting question. |
-| 校长 对=a/to 教师 提出·了=completado/completed 新 的 要求 。 | El director les planteó nuevas exigencias a los docentes. | The principal set new requirements for the teachers. |
+| ~ 校长 对=a/to 教师 提出·了=completado/completed 新 的 要求 。 | El director les planteó nuevas exigencias a los docentes. | The principal set new requirements for the teachers. |
 
 ## rule a-few-points
 
@@ -295,7 +295,7 @@ It describes someone who joins in without being asked. It goes before the verb w
 | 这 所 小学 一共 有 四·十 位 [教师/功课/错误] 。 | Esta primaria tiene en total cuarenta docentes. | This elementary school has forty teachers in all. |
 | 用=con/with 游戏 教 汉字 ， 是 一=un/a 种 很 新 的 教学 方法 。 | Enseñar caracteres con juegos es un método muy nuevo. | Teaching characters through games is a very new approach. |
 | 林 教授 写·过 几 本 关于 汉语 教学 的 书 。 | El profesor Lin ha escrito varios libros sobre la enseñanza del chino. | Professor Lin has written several books on teaching Chinese. |
-| 课堂 上=en/on 可以 说·错 ， 不 可以 不 说 。 | En clase se vale equivocarse; lo que no se vale es no hablar. | In class it’s fine to get it wrong. It’s not fine to say nothing. |
+| 课堂 上=en/on 可以 说·错 ， 不 可以 不 说 。 | En clase está bien equivocarse; lo que no está bien es no hablar. | In class it’s fine to get it wrong. It’s not fine to say nothing. |
 
 ## dialogue a-voice-for-david
 

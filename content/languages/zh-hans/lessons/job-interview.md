@@ -260,7 +260,7 @@ With no second part, 就是 insists: “that’s exactly it,” “just won’t.
 | text | es | en |
 | --- | --- | --- |
 | 我 找 的 就是 这 本 书 ！ | ¡Este es justo el libro que buscaba! | This is exactly the book I was looking for! |
-| 我 说·了=completado/completed 三 遍 ， 他 [就是/既然/尽管] 不 听 。 | Se lo dije tres veces y nomás no hace caso. | I told him three times, and he just won’t listen. |
+| 我 说·了=completado/completed 三 遍 ， 他 [就是/既然/尽管] 不 听 。 | Se lo dije tres veces y él, simplemente, no hace caso. | I told him three times, and he just won’t listen. |
 
 ## rule once-it-s-over
 

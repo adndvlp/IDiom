@@ -171,7 +171,7 @@ It splits: 受了伤, 受过伤. The injured part goes first: 腿受伤了.
 
 | text | es | en |
 | --- | --- | --- |
-| 他 踢 足球 的 时候 腿 [受伤/参赛/减轻] 了 ， 暂时 不 能=puede/can 参加 比赛 。 | Se lastimó la pierna jugando futbol y por ahora no puede competir. | He hurt his leg playing soccer and can’t compete for now. |
+| 他 踢 足球 的 时候 腿 [受伤/参赛/减轻] 了 ， 暂时 不 能=puede/can 参加 比赛 。 | Se lastimó la pierna jugando fútbol y por ahora no puede competir. | He hurt his leg playing soccer and can’t compete for now. |
 | 运动 以前 先 动·一·动 ， 就 不 容易 受伤 。 | Si calientas antes del ejercicio, es más difícil que te lastimes. | If you warm up before exercising, you’re less likely to get hurt. |
 
 ## rule what-a-pity
@@ -268,7 +268,7 @@ You 打 it, like tennis and volleyball. In China people play it in almost every 
 
 | text | es | en |
 | --- | --- | --- |
-| 我们 市 的 足球 队 很 有名 ： 三 年 没 赢·过 一=un/a 场 比赛 。 | El equipo de futbol de mi ciudad es famoso: lleva tres años sin ganar un partido. | Our city’s soccer team is famous. It hasn’t won a match in three years. |
+| 我们 市 的 足球 队 很 有名 ： 三 年 没 赢·过 一=un/a 场 比赛 。 | El equipo de fútbol de mi ciudad es famoso: lleva tres años sin ganar un partido. | Our city’s soccer team is famous. It hasn’t won a match in three years. |
 | 可是 每 场 比赛 ， 都 有=hay/there_is 六 千 多=más/more 球迷 去 观看 。 | Pero a cada partido van más de seis mil aficionados. | Yet over six thousand fans turn up for every match. |
 | 有=hay/there_is 人=gente/people 问 我 爸爸 ： “ 你们 队 老 输 ， 你 怎么=por_qué/how_come 还=todavía/still 去 ？ ” | Alguien le preguntó a mi papá: «Si siempre pierden, ¿para qué sigues yendo?». | Someone asked my dad, “Your team always loses. Why do you still go?” |
 | 爸爸 说 ： “ 赢 的 时候 ， 谁 都 会=sabe/can 加油 。 输 的 时候 ， 他们 才 需要 我 。 ” | «Cuando ganan, cualquiera los anima —contestó—. Cuando pierden es cuando me necesitan». | “Anyone can cheer when they’re winning,” he said. “It’s when they’re losing that they need me.” |

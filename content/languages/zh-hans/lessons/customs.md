@@ -26,21 +26,21 @@ review:
 | +传统 | chuántǒng | tradición; tradicional | tradition; traditional | noun |  |
 | +福 | fú | buena fortuna | good fortune | noun |  |
 | 节假日 | jié·jià·rì | días festivos y vacaciones | public holidays | noun | 节=fiesta/festival 假=vacaciones/holiday 日=día/day |
-| 假日 | jià·rì | día de descanso | day off, holiday | noun | 假=vacaciones/holiday 日=día/day |
+| 假日 | jià·rì | día de descanso | day off; holiday | noun | 假=vacaciones/holiday 日=día/day |
 | 日子 | rìzi | día; vida diaria | day; daily life | noun |  |
 | 末 | mò | final de un periodo | end of a period | noun |  |
 | 平常 | píngcháng | común; normalmente | ordinary; usually | adjective |  |
-| 各 | gè | cada, cada uno | each, every | pronoun |  |
+| 各 | gè | cada; cada uno | each; every | pronoun |  |
 | 各个 | gè·gè | cada uno de | each and every | pronoun | 各=cada/each 个=unidad/unit |
-| 全 | quán | entero, todo | whole, entire | adjective |  |
+| 全 | quán | entero; todo | whole; entire | adjective |  |
 | 巧 | qiǎo | qué casualidad; hábil | coincidental; skillful | adjective |  |
-| 美 | měi | bello, bonito | beautiful | adjective |  |
+| 美 | měi | bello; bonito | beautiful | adjective |  |
 | 气 | qì | aire; enojo; hacer enojar | air; anger; make angry | noun |  |
-| 功夫 | gōngfu | kung-fu; esfuerzo, destreza | kung fu; effort, skill | noun |  |
-| 牌 | pái | carta de juego; placa, letrero | playing card; plate, sign | noun |  |
+| 功夫 | gōngfu | kung-fu; esfuerzo; destreza | kung fu; effort; skill | noun |  |
+| 牌 | pái | carta de juego; placa; letrero | playing card; plate; sign | noun |  |
 | 粗 | cū | grueso; tosco | thick; rough | adjective |  |
-| 细 | xì | delgado, fino | thin, fine | adjective |  |
-| 重2 | chóng | otra vez | again, over | adverb |  |
+| 细 | xì | delgado; fino | thin; fine | adjective |  |
+| 重2 | chóng | otra vez | again; over | adverb |  |
 | 空2 | kōng | vacío | empty | adjective |  |
 | +认 | rèn | reconocer; aceptar como | recognize; accept as | verb |  |
 | 清明节 | Qīngmíng·jié | Día de los Difuntos | Tomb-Sweeping Day | proper-noun | 清明=claro/clear_and_bright 节=fiesta/festival |
@@ -245,7 +245,7 @@ It’s a playing card, as in 打牌, or a plate: a car’s is 车牌. In sports,
 | text | es | en |
 | --- | --- | --- |
 | 晚上 没 事 ， 我们 打 [牌/气/末] 吧 ！ | No hay nada que hacer en la noche, ¡juguemos a las cartas! | There’s nothing to do tonight. Let’s play cards! |
-| 警察 记 下 了 那 辆 车 的 车·牌 号 。 | El policía anotó la placa del coche. | The police officer wrote down the car’s plate number. |
+| ~ 警察 记 下 了 那 辆 车 的 车·牌 号 。 | El policía anotó la placa del coche. | The police officer wrote down the car’s plate number. |
 
 ## rule thick-and-thin
 
@@ -398,7 +398,7 @@ Many taboos come from words that sound alike: 四 is like “die,” and 伞, �
 | dawei | 张 爷爷 ， 您 功夫 这么 好 ， 我 想=quiero/want_to 认 您 为2 老师=profesora/teacher ！ | Abuelo Zhang, es usted buenísimo en kung-fu. ¡Quiero que sea mi maestro! | Grandpa Zhang, your kung fu is amazing. I want you to be my teacher! |
 | zhang | 好 。 先 拿·着 这 两 桶 水 ， 走·到=hasta/to 那 棵 树 下面 。 | Bueno. Primero lleva estas dos cubetas de agua hasta aquel árbol. | All right. First, carry these two buckets of water over to that tree. |
 | dawei | 这 就 是=es/is 功夫 ？ 太 平常 了 吧 ！ | ¿Y eso es kung-fu? ¡Es de lo más común! | That’s kung fu? It’s so ordinary! |
-| zhang | 每 天 二·十 次 ， 节假日 也 不 能=puedes/can 停 。 | Veinte veces al día, y no se vale parar ni en días festivos. | Twenty times a day, and no stopping on holidays. |
+| zhang | 每 天 二·十 次 ， 节假日 也 不 能=puedes/can 停 。 | Veinte veces al día, y no puedes parar ni en días festivos. | Twenty times a day, and no stopping on holidays. |
 | dawei | （ 一=un/a 个 月 以后 ） 您 看 ， 我=mi/my 的 胳膊 粗 了 ！ 我 会=sabe/can 功夫 了 吗 ？ | (Un mes después) ¡Mire, se me engrosaron los brazos! ¿Ya sé kung-fu? | (A month later) Look, my arms are thicker! Do I know kung fu now? |
 | zhang | 还=todavía/still 不 会=sabe/can 。 不过 你 看 ， 我=mi/my 的 树 长2 得3 多 好 ！ | Todavía no. Pero mira qué bien está creciendo mi árbol. | Not yet. But look how well my tree is growing! |
 
@@ -427,5 +427,5 @@ Many taboos come from words that sound alike: 四 is like “die,” and 伞, �
 | 清明节 在=está/is 四 月 ， 大家 去 看 已经 离开 我们 的 家人 。 | El Día de los Difuntos es en abril y se visita a los familiares que ya no están. | Tomb-Sweeping Day is in April, when people visit family members who are no longer with us. |
 | 端午节 在=está/is 夏天 ， 很 多=muchos/many 河 上=en/on 都 有=hay/there_is 船 的 比赛 。 那 种 船 又 细 又 长 ， 能=puede/can 坐 二·十 多=y_pico/plus 个 人=personas/people 。 | La Fiesta del Bote del Dragón es en verano y en muchos ríos hay carreras de botes. Son largos y angostos, y caben más de veinte personas. | The Dragon Boat Festival is in summer, with boat races on many rivers. The boats are long and thin and hold more than twenty people. |
 | 中秋节 吃 月饼 ， 看 月亮 。 春节 挂 “ 福 ” 字 ， 给=a/to 孩子 红包 。 | En la del Medio Otoño se comen pasteles de luna y se mira la luna. En Año Nuevo se cuelga el «福» y se dan sobres rojos a los niños. | At Mid-Autumn, people eat mooncakes and look at the moon. At the Spring Festival, they hang up the character “福” and give children red envelopes. |
-| 可是 在=en/at 我 家=casa/home ， 所有 假日 都 一样 ： 奶奶 做 十 几=unos/a_few 道 菜 ， 全 家 坐 下 ， 然后 她 说 我 瘦 了 。 | Pero en mi casa todas las fiestas son iguales: mi abuela hace más de diez platillos, nos sentamos todos y entonces dice que estoy más flaco. | But at my house, every holiday is the same. Grandma makes a dozen dishes, the whole family sits down, and then she says I’ve lost weight. |
+| 可是 在=en/at 我 家=casa/home ， 所有 假日 都 一样 ： 奶奶 做 十 几=unos/a_few 道 菜 ， 全 家 坐 下 ， 然后 她 说 我 瘦 了 。 | Pero en mi casa todas las fiestas son iguales: mi abuela hace más de diez platos, nos sentamos todos y entonces dice que estoy más flaco. | But at my house, every holiday is the same. Grandma makes a dozen dishes, the whole family sits down, and then she says I’ve lost weight. |
 | 今年 我 胖·了=completado/completed 五 公斤 ， 她 还是 这么 说 。 | Este año subí cinco kilos y lo sigue diciendo. | This year I gained five kilos, and she still said it. |
