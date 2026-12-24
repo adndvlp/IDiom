@@ -146,7 +146,9 @@
         {"id": "housing", "label": {"es": "Vivir en un barrio", "en": "Living in a neighborhood"},
           "lessons": ["renting", "repairs", "community", "daily-habits"]},
         {"id": "eating", "label": {"es": "Comer bien", "en": "Eating well"},
-          "lessons": ["tastes", "cooking", "dining-out", "food-traditions"]}
+          "lessons": ["tastes", "cooking", "dining-out", "food-traditions"]},
+        {"id": "buying", "label": {"es": "Comprar y vender", "en": "Buying and selling"},
+          "lessons": ["online-shopping", "discounts", "quality", "new-business"]}
       ]
     },
     {
@@ -205,7 +207,9 @@
     "landlord": {"es": "La casera", "en": "Landlady"},
     "repairman": {"es": "El técnico", "en": "Repairman"},
     "committee": {"es": "La encargada", "en": "Complex manager"},
-    "guard": {"es": "Vigilante", "en": "Security guard"}
+    "guard": {"es": "Vigilante", "en": "Security guard"},
+    "reporter": {"es": "Reportera", "en": "Reporter"},
+    "courier": {"es": "Mensajero", "en": "Courier"}
   },
   "retired": [
     {"id": "hello-world-overview", "groupId": "hello-world", "replacedBy": "hello"},
