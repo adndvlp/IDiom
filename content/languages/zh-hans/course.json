@@ -187,7 +187,9 @@
         {"id": "new-neighbors", "label": {"es": "Vecinos nuevos", "en": "New neighbors"},
           "lessons": ["moving-day", "the-hutong", "good-neighbors", "ground-rules", "renovation"]},
         {"id": "at-the-table", "label": {"es": "A la mesa", "en": "At the table"},
-          "lessons": ["hotpot", "farm-to-table", "night-market", "nutrition", "table-manners"]}
+          "lessons": ["hotpot", "farm-to-table", "night-market", "nutrition", "table-manners"]},
+        {"id": "grad-school", "label": {"es": "De vuelta a clases", "en": "Back to class"},
+          "lessons": ["choosing-courses", "the-thesis", "words-and-sounds", "in-the-lab", "campus-clubs"]}
       ]
     },
     {
@@ -250,7 +252,8 @@
     "operator": {"es": "La operadora", "en": "Dispatcher"},
     "ali": {"es": "Ali", "en": "Ali"},
     "neighbor": {"es": "Una vecina", "en": "Neighbor"},
-    "farmer": {"es": "El campesino", "en": "Farmer"}
+    "farmer": {"es": "El campesino", "en": "Farmer"},
+    "researcher": {"es": "La investigadora", "en": "Researcher"}
   },
   "retired": [
     {"id": "hello-world-overview", "groupId": "hello-world", "replacedBy": "hello"},
