@@ -193,7 +193,9 @@
         {"id": "on-the-move", "label": {"es": "En movimiento", "en": "On the move"},
           "lessons": ["long-distance", "traffic-accident", "by-car", "shipping", "high-up"]},
         {"id": "health-first", "label": {"es": "La salud primero", "en": "Health first"},
-          "lessons": ["injury", "staying-well", "low-spirits", "sleepless", "healthy-habits"]}
+          "lessons": ["injury", "staying-well", "low-spirits", "sleepless", "healthy-habits"]},
+        {"id": "money-well-spent", "label": {"es": "El dinero", "en": "Money matters"},
+          "lessons": ["sales-season", "money-matters", "home-appliances", "clothing", "spending"]}
       ]
     },
     {
@@ -258,7 +260,8 @@
     "neighbor": {"es": "Una vecina", "en": "Neighbor"},
     "farmer": {"es": "El campesino", "en": "Farmer"},
     "researcher": {"es": "La investigadora", "en": "Researcher"},
-    "attendant": {"es": "La encargada del vagón", "en": "Train attendant"}
+    "attendant": {"es": "La encargada del vagón", "en": "Train attendant"},
+    "caller": {"es": "La voz del teléfono", "en": "Caller"}
   },
   "retired": [
     {"id": "hello-world-overview", "groupId": "hello-world", "replacedBy": "hello"},
