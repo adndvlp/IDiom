@@ -207,7 +207,9 @@
         {"id": "free-time", "label": {"es": "Tiempo para uno", "en": "Time for yourself"},
           "lessons": ["photography", "outdoors", "athletes", "big-game", "volunteers"]},
         {"id": "nature", "label": {"es": "La naturaleza", "en": "The natural world"},
-          "lessons": ["desert", "wild-animals", "storms", "earth-resources", "countryside"]}
+          "lessons": ["desert", "wild-animals", "storms", "earth-resources", "countryside"]},
+        {"id": "science", "label": {"es": "Ciencia y ambiente", "en": "Science and the environment"},
+          "lessons": ["clean-city", "less-waste", "everyday-science", "research-team"]}
       ]
     },
     {

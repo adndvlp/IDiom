@@ -168,7 +168,7 @@ Read chǔ, it’s a verb: to get along with someone, as in 他很好处, or to b
 | who | text | es | en |
 | --- | --- | --- | --- |
 | dawei | 张 爷爷 ， 这里 真 的 是=es/is 沙漠 吗 ？ 怎么=por_qué/how_come 到处 都 是=es/is 树 ？ | Abuelo Zhang, ¿de verdad esto es un desierto? ¿Por qué hay árboles por todas partes? | Grandpa Zhang, is this really a desert? Why are there trees everywhere? |
-| zhang | 四·十 年 前=antes/before ， 这里 只2 有=hay/there_is 沙子 和 石头 。 我=mis/my 在=en/at 这儿 种2 了 三 年 树 。 | Hace cuarenta años solo había arena y piedras. Yo planté árboles aquí tres años. | Forty years ago there was nothing but sand and rocks. I planted trees here for three years. |
+| zhang | 五·十 多=más/more 年 前=antes/before ， 这里 只2 有=hay/there_is 沙子 和 石头 。 我=mis/my 在=en/at 这儿 种2 了 三 年 树 。 | Hace más de cincuenta años solo había arena y piedras. Yo planté árboles aquí tres años. | More than fifty years ago there was nothing but sand and rocks. I planted trees here for three years. |
 | ali | 您 种2 的 是=es/is 哪 一=un/a 棵 ？ 我=mis/my 想 拍 下来 。 | ¿Cuáles plantó usted? Quiero filmarlo. | Which one did you plant? I want to film it. |
 | zhang | 种2 了 几=unos/a_few 千 棵 …… 有=hay/there_is 一=un/a 棵 我=mis/my 记 得 最 清楚 。 看 ， 大 石头 旁边 那 棵 ， 最 高 的 ！ | Planté miles… pero hay uno que recuerdo muy bien. Miren, el que está junto a la piedra grande, ¡el más alto! | I planted thousands… but there’s one I remember best. Look, the one by the big rock, the tallest! |
 | ali | 可是 牌子 上=en/on 写·着 ，“ 二·零·一·五 年 种植 ” 。 | Pero el letrero dice «plantado en 2015». | But the sign says “Planted in 2015.” |
