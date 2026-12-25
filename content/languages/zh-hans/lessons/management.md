@@ -139,6 +139,7 @@ A 制度 is the set of rules a place runs on. A new rule is 实行, put into eff
 | --- | --- | --- |
 | 学校 从 下=próximo/next 个 月 开始 实行 新 的 请假 [制度/人才/成员] 。 | A partir del mes que viene, la escuela pone en marcha un nuevo sistema de permisos. | Starting next month, the school is introducing a new leave system. |
 | 计划 很 好 ， 可是 没=no_tener/not_have 人=gente/people 执行 。 | El plan es buenísimo, pero nadie lo lleva a cabo. | The plan is great, but nobody’s carrying it out. |
+| 她 是=es/is 这 家=unidad/unit 公司 的 执行=ejecutivo/executive 经理 。 | Es la directora ejecutiva de esta empresa. | She’s the executive manager of this company. |
 
 ## rule head-office
 

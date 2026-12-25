@@ -62,6 +62,7 @@ review:
 | 他 是=es/is 医生 ， 也 是=es/is 业余 画家 。 | Es médico y también pintor aficionado. | He’s a doctor, and an amateur painter as well. |
 | 以前 的 工厂 变成 了 一=un/a 座 休闲 公园 。 | La antigua fábrica se convirtió en un parque recreativo. | The old factory has become a leisure park. |
 | 慢 慢 走 ， 才=solo_así/only_then 有=hay/there_are 旅行 的 乐趣 。 | Lo bonito de viajar está en ir despacio. | The joy of travel is in taking it slow. |
+| 他们 每 个 月=mes/month 去 山 里=en/in 度=pasar/spend 一=un/a 次=veces/times 周末 。 | Una vez al mes se van a pasar el fin de semana a la montaña. | Once a month they go spend a weekend in the mountains. |
 
 ## rule living-it
 

@@ -145,6 +145,7 @@ Round things roll: 滚. Said to a person, 滚！ is “get lost!” It’s very 
 | 几=unas/a_few 块=trozo/piece 石头 从 山 上=en/on 滚·了·下来 。 | Cayeron rodando varias piedras de la montaña. | A few rocks came rolling down the mountain. |
 | 他 打=tocar/play 鼓 打 得 真 好 。 | Toca el tambor muy bien. | He’s really good on the drums. |
 | 孩子 鼓=inflar/puff_out 着 嘴 不 说话 ， 好像 生气 了 。 | El niño infla los cachetes y no habla, parece enojado. | The kid’s puffing out his cheeks and not saying a word. He seems angry. |
+| 你=tu/your 的 书包 真 鼓=abultada/bulging ， 里面 放=meter/put_in 了 什么 ？ | Qué abultada está tu mochila, ¿qué le metiste? | Your backpack’s really bulging. What’s in it? |
 
 ## dialogue just-like-walking
 

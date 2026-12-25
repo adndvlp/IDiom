@@ -127,6 +127,9 @@ A negotiation has 双方, two sides, who try to 达成一致. 具体 asks for de
 | 两 国 之间 的 关系 非常 密切 。 | La relación entre los dos países es muy estrecha. | Relations between the two countries are very close. |
 | 交通 越 发达 ， 经济 越 繁荣 。 | Cuanto más desarrollado el transporte, más próspera la economía. | The better developed the transportation, the more prosperous the economy. |
 | 她 跟 老 同学 一直 保持·着 密切 的 联系 。 | Siempre ha mantenido un contacto estrecho con sus viejos compañeros. | She has always kept in close touch with her old classmates. |
+| 旅游 繁荣=animar/bring_life_to 了 这个 小 城市 的 经济 。 | El turismo le dio vida a la economía de esta pequeña ciudad. | Tourism has brought life to this small city’s economy. |
+| 他 发达=prosperar/make_it_big 以后 ， 也 没 忘记 老 朋友 。 | Aunque prosperó, no se olvidó de sus viejos amigos. | He made it big, but he never forgot his old friends. |
+| 这 次=veces/times 活动 密切=estrechar/strengthen 了 两2 个 学校 的 关系 。 | Esta actividad estrechó la relación entre las dos escuelas. | This event strengthened the ties between the two schools. |
 
 ## dialogue two-buttons-for-europe
 

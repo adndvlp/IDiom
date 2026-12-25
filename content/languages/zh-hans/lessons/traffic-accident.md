@@ -214,6 +214,7 @@ It’s to be lucky in something that matters. It’s also a way to express grati
 | --- | --- | --- |
 | 车 全 撞 坏 了 ， 人=personas/people 却 没事 ， 真 [幸运/违法/古老] ！ | El coche quedó destrozado y a la gente no le pasó nada, ¡qué suerte! | The car was wrecked, but nobody was hurt. How lucky! |
 | 能=puede/can 有=tiene/has 你 这样 的 朋友 ， 我 觉得 自己 很 幸运 。 | Tener un amigo como tú me hace sentir afortunado. | I feel lucky to have a friend like you. |
+| 能 认识 你们 是=es/is 我=mi/my 的 幸运=suerte/good_luck 。 | Haberlos conocido es una suerte para mí. | Meeting all of you was my good luck. |
 
 ## dialogue who-hit-whom
 

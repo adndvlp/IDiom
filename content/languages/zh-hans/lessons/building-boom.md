@@ -107,6 +107,7 @@ review:
 | 这 项 工程 今年 年底 完成 。 | La obra estará lista a fin de año. | The project will be finished by the end of the year. |
 | 这 座 建筑 原来 是=es/is 火车·站 ， 现在 是=es/is 图书馆 。 | Este edificio era la estación de tren; ahora es la biblioteca. | This building used to be the train station; now it’s the library. |
 | 公寓 不 大 ， 可是 阳台 能=puede/can 看·见 海 。 | El departamento no es grande, pero desde el balcón se ve el mar. | The apartment isn’t big, but you can see the sea from the balcony. |
+| 这 座 桥 建筑=construir/build 了 三 年=años/years 才 完成 。 | Tardaron tres años en construir este puente. | This bridge took three years to build. |
 
 ## rule plans-that-move
 

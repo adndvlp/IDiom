@@ -80,6 +80,7 @@ review:
 | 请 大家 评 一·评 ， 谁 做 的 面2 最 好吃 ？ | Juzguen ustedes: ¿quién hizo los mejores tallarines? | You be the judges: who made the best noodles? |
 | 做 买卖 ， 信用 比 钱 重要 。 | En los negocios, la confianza vale más que el dinero. | In business, trust matters more than money. |
 | 他 借 钱 从来 不 还2 ， 早 就 没有=no_tener/not_have 信用 了 。 | Pide dinero y nunca lo devuelve; hace mucho que perdió el crédito. | He borrows money and never pays it back; he lost all credibility long ago. |
+| 你 怎么 评价=valorar/rate 这 本=volumen/copy 书 ？ | ¿Qué opinión te merece este libro? | How would you rate this book? |
 
 ## rule dealing-with-people
 

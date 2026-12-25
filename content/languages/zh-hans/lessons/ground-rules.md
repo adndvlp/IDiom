@@ -63,6 +63,7 @@ When you rent, you pay the 中介 for finding the place, sign the 协议 and lea
 | 搬 走 那 天 ， 房东 把 [押金/协议/中介] 都 还2 给=a/to 我 了 。 | El día que me fui, la casera me devolvió todo el depósito. | The day I moved out, the landlady gave me back my whole deposit. |
 | 看 完 [协议/押金/保安] 再=luego/then 写 自己 的 名字 ， 别 着急 。 | Lee bien el contrato antes de firmar, sin prisa. | Read the whole agreement before you sign your name. Take your time. |
 | 中介 说 房子 离 地铁 很 近 ， 没 说 要=hay_que/have_to 走 四·十 分钟=minutos/minutes 。 | El agente dijo que la casa quedaba cerca del metro; no dijo que eran cuarenta minutos a pie. | The agent said the place was close to the subway; he didn’t say it was a forty-minute walk. |
+| 他们 两 家=familia/family 协议=acordar/agree ， 一起 用 这个 停车场 。 | Las dos familias acordaron compartir el estacionamiento. | The two families agreed to share the parking lot. |
 
 ## rule who-runs-the-building
 

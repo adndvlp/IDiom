@@ -62,6 +62,7 @@ review:
 | [公平/平均/充分] 的 比赛 才=solo_así/only_then 有意思 。 | Un partido solo es interesante si es justo. | A game’s only interesting if it’s fair. |
 | 请 认真 对待 每 一=un/a 次 考试 。 | Tómense en serio cada examen. | Please take every exam seriously. |
 | 这 种 特殊 情况 ， 我们 还=todavía/still 没 遇到 过 。 | Un caso tan especial no se nos había presentado. | We’ve never come across such an unusual case before. |
+| 饭 钱 我们 平均=dividir/split 一下 ， 每 人=personas/people 四·十 块 。 | Dividamos la cuenta: cuarenta yuanes por persona. | Let’s split the bill evenly. That’s forty yuan each. |
 
 ## rule strong-and-weak-points
 

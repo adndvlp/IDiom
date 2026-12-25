@@ -83,6 +83,7 @@ In writing, 同 does the job of 跟 and 和: 同他见面, 我同你. In front o
 | 我们 两 个 同 年 同 月=mes/month 出生 。 | Los dos nacimos el mismo mes del mismo año. | The two of us were born in the same month of the same year. |
 | 我=mi/my 的 看法 同 您 一样 。 | Pienso lo mismo que usted. | I see it the same way you do. |
 | 中国 同=y/and 埃及 都 有=tiene/has 很 长 的 历史 。 | Tanto China como Egipto tienen una larga historia. | China and Egypt both have a long history. |
+| 我们 同=juntos/together 住 一=un/a 个 房间 两2 年=años/years 了 。 | Llevamos dos años compartiendo cuarto. | We’ve shared a room together for two years. |
 
 ## rule moments
 
@@ -104,6 +105,7 @@ In writing, 同 does the job of 跟 and 和: 同他见面, 我同你. In front o
 | 收·到=lograr/manage 通知 以后 ， 请 立即 回复 。 | Conteste en cuanto reciba el aviso. | Please reply as soon as you receive the notice. |
 | 秋天 到 了 ， 叶子 [纷纷/立即/从不] 落·下来 。 | Llegó el otoño y las hojas caen una tras otra. | Fall is here, and the leaves are coming down one after another. |
 | 听·到=lograr/manage 这 个 消息 ， 大家 纷纷 表示 祝贺 。 | Al oír la noticia, todos se acercaron a felicitarlo. | When they heard the news, everyone offered their congratulations. |
+| 窗户 外面 大 雪 纷纷=copiosa/thick_and_fast 。 | Afuera cae una nevada copiosa. | Outside the window, the snow’s coming down thick and fast. |
 
 ## rule bringing-people-closer
 

@@ -65,6 +65,7 @@ review:
 | 当前 最 重要 的 是=es/is 保护 环境 。 | Lo más importante en este momento es proteger el medio ambiente. | What matters most right now is protecting the environment. |
 | 年轻 一代 更 愿意 自己 做 决定 。 | La generación joven prefiere decidir por sí misma. | The younger generation would rather make their own decisions. |
 | 每 一代 父母 都 觉得 下=próximo/next 一代 太 舒服 。 | Cada generación de padres cree que la siguiente vive demasiado cómoda. | Every generation of parents thinks the next one has it too easy. |
+| 考试 当前=encima/upon_us ， 他 还=todavía/still 在 玩 游戏 。 | Con el examen encima, él sigue jugando. | The exam’s upon us, and he’s still playing games. |
 
 ## rule how-we-see-it
 
@@ -109,6 +110,7 @@ review:
 | 今年 找 工作 的 形势 不 太 好 。 | Este año el panorama para encontrar trabajo no es muy bueno. | The job market isn’t looking great this year. |
 | 比赛 只2 剩 十 分钟=minutos/minutes ， 形势 突然 变 了 。 | Quedaban diez minutos de partido y la situación cambió de golpe. | With only ten minutes left in the match, things suddenly changed. |
 | 老 工厂 用·上=en/on 了 现代化 的 设备 。 | La vieja fábrica empezó a usar equipo moderno. | The old factory has started using modern equipment. |
+| 他=su/his 父母 的 想法 很 开放=abiertas/open 。 | Sus padres tienen ideas muy abiertas. | His parents are very open-minded. |
 
 ## rule under-the-surface
 
@@ -130,6 +132,7 @@ review:
 | 这 道 题 相当 难 ， 全 班 只2 有=hay/there_is 两 个 人=personas/people 做·对 。 | Este ejercicio es bastante difícil: solo dos de la clase lo hicieron bien. | This problem’s quite hard. Only two people in the class got it right. |
 | 梦 里=en/in 我 会=sé/can 飞 ， 现实 里=en/in 我 连 游泳 都 不 会=sé/can 。 | En sueños sé volar; en la realidad no sé ni nadar. | In my dreams I can fly; in reality I can’t even swim. |
 | 一=un/a 个 月=mes/month 学 会 汉语 ， 这个 想法 不 太 现实=realista/realistic 。 | Aprender chino en un mes no es una idea muy realista. | Learning Chinese in a month isn’t a very realistic idea. |
+| 两2 个 队 水平 相当=parejos/evenly_matched ， 很 难 说=decir/say 谁 会=futuro/will 赢 。 | Los dos equipos están parejos, es difícil decir quién va a ganar. | The two teams are evenly matched. It’s hard to say who’ll win. |
 
 ## rule on-the-sports-page
 

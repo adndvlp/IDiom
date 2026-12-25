@@ -81,6 +81,7 @@ A reporter 采访 someone, interviews them, and then 报道 it, reports it as ne
 | 考试 成绩 明天 [公布/传播/占线] 。 | Las notas del examen se publican mañana. | The exam results come out tomorrow. |
 | 学校 在=en/at 网站 上=en/on 发布 了 一=un/a 个 通知 。 | La escuela publicó un aviso en su sitio. | The school posted a notice on its website. |
 | 这 份 报告 我 写·了=completado/completed 一=un/a 个 月 。 | Tardé un mes en escribir este informe. | It took me a month to write this report. |
+| 有=hay/there_is 问题 要=hay_que/have_to 马上 向 经理 报告=informar/report 。 | Si hay algún problema, hay que informar de inmediato al gerente. | If there’s a problem, report it to the manager right away. |
 
 ## rule how-news-travels
 

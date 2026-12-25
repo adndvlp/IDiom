@@ -161,6 +161,7 @@ People mostly say 调皮 with a smile. 闹 is to make noise or act up, and 别�
 | 爱护 眼睛 ， 少 看 手机 。 | Cuida tus ojos: menos celular. | Take care of your eyes. Spend less time on your phone. |
 | 这 辆 旧 自行车 是=es/is 爷爷 的 宝贝 。 | Esa bici vieja es el tesoro de mi abuelo. | That old bike is Grandpa’s treasure. |
 | 爱护 花2 草 ， 从 你 我 做·起 。 | Cuidar las plantas empieza por ti y por mí. | Taking care of the plants starts with you and me. |
+| 两 个 孩子 的 烧=fiebre/fever 都 退=bajar/go_down 了 ， 大家 才=solo_así/only_then 放心 。 | A los dos niños les bajó la fiebre, y solo entonces se tranquilizaron todos. | Both kids’ fevers went down, and only then could everyone relax. |
 
 ## rule even-if-it-rains
 

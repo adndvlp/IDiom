@@ -81,6 +81,7 @@ Four ways to stop going to work. 辞职 is your own decision; 失业 happens to 
 | --- | --- | --- |
 | 她 [犹豫/坚强/维持] 了 半天 ， 还是 没 买 。 | Se lo pensó un buen rato y al final no lo compró. | She hesitated for ages and in the end didn’t buy it. |
 | 他 终于 下=tomar/make 决心 ， 明天 就 辞职 。 | Por fin se decidió: mañana renuncia. | He’s finally made up his mind: he’ll quit tomorrow. |
+| 他 决心=decidirse/resolve 不 再 迟到 了 。 | Decidió no volver a llegar tarde. | He’s resolved never to be late again. |
 
 ## rule holding-on
 
@@ -195,6 +196,7 @@ With 不 or 没, it denies something completely: 我根本不认识他, I don’
 | --- | --- | --- |
 | 这 件=unidad/unit 事 我 [根本/反正/亲自] 不 知道 。 | De eso yo no sabía absolutamente nada. | I knew nothing at all about this. |
 | 根本 的 问题 不 是=es/is 钱 ， 是=es/is 时间 。 | El problema de fondo no es el dinero, es el tiempo. | The root problem isn’t money. It’s time. |
+| 对=a/to 他 来 说 ， 家人 是=es/is 生活 的 根本=base/foundation 。 | Para él, la familia es la base de la vida. | To him, family is the foundation of life. |
 
 ## rule indeed
 

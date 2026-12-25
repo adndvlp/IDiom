@@ -101,6 +101,7 @@ In a Chinese hospital you 挂号 first and see the doctor afterwards. In the day
 | --- | --- | --- |
 | 看病 以前 要=hay_que/have_to 先 [挂号/充电/游览] 。 | Antes de ver al médico hay que sacar turno. | You have to register before you see a doctor. |
 | 门诊 下午 五 点 下班 ， 急诊 二·十·四 小时 都 有=hay/there_is 医生 。 | La consulta cierra a las cinco; en urgencias hay médico las veinticuatro horas. | The outpatient clinic closes at five, but there’s a doctor in the ER around the clock. |
+| 昨天 夜间 他 急诊=de_urgencia/as_an_emergency 住院 了 。 | Anoche lo internaron de urgencia. | He was hospitalized last night as an emergency. |
 
 ## rule saving-a-life
 

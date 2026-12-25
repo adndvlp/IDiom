@@ -193,6 +193,7 @@ A 比喻 explains one thing by means of another. You build one with 像……一
 | 对不起 ， 我 没 听 清楚 ， 你 能=puedes/can [重复/表达/概括] 一=un/a 遍 吗 ？ | Perdón, no oí bien, ¿puedes repetirlo? | Sorry, I didn’t catch that. Could you repeat it? |
 | 这 首 歌 她 反复 听·了=completado/completed 一·百 遍 。 | Oyó esa canción una y otra vez, unas cien veces. | She listened to that song over and over, a hundred times. |
 | 他 的 感冒 老是 反复=recaer/come_back ， 已经 两 个 星期 了 。 | Su resfriado va y viene, y ya lleva así dos semanas. | His cold keeps coming back. It’s been two weeks now. |
+| 这 种 病 容易 有=hay/there_is 反复=recaídas/relapses 。 | En esta enfermedad son comunes las recaídas. | Relapses are common with this illness. |
 
 ## rule not-quite-clear
 

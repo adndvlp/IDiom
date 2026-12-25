@@ -63,6 +63,7 @@ review:
 | 这 是=es/is 一=un/a 种 全新 的 学习 方法 。 | Es un método de estudio totalmente nuevo. | It’s a brand-new way to study. |
 | 他 最 大 的 成就 是=es/is 三 个 健康 的 孩子 。 | Su mayor logro son sus tres hijos sanos. | His greatest achievement is his three healthy kids. |
 | 有=hay/there_is 人=gente/people 在=en/in 这 棵 树 上=en/on 刻=grabó/carved 了=completado/completed 自己=propio/own 的 名字 。 | Alguien grabó su nombre en este árbol. | Somebody carved their name into this tree. |
+| 是=énfasis/emphasis 那 次=veces/times 失败 成就=formar/make 了 今天 的 他 。 | Fue aquel fracaso lo que hizo de él quien es hoy. | It was that failure that made him who he is today. |
 
 ## rule from-that-day-on
 

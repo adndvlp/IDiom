@@ -126,6 +126,7 @@ You already use 究竟 to press a question. It’s also a noun, the truth of the
 | 我=mi/my 爸爸 从不 说 “ 我 爱 你 ” ， 他 只2 问 我=me/me 吃·饱 了 没有=o_no/or_not 。 | Mi papá nunca dice «te quiero»; solo pregunta si ya comí bien. | My dad never says “I love you.” He just asks if I’ve had enough to eat. |
 | 飞机 很 快 就 消失 在=en/at 云 里=en/in 。 | El avión desapareció enseguida entre las nubes. | The plane soon disappeared into the clouds. |
 | 雨 停 以后 ， 雾 慢 慢 消失 了 。 | Cuando dejó de llover, la niebla fue desapareciendo. | After the rain stopped, the fog slowly disappeared. |
+| 坐 的 时候 ， 把 背2 直=enderezar/straighten 起来=arriba/up 。 | Al sentarte, endereza la espalda. | When you sit, straighten your back. |
 
 ## rule fate-and-misfortune
 
@@ -149,6 +150,7 @@ You already use 究竟 to press a question. It’s also a noun, the truth of the
 | 昨天 的 朋友 可能 变成 今天 的 敌人 。 | El amigo de ayer puede volverse el enemigo de hoy. | Yesterday’s friend can become today’s enemy. |
 | 他=su/his 的 父亲 不幸 去世 了 。 | Por desgracia, su padre falleció. | Sadly, his father passed away. |
 | 狗 救·了=completado/completed 主人 的 命 ， 自己 却 受 了 伤 。 | El perro le salvó la vida a su dueño, pero salió herido. | The dog saved its owner’s life but got hurt itself. |
+| 没·能 见·到=lograr/manage 父亲 最后 一 面2 ， 是=es/is 他=su/his 一生 最 大 的 不幸=desgracia/misfortune 。 | No haber visto a su padre por última vez fue la mayor desgracia de su vida. | Not getting to see his father one last time was the greatest misfortune of his life. |
 
 ## rule dear-and-now
 

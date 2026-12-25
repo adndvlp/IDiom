@@ -69,6 +69,7 @@ review:
 | 每 个 时代 都 有=tiene/has 自己=propio/own 的 流行 歌曲 。 | Cada época tiene sus propias canciones de moda. | Every era has its own hit songs. |
 | 年 初 的 计划 ， 年 底 才 开始 。 | Los planes de principios de año empiezan a fin de año. | The plans made at the start of the year only get going at the end. |
 | 她 研究 近代 历史 ， 也 收集 老 照片 。 | Investiga la historia moderna y también colecciona fotos antiguas. | She researches modern history and also collects old photographs. |
+| 我 初=recién/first 到 北京 的 时候 ， 一=un/a 个 朋友 也=ni/even 没有=tener/have 。 | Recién llegada a Beijing, no tenía ni un amigo. | When I first came to Beijing, I didn’t have a single friend. |
 
 ## rule how-old-how-great
 

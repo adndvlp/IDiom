@@ -81,6 +81,7 @@ The measurement can go before or after: 三米宽 or 宽三米, just like 高 an
 | 这 条 路 太 [窄/宽/斜] 了 ， 汽车 开 不 进去 。 | Esta calle es demasiado angosta, los coches no entran. | This street is too narrow. Cars can’t get in. |
 | 这 张2 桌子 一 米 长 ， 六·十 厘米 宽 ， 放·在=en/at 窗户 下面 正好 。 | Esta mesa mide un metro de largo por sesenta centímetros de ancho: queda justa debajo de la ventana. | This table is one meter long and sixty centimeters wide. It’s just right for under the window. |
 | 买 冰箱 以前 ， 先 量 一下 厨房 门 的=enlace/link [宽度/温度/位置] 。 | Antes de comprar el refrigerador, mide el ancho de la puerta de la cocina. | Before you buy the fridge, measure the width of the kitchen door. |
+| 这 张2 床 的 宽=ancho/width 是=es/is 一·米·五 。 | El ancho de esta cama es de metro y medio. | The width of this bed is five feet. |
 
 ## rule bent-and-slanted
 
@@ -100,6 +101,7 @@ The measurement can go before or after: 三米宽 or 宽三米, just like 高 an
 | 从 这儿 一直 走 ， 转 个 [弯/墙/根] 就 到 了 。 | Sigue derecho, das una vuelta y ya llegaste. | Go straight, turn the corner, and you’re there. |
 | 月亮 弯·弯 的 ， 像 一=un/a 只 小 船 。 | La luna está curvada, parece un barquito. | The moon is curved like a little boat. |
 | 你 看·看 ， 这 张2 照片 挂 [斜/窄/宽] 了 没有=o_no/or_not ？ | A ver, ¿no quedó chueca esta foto? | Take a look. Is this photo hanging crooked? |
+| 那 棵 树 往 右 斜=inclinarse/lean 了 一点儿 。 | Ese árbol se inclinó un poco a la derecha. | That tree’s leaning a little to the right. |
 
 ## rule centimeters
 

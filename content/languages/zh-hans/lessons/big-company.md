@@ -152,6 +152,7 @@ review:
 | 答应 了 却 不 做 ， 等于 骗 人=gente/people 。 | Prometer y no cumplir es como engañar. | Making a promise and not keeping it amounts to lying. |
 | 他们 俩 感情 很 好 ， 从来 不 单独 出现 。 | Se llevan tan bien que nunca aparecen por separado. | The two of them are so close that they never show up on their own. |
 | 妈妈 出差 的 时候 ， 我 代 她 照顾 花2 。 | Cuando mamá sale de viaje de trabajo, yo cuido las flores en su lugar. | When Mom is away on business, I look after the flowers for her. |
+| 他们 家=familia/family 三 代=generaciones/generations 都 是=es/is 医生 。 | En su familia son médicos desde hace tres generaciones. | There’ve been three generations of doctors in their family. |
 
 ## dialogue two-million
 

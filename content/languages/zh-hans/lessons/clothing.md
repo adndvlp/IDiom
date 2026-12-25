@@ -122,6 +122,7 @@ The same two syllables, swapped. 彩色 is the opposite of black and white: 彩�
 | 您 要 中·式 早饭 还是 西·式 早饭 ？ | ¿Desayuno chino u occidental? | Would you like a Chinese or a Western breakfast? |
 | 老·式 手机 的 电池 能=puede/can 用 一=un/one 个 星期 。 | La batería de los celulares de antes dura una semana. | The battery in an old-style phone lasts a week. |
 | 外面 冷 ， 再 套=ponerse/pull_on 一=un/a 件=prenda/item 毛衣 吧 。 | Hace frío afuera, ponte otro suéter encima. | It’s cold out. Pull another sweater on over that. |
+| 这个 沙发 的 套=funda/cover 该 洗 了 。 | Ya toca lavar la funda de este sofá. | It’s time to wash the cover on this sofa. |
 
 ## rule flowers-and-clouds
 
@@ -160,6 +161,7 @@ One flower is 一朵花; a bouquet is 一束花. 朵 counts clouds, too. In Chin
 | 这 条=prenda/pair 围巾 [配/系2/领] 你=tu/your 的 大衣 正好 。 | Esta bufanda combina perfecto con tu abrigo. | This scarf goes perfectly with your coat. |
 | 请 大家 把 书 合·上=cerrar/shut 。 | Cierren todos el libro, por favor. | Please close your books, everyone. |
 | 鞋 好看 不 好看 不 重要 ， 重要 的 是=es/is 合 脚 。 | No importa si los zapatos son bonitos, sino que te queden. | It doesn’t matter how the shoes look. What matters is that they fit. |
+| 你们 俩 站2 在=en/at 一起 真 配=perfectos/well_matched ！ | ¡Qué bien se ven ustedes dos juntos! | You two look so good together! |
 
 ## rule tying-and-pinning
 

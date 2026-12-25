@@ -141,6 +141,7 @@ A 原因 is a cause, chosen or not; a 理由 is the reason you give to defend so
 | 这 个 价格 很 [合理/轻易/必需] ， 买·吧 。 | Es un precio razonable, cómpralo. | The price is reasonable. Go ahead and buy it. |
 | 不要 轻易 相信 网上 的 广告 。 | No creas tan fácilmente en los anuncios de internet. | Don’t be too quick to believe ads online. |
 | 她 不 轻易 说 “ 对不起 ”。 | Ella no dice «perdón» así como así. | She doesn’t say “sorry” lightly. |
+| 成功 不 是=es/is 轻易=fácil/easy 的 事 。 | Tener éxito no es cosa fácil. | Success is no easy thing. |
 
 ## rule adding-it-up
 

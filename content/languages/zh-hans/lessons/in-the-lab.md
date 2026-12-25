@@ -61,6 +61,7 @@ They sound almost the same. 实验 (shíyàn) checks an idea under controlled co
 | 今天 的 [实验/结论/数据] 需要 三 个 小时 。 | El experimento de hoy lleva tres horas. | Today’s experiment takes three hours. |
 | 这 种 新 药 还=todavía/still 在=está/is 试验 ， 不 能=puede/can 随便 用 。 | Esta nueva medicina todavía está a prueba, no se puede usar así nomás. | This new drug is still being tested. It can’t just be used freely. |
 | 她 每 天 在=en/at 实验室 待·到=hasta/to 晚上 十 点 。 | Todos los días se queda en el laboratorio hasta las diez de la noche. | She stays in the lab until ten every night. |
+| 我们 实验=probar/try 了 很 多=muchos/many 次=veces/times ， 终于 成功 了 。 | Hicimos la prueba muchas veces y por fin salió bien. | We tried it over and over, and it finally worked. |
 
 ## rule physics-and-chemistry
 
@@ -116,6 +117,7 @@ It’s for chemicals and for people: 化学反应, 他没有反应. It’s also 
 | --- | --- | --- |
 | 听·到=lograr/manage 这个 消息 ， 他=su/his 的 第-一 [反应/程序/用法] 是=es/is 不 相信 。 | Al oír la noticia, su primera reacción fue no creerla. | When he heard the news, his first reaction was not to believe it. |
 | 这 两 种 东西 放·在=en/at 一起 ， 会=futuro/will 发生 什么 反应 ？ | ¿Qué reacción se produce si juntas estas dos sustancias? | What reaction do you get if you put these two things together? |
+| 他 反应=reaccionar/react 很 快=rápido/quickly ， 球 一=en_cuanto/as_soon_as 来 就 接·住 了 。 | Reacciona rápido: en cuanto llega la pelota, la atrapa. | He reacts fast. The second the ball comes, he catches it. |
 
 ## rule write-it-down
 
@@ -192,6 +194,7 @@ It’s for chemicals and for people: 化学反应, 他没有反应. It’s also 
 | 数据 太 少 ， 研究 人员 的 态度 很 [谨慎/随手/模糊] 。 | Como hay pocos datos, los investigadores se muestran prudentes. | There’s too little data, so the researchers are being cautious. |
 | 只2 做·了=completado/completed 一=un/a 次 实验 ， 现在 得3 出 结论 还 太 早 。 | Solo se hizo un experimento, es muy pronto para sacar conclusiones. | We’ve only done one experiment. It’s too soon to draw any conclusions. |
 | 病人 的 情况 已经 稳定 了 ， 请 放心 。 | El paciente ya está estable, no se preocupe. | The patient is stable now. Please don’t worry. |
+| 先 稳定=estabilizar/stabilize 一下 温度 ， 再=luego/then 继续 。 | Primero estabiliza la temperatura y luego sigue. | Stabilize the temperature first, then go on. |
 
 ## rule from-this-angle
 

@@ -100,6 +100,7 @@ review:
 | 她 在=en/at 这 个 项目 上=en/on 投入 了 很 多=muchos/many 时间 。 | Le dedicó muchísimo tiempo a este proyecto. | She’s put a lot of time into this project. |
 | 我们 不 缺 主意 ， 缺 资金 。 | No nos faltan ideas, nos faltan fondos. | We’re not short of ideas. We’re short of funds. |
 | 她 画 画=dibujo/drawing 的=que/who 时候 特别 投入=concentrada/absorbed ， 叫 她 也 听 不 见=percibir/perceive 。 | Cuando pinta se concentra tanto que la llamas y no oye. | She gets so absorbed when she paints that she doesn’t hear you calling. |
+| 这个 项目 的 投入=inversión/investment 很 大 ， 要=necesitar/need 三 家=unidad/unit 公司 一起 做 。 | La inversión de este proyecto es grande: hacen falta tres empresas. | This project’s a big investment. It takes three companies working together. |
 
 ## rule the-numbers
 

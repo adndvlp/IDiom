@@ -171,6 +171,7 @@ Either the water or the thing holding it can leak: 漏水, 屋子漏了. A word 
 | --- | --- | --- |
 | 书架 上=en/on 都 是=es/is [灰/玻璃/木头] ， 多=cuánto/how 久 没 擦 了 ？ | El librero está lleno de polvo, ¿desde cuándo no lo limpias? | The bookshelf is covered in dust. How long has it been since you wiped it? |
 | 老 胡同 的 墙 ， 大=mayor/greater 部分 是=son/are 灰色 的 。 | En los callejones viejos, la mayoría de los muros son grises. | Most of the walls in the old hutongs are gray. |
+| 他 穿·着 一=un/a 件=prenda/item 灰=gris/gray 大衣 。 | Lleva puesto un abrigo gris. | He’s wearing a gray coat. |
 
 ## rule falling-down
 

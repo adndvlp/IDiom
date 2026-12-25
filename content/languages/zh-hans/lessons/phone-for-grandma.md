@@ -124,6 +124,7 @@ Phone vocabulary: 设置 is the settings, and also setting them; 应用 are the 
 | 发生 交通 事故 ， 请 [拨打/推广/反映] 一·二·二 。 | En caso de accidente de tránsito, marque el 122. | If there’s a traffic accident, dial 122. |
 | 铃 响 了 ， 快 去 开 门 。 | Está sonando el timbre, corre a abrir. | The bell’s ringing. Go get the door. |
 | 把 手机 设置·到=hasta/to 飞行 模式 ， 世界 就 安静 了 。 | Pones el celular en modo avión y el mundo se queda en silencio. | Set your phone to airplane mode and the world goes quiet. |
+| 他 学 的 不 是=es/is 理论 物理 ， 是=es/is 应用=aplicada/applied 物理 。 | No estudia física teórica, sino física aplicada. | He isn’t studying theoretical physics. It’s applied physics. |
 
 ## rule moving-things
 

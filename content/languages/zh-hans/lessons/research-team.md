@@ -105,6 +105,7 @@ review:
 | 技术 推动 社会 发展 。 | La tecnología impulsa el desarrollo de la sociedad. | Technology drives social development. |
 | 消息 [迅速/紧密/敏感] 传·开 了 。 | La noticia corrió rápido. | The news spread fast. |
 | 交流 能=puede/can 促进 友谊 。 | El intercambio fomenta la amistad. | Exchange helps friendship grow. |
+| 她 爷爷 的 思想 很 进步=progresista/progressive 。 | Su abuelo tiene ideas muy progresistas. | Her grandpa’s ideas are very progressive. |
 
 ## rule step-after-step
 
@@ -148,6 +149,7 @@ review:
 | 两 家=unidad/unit 公司 有=tiene/has 紧密 的 合作 关系 。 | Las dos empresas mantienen una colaboración estrecha. | The two companies work closely together. |
 | 睡眠 和 健康 的 关系 十分 紧密 。 | El sueño y la salud están estrechamente relacionados. | Sleep and health are closely linked. |
 | 为了 写 这 本 书 ， 他 深入=adentrarse/go_deep_into 山区 住 了 一=un/a 年=años/years 。 | Para escribir este libro se internó un año en las montañas. | To write this book, he went deep into the mountains and lived there for a year. |
+| 这 是=es/is 两 所 大学 的 联合=conjunto/joint 项目 。 | Es un proyecto conjunto de dos universidades. | It’s a joint project between two universities. |
 
 ## dialogue six-people-and-a-dog
 

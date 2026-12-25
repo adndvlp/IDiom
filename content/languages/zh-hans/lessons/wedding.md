@@ -167,6 +167,7 @@ You 穿 a 西装, and 打 or 系 a 领带. 圆 is round, like the table at a ban
 | 我们 约定 ， 谁 先 喝·醉 ， 谁 洗 碗 。 | Quedamos en que el primero que se emborrache lava los platos. | We agreed that whoever gets drunk first washes the dishes. |
 | 有时 一=un/a 个 拥抱 比 一=un/a 百 句 安慰 有用 。 | A veces un abrazo sirve más que cien palabras de consuelo. | Sometimes one hug helps more than a hundred comforting words. |
 | 墙 上=en/on 挂·着 他们 二·十 年=años/years 前=antes/before 的 合影 。 | En la pared cuelga una foto de los dos de hace veinte años. | On the wall hangs a photo of them together from twenty years ago. |
+| 他们=su/their 的 婚礼 还=todavía/still 没 定期=fijar_fecha/set_a_date 。 | Todavía no fijan la fecha de su boda. | They still haven’t set a date for their wedding. |
 
 ## rule whatever-she-says
 

@@ -65,6 +65,7 @@ review:
 | 成年 人=gente/people 也 会=futuro/will 害怕 ， 只2 是=es/is 不 说 。 | Los adultos también tienen miedo, solo que no lo dicen. | Grown-ups get scared too; they just don’t say so. |
 | 这 部 电影 只2 适合 成人 看 。 | Esta película es solo para adultos. | This movie is only suitable for adults. |
 | 秋天 ， 院子 里=en/in 的 苹果 都 成熟=madurar/ripen 了 。 | En otoño maduraron todas las manzanas del patio. | In the fall, all the apples in the yard ripened. |
+| 两 个 女儿 都 已经 长2 大 成人=ser_adulto/be_grown_up 。 | Sus dos hijas ya son adultas. | Both of their daughters are all grown up. |
 
 ## rule then-now-and-later
 
@@ -110,6 +111,7 @@ review:
 | 孩子 自觉 写 作业 的 那 一=una/one 天=día/day ， 妈妈 还=además/also 以为 他 病 了 。 | El día que el niño hizo la tarea por iniciativa propia, su mamá pensó que estaba enfermo. | The day the child did his homework without being told, his mother thought he was ill. |
 | 他 主动 承认·了=completado/completed 自身 的 错误 。 | Reconoció por propia iniciativa sus errores. | He owned up to his own mistakes without being asked. |
 | 对 他 来 说 ， 女儿 是=es/is 唯一 的 依靠=apoyo/support 。 | Para él, su hija es su único apoyo. | His daughter is the only person he can lean on. |
+| 她 自觉=creer/feel 唱 得 不错 ， 就 报名 了 。 | Creyó que cantaba bien y se inscribió. | She felt she sang pretty well, so she signed up. |
 
 ## rule going-after-it
 

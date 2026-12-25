@@ -110,6 +110,7 @@ review:
 | 大家 都 很 [期待/导演/制作] 明天 的 比赛 。 | Todos esperan con ilusión el partido de mañana. | Everyone’s looking forward to tomorrow’s game. |
 | 每 个 演员 的 表演 都 很 出色 。 | Todos los actores estuvieron sobresalientes. | Every actor gave an outstanding performance. |
 | 孩子 们 每 天=día/day 都 期待·着 周末 。 | Los niños esperan el fin de semana todos los días. | The children look forward to the weekend every single day. |
+| 导演 下 了 令=orden/order ， 谁 都=ni/even 不 能=puede/can 用 手机 。 | El director dio la orden: nadie puede usar el celular. | The director gave the order: no phones for anyone. |
 
 ## rule three-times-in-a-row
 

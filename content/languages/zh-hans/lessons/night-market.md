@@ -153,6 +153,8 @@ It’s the opposite of 香. 臭豆腐 “stinks but tastes great”: 闻着臭�
 | --- | --- | --- |
 | [沿/从/把] 着 这 条 河 走 十 分钟 ， 就 能=puede/can 看见 夜市 。 | Camina diez minutos a lo largo de este río y verás el mercado nocturno. | Walk along this river for ten minutes, and you’ll see the night market. |
 | 沿 路 都 是=es/is 卖 小吃 的 ， 走 两 步 就 想=quiero/want_to 停 下来 。 | A lo largo de la calle todo son puestos de comida: das dos pasos y ya quieres pararte. | There are snack stalls all along the street. You take two steps and want to stop. |
+| 别 坐 在=en/at 床 沿=orilla/edge 上=en/on ， 会=futuro/will 掉 下来 。 | No te sientes en la orilla de la cama, te vas a caer. | Don’t sit on the edge of the bed. You’ll fall off. |
+| 那 条 路 沿=bordear/run_along 河 ， 晚上 很 安静 。 | Esa calle bordea el río y de noche es tranquila. | That road runs along the river, and it’s quiet at night. |
 
 ## rule in-the-crowd
 

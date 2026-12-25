@@ -63,6 +63,7 @@ review:
 | 从 空中 看 ， 我们=nuestro/our 的 城市 像 一=un/a 张2 地图 。 | Desde el aire, nuestra ciudad parece un mapa. | From the air, our city looks like a map. |
 | 这 次 飞行 一共 需要 十·三 个 小时=horas/hours 。 | Este vuelo dura trece horas en total. | This flight takes thirteen hours in all. |
 | 她 小时候 的 梦想 是=es/is 当 [飞行员/居民/路人] 。 | De niña soñaba con ser piloto. | As a child, she dreamed of being a pilot. |
+| 这 家=unidad/unit 饭店 有=tiene/has 一=un/a 个 空中=en_lo_alto/rooftop 花园 。 | Este hotel tiene un jardín en la azotea. | This hotel has a rooftop garden. |
 
 ## rule taking-in-the-view
 

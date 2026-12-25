@@ -106,6 +106,7 @@ A 机器 is any machine; if it looks a bit like a person or does a person’s jo
 | 爷爷 说 ， 筷子 也 是=es/is 高科技 产品 。 | Mi abuelo dice que los palillos también son un producto de alta tecnología. | Grandpa says chopsticks are a high-tech product too. |
 | 这 家=unidad/unit 工厂 全 是=es/is 高科技 ， 可是 打扫 还=todavía/still 得2 用 人工 。 | Esta fábrica es pura alta tecnología, pero la limpieza todavía se hace a mano. | This factory is all high tech, but the cleaning still has to be done by hand. |
 | 我 想=quiero/want_to 系统=sistemático/systematic 地 学 一·学 中国 历史 。 | Quiero estudiar la historia de China de manera sistemática. | I want to study Chinese history systematically. |
+| 她 年=años/years 年=años/years 都 是=es/is 我们=nuestra/our 医院 的 先进=modelo/role_model 。 | Cada año la eligen empleada modelo del hospital. | Year after year, she’s our hospital’s model employee. |
 
 ## rule getting-newer
 

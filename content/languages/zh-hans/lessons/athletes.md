@@ -105,6 +105,7 @@ A 选手 is anyone who competes, on a track or in a singing contest. 跳高 is t
 | 他 三 次=veces/times 进 决赛 ， 三 次=veces/times 都 没 拿·到=lograr/manage 冠军 。 | Llegó tres veces a la final y ninguna ganó el título. | He made the final three times and never once took the title. |
 | 胜利 以后 ， 他 第-一 个 感谢 的 是=es/is 对手 。 | Tras la victoria, al primero que dio las gracias fue a su rival. | After the victory, the first person he thanked was his opponent. |
 | 两 队 实力 差不多 ， 谁 胜 谁 输 很 难 说 。 | Los dos equipos están parejos; es difícil decir quién ganará y quién perderá. | The two teams are about equal; it’s hard to say who will win and who will lose. |
+| 今天 晚上 这 两2 个 队 决赛=jugar_la_final/play_the_final ， 你 看 不 看 ？ | Hoy en la noche estos dos equipos juegan la final, ¿la vas a ver? | These two teams play in the final tonight. Are you watching? |
 
 ## rule fighting-for-it
 

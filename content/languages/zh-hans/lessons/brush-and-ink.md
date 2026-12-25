@@ -137,6 +137,7 @@ As a verb, it’s to part or be apart: 分别十年. As an adverb, it shares thi
 | --- | --- | --- |
 | 兄弟 俩 [分别/互相/渐渐] 学 了 法律 和 医学 。 | De los dos hermanos, uno estudió derecho y el otro, medicina. | The two brothers studied law and medicine, respectively. |
 | 分别 十 年=años/years 以后 ， 他们 又 见面 了 。 | Tras diez años separados, volvieron a verse. | After ten years apart, they met again. |
+| 这 两2 个 词 的 意思 有=hay/there_is 什么 分别=diferencia/difference ？ | ¿Qué diferencia hay entre estas dos palabras? | What’s the difference in meaning between these two words? |
 
 ## rule what-makes-a-picture
 
@@ -159,6 +160,7 @@ Parts 构成 a whole. What can’t be seen 体现 in what can: your character, i
 | 这些 照片 对=a/to 我 来=para/to 说 非常 珍贵 。 | Estas fotos son muy valiosas para mí. | These photos are very precious to me. |
 | 几=unos/a_few 个 简单 的 字 ， 体现 了 父亲 深厚 的 爱 。 | Unas cuantas palabras sencillas muestran el amor profundo de un padre. | A few simple words show a father’s deep love. |
 | 山 、 水 和 一=un/a 条 小 船 ， 构成 了 整 幅 画=dibujo/drawing 。 | Una montaña, agua y una barquita componen el cuadro entero. | A mountain, water and a small boat make up the whole picture. |
+| 这个 班 的 学生 构成=composición/makeup 很 复杂 ， 哪 国 人=personas/people 都=todo/all 有=hay/there_is 。 | La composición de este grupo es muy variada: hay alumnos de todos los países. | The makeup of this class is very mixed. There are students from everywhere. |
 
 ## rule smaller-and-closer
 
@@ -179,6 +181,7 @@ Parts 构成 a whole. What can’t be seen 体现 in what can: your character, i
 | 请 把 这 张2 图片 缩小 一点儿=un_poco/a_bit 。 | Haz esta imagen un poco más pequeña, por favor. | Please make this picture a little smaller. |
 | 这里 连续 下=caer/fall 了 三 天=días/days 雨 。 | Aquí llovió tres días seguidos. | It rained here for three days in a row. |
 | 有=tiene/has 了 高铁 ， 城市 之间 的 距离 好像 缩小 了 。 | Con el tren de alta velocidad parece que se acortó la distancia entre las ciudades. | With high-speed rail, the distance between cities seems to have shrunk. |
+| 这儿 的 商店 很 集中=concentradas/close_together ， 买 东西 方便 。 | Aquí las tiendas están muy juntas, es cómodo para comprar. | The stores here are all close together, so shopping’s easy. |
 
 ## rule green-hills
 

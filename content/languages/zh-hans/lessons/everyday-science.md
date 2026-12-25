@@ -84,6 +84,7 @@ The steps of science: 观察 is to watch closely, 分析 to separate out the cau
 | 我们 认识 很 偶然 ： 他 拿·错 了 我=mi/my 的 伞 。 | Nos conocimos por casualidad: él se llevó mi paraguas por error. | We met by chance. He took my umbrella by mistake. |
 | 年龄 与 能力 无关 。 | La edad no tiene que ver con la capacidad. | Age has nothing to do with ability. |
 | 任何 事物 都 有=tiene/has 好 和 坏 两 个 方面 。 | Todo tiene un lado bueno y uno malo. | Everything has a good side and a bad side. |
+| 这 次=veces/times 发现 是=es/is 偶然 ， 也 是=es/is 必然 。 | Este descubrimiento fue casualidad, pero también era inevitable. | This discovery was chance, but it was also inevitable. |
 
 ## rule how-strong-how-close
 
@@ -128,6 +129,7 @@ The steps of science: 观察 is to watch closely, 分析 to separate out the cau
 | 他 显然 没 做 准备 ， 连 题目 都=ni/even 没 看 。 | Es evidente que no se preparó: ni siquiera leyó el tema. | He clearly didn’t prepare. He hadn’t even read the topic. |
 | 他 把 地图 拿·反 了 ， 我们 白=en_vano/in_vain 走·了=completado/completed 一=un/a 个 小时=horas/hours 。 | Tenía el mapa al revés y caminamos una hora para nada. | He was holding the map the wrong way round, and we walked an hour for nothing. |
 | 黑色 的 衣服 应该 反=voltear/turn_over 过来 晒 。 | La ropa negra se debe tender al revés. | You should turn black clothes inside out before drying them in the sun. |
+| 他 帮 了 别人 ， 反=encima/instead 被 骂 了 一=un/a 顿 。 | Ayudó a alguien y encima lo regañaron. | He helped someone out and got yelled at instead. |
 
 ## rule reasoning-step-by-step
 

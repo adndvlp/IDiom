@@ -62,6 +62,7 @@ You say 谈恋爱 when two people are going out. Couples 分手, and married peo
 | 失恋 的 人=personas/people 不 想 听 道理 。 | Quien tiene el corazón roto no quiere oír razones. | Someone with a broken heart doesn’t want to hear reason. |
 | 他 父母 离婚 以后 ， 他 跟 奶奶 一起 住 。 | Después del divorcio de sus padres se fue a vivir con su abuela. | After his parents divorced, he lived with his grandma. |
 | 奶奶 说 ， 她 年轻 时 也 谈·过 一=un/a 次 不 敢 告诉 父母 的 恋爱 。 | Mi abuela dice que de joven también tuvo un amor que no se atrevió a contarles a sus padres. | Grandma says that when she was young, she too had a love she didn’t dare tell her parents about. |
+| 他们 俩 恋爱=enamorarse/fall_in_love 了 ， 谁 都=todo/all 看 得 出来 。 | Esos dos se enamoraron, se les nota a leguas. | Those two have fallen in love. Anyone can see it. |
 
 ## rule what-a-face-says
 
@@ -143,6 +144,9 @@ All three are tears. 眼泪 is the everyday word, 泪水 turns up in novels, and
 | 医生 [劝/抓/骗] 他 少 喝 酒 。 | El médico le aconsejó que bebiera menos. | The doctor advised him to drink less. |
 | 我 心里 很 矛盾 ： 想 去 ， 又 怕 去 。 | Estoy en un dilema: quiero ir y me da miedo ir. | I’m torn. I want to go, and I’m scared to. |
 | 没 跟 姥爷 好·好=listo/done 说 再见 ， 是=es/is 我 最 大 的 遗憾 。 | Lo que más lamento es no haberme despedido bien de mi abuelo. | My biggest regret is never saying a proper goodbye to my grandpa. |
+| 很 遗憾=lamentable/regrettable ， 我 明天 不 能=puedo/can 来 。 | Lo lamento mucho, mañana no puedo ir. | Regrettably, I can’t come tomorrow. |
+| 你 前面 说=dijiste/said 的 和 后面 说=dijiste/said 的 矛盾=contradecirse/contradict 了 。 | Lo que dijiste al principio contradice lo que dijiste después. | What you said earlier contradicts what you said later. |
+| 他 来 不 来 还=todavía/still 说不定=no_es_seguro/uncertain 呢 。 | Todavía no es seguro que venga. | It’s still uncertain whether he’s coming. |
 
 ## rule sinking
 

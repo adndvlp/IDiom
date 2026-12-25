@@ -125,6 +125,7 @@ These are the words that open a gala. You’ll also hear 欢迎光临 when you w
 | 那 棵 老 树 是=es/is 我们 村 的 标志 。 | Ese árbol viejo es el símbolo de nuestro pueblo. | That old tree is our village’s landmark. |
 | 一=un/a 句 笑话 使得 紧张 的 会2 轻松·了=completado/completed 起来=empezar/start 。 | Un chiste relajó una reunión tensa. | One joke made a tense meeting relax. |
 | 大学 毕业 标志=marcar/mark 着 新 生活 的 开始 。 | Terminar la universidad marca el comienzo de una vida nueva. | Graduating from college marks the start of a new life. |
+| 做 事情 要=hay_que/have_to 分 先后=orden/order 。 | Las cosas hay que hacerlas en orden. | You have to do things in the right order. |
 
 ## rule less-talk-more-action
 
@@ -148,6 +149,7 @@ These are the words that open a gala. You’ll also hear 欢迎光临 when you w
 | 有=hay/there_is 人=gente/people 靠 运气 ， 有=hay/there_is 人=gente/people 靠 努力 。 | Unos confían en la suerte y otros en el esfuerzo. | Some people count on luck, and some on hard work. |
 | 感谢 各 位 的 大力 帮助 ！ | ¡Gracias a todos por su enorme ayuda! | Thank you all for your tremendous help! |
 | 她 把 花2 插·在=en/at 旧 瓶子 里=en/in ， 像 一=un/a 幅 画=dibujo/drawing 。 | Puso las flores en una botella vieja y parecen un cuadro. | She put the flowers in an old bottle, and they look like a painting. |
+| 这 次=veces/times 搬·家 ， 朋友·们 出 了 大力=mucha_ayuda/a_big_hand 。 | En esta mudanza los amigos ayudaron muchísimo. | My friends were a huge help with this move. |
 
 ## dialogue where-is-the-star
 

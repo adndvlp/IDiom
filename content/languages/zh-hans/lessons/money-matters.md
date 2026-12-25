@@ -100,6 +100,7 @@ The 账户 is the account, and the 账号 is its number; your login for email or
 | --- | --- | --- |
 | 请 看 清楚 以后 再=luego/then [签字/充值/退] 。 | Léalo bien antes de firmar. | Please read it carefully before you sign. |
 | 我 有=tiene/has 那 位 作家 的 签名 。 | Tengo el autógrafo de ese escritor. | I have that writer’s autograph. |
+| 这 张2 表格 上=en/on 没有=no_hay/there_isn’t 经理 的 签字=firma/signature ， 不 能=puede/can 用 。 | A este formulario le falta la firma del gerente, así que no sirve. | This form doesn’t have the manager’s signature on it, so you can’t use it. |
 
 ## rule collecting-what-s-yours
 

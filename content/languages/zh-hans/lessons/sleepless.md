@@ -97,6 +97,7 @@ You set a 闹钟 with 定, and when it goes off, it 响. 规律 is the pattern i
 | --- | --- | --- |
 | 我 [通常/老是/仿佛] 十·一 点 睡 ， 周末 晚 一点儿=más/a_bit 。 | Normalmente me duermo a las once, los fines de semana un poco más tarde. | I usually go to bed at eleven, a bit later on weekends. |
 | 邻居 的 狗 老是 半夜 叫 。 | El perro de al lado siempre ladra en la madrugada. | The dog next door is forever barking in the middle of the night. |
+| 通常=habitual/usual 的 情况 下=en/under ， 三 天=días/days 就 能=puede/can 收到 。 | Lo habitual es recibirlo en tres días. | Under usual circumstances, it arrives within three days. |
 
 ## rule breathing
 

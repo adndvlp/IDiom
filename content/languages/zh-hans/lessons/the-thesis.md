@@ -81,6 +81,7 @@ A 论文 can be anything from a term paper to a thesis: 毕业论文. The 题目
 | 这 个 问题 值得 好好 思考 。 | Esta pregunta merece que la pensemos con calma. | This question deserves some real thought. |
 | 学 数学 可以 锻炼 一=un/a 个 人=personas/people 的 逻辑 [思维/标题/学分] 。 | Estudiar matemáticas ejercita el pensamiento lógico. | Studying math trains your logical thinking. |
 | 很 难 描述 他=su/his 的 思维 ， 不过 结果 总是 对 的 。 | Es difícil describir cómo piensa, pero el resultado siempre es correcto. | It’s hard to describe how he thinks, but the result is always right. |
+| 动物 也 会 思维=pensar/think 吗 ？ | ¿Los animales también piensan? | Can animals think too? |
 
 ## rule the-bones-of-a-text
 
@@ -156,6 +157,7 @@ These are the two classic exercises: 概括 gathers the main points in a few wor
 | 请 用=con/with 两 句 中文 [概括/描述/挑选] 这 篇 文章 的 主要 内容 。 | Resume en dos frases en chino lo principal de este artículo. | Sum up the main points of this article in two Chinese sentences. |
 | 警察 让=pedir/ask 他 描述 一下 那 个 人=personas/people 的 样子 。 | La policía le pidió que describiera a esa persona. | The police asked him to describe what that person looked like. |
 | 一=un/a 本 三·百 页 的 小说 ， 妹妹 用=con/with 五 个 字 就 概括 了 ： “ 他们 没 结婚 。 ” | Mi hermana resumió una novela de trescientas páginas en tres palabras: «No se casaron». | My sister summed up a three-hundred-page novel in five words: “They didn’t get married, though.” |
+| 他 说 得 太 概括=general/broad ， 我 想=quiero/want_to 知道 详细 的 情况 。 | Habló muy en general, yo quiero saber los detalles. | What he said was too broad. I want the details. |
 
 ## rule late-night-writing
 

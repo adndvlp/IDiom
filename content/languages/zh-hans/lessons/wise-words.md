@@ -98,6 +98,7 @@ One in ten thousand: something that almost certainly won’t happen, and it’s 
 | --- | --- | --- |
 | [万一/其实/果汁] 赶 不 上=lograr/manage 火车 ， 就 坐 下=próximo/next 一 班 。 | Si por algo perdemos el tren, tomamos el siguiente. | If we do miss the train, we’ll take the next one. |
 | 带·上=puesto/on 护照 吧=suposición/guess ， 万一 用·得·上=lograr/manage 呢 ？ | Lleva el pasaporte, ¿y si hace falta? | Take your passport. What if you need it? |
+| 不 怕 一·万 ， 就 怕 万一=imprevisto/the_unexpected 。 | No preocupan las diez mil veces que sale bien, sino la única que sale mal. | It’s not the ten thousand times it goes right that worry you. It’s the one time it doesn’t. |
 
 ## rule a-little-more-formal
 
