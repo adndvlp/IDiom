@@ -213,7 +213,9 @@
         {"id": "todays-china", "label": {"es": "China hoy", "en": "China today"},
           "lessons": ["fair-schooling", "big-country", "law-and-rights", "building-boom", "changing-views"]},
         {"id": "economy", "label": {"es": "Economía", "en": "The economy"},
-          "lessons": ["trade-fair", "on-the-market", "big-company"]}
+          "lessons": ["trade-fair", "on-the-market", "big-company"]},
+        {"id": "the-arts", "label": {"es": "Las artes", "en": "The arts"},
+          "lessons": ["at-the-movies", "reading-poems", "music-and-dance", "theater", "legends"]}
       ]
     },
     {
