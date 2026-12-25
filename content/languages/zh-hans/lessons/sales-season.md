@@ -242,7 +242,7 @@ You know 不过 as “but.” Before a verb or an amount, it’s “no more than
 | landlord | 纸 又 不 会=futuro/will 坏 。 而且 买 九 送 一 。 | El papel no se echa a perder. Y por nueve cajas te regalan una. | Paper doesn’t go bad. And if you buy nine boxes, you get one free. |
 | liming | 那=entonces/then 您 省2 了 多少 钱 ？ | ¿Y cuánto se ahorró? | So how much did you save? |
 | landlord | 省2 了 四·十 块 ， 花·了=completado/completed 六 百 。 …… 你 笑 什么 笑 ！ 这 都 是=es/is 优质 品牌 ！ | Me ahorré cuarenta y gasté seiscientos. …¡De qué te ríes! ¡Es una marca de primera! | I saved forty and spent six hundred. …What are you laughing at? It’s a top-quality brand! |
-| liming | 我 没 笑 。 我 是=énfasis/emphasis 在=está/is 想=pensar/think ， 这些 箱子 可以 当 沙发 。 | No me río. Es que estaba pensando que las cajas pueden servir de sofá. | I’m not laughing. I was just thinking the boxes would make a good sofa. |
+| liming | 我 没 笑 。 我 是=énfasis/emphasis 在=está/is 想=pensar/think ， 这些 箱子 可以 做 沙发 。 | No me río. Es que estaba pensando que las cajas pueden servir de sofá. | I’m not laughing. I was just thinking the boxes would make a good sofa. |
 
 ## text five-stars
 

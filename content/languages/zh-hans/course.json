@@ -209,7 +209,9 @@
         {"id": "nature", "label": {"es": "La naturaleza", "en": "The natural world"},
           "lessons": ["desert", "wild-animals", "storms", "earth-resources", "countryside"]},
         {"id": "science", "label": {"es": "Ciencia y ambiente", "en": "Science and the environment"},
-          "lessons": ["clean-city", "less-waste", "everyday-science", "research-team"]}
+          "lessons": ["clean-city", "less-waste", "everyday-science", "research-team"]},
+        {"id": "todays-china", "label": {"es": "China hoy", "en": "China today"},
+          "lessons": ["fair-schooling", "big-country", "law-and-rights", "building-boom", "changing-views"]}
       ]
     },
     {
@@ -277,7 +279,9 @@
     "attendant": {"es": "La encargada del vagón", "en": "Train attendant"},
     "caller": {"es": "La voz del teléfono", "en": "Caller"},
     "twins": {"es": "Los gemelos", "en": "The twins"},
-    "athlete": {"es": "Lin Yu", "en": "Lin Yu"}
+    "athlete": {"es": "Lin Yu", "en": "Lin Yu"},
+    "engineer": {"es": "El ingeniero", "en": "The engineer"},
+    "pupil": {"es": "Un alumno", "en": "A pupil"}
   },
   "retired": [
     {"id": "hello-world-overview", "groupId": "hello-world", "replacedBy": "hello"},
