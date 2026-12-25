@@ -145,11 +145,11 @@ You follow a rule, 遵守规则, or break it, 违反规则. Official requirement
 
 ### es
 
-吵 es ruidoso, y también despertar o molestar con ruido: 吵醒, 别吵. 静 pide silencio: 静一静. Para describir un lugar se dice 安静.
+吵 es ruidoso, y también molestar con ruido o discutir a gritos: 吵醒, 跟他吵. 静 pide silencio: 静一静. Para describir un lugar se dice 安静.
 
 ### en
 
-吵 is noisy, and also to bother or wake someone with noise: 吵醒, 别吵. 静 asks for quiet: 静一静. To describe a place, use 安静.
+吵 is noisy, and also to bother someone with noise or to argue loudly: 吵醒, 跟他吵. 静 asks for quiet: 静一静. To describe a place, use 安静.
 
 | text | es | en |
 | --- | --- | --- |

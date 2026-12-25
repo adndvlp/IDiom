@@ -191,7 +191,9 @@
         {"id": "grad-school", "label": {"es": "De vuelta a clases", "en": "Back to class"},
           "lessons": ["choosing-courses", "the-thesis", "words-and-sounds", "in-the-lab", "campus-clubs"]},
         {"id": "on-the-move", "label": {"es": "En movimiento", "en": "On the move"},
-          "lessons": ["long-distance", "traffic-accident", "by-car", "shipping", "high-up"]}
+          "lessons": ["long-distance", "traffic-accident", "by-car", "shipping", "high-up"]},
+        {"id": "health-first", "label": {"es": "La salud primero", "en": "Health first"},
+          "lessons": ["injury", "staying-well", "low-spirits", "sleepless", "healthy-habits"]}
       ]
     },
     {
