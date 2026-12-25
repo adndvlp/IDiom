@@ -195,7 +195,9 @@
         {"id": "health-first", "label": {"es": "La salud primero", "en": "Health first"},
           "lessons": ["injury", "staying-well", "low-spirits", "sleepless", "healthy-habits"]},
         {"id": "money-well-spent", "label": {"es": "El dinero", "en": "Money matters"},
-          "lessons": ["sales-season", "money-matters", "home-appliances", "clothing", "spending"]}
+          "lessons": ["sales-season", "money-matters", "home-appliances", "clothing", "spending"]},
+        {"id": "making-a-living", "label": {"es": "Ganarse la vida", "en": "Making a living"},
+          "lessons": ["project-team", "new-job", "quitting", "startup", "management"]}
       ]
     },
     {
