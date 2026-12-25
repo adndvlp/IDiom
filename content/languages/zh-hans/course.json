@@ -199,7 +199,9 @@
         {"id": "making-a-living", "label": {"es": "Ganarse la vida", "en": "Making a living"},
           "lessons": ["project-team", "new-job", "quitting", "startup", "management"]},
         {"id": "screens", "label": {"es": "Pantallas", "en": "Screens"},
-          "lessons": ["robots", "livestream", "news", "social-media", "phone-for-grandma"]}
+          "lessons": ["robots", "livestream", "news", "social-media", "phone-for-grandma"]},
+        {"id": "living-traditions", "label": {"es": "Tradiciones vivas", "en": "Living traditions"},
+          "lessons": ["new-years-eve", "wise-words", "brush-and-ink", "kung-fu-master", "old-ideas"]}
       ]
     },
     {
