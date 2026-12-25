@@ -201,7 +201,9 @@
         {"id": "screens", "label": {"es": "Pantallas", "en": "Screens"},
           "lessons": ["robots", "livestream", "news", "social-media", "phone-for-grandma"]},
         {"id": "living-traditions", "label": {"es": "Tradiciones vivas", "en": "Living traditions"},
-          "lessons": ["new-years-eve", "wise-words", "brush-and-ink", "kung-fu-master", "old-ideas"]}
+          "lessons": ["new-years-eve", "wise-words", "brush-and-ink", "kung-fu-master", "old-ideas"]},
+        {"id": "family-life", "label": {"es": "La familia", "en": "Family life"},
+          "lessons": ["family-roots", "little-ones", "breaking-up", "coming-of-age", "wedding"]}
       ]
     },
     {
@@ -267,7 +269,8 @@
     "farmer": {"es": "El campesino", "en": "Farmer"},
     "researcher": {"es": "La investigadora", "en": "Researcher"},
     "attendant": {"es": "La encargada del vagón", "en": "Train attendant"},
-    "caller": {"es": "La voz del teléfono", "en": "Caller"}
+    "caller": {"es": "La voz del teléfono", "en": "Caller"},
+    "twins": {"es": "Los gemelos", "en": "The twins"}
   },
   "retired": [
     {"id": "hello-world-overview", "groupId": "hello-world", "replacedBy": "hello"},

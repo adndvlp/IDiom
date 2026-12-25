@@ -1,0 +1,220 @@
+---
+title:
+  es: 'Ya soy grande'
+  en: 'All grown up'
+goal:
+  es: 'Comparar etapas de la vida y lo que cambió en ti.'
+  en: 'Compare stages of life and how you’ve changed.'
+writing: '斗未追'
+sourceIds:
+  - hsk-3-syllabus-2025-11
+  - pinyin-gbt-16159-2012
+status: published
+review:
+  reviewer: Revisión con IA
+  date: '2026-12-25'
+  evidence: specs/verification/P20-curso-hsk5.md
+---
+
+## words coming-of-age-words
+
+- es: Palabras nuevas
+- en: New words
+
+| text | reading | es | en | pos | parts |
+| --- | --- | --- | --- | --- | --- |
+| 成熟 | chéngshú | maduro; madurar | mature | adjective |  |
+| 成年 | chéng·nián | ser mayor de edad | come of age | verb | 成=llegar_a_ser/become 年=años/years |
+| 成人 | chéng·rén | adulto | adult | noun | 成=hecho/grown 人=persona/person |
+| 个性 | gè·xìng | personalidad propia | personality; character | noun | 个=individual/individual 性=naturaleza/nature |
+| 身份 | shēnfèn | identidad; condición | identity; status | noun |  |
+| 最初 | zuì·chū | al principio | at first | noun | 最=más/most 初=comienzo/beginning |
+| 如今 | rújīn | hoy en día | nowadays | noun |  |
+| 依靠 | yīkào | apoyarse en | rely on | verb |  |
+| 自身 | zì·shēn | uno mismo; propio | oneself; one’s own | noun | 自=uno_mismo/self 身=cuerpo/body |
+| 自觉 | zìjué | por iniciativa propia | self-disciplined | adjective |  |
+| 主动 | zhǔdòng | que toma la iniciativa | proactive | adjective |  |
+| 追求 | zhuīqiú | ir tras; cortejar | pursue; court | verb |  |
+| 奋斗 | fèndòu | luchar por algo | strive; work hard | verb |  |
+| 阶段 | jiēduàn | etapa | stage; phase | noun |  |
+| 未来 | wèi·lái | futuro | future | noun | 未=todavía_no/not_yet 来=venir/come |
+| 好奇 | hào·qí | curioso | curious | adjective | 好=gustar_de/be_fond_of 奇=raro/strange |
+| 转变 | zhuǎn·biàn | cambiar; transformarse | change; shift | verb | 转=girar/turn 变=cambiar/change |
+| 勤奋 | qínfèn | aplicado; trabajador | hardworking | adjective |  |
+| 正如 | zhèng·rú | tal como | just as | verb | 正=justo/just 如=como/as |
+| 处于 | chǔyú | estar en; una situación | be in; a situation | verb |  |
+
+## rule growing-up
+
+- es: 成年, 成人, 成熟
+- en: 成年, 成人, 成熟
+
+### es
+
+成年 es cuestión de fecha: en China, a los dieciocho. 成人 es el adulto, y en una taquilla, 成人票. 成熟 no lo da el calendario: es una persona, una idea o una fruta que ya está en su punto.
+
+### en
+
+成年 is a matter of dates: eighteen, in China. A 成人 is an adult, and at a ticket window, 成人票. No calendar will make you 成熟: it’s a person, an idea or a fruit that’s ready.
+
+| text | es | en |
+| --- | --- | --- |
+| 在=en/at 中国 ， 十·八 岁 就 算 [成年/成熟/亲人] 了 。 | En China se es mayor de edad a los dieciocho. | In China, you come of age at eighteen. |
+| 成人 票 八·十 块 ， 儿童 票 四·十 块 。 | Boleto de adulto, ochenta yuanes; de niño, cuarenta. | Adult tickets are eighty yuan, and children’s are forty. |
+| 他 才 十·六 岁 ， 想法 已经 很 成熟 。 | Tiene apenas dieciséis años y ya piensa con mucha madurez. | He’s only sixteen, but his thinking’s already very mature. |
+
+## rule then-now-and-later
+
+- es: 最初, 如今, 未来, 阶段, 处于
+- en: 最初, 如今, 未来, 阶段, 处于
+
+### es
+
+最初 es el arranque de una historia, y 如今, el presente frente a un antes. 未来 es más grande que 以后: el futuro de una ciudad o de un hijo. Una etapa es un 阶段, y en ella se está con 处于.
+
+### en
+
+最初 is how a story begins, and 如今 is now, as opposed to before. 未来 is bigger than 以后: the future of a city, or of a child. A stage is a 阶段, and you’re in one with 处于.
+
+| text | es | en |
+| --- | --- | --- |
+| [最初/未来/阶段] ， 店 里=en/in 只2 有=hay/there_is 两 张2 桌子 。 | Al principio, en el local solo había dos mesas. | At first, there were only two tables in the shop. |
+| 以前 大家 写 信 ， 如今 都 发 消息 。 | Antes la gente escribía cartas; hoy manda mensajes. | People used to write letters. These days, everyone sends messages. |
+| 孩子 是=es/is 我们 的 未来 。 | Los niños son nuestro futuro. | Children are our future. |
+| 新 产品 还 [处于/在于/敢于] 试验 阶段 。 | El nuevo producto todavía está en fase de pruebas. | The new product’s still in the testing stage. |
+
+## rule on-your-own-initiative
+
+- es: 依靠, 自身, 自觉, 主动
+- en: 依靠, 自身, 自觉, 主动
+
+### es
+
+依靠 es apoyarse en alguien o en algo. 自身 es «lo propio», en la lengua escrita. 自觉 es hacer lo que se debe sin que nadie vigile, y 主动, dar el primer paso sin que nadie lo pida.
+
+### en
+
+依靠 is leaning on someone or something. 自身 is “one’s own” in written Chinese. 自觉 is doing what you should with no one watching, and 主动 is taking the first step without being asked.
+
+| text | es | en |
+| --- | --- | --- |
+| 工作 以后 ， 我 不 想 再 [依靠/追求/看望] 父母 。 | Ahora que trabajo, ya no quiero depender de mis padres. | Now that I have a job, I don’t want to rely on my parents anymore. |
+| 他 看·见 老人 上=en/on 车 ， 就 主动 站2 起来=arriba/up ， 把 座位 让 给=a/to 他 。 | Vio subir a un anciano y, sin que nadie se lo pidiera, se levantó y le cedió el asiento. | He saw an old man get on, and without being asked, he stood up and gave him his seat. |
+| 请 大家 自觉 排队 。 | Por favor, formen la fila en orden. | Please line up. |
+| 解决 问题 要=hay_que/have_to 先 看 自身 的 条件 。 | Para resolver un problema hay que ver primero con qué cuenta uno. | To solve a problem, start by looking at what you have to work with. |
+
+## rule going-after-it
+
+- es: 追求, 奋斗, 勤奋
+- en: 追求, 奋斗, 勤奋
+
+### es
+
+追求 es ir tras algo que se desea: una meta, la calidad, una persona. 奋斗 es luchar años por ello: 为理想奋斗. 勤奋 es el que no se cansa de estudiar o trabajar.
+
+### en
+
+追求 is going after what you want: a goal, quality, a person. 奋斗 is spending years fighting for it: 为理想奋斗. Someone 勤奋 never tires of studying or working.
+
+| text | es | en |
+| --- | --- | --- |
+| 他 [追求/转变/处于] 了 她 两 年 ， 她 才 同意 跟 他 吃·饭 。 | La cortejó dos años hasta que ella aceptó ir a comer con él. | He courted her for two years before she agreed to have dinner with him. |
+| 为·了=completado/completed 这 个 目标 ， 他们 奋斗 了 十 年 。 | Lucharon diez años por esa meta. | They worked toward that goal for ten years. |
+| 聪明 不如 勤奋 。 | Más vale ser aplicado que listo. | Hard work beats brains. |
+
+## rule who-you-are
+
+- es: 个性, 身份, 好奇
+- en: 个性, 身份, 好奇
+
+### es
+
+个性 es lo que te hace distinto: 有个性 es un elogio, a veces con ironía. 身份 es lo que eres ante los demás: estudiante, clienta, madre. 好奇 lleva 对: 对什么都好奇.
+
+### en
+
+个性 is what makes you different: 有个性 is a compliment, sometimes tongue in cheek. 身份 is what you are to others: a student, a customer, a mother. 好奇 takes 对: 对什么都好奇.
+
+| text | es | en |
+| --- | --- | --- |
+| 她 的 衣服 都 是=énfasis/emphasis 自己 做 的=énfasis/emphasis ， 很 有=tiene/has [个性/身份/阶段] 。 | Toda su ropa la hace ella, tiene mucha personalidad. | She makes all her own clothes. They have real character. |
+| 孩子 对=a/to 什么 都 好奇 。 | A los niños todo les da curiosidad. | Children are curious about everything. |
+| 今天 我 是=énfasis/emphasis 用 顾客 的 身份 来 的=énfasis/emphasis 。 | Hoy vengo en calidad de cliente. | I’m here as a customer today. |
+
+## rule changing-course
+
+- es: 转变, 正如
+- en: 转变, 正如
+
+### es
+
+转变 es pasar de una cosa a otra bastante distinta: una idea, una actitud, un papel. 正如 presenta algo que ya se dijo o que todos saben: 正如你所说, «tal como dices».
+
+### en
+
+转变 is moving from one thing to something quite different: an idea, an attitude, a role. 正如 introduces something already said or known by all: 正如你所说, “just as you say.”
+
+| text | es | en |
+| --- | --- | --- |
+| 他 对=a/to 工作 的 态度 [转变/奋斗/依靠] 了 很 多=más/more 。 | Su actitud hacia el trabajo cambió mucho. | His attitude toward work has changed a lot. |
+| 正如 老师 所=lo_que/what 说 ， 错误 也 是=es/is 一=un/a 种 学习 。 | Tal como dice la maestra, equivocarse también es aprender. | Just as our teacher says, making mistakes is a way of learning too. |
+
+## rule three-years-older
+
+- es: 他大我三岁
+- en: 他大我三岁
+
+### es
+
+Otra manera de comparar, sin 比 y muy breve: A + adjetivo + B + cantidad. Se usa sobre todo con la edad, 大 y 小, y con la estatura, 高.
+
+### en
+
+Another way to compare, very short and with no 比: A + adjective + B + amount. It’s mostly for age, with 大 and 小, and for height, with 高.
+
+| text | es | en |
+| --- | --- | --- |
+| 我 哥哥 [大/比/老] 我 三 岁 。 | Mi hermano me lleva tres años. | My brother’s three years older than me. |
+| 儿子 已经 高 我 半 个 头 了 。 | Mi hijo ya me pasa media cabeza. | My son’s already half a head taller than me. |
+
+## dialogue so-mature
+
+- es: Qué maduro
+- en: So mature
+
+| who | text | es | en |
+| --- | --- | --- | --- |
+| chen | 李明 ， 你 最初 觉得 我 这 个 人=personas/people 怎么样 ？ | Li Ming, ¿qué impresión te di al principio? | Li Ming, what did you think of me at first? |
+| liming | 很 成熟 ， 什么 都 自己 做 ， 从来 不 依靠 别人 。 | Muy madura. Lo hacías todo tú sola, sin apoyarte en nadie. | Very mature. You did everything yourself and never relied on anyone. |
+| chen | 那=entonces/then 如今 呢 ？ | ¿Y ahora? | And now? |
+| liming | 如今 我 发现 ， 你 连 瓶子 都 打 不 开 。 | Ahora descubrí que no puedes ni abrir una botella. | Now I’ve found out you can’t even open a bottle. |
+| chen | 那 是=es/is 我 给=para/for 你 机会 ， 让=hacer_que/make 你 觉得 自己 有用 ！ | ¡Eso es para darte la oportunidad de sentirte útil! | That’s me giving you a chance to feel useful! |
+| liming | 果然 成熟 …… | Madura de verdad… | Mature indeed… |
+| chen | 你 大 我 两 岁 ， 应该 比 我 更 成熟 。 那=entonces/then 你 手 里=en/in 的 玩具 车 是=es/is 谁 的 ？ | Tú me llevas dos años, deberías ser más maduro que yo. A ver, ¿de quién es el cochecito que tienes en la mano? | You’re two years older than me, so you should be more mature. So whose toy car is that in your hand? |
+| liming | 邻居 孩子 的 ！ 我 …… 我 帮 他 试·试 。 | ¡Del niño de la vecina! Se lo… se lo estoy probando. | The neighbor’s kid’s! I’m… I’m testing it for him. |
+
+## text a-letter-to-myself
+
+- es: Una carta para mí
+- en: A letter to myself
+
+| text | es | en |
+| --- | --- | --- |
+| 十·八 岁 那 年 ， 老师 让 我们 每 个 人=personas/people 给=a/to 十 年 以后 的 自己 写 一=un/a 封 信 。 上=en/on 个 星期 ， 我 收到 了 自己=propio/own 的 信 。 | A los dieciocho, la maestra nos hizo escribir una carta para nosotros mismos, diez años después. La semana pasada recibí la mía. | When we were eighteen, our teacher had us each write a letter to ourselves ten years on. Last week, I got mine. |
+| “ 你 好 ， 未来 的 我 ！ 你 一定 已经 成功 了 。 你 有=tiene/has 一=un/a 个 大 房子 ， 会=sabe/can 说 五 种 语言 ， 还=además/also 有=hay/there_is ， 你 从来 不 喝 咖啡 。 ” | «¡Hola, yo del futuro! Seguro que ya triunfaste. Tienes una casa enorme, hablas cinco idiomas y, además, no tomas café.» | “Hello, future me! I’m sure you’ve made it by now. You have a big house, you speak five languages, and you never drink coffee.” |
+| 我 看·了·看 自己 租 的 小 房间 ， 又 看·了·看 桌子 上=en/on 的 第 三 杯 咖啡 。 | Miré mi cuartito rentado y luego mi tercer café del día, en la mesa. | I looked around my little rented room, then at my third coffee of the day on the table. |
+| 可是 信 的 最后 写·着 ：“ 要是 你 没 做·到=lograr/manage ， 也 没关系 。 别 忘·了=completado/completed ， 你 是=es/is 一=un/a 个 对=a/to 什么 都 好奇 的 人 。 ” | Pero al final de la carta decía: «Si no lo lograste, no pasa nada. No olvides que eres alguien a quien todo le da curiosidad». | But the letter ended, “If you haven’t managed it, that’s OK. Don’t forget you’re someone who’s curious about everything.” |
+| 我 笑 了 ， 拿 起 笔 给=a/to 三·十·八 岁 的 我 写 信 。 第-一 句 是=es/is ：“ 你 现在 每 天 喝 几=qué/what 杯 ？ ” | Sonreí, tomé la pluma y me puse a escribirle a mi yo de treinta y ocho. La primera línea fue: «¿Cuántos tomas ahora al día?». | I smiled, picked up a pen, and started a letter to me at thirty-eight. The first line was: “How many do you drink a day now?” |
+
+## text when-did-you-grow-up
+
+- es: ¿Cuándo te hiciste grande?
+- en: When did you grow up?
+
+| text | es | en |
+| --- | --- | --- |
+| 一=un/a 家 网站 做 了 一=un/a 个 调查 ：“ 你 是=énfasis/emphasis 什么 时候 觉得 自己 成熟 了 的=énfasis/emphasis ？ ” 正如 大家 想·到=lograr/manage 的=énfasis/emphasis ， 答案 都 不 是=es/is “ 十·八 岁 ” 。 | Un sitio web hizo una encuesta: «¿En qué momento sentiste que ya eras adulto?». Como era de esperar, nadie respondió «a los dieciocho». | A website ran a survey: “When did you feel you’d grown up?” Just as you’d expect, nobody answered, “When I turned eighteen.” |
+| 有=tiene/has 人=gente/people 说 ：“ 是=es/is 第-一 次=veces/times 自己 去 医院 看病 的 时候 。 没 有=hay/there_is 人=personas/people 问 我 疼 不 疼 ， 我 就 问 自己 。 ” | Uno contestó: «La primera vez que fui solo al médico. Nadie me preguntó si me dolía, así que me lo pregunté yo». | One person said, “The first time I went to the hospital on my own. No one asked me if it hurt, so I asked myself.” |
+| 有=tiene/has 人=gente/people 说 ：“ 是=es/is 发现 父母 也 会=futuro/will 错 、 也 会=futuro/will 怕 的 时候 。 ” | Otro: «Cuando descubrí que mis papás también se equivocan y también tienen miedo». | Another: “When I found out my parents could be wrong, and scared, too.” |
+| 还=además/also 有=hay/there_is 人=gente/people 说 ：“ 小 时候 特别 想 要=ir_a/going_to 的 玩具 ， 如今 有=tiene/has 钱 买 了 ， 却 只2 是=es/is 摸·了·摸 ， 又 放·回去 了 。 ” | Y otro más: «El juguete con el que soñaba de niño, ahora que tengo dinero para comprarlo, solo lo toqué y lo volví a dejar». | And another: “The toy I dreamed of as a kid: now that I can afford it, I just touched it and put it back.” |
+| 同意 的 人=personas/people 最 多 的 答案 是=es/is ：“ 我 还 在=está/is 准备 。 ” 写 这 句 的 人 六·十·二 岁 。 | La respuesta con más votos fue: «Todavía me estoy preparando». La escribió alguien de sesenta y dos años. | The answer with the most likes was “I’m still getting ready.” It was written by someone who’s sixty-two. |
