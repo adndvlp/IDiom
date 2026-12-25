@@ -24,7 +24,7 @@ Completar un nivel del curso no acredita el nivel ni garantiza aprobar el examen
 | HSK 2 | 200 | 16 | Contar qué hizo, comparar, pedir ayuda y explicar motivos sencillos | Diálogos y textos breves: formulario, anuncio, receta médica, tarjeta, mensaje |
 | HSK 3 | 500 | 32 | Resolver un viaje, un trámite o un problema cotidiano y narrar una experiencia | Relatos de un párrafo |
 | HSK 4 | 1 000 | 52 | Dar y defender opiniones sobre estudio, trabajo, salud y relaciones | Artículos adaptados |
-| HSK 5 | 1 600 | 64 | Leer prensa y seguir una charla; escribir un texto organizado | Prensa y divulgación |
+| HSK 5 | 1 600 | 82 | Leer prensa y seguir una charla; escribir un texto organizado | Prensa y divulgación |
 | HSK 6 | 1 800 | 60 | Resumir y discutir temas sociales, económicos y culturales con matices | Ensayo, entrevista e informe |
 | HSK 7–9 | 5 600 | 140 | Leer textos académicos y literarios, traducir y exponer con precisión | Textos originales y especializados |
 

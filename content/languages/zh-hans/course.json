@@ -175,7 +175,14 @@
         "es": "Leer prensa, seguir una charla y escribir un texto organizado.",
         "en": "Read the news, follow a talk and write a well-organized text."
       },
-      "target": {"words": 1600, "characters": 431, "writing": 150},
+      "adopts": ["传统", "度", "福", "认", "蛇", "实现", "说不定", "所", "演讲", "愿望"],
+      "target": {
+        "words": 1600,
+        "characters": 431,
+        "writing": 150,
+        "wordsSha256": "ed3c3eac57179ecf2c55190a40a84b3a86115d4a747409b7f3e84c554dddd91e",
+        "writingSha256": "b71bf5d88e6901453c6ad48d246dcf2eef8eb6246f1df23bad5883c38270a746"
+      },
       "units": []
     },
     {
