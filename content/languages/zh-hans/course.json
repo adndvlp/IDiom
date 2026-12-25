@@ -203,7 +203,9 @@
         {"id": "living-traditions", "label": {"es": "Tradiciones vivas", "en": "Living traditions"},
           "lessons": ["new-years-eve", "wise-words", "brush-and-ink", "kung-fu-master", "old-ideas"]},
         {"id": "family-life", "label": {"es": "La familia", "en": "Family life"},
-          "lessons": ["family-roots", "little-ones", "breaking-up", "coming-of-age", "wedding"]}
+          "lessons": ["family-roots", "little-ones", "breaking-up", "coming-of-age", "wedding"]},
+        {"id": "free-time", "label": {"es": "Tiempo para uno", "en": "Time for yourself"},
+          "lessons": ["photography", "outdoors", "athletes", "big-game", "volunteers"]}
       ]
     },
     {
@@ -270,7 +272,8 @@
     "researcher": {"es": "La investigadora", "en": "Researcher"},
     "attendant": {"es": "La encargada del vagón", "en": "Train attendant"},
     "caller": {"es": "La voz del teléfono", "en": "Caller"},
-    "twins": {"es": "Los gemelos", "en": "The twins"}
+    "twins": {"es": "Los gemelos", "en": "The twins"},
+    "athlete": {"es": "Lin Yu", "en": "Lin Yu"}
   },
   "retired": [
     {"id": "hello-world-overview", "groupId": "hello-world", "replacedBy": "hello"},
