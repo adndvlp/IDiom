@@ -1,4 +1,5 @@
 import type {CompiledOriginals, LocalizedBundle} from '../src/domain/content/generate.mts';
+import {packCorpus} from '../src/domain/contextual/compact.mts';
 import type {CorpusEntry} from '../src/domain/contextual/types.mts';
 import type {NavigationRoute} from '../src/domain/navigation/types.mts';
 
@@ -38,7 +39,7 @@ export function corpusPayload(routes: readonly NavigationRoute[], originals: Com
   }
   return new Map(Array.from(corpora, ([languageId, shards]) => [languageId, new Map(Array.from(
     shards.size ? shards : new Map([[languageId, new Map<string, CorpusEntry>()]]),
-    ([id, entries]) => [id, JSON.stringify(Array.from(entries.values()))]))]));
+    ([id, entries]) => [id, JSON.stringify(packCorpus(Array.from(entries.values())))]))]));
 }
 
 export const corpusAsset = (shard: string) => `navigation/contextual/${shard}.json`;

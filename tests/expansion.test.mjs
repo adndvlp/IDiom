@@ -6,6 +6,7 @@ import {join} from 'node:path';
 import test from 'node:test';
 import {assessLanguageDelivery} from '../scripts/content/language-delivery.mts';
 import {compileContent} from '../src/domain/content/generate.mts';
+import {unpackCorpus} from '../src/domain/contextual/compact.mts';
 import {buildNavigation} from '../plugins/navigation-data.mts';
 import {scheduleReviews} from '../src/learning/schedule.mts';
 import {expansionFixture} from './fixtures/p12.mjs';
@@ -37,8 +38,8 @@ test('las tres entregas comparten compilador y el borrador queda fuera de los í
   const files = compileContent(content);
   const es = assets(files);
   const en = assets(files, 'en');
-  const french = JSON.parse(es.get('navigation/contextual/fr.json'));
-  const russian = JSON.parse(es.get('navigation/contextual/ru.json'));
+  const french = unpackCorpus(JSON.parse(es.get('navigation/contextual/fr.json')));
+  const russian = unpackCorpus(JSON.parse(es.get('navigation/contextual/ru.json')));
   assert.equal(french[0].expression.text, 'É 01');
   assert.equal(russian[0].expression.text, 'Я 02');
   assert.ok(es.has('navigation/practice/fr/entry.json'));
@@ -49,7 +50,7 @@ test('las tres entregas comparten compilador y el borrador queda fuera de los í
   de.profile.status = de.cards[0].status = 'published';
   assert.deepEqual(assessLanguageDelivery({...content, languages: [fr, ru]}, 'de', de).locales,
     [{locale: 'es', reviewed: 1, fallback: 0}, {locale: 'en', reviewed: 1, fallback: 0}]);
-  assert.equal(JSON.parse(assets(compileContent(content)).get('navigation/contextual/de.json'))[0].expression.text, 'Ä 03');
+  assert.equal(unpackCorpus(JSON.parse(assets(compileContent(content)).get('navigation/contextual/de.json')))[0].expression.text, 'Ä 03');
 });
 
 test('las rutas publicadas se preservan mediante traslado o retiro con la misma identidad', () => {
