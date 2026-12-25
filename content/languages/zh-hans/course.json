@@ -185,7 +185,9 @@
       },
       "units": [
         {"id": "new-neighbors", "label": {"es": "Vecinos nuevos", "en": "New neighbors"},
-          "lessons": ["moving-day", "the-hutong", "good-neighbors", "ground-rules", "renovation"]}
+          "lessons": ["moving-day", "the-hutong", "good-neighbors", "ground-rules", "renovation"]},
+        {"id": "at-the-table", "label": {"es": "A la mesa", "en": "At the table"},
+          "lessons": ["hotpot", "farm-to-table", "night-market", "nutrition", "table-manners"]}
       ]
     },
     {
@@ -247,7 +249,8 @@
     "client": {"es": "La señora Gao", "en": "Ms. Gao"},
     "operator": {"es": "La operadora", "en": "Dispatcher"},
     "ali": {"es": "Ali", "en": "Ali"},
-    "neighbor": {"es": "Una vecina", "en": "Neighbor"}
+    "neighbor": {"es": "Una vecina", "en": "Neighbor"},
+    "farmer": {"es": "El campesino", "en": "Farmer"}
   },
   "retired": [
     {"id": "hello-world-overview", "groupId": "hello-world", "replacedBy": "hello"},

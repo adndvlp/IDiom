@@ -170,7 +170,7 @@ It’s on every side; 周围 is the area nearby. In the middle of the woods, 四
 
 | text | es | en |
 | --- | --- | --- |
-| 这个 小区 [居住/位于/整理] 着 两=dos/two 千 多=y_pico/plus 人=personas/people 。 | En este conjunto viven más de dos mil personas. | More than two thousand people live in this complex. |
+| 这个 小区 [居住/位于/整理] 着 两 千 多=y_pico/plus 人=personas/people 。 | En este conjunto viven más de dos mil personas. | More than two thousand people live in this complex. |
 | ~ 附近 的=enlace/link 居民 都 来 这个 市场 买 菜 。 | Los vecinos de la zona vienen a este mercado a hacer las compras. | People from the neighborhood all buy their groceries at this market. |
 | 菜 便宜 一点儿=un_poco/a_bit ， 老百姓 就 高兴 。 | En cuanto baja un poco el precio de las verduras, la gente está contenta. | When vegetable prices go down a little, ordinary people are happy. |
 
