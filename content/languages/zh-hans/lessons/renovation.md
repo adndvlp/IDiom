@@ -245,6 +245,7 @@ Three words you know, with new jobs: 正 is “straight,” the opposite of 斜;
 | 左边 再 高 一点儿=más/a_bit …… 好 ， 现在 [正/倒/弯] 了 。 | Sube un poco más la izquierda… Eso, ya quedó derecho. | Up a little more on the left… Good, now it’s straight. |
 | 门口 有=hay/there_is 一 面 大 镜子 ， 出门 前 可以 照 一·照 。 | En la entrada hay un espejo grande para mirarse antes de salir. | There’s a big mirror by the door, so you can take a look before you go out. |
 | 这 间 卧室 面 向 大=gran/big 海 ， 早上 能=puedo/can 看见 太阳 从 水 里=en/in 出来 。 | Esta recámara da al mar: en la mañana se ve salir el sol del agua. | This bedroom faces the ocean. In the morning, you can see the sun come up out of the water. |
+| 一 管=tubo/tube 牙膏 ， 我 能=puedo/can 用 半 年 。 | A mí un tubo de pasta de dientes me dura medio año. | One tube of toothpaste lasts me half a year. |
 
 ## dialogue rain-in-the-soup
 

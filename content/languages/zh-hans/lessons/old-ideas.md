@@ -196,7 +196,7 @@ With two opposite adjectives, it means “just right, neither one nor the other�
 
 | text | es | en |
 | --- | --- | --- |
-| 这 双 鞋 不 大 不 [小/多/晚] ， 正好 。 | Estos zapatos no me quedan ni grandes ni chicos, son mi talla. | These shoes aren’t too big or too small. They fit perfectly. |
+| 今天 的 汤 不 咸 不 [淡/多/晚] ， 正好 。 | La sopa de hoy está en su punto: ni salada ni desabrida. | Today’s soup is just right, not too salty and not too bland. |
 | 今天 天气 不 冷 不 热 ， 最 合适 出去 走·走 。 | Hoy no hace ni frío ni calor, es perfecto para salir a caminar. | It’s neither hot nor cold today, perfect for a walk. |
 | 猫 不 吃 不 喝 ， 把 奶奶 急·坏 了 。 | El gato no come ni bebe, y mi abuela está angustiadísima. | The cat won’t eat or drink, and Grandma’s worried sick. |
 

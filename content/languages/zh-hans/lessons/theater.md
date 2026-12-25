@@ -180,7 +180,7 @@ For reviewing a show: 形容 looks for the right words, 称赞 praises, 展现 l
 | who | text | es | en |
 | --- | --- | --- | --- |
 | mali | 张 爷爷 ， 舞台 上=en/on 只2 有=hay/there_is 一=un/a 张2 桌子 、 两 把 椅子 。 别的 呢 ？ | Abuelo Zhang, en el escenario solo hay una mesa y dos sillas. ¿Y lo demás? | Grandpa Zhang, there’s only a table and two chairs on stage. Where’s everything else? |
-| zhang | 别的 在=en/in 你=tu/your 的 想象 里=en/in 。 这 就是 京剧 的 特点 。 你 看 ， 他 在=está/is 做 什么 ？ | Lo demás está en tu imaginación. Así es la ópera de Pekín. Mira, ¿qué está haciendo ese? | Everything else is in your imagination. That’s Beijing opera for you. Look, what’s he doing? |
+| zhang | 别的 在=en/in 你=tu/your 的 想象 里=en/in 。 这 就是 京剧 的 特点 。 你 看 ， 他 在=está/is 做 什么 ？ | Lo demás está en tu imaginación. Así es la ópera de Beijing. Mira, ¿qué está haciendo ese? | Everything else is in your imagination. That’s Beijing opera for you. Look, what’s he doing? |
 | mali | 他 挥·着 手 ， 从 左边 走 到=hasta/to 右边 ， 又 走 回来 了 。 | Agita la mano, camina de izquierda a derecha y regresa. | He’s waving his arm. He walked from left to right and back again. |
 | zhang | 他 骑·着 马 ， 已经 走·了=completado/completed 一·千 公里 ！ | ¡Va a caballo y ya recorrió mil kilómetros! | He’s on horseback, and he’s already ridden a thousand kilometers! |
 | mali | 那=entonces/then 鼻子 上=en/on 有=tiene/has 一=un/one 块=trozo/piece 白色 的 那 位 呢 ？ 他 有点儿 丑 。 | ¿Y el de la mancha blanca en la nariz? Es un poco feo. | And the one with the white patch on his nose? He’s a bit ugly. |

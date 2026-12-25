@@ -82,6 +82,7 @@ In writing, 同 does the job of 跟 and 和: 同他见面, 我同你. In front o
 | 经理 正在 同 客户 谈话 。 | El gerente está hablando con un cliente. | The manager is speaking with a client. |
 | 我们 两 个 同 年 同 月=mes/month 出生 。 | Los dos nacimos el mismo mes del mismo año. | The two of us were born in the same month of the same year. |
 | 我=mi/my 的 看法 同 您 一样 。 | Pienso lo mismo que usted. | I see it the same way you do. |
+| 中国 同=y/and 埃及 都 有=tiene/has 很 长 的 历史 。 | Tanto China como Egipto tienen una larga historia. | China and Egypt both have a long history. |
 
 ## rule moments
 

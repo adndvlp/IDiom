@@ -246,6 +246,7 @@ After a verb, 过来 means getting back to normal: 醒过来, 恢复过来, 明�
 | --- | --- | --- |
 | 第 二 天 早上 他 才 醒 [过来/上去/出来] 。 | No despertó hasta la mañana siguiente. | He didn’t come to until the next morning. |
 | 吃·了=completado/completed 药 ， 她 很 快=rápido/quickly 睡·了=completado/completed 过去 。 | Se tomó la medicina y pronto se quedó dormida. | She took the medicine and soon drifted off. |
+| 休息·了=completado/completed 一=un/a 个 月=mes/month ， 他 才 完全 恢复 过来 。 | Tuvo que descansar un mes para recuperarse del todo. | It took him a month of rest to recover fully. |
 
 ## dialogue the-flying-tiger
 

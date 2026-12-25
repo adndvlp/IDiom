@@ -140,7 +140,7 @@ What 造成 brings is always bad: 造成事故, 造成影响. 损失 is what’s
 
 | text | es | en |
 | --- | --- | --- |
-| 路 上=en/on [堵/盖/防] 车 ， 我 可能 晚 到 十 分钟=minutos/minutes 。 | Hay mucho tráfico, a lo mejor llego diez minutos tarde. | Traffic’s jammed. I may be ten minutes late. |
+| 前面 [堵/盖/防] 车 了 ， 我们 走 另外 一=una/a 条 路 吧=suposición/guess 。 | Adelante hay un embotellamiento, vámonos por otra calle. | There’s a traffic jam ahead. Let’s take another road. |
 | 对不起 ， 您=su/your 的 箱子 挡 路 了 。 | Disculpe, su maleta estorba el paso. | Excuse me, your suitcase is in the way. |
 | 天气 冷 ， 睡觉 时 盖·好=listo/done 被子 。 | Hace frío, tápate bien al dormir. | It’s cold. Cover yourself up well when you sleep. |
 | 学校 后面 正在 盖 一=un/a 座 新 图书馆 。 | Detrás de la escuela están construyendo una biblioteca nueva. | They’re building a new library behind the school. |

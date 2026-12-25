@@ -164,7 +164,7 @@ What follows 得 isn’t only an adjective. It can be a whole action that shows 
 | --- | --- | --- |
 | 他 激动 [得/地2/的] 把 帽子 扔·给=a/to 了 旁边 的 人=personas/people 。 | De la emoción, le aventó la gorra al de al lado. | He was so excited he threw his hat to the person next to him. |
 | 球迷 们 高兴 得 抱·着 陌生 人 又 唱 又 跳 。 | Los aficionados, de tan contentos, cantaban y saltaban abrazados a desconocidos. | The fans were so happy they sang and danced with their arms around strangers. |
-| ~ 弟弟 笑 得 站2 不 起来=arriba/up 。 | Mi hermano se rio tanto que no podía levantarse. | My little brother laughed so hard he couldn’t stand up. |
+| ~ 奶奶 高兴 得 一=un/a 个 晚上 没 睡·着2=dormido/asleep 。 | La abuela estaba tan contenta que no durmió en toda la noche. | Grandma was so happy she didn’t sleep all night. |
 
 ## rule a-line-of-people
 

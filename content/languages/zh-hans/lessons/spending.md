@@ -214,6 +214,7 @@ You go round and round and always end up in the same place: 说来说去，都�
 | --- | --- | --- |
 | 说 来 说 去 ， 都 是=es/is 钱 的 问题 。 | Por más vueltas que le demos, es cuestión de dinero. | However you put it, it comes down to money. |
 | 选 来 选 去 ， 还是 第-一 件=unidad/unit 最 好看 。 | De tanto escoger, al final el primero era el más bonito. | After all that choosing, the first one was still the nicest. |
+| 吃 来 吃 去 ， 就 是=es/is 那 几=unos/a_few 个 菜 。 | Comamos lo que comamos, siempre son los mismos platos. | Whatever we eat, it’s always the same few dishes. |
 
 ## dialogue the-wedding-budget
 

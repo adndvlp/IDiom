@@ -159,7 +159,7 @@ You rule out the excuse and then add that it happens anyway: 又不是小孩子�
 | text | es | en |
 | --- | --- | --- |
 | 你 又 不 是=es/is 孩子 了 ， [还/就/才] 要 妈妈 叫 你 起床 ！ | Ya no eres un niño, ¡y todavía te tiene que despertar tu mamá! | You’re not a child anymore, and your mom still has to wake you up! |
-| 这 不 是=es/is 他 第-一 次 来 ， 可是 他 还=todavía/still 是=es/is 迷路 了 。 | No era la primera vez que venía, y aun así se perdió. | It wasn’t his first time here, and he still got lost. |
+| 这 不 是=es/is 他 第-一 次 来 ， 可是 他 还是=aun_así/still 迷路 了 。 | No era la primera vez que venía, y aun así se perdió. | It wasn’t his first time here, and he still got lost. |
 
 ## dialogue eight-hundred-meters
 

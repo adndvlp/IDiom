@@ -102,7 +102,7 @@ Your dad’s parents are 爷爷 and 奶奶. Your mom’s are 外公 and 外婆 i
 | text | es | en |
 | --- | --- | --- |
 | 妈妈 为 这 个 家=casa/home [付出/看望/想念] 了 很 多=muchos/many 。 | Mamá ha dado mucho por esta familia. | Mom has given so much for this family. |
-| 家务 不 是=es/is 一=un/a 个 人=personas/people 的 事 。 | Los quehaceres no son cosa de una sola persona. | Housework isn’t one person’s job. |
+| 我们=nuestra/our 家=casa/home 的 家务 ， 谁 有=tiene/has 空 谁 做 。 | En nuestra casa, los quehaceres los hace quien tenga tiempo. | In our house, whoever’s free does the housework. |
 | 照顾 父母 是=es/is 子女 的 义务 。 | Cuidar a los padres es obligación de los hijos. | It’s children’s duty to look after their parents. |
 | 周末 他 去 村 里=en/in 义务 教 数学 。 | Los fines de semana va a una aldea a enseñar matemáticas sin cobrar. | On weekends he goes to a village to teach math for free. |
 | 爸爸 退休 以后 ， 才 发现 家务 比 上班 还=aún/even 累 。 | Al jubilarse, papá descubrió que la casa cansa más que la oficina. | Only after he retired did Dad discover that housework is more tiring than going to work. |

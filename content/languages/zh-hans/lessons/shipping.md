@@ -120,7 +120,7 @@ In China the 邮局 is green. 邮寄 is the formal word for 寄. On a 信封 the
 | --- | --- | --- |
 | 行李 可以 [存放/邮寄/填写] 在=en/at 酒店 大厅 。 | El equipaje se puede dejar en el vestíbulo del hotel. | You can leave your luggage in the hotel lobby. |
 | 图书馆 的 书 库 里=en/in 有=hay/there_is 八·十 万 本=volumen/copy 书 。 | En el depósito de la biblioteca hay ochocientos mil libros. | There are eight hundred thousand books in the library’s stacks. |
-| 药 要=hay_que/have_to 存放·在=en/in 孩子 拿 不=o_no/or_not 到=lograr/manage 的 地方=lugares/places 。 | Las medicinas se guardan donde los niños no las alcancen. | Medicine should be stored where children can’t reach it. |
+| 这些 旧 照片 一直 存放·在=en/in 奶奶 的 箱子 里=en/in 。 | Estas fotos viejas siempre han estado guardadas en la maleta de la abuela. | These old photos have always been kept in Grandma’s suitcase. |
 
 ## rule crossing-the-border
 

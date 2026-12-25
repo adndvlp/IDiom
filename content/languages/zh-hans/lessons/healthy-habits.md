@@ -153,7 +153,7 @@ You can lengthen or shorten a time, a distance or a cable: 延长两天, 缩短�
 
 | text | es | en |
 | --- | --- | --- |
-| 开车 的 时候 ， 要=hay_que/have_to 跟 前面 的 车 [保持/避免/损害] 距离 。 | Al manejar hay que guardar distancia con el coche de adelante. | When you drive, keep your distance from the car in front. |
+| 遇到 麻烦 ， 她 也 能=puede/can [保持/避免/损害] 好 心情 。 | Hasta en los problemas conserva el buen ánimo. | Even when things go wrong, she manages to stay in a good mood. |
 | 为了 避免 误会 ， 我 又 写·了=completado/completed 一=un/a 封 邮件 。 | Para evitar malentendidos, escribí otro correo. | To avoid any misunderstanding, I wrote another email. |
 | 毕业 以后 ， 我们 还 保持·着 联系 。 | Después de graduarnos seguimos en contacto. | We’ve kept in touch since graduation. |
 

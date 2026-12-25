@@ -145,7 +145,7 @@ A 相似 lo une 跟 o 与: 跟……相似. 排列 pide un criterio: 按人口�
 | 晚上 ， 人民 公园 里=en/in 有=hay/there_is 很 多=muchos/many 人=gente/people 跳舞 。 | Por la noche mucha gente baila en el parque del Pueblo. | In the evenings, lots of people dance in People’s Park. |
 | 中华民族 由 五·十·六 个 民族 组成 。 | La nación china está formada por cincuenta y seis pueblos. | The Chinese nation is made up of fifty-six ethnic groups. |
 | 地铁 里=en/in 全 是=es/is 低头 [族/人口/中心] ： 每 个 人=personas/people 都 在=está/is 看 手机 。 | En el metro todos son de la tribu de la cabeza baja: cada quien mira su celular. | The subway’s full of “heads-down” people, every one of them on their phone. |
-| 春节 是=es/is 中华民族 最 重要 的 节日 。 | La Fiesta de la Primavera es la celebración más importante del pueblo chino. | The Spring Festival is the most important holiday of the Chinese nation. |
+| 端午节 也 是=es/is 中华民族 的 传统 节日 。 | La Fiesta del Bote del Dragón también es una fiesta tradicional del pueblo chino. | The Dragon Boat Festival is another traditional holiday of the Chinese nation. |
 | 警察 的 工作 是=es/is 为 人民 服务 。 | El trabajo de la policía es servir al pueblo. | The police’s job is to serve the people. |
 | 他 从小 就 喜欢 中华 武术 。 | Desde niño le gustan las artes marciales chinas. | He has loved Chinese martial arts since he was little. |
 

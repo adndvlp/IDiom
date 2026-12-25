@@ -61,7 +61,7 @@ review:
 | --- | --- | --- |
 | [用力/凭借/曾经] 推 ， 这 个 门 很 重 。 | Empuja fuerte, que esta puerta pesa. | Push hard. This door’s heavy. |
 | 我 听·到=lograr/manage 外面 有=hay/there_is 脚步 声 。 | Oigo pasos afuera. | I can hear footsteps outside. |
-| 你 放心 去 吧=suposición/guess ， 我们 全力 支持 你 。 | Ve tranquilo, te apoyamos con todo. | Go ahead. We’re behind you all the way. |
+| 医生 们 正在 全力 抢救 病人 。 | Los médicos están haciendo todo lo posible por salvar al paciente. | The doctors are doing everything they can to save the patient. |
 | 她 小 时候 学·过 三 年=años/years 武术 。 | De niña estudió artes marciales tres años. | She studied martial arts for three years as a child. |
 
 ## rule hands-on
@@ -162,7 +162,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 这 次 考试 的 [难度/速度/温度] 很 大 。 | El examen de esta vez fue muy difícil. | This time the exam was really difficult. |
-| 她 凭借 自己=propio/own 的 努力 考·上=lograr/manage 了 大学 。 | Entró a la universidad gracias a su propio esfuerzo. | She got into college through her own hard work. |
+| 这 家 小 店 凭借 好 味道 ， 每 天 都 有=hay/there_is 人=gente/people 排队 。 | Gracias a su buen sabor, este localito tiene fila todos los días. | Thanks to its great food, this little place has a line every day. |
 | 谁 打破 了 杯子 ？ | ¿Quién rompió el vaso? | Who broke the glass? |
 | 七·十 岁 还 学 游泳 ， 真 了不起 ！ | ¡Aprender a nadar a los setenta es admirable! | Learning to swim at seventy is amazing! |
 | 凭借 二·十 年=años/years 的 经验 ， 师傅 一=en_cuanto/as_soon_as 听 就 知道 哪儿 坏 了 。 | Con veinte años de experiencia, el maestro sabe qué está roto con solo escuchar. | With twenty years’ experience, the repairman knows what’s broken just by listening. |

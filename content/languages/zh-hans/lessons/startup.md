@@ -195,7 +195,7 @@ In speech, 牛 is no longer just a cow: someone or something 牛 is awesome, a b
 | text | es | en |
 | --- | --- | --- |
 | 你 一=un/a 个 人=personas/people 做 的 ？ 太 牛=genial/awesome 了 ！ | ¿Lo hiciste tú solo? ¡Qué fiera! | You made this all by yourself? Awesome! |
-| 她 会=sabe/can 说 六 种 语言 ， 真 牛=genial/awesome 。 | Habla seis idiomas, es una fiera. | She speaks six languages. What a legend. |
+| 他 骑 自行车 从 上海 骑·到=hasta/to 了 北京 ， 真 牛=genial/awesome 。 | Se vino en bicicleta de Shanghái a Beijing: es una fiera. | He rode his bike from Shanghai to Beijing. What a legend. |
 
 ## rule youre-something-else
 

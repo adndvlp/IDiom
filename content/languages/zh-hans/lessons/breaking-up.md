@@ -212,6 +212,7 @@ As an adverb, 死 is pure stubbornness: not giving in for anything. It nearly al
 | --- | --- | --- |
 | 说·着 说·着 ， 她 突然 哭 [起来/下去/过来] 了 。 | Hablando, hablando, de pronto se echó a llorar. | She was in the middle of talking when she suddenly burst into tears. |
 | 别 停 ， 说 下去 ， 我 在=estoy/am 听 。 | No pares, sigue, te escucho. | Don’t stop. Go on, I’m listening. |
+| 你们 再 吵=pelear/argue 下去 ， 连 猫 都=ni/even 要=ir_a/going_to 搬家 了 。 | Si siguen peleando, hasta el gato se va a mudar. | If you two keep arguing, even the cat will move out. |
 
 ## dialogue the-bun-was-hot
 

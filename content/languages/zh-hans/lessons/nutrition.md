@@ -213,6 +213,7 @@ V得 and V不得 say whether something can or shouldn’t be done: 这种花吃�
 | --- | --- | --- |
 | [过期/有益/适当] 的 东西 吃 不·得=poder/able 。 | No hay que comer cosas caducadas. | You mustn’t eat anything that’s expired. |
 | 学 语言 急 不·得=poder/able ， 要=hay_que/have_to 一=un/a 天 一=un/a 天 地 积累 。 | Aprender un idioma no se puede apurar: hay que ir sumando día con día. | You can’t rush learning a language. You have to build it up day by day. |
+| 这 种 花2 吃 得=poder/able ， 做 汤 特别 香 。 | Esta flor se come; en sopa sabe riquísima. | You can eat this flower. It’s delicious in soup. |
 
 ## dialogue the-yogurt-in-the-fridge
 
