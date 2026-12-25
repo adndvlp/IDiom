@@ -215,7 +215,7 @@ It’s “often” in writing and in stories. In speech, use 常常 or 经常. A
 | text | es | en |
 | --- | --- | --- |
 | 毕业 十 年=años/years 了 ， 我 还 [时常/从前/一旦] 想=pensar/think·起 老师 的 那 句 “ 下=próximo/next 一=un/a 位 ” 。 | Hace diez años que me gradué y todavía me acuerdo a menudo de aquel «el que sigue» de la maestra. | It’s ten years since I graduated, and I still often think of the teacher’s “Next, please.” |
-| 这 几 年=años/years ， 他 时常 往返 北京 和 上海 。 | En estos años ha ido y venido a menudo entre Pekín y Shanghái. | These past few years, he’s often traveled back and forth between Beijing and Shanghai. |
+| 这 几 年=años/years ， 他 时常 往返 北京 和 上海 。 | En estos años ha ido y venido a menudo entre Beijing y Shanghái. | These past few years, he’s often traveled back and forth between Beijing and Shanghai. |
 
 ## dialogue the-suit
 

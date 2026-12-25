@@ -225,13 +225,13 @@ Besides “deep,” 深 can go before a verb of feeling or knowing in written Ch
 | who | text | es | en |
 | --- | --- | --- | --- |
 | ali | 阿姨 ， 我 要=tengo_que/have_to 交 一=un/a 篇 哲学 作文 。 您 觉得 幸福 在于 什么 ？ | Señora, tengo que entregar un trabajo de filosofía. ¿En qué consiste para usted la felicidad? | Ma’am, I have to hand in a philosophy essay. What do you think happiness comes down to? |
-| landlord | 在于 包子 一=una/one 个 也=ni/even 不 剩 。 | En que no sobre ni un baozi. | Not having a single bun left over. |
+| landlord | 在于 包子 一=una/one 个 也=ni/even 不 剩 。 | En que no sobre ni un bollo. | Not having a single bun left over. |
 | ali | 这 是=es/is 您 个人 的 看法 ， 太 主观 了 。 教授 要=pide/wants 我们 写 得 客观 一点儿=más/a_bit 。 | Esa es su opinión personal, muy subjetiva. El profesor quiere algo más objetivo. | That’s your personal view. It’s too subjective. Our professor wants us to be more objective. |
-| landlord | 客观 ？ 行 。 一·百 个 包子 ， 半 个 小时=horas/hours 全 卖·完 ， 是=es/is 不 是=es/is 事实 ？ | ¿Objetivo? Bien. Cien baozi vendidos en media hora: ¿es un hecho o no? | Objective? Fine. A hundred buns, all sold in half an hour. Is that a fact or not? |
+| landlord | 客观 ？ 行 。 一·百 个 包子 ， 半 个 小时=horas/hours 全 卖·完 ， 是=es/is 不 是=es/is 事实 ？ | ¿Objetivo? Bien. Cien bollos vendidos en media hora: ¿es un hecho o no? | Objective? Fine. A hundred buns, all sold in half an hour. Is that a fact or not? |
 | ali | 是=es/is 事实 。 | Es un hecho. | It is. |
 | landlord | 我 很 高兴 ， 这 也 是=es/is 事实 。 由此 可见 ， 幸福 就 是=es/is 包子 卖·完 了 。 | Estoy contenta, y eso también es un hecho. De ahí se ve que la felicidad es venderlos todos. | I’m happy, and that’s a fact too. From this we can see that happiness is selling out of buns. |
 | ali | 您 讲 得 比 我们=nuestro/our 教授 清楚 。 学费 多少 ？ | Explica más claro que nuestro profesor. ¿Cuánto es la colegiatura? | You explain it better than our professor. How much is tuition? |
-| landlord | 哲学 不 收 钱 。 包子 两 块 一=un/a 个 。 | La filosofía es gratis. Los baozi, a dos yuanes. | The philosophy’s free. The buns are two yuan each. |
+| landlord | 哲学 不 收 钱 。 包子 两 块 一=un/a 个 。 | La filosofía es gratis. Los bollos, a dos yuanes. | The philosophy’s free. The buns are two yuan each. |
 
 ## text the-useful-part
 
@@ -240,7 +240,7 @@ Besides “deep,” 深 can go before a verb of feeling or knowing in written Ch
 
 | text | es | en |
 | --- | --- | --- |
-| 两 千 多=y_pico/plus 年=años/years 前 ， 老子 说·过 一=un/a 个 很 有=tiene/has 意思 的 看法 ： 一=un/a 个 碗 最 有用 的 部分 ， 是=es/is 中间 空2 的 地方 。 | Hace más de dos mil años, Laozi dijo algo muy interesante: lo más útil de un tazón es el hueco del medio. | More than two thousand years ago, Laozi made an interesting point: the most useful part of a bowl is the empty space in the middle. |
+| 两 千 多=y_pico/plus 年=años/years 前 ， 老子 说·过 一=un/a 个 很 有=tiene/has 意思 的 道理 ： 一=un/a 个 碗 最 有用 的 部分 ， 是=es/is 中间 空2 的 地方 。 | Hace más de dos mil años, Laozi dijo algo muy interesante: lo más útil de un tazón es el hueco del medio. | More than two thousand years ago, Laozi made an interesting point: the most useful part of a bowl is the empty space in the middle. |
 | 房子 也 是=es/is 如此 。 我们 不 住·在=en/at 墙 里=en/in ， 我们 住·在=en/at 墙 跟 墙 中间 。 | Con las casas pasa lo mismo. No vivimos en las paredes, sino en el espacio que dejan. | Houses are the same. We don’t live in the walls. We live in the space between them. |
 | 这 个 思想 影响 深远 。 看 国画 的 时候 ， 你 会=futuro/will 发现 ， 没 画 的 地方 有时 比 画·了=completado/completed 的 还 多=más/more 。 | La idea tuvo largo alcance. Al mirar una pintura china verás que a veces hay más papel sin pintar que pintado. | The idea was far-reaching. When you look at a Chinese painting, you’ll notice there’s sometimes more paper left empty than painted. |
 | 日历 或许 也 是=es/is 这样 。 写·满 了 的 日子 很 重要 ， 可是 最 有用 的 ， 常常 是=es/is 空=vacío/blank·着 的 那 一=un/a 天 。 | Quizá con el calendario sea igual. Los días llenos son importantes, pero el más útil suele ser el que quedó en blanco. | Maybe calendars are the same. The days you’ve filled in matter, but the most useful one is often the day left blank. |

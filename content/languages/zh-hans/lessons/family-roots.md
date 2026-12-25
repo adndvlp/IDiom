@@ -60,7 +60,7 @@ Your dad’s parents are 爷爷 and 奶奶. Your mom’s are 外公 and 外婆 i
 | --- | --- | --- |
 | 每 年 夏天 ， 我 都 去 [外婆/儿女/亲情] 家=casa/home 住 一=un/a 个 月=mes/month 。 | Todos los veranos paso un mes en casa de mi abuela materna. | Every summer I spend a month at my grandma’s. |
 | 外公 种2 的 菜 比 商店 里=en/in 的 好吃 。 | Las verduras que siembra mi abuelo son más ricas que las de la tienda. | The vegetables my grandpa grows taste better than the ones from the store. |
-| 我=mi/my 姥姥 做 的 饺子 ， 谁 也=ni/even 比 不 了 。 | Los jiaozi de mi abuela no tienen rival. | Nobody makes dumplings like my grandma. |
+| 我=mi/my 姥姥 做 的 饺子 ， 谁 也=ni/even 比 不 了 。 | Las empanadillas de mi abuela no tienen rival. | Nobody makes dumplings like my grandma. |
 | 姥爷 年轻 的 时候 是=es/is 开 火车 的=énfasis/emphasis 。 | Mi abuelo, de joven, manejaba trenes. | My grandpa drove trains when he was young. |
 
 ## rule the-people-you-belong-to

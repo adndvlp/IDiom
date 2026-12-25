@@ -163,7 +163,7 @@ In writing, 同 does the job of 跟 and 和: 同他见面, 我同你. In front o
 | liming | 这 …… 他 不 高兴 了 吗 ？ | Ay… ¿Y se molestó? | Oh no… Was he upset? |
 | landlord | 没有=no/no 。 他 笑·着 说 ， 他 都 懂 ， 只2 是=es/is 想=quiere/wants_to 试·一·试 。 我 说 ， 都 懂 就 别 占线 ， 后面 还=todavía/still 有=hay/there_is 三 位 奶奶 在=está/is 等 呢=énfasis/emphasis 。 | No. Se rio y dijo que lo entendía todo, que solo quería probar. Le dije que entonces no ocupara la línea, que había tres abuelas esperando. | No. He laughed and said he understood everything and just wanted to try it. I told him in that case not to tie up the line, because three grandmas were waiting. |
 | liming | 原来 是=es/is 您 ！ 他 讲话 的 时候 说 ：“ 我 在=en/at 这里 认识·了=completado/completed 一=un/a 位 最 真诚 的 朋友 。” | ¡Entonces era usted! En su discurso dijo: «Aquí conocí a la persona más sincera del mundo». | So that was you! In his speech he said, “Here I’ve met the most sincere friend of all.” |
-| landlord | 那 当然 。 他 还=además/also 问 我=me/me 包子 怎么 做 ， 我 立即 告诉 他 了 。 | Claro. También me preguntó cómo se hacen los baozi, y se lo expliqué en el acto. | Of course. He also asked me how to make baozi, and I told him on the spot. |
+| landlord | 那 当然 。 他 还=además/also 问 我=me/me 包子 怎么 做 ， 我 立即 告诉 他 了 。 | Claro. También me preguntó cómo se hacen los bollos, y se lo expliqué en el acto. | Of course. He also asked me how to make buns, and I told him on the spot. |
 
 ## text a-box-of-snow
 

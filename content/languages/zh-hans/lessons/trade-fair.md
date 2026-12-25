@@ -139,7 +139,7 @@ A negotiation has 双方, two sides, who try to 达成一致. 具体 asks for de
 | buyer | 有意思 。 我=mi/my 的 公司 在=en/in 欧洲 有=tiene/has 四·十 家=unidad/unit 商店 。 我 想=quiero/want_to 先 进口 五·千 个 。 | Interesante. Mi empresa tiene cuarenta tiendas en Europa. Para empezar, quisiera importar cinco mil. | Interesting. My company has forty stores in Europe. I’d like to import five thousand to start with. |
 | liming | 五 、 五·千 个 ？ ！ | ¿Cinco… cinco mil? | Five… five thousand?! |
 | buyer | 不过 有=hay/there_is 一=un/a 个 具体 的 问题 。 “ 我 不 懂 ” 这个 键 ， 谁 来=para/to 接 ？ 我们 跟 中国 有=tiene/has 时差 。 | Pero hay un problema concreto. ¿Quién contesta la tecla de «No entiendo»? Tenemos diferencia de horario con China. | There’s one specific problem, though. Who answers the “I don’t get it” button? There’s a time difference with China. |
-| landlord | 我 接 。 欧洲 晚上 八 点 ， 是=es/is 我们 早上 三 点 。 那=entonces/then 时候 我 正好 起床 做 包子 。 | Yo. Cuando en Europa son las ocho de la noche, aquí son las tres de la mañana, justo cuando me levanto a hacer los baozi. | I do. Eight in the evening in Europe is three in the morning here. That’s exactly when I get up to make baozi. |
+| landlord | 我 接 。 欧洲 晚上 八 点 ， 是=es/is 我们 早上 三 点 。 那=entonces/then 时候 我 正好 起床 做 包子 。 | Yo. Cuando en Europa son las ocho de la noche, aquí son las tres de la mañana, justo cuando me levanto a hacer los bollos. | I do. Eight in the evening in Europe is three in the morning here. That’s exactly when I get up to make buns. |
 | buyer | 您 会 说 外语 吗 ？ | ¿Y habla otros idiomas? | Do you speak any foreign languages? |
 | landlord | 不 会=sabe/can 。 可是 不 懂 手机 的 人=personas/people ， 我 都 懂 。 | No. Pero a quien no entiende su teléfono, yo sí lo entiendo. | No. But anyone who doesn’t get their phone, I get them. |
 

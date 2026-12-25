@@ -119,7 +119,7 @@ With a light second syllable, 买卖 is a business, usually a small one: 做买�
 
 | text | es | en |
 | --- | --- | --- |
-| 房东 的 包子 [买卖/用品/比例] 越 做 越 大 。 | El negocio de baozi de la casera crece cada vez más. | The landlady’s baozi business keeps growing. |
+| 房东 的 包子 [买卖/用品/比例] 越 做 越 大 。 | El negocio de bollos de la casera crece cada vez más. | The landlady’s bun business keeps growing. |
 | 开学 以前 ， 学习 用品 卖 得 最 好=bien/well 。 | Antes del regreso a clases, lo que más se vende son los útiles escolares. | School supplies sell best just before classes start. |
 
 ## rule good-reasons
@@ -227,7 +227,7 @@ You go round and round and always end up in the same place: 说来说去，都�
 | chen | 我们 看·看 哪些 是=es/is 必需 的 。 客人 必需 ， 吃 的 必需 …… | Veamos qué es indispensable. Los invitados, sí; la comida, sí… | Let’s see what’s essential. Guests, yes. Food, yes… |
 | liming | 你 必需 。 | Tú eres indispensable. | You’re essential. |
 | chen | …… 这 个 理由 不错 ， 可是 不 能=puede/can 省2 钱 。 想=pensar/think 来 想=pensar/think 去 ， 还是 酒店 太 贵 。 | …Bonito argumento, pero no ahorra dinero. Por más que lo pienso, lo caro es el hotel. | …Nice reasoning, but it doesn’t save money. Whichever way I look at it, the hotel’s too expensive. |
-| liming | 那=entonces/then 就=entonces/then 不 去 酒店 。 我们 有=tiene/has 一=un/a 个 院子 ， 一=un/a 棵 树 ， 还=además/also 有=hay/there_is 全 北京 最 好 的 包子 。 | Pues sin hotel. Tenemos un patio, un árbol y los mejores baozi de todo Pekín. | Then no hotel. We’ve got a courtyard, a tree, and the best baozi in all of Beijing. |
+| liming | 那=entonces/then 就=entonces/then 不 去 酒店 。 我们 有=tiene/has 一=un/a 个 院子 ， 一=un/a 棵 树 ， 还=además/also 有=hay/there_is 全 北京 最 好 的 包子 。 | Pues sin hotel. Tenemos un patio, un árbol y los mejores bollos de todo Beijing. | Then no hotel. We’ve got a courtyard, a tree, and the best buns in all of Beijing. |
 | chen | 你 问·过 房东 吗 ？ | ¿Ya le preguntaste a la casera? | Have you asked the landlady? |
 | liming | 没有=no/no 。 可是 她 已经 在=está/is 算 要=hay_que/have_to 包 多少 个 了 。 | No. Pero ya está calculando cuántos hay que hacer. | No. But she’s already working out how many to make. |
 

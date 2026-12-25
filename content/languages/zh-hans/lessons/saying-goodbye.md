@@ -75,7 +75,7 @@ review:
 
 ### en
 
-赠送 and 赠 are 送 on signs and in dedications. 纪念 is to remember with an act or an object: 留个纪念. 纪念日 is the date. 记忆 is what stays in your mind.
+赠送 and 赠 are 送 on signs and in dedications. 纪念 is to remember with an act or an object: 留个纪念. 纪念日 is the date. 记忆 is what stays in your mind; 记忆力 is how well you remember.
 
 | text | es | en |
 | --- | --- | --- |
@@ -164,7 +164,7 @@ review:
 | ali | 所以 我 才=solo_así/only_then 认识 了 您 。 这 个 送 给=para/for 您 做 纪念 ： 全 年 的 照片 ， 包括 猫 在内 ， 一共 一·千 张2 。 | Y por eso la conocí. Esto es para usted, de recuerdo: las fotos de todo el año, mil en total, contando las del gato. | And that’s how I met you. This is for you, to remember us by: a whole year of photos. A thousand, including the cat’s. |
 | landlord | 猫 有=tiene/has 多=cuánto/how 少 张2 ？ | ¿Y cuántas son del gato? | How many are of the cat? |
 | ali | 八·百 张2 。 | Ochocientas. | Eight hundred. |
-| landlord | 好 吧=suposición/guess 。 改天 再=luego/then 来 吃 包子 ！ | Bueno. ¡Otro día vienes a comer baozi! | All right, then. Come back for baozi some other day! |
+| landlord | 好 吧=suposición/guess 。 改天 再=luego/then 来 吃 包子 ！ | Bueno. ¡Otro día vienes a comer bollos! | All right, then. Come back for buns some other day! |
 | ali | 我 现在 知道 了 ， “ 改天 ” 不 是=es/is 真 的 哪 一=un/a 天=día/day 。 | Ahora ya sé que «otro día» no es ningún día. | I know now that “some other day” isn’t an actual day. |
 | landlord | 对=a/to 别人 不 是=es/is 。 对 你 ， 是=es/is 每 天 。 | Para los demás, no. Para ti, es cualquier día. | Not for other people. For you, it’s any day. |
 

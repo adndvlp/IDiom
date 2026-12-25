@@ -84,7 +84,7 @@ A 沙漠 is made of 沙子. 石头 is counted with 块 and 洞 with 个: a hole 
 | 这 种 药品 用途 很 广 。 | Este medicamento tiene muchos usos. | This medicine has a wide range of uses. |
 | 感谢 广大 读者 的 支持 ！ | ¡Gracias a todos nuestros lectores por su apoyo! | Thank you to all our readers for your support! |
 | 地球 上=en/on 的 海洋 比 陆地 大 得 多=más/more 。 | En la Tierra hay mucho más mar que tierra firme. | There is far more ocean than land on Earth. |
-| 他 认识 的 人=gente/people 很 广 ， 什么 忙 都 能=puede/can 帮 。 | Conoce a gente de todas partes y puede ayudar en lo que sea. | He knows people everywhere and can help with anything. |
+| 他 的 兴趣 很 广 ， 什么 都 想=quieres/want_to 学 。 | Tiene intereses muy variados: todo lo quiere aprender. | His interests are wide-ranging: he wants to learn everything. |
 
 ## rule making-things-grow
 
@@ -201,7 +201,7 @@ Read chǔ, it’s a verb: to get along with someone, as in 他很好处, or to b
 
 | text | es | en |
 | --- | --- | --- |
-| 塞罕坝 在=está/is 北方 ， 离 北京 几=unos/a_few 百 公里 。 一·九·六·二 年 ， 那里 没有=no_hay/there_isn’t 树 ， 只2 有=hay/there_is 风 和 沙子 。 | Saihanba está a unos cientos de kilómetros al norte de Pekín. En 1962 no había árboles, solo viento y arena. | Saihanba is a few hundred kilometers north of Beijing. In 1962, there were no trees there, just wind and sand. |
+| 塞罕坝 在=está/is 北方 ， 离 北京 几=unos/a_few 百 公里 。 一·九·六·二 年 ， 那里 没有=no_hay/there_isn’t 树 ， 只2 有=hay/there_is 风 和 沙子 。 | Saihanba está a unos cientos de kilómetros al norte de Beijing. En 1962 no había árboles, solo viento y arena. | Saihanba is a few hundred kilometers north of Beijing. In 1962, there were no trees there, just wind and sand. |
 | 那 一=un/a 年 ， 三·百·六·十·九 位 青年 来·到=hasta/to 这里 种2 树 。 冬天 气温 会=futuro/will 降 到=hasta/to 零 下=bajo/under 四·十 度 ， 他们 就 住·在=en/at 草 做 的 房子 里=en/in 。 | Ese año llegaron 369 jóvenes a plantar árboles. En invierno la temperatura bajaba a cuarenta bajo cero, y ellos vivían en casas de paja. | That year, 369 young people came to plant trees. In winter it dropped to forty below, and they lived in huts made of grass. |
 | 头=primeros/first 两 年=años/years ， 一·百 棵 树 里=en/in 只2 能=puede/can 活 不 到 八 棵 。 他们 没 走 ， 而 是=es/is 重新 研究 种子 和 土地 。 | Los dos primeros años, de cada cien árboles sobrevivían menos de ocho. No se fueron: volvieron a estudiar desde cero la semilla y la tierra. | In the first two years, fewer than eight in a hundred trees survived. They didn’t leave. They went back and studied the seeds and the soil from scratch. |
 | 几=unos/a_few 十 年=años/years 过去 ， 这里 变成 了 一=un/a 片 森林 。 有=hay/there_is 人=gente/people 算 过 ： 让=hacer_que/make 这些 树 一=un/one 米 一=un/one 棵 地 排 队 ， 能=puede/can 沿·着 地球 走 十·二 周 。 | Con las décadas, aquello se convirtió en un bosque. Alguien hizo la cuenta: con un árbol por metro, la fila le daría doce vueltas a la Tierra. | Over the decades, it became a forest. Someone did the math: lined up a meter apart, the trees would circle the Earth twelve times. |

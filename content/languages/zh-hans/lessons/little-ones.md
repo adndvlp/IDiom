@@ -80,7 +80,7 @@ Children go to 幼儿园 at three and to elementary school at six. 玩具 covers
 | text | es | en |
 | --- | --- | --- |
 | 请 帮 我 [看2/摸/抓] 一下 行李 ， 我 去 买 杯 咖啡 。 | ¿Me cuida el equipaje un momento? Voy por un café. | Could you watch my bags for a second? I’m going to get a coffee. |
-| 奶奶 白天 帮 我们 看2 孩子 。 | De día, mi mamá nos cuida al niño. | Grandma looks after our child during the day. |
+| 奶奶 白天 帮 我们 看2 孩子 。 | De día, la abuela nos cuida al niño. | Grandma looks after our child during the day. |
 | 别 忘·了=completado/completed 喂2 猫 。 | No olvides darle de comer al gato. | Don’t forget to feed the cat. |
 
 ## rule small-troublemakers

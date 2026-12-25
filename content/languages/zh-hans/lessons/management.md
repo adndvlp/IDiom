@@ -154,7 +154,7 @@ A 机构 is any organization: a hospital, an institute, a public office. If it h
 
 | text | es | en |
 | --- | --- | --- |
-| 这 家=unidad/unit 公司 的 总部 在=en/in 北京 。 | La sede central de esta empresa está en Pekín. | This company’s headquarters are in Beijing. |
+| 这 家=unidad/unit 公司 的 总部 在=en/in 北京 。 | La sede central de esta empresa está en Beijing. | This company’s headquarters are in Beijing. |
 | 您=su/your 的 申请 已经 [批准/代表/担任] 了 。 | Su solicitud ya está autorizada. | Your application has been approved. |
 | 那 是=es/is 一=un/a 家=unidad/unit 专门 照顾 老人 的 机构 。 | Es una institución dedicada al cuidado de personas mayores. | It’s an institution that specializes in caring for older people. |
 

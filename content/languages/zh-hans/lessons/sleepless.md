@@ -41,7 +41,7 @@ review:
 | 硬 | yìng | duro; a la fuerza | hard; by force | adjective |  |
 | 躲 | duǒ | esconderse; esquivar | hide; dodge | verb |  |
 | 状态 | zhuàngtài | estado; condición | state; condition | noun |  |
-| +水饺 | shuǐ·jiǎo | jiaozi hervidos | boiled dumplings | noun | 水=agua/water 饺=jiaozi/dumpling |
+| +水饺 | shuǐ·jiǎo | empanadillas hervidas | boiled dumplings | noun | 水=agua/water 饺=empanadilla/dumpling |
 
 ## rule lying-awake
 
@@ -257,9 +257,9 @@ With adjectives, 下来 says something goes from more to less: 安静下来, 暗
 | liming | 谁 在=en/in 那儿 ？ 阿里 ？ 你 躲·在=en/at 树 后面 做 什么 ？ | ¿Quién anda ahí? ¿Ali? ¿Qué haces escondido detrás del árbol? | Who’s there? Ali? What are you doing hiding behind the tree? |
 | ali | 轻 一点儿=un_poco/a_bit ！ 我 在=estoy/am 拍 半夜 的 院子 。 你 怎么=por_qué/how_come 还=todavía/still 不 睡 ？ | ¡Bajito! Estoy grabando el patio de madrugada. ¿Y tú por qué no duermes? | Shh! I’m filming the courtyard at night. Why aren’t you asleep? |
 | liming | 唉 ， 失眠 。 我 数2 羊 ， 数2·到=hasta/to 五 百 只 ， 越 数2 越 精神 。 | Ay, insomnio. Conté ovejas hasta quinientas, y cuanto más contaba, más despierto estaba. | Oh, I can’t sleep. I counted five hundred sheep, and the more I counted, the more awake I was. |
-| ali | 中国 人 应该 数2 水饺 。 “ 水饺 ” 和 “ 睡觉 ” 听·起来=al/when 差不多 。 | Los chinos deberían contar shuǐjiǎo, jiaozi hervidos: suena casi igual que shuìjiào, dormir. | Chinese people should count shuǐjiǎo, boiled dumplings. It sounds almost like shuìjiào, sleep. |
+| ali | 中国 人 应该 数2 水饺 。 “ 水饺 ” 和 “ 睡觉 ” 听·起来=al/when 差不多 。 | Los chinos deberían contar shuǐjiǎo, empanadillas hervidas: suena casi igual que shuìjiào, dormir. | Chinese people should count shuǐjiǎo, boiled dumplings. It sounds almost like shuìjiào, sleep. |
 | liming | 我 试·过 了 。 数2·着 数2·着 就 饿 了 ， 所以 我 才 出来 。 | Ya lo intenté. Contando y contando me dio hambre, por eso salí. | I’ve tried it. I was counting away, and before I knew it, I was hungry. That’s why I came out. |
-| landlord | 谁 在=está/is 外面 说话 ？ 我 四 点 就 要=tengo_que/have_to 起来 做 包子 ！ | ¿Quién habla allá afuera? ¡A las cuatro me levanto a hacer baozi! | Who’s talking out there? I have to be up at four to make baozi! |
+| landlord | 谁 在=está/is 外面 说话 ？ 我 四 点 就 要=tengo_que/have_to 起来 做 包子 ！ | ¿Quién habla allá afuera? ¡A las cuatro me levanto a hacer bollos! | Who’s talking out there? I have to be up at four to make buns! |
 | ali | 糟 了 ， 快=rápido/quickly 躲 起来=arriba/up ！ | ¡Uy, escóndete, rápido! | Uh-oh. Quick, hide! |
 | landlord | 躲 什么 躲 ！ 进来 ， 锅 里=en/in 还 有=hay/there_is 水饺 。 | ¡Qué se van a esconder! Pasen, todavía hay shuǐjiǎo en la olla. | No use hiding! Come in, there are still some dumplings in the pot. |
 

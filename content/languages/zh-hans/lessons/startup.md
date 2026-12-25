@@ -229,7 +229,7 @@ You say it to someone who’s done something nobody else would have thought of. 
 | landlord | 我=mi/my 的 手机 用·了=completado/completed 三 年=años/years ， 到=hasta/to 现在 我 还=todavía/still 不 会=sé/can 关 声音 。 这 种 手机 我 第-一 个 买 。 | Tengo mi teléfono desde hace tres años y todavía no sé quitarle el sonido. El primero de los suyos lo compro yo. | I’ve had my phone for three years, and I still can’t turn the sound off. I’ll be the first to buy one of yours. |
 | meina | 那=entonces/then 利润 怎么 分 ？ | ¿Y cómo repartimos las ganancias? | How do we split the profits, then? |
 | landlord | 先 有=hay/there_is 利润 再=luego/then 说 。 合同 我 已经 写·好=listo/done 了 。 | Primero que haya ganancias. El contrato ya lo tengo escrito. | Let’s have some profits first. I’ve already written the contract. |
-| liming | 您 昨天 晚上 一·边 做 包子 ， 一·边 写 合同 ？ 真 有 您 的=que/who ！ | ¿Anoche hizo los baozi y el contrato al mismo tiempo? ¡Es usted tremenda! | You made baozi and wrote a contract last night at the same time? You’re something else! |
+| liming | 您 昨天 晚上 一·边 做 包子 ， 一·边 写 合同 ？ 真 有 您 的=que/who ！ | ¿Anoche hizo los bollos y el contrato al mismo tiempo? ¡Es usted tremenda! | You made buns and wrote a contract last night at the same time? You’re something else! |
 
 ## text the-contract-with-the-cat
 

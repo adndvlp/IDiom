@@ -161,7 +161,7 @@ review:
 | who | text | es | en |
 | --- | --- | --- | --- |
 | liming | 有=hay/there_is 一=un/a 家=unidad/unit 大 企业 想=quiere/wants_to 买 我们=nuestro/our 的 公司 ， 给 两·百 万 ！ 他们 在=está/is 催 我们 决定 。 | ¡Una empresa grande nos quiere comprar la compañía por dos millones! Nos están apurando para que decidamos. | A big company wants to buy us for two million! They’re pressing us to decide. |
-| landlord | 两·百 万 ！ 等于 多少 个 包子 ？ | ¡Dos millones! ¿Cuántos baozi son? | Two million! How many baozi does that equal? |
+| landlord | 两·百 万 ！ 等于 多少 个 包子 ？ | ¡Dos millones! ¿Cuántos bollos son? | Two million! How many buns does that equal? |
 | meina | 一·百 万 个 。 不过 他们 有=tiene/has 一=un/a 个 条件 ：“ 我 不 懂 ” 那个 键 ， 要=tengo_que/have_to 让=pedir/ask 机器人 来=para/to 接 。 | Un millón. Pero ponen una condición: que la tecla de «No entiendo» la conteste un robot. | A million. But there’s one condition: they want a robot to answer the “I don’t get it” button. |
 | landlord | 有=hay/there_is 的 老人 按 那个 键 ， 不 是=es/is 不 懂 手机 ， 是=es/is 想=quiere/wants_to 找 人=gente/people 说话 。 机器人 能=puede/can 听·出·来 吗 ？ | Hay mayores que tocan esa tecla no porque no entiendan el teléfono, sino porque quieren hablar con alguien. ¿Un robot se da cuenta de eso? | Some older people press that button not because they don’t get the phone, but because they want someone to talk to. Can a robot tell? |
 | liming | 在=en/in 一定 程度 上=en/on ， 他们 买 的 不 是=es/is 手机 ， 是=es/is 您 。 | Hasta cierto punto, lo que quieren comprar no es el teléfono, es a usted. | To some extent, what they’d be buying isn’t the phone. It’s you. |
@@ -178,7 +178,7 @@ review:
 | 尊敬 的 高 经理 ： 您 好 ！ 贵 公司 的 计划 我们 已经 认真 研究 过 。 | Estimado gerente Gao: Hemos estudiado con atención la propuesta de su empresa. | Dear Mr. Gao, we have studied your company’s proposal carefully. |
 | 贵 公司 拥有 很 好 的 工厂 和 丰富 的 经验 ， 能=puede/can 得·到=lograr/manage 您=su/your 的 重视 ， 我们 很 高兴 。 但是 ， 经过 内部 讨论 ， 我们 确定 不 卖 公司 。 | Su empresa cuenta con excelentes fábricas y una gran experiencia, y nos alegra que se haya fijado en nosotros. Sin embargo, tras discutirlo internamente, hemos decidido no vender la compañía. | Your company has excellent factories and a wealth of experience, and we’re delighted by your interest. However, after internal discussion, we have decided not to sell. |
 | 我们 希望 双方 能 长期 合作 ： 贵 公司 负责 制造 和 配送 ， 我们 负责 设计 和 服务 。 具体 办法 ， 见面 再=luego/then 谈 。 | Esperamos una colaboración a largo plazo: ustedes, la fabricación y el reparto; nosotros, el diseño y el servicio. Los detalles podemos hablarlos en persona. | We hope the two sides can work together over the long term: your company would handle manufacturing and delivery, and we would handle design and service. We can go over the specifics in person. |
-| 等待 您=su/your 的 消息 。 我们=nuestro/our 的 院子 不 太 好=fácil/easy 找 ， 闻·到=lograr/manage 包子 味道 就 到 了 。 | Quedamos en espera de su respuesta. Nuestro patio no es fácil de encontrar: cuando huela a baozi, ya llegó. | We look forward to hearing from you. Our courtyard’s a little hard to find. When you smell baozi, you’re there. |
+| 等待 您=su/your 的 消息 。 我们=nuestro/our 的 院子 不 太 好=fácil/easy 找 ， 闻·到=lograr/manage 包子 味道 就 到 了 。 | Quedamos en espera de su respuesta. Nuestro patio no es fácil de encontrar: cuando huela a bollos, ya llegó. | We look forward to hearing from you. Our courtyard’s a little hard to find. When you smell buns, you’re there. |
 
 ## text new-rules-for-meetings
 

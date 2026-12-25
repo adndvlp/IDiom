@@ -58,7 +58,7 @@ To explain a problem, say what the 状况 is, who 破坏 it, what 导致 it and 
 
 | text | es | en |
 | --- | --- | --- |
-| 工厂 往 河 里=en/in 倒 水 ， [导致/提倡/实施] 鱼 都 死 了 。 | Las fábricas echaban agua sucia al río y eso mató a los peces. | Factories dumped waste into the river, and it killed all the fish. |
+| 工厂 往 河 里=en/in 倒 脏 水 ， [导致/提倡/实施] 鱼 都 死 了 。 | Las fábricas echaban agua sucia al río y eso mató a los peces. | Factories dumped waste into the river, and it killed all the fish. |
 | 森林 一旦 被 破坏 ， 几=unos/a_few 十 年=años/years 都 恢复 不 了2 。 | Un bosque destruido no se recupera en décadas. | Once a forest is destroyed, it takes decades to recover. |
 | 你 想=pensar/think·过 这样 做 的 后果 吗 ？ | ¿Pensaste en las consecuencias de hacer eso? | Have you thought about the consequences? |
 | 爷爷 的 身体 状况 比 去年 好 。 | Mi abuelo está mejor de salud que el año pasado. | Grandpa’s health is better than last year. |
@@ -186,7 +186,7 @@ You rule out the excuse and then add that it happens anyway: 又不是小孩子�
 | 张 爷爷 小 时候 ， 常常 在=en/at 老家 的 河 里=en/in 游泳 。 那 时候 站2 在=en/in 桥 上=en/on ， 就 能=puede/can 看·见 河 里=en/in 的 石头 。 | De niño, el abuelo Zhang nadaba en el río de su pueblo. En aquel tiempo, desde el puente se veían las piedras del fondo. | As a boy, Grandpa Zhang often swam in the river back home. In those days you could see the stones on the bottom from the bridge. |
 | 后来 工业 越来越 发展 ， 十 几=unas/a_few 家=unidad/unit 工厂 把 脏 水 直接 倒·进 河 里=en/in ， 导致 环境 受·到=lograr/manage 严重 破坏 。 | Luego creció la industria, y más de diez fábricas echaban el agua sucia directo al río. El daño fue grave. | Then industry grew. A dozen factories dumped dirty water straight into the river, and the environment was badly damaged. |
 | 水 变 黑 了 ， 夏天 臭 得 没有=no_hay/there_isn’t 人=gente/people 敢 开 窗 。 | El agua se puso negra, y en verano olía tan mal que nadie abría las ventanas. | The water turned black, and in summer it stank so much nobody dared open a window. |
-| 二·十 年=años/years 前=antes/before ， 市民 们 写 了 一=un/a 封 信 ， 两·千 人=personas/people 签 了 名 。 市 里=en/in 终于 制定 了 计划 ： 控制 污染 范围 ， 阻止 工厂 往 河 里=en/in 倒 水 。 | Hace veinte años, los vecinos escribieron una carta con dos mil firmas. Por fin la ciudad hizo un plan: limitar la contaminación e impedir que las fábricas siguieran descargando. | Twenty years ago, residents wrote a letter with two thousand signatures. The city finally drew up a plan to contain the pollution and stop factories from dumping. |
+| 二·十 年=años/years 前=antes/before ， 市民 们 写 了 一=un/a 封 信 ， 两·千 人=personas/people 签 了 名 。 市 里=en/in 终于 制定 了 计划 ： 控制 污染 范围 ， 阻止 工厂 往 河 里=en/in 倒 脏 水 。 | Hace veinte años, los vecinos escribieron una carta con dos mil firmas. Por fin la ciudad hizo un plan: limitar la contaminación e impedir que las fábricas siguieran descargando. | Twenty years ago, residents wrote a letter with two thousand signatures. The city finally drew up a plan to contain the pollution and stop factories from dumping. |
 | 措施 实施 以后 ， 第 五 年 有=hay/there_are 了 草 ， 第 八 年 有=hay/there_are 了 鱼 。 | Con las medidas en marcha, al quinto año volvió la hierba y al octavo, los peces. | Once the measures took effect, the grass came back in the fifth year and the fish in the eighth. |
 | 去年 夏天 ， 七·十·八 岁 的 张 爷爷 又 站·在=en/at 桥 上=en/on 往 下=abajo/down 看 。 他 说 ：“ 石头 还=todavía/still 在 ， 我 也 还=todavía/still 在 。 ” | El verano pasado, el abuelo Zhang, con setenta y ocho años, volvió a asomarse desde el puente. Dijo: «Las piedras siguen ahí. Y yo también». | Last summer, at seventy-eight, Grandpa Zhang stood on the bridge and looked down again. “The stones are still here,” he said, “and so am I.” |
 

@@ -262,16 +262,16 @@ Repeat the verb around 什么 to scold or say “enough!”: 哭什么哭, 笑�
 | liming | 你 赢 了 。 | Ganaste. | You win. |
 | zhang | 抱怨 什么 抱怨 ！ 从前 我们 冬天 没有=no_tener/not_have 热 水 ， 夏天 没有=no_tener/not_have 空调 …… | ¡Ya basta de quejas! Antes no teníamos agua caliente en invierno ni aire acondicionado en verano… | Enough complaining! In my day, we had no hot water in winter and no air conditioning in summer… |
 | liming | 爷爷 ， 您 现在 就 在=está/is 抱怨 。 | Abuelo, usted también se está quejando. | Grandpa, you’re complaining right now. |
-| zhang | 我 那=entonces/then 叫 安慰 ！ 进来 吧 ， 饺子 熟 了 。 | ¡Lo mío es consolar! Pasen, ya están los jiaozi. | That’s called comforting! Come in, the dumplings are ready. |
+| zhang | 我 那=entonces/then 叫 安慰 ！ 进来 吧 ， 饺子 熟 了 。 | ¡Lo mío es consolar! Pasen, ya están las empanadillas. | That’s called comforting! Come in, the dumplings are ready. |
 
 ## text dear-xiao-yu
 
-- es: «Querida Xiao Yu»
-- en: “Dear Xiao Yu”
+- es: «Querida Xiaoyu»
+- en: “Dear Xiaoyu”
 
 | text | es | en |
 | --- | --- | --- |
-| 小 雨 ， 你 好 。 我 换·了=completado/completed 工作 ， 搬·到=hasta/to 了 新 的 城市 ， 一=un/a 个 朋友 也=ni/even 没有=no_tener/not_have 。 | Hola, Xiao Yu. Cambié de trabajo, me mudé a otra ciudad y no tengo ni un amigo. | Dear Xiao Yu: I’ve changed jobs and moved to a new city, and I don’t have a single friend. |
+| 小 雨 ， 你 好 。 我 换·了=completado/completed 工作 ， 搬·到=hasta/to 了 新 的 城市 ， 一=un/a 个 朋友 也=ni/even 没有=no_tener/not_have 。 | Hola, Xiaoyu. Cambié de trabajo, me mudé a otra ciudad y no tengo ni un amigo. | Dear Xiaoyu: I’ve changed jobs and moved to a new city, and I don’t have a single friend. |
 | 每 天 下班 回·到=hasta/to 家=casa/home ， 我 没有=no_tener/not_have 精力 做 任何 事 ， 情绪 也 越来越 差 。 我 是=soy/am 不 是=es/is 太 弱 了 ？ | Al volver del trabajo no me quedan fuerzas para nada y cada vez me siento peor. ¿Seré demasiado débil? | When I get home from work, I have no energy for anything, and I feel worse and worse. Am I just too weak? |
 | 你 好 ！ 你 不 弱 ， 你 累 了 。 换 工作 、 搬家 、 离开 朋友 ， 三 件=unidad/unit 大 事 ， 你 一=un/a 个 月 就 做 完 了 。 | ¡Hola! No eres débil, estás cansado. Cambiar de trabajo, mudarte y dejar a tus amigos: tres cosas enormes, y las hiciste en un mes. | Hello! You’re not weak. You’re tired. A new job, a new home, leaving your friends: three huge things, and you did them all in a month. |
 | 先 从 小 事 开始 ： 每 天 出去 走 二·十 分钟=minutos/minutes ， 一=un/a 个 星期 给=a/to 老 朋友 打 一=un/a 次 电话 。 | Empieza por lo pequeño: sal a caminar veinte minutos al día y llama a un viejo amigo una vez por semana. | Start small: go out for a twenty-minute walk every day, and call an old friend once a week. |

@@ -202,13 +202,13 @@ It’s the written form of 离: it measures how far there is to go, in space or 
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| landlord | 美娜 ， 网上 有=hay/there_is 人=gente/people 骂 我=mi/my 的 包子 ！ | ¡Mina, en internet hay alguien insultando mis baozi! | Mina, someone online is insulting my baozi! |
-| meina | 我 看·看 。 “ 包子 太 大 ， 吃 一=un/a 个 就 饱 了 ， 没=no_tener/not_have 办法 吃 第 二 个 。 ” 他 没 骂 您 ， 这 是=es/is 他=su/his 的 评价 。 | A ver. «Son tan grandes que con uno quedas lleno y no puedes comerte otro». No la insulta, es una reseña. | Let me see. “The baozi are too big. After one you’re full, so you can’t have a second.” He’s not insulting you. It’s a review. |
+| landlord | 美娜 ， 网上 有=hay/there_is 人=gente/people 骂 我=mi/my 的 包子 ！ | ¡Mina, en internet hay alguien insultando mis bollos! | Mina, someone online is insulting my buns! |
+| meina | 我 看·看 。 “ 包子 太 大 ， 吃 一=un/a 个 就 饱 了 ， 没=no_tener/not_have 办法 吃 第 二 个 。 ” 他 没 骂 您 ， 这 是=es/is 他=su/his 的 评价 。 | A ver. «Son tan grandes que con uno quedas lleno y no puedes comerte otro». No la insulta, es una reseña. | Let me see. “The buns are too big. After one you’re full, so you can’t have a second.” He’s not insulting you. It’s a review. |
 | landlord | 太 大 也 是=es/is 问题 ？ 简直 太 过分 了 ！ | ¿Que sean grandes es un problema? ¡Es que ya es el colmo! | Since when is too big a problem? That’s just outrageous! |
 | meina | 您 别 生气 ， 也=tampoco/either 别 回复 。 越 骂 ， 看 的 人=personas/people 越 多 。 | No se enoje ni conteste. Cuanto más se pelea, más gente mira. | Don’t get upset, and don’t reply. The more you argue, the more people watch. |
 | landlord | 我 已经 回复 了 。 我 说 ：“ 您 来 ， 我 给=para/for 您 做 小 的 。 ” | Ya contesté. Le puse: «Venga y le hago unos chicos». | I already did. I said, “Come by, and I’ll make you small ones.” |
 | meina | 他 来 了 吗 ？ | ¿Y vino? | Did he come? |
-| landlord | 来 了 ， 吃·了=completado/completed 八 个 小 的 。 现在 他 不但 没=no_tener/not_have 意见 ， 反而 每 天 都 来 。 评价 也 改 了 ：“ 包子 太 小 。 ” | Vino y se comió ocho chicos. Ahora no solo no se queja, sino que viene todos los días. Y cambió la reseña: «Los baozi son demasiado chicos». | He came and ate eight small ones. Now he’s stopped complaining, and he comes every day. He changed the review too: “The baozi are too small.” |
+| landlord | 来 了 ， 吃·了=completado/completed 八 个 小 的 。 现在 他 不但 没=no_tener/not_have 意见 ， 反而 每 天 都 来 。 评价 也 改 了 ：“ 包子 太 小 。 ” | Vino y se comió ocho chicos. Ahora no solo no se queja, sino que viene todos los días. Y cambió la reseña: «Los bollos son demasiado chicos». | He came and ate eight small ones. Now he’s stopped complaining, and he comes every day. He changed the review too: “The buns are too small.” |
 
 ## text a-thousand-friends
 

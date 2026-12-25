@@ -212,7 +212,7 @@ What follows 得 isn’t only an adjective. It can be a whole action that shows 
 | 埃及 队 只2 有=tiene/has 一=una/one 个 人=personas/people ： 阿里 。 他 举·着 名字 ， 走 得 有点儿 快 ， 目光 一直 看·着 地面 。 | El equipo de Egipto era una sola persona: Ali. Llevaba el letrero en alto, caminaba algo aprisa y no levantaba la vista del suelo. | The Egyptian team was just one person: Ali. He held up the sign, walked a little too fast, and kept his eyes on the ground. |
 | 观众 开始 鼓掌 。 掌声 越来越 热烈 ， 比 给=para/for 前面 几=unos/a_few 支 大 队伍 的 都 响 。 | El público empezó a aplaudir. Los aplausos crecieron hasta sonar más fuertes que los de los equipos grandes. | The crowd began to clap. The applause grew and grew, louder than it had been for any of the big teams. |
 | 突然 ， 大卫 退出 自己 的 队伍 ， 跑 过来 站·到=hasta/to 阿里 左边 。 安娜 和 玛丽 也 来 了 。 | De pronto, David se salió de su equipo y corrió a ponerse a la izquierda de Ali. Luego llegaron Anna y María. | Suddenly, David stepped out of his own team and ran over to Ali’s left side. Then Anna and María came, too. |
-| 校长 在=en/at 台 上=en/on 宣布 ：“ 现在 走 过来 的 是=es/is 埃及 队 ， 四 个 人=personas/people ！ ” | Desde el estrado, el director anunció: «Hace su entrada el equipo de Egipto, ¡con cuatro integrantes!». | From the stage, the president announced, “And now, the Egyptian team, four strong!” |
+| 校长 在=en/at 台 上=en/on 宣布 ：“ 现在 走 过来 的 是=es/is 埃及 队 ， 四 个 人=personas/people ！ ” | Desde el estrado, el rector anunció: «Hace su entrada el equipo de Egipto, ¡con cuatro integrantes!». | From the stage, the president announced, “And now, the Egyptian team, four strong!” |
 
 ## text a-letter-to-the-referee
 

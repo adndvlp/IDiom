@@ -58,7 +58,7 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| [除夕/国庆/今日] 晚上 ， 全 家人 一·起 包 饺子 。 | En la víspera del Año Nuevo, toda la familia hace jiaozi. | On New Year’s Eve, the whole family makes dumplings together. |
+| [除夕/国庆/今日] 晚上 ， 全 家人 一·起 包 饺子 。 | En la víspera del Año Nuevo, toda la familia hace empanadillas. | On New Year’s Eve, the whole family makes dumplings together. |
 | 年夜饭 一定 要=hay_que/have_to 有=tiene/has 鱼 。 | En la cena de Año Nuevo no puede faltar el pescado. | There has to be fish at New Year’s Eve dinner. |
 | 我 都 三·十 岁 了 ， 奶奶 还 给=a/to 我 压岁钱 。 | Ya tengo treinta años y mi abuela me sigue dando dinero de Año Nuevo. | I’m thirty, and Grandma still gives me New Year money. |
 
@@ -204,8 +204,8 @@ It measures from a point in time until now: 春节以来, 自2020年以来. 自 
 | 大家 围·着 桌子 坐·好=listo/done 了 ， 玛丽 发现 多 了 一=un/a 双 筷子 。“ 还 有=hay/there_is 谁 要=ir_a/going_to 来 吗 ？ ” | Todos se sentaron alrededor de la mesa y María vio que sobraba un par de palillos. «¿Falta alguien?» | Everyone was seated around the table when María noticed an extra pair of chopsticks. “Is someone else coming?” |
 | “ 年夜饭 要=hay_que/have_to 多 放=meter/put_in 一=un/a 双 ， 给=para/for 回 不 来 的 人=personas/people 。 ” 房东 说 。“ 今年 ， 这 双 是=es/is 安娜 的 。 ” | «En la cena de Año Nuevo se pone uno más, para quien no pudo volver», dijo la casera. «Este año es el de Anna.» | “You always lay one more, for the person who couldn’t make it back,” said the landlady. “This year it’s Anna’s.” |
 | 安娜 在=en/in 巴黎 工作 ， 去年 九 月=mes/month 以来 ， 她 只2 能=puede/can 在=en/at 视频 里=en/in 看 这 个 院子 。 | Anna trabaja en París. Desde septiembre solo ha visto el patio por video. | Anna works in Paris. Since September, she’d only seen the courtyard on video. |
-| 这 时候 ， 猫 突然 往 门口 跑 。 门 一=en_cuanto/as_soon_as 开 ， 外面 站2·着 一=un/a 个 人=personas/people ， 头 上=en/on 都 是=es/is 雪 。“ 飞机 晚点 了 ， ” 安娜 说 ，“ 饺子 还 有=hay/there_is 吗 ？ ” | En eso, el gato salió corriendo hacia la puerta. Al abrir, había alguien afuera con la cabeza cubierta de nieve. «Se retrasó el avión», dijo Anna. «¿Quedan jiaozi?» | Just then, the cat ran for the door. It opened on someone with snow all over their hair. “My flight was late,” said Anna. “Any dumplings left?” |
-| 房东 没 说话 ， 迎 上去 ， 把 自己=propio/own 的 围巾 给=para/for 她 围·上=puesto/on ：“ 快 坐·下=abajo/down 。 饺子 凉 了 我 可 不 管 。 ” | La casera no dijo nada. Fue a su encuentro, le puso su propia bufanda y: «Siéntate ya. Si se enfrían los jiaozi, no respondo». | The landlady didn’t say a word. She went to meet her, wrapped her own scarf around Anna’s neck, and said, “Sit down, quick. If the dumplings get cold, don’t blame me.” |
+| 这 时候 ， 猫 突然 往 门口 跑 。 门 一=en_cuanto/as_soon_as 开 ， 外面 站2·着 一=un/a 个 人=personas/people ， 头 上=en/on 都 是=es/is 雪 。“ 飞机 晚点 了 ， ” 安娜 说 ，“ 饺子 还 有=hay/there_is 吗 ？ ” | En eso, el gato salió corriendo hacia la puerta. Al abrir, había alguien afuera con la cabeza cubierta de nieve. «Se retrasó el avión», dijo Anna. «¿Quedan empanadillas?» | Just then, the cat ran for the door. It opened on someone with snow all over their hair. “My flight was late,” said Anna. “Any dumplings left?” |
+| 房东 没 说话 ， 迎 上去 ， 把 自己=propio/own 的 围巾 给=para/for 她 围·上=puesto/on ：“ 快 坐·下=abajo/down 。 饺子 凉 了 我 可 不 管 。 ” | La casera no dijo nada. Fue a su encuentro, le puso su propia bufanda y: «Siéntate ya. Si se enfrían las empanadillas, no respondo». | The landlady didn’t say a word. She went to meet her, wrapped her own scarf around Anna’s neck, and said, “Sit down, quick. If the dumplings get cold, don’t blame me.” |
 
 ## text wishes-on-the-first-page
 

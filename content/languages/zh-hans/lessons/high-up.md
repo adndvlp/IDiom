@@ -226,7 +226,7 @@ You know 准 as “accurate”: 时间很准. Before a verb, in spoken Chinese, 
 
 | text | es | en |
 | --- | --- | --- |
-| 今天 太阳 真 好 ， 北京 的 冬天 很 [难得/不足/紧] 有=hay/there_is 这么 暖和 的 日子 。 | Qué buen sol. En el invierno de Pekín es raro un día tan cálido. | What lovely sunshine. It’s rare to get such a warm day in a Beijing winter. |
+| 今天 太阳 真 好 ， 北京 的 冬天 很 [难得/不足/紧] 有=hay/there_is 这么 暖和 的 日子 。 | Qué buen sol. En el invierno de Beijing es raro un día tan cálido. | What lovely sunshine. It’s rare to get such a warm day in a Beijing winter. |
 | 他 工作 还=todavía/still 不足 一=un/a 年 ， 经验 不够 。 | No lleva ni un año trabajando, le falta experiencia. | He’s been working for less than a year, so he lacks experience. |
 
 ## rule going-with-it
@@ -301,7 +301,7 @@ The sun 晒 people, and people 晒 clothes and quilts. 晒太阳 is to sit in th
 
 | text | es | en |
 | --- | --- | --- |
-| 难得 来 一=un/a 次 北京 ， 谁 都 想=quiere/wants_to 游览 长城 。 怎么 去 ？ 办法 有=hay/there_is 三 个 。 | No todos los días se viene a Pekín, y todos quieren ver la Gran Muralla. ¿Cómo? Hay tres maneras. | You don’t come to Beijing every day, and everyone wants to see the Great Wall. There are three ways. |
+| 难得 来 一=un/a 次 北京 ， 谁 都 想=quiere/wants_to 游览 长城 。 怎么 去 ？ 办法 有=hay/there_is 三 个 。 | No todos los días se viene a Beijing, y todos quieren ver la Gran Muralla. ¿Cómo? Hay tres maneras. | You don’t come to Beijing every day, and everyone wants to see the Great Wall. There are three ways. |
 | 走 上去 ： 最 省2 钱 ， 不 省2 力气 。 夏天 太阳 很 晒 ， 别 忘·了=completado/completed 帽子 和 水 。 | A pie: ahorra dinero, no fuerzas. En verano el sol pega fuerte; no olvide sombrero y agua. | On foot: it saves money, not effort. The sun is fierce in summer, so bring a hat and water. |
 | 坐 小 飞机 从 空中 看 ： 最 省2 力气 ， 不 省2 钱 。 十 分钟=minutos/minutes ， 一=un/a 个 月 的 工资 就 没有=no_hay/there_isn’t 了 。 | En avioneta: ahorra fuerzas, no dinero. En diez minutos se va el sueldo de un mes. | By small plane: it saves effort, not money. Ten minutes, and there goes a month’s pay. |
 | 在=en/at 家=casa/home 看 别人 的 照片 ： 又 省2 钱 又 省2 力气 ， 就 是=es/is 什么 都 记 不 住 。 | En casa, viendo fotos ajenas: ahorra dinero y fuerzas, pero no se le queda nada. | At home, looking at other people’s photos: it saves money and effort, but nothing sticks. |

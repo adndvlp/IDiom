@@ -155,7 +155,7 @@ Faced with an accusation, there are two ways out: 承认, admit it, or 否认, d
 | text | es | en |
 | --- | --- | --- |
 | [据/为了/把] 媒体 报道 ， 明年 汽油 还 会=futuro/will 涨价 。 | Según los medios, el año que viene la gasolina volverá a subir. | According to media reports, gas will go up again next year. |
-| 据说 这 家=unidad/unit 店 的 面2 是=es/is 北京 最 好吃 的 。 | Dicen que los tallarines de aquí son los mejores de Pekín. | They say the noodles here are the best in Beijing. |
+| 据说 这 家=unidad/unit 店 的 面2 是=es/is 北京 最 好吃 的 。 | Dicen que los tallarines de aquí son los mejores de Beijing. | They say the noodles here are the best in Beijing. |
 | 你 这样 说 ， 有=tiene/has 什么 根据=fundamento/basis ？ | ¿Y en qué te basas para decir eso? | What are you basing that on? |
 
 ## rule line-busy

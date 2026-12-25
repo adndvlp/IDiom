@@ -215,20 +215,20 @@ As an adverb, 死 is pure stubbornness: not giving in for anything. It nearly al
 
 ## dialogue the-bun-was-hot
 
-- es: El baozi estaba caliente
+- es: El bollo estaba caliente
 - en: The bun was hot
 
 | who | text | es | en |
 | --- | --- | --- | --- |
 | landlord | 大卫 ， 你 脸色 不 好 。 病·了=completado/completed ？ | David, tienes mala cara. ¿Estás enfermo? | David, you don’t look well. Are you sick? |
 | dawei | 没 病 。 我 …… 失恋 了 。 | No. Es que… terminaron conmigo. | No. I… got dumped. |
-| landlord | 哎呀 ！ 来 ， 坐·下=abajo/down ， 先 吃 个 包子 。 | ¡Ay! Ven, siéntate y cómete primero un baozi. | Oh no! Come, sit down. Have a bun first. |
+| landlord | 哎呀 ！ 来 ， 坐·下=abajo/down ， 先 吃 个 包子 。 | ¡Ay! Ven, siéntate y cómete primero un bollo. | Oh no! Come, sit down. Have a bun first. |
 | dawei | 她 说 距离 太 远 ， 她 累 了 。 我 现在 打 电话 也=tampoco/either 不 是=es/is ， 不 打=llamar/call 也=tampoco/either 不 是=es/is 。 | Dice que estamos demasiado lejos y que se cansó. Ahora no sé si llamarla o no. | She says we’re too far apart and she’s tired. I don’t know if I should call her or not. |
 | landlord | 我 劝 你 别 打=llamar/call 。 她 不 是=es/is 不 在乎 你 ， 是=es/is 路 太 长 了 。 | Yo te aconsejo que no. No es que no le importes, es que el camino es muy largo. | My advice is don’t. It’s not that she doesn’t care about you. It’s just too long a road. |
 | dawei | 嗯 …… | Mm… | Mm… |
 | landlord | 你 哭 了 ？ | ¿Estás llorando? | Are you crying? |
-| dawei | 没有=no_llega/not_as ， 是=es/is 包子 太 热 了 。 | No, es que el baozi está muy caliente. | No, the bun’s just too hot. |
-| landlord | 死=terco/stubbornly 不 承认 ！ 包子 早 就 凉 了 。 来 ， 这里 还 有=hay/there_is 一=un/a 个 热 的 。 | ¡Qué terco! Si el baozi ya se enfrió hace rato. Ten, aquí hay otro caliente. | So stubborn! That bun went cold ages ago. Here, have a hot one. |
+| dawei | 没有=no_llega/not_as ， 是=es/is 包子 太 热 了 。 | No, es que el bollo está muy caliente. | No, the bun’s just too hot. |
+| landlord | 死=terco/stubbornly 不 承认 ！ 包子 早 就 凉 了 。 来 ， 这里 还 有=hay/there_is 一=un/a 个 热 的 。 | ¡Qué terco! Si el bollo ya se enfrió hace rato. Ten, aquí hay otro caliente. | So stubborn! That bun went cold ages ago. Here, have a hot one. |
 
 ## text ninety-nine-roses
 

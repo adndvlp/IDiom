@@ -117,7 +117,7 @@ Careful with your ears: 试用 and 适用 sound the same, shìyòng; 实用 has 
 
 | text | es | en |
 | --- | --- | --- |
-| 奶奶 做 的 饺子 ， [形状/功能/性质] 都 不 一样 。 | Los jiaozi de la abuela tienen cada uno una forma distinta. | No two of Grandma’s dumplings are the same shape. |
+| 奶奶 做 的 饺子 ， [形状/功能/性质] 都 不 一样 。 | Las empanadillas de la abuela tienen cada una su propia forma. | No two of Grandma’s dumplings are the same shape. |
 | 这 辆 小 车 的 外形 像 一=un/a 个 鸡蛋 。 | Este cochecito tiene forma de huevo. | This little car is shaped like an egg. |
 | 手机 用·了=completado/completed 三 年=años/years ， 外观 还 跟 新 的 一样 。 | El celular tiene tres años y por fuera sigue como nuevo. | The phone is three years old, and it still looks new. |
 | 云 的 形状 一会儿 像 羊 ， 一会儿 像 山 。 | La forma de la nube parece a ratos una oveja y a ratos una montaña. | One minute the cloud is shaped like a sheep, the next like a mountain. |

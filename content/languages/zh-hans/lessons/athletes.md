@@ -51,11 +51,11 @@ review:
 
 ### es
 
-选手 es quien compite, en una pista o en un concurso de canto. 跳高 y 跳远 no llevan nada en medio salvo la medida: 跳高跳了两米. En un aeropuerto, 跑道 es la pista de los aviones.
+选手 es quien compite, en una pista o en un concurso de canto. 跳高 es el salto de altura y 跳远, el de longitud; la marca va con otro 跳: 跳高跳了两米. En un aeropuerto, 跑道 es la pista de los aviones.
 
 ### en
 
-A 选手 is anyone who competes, on a track or in a singing contest. 跳高 is jumping high and 跳远 is jumping far: 跳高跳了两米. At an airport, a 跑道 is a runway.
+A 选手 is anyone who competes, on a track or in a singing contest. 跳高 is the high jump and 跳远, the long jump. The mark takes another 跳: 跳高跳了两米. At an airport, a 跑道 is a runway.
 
 | text | es | en |
 | --- | --- | --- |
