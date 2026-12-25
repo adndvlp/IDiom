@@ -83,6 +83,7 @@ On the 赛场, two 队伍 face off, and the 比分 says where things stand. 裁�
 | 因为 我=mi/my 的 一=un/a 个 失误 ， 我们 队 输 了 。 | Por un fallo mío perdió nuestro equipo. | My mistake cost our team the game. |
 | 两 支 队伍 实力 差不多 ， 谁 也=ni/even 不 敢 放松 。 | Los dos equipos tienen el mismo nivel y ninguno se atreve a relajarse. | The two teams are evenly matched, and neither dares to let up. |
 | 选手 受伤 以后 ， 自己 走·出 了 赛场 。 | El jugador se lesionó y salió de la cancha por su propio pie. | After getting hurt, the player walked off the field on his own. |
+| 你们 俩 别 吵 了 ， 让 妈妈 来=para/to 裁判=decidir/judge 吧 。 | Ya no peleen ustedes dos, que mamá decida quién tiene razón. | Stop arguing, you two. Let Mom be the judge. |
 
 ## rule the-crowd
 

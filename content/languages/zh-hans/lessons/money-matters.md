@@ -31,7 +31,7 @@ review:
 | 签字 | qiān·zì | firmar | sign | verb | 签=firmar/sign 字=letra/characters |
 | 签名 | qiān·míng | firmar con el nombre; firma | sign one’s name; signature | verb | 签=firmar/sign 名=nombre/name |
 | 领取 | lǐng·qǔ | recoger lo que te toca | collect; claim | verb | 领=recibir/receive 取=tomar/take |
-| 领 | lǐng | recibir; guiar | collect; lead | verb |  |
+| 领 | lǐng | recibir; guiar; cuello | collect; lead; collar | verb |  |
 | 口袋 | kǒudai | bolsillo | pocket | noun |  |
 | 欠 | qiàn | deber dinero o un favor | owe | verb |  |
 | 话费 | huà·fèi | saldo del teléfono | phone credit | noun | 话=habla/talk 费=gasto/fee |
@@ -62,6 +62,7 @@ The 账户 is the account, and the 账号 is its number; your login for email or
 | 我 想=quiero/want_to 开 一=un/a 个 银行 [账户/口袋/折扣] ， 需要 带 什么 ？ | Quiero abrir una cuenta de banco, ¿qué necesito traer? | I’d like to open a bank account. What do I need to bring? |
 | 我 忘·了=completado/completed 游戏 的 账号 ， 也 忘·了=completado/completed 密码 。 | Se me olvidó el usuario del juego y también la contraseña. | I’ve forgotten my username for the game, and the password, too. |
 | 他 把 一半 存款 借·给=a/to 了 弟弟 。 | Le prestó la mitad de sus ahorros a su hermano menor. | He lent half his savings to his younger brother. |
+| 我 去 银行 存款=depositar/make_a_deposit ， 你 在=en/at 外面 等 我 。 | Voy al banco a depositar, espérame afuera. | I’m going into the bank to make a deposit. Wait for me outside. |
 
 ## rule money-of-the-people
 
@@ -119,6 +120,7 @@ The 账户 is the account, and the 账号 is its number; your login for email or
 | 今天 领 工资 ， 我 请 你 吃 火锅 。 | Hoy me pagan, te invito a comer hot pot. | It’s payday. Let me treat you to hotpot. |
 | 老师 领·着 孩子 们 过2 桥 。 | La maestra lleva a los niños a cruzar el puente. | The teacher is leading the children across the bridge. |
 | 领取 包裹 的 时候 要=hay_que/have_to 签名 。 | Al recoger un paquete hay que firmar. | You have to sign when you collect a parcel. |
+| 这 件=prenda/item 毛衣 的 领=cuello/collar 太 高 ， 穿·着 不 舒服 。 | Este suéter tiene el cuello muy alto y es incómodo. | The collar on this sweater’s too high. It’s uncomfortable to wear. |
 
 ## rule i-owe-you
 

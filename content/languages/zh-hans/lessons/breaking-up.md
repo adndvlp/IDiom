@@ -82,6 +82,7 @@ You say 谈恋爱 when two people are going out. Couples 分手, and married peo
 | 照片 上=en/on ， 每 个 人=personas/people 的 表情 都 很 紧张 。 | En la foto todos tienen cara de nervios. | Everyone looks tense in the photo. |
 | 他 无奈 地 笑 了 笑 ：“ 飞机 又 晚点 了 。 ” | Sonrió con resignación: «Otra vez se retrasó el avión». | He gave a helpless smile. “The plane’s late again.” |
 | 老板 无奈 地 说 ：“ 今天 又 只2 卖·了=completado/completed 三 杯 。” | El dueño dijo resignado: «Hoy también vendí solo tres tazas». | The owner said helplessly, “Only three cups sold again today.” |
+| 我们 本来 想 去 爬 山 ， 无奈=pero/but 天气 太 差 。 | Pensábamos subir la montaña, pero con ese clima, ni modo. | We’d planned to climb the mountain, but alas, the weather was awful. |
 
 ## rule tears
 

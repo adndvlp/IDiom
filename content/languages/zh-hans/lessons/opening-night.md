@@ -124,6 +124,7 @@ These are the words that open a gala. You’ll also hear 欢迎光临 when you w
 | 他 先后 在=en/in 三 家=unidad/unit 公司 工作·过 。 | Trabajó en tres empresas, una tras otra. | He’s worked for three companies, one after another. |
 | 那 棵 老 树 是=es/is 我们 村 的 标志 。 | Ese árbol viejo es el símbolo de nuestro pueblo. | That old tree is our village’s landmark. |
 | 一=un/a 句 笑话 使得 紧张 的 会2 轻松·了=completado/completed 起来=empezar/start 。 | Un chiste relajó una reunión tensa. | One joke made a tense meeting relax. |
+| 大学 毕业 标志=marcar/mark 着 新 生活 的 开始 。 | Terminar la universidad marca el comienzo de una vida nueva. | Graduating from college marks the start of a new life. |
 
 ## rule less-talk-more-action
 

@@ -33,7 +33,7 @@ review:
 | 向上 | xiàng·shàng | hacia arriba | upward | verb | 向=hacia/toward 上=arriba/up |
 | 全力 | quán·lì | con todas las fuerzas | with all one’s might | noun | 全=todo/whole 力=fuerza/strength |
 | 行2 | háng | fila; renglón; oficio | row; line; trade | noun |  |
-| 集 | jí | capítulo; reunir | episode; gather | noun |  |
+| 集 | jí | capítulo; colección | episode; collection | noun |  |
 | 曾 | céng | una vez; escrito | once; written | adverb |  |
 | 曾经 | céngjīng | en otro tiempo | once; at one time | adverb |  |
 | 地位 | dì·wèi | posición; rango | status; standing | noun | 地=lugar/place 位=puesto/position |

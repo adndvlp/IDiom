@@ -99,6 +99,7 @@ review:
 | 他 把 所有 的 存款 都 [投/亏/签] 进 去 了 。 | Metió ahí todos sus ahorros. | He put all his savings into it. |
 | 她 在=en/at 这 个 项目 上=en/on 投入 了 很 多=muchos/many 时间 。 | Le dedicó muchísimo tiempo a este proyecto. | She’s put a lot of time into this project. |
 | 我们 不 缺 主意 ， 缺 资金 。 | No nos faltan ideas, nos faltan fondos. | We’re not short of ideas. We’re short of funds. |
+| 她 画 画=dibujo/drawing 的=que/who 时候 特别 投入=concentrada/absorbed ， 叫 她 也 听 不 见=percibir/perceive 。 | Cuando pinta se concentra tanto que la llamas y no oye. | She gets so absorbed when she paints that she doesn’t hear you calling. |
 
 ## rule the-numbers
 

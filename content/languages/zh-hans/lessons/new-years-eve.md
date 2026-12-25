@@ -139,6 +139,7 @@ To someone traveling or starting a year, you wish 平安, that nothing bad happe
 | 我们 旅行 团 有=tiene/has 三·十 个 人=personas/people 。 | En nuestro grupo de viaje somos treinta. | There are thirty people in our tour group. |
 | 每 年 除夕 ， 我们 都 交换 礼物 。 | Cada víspera de Año Nuevo intercambiamos regalos. | We exchange gifts every New Year’s Eve. |
 | 哈 哈 ， 你 又 忘·了=completado/completed ！ | ¡Ja, ja, se te volvió a olvidar! | Ha ha, you forgot again! |
+| 他 看 完 信 ， 团=arrugar/crumple 一·团=arrugar/crumple 就 扔 了 。 | Leyó la carta, la hizo bola y la tiró. | He read the letter, crumpled it up and threw it away. |
 
 ## rule animal-of-the-year
 

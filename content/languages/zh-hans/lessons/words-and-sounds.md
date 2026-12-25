@@ -62,6 +62,7 @@ El 读音 es cómo se lee un carácter; la 发音, cómo pronuncia una persona: 
 | 他=su/his 的 发音 很 标准 ， 像 广播 里=en/in 的 人=personas/people 。 | Su pronunciación es muy correcta, parece locutor de radio. | His pronunciation is very standard. He sounds like someone on the radio. |
 | 奶奶 不 喜欢 写 短信 ， 每 次 都 给=a/to 我 发 语音 。 | A mi abuela no le gusta escribir mensajes: siempre me manda audios. | My grandma doesn’t like texting. She always sends me voice messages. |
 | 学 语言 ， 语音 、 词汇 和 语法 都 重要 。 | Para aprender un idioma importan los sonidos, el vocabulario y la gramática. | When learning a language, sounds, vocabulary and grammar all matter. |
+| 这个 字 怎么 发音 ？ | ¿Cómo se pronuncia este carácter? | How do you pronounce this character? |
 
 ## rule letters-for-characters
 
@@ -172,6 +173,7 @@ A 比喻 explains one thing by means of another. You build one with 像……一
 | --- | --- | --- |
 | 作家 用=con/with 了 一=un/a 个 [比喻/拼音/学分] ： 城市 像 一=un/a 个 不 睡觉 的 孩子 。 | El escritor usó una metáfora: la ciudad es como un niño que no se duerme. | The writer used a metaphor: the city is like a child who won’t sleep. |
 | “ 打 ” 字 的 用法 特别 多=muchos/many ： 打 球 、 打 电话 、 打车 …… | El verbo 打 tiene muchísimos usos: jugar a la pelota, llamar por teléfono, tomar un taxi… | 打 has so many uses: play ball, make a call, take a taxi… |
+| 很 多=muchos/many 作家 用=con/with 河 来=para/to 比喻=comparar/compare 时间 。 | Muchos escritores comparan el tiempo con un río. | Many writers compare time to a river. |
 
 ## rule over-and-over
 
@@ -190,6 +192,7 @@ A 比喻 explains one thing by means of another. You build one with 像……一
 | --- | --- | --- |
 | 对不起 ， 我 没 听 清楚 ， 你 能=puedes/can [重复/表达/概括] 一=un/a 遍 吗 ？ | Perdón, no oí bien, ¿puedes repetirlo? | Sorry, I didn’t catch that. Could you repeat it? |
 | 这 首 歌 她 反复 听·了=completado/completed 一·百 遍 。 | Oyó esa canción una y otra vez, unas cien veces. | She listened to that song over and over, a hundred times. |
+| 他 的 感冒 老是 反复=recaer/come_back ， 已经 两 个 星期 了 。 | Su resfriado va y viene, y ya lleva así dos semanas. | His cold keeps coming back. It’s been two weeks now. |
 
 ## rule not-quite-clear
 
@@ -208,6 +211,7 @@ A photo, a memory or an answer can be 模糊. The opposite is 清楚. Doubled, �
 | --- | --- | --- |
 | 没 戴 眼镜 ， 黑板 上=en/on 的 字 很 [模糊/明确/古老] 。 | Sin lentes veo borroso lo que está en el pizarrón. | Without my glasses, the writing on the board is blurry. |
 | 五 岁 以前 的 事 ， 我 只2 有=tengo/have 一些 模糊 的 印象 。 | De antes de los cinco años solo tengo recuerdos borrosos. | I only have a vague memory of things before I was five. |
+| 雨 水 模糊=empañar/blur 了 我=mi/my 的 眼镜 ， 路 都=ni/even 看 不 清楚 了 。 | La lluvia me empañó los lentes y ya no veo ni el camino. | The rain has blurred my glasses, and I can’t even see the road. |
 
 ## rule counting-and-the-very-same
 

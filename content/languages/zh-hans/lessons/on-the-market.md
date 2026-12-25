@@ -82,6 +82,7 @@ In reports, 较 works like 比: 较去年上升. The point of comparison comes a
 | 今年 的 游客 较=comparado_con/compared_with 去年 增加·了=completado/completed 一=un/a 倍 。 | Este año los turistas son el doble que el año pasado. | Tourist numbers have doubled compared with last year. |
 | ~ 今天 的 气温 较=comparado_con/compared_with 昨天 上升 五 度 。 | La temperatura de hoy subió cinco grados respecto a ayer. | Today’s temperature is up five degrees on yesterday. |
 | 买 以前 ， 先 [对比/制造/扩大] 一下=un_momento/briefly 价格 。 | Antes de comprar, compara precios. | Compare prices before you buy. |
+| 这 两 张2 照片 的 对比=contraste/contrast 非常 明显 。 | El contraste entre estas dos fotos es muy evidente. | The contrast between these two photos is really obvious. |
 
 ## rule making-things
 

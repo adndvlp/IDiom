@@ -116,7 +116,7 @@ Count a ruler with 把, like anything you grip: 一把尺子. 手工 describes w
 | --- | --- | --- |
 | 没有=no_tener/not_have [工具/响声/台阶] ， 再 好 的 师傅 也 修 不 了2 。 | Sin herramientas ni el mejor técnico puede repararlo. | Without tools, even the best repairman can’t fix it. |
 | 别 猜 ， 拿 尺子 量 一·量 。 | No adivines, mídelo con la regla. | Don’t guess. Measure it with a ruler. |
-| 这 家=unidad/unit 店 的 饺子 都 是=énfasis/emphasis [手工/机场/玻璃] 包 的=énfasis/emphasis 。 | Los ravioles de este lugar están hechos a mano. | All the dumplings here are made by hand. |
+| 这 家=unidad/unit 店 的 饺子 都 是=énfasis/emphasis [手工/机场/玻璃] 包 的=énfasis/emphasis 。 | Las empanadillas de este lugar están hechas a mano. | All the dumplings here are made by hand. |
 
 ## rule when-it-leaks
 

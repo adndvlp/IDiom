@@ -64,6 +64,7 @@ review:
 | 停车 场 在=está/is 地下 二 层 。 | El estacionamiento está en el segundo sótano. | The parking lot is on the second basement level. |
 | 这 个 湖 最 大 的 深度 是=es/is 三·百 多=y_pico/plus 米 。 | La profundidad máxima de este lago pasa de los trescientos metros. | This lake is over three hundred meters at its deepest. |
 | 这 篇 文章 很 长 ， 可是 没=no_tener/not_have 什么 深度 。 | El artículo es largo, pero no tiene mucha profundidad. | The article is long, but it doesn’t have much depth. |
+| 深度=profundo/deep 睡眠 的=que/who 时候 ， 叫 也 叫 不 醒 。 | En el sueño profundo no despiertas aunque te llamen. | In deep sleep, you won’t wake up even if someone calls you. |
 
 ## rule resources-and-sources
 

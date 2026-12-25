@@ -87,6 +87,7 @@ review:
 | 今天 是=es/is 我们 认识 十 周年 的 纪念日 。 | Hoy se cumplen diez años de que nos conocemos. | Today is the tenth anniversary of the day we met. |
 | 味道 往往 比 照片 更 能=puede/can 留·住 记忆 。 | Los sabores suelen guardar mejor los recuerdos que las fotos. | Flavors often hold memories better than photos do. |
 | 照片 背后 写·着 ：“ 赠 我 最 好 的 朋友 。” | Detrás de la foto dice: «Para mi mejor amigo». | On the back of the photo it says, “To my best friend.” |
+| 为了 纪念 那 一=un/a 天 ， 他们 种2 了 一=un/a 棵 树 。 | Para conmemorar ese día plantaron un árbol. | They planted a tree to commemorate that day. |
 
 ## rule still-and-lasting
 

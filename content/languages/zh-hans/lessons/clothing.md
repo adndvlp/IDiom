@@ -121,6 +121,7 @@ The same two syllables, swapped. 彩色 is the opposite of black and white: 彩�
 | 他们 想 买 一 套 有=tiene/has 阳台 的 房子 。 | Quieren comprar un departamento con balcón. | They want to buy an apartment with a balcony. |
 | 您 要 中·式 早饭 还是 西·式 早饭 ？ | ¿Desayuno chino u occidental? | Would you like a Chinese or a Western breakfast? |
 | 老·式 手机 的 电池 能=puede/can 用 一=un/one 个 星期 。 | La batería de los celulares de antes dura una semana. | The battery in an old-style phone lasts a week. |
+| 外面 冷 ， 再 套=ponerse/pull_on 一=un/a 件=prenda/item 毛衣 吧 。 | Hace frío afuera, ponte otro suéter encima. | It’s cold out. Pull another sweater on over that. |
 
 ## rule flowers-and-clouds
 

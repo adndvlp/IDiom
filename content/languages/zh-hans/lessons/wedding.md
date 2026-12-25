@@ -124,6 +124,7 @@ You 穿 a 西装, and 打 or 系 a 领带. 圆 is round, like the table at a ban
 | 爸爸 平时 只2 穿 短裤 ， 今天 穿 了 [西装/领带/合影] ， 帅 极 了 。 | Mi papá siempre anda en pantalón corto, pero hoy se puso traje y se ve guapísimo. | Dad usually just wears shorts, but today he put on a suit, and he looks so handsome. |
 | 红 领带 很 配 你 今天 的 衣服 。 | La corbata roja va muy bien con lo que traes hoy. | The red tie goes really well with what you’re wearing today. |
 | 今天 晚上 的 月亮 又 大 又 圆 。 | La luna de esta noche está grande y redonda. | The moon’s big and round tonight. |
+| 孩子 用 红 笔 画 了 一=un/a 个 很 大 的 圆=círculo/circle 。 | El niño dibujó un círculo muy grande con lápiz rojo. | The child drew a great big circle in red. |
 
 ## rule on-stage
 
@@ -165,6 +166,7 @@ You 穿 a 西装, and 打 or 系 a 领带. 圆 is round, like the table at a ban
 | 叔叔 喝 醉 了 ， 跟 冰箱 说 了 半天 再见 。 | Mi tío se emborrachó y estuvo un buen rato despidiéndose del refrigerador. | My uncle got drunk and spent ages saying goodbye to the fridge. |
 | 我们 约定 ， 谁 先 喝·醉 ， 谁 洗 碗 。 | Quedamos en que el primero que se emborrache lava los platos. | We agreed that whoever gets drunk first washes the dishes. |
 | 有时 一=un/a 个 拥抱 比 一=un/a 百 句 安慰 有用 。 | A veces un abrazo sirve más que cien palabras de consuelo. | Sometimes one hug helps more than a hundred comforting words. |
+| 墙 上=en/on 挂·着 他们 二·十 年=años/years 前=antes/before 的 合影 。 | En la pared cuelga una foto de los dos de hace veinte años. | On the wall hangs a photo of them together from twenty years ago. |
 
 ## rule whatever-she-says
 

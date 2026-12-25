@@ -195,6 +195,7 @@ You buy 保险: 买保险. As an adjective, it’s “safe, to be on the safe si
 | 我=mi/my 的 车 有=tiene/has 保险 ， 修 车 不用 自己 花 钱 。 | Mi coche tiene seguro, no tengo que pagar la reparación. | My car’s insured, so I don’t have to pay for the repairs myself. |
 | 奶奶 在 车 里=en/in 挂·了=completado/completed 一=un/a 个 “ 福 ” 字 ， 说 能=puede/can 保 安全 。 | Mi abuela colgó un 福 en el coche; dice que protege. | Grandma hung a 福 in the car. She says it keeps you safe. |
 | 这 件=unidad/unit 事 交·给=a/to 我=mí/me ， 保 你 满意 。 | Déjame este asunto a mí: te garantizo que quedas satisfecho. | Leave this to me; I guarantee you’ll be happy with it. |
+| 还是 坐 地铁 最 保险=seguro/safe ， 不 会=futuro/will 迟到 。 | Lo más seguro es ir en metro, así no llegas tarde. | The subway’s the safest bet. You won’t be late. |
 
 ## rule a-stroke-of-luck
 

@@ -214,6 +214,7 @@ As an adjective, it’s “single”: 单人床, a single bed. As a noun, it’s
 | --- | --- | --- |
 | 我 想=quiero/want_to 订 一=un/a 个 [单/硬/二手] 人=personas/people 间 ， 住 两 晚 。 | Quiero reservar un cuarto individual por dos noches. | I’d like to book a single room for two nights. |
 | 今天 才=solo/only 上午 十 点 ， 我们 已经 卖·了=completado/completed 一·百 单 。 | Apenas son las diez y ya vendimos cien pedidos. | It’s only ten in the morning, and we’ve already sold a hundred orders. |
+| 别 单=solo/only 说=dije/said 我 ， 你 也 迟到 了 。 | No me regañes solo a mí, tú también llegaste tarde. | Don’t just blame me. You were late too. |
 
 ## rule no-more-than
 

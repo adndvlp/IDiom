@@ -118,6 +118,7 @@ review:
 | --- | --- | --- |
 | 她 哭 了 ， 我 不 知道 怎么 [安慰/诊断/绕] 她 。 | Se puso a llorar y yo no sabía cómo consolarla. | She was crying, and I didn’t know how to comfort her. |
 | 猫 走 过来 ， 坐·在=en/at 我 旁边 ， 像 在=está/is 安慰 我 。 | La gata se me acercó y se sentó a mi lado, como consolándome. | The cat came over and sat beside me, as if to comfort me. |
+| 听说 你 没=no_tener/not_have 事 ， 我=mi/my 心里 就 安慰=aliviado/relieved 多=más/more 了 。 | Me enteré de que estás bien y ya me siento más tranquilo. | I heard you’re okay, and that’s a real comfort to me. |
 
 ## rule not-saying-it
 

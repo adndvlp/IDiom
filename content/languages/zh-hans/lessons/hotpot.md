@@ -96,7 +96,7 @@ First you 切, cut, and then you cook: 煮, in water; 炸, in lots of oil; 炒, 
 
 | text | es | en |
 | --- | --- | --- |
-| 孩子 不 爱 吃 [蔬菜/巧克力/饼干] ， 妈妈 就 把 菜 包·在=en/at 饺子 里=en/in 。 | Como al niño no le gustan las verduras, su mamá las mete en los ravioles. | The kid doesn’t like vegetables, so his mom hides them in the dumplings. |
+| 孩子 不 爱 吃 [蔬菜/巧克力/饼干] ， 妈妈 就 把 菜 包·在=en/at 饺子 里=en/in 。 | Como al niño no le gustan las verduras, su mamá las mete en las empanadillas. | The kid doesn’t like vegetables, so his mom hides them in the dumplings. |
 | 土豆 做 法 真 多=muchos/many ， 炒 、 炸 、 煮 都 好吃 。 | La papa se hace de muchas maneras: salteada, frita o hervida, siempre es rica. | There are so many ways to cook potatoes. Stir-fried, deep-fried or boiled, they’re always good. |
 | 她 做 得 最 好 的 菜 是=es/is 番茄 牛肉 汤 。 | El platillo que mejor le sale es la sopa de res con jitomate. | The dish she makes best is tomato beef soup. |
 | 我 买·了=completado/completed 两 块=trozo/piece 豆腐 ， 晚上 做 汤 。 | Compré dos trozos de tofu para la sopa de la noche. | I bought two pieces of tofu for soup tonight. |

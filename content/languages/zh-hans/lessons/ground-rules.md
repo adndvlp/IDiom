@@ -28,7 +28,7 @@ review:
 | 押金 | yā·jīn | depósito | deposit | noun | 押=dejar_en_garantía/pledge 金=dinero/money |
 | 中介 | zhōngjiè | agencia; intermediario | agency; go-between | noun |  |
 | 协议 | xiéyì | acuerdo; pactar | agreement; agree | noun |  |
-| 规则 | guīzé | regla | rule | noun |  |
+| 规则 | guīzé | regla; regular | rule; regular | noun |  |
 | 违反 | wéi·fǎn | violar (una regla) | break (a rule) | verb | 违=desobedecer/disobey 反=contra/against |
 | 罚款 | fá·kuǎn | multa; multar | fine | noun | 罚=castigar/punish 款=dinero/money |
 | 罚 | fá | castigar; multar | punish; fine | verb |  |
@@ -101,6 +101,7 @@ You follow a rule, 遵守规则, or break it, 违反规则. Official requirement
 | 玩 游戏 以前 ， 先 说 清楚 [规则/响声/物业] 。 | Antes de jugar, hay que dejar claras las reglas. | Before we play, let’s get the rules straight. |
 | 每 个 人=personas/people 都 应该 遵守 交通 规则 。 | Todos debemos respetar las reglas de tránsito. | Everyone should follow the traffic rules. |
 | 在=en/at 图书馆 吃 东西 是=es/is [违反/遵守/符合] 规定 的 。 | Comer en la biblioteca va contra el reglamento. | Eating in the library is against the rules. |
+| 这些 窗户 有=hay/there_is 大 有=hay/there_is 小 ， 很 不 规则=regular/regular 。 | Estas ventanas son muy irregulares: unas grandes, otras chicas. | These windows are very irregular: some are big and some are small. |
 
 ## rule paying-for-it
 

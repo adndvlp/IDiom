@@ -107,6 +107,7 @@ You 摘 what hangs, whether it’s an apple or your glasses, and 捡 what’s on
 | 这 顿 饭 是=es/is 我们 自己 的 劳动 果实 。 | Esta comida es fruto de nuestro propio trabajo. | This meal is the fruit of our own labor. |
 | 秋天 ， 树 上=en/on 挂·满 了 红色 的 果实 。 | En otoño los árboles están cargados de frutos rojos. | In autumn, the trees are heavy with red fruit. |
 | 我 在=en/at 公园 捡·到=lograr/manage 一=un/a 把 钥匙 ， 不 知道 是=es/is 谁 的 。 | Encontré una llave en el parque y no sé de quién es. | I picked up a key in the park, and I don’t know whose it is. |
+| 他 桌子 上=en/on 的 书 堆=amontonar/pile_up 得 比 电脑 还=aún/even 高 。 | Los libros amontonados en su escritorio ya rebasan la computadora. | The books on his desk are piled up higher than the computer. |
 
 ## rule rich-and-poor
 
@@ -130,6 +131,7 @@ You 摘 what hangs, whether it’s an apple or your glasses, and 捡 what’s on
 | 房东 真 能干 ， 一=una/one 个 人=personas/people 做 三·百 个 包子 。 | La casera es incansable: hace trescientos bollos ella sola. | The landlady’s a wonder. She makes three hundred buns all by herself. |
 | 他 富 了 以后 ， 还是=sigue/still 骑 那 辆 旧 自行车 。 | Aunque se hizo rico, sigue andando en aquella bicicleta vieja. | Even after he got rich, he still rides that old bicycle. |
 | 这 首 歌 富有 当地 特色 。 | Esta canción tiene mucho sabor local. | This song is full of local flavor. |
+| 他 不 算 富有=rico/wealthy ， 可是 过2 得 很 快乐 。 | No se puede decir que sea rico, pero vive muy feliz. | He isn’t what you’d call wealthy, but he lives a very happy life. |
 
 ## rule women-at-work
 

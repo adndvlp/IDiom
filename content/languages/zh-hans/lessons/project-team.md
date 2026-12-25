@@ -153,6 +153,7 @@ A 顾客 walks into a shop and buys; a 客户 is a client a company deals with. 
 | 学校 下=próximo/next 星期 [召开/发言/配合] 家长 会2 。 | La escuela celebra la junta de padres la semana que viene. | The school is holding a parents’ meeting next week. |
 | 谁 想 第-一 个 发言 ？ | ¿Quién quiere hablar primero? | Who’d like to speak first? |
 | 主任 又 强调 了 一=una/one 次 ： 不要 迟到 。 | El director lo recalcó otra vez: no lleguen tarde. | The director stressed it once more: don’t be late. |
+| 他 的 发言=discurso/speech 只 有=tiene/has 两2 分钟 ， 可是 大家 都 记·住 了 。 | Su intervención duró apenas dos minutos, pero nadie la olvidó. | His speech was only two minutes long, but everyone remembered it. |
 
 ## rule in-person
 

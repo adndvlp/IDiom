@@ -64,6 +64,7 @@ A 志愿者 gives time. You 捐 money, clothes or blood, to someone with 给. �
 | 孩子 只2 看 不 够 ， 要=hay_que/have_to 让=hacer_que/make 他们 参与 进来 。 | A los niños no les basta con mirar, hay que hacerlos participar. | It isn’t enough for children to watch. You need to get them involved. |
 | 他 为 中国 的 医疗 做·出 了 很 大 的 贡献 。 | Hizo un gran aporte a la medicina de China. | He made a major contribution to health care in China. |
 | 每 个 人=personas/people 都 能=puede/can 为 环保 做 一点儿 贡献 。 | Todos podemos aportar algo al cuidado del ambiente. | Everyone can contribute a little to protecting the environment. |
+| 她 把 所有 的 周末 都 贡献=dedicar/devote 给=a/to 了 这些 孩子 。 | Ha dedicado todos sus fines de semana a estos niños. | She’s devoted all her weekends to these children. |
 
 ## rule feeling-for-others
 
@@ -103,6 +104,7 @@ A 组织 is an organization, and 组织 also means to organize. 收集 gathers s
 | 社区 [组织/同情/等候] 老人 去 山 里=en/in 看 桃 花2 。 | El centro comunitario organizó un paseo para que los mayores vieran los duraznos en flor. | The community center organized a trip for seniors to see the peach blossoms in the hills. |
 | 为 了 写 这 本 书 ， 他 收集 了 两·千 个 故事 。 | Para escribir este libro reunió dos mil historias. | He collected two thousand stories to write this book. |
 | 他 房间 里=en/in 最 整齐 的 东西 是=es/is 没 看·过 的 书 。 | Lo más ordenado de su cuarto son los libros que no ha leído. | The neatest things in his room are the books he hasn’t read. |
+| 这个 组织=organización/organization 专门 帮助 看 不 见=percibir/perceive 的 人 。 | Esta organización se dedica a ayudar a personas ciegas. | This organization is devoted to helping people who are blind. |
 
 ## rule asking-and-waiting
 
@@ -124,6 +126,7 @@ A 组织 is an organization, and 组织 also means to organize. 收集 gathers s
 | 把 剪刀 递·给=a/to 我=mí/me ， 小心 手 。 | Pásame las tijeras, cuidado con la mano. | Pass me the scissors. Careful with your hand. |
 | 客人 都 走 了 ， 主人 才 想=pensar/think 起来=a_la_mente/to_mind 自己 没 吃 饭 。 | Ya que se fueron los invitados, el anfitrión se acordó de que no había comido. | Once the guests had left, the host realized he hadn’t eaten. |
 | 等候 区 里=en/in ， 有=hay/there_is 人=gente/people 给=a/to 老人 递·来 一=un/a 杯 水 。 | En la sala de espera, alguien le acercó un vaso de agua al anciano. | In the waiting area, someone handed the old man a glass of water. |
+| 经理 没 同意 他=su/his 的 请求=petición/request 。 | El gerente no aceptó su petición. | The manager turned down his request. |
 
 ## rule strength-in-numbers
 

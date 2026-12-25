@@ -120,6 +120,7 @@ A 领导 is a boss, anyone in charge, and it’s also the verb “to lead.” �
 | [领导/人力/机构] 还=todavía/still 没 来 ， 先 别 开始 。 | Todavía no llega el jefe, no empiecen. | The boss isn’t here yet. Don’t start. |
 | 这 个 项目 缺 时间 ， 也 缺 人力 。 | A este proyecto le falta tiempo y le faltan manos. | This project is short of time, and short of hands. |
 | 人力 不 够 ， 公司 从 别的 城市 调2·来 了 五 个 人=personas/people 。 | Faltaba personal y la empresa trasladó a cinco personas de otra ciudad. | They were short-staffed, so the company transferred five people from another city. |
+| 她 领导=dirigir/lead 着 一=un/a 个 二·十 人=personas/people 的 团队 。 | Dirige un equipo de veinte personas. | She leads a team of twenty people. |
 
 ## rule making-rules-work
 

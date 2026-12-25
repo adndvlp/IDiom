@@ -64,6 +64,7 @@ First comes the creating, 创作. A single piece gets published in a magazine, �
 | 请 大家 发表 一下=un_momento/briefly 自己=propio/own 的 看法 。 | Den su opinión, por favor. | Please share your thoughts, everyone. |
 | 儿童 图书 在=en/in 二 层 。 | Los libros infantiles están en el segundo piso. | Children’s books are on the second floor. |
 | 旧 图书 也 可以 送·给=a/to 社区 。 | Los libros usados también se pueden donar a la comunidad. | You can also give old books to the community. |
+| 这 幅 画=dibujo/drawing 是=es/is 他 最 早 的 创作=obra/work 。 | Este cuadro es su obra más temprana. | This painting is his earliest work. |
 
 ## rule what-a-poem-is-about
 

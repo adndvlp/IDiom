@@ -156,6 +156,7 @@ A 包裹 is what comes wrapped up. 物品 is 东西 on signs and forms: 贵重�
 | 楼 下=abajo/down 有=hay/there_is 你=tu/your 的=enlace/link 三 个 [包裹/台阶/单元] ， 快=rápido/quickly 去 拿 。 | Abajo hay tres paquetes tuyos, ve por ellos. | There are three packages for you downstairs. Go and get them. |
 | 下=bajar/get_off 车 以前 ， 请 带·好=listo/done 自己 的=enlace/link 物品 。 | Antes de bajar, recoja sus pertenencias. | Please take all your belongings before you get off. |
 | 这个 盒子 这么 重 ， [里头/四季/上来] 到底 是=es/is 什么 ？ | Esta caja pesa muchísimo, ¿qué tendrá adentro? | This box is so heavy. What on earth is inside? |
+| 她 用 旧 衣服 把 杯子 包裹=envolver/wrap 好=listo/done 了 。 | Envolvió los vasos en ropa vieja. | She wrapped the glasses in old clothes. |
 
 ## rule what-the-ad-says
 

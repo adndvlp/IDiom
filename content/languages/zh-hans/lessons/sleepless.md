@@ -192,6 +192,7 @@ As a noun, it’s awareness: 安全意识. With 到, it’s to realize something
 | 床 太 [硬/暗/糟] ， 我 睡 得 腰 疼 。 | La cama es tan dura que amanecí con la espalda adolorida. | The bed’s so hard that I woke up with a backache. |
 | 刚 做 好=listo/done 的 面包 又 香 又 软 。 | El pan recién hecho huele rico y está suavecito. | Fresh bread smells wonderful and it’s so soft. |
 | 房间 里=en/in 太 暗 了 ， 开 一下 灯 。 | El cuarto está muy oscuro, prende la luz. | It’s too dark in here. Turn on the light. |
+| 他 不 想 说 ， 你 就 别 硬=a_la_fuerza/by_force 问 了 。 | No quiere hablar, así que no lo obligues. | He doesn’t want to talk about it, so stop pushing him. |
 
 ## rule hiding
 

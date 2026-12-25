@@ -35,7 +35,7 @@ review:
 | 促使 | cù·shǐ | llevar a; impulsar a | lead to; prompt | verb | 促=impulsar/push 使=hacer_que/make |
 | 登 | dēng | subir a un lugar alto | climb; go up | verb |  |
 | 展开 | zhǎn·kāi | desplegar; emprender | unfold; launch | verb | 展=desplegar/unfold 开=abrir/open |
-| 结 | jié | atar; unirse | tie; join together | verb |  |
+| 结 | jié | atar; unirse; nudo | tie; join together; knot | verb |  |
 | 立即 | lìjí | de inmediato | immediately | adverb |  |
 | 相关 | xiāng·guān | relacionado | related; relevant | adjective | 相=mutuamente/mutually 关=relacionar/relate |
 | 光明 | guāng·míng | luminoso; prometedor | bright; promising | adjective | 光=luz/light 明=claro/bright |
@@ -128,6 +128,7 @@ In writing, 同 does the job of 跟 and 和: 同他见面, 我同你. In front o
 | 一=un/a 场 大 病 促使 他 改变·了=completado/completed 生活 习惯 。 | Una enfermedad grave lo llevó a cambiar de hábitos. | A serious illness made him change his way of life. |
 | 窗户 上=en/on 结·了=completado/completed 冰 ， 什么 也=ni/even 看 不 见 。 | Se formó hielo en la ventana y no se ve nada. | Ice has formed on the window, and you can’t see anything. |
 | 这 家=unidad/unit 公司 的 员工 从 十 人=personas/people 增·到=hasta/to 了 三·百 人=personas/people 。 | Los empleados de esta empresa pasaron de diez a trescientos. | This company’s staff has grown from ten to three hundred. |
+| 他=su/his 的 领带 打=hacer/make 了 一=un/a 个 很 漂亮 的 结=nudo/knot 。 | Se hizo un nudo de corbata muy bonito. | He tied a very nice knot in his tie. |
 
 ## rule opening-up
 

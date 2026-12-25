@@ -129,6 +129,7 @@ review:
 | 理想 很 美 ， [现实/表面/行为] 却 很 复杂 。 | El ideal es bonito, pero la realidad es complicada. | The ideal’s lovely, but the reality’s complicated. |
 | 这 道 题 相当 难 ， 全 班 只2 有=hay/there_is 两 个 人=personas/people 做·对 。 | Este ejercicio es bastante difícil: solo dos de la clase lo hicieron bien. | This problem’s quite hard. Only two people in the class got it right. |
 | 梦 里=en/in 我 会=sé/can 飞 ， 现实 里=en/in 我 连 游泳 都 不 会=sé/can 。 | En sueños sé volar; en la realidad no sé ni nadar. | In my dreams I can fly; in reality I can’t even swim. |
+| 一=un/a 个 月=mes/month 学 会 汉语 ， 这个 想法 不 太 现实=realista/realistic 。 | Aprender chino en un mes no es una idea muy realista. | Learning Chinese in a month isn’t a very realistic idea. |
 
 ## rule on-the-sports-page
 

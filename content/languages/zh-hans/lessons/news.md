@@ -61,6 +61,7 @@ A reporter 采访 someone, interviews them, and then 报道 it, reports it as ne
 | --- | --- | --- |
 | 电视台 想 [采访/承认/代替] 我 奶奶 。 | Un canal de televisión quiere entrevistar a mi abuela. | A TV station wants to interview my grandmother. |
 | 很 多=muchos/many 媒体 都 报道 了 这 件=unidad/unit 事 。 | Muchos medios dieron la noticia. | A lot of media outlets covered the story. |
+| 这 篇 报道=reportaje/article 写 得 真 好 ， 记者 是=es/is 谁 ？ | Qué bien escrito está este reportaje, ¿quién es el periodista? | This article’s really well written. Who’s the reporter? |
 
 ## rule making-it-public
 
@@ -99,6 +100,7 @@ A reporter 采访 someone, interviews them, and then 报道 it, reports it as ne
 | 这 个 消息 很 快 [传/搜/调2] 遍=por_todas_partes/everywhere 了 学校 。 | La noticia corrió enseguida por toda la escuela. | The news quickly spread all over the school. |
 | 假2 新闻 比 真 新闻 传播 得 快 。 | Las noticias falsas se difunden más rápido que las verdaderas. | Fake news spreads faster than real news. |
 | 告诉 你 一=un/a 个 秘密 ， 可是 你 不 能=puedes/can 告诉 别人 。 | Te cuento un secreto, pero no se lo puedes decir a nadie. | I’ll tell you a secret, but you can’t tell anyone. |
+| 他们 秘密=en_secreto/secretly 结婚 了 ， 连 父母 都=ni/even 不 知道 。 | Se casaron en secreto, ni sus padres lo saben. | They got married in secret. Not even their parents know. |
 
 ## rule facts-first
 

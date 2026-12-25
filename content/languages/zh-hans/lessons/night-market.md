@@ -172,6 +172,7 @@ It’s the opposite of 香. 臭豆腐 “stinks but tastes great”: 闻着臭�
 | 门口 站2·着 一 [群/根/颗] 学生 ， 正在 等 老师 。 | En la entrada hay un grupo de estudiantes esperando al maestro. | There’s a group of students at the door, waiting for their teacher. |
 | 他 在=en/at 人群 里=en/in 找·了=completado/completed 半 天 ， 也=tampoco/either 没 看见 女儿 。 | Buscó un buen rato entre la multitud, pero no vio a su hija. | He searched the crowd for ages but couldn’t see his daughter. |
 | 早上 八 点 的 地铁 最 [挤/淡/臭] 。 | El metro va más lleno que nunca a las ocho de la mañana. | The subway is most crowded at eight in the morning. |
+| 牙膏 快=casi/almost 用 完 了 ， 我 挤=exprimir/squeeze 了 半 天=día/day 才 挤=exprimir/squeeze 出 一点儿 。 | Ya casi no hay pasta de dientes: la exprimí un buen rato y apenas salió un poquito. | The toothpaste’s almost gone. I squeezed for ages and only got a tiny bit out. |
 
 ## rule while-you-re-at-it
 

@@ -128,6 +128,8 @@ review:
 | 作业 太 多=muchos/many ， 孩子 的 负担 很 重 。 | Con tanta tarea, los niños llevan una carga pesada. | With so much homework, children carry a heavy load. |
 | 换·了=completado/completed 设备 以后 ， 产品 的 质量 提升 了 。 | Al cambiar el equipo, mejoró la calidad del producto. | After the equipment was replaced, the quality of the products improved. |
 | 老师 没 否定 他=su/his 的 答案 ， 只2 是=es/is 问 ：“ 还=todavía/still 有=hay/there_is 别的 办法 吗 ？” | La maestra no rechazó su respuesta; solo preguntó: «¿Hay otra manera?». | The teacher didn’t reject his answer; she just asked, “Is there another way?” |
+| 他 的 学费 由 学校 负担=pagar/cover 。 | La escuela paga su colegiatura. | The school covers his tuition. |
+| 我们 问 了 三 次=veces/times ， 得·到=lograr/manage 的 都 是=es/is 否定=negativo/negative 的 回答 。 | Preguntamos tres veces y las tres nos dijeron que no. | We asked three times, and every time the answer was no. |
 
 ## rule when-you-bring-it-up
 

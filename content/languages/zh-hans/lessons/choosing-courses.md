@@ -29,7 +29,7 @@ review:
 | 教材 | jiào·cái | material de clase | teaching materials | noun | 教=enseñar/teach 材=material/material |
 | 系 | xì | departamento; facultad | department | noun |  |
 | 报到 | bàodào | presentarse; registrarse al llegar | report for duty; check in | verb |  |
-| 理论 | lǐlùn | teoría | theory | noun |  |
+| 理论 | lǐlùn | teoría; discutir | theory; argue | noun |  |
 | 实践 | shíjiàn | práctica; poner en práctica | practice; put into practice | verb |  |
 | 学术 | xuéshù | lo académico | academic work | noun |  |
 | 学者 | xué·zhě | estudioso; investigador | scholar | noun | 学=estudio/study 者=quien/one_who |
@@ -139,6 +139,7 @@ A 学年 has two 学期. Each course is worth a number of 学分, and you need e
 | 开车 只2 学 [理论/教材/学历] 是=énfasis/emphasis 不 够 的=énfasis/emphasis 。 | Para manejar no basta con aprender la teoría. | When it comes to driving, learning the theory isn’t enough. |
 | 这 个 办法 好 不 好 ， 实践 以后 才=solo_así/only_then 知道 。 | Si este método sirve o no, solo se sabe después de ponerlo en práctica. | You won’t know whether this method works until you’ve put it into practice. |
 | 理论 很 简单 ， 实践 起来=al/when 却 不 容易 。 | La teoría es sencilla, pero llevarla a la práctica no es fácil. | The theory is simple, but putting it into practice isn’t easy. |
+| 别 跟 他 理论=discutir/argue ， 越 说 越 生气 。 | No discutas con él: mientras más hablas, más te enojas. | Don’t argue with him. The more you talk, the angrier you’ll get. |
 
 ## rule the-academic-world
 

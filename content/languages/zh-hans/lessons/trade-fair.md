@@ -105,6 +105,7 @@ A negotiation has 双方, two sides, who try to 达成一致. 具体 asks for de
 | 会=sabe/can 说 三 种 语言 是=es/is 她=su/her 的 优势 。 | Hablar tres idiomas es su ventaja. | Speaking three languages gives her an edge. |
 | 公司 有=tiene/has 办法 应对 价格 变动 。 | La empresa sabe cómo hacer frente a los cambios de precio. | The company has ways to deal with price changes. |
 | 应对 紧张 的 办法 很 简单 ： 先 慢 慢 呼吸 。 | La forma de lidiar con los nervios es sencilla: primero, respirar despacio. | The way to deal with nerves is simple: first, breathe slowly. |
+| 计划 要 具体=detallar/spell_out 到=hasta/to 每 一=un/a 天 。 | El plan tiene que detallar cada día. | The plan needs to spell out every single day. |
 
 ## rule busy-places
 

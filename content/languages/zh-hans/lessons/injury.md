@@ -64,6 +64,7 @@ review:
 | 风 太 大 ， 树 都 [断/拆/绕] 了 两 棵 。 | El viento fue tan fuerte que partió dos árboles. | The wind was so strong that it snapped two trees. |
 | 吃·了=completado/completed 药 ， 疼痛 会=futuro/will 轻 一些 。 | Con la medicina, el dolor va a ser más leve. | The pain will ease once you’ve taken the medicine. |
 | 医生 问 ， 疼痛 是=es/is 从 什么 时候 开始 的 。 | El médico pregunta desde cuándo tiene el dolor. | The doctor is asking when the pain started. |
+| 这么 说 太 伤=herir/hurt 人 了 ， 你 应该 道歉 。 | Decir eso lastima mucho, deberías disculparte. | That was a hurtful thing to say. You should apologize. |
 
 ## rule body-parts-that-hurt
 
@@ -118,6 +119,7 @@ In a Chinese hospital you 挂号 first and see the doctor afterwards. In the day
 | --- | --- | --- |
 | 医生 [抢救/包装/游览] 了 三 个 小时=horas/hours ， 病人 终于 醒 了 。 | Los médicos lucharon tres horas por salvarlo y por fin despertó. | The doctors worked on the patient for three hours, and at last he woke up. |
 | 她 昨天 刚 做 完 手术 ， 需要 休息 。 | La operaron ayer, necesita descansar. | She had surgery just yesterday, so she needs rest. |
+| 医生 说=dijo/said ， 今天 晚上 必须 手术=operar/operate 。 | El médico dijo que hay que operar esta misma noche. | The doctor said they have to operate tonight. |
 
 ## rule on-the-ward
 

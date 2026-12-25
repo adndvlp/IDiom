@@ -38,7 +38,7 @@ review:
 | 损失 | sǔn·shī | perder; pérdida | lose; loss | verb | 损=dañar/damage 失=perder/lose |
 | 威胁 | wēixié | amenazar; amenaza | threaten; threat | verb |  |
 | 造成 | zào·chéng | causar; algo malo | cause; something bad | verb | 造=hacer/make 成=resultar/become |
-| 堵 | dǔ | tapar; atascarse | block; be jammed | verb |  |
+| 堵 | dǔ | tapar; atascarse; muros | block; be jammed; walls | verb |  |
 | 挡 | dǎng | cubrir; cerrar el paso | block; shield | verb |  |
 | 盖 | gài | tapar; tapa; construir | cover; lid; build | verb |  |
 | 四川 | Sì·chuān | Sichuan | Sichuan | proper-noun |  |
@@ -63,6 +63,7 @@ The 天气预报 tells you tomorrow’s weather. 预测 is working out what’s 
 | 这 个 周末 北方 升温 ， 南方 有=hay/there_are 降水 。 | Este fin de semana sube la temperatura en el norte y habrá lluvias en el sur. | This weekend it’ll warm up in the north, with rain in the south. |
 | 预报 说 今天 降水 不 多=muchos/many ， 可是 街 上=en/on 已经 能=puede/can 划 船 了 。 | El pronóstico decía que llovería poco, pero en la calle ya se puede remar. | The forecast said there wouldn’t be much rain, but you could already row a boat down the street. |
 | 三 月 一=en_cuanto/as_soon_as 升温 ， 花2 就 都 开 了 。 | En marzo, en cuanto sube la temperatura, se abren todas las flores. | In March, as soon as it warms up, all the flowers come out. |
+| 电视 上=en/on 预报=pronosticar/forecast 今天 夜间 有=hay/there_is 雪 。 | En la tele pronosticaron nieve para esta noche. | The TV’s forecasting snow for tonight. |
 
 ## rule danger
 
@@ -146,6 +147,8 @@ What 造成 brings is always bad: 造成事故, 造成影响. 损失 is what’s
 | 学校 后面 正在 盖 一=un/a 座 新 图书馆 。 | Detrás de la escuela están construyendo una biblioteca nueva. | They’re building a new library behind the school. |
 | 我们 困·在=en/at 电梯 里=en/in 了 ， 快=rápido/quickly 来 人 ！ | ¡Nos quedamos atrapados en el elevador, vengan rápido! | We’re stuck in the elevator. Somebody come quick! |
 | 树 倒2 了 ， 把 路 堵·住 了 。 | Se cayó un árbol y bloqueó el camino. | A tree fell and blocked the road. |
+| 他 家=casa/home 门口 有=hay/there_is 一 堵=unidad/unit 很 高 的 墙 。 | Frente a su casa hay un muro muy alto. | There’s a very high wall in front of his house. |
+| 你 看见 杯子 的 盖=tapa/lid 了 吗 ？ | ¿Has visto la tapa de la taza? | Have you seen the lid to this cup? |
 
 ## rule a-change-that-stays
 

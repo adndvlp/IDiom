@@ -155,6 +155,7 @@ It’s for shoes, screws and grips: 鞋太紧. It’s also for time and money wh
 | --- | --- | --- |
 | 这 双 鞋 有点儿 [紧/滑/弯] ， 我 想=quiero/want_to 换 大 一 号 的 。 | Estos zapatos me aprietan un poco, quiero un número más grande. | These shoes are a bit tight. I’d like the next size up. |
 | 时间 很 紧 ， 路 上=en/on 再=luego/then 吃 吧 。 | Vamos muy justos de tiempo, comemos en el camino. | We’re short on time. Let’s eat on the way. |
+| 前面 的 路 不 好=fácil/easy 走 ， 请 把 安全带 紧=ajustar/tighten 一·紧=ajustar/tighten 。 | El camino que sigue tiene baches, por favor ajústense el cinturón. | The road ahead is bumpy, so please tighten your seat belts. |
 
 ## rule swaying
 
@@ -228,6 +229,7 @@ You know 准 as “accurate”: 时间很准. Before a verb, in spoken Chinese, 
 | --- | --- | --- |
 | 今天 太阳 真 好 ， 北京 的 冬天 很 [难得/不足/紧] 有=hay/there_is 这么 暖和 的 日子 。 | Qué buen sol. En el invierno de Beijing es raro un día tan cálido. | What lovely sunshine. It’s rare to get such a warm day in a Beijing winter. |
 | 他 工作 还=todavía/still 不足 一=un/a 年 ， 经验 不够 。 | No lleva ni un año trabajando, le falta experiencia. | He’s been working for less than a year, so he lacks experience. |
+| 他 知道 自己=propio/own 的 不足=fallas/weaknesses ， 所以 比 别人 更 努力 。 | Conoce sus puntos débiles, por eso se esfuerza más que los demás. | He knows his weaknesses, so he works harder than everyone else. |
 
 ## rule going-with-it
 

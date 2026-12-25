@@ -127,6 +127,7 @@ You say 种 when talking and 种植 in writing: 种植蔬菜. 树木 can’t be 
 | 孩子 对=a/to 世界 有=tiene/has 无限 的 好奇 。 | Los niños tienen una curiosidad infinita por el mundo. | Children have endless curiosity about the world. |
 | 春天 种2 下=en_tierra/down 种子 ， 秋天 才=solo_así/only_then 有=hay/there_are 收获 。 | Se siembra en primavera para cosechar en otoño. | You plant seeds in spring to have a harvest in fall. |
 | 时间 不 是=es/is 无限 的 ， 想=quieres/want_to 做 什么 就 去 做 吧 。 | El tiempo no es infinito: si quieres hacer algo, hazlo. | Time isn’t unlimited; if you want to do something, go and do it. |
+| 秋天 到 了 ， 农民 都 忙 着 收获=cosechar/harvest 。 | Llegó el otoño y los campesinos están ocupados cosechando. | Fall is here, and the farmers are all busy harvesting. |
 
 ## rule little-changes
 

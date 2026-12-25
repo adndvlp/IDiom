@@ -84,6 +84,7 @@ A 机器 is any machine; if it looks a bit like a person or does a person’s jo
 | 公司 每 年 投入 很 多=muchos/many 资金 研发 新 产品 。 | La empresa invierte cada año muchos fondos en desarrollar productos nuevos. | Every year the company puts a lot of money into developing new products. |
 | 这 种 药 从 研制 到=hasta/to 使用 ， 花·了=completado/completed 十 年=años/years 。 | Desde que se empezó a desarrollar esta medicina hasta que se usó pasaron diez años. | It took ten years for this medicine to go from development to use. |
 | 要是 没有=no_hay/there_isn’t 人=gente/people 发明 空调 ， 这 个 夏天 怎么 过2 ？ | Si nadie hubiera inventado el aire acondicionado, ¿cómo pasaríamos este verano? | If nobody had invented air conditioning, how would we get through this summer? |
+| 你 觉得 哪个 发明=invento/invention 对=a/to 生活 影响 最 大 ？ | ¿Qué invento crees que ha influido más en la vida? | Which invention do you think has had the biggest impact on our lives? |
 
 ## rule the-latest-equipment
 
@@ -104,6 +105,7 @@ A 机器 is any machine; if it looks a bit like a person or does a person’s jo
 | 系统 出 问题 了 ， 请 等 一会儿 。 | Hay una falla en el sistema, espere un momento, por favor. | There’s a problem with the system. Please wait a moment. |
 | 爷爷 说 ， 筷子 也 是=es/is 高科技 产品 。 | Mi abuelo dice que los palillos también son un producto de alta tecnología. | Grandpa says chopsticks are a high-tech product too. |
 | 这 家=unidad/unit 工厂 全 是=es/is 高科技 ， 可是 打扫 还=todavía/still 得2 用 人工 。 | Esta fábrica es pura alta tecnología, pero la limpieza todavía se hace a mano. | This factory is all high tech, but the cleaning still has to be done by hand. |
+| 我 想=quiero/want_to 系统=sistemático/systematic 地 学 一·学 中国 历史 。 | Quiero estudiar la historia de China de manera sistemática. | I want to study Chinese history systematically. |
 
 ## rule getting-newer
 

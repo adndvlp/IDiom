@@ -105,6 +105,7 @@ The steps of science: 观察 is to watch closely, 分析 to separate out the cau
 | 参加 的 人=personas/people 接近 一·千 。 | Los participantes fueron casi mil. | Nearly a thousand people took part. |
 | 居民 强烈 反对 这个 计划 。 | Los vecinos se oponen con fuerza al plan. | Residents are strongly against the plan. |
 | 阳光 太 强烈 ， 出 门 要=hay_que/have_to 戴 帽子 。 | El sol está muy fuerte; hay que salir con sombrero. | The sun is very strong; wear a hat when you go out. |
+| 两 个 人=personas/people 相对=de_frente/face_to_face 坐·着 ， 半 天=día/day 都 没 说话 。 | Estuvieron sentados frente a frente un buen rato sin hablar. | The two of them sat face to face for ages without talking. |
 
 ## rule inside-out
 
@@ -126,6 +127,7 @@ The steps of science: 观察 is to watch closely, 分析 to separate out the cau
 | 各位 还=todavía/still 有=tienen/have 什么 疑问 吗 ？ | ¿A alguien le queda alguna duda? | Does anyone still have any questions? |
 | 他 显然 没 做 准备 ， 连 题目 都=ni/even 没 看 。 | Es evidente que no se preparó: ni siquiera leyó el tema. | He clearly didn’t prepare. He hadn’t even read the topic. |
 | 他 把 地图 拿·反 了 ， 我们 白=en_vano/in_vain 走·了=completado/completed 一=un/a 个 小时=horas/hours 。 | Tenía el mapa al revés y caminamos una hora para nada. | He was holding the map the wrong way round, and we walked an hour for nothing. |
+| 黑色 的 衣服 应该 反=voltear/turn_over 过来 晒 。 | La ropa negra se debe tender al revés. | You should turn black clothes inside out before drying them in the sun. |
 
 ## rule reasoning-step-by-step
 

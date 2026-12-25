@@ -191,6 +191,7 @@ On its own, 超 is to overtake, 超车, or to go over an amount: 超重. In casu
 | 走 这 条 路 可以 [节省/充电/承担] 二·十 分钟=minutos/minutes 。 | Por esta calle se ahorran veinte minutos. | Taking this road saves twenty minutes. |
 | 这儿 交通 便利 ， 去 哪儿 都 有=hay/there_is 车 。 | Aquí está bien comunicado: hay transporte a todos lados. | Transport is handy here. You can get anywhere. |
 | 手机 带·来 了 便利 ， 也 带·来 了 很 多=muchos/many 密码 。 | El celular nos trajo comodidad, y también muchas contraseñas. | Cell phones brought us convenience, and a lot of passwords too. |
+| 新 地铁 便利=facilitar/make_easier 了 几 十 万 人 的 生活 。 | El metro nuevo les facilitó la vida a cientos de miles de personas. | The new subway has made life easier for hundreds of thousands of people. |
 
 ## rule square-things-and-sides
 

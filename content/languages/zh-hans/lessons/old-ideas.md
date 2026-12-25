@@ -121,6 +121,7 @@ In these words, the one looking, 观, is either the 客, the guest who sees from
 | 这 家=unidad/unit 店 的 商品 太 单一 了 。 | En esta tienda todo es de lo mismo. | This shop doesn’t have much variety. |
 | 只2 有=hay/there_is 个别 同学 没 交 作业 。 | Solo uno que otro alumno no entregó la tarea. | Only one or two students didn’t hand in their homework. |
 | 除了 个别 地方=lugares/places ， 今天 全 国 都 是=es/is 晴 天=día/day 。 | Salvo en algún que otro lugar, hoy está despejado en todo el país. | Except for a few places, it’s sunny all over the country today. |
+| 下课 以后 ， 老师 找 他 个别=aparte/privately 谈·了·谈 。 | Después de clase, la maestra habló con él aparte. | After class, the teacher had a private talk with him. |
 
 ## rule looking-far-ahead
 

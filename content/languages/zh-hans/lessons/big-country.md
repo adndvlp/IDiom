@@ -105,6 +105,7 @@ Con 占 se dice qué parte ocupa algo en el total: 占一半. 将近 deja la cif
 | 中国 人口 众多 ， 语言 也 很 丰富 。 | China tiene una población numerosa y también una gran riqueza de lenguas. | China has a large population and a rich variety of languages. |
 | 房租 [包括/排列/统一] 水·电 费 吗 ？ | ¿La renta incluye agua y luz? | Does the rent include utilities? |
 | 在=en/in 众多 的 小吃 里=en/in ， 我 最 喜欢 烤 玉米 。 | De tantos antojitos, el que más me gusta es el maíz asado. | Of all the many snacks, I like grilled corn the most. |
+| 开会 以前 ， 我们 先 统一 一下 意见 。 | Antes de la junta, pongámonos de acuerdo entre nosotros. | Let’s get on the same page before the meeting. |
 
 ## rule in-line-and-in-time
 

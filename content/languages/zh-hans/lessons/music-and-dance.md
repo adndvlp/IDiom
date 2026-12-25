@@ -28,7 +28,7 @@ review:
 | 舞蹈 | wǔdǎo | danza | dance | noun |  |
 | 风格 | fēnggé | estilo | style | noun |  |
 | 优美 | yōu·měi | elegante; armonioso | graceful | adjective | 优=excelente/fine 美=bello/beautiful |
-| 鼓 | gǔ | tambor | drum | noun |  |
+| 鼓 | gǔ | tambor; inflar | drum; puff out | noun |  |
 | 录音 | lù·yīn | grabar sonido; grabación | record audio; recording | verb | 录=grabar/record 音=sonido/sound |
 | 录 | lù | grabar | record | verb |  |
 | 魅力 | mèi·lì | encanto | charm | noun | 魅=hechizo/spell 力=fuerza/power |
@@ -124,6 +124,7 @@ review:
 | 手机 不 只2 是=es/is 娱乐 ， 也 是=es/is 工具 。 | El celular no es solo entretenimiento, también es una herramienta. | A phone isn’t only for fun. It’s a tool too. |
 | 这 家=unidad/unit 店 白天 卖 咖啡 ， 晚上 就 变成 酒吧 。 | De día este local vende café y de noche se convierte en bar. | By day this place sells coffee, and at night it turns into a bar. |
 | 以前 村 里=en/in 没有=no_hay/there_isn’t 娱乐 场所 ， 大家 晚上 就 聊天儿 。 | Antes en el pueblo no había lugares de diversión; por la noche la gente platicaba. | There used to be no entertainment venues in the village; people just chatted in the evening. |
+| 周末 大家 唱 唱 歌 ， 娱乐=divertirse/have_fun 一下 。 | El fin de semana cantamos un rato para divertirnos. | On weekends we all sing a little and have some fun. |
 
 ## rule rolling-and-drumming
 
@@ -143,6 +144,7 @@ Round things roll: 滚. Said to a person, 滚！ is “get lost!” It’s very 
 | 球 [滚/录/抽] 到=hasta/to 车 下面 去 了 。 | La pelota rodó hasta debajo del coche. | The ball rolled under the car. |
 | 几=unas/a_few 块=trozo/piece 石头 从 山 上=en/on 滚·了·下来 。 | Cayeron rodando varias piedras de la montaña. | A few rocks came rolling down the mountain. |
 | 他 打=tocar/play 鼓 打 得 真 好 。 | Toca el tambor muy bien. | He’s really good on the drums. |
+| 孩子 鼓=inflar/puff_out 着 嘴 不 说话 ， 好像 生气 了 。 | El niño infla los cachetes y no habla, parece enojado. | The kid’s puffing out his cheeks and not saying a word. He seems angry. |
 
 ## dialogue just-like-walking
 

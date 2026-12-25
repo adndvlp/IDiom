@@ -87,6 +87,7 @@ review:
 | 她 演 的 妈妈 形象 非常 真实 。 | La madre que interpreta es muy creíble. | The mother she plays feels very real. |
 | 制作 这 部 动画 花·了=completado/completed 五 年=años/years 。 | Hacer esta película animada tomó cinco años. | This animated film took five years to make. |
 | 他 很 注意 自己=propio/own 的 形象 ， 扔 垃圾 也 要=tienes_que/have_to 穿 西装 。 | Cuida mucho su imagen: se pone traje hasta para sacar la basura. | He cares a lot about his image; he puts on a suit even to take out the trash. |
+| 他 讲 故事 讲 得 很 形象=vívido/vivid ， 像 演 电影 一样 。 | Cuenta las historias con tanta viveza que parece una película. | He tells stories so vividly that it’s like watching a movie. |
 
 ## rule what-moves-you
 

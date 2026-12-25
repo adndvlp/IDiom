@@ -218,7 +218,8 @@
           "lessons": ["at-the-movies", "reading-poems", "music-and-dance", "theater", "legends"]},
         {"id": "looking-back", "label": {"es": "Mirar atrás", "en": "Looking back"},
           "lessons": ["ancient-times", "old-inventions", "across-borders", "opening-night", "saying-goodbye"]}
-      ]
+      ],
+      "complete": true
     },
     {
       "id": "hsk-6",

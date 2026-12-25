@@ -194,6 +194,7 @@ It’s to wrap and also the wrapping. It matters a lot with gifts: a nice packag
 | --- | --- | --- |
 | 草地 上=en/on 有=hay/there_is 几=unos/a_few [匹/架/封] 马 在=está/is 跑 。 | En el prado corren varios caballos. | A few horses are running across the grassland. |
 | 天=cielo/sky 上=en/on 飞·过2 一 [架/匹/棵] 飞机 。 | Por el cielo pasó un avión. | A plane flew across the sky. |
+| 河 上=en/on 要 架=tender/build 一=un/a 座 新 桥 。 | Van a tender un puente nuevo sobre el río. | They’re going to build a new bridge across the river. |
 
 ## rule putting-one-thing-on-another
 

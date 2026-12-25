@@ -147,6 +147,7 @@ review:
 | 这 次 活动 由 三 个 社区 联合 举办 。 | La actividad la organizan tres comunidades en conjunto. | The event is being run jointly by three communities. |
 | 两 家=unidad/unit 公司 有=tiene/has 紧密 的 合作 关系 。 | Las dos empresas mantienen una colaboración estrecha. | The two companies work closely together. |
 | 睡眠 和 健康 的 关系 十分 紧密 。 | El sueño y la salud están estrechamente relacionados. | Sleep and health are closely linked. |
+| 为了 写 这 本 书 ， 他 深入=adentrarse/go_deep_into 山区 住 了 一=un/a 年=años/years 。 | Para escribir este libro se internó un año en las montañas. | To write this book, he went deep into the mountains and lived there for a year. |
 
 ## dialogue six-people-and-a-dog
 
