@@ -114,7 +114,7 @@ A 风俗 belongs to a place; a 习惯 can be yours alone. 讲究 is to care abou
 
 | text | es | en |
 | --- | --- | --- |
-| 过 生日 要=hay_que/have_to 吃 一=un/a 碗 长 长 的 [面2/米/饼] 。 | En los cumpleaños se come un tazón de fideos bien largos. | On your birthday, you eat a bowl of long, long noodles. |
+| 过2 生日 要=hay_que/have_to 吃 一=un/a 碗 长 长 的 [面2/米/饼] 。 | En los cumpleaños se come un tazón de fideos bien largos. | On your birthday, you eat a bowl of long, long noodles. |
 | 奶奶 用=con/with 面2 和 鸡蛋 做·了=completado/completed 几=unos/a_few 张2 饼 。 | La abuela hizo unas tortillas con harina y huevo. | Grandma made a few pancakes out of flour and eggs. |
 | 这 是=es/is 刚 烧 的 开水 ， 小心 ！ | Esta agua acaba de hervir, ¡cuidado! | This water’s just boiled. Careful! |
 

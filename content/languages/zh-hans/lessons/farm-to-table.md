@@ -78,7 +78,7 @@ You cut a 橙子 but peel a 橘子 by hand. A 桃 wishes older people a long lif
 | text | es | en |
 | --- | --- | --- |
 | 这个 [橙子/鸭子/大米] 看·着 不 大 ， 切·开 以后 都 是=es/is 水 。 | Esta naranja no se ve grande, pero al cortarla sale puro jugo. | This orange doesn’t look big, but when you cut it open, it’s full of juice. |
-| 爷爷 过 生日 ， 蛋糕 上=en/on 放·着 一=un/a 个 大 桃 。 | En el cumpleaños del abuelo, el pastel llevaba encima un gran durazno. | There was a big peach on top of Grandpa’s birthday cake. |
+| 爷爷 过2 生日 ， 蛋糕 上=en/on 放·着 一=un/a 个 大 桃 。 | En el cumpleaños del abuelo, el pastel llevaba encima un gran durazno. | There was a big peach on top of Grandpa’s birthday cake. |
 | 咳嗽 的 时候 ， 奶奶 给=para/for 我 煮 梨 水 喝 。 | Cuando tengo tos, mi abuela me prepara agua de pera. | When I have a cough, Grandma makes me hot pear water. |
 | 橘子 不用 切 ， 用 手 打开 就 能=puede/can 吃 。 | Las mandarinas no se cortan: las abres con la mano y a comer. | You don’t need to cut a tangerine. Just open it with your hands and eat. |
 

@@ -120,7 +120,7 @@ A work is 展出 at a 展览, and the public 欣赏 it. 展示 is to show someth
 | --- | --- | --- |
 | 别 动 ， 就 保持 这 个 [姿势/相册/画面] ！ | ¡No te muevas, quédate así! | Don’t move. Hold that pose! |
 | 她 的 目光 停·在=en/at 一=un/a 张 旧 照片 上=en/on 。 | Su mirada se detuvo en una foto vieja. | Her gaze settled on an old photo. |
-| 爸爸 悄悄 地2 在=en/at 我=mi/my 书包 里=en/in 放 了 一=un/a 封 信 。 | Mi papá me metió una carta en la mochila sin decir nada. | Dad quietly slipped a letter into my backpack. |
+| 爸爸 悄悄 地 在=en/at 我=mi/my 书包 里=en/in 放 了 一=un/a 封 信 。 | Mi papá me metió una carta en la mochila sin decir nada. | Dad quietly slipped a letter into my backpack. |
 | 奶奶 的 相册 里=en/in ， 爸爸 永远 是=es/is 五 岁 。 | En el álbum de mi abuela, mi papá siempre tiene cinco años. | In Grandma’s photo album, Dad is five forever. |
 
 ## rule everyone-wants-it
@@ -156,8 +156,8 @@ When several details pile up before the verb, the usual order is when, where, ho
 
 | text | es | en |
 | --- | --- | --- |
-| ~ 他 昨天 在=en/in 院子 里=en/in 悄悄 地2 拍 了 一=un/a 张 照片 。 | Ayer tomó una foto en el patio sin que nadie se diera cuenta. | Yesterday he quietly took a photo in the courtyard. |
-| 学生 们 上=pasado/last 个 星期 在=en/in 美术 教室 认真 地2 画 了 一=un/a 只 真 鸭子 。 | La semana pasada, los alumnos dibujaron con esmero un pato de verdad en el salón de arte. | Last week in the art room, the students carefully drew a real duck. |
+| ~ 他 昨天 在=en/in 院子 里=en/in 悄悄 地 拍 了 一=un/a 张 照片 。 | Ayer tomó una foto en el patio sin que nadie se diera cuenta. | Yesterday he quietly took a photo in the courtyard. |
+| 学生 们 上=pasado/last 个 星期 在=en/in 美术 教室 认真 地 画 了 一=un/a 只 真 鸭子 。 | La semana pasada, los alumnos dibujaron con esmero un pato de verdad en el salón de arte. | Last week in the art room, the students carefully drew a real duck. |
 | 我=mis/my 每 天 早上 六 点 都 在=en/in 河 边 跟 同一 位 老人 打招呼 。 | Todos los días a las seis de la mañana saludo al mismo señor junto al río. | Every morning at six, I say hello to the same old man by the river. |
 
 ## dialogue hold-that-pose
@@ -173,7 +173,7 @@ When several details pile up before the verb, the usual order is when, where, ho
 | dawei | 我 还 要=necesitar/need 等 多=cuánto/how 久 ？ 胳膊 都=ya/already 酸 了 。 | ¿Y cuánto más hay que esperar? Ya me duelen los brazos. | How much longer? My arms are sore. |
 | ali | 快=rápido/quickly 了 ， 快=rápido/quickly 了 。 换 个 角度 …… 目光 再 神秘 一点儿=más/a_bit ！ | Ya casi, ya casi. Cambiemos de ángulo… ¡Y una mirada más misteriosa! | Almost, almost. Let’s change the angle… Give me a more mysterious look! |
 | dawei | 我=mis/my 不 是=soy/am 神秘 ， 我=mis/my 是=es/is 困 。 | No es misterio, es sueño. | That’s not mystery. I’m just sleepy. |
-| zhang | 你们 俩 在=estoy/am 干2 什么 ？ 今天 有=hay/there_is 雨 ， 没有=no_hay/there_isn’t 太阳 。 | ¿Qué hacen ustedes dos? Hoy llueve, no va a salir el sol. | What are you two doing? It’s going to rain today. There’ll be no sun. |
+| zhang | 你们 俩 在=estoy/am 干 什么 ？ 今天 有=hay/there_is 雨 ， 没有=no_hay/there_isn’t 太阳 。 | ¿Qué hacen ustedes dos? Hoy llueve, no va a salir el sol. | What are you two doing? It’s going to rain today. There’ll be no sun. |
 
 ## text who-took-this-one
 

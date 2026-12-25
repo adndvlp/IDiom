@@ -184,7 +184,7 @@ Toneless 头 makes nouns: 石头, 木头, 里头. With an adjective, it’s what
 | dawei | 张 爷爷 ， 比赛 还 有=hay/there_is 三 周 ， 我 第 三 段 还=todavía/still 不 会=sabe/can 。 | Abuelo Zhang, faltan tres semanas para la competencia y todavía no me sale la tercera parte. | Grandpa Zhang, the competition’s in three weeks, and I still can’t do the third part. |
 | zhang | 车 到 山 前 必 有=hay/there_is 路 。 | Al llegar al pie del monte, siempre aparece el camino. | When the cart reaches the mountain, there’ll be a way through. |
 | dawei | 万一 没有=no_hay/there_isn’t 路 呢 ？ | ¿Y si no hay camino? | What if there isn’t? |
-| zhang | 那=entonces/then 就 下 车 ， 走 过 去 。 | Entonces te bajas y vas a pie. | Then you get out and walk. |
+| zhang | 那=entonces/then 就 下 车 ， 走 过2 去 。 | Entonces te bajas y vas a pie. | Then you get out and walk. |
 | dawei | 可是 别人 都 学 得 比 我 快=rápido/quickly ！ | ¡Pero los demás aprenden más rápido que yo! | But everyone else learns faster than I do! |
 | zhang | 笨 鸟 先 飞 。 你 早上 五 点 来 。 | El pájaro torpe sale a volar antes. Ven a las cinco de la mañana. | The clumsy bird flies first. Be here at five in the morning. |
 | dawei | 五 点 ？ 那=entonces/then 我 或许 …… 或许 没有 那么 笨 。 | ¿A las cinco? Entonces quizá… quizá no soy tan torpe. | Five? Then maybe… maybe I’m not that clumsy. |

@@ -290,7 +290,7 @@ The sun 晒 people, and people 晒 clothes and quilts. 晒太阳 is to sit in th
 | 那 时候 山 里=en/in 没有=no_hay/there_isn’t 公路 ， 天空 里=en/in 却 每 天 有=hay/there_is 飞机 。 | En ese entonces no había carretera, pero por el cielo pasaban aviones todos los días. | There was no road back then, but planes crossed the sky every day. |
 | 她 顺·着 小 路 走 ， 一边 走 一边 数2 ： 今天 三 架 ， 昨天 两 架 。 | Seguía el sendero y los iba contando: hoy tres, ayer dos. | She’d count them as she followed the path: three today, two yesterday. |
 | 同学 问 她 数2 飞机 有=tiene/has 什么 用 。 她 说 ：“ 我 想=quiero/want_to 知道 ， 哪 一 架 是=es/is 我 的 。 ” | Un compañero le preguntó para qué servía contar aviones. «Quiero saber cuál es el mío.» | A classmate asked her what the point was. “I want to know which one is mine,” she said. |
-| 十·五 年 以后 ， 她 当·上 了 飞行员 。 第-一 次 从 老家 上面 飞·过 时 ， 她 往 下=bajo/under 看·了=completado/completed 一 眼 。 | Quince años después se hizo piloto. La primera vez que voló sobre su pueblo, miró hacia abajo. | Fifteen years later, she became a pilot. The first time she flew over her village, she looked down. |
+| 十·五 年 以后 ， 她 当·上 了 飞行员 。 第-一 次 从 老家 上面 飞·过2 时 ， 她 往 下=bajo/under 看·了=completado/completed 一 眼 。 | Quince años después se hizo piloto. La primera vez que voló sobre su pueblo, miró hacia abajo. | Fifteen years later, she became a pilot. The first time she flew over her village, she looked down. |
 | 山 还 那么 高 ， 可是 小 路 的 旁边 ， 早已 修·好·了=completado/completed 一=un/a 条 公路 。 | Los cerros seguían igual de altos, pero junto al sendero hacía mucho que había una carretera. | The mountains were as high as ever, but beside the path there had long been a road. |
 
 ## text three-ways-up-the-wall

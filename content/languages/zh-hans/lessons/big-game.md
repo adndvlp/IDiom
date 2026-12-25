@@ -177,7 +177,7 @@ What follows 得 isn’t only an adjective. It can be a whole action that shows 
 
 | text | es | en |
 | --- | --- | --- |
-| 一 队 小学生 跟·着 老师 过 马路 。 | Una fila de niños cruza la calle detrás de su maestra. | A line of schoolchildren is crossing the street behind their teacher. |
+| 一 队 小学生 跟·着 老师 过2 马路 。 | Una fila de niños cruza la calle detrás de su maestra. | A line of schoolchildren is crossing the street behind their teacher. |
 | 前面 走·来 一 队 穿 红 衣服 的 选手 。 | Por ahí viene un equipo de competidores vestidos de rojo. | Here comes a team of athletes dressed in red. |
 
 ## dialogue five-seconds-ahead

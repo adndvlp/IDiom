@@ -116,7 +116,7 @@ The 账户 is the account, and the 账号 is its number; your login for email or
 | --- | --- | --- |
 | 请 带 身份证 来 [领取/注册/延长] 奖学金 。 | Traiga su identificación para recoger la beca. | Please bring your ID to collect your scholarship. |
 | 今天 领 工资 ， 我 请 你 吃 火锅 。 | Hoy me pagan, te invito a comer hot pot. | It’s payday. Let me treat you to hotpot. |
-| 老师 领·着 孩子 们 过 桥 。 | La maestra lleva a los niños a cruzar el puente. | The teacher is leading the children across the bridge. |
+| 老师 领·着 孩子 们 过2 桥 。 | La maestra lleva a los niños a cruzar el puente. | The teacher is leading the children across the bridge. |
 
 ## rule i-owe-you
 

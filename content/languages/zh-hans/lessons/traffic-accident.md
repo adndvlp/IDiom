@@ -133,7 +133,7 @@ A 行人 is on foot, and has right of way at a crosswalk: 车让人. The 车主 
 
 | text | es | en |
 | --- | --- | --- |
-| 路口 没有=no_hay/there_isn’t 红绿灯 时 ， 车 要=hay_que/have_to 先 让 [行人/车主/乘客] 过 。 | Si no hay semáforo en el cruce, el coche debe ceder el paso al peatón. | If there’s no traffic light at the crossing, cars must let pedestrians go first. |
+| 路口 没有=no_hay/there_isn’t 红绿灯 时 ， 车 要=hay_que/have_to 先 让 [行人/车主/乘客] 过2 。 | Si no hay semáforo en el cruce, el coche debe ceder el paso al peatón. | If there’s no traffic light at the crossing, cars must let pedestrians go first. |
 | 请 白色 汽车 的 车主 立刻 回·到=hasta/to 停车场 。 | Se solicita al dueño del coche blanco que regrese de inmediato al estacionamiento. | Would the owner of the white car please return to the parking lot immediately. |
 
 ## rule calling-for-help

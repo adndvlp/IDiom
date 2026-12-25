@@ -190,7 +190,7 @@ It’s to wrap and also the wrapping. It matters a lot with gifts: a nice packag
 | text | es | en |
 | --- | --- | --- |
 | 草地 上=en/on 有=hay/there_is 几=unos/a_few [匹/架/封] 马 在=está/is 跑 。 | En el prado corren varios caballos. | A few horses are running across the grassland. |
-| 天 上=en/on 飞·过 一 [架/匹/棵] 飞机 。 | Por el cielo pasó un avión. | A plane flew across the sky. |
+| 天 上=en/on 飞·过2 一 [架/匹/棵] 飞机 。 | Por el cielo pasó un avión. | A plane flew across the sky. |
 
 ## rule putting-one-thing-on-another
 
@@ -235,7 +235,7 @@ With 把, the verb can take a second object, usually what gets added or the resu
 | text | es | en |
 | --- | --- | --- |
 | 书店 要=ir_a/going_to 举行 活动 ， 刘 经理 让=hacer_que/make 大卫 订 “ 一·百 本=volumen/copy 旧 书 ” 。 | La librería prepara un evento y el gerente Liu le pide a David cien libros usados. | The bookstore is planning an event, and Mr. Liu asks David to order a hundred used books. |
-| 大卫 在=en/at 网上 填·好=listo/done 了 表 ， 过·了=completado/completed 三 天 ， 门口 来 了 一=un/a 辆 大 车 。 | David llena el formulario en internet y a los tres días llega un camión a la puerta. | David fills in the form online, and three days later, a truck pulls up outside. |
+| 大卫 在=en/at 网上 填·好=listo/done 了 表 ， 过2·了=completado/completed 三 天 ， 门口 来 了 一=un/a 辆 大 车 。 | David llena el formulario en internet y a los tres días llega un camión a la puerta. | David fills in the form online, and three days later, a truck pulls up outside. |
 | 司机 说 ：“ 您 的 货物 到 了 ， 一 吨 旧 书 。 放·在=en/at 哪儿 ？ ” | El chofer dice: «Llegó su mercancía: una tonelada de libros usados. ¿Dónde la pongo?». | “Your goods are here,” says the driver. “One ton of used books. Where do you want them?” |
 | 大卫 打开 手机 一=en_cuanto/as_soon_as 看 ， 重量 那 里 ， 他 填 的 不 是=es/is “ 本 ” ， 是=es/is “ 吨 ” 。 | David revisa el celular: donde decía «ejemplares», él puso «toneladas». | David checks his phone. Where it should have said “copies,” he’d put “tons.” |
 | 两 个 字 一点儿 也=ni/even 不 像 ， 他 自己 也 不 明白 怎么 会=futuro/will 这样 。 | Los dos caracteres no se parecen en nada, ni él entiende cómo pasó. | The two characters look nothing alike, and even he can’t work out how it happened. |

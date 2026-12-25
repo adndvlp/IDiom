@@ -205,7 +205,9 @@
         {"id": "family-life", "label": {"es": "La familia", "en": "Family life"},
           "lessons": ["family-roots", "little-ones", "breaking-up", "coming-of-age", "wedding"]},
         {"id": "free-time", "label": {"es": "Tiempo para uno", "en": "Time for yourself"},
-          "lessons": ["photography", "outdoors", "athletes", "big-game", "volunteers"]}
+          "lessons": ["photography", "outdoors", "athletes", "big-game", "volunteers"]},
+        {"id": "nature", "label": {"es": "La naturaleza", "en": "The natural world"},
+          "lessons": ["desert", "wild-animals", "storms", "earth-resources", "countryside"]}
       ]
     },
     {
