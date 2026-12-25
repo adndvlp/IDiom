@@ -118,7 +118,7 @@ Phone vocabulary: 设置 is the settings, and also setting them; 应用 are the 
 | text | es | en |
 | --- | --- | --- |
 | 飞机 要=ir_a/going_to 起飞 了 ， 请 打开 手机 的 飞行 [模式/对象/特征] 。 | Vamos a despegar, pongan el teléfono en modo avión. | We’re about to take off. Please put your phone in airplane mode. |
-| 这 种 技术 可以 应用 到=lograr/manage 很 多=más/more 方面 。 | Esta tecnología se puede aplicar en muchos campos. | This technology can be applied in many areas. |
+| 这 种 技术 可以 应用 到=hasta/to 很 多=más/more 方面 。 | Esta tecnología se puede aplicar en muchos campos. | This technology can be applied in many areas. |
 | 有=hay/there_is 问题 ， 请 [拨打/推广/反映] 这 个 号码 。 | Si tiene algún problema, marque este número. | If you have any problems, please call this number. |
 | 铃 响 了 ， 快 去 开 门 。 | Está sonando el timbre, corre a abrir. | The bell’s ringing. Go get the door. |
 

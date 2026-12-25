@@ -79,7 +79,7 @@ In speech, it’s just 药. 药物 is medication, for what it does in the body; 
 | --- | --- | --- |
 | [药品/手指/肌肉] 要=hay_que/have_to 放·在=en/at 孩子 拿 不 到 的 地方=lugares/places 。 | Los medicamentos deben guardarse fuera del alcance de los niños. | Keep medicines out of children’s reach. |
 | 这 种 药物 不 能=puedes/can 和 酒 一起 用 。 | Este medicamento no debe tomarse con alcohol. | This medication mustn’t be taken with alcohol. |
-| 中药 有点儿 苦 ， 喝 完 可以 吃 块 糖 。 | La medicina china es algo amarga, después puedes comerte un dulce. | Chinese medicine is a bit bitter. You can have a candy afterwards. |
+| 中药 有点儿 苦 ， 喝 完 可以 吃 块=trozo/piece 糖 。 | La medicina china es algo amarga, después puedes comerte un dulce. | Chinese medicine is a bit bitter. You can have a candy afterwards. |
 
 ## rule what-a-doctor-does
 
@@ -171,7 +171,7 @@ You 预约 with a doctor, a museum or a barber: you reserve a time. 预订 is fo
 | text | es | en |
 | --- | --- | --- |
 | 睡觉 的 时候 ， 我们 的 [大脑/信封/汽油] 也 在=está/is 工作 。 | Mientras dormimos, el cerebro también trabaja. | While we’re asleep, our brains are still at work. |
-| 笑 一=un/a 次 ， 脸 上=en/on 要=hay_que/have_to 用=con/with 十 几 块 肌肉 。 | Para sonreír una vez se usan más de diez músculos de la cara. | A single smile uses more than ten muscles in your face. |
+| 笑 一=un/a 次 ， 脸 上=en/on 要=hay_que/have_to 用=con/with 十 几 块=trozo/piece 肌肉 。 | Para sonreír una vez se usan más de diez músculos de la cara. | A single smile uses more than ten muscles in your face. |
 | 这 本=volumen/copy 书 用=con/with 图片 介绍 人体 。 | Este libro explica el cuerpo humano con ilustraciones. | This book explains the human body with pictures. |
 
 ## rule how-long-it-lasts

@@ -99,7 +99,7 @@ First you 切, cut, and then you cook: 煮, in water; 炸, in lots of oil; 炒, 
 | 孩子 不 爱 吃 [蔬菜/巧克力/饼干] ， 妈妈 就 把 菜 包·在=en/at 饺子 里=en/in 。 | Como al niño no le gustan las verduras, su mamá las mete en los ravioles. | The kid doesn’t like vegetables, so his mom hides them in the dumplings. |
 | 土豆 做 法 真 多=muchos/many ， 炒 、 炸 、 煮 都 好吃 。 | La papa se hace de muchas maneras: salteada, frita o hervida, siempre es rica. | There are so many ways to cook potatoes. Stir-fried, deep-fried or boiled, they’re always good. |
 | 她 做 得 最 好 的 菜 是=es/is 番茄 牛肉 汤 。 | El platillo que mejor le sale es la sopa de res con jitomate. | The dish she makes best is tomato beef soup. |
-| 我 买·了=completado/completed 两 块 豆腐 ， 晚上 做 汤 。 | Compré dos trozos de tofu para la sopa de la noche. | I bought two pieces of tofu for soup tonight. |
+| 我 买·了=completado/completed 两 块=trozo/piece 豆腐 ， 晚上 做 汤 。 | Compré dos trozos de tofu para la sopa de la noche. | I bought two pieces of tofu for soup tonight. |
 
 ## rule seafood-and-treats
 
@@ -240,7 +240,7 @@ After 得 you can also put a set phrase: 吃得满头大汗, “eat until you’
 | dawei | 我 要 最 辣 的 ！ | ¡Yo la quiero lo más picante posible! | I want the spiciest you’ve got! |
 | ali | 我 一点儿=un_poco/a_bit 辣 都=ni/even 不 能=puedo/can 吃 。 | Yo no aguanto nada de picante. | I can’t eat spicy food at all. |
 | waiter | 那=entonces/then 来 一=un/a 个 一半 一半 的 吧 ： 这 边 浓 汤 辣 锅 ， 那 边 番茄 锅 。 | Entonces les conviene mitad y mitad: de este lado, caldo fuerte y picante; del otro, de jitomate. | Then how about half and half? Rich spicy broth on this side, tomato on that side. |
-| ali | 太 好 了 。 再 要 一=un/a 盘 羊 肉 、 一=un/a 盘 土豆 和 两 块 豆腐 。 | Perfecto. También un plato de cordero, uno de papa y dos trozos de tofu. | Perfect. We’ll also have a plate of lamb, a plate of potatoes and two pieces of tofu. |
+| ali | 太 好 了 。 再 要 一=un/a 盘 羊 肉 、 一=un/a 盘 土豆 和 两 块=trozo/piece 豆腐 。 | Perfecto. También un plato de cordero, uno de papa y dos trozos de tofu. | Perfect. We’ll also have a plate of lamb, a plate of potatoes and two pieces of tofu. |
 | dawei | 海鲜 呢 ？ 蔬菜 呢 ？ 要 吃 就 吃·好=listo/done ！ 这个 、 这个 ， 再 加 这个 ！ | ¿Y mariscos? ¿Y verduras? ¡Si vamos a comer, comamos bien! Esto, esto… ¡y esto! | What about seafood? And vegetables? If we’re going to eat, let’s eat! This, this… and this! |
 | waiter | 两 位 ， 我 觉得 够 了 。 咱们 店 的 盆 比 他=su/his 的 头 大 。 | Señores, yo creo que con eso basta. Nuestros platones son más grandes que la cabeza de él. | Gentlemen, I think that’s enough. Our bowls are bigger than his head. |
 
@@ -269,4 +269,4 @@ After 得 you can also put a set phrase: 吃得满头大汗, “eat until you’
 | 她 点2·了=completado/completed 一=un/a 盘 蔬菜 、 一=un/a 盘 肉 ， 低·着 头 看 手机 。 | Pidió un plato de verduras y uno de carne, y se puso a ver el celular con la cabeza baja. | She ordered a plate of vegetables and a plate of meat, then sat with her head down, looking at her phone. |
 | 过2·了=completado/completed 一会儿 ， 她 抬·起 头 ， 发现 对面 坐·着 一=un/a 只 大熊猫 ， 当然 ， 是=es/is 假2 的 。 | Al rato levantó la cabeza y vio que enfrente estaba sentado un panda. De peluche, claro. | After a while, she looked up and saw a panda sitting across from her. Not a real one, of course. |
 | 它 前面 有=hay/there_is 一=un/a 个 碗 、 一=un/a 双 筷子 ， 还 有=hay/there_is 一=un/a 张2 卡 ： “ 我 也 是=soy/am 一=un/a 个 人=personas/people ， 一起 吃 吧 。 ” | Tenía enfrente un plato, unos palillos y una tarjeta: «Yo también vengo solo. ¿Comemos juntos?». | In front of it were a bowl, a pair of chopsticks and a card: “I’m on my own too. Let’s eat together.” |
-| 她 笑 了 ， 给=a/to 它 切·了=completado/completed 一=un/a 块 豆腐 。 后来 她 常 来 ， 每 次 都 说 ： “ 两 位 。 ” | Ella se rio y le partió un trozo de tofu. Desde entonces va seguido, y siempre dice: «Somos dos». | She laughed and cut it a piece of tofu. She comes often now, and she always says, “Table for two.” |
+| 她 笑 了 ， 给=a/to 它 切·了=completado/completed 一=un/a 块=trozo/piece 豆腐 。 后来 她 常 来 ， 每 次 都 说 ： “ 两 位 。 ” | Ella se rio y le partió un trozo de tofu. Desde entonces va seguido, y siempre dice: «Somos dos». | She laughed and cut it a piece of tofu. She comes often now, and she always says, “Table for two.” |

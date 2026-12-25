@@ -217,7 +217,7 @@ What follows 得 isn’t only an adjective. It can be a whole action that shows 
 
 | text | es | en |
 | --- | --- | --- |
-| 裁判 先生 ， 您 好 ！ 昨天 的 决赛 ， 我=mis/my 在=en/at 现场 ， 坐·在=en/at 离 您 不 到=lograr/manage 三·十 米 的 地方=lugares/places 。 | Señor árbitro: Ayer estuve en la final, sentado a menos de treinta metros de usted. | Dear referee, I was at the final yesterday, sitting less than thirty meters from you. |
+| 裁判 先生 ， 您 好 ！ 昨天 的 决赛 ， 我=mis/my 在=en/at 现场 ， 坐·在=en/at 离 您 不 到 三·十 米 的 地方=lugares/places 。 | Señor árbitro: Ayer estuve en la final, sentado a menos de treinta metros de usted. | Dear referee, I was at the final yesterday, sitting less than thirty meters from you. |
 | 比赛 激烈 得 让=hacer_que/make 人=gente/people 忘·了=completado/completed 呼吸 。 最后 一=un/a 分钟 ， 您 说 那个 球 不 算 ， 我 气 得 把 水 都 洒 了 。 | El partido estuvo tan reñido que se nos olvidaba respirar. En el último minuto usted anuló aquel gol, y del coraje hasta tiré el agua. | The game was so intense we forgot to breathe. In the last minute, you disallowed that goal, and I was so mad I spilled my water. |
 | 回 家=casa/home 以后 ， 我 又 看·了=completado/completed 十 遍 。 我 必须 承认 ： 您 是=es/is 对 的 。 | En mi casa lo volví a ver diez veces. Tengo que reconocerlo: usted tenía razón. | When I got home, I watched it ten more times. I have to admit it: you were right. |
 | 人 都 会=futuro/will 失误 ， 选手 会=futuro/will ， 观众 更 会=futuro/will 。 但是 在场 的 两 万 人=personas/people 里=en/in ， 只2 有=hay/there_is 您 必须 一=un/a 秒 就 决定 。 | Todos fallamos: los jugadores, y más el público. Pero de los veinte mil que estábamos ahí, solo usted tenía que decidir en un segundo. | Everyone makes mistakes. Players do, and fans even more so. But of the twenty thousand people there, only you had to decide in one second. |

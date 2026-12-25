@@ -98,7 +98,7 @@ China has two New Years: 元旦, January first, and 春节. 国庆 starts on Oct
 | text | es | en |
 | --- | --- | --- |
 | 大家 都 在=está/is 准备 [迎接/交换/围] 新年 。 | Todos se preparan para recibir el Año Nuevo. | Everyone’s getting ready to welcome the New Year. |
-| 客人 一=en_cuanto/as_soon_as 到=lograr/manage ， 奶奶 就 笑·着 迎 上 去 。 | En cuanto llegan los invitados, mi abuela sale sonriendo a su encuentro. | The moment guests arrive, Grandma goes to meet them with a smile. |
+| 客人 一=en_cuanto/as_soon_as 到 ， 奶奶 就 笑·着 迎 上 去 。 | En cuanto llegan los invitados, mi abuela sale sonriendo a su encuentro. | The moment guests arrive, Grandma goes to meet them with a smile. |
 
 ## rule wishing-someone-well
 
@@ -213,7 +213,7 @@ It measures from a point in time until now: 春节以来, 自2020年以来. 自 
 
 | text | es | en |
 | --- | --- | --- |
-| 每 年 元旦 ， 我 都 在=en/at 新 日历 的 第-一 页 写 几=unos/a_few 个 愿望 。 到=lograr/manage 了 年底 ， 再=luego/then 看·看 实现 了 几=qué/what 个 。 | Cada primero de enero escribo unos deseos en la primera página del calendario nuevo. A fin de año miro cuántos se cumplieron. | Every New Year’s Day, I write a few wishes on the first page of my new calendar. At the end of the year, I see how many came true. |
+| 每 年 元旦 ， 我 都 在=en/at 新 日历 的 第-一 页 写 几=unos/a_few 个 愿望 。 到 了 年底 ， 再=luego/then 看·看 实现 了 几=qué/what 个 。 | Cada primero de enero escribo unos deseos en la primera página del calendario nuevo. A fin de año miro cuántos se cumplieron. | Every New Year’s Day, I write a few wishes on the first page of my new calendar. At the end of the year, I see how many came true. |
 | 去年 的 第-一 个 愿望 是=es/is 每 天 跑步 。 一 月=mes/month 跑·了=completado/completed 九 天=días/days ， 二 月=mes/month 跑·了=completado/completed 两 天=días/days 。 | El primer deseo del año pasado era correr todos los días. En enero corrí nueve días; en febrero, dos. | Last year’s first wish was to run every day. In January I ran nine days. In February, two. |
 | 第 二 个 是=es/is 少 看 手机 。 我 每 天 用 手机 记 看·了=completado/completed 几=qué/what 个 小时=horas/hours ， 结果 看 得 更 多 了 。 | El segundo, mirar menos el celular. Cada día anotaba en el celular cuántas horas lo miraba, así que acabé mirándolo más. | The second was to look at my phone less. Every day I used my phone to note how many hours I’d spent on it, so I ended up on it more. |
 | 第 三 个 是=es/is 每 个 星期天 给=a/to 奶奶 打 电话 。 年初 以来 ， 五·十·二 个 星期天 ， 一=una/one 次=veces/times 也 没 忘 。 | El tercero, llamar a mi abuela todos los domingos. Desde principios de año, cincuenta y dos domingos: no fallé ni uno. | The third was to call Grandma every Sunday. All year long, fifty-two Sundays, and I didn’t miss one. |

@@ -137,8 +137,8 @@ Round things roll: 滚. Said to a person, 滚！ is “get lost!” It’s very 
 
 | text | es | en |
 | --- | --- | --- |
-| 球 [滚/录/抽] 到=lograr/manage 车 下面 去 了 。 | La pelota rodó hasta debajo del coche. | The ball rolled under the car. |
-| 几=unos/a_few 块 石头 从 山 上=en/on 滚·了·下·来 。 | Cayeron rodando varias piedras de la montaña. | A few rocks came rolling down the mountain. |
+| 球 [滚/录/抽] 到=hasta/to 车 下面 去 了 。 | La pelota rodó hasta debajo del coche. | The ball rolled under the car. |
+| 几=unos/a_few 块=trozo/piece 石头 从 山 上=en/on 滚·了·下·来 。 | Cayeron rodando varias piedras de la montaña. | A few rocks came rolling down the mountain. |
 | 他 打 鼓 打 得 真 好 。 | Toca el tambor muy bien. | He’s really good on the drums. |
 
 ## dialogue just-like-walking

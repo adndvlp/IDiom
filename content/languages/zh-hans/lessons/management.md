@@ -172,7 +172,7 @@ A 机构 is any organization: a hospital, an institute, a public office. If it h
 | --- | --- | --- |
 | 老板 [奖励/批准/分配] 她 一=un/a 次 免费 旅行 。 | El jefe la premió con un viaje gratis. | The boss rewarded her with a free trip. |
 | 谁 第-一 个 做·完 ， 奖=premiar/reward 谁 一=un/a 本 书 。 | Al primero que termine le doy un libro. | Whoever finishes first gets a book. |
-| 总=general/general 经理 每 天 第-一 个 到=lograr/manage 办公室 。 | El director general es el primero en llegar a la oficina todos los días. | The CEO is the first one in the office every day. |
+| 总=general/general 经理 每 天 第-一 个 到 办公室 。 | El director general es el primero en llegar a la oficina todos los días. | The CEO is the first one in the office every day. |
 | 总=resumir/sum 起来 说 ， 这 次 活动 很 成功 。 | En resumen, la actividad fue un éxito. | All in all, the event was a success. |
 
 ## dialogue the-perfect-candidate

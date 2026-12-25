@@ -166,7 +166,7 @@ You 摘 what hangs, whether it’s an apple or your glasses, and 捡 what’s on
 | text | es | en |
 | --- | --- | --- |
 | 你 知道 半 公斤 好 茶叶 要=necesitar/need 摘 多少 次=veces/times 吗 ？ 当地 人=personas/people 说 ， 差不多 六 万 次=veces/times 。 | ¿Sabes cuántas veces hay que estirar la mano para juntar medio kilo de buen té? La gente del lugar dice que unas sesenta mil. | Do you know how many times you have to reach out to pick half a kilo of good tea? The locals say about sixty thousand. |
-| 我=mis/my 在=en/in 山 上=en/on 站2 了 一=un/a 天=día/day ， 腰 又 酸 又 疼 ， 只2 摘 了 不 到=lograr/manage 二·百 克 。 | Yo pasé un día entero de pie en la montaña, con la espalda deshecha, y no junté ni doscientos gramos. | I stood on the hillside all day until my back ached, and I picked less than two hundred grams. |
+| 我=mis/my 在=en/in 山 上=en/on 站2 了 一=un/a 天=día/day ， 腰 又 酸 又 疼 ， 只2 摘 了 不 到 二·百 克 。 | Yo pasé un día entero de pie en la montaña, con la espalda deshecha, y no junté ni doscientos gramos. | I stood on the hillside all day until my back ached, and I picked less than two hundred grams. |
 | 旁边 的 阿姨 七·十 岁 了 ， 一边 摘 一边 唱 ， 手 像 小 鸟 一样 。 | La señora de al lado, de setenta años, cortaba cantando, y las manos se le movían como pajaritos. | The woman beside me, seventy years old, sang as she picked, her hands like little birds. |
 | 她 给=a/to 我=mi/my 看·了=completado/completed 她=su/her 的 手 ： 每 个 手指 都 是=es/is 绿色 的 。 | Me enseñó las manos: tenía todos los dedos verdes. | She showed me her hands. Every finger was green. |
 | 以前 喝 茶 ， 我=mis/my 常常 只2 喝 半 杯 就 倒 了 。 今天 晚上 ， 我=mis/my 一=un/one 口 也=ni/even 没 剩 。 | Antes me tomaba media taza y tiraba el resto. Esta noche no dejé ni un trago. | I used to drink half a cup of tea and pour out the rest. Tonight I didn’t leave a drop. |

@@ -215,7 +215,9 @@
         {"id": "economy", "label": {"es": "Economía", "en": "The economy"},
           "lessons": ["trade-fair", "on-the-market", "big-company"]},
         {"id": "the-arts", "label": {"es": "Las artes", "en": "The arts"},
-          "lessons": ["at-the-movies", "reading-poems", "music-and-dance", "theater", "legends"]}
+          "lessons": ["at-the-movies", "reading-poems", "music-and-dance", "theater", "legends"]},
+        {"id": "looking-back", "label": {"es": "Mirar atrás", "en": "Looking back"},
+          "lessons": ["ancient-times", "old-inventions", "across-borders", "opening-night", "saying-goodbye"]}
       ]
     },
     {

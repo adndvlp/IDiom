@@ -142,7 +142,7 @@ For reviewing a show: 形容 looks for the right words, 称赞 praises, 展现 l
 | --- | --- | --- |
 | 请 用=con/with 完整 的 句子 回答 。 | Conteste con oraciones completas. | Please answer in full sentences. |
 | 考试 有=tiene/has 两 种 形式 ： 在=en/in 网上 考 和 在=en/in 学校 考 。 | El examen tiene dos modalidades: en línea y en la escuela. | The exam comes in two forms, online and at school. |
-| 这 几=unos/a_few 块 木头 组合 在=en/at 一起 ， 就=entonces/then 是=es/is 一=un/a 张2 桌子 。 | Si juntas estas maderas, tienes una mesa. | Put these pieces of wood together and you’ve got a table. |
+| 这 几=unos/a_few 块=trozo/piece 木头 组合 在=en/at 一起 ， 就=entonces/then 是=es/is 一=un/a 张2 桌子 。 | Si juntas estas maderas, tienes una mesa. | Put these pieces of wood together and you’ve got a table. |
 | 他 是=es/is 国 内 [知名/完整/丑] 的 心理 专家 。 | Es un psicólogo muy conocido en el país. | He’s one of the country’s best-known psychologists. |
 
 ## rule cutting-in
@@ -174,7 +174,7 @@ For reviewing a show: 形容 looks for the right words, 称赞 praises, 展现 l
 | zhang | 别的 在=en/in 你 的 想象 里=en/in 。 这 就是 京剧 的 特点 。 你 看 ， 他 在=está/is 做 什么 ？ | Lo demás está en tu imaginación. Así es la ópera de Pekín. Mira, ¿qué está haciendo ese? | Everything else is in your imagination. That’s Beijing opera for you. Look, what’s he doing? |
 | mali | 他 挥·着 手 ， 从 左边 走 到=hasta/to 右边 ， 又 走 回来 了 。 | Agita la mano, camina de izquierda a derecha y regresa. | He’s waving his arm. He walked from left to right and back again. |
 | zhang | 他 骑·着 马 ， 已经 走·了=completado/completed 一·千 公里 ！ | ¡Va a caballo y ya recorrió mil kilómetros! | He’s on horseback, and he’s already ridden a thousand kilometers! |
-| mali | 那=entonces/then 鼻子 上=en/on 有=tiene/has 一=un/one 块 白色 的 那 位 呢=ahora/now ？ 他 有点儿 丑 。 | ¿Y el de la mancha blanca en la nariz? Es un poco feo. | And the one with the white patch on his nose? He’s a bit ugly. |
+| mali | 那=entonces/then 鼻子 上=en/on 有=tiene/has 一=un/one 块=trozo/piece 白色 的 那 位 呢=ahora/now ？ 他 有点儿 丑 。 | ¿Y el de la mancha blanca en la nariz? Es un poco feo. | And the one with the white patch on his nose? He’s a bit ugly. |
 | zhang | 这 种 角色 就=entonces/then 叫 “ 丑 ” 。 其实 ， 演 丑 的 往往 是=es/is 最 受 欢迎 的 演员 。 | Ese tipo de papel se llama justamente chou, «feo». Y suele hacerlo el actor más querido. | That kind of role is actually called chou, “ugly.” And the actor who plays it is often the audience’s favorite. |
 | mali | 您 不 说 ， 我=mis/my 还=todavía/still 以为 他 走 错 地方 了 ！ | ¡Si no me lo dice, creo que se equivocó de lugar! | If you hadn’t told me, I’d have thought he’d wandered onto the wrong stage! |
 
