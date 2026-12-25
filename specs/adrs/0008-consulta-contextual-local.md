@@ -25,4 +25,6 @@ Con HSK 4 la partición de un nivel llegó a 8,7 MB, 1,11 MB comprimida: cada fr
 | HSK 3 | 4,04 MB | 0,72 MB | 496 KB | 182 KB |
 | HSK 4 | 8,69 MB | 1,40 MB | 1 114 KB | 387 KB |
 
+Con HSK 5 terminado, la partición más grande es la suya: 2,1 MB, 557 KB con gzip. Es la mitad de lo que descargaba HSK 4 antes de este cambio, con más lecciones.
+
 El campo `format` identifica la forma. Un archivo con otra se rechaza y el panel ofrece reintentar, igual que si la descarga falla.
