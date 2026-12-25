@@ -183,7 +183,10 @@
         "wordsSha256": "ed3c3eac57179ecf2c55190a40a84b3a86115d4a747409b7f3e84c554dddd91e",
         "writingSha256": "b71bf5d88e6901453c6ad48d246dcf2eef8eb6246f1df23bad5883c38270a746"
       },
-      "units": []
+      "units": [
+        {"id": "new-neighbors", "label": {"es": "Vecinos nuevos", "en": "New neighbors"},
+          "lessons": ["moving-day", "the-hutong", "good-neighbors", "ground-rules", "renovation"]}
+      ]
     },
     {
       "id": "hsk-6",
@@ -242,7 +245,9 @@
     "coworker": {"es": "Compañera de trabajo", "en": "Coworker"},
     "boss": {"es": "La jefa", "en": "The boss"},
     "client": {"es": "La señora Gao", "en": "Ms. Gao"},
-    "operator": {"es": "La operadora", "en": "Dispatcher"}
+    "operator": {"es": "La operadora", "en": "Dispatcher"},
+    "ali": {"es": "Ali", "en": "Ali"},
+    "neighbor": {"es": "Una vecina", "en": "Neighbor"}
   },
   "retired": [
     {"id": "hello-world-overview", "groupId": "hello-world", "replacedBy": "hello"},
