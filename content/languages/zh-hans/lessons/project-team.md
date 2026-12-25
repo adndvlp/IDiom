@@ -200,7 +200,7 @@ Literally, “to go one step further.” It goes before two-syllable verbs to sa
 | mali | 林 教授 说 ， 这 个 项目 要=hay_que/have_to 五 个 人=personas/people 一·起 做 。 我 先 说·说 我 的 方案 。 | El profesor Lin dijo que este proyecto se hace entre cinco. Les cuento mi propuesta. | Professor Lin says this project has to be done by five people. Let me tell you my proposal. |
 | ali | 你 写 ， 我 拍 ， 小 雨 翻译 ， 大卫 发言 。 行 吗 ？ | Tú escribes, yo filmo, Xiaoyu traduce y David expone. ¿Les parece? | You write, I film, Xiaoyu translates, David presents. OK? |
 | mali | 等·一下 ， 这 才 四 个 人=personas/people 。 第 五 个 是=es/is 谁 ？ | Un momento, somos cuatro. ¿Quién es el quinto? | Wait, that’s only four. Who’s the fifth? |
-| ali | 群 里=en/in 有=hay/there_is 一=un/a 个 叫=por/by “ 静 ” 的=que/who 。 他 从来 不 说话 ， 只2 发 微笑 。 | En el grupo hay alguien que se llama «Silencio». Nunca dice nada, solo manda caritas sonrientes. | There’s someone in the chat called “Quiet.” Never says a word, just sends smiley faces. |
+| ali | 群 里=en/in 有=hay/there_is 一=un/a 个 叫 “ 静 ” 的=que/who 。 他 从来 不 说话 ， 只2 发 微笑 。 | En el grupo hay alguien que se llama «Silencio». Nunca dice nada, solo manda caritas sonrientes. | There’s someone in the chat called “Quiet.” Never says a word, just sends smiley faces. |
 | mali | 不 沟通 ， 怎么=por_qué/how_come 配合 ？ 我 亲自 去 找 他 。 | Si no se comunica, ¿cómo nos coordinamos? Voy a buscarlo en persona. | If he won’t talk, how can we work together? I’ll go find him in person. |
 | ali | 你 知道 他 是=es/is 谁 吗 ？ | ¿Y sabes quién es? | Do you know who he is? |
 | mali | …… 我 先 发 一=un/a 个 微笑 吧 。 | …Mejor empiezo por mandarle una carita. | …I’ll start by sending him a smiley. |
