@@ -60,7 +60,7 @@ A reporter 采访 someone, interviews them, and then 报道 it, reports it as ne
 | text | es | en |
 | --- | --- | --- |
 | 电视台 想 [采访/承认/代替] 我 奶奶 。 | Un canal de televisión quiere entrevistar a mi abuela. | A TV station wants to interview my grandmother. |
-| 很 多=más/more 媒体 都 报道 了 这 件=unidad/unit 事 。 | Muchos medios dieron la noticia. | A lot of media outlets covered the story. |
+| 很 多=muchos/many 媒体 都 报道 了 这 件=unidad/unit 事 。 | Muchos medios dieron la noticia. | A lot of media outlets covered the story. |
 
 ## rule making-it-public
 
@@ -137,6 +137,7 @@ Faced with an accusation, there are two ways out: 承认, admit it, or 否认, d
 | 你 说 是=es/is 猫 吃 的 ， 有=tiene/has 证据 吗 ？ | Dices que se lo comió el gato. ¿Tienes pruebas? | You say the cat ate it. Do you have any proof? |
 | 他 [承认/采访/公布] 自己 没 看·完 那 本 书 。 | Admitió que no terminó de leer el libro. | He admitted he hadn’t finished the book. |
 | 公司 否认 了 这 个 消息 。 | La empresa desmintió la noticia. | The company denied the story. |
+| 他 没 承认 ， 也=tampoco/either 没 否认 ， 只2 笑·了=completado/completed 笑 。 | No lo admitió ni lo negó: solo sonrió. | He didn’t admit it or deny it; he just smiled. |
 
 ## rule according-to
 
@@ -181,15 +182,15 @@ Literally, “line occupied”: you call and the other person is already talking
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| reporter | 您 好 ， 我 是=soy/am 电视台 的 记者 。 据说 昨天 晚上 有=hay/there_is 人=personas/people 在=en/at 这里 看见 了 一=un/a 只 老虎 。 | Buenas tardes, soy del canal de televisión. Dicen que anoche vieron por aquí un tigre. | Hello, I’m from the TV station. I hear someone saw a tiger around here last night. |
+| reporter | 您 好 ， 我 是=soy/am 电视台 的 记者 。 据说 昨天 晚上 有=hay/there_is 人=gente/people 在=en/at 这里 看见 了 一=un/a 只 老虎 。 | Buenas tardes, soy del canal de televisión. Dicen que anoche vieron por aquí un tigre. | Hello, I’m from the TV station. I hear someone saw a tiger around here last night. |
 | landlord | 老虎 ？ 这 条 街 只2 有=hay/there_is 一=un/a 只 猫 。 | ¿Un tigre? En esta calle no hay más que un gato. | A tiger? There’s only one cat on this street. |
-| reporter | 网上 有=hay/there_is 照片 ， 背景 就 是=es/is 您 的 院子 。 已经 有=hay/there_is 三 万 人=personas/people 传·过 了 。 | Hay una foto en internet, y al fondo se ve su patio. Ya la han compartido treinta mil personas. | There’s a photo online, with your courtyard in the background. Thirty thousand people have already passed it on. |
-| landlord | 让=hacer_que/make 我 看·看 。 …… 这 只 老虎 怎么=por_qué/how_come 穿·着 运动 鞋 ？ | A ver… ¿Y por qué este tigre trae tenis? | Let me see… Why’s this tiger wearing sneakers? |
+| reporter | 网上 有=hay/there_is 照片 ， 背景 就 是=es/is 您=su/your 的 院子 。 已经 有=hay/there_is 三 万 人=personas/people 传·过 了 。 | Hay una foto en internet, y al fondo se ve su patio. Ya la han compartido treinta mil personas. | There’s a photo online, with your courtyard in the background. Thirty thousand people have already passed it on. |
+| landlord | 让 我 看·看 。 …… 这 只 老虎 怎么=por_qué/how_come 穿·着 运动 鞋 ？ | A ver… ¿Y por qué este tigre trae tenis? | Let me see… Why’s this tiger wearing sneakers? |
 | reporter | 运动 鞋 ？ | ¿Tenis? | Sneakers? |
 | landlord | 大卫 ！ 出来 ！ 你 昨天 晚上 是=es/is 不 是=es/is 又 去 练 功夫 了 ？ | ¡David! ¡Sal! ¿Anoche volviste a ir a practicar kung-fu? | David! Get out here! Did you go to kung fu practice again last night? |
 | dawei | 是=es/is 啊 。 我 太 累 了 ， 穿·着 表演 的 衣服 就 回来 了 。 | Sí. Estaba tan cansado que me vine con el traje de la función puesto. | Yeah. I was so tired I came home in my costume. |
 | reporter | 您 承认 ， 您 就 是=es/is 那 只 老虎 ？ | ¿Admite usted que es el tigre? | So you admit you’re the tiger? |
-| dawei | …… 我 能=puede/can 先 换 一=un/a 件 衣服 吗 ？ | …¿Me puedo cambiar primero? | …Can I get changed first? |
+| dawei | …… 我 能=puedo/can 先 换 一=un/a 件 衣服 吗 ？ | …¿Me puedo cambiar primero? | …Can I get changed first? |
 
 ## text the-photo-is-real
 
@@ -199,7 +200,7 @@ Literally, “line occupied”: you call and the other person is already talking
 | text | es | en |
 | --- | --- | --- |
 | 昨天 夜 里=en/in ， 一=un/a 张2 “ 老虎 照片 ” 在=en/at 网上 传播 。 据 记者 了解 ， 照片 是=es/is 真实 的 ， 老虎 不 是=es/is 。 | Anoche se difundió en internet la «foto del tigre». Según pudo saber este medio, la foto es real; el tigre, no. | A “tiger photo” spread online last night. This reporter has learned that the photo is real. The tiger isn’t. |
-| 据 房东 介绍 ， 那 是=es/is 一=un/a 位 练 功夫 的 年轻 人=personas/people 。 他 承认 了 事实 ， 也 说·了=completado/completed “ 对不起 ” 。 | Según la casera, se trata de un joven que practica kung-fu. Él admitió los hechos y pidió disculpas. | According to the landlady, it was a young man who practices kung fu. He admitted the facts and said he was sorry. |
+| 据 房东 介绍 ， 那 是=es/is 一=un/a 位 练 功夫 的 年轻 人=gente/people 。 他 承认 了 事实 ， 也 说·了=completado/completed “ 对不起 ” 。 | Según la casera, se trata de un joven que practica kung-fu. Él admitió los hechos y pidió disculpas. | According to the landlady, it was a young man who practices kung fu. He admitted the facts and said he was sorry. |
 | 今天 上午 ， 动物园 公布 了 老虎 的 数量 ： 三 只 ， 都 在=está/is 睡觉 。 | Esta mañana el zoológico hizo público el número de tigres: tres, todos durmiendo. | This morning the zoo made its tiger count public: three, all asleep. |
 | 动物园 的 电话 从 早上 开始 一直 占线 。 | El teléfono del zoológico está ocupado desde primera hora. | The zoo’s phone line has been busy since early morning. |
 | 警察 提醒 大家 ： 看·到=lograr/manage 奇怪 的 消息 ， 先 问·问 有=hay/there_is 没有 证据 。 | La policía recuerda: ante una noticia extraña, lo primero es preguntar si hay pruebas. | Police remind everyone: when you see a strange story, first ask whether there’s any proof. |
@@ -211,8 +212,8 @@ Literally, “line occupied”: you call and the other person is already talking
 
 | text | es | en |
 | --- | --- | --- |
-| 两 千 多=y_pico/plus 年=años/years 前 ， 有=hay/there_is 一=un/a 个 人=personas/people 要=ir_a/going_to 离开 自己 的 国家 。 走 以前 ， 他 问 王=rey/king ：“ 要是 有=hay/there_is 人=personas/people 说 街 上=en/on 有=hay/there_is 老虎 ， 您 相信 吗 ？ ” | Hace más de dos mil años, un hombre estaba por irse de su país. Antes de partir le preguntó al rey: «Si alguien le dice que hay un tigre en la calle, ¿usted lo cree?». | Over two thousand years ago, a man was about to leave his country. Before he left, he asked the king, “If someone told you there was a tiger in the street, would you believe it?” |
-| “ 不 相信 。 ” “ 要是 两 个 人=personas/people 说 呢=énfasis/emphasis ？ ” “ 我 会=futuro/will 怀疑 。 ” “ 要是 三 个 人=personas/people 都 说 呢=énfasis/emphasis ？ ” “ 那=entonces/then 我 就 相信 了 。 ” | «No.» «¿Y si se lo dicen dos?» «Tendría mis dudas.» «¿Y si se lo dicen tres?» «Entonces lo creería.» | “No.” “What if two people did?” “I’d start to wonder.” “And if three people said so?” “Then I’d believe it.” |
-| 他 说 ：“ 街 上=en/on 没有 老虎 ， 这 是=es/is 事实 。 可是 三 个 人=personas/people 一·起 说 ， 老虎 就 有 了 。 ” | El hombre dijo: «Que en la calle no hay ningún tigre es un hecho. Pero basta que lo digan tres, y ya hay tigre». | The man said, “There’s no tiger in the street. That’s a fact. But let three people say so, and there’s your tiger.” |
+| 两 千 多=y_pico/plus 年=años/years 前 ， 有=hay/there_is 一=un/a 个 人=personas/people 要=ir_a/going_to 离开 自己 的 国家 。 走 以前 ， 他 问 王=rey/king ：“ 要是 有=hay/there_is 人=gente/people 说 街 上=en/on 有=hay/there_is 老虎 ， 您 相信 吗 ？ ” | Hace más de dos mil años, un hombre estaba por irse de su país. Antes de partir le preguntó al rey: «Si alguien le dice que hay un tigre en la calle, ¿usted lo cree?». | Over two thousand years ago, a man was about to leave his country. Before he left, he asked the king, “If someone told you there was a tiger in the street, would you believe it?” |
+| “ 不 相信 。 ” “ 要是 两 个 人=personas/people 说 呢 ？ ” “ 我 会=futuro/will 怀疑 。 ” “ 要是 三 个 人=personas/people 都 说 呢 ？ ” “ 那=entonces/then 我 就 相信 了 。 ” | «No.» «¿Y si se lo dicen dos?» «Tendría mis dudas.» «¿Y si se lo dicen tres?» «Entonces lo creería.» | “No.” “What if two people did?” “I’d start to wonder.” “And if three people said so?” “Then I’d believe it.” |
+| 他 说 ：“ 街 上=en/on 没有 老虎 ， 这 是=es/is 事实 。 可是 三 个 人=personas/people 一·起 说 ， 老虎 就 有=hay/there_is 了 。 ” | El hombre dijo: «Que en la calle no hay ningún tigre es un hecho. Pero basta que lo digan tres, y ya hay tigre». | The man said, “There’s no tiger in the street. That’s a fact. But let three people say so, and there’s your tiger.” |
 | 这 个 故事 后来 变成 了 一=un/a 个 成语 。 | La historia acabó convertida en un dicho. | The story later became a saying. |
-| 现在 不 是=es/is 三 个 人=personas/people ， 是=es/is 三 万 人=personas/people 。 传 以前 ， 先 想 一·想 ： 谁 看见 了 ？ 有=tiene/has 什么 根据=fundamento/basis ？ | Hoy ya no son tres personas, son treinta mil. Antes de pasar algo, piensa: ¿quién lo vio? ¿En qué se basa? | Today it isn’t three people, it’s thirty thousand. Before you pass something on, think: who saw it? What’s it based on? |
+| 现在 不 是=es/is 三 个 人=personas/people ， 是=es/is 三 万 人=personas/people 。 传 以前 ， 先 想 一·想=pensar/think ： 谁 看见 了 ？ 有=tiene/has 什么 根据=fundamento/basis ？ | Hoy ya no son tres personas, son treinta mil. Antes de pasar algo, piensa: ¿quién lo vio? ¿En qué se basa? | Today it isn’t three people, it’s thirty thousand. Before you pass something on, think: who saw it? What’s it based on? |

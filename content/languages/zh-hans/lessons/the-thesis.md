@@ -58,7 +58,7 @@ A 论文 can be anything from a term paper to a thesis: 毕业论文. The 题目
 
 | text | es | en |
 | --- | --- | --- |
-| 她 的 毕业 [论文/讲座/学年] 写 的 是=es/is 老舍 的 小说 。 | Su tesis trata de las novelas de Lao She. | Her thesis is on Lao She’s novels. |
+| 她=su/her 的 毕业 [论文/讲座/学年] 写 的 是=es/is 老舍 的 小说 。 | Su tesis trata de las novelas de Lao She. | Her thesis is on Lao She’s novels. |
 | 这 次 考试 有=hay/there_is 五·十 个 题目 ， 我 只2 做 了 三·十 个 。 | El examen tenía cincuenta preguntas y solo contesté treinta. | There were fifty questions on the exam, and I only did thirty. |
 | 新闻 的 标题 越 短 ， 看 的 人=personas/people 越 多=más/more 。 | Mientras más corto es el título de una noticia, más gente la lee. | The shorter a headline is, the more people read it. |
 
@@ -80,6 +80,7 @@ A 论文 can be anything from a term paper to a thesis: 毕业论文. The 题目
 | 写 论文 以前 ， 她 [参考/提交/录取] 了 一·百 多=y_pico/plus 篇 文章 。 | Antes de escribir la tesis consultó más de cien artículos. | Before writing her thesis, she consulted over a hundred articles. |
 | 这 个 问题 值得 好好 思考 。 | Esta pregunta merece que la pensemos con calma. | This question deserves some real thought. |
 | 学 数学 可以 锻炼 一=un/a 个 人=personas/people 的 逻辑 [思维/标题/学分] 。 | Estudiar matemáticas ejercita el pensamiento lógico. | Studying math trains your logical thinking. |
+| 很 难 描述 他=su/his 的 思维 ， 不过 结果 总是 对 的 。 | Es difícil describir cómo piensa, pero el resultado siempre es correcto. | It’s hard to describe how he thinks, but the result is always right. |
 
 ## rule the-bones-of-a-text
 
@@ -134,7 +135,7 @@ A 论文 can be anything from a term paper to a thesis: 毕业论文. The 题目
 
 | text | es | en |
 | --- | --- | --- |
-| 他 没有=o_no/or_not 给 我 一=un/a 个 [明确/完善/熟练] 的 回答 ， 只2 说 “ 再=luego/then 看看 ” 。 | No me dio una respuesta clara, solo dijo «ya veremos». | He didn’t give me a clear answer. He just said, “We’ll see.” |
+| 他 没有=no/not 给 我 一=un/a 个 [明确/完善/熟练] 的 回答 ， 只2 说 “ 再=luego/then 看看 ” 。 | No me dio una respuesta clara, solo dijo «ya veremos». | He didn’t give me a clear answer. He just said, “We’ll see.” |
 | 开始 工作 以前 ， 先 要=hay_que/have_to 明确 每 个 人=personas/people 的 任务 。 | Antes de empezar, hay que dejar claro qué le toca a cada quien. | Before you start work, you need to make it clear who does what. |
 
 ## rule sum-up-or-describe
@@ -153,7 +154,7 @@ These are the two classic exercises: 概括 gathers the main points in a few wor
 | text | es | en |
 | --- | --- | --- |
 | 请 用=con/with 两 句 中文 [概括/描述/挑选] 这 篇 文章 的 主要 内容 。 | Resume en dos frases en chino lo principal de este artículo. | Sum up the main points of this article in two Chinese sentences. |
-| 警察 让=hacer_que/make 他 描述 一下 那 个 人=personas/people 的 样子 。 | La policía le pidió que describiera a esa persona. | The police asked him to describe what that person looked like. |
+| 警察 让=pedir/ask 他 描述 一下 那 个 人=personas/people 的 样子 。 | La policía le pidió que describiera a esa persona. | The police asked him to describe what that person looked like. |
 | 一=un/a 本 三·百 页 的 小说 ， 妹妹 用=con/with 五 个 字 就 概括 了 ： “ 他们 没 结婚 。 ” | Mi hermana resumió una novela de trescientas páginas en tres palabras: «No se casaron». | My sister summed up a three-hundred-page novel in five words: “They didn’t get married, though.” |
 
 ## rule late-night-writing
@@ -171,7 +172,7 @@ These are the two classic exercises: 概括 gathers the main points in a few wor
 
 | text | es | en |
 | --- | --- | --- |
-| 别 再 [熬夜/思考/参考] 了 ， 明天 还=todavía/still 要 上班 呢 。 | Ya no te desveles, que mañana hay trabajo. | Stop staying up so late. You’ve got work tomorrow. |
+| 别 再 [熬夜/思考/参考] 了 ， 明天 还=todavía/still 要=tengo_que/have_to 上班 呢=énfasis/emphasis 。 | Ya no te desveles, que mañana hay trabajo. | Stop staying up so late. You’ve got work tomorrow. |
 | 她 每 天 早上 写作 两 个 小时 ， 写 完 才 吃 早饭 。 | Escribe dos horas cada mañana y no desayuna hasta terminar. | She writes for two hours every morning and doesn’t have breakfast until she’s done. |
 | 熬夜 写 出来 的 文章 ， 第 二 天 读 起来=al/when 总是 很 奇怪 。 | Lo que se escribe desvelado siempre suena raro al día siguiente. | Whatever you write in the middle of the night always reads strangely the next day. |
 
@@ -192,6 +193,7 @@ These are the two classic exercises: 概括 gathers the main points in a few wor
 | --- | --- | --- |
 | 请 在=en/at 周 五 以前 [提交/概括/熬夜] 申请 材料 。 | Entregue los documentos de su solicitud antes del viernes. | Please submit your application documents by Friday. |
 | 论文 只2 要=necesitar/need 交 电子版 ， 不用 打印 。 | La tesis se entrega solo en versión electrónica, no hace falta imprimirla. | You only need to hand in an electronic version of the thesis. There’s no need to print it. |
+| 电子版 的 第-一 页 要=hay_que/have_to 写 标题 和 姓名 。 | En la primera página de la versión digital hay que poner el título y el nombre. | The first page of the digital version must have the title and your name. |
 
 ## rule and-thereby
 
@@ -220,13 +222,13 @@ It opens the second clause and gives the result of the first, with the same subj
 | --- | --- | --- | --- |
 | professor | 玛丽 ， 你=tu/your 的 论文 题目 是=es/is 什么 ？ | María, ¿cuál es el tema de tu trabajo? | María, what’s the topic of your paper? |
 | mali | “ 中国 美食 的 历史 、 文化 以及 翻译 ” 。 | «Historia, cultura y traducción de la cocina china». | “The History, Culture and Translation of Chinese Food.” |
-| professor | 这个 题目 ， 十 个 学者 写 十 年 也 写 不 完 。 | Con ese tema, diez investigadores no terminan ni en diez años. | Ten scholars couldn’t finish that topic in ten years. |
+| professor | 这个 题目 ， 十 个 学者 写 十 年=años/years 也 写 不 完 。 | Con ese tema, diez investigadores no terminan ni en diez años. | Ten scholars couldn’t finish that topic in ten years. |
 | mali | 那=entonces/then 写 “ 北方 主食 的 翻译 ” 呢 ？ | ¿Y «La traducción de los panes y fideos del norte»? | Then how about “Translating the Staple Foods of the North”? |
 | professor | 还=todavía/still 太 大 。 你 最 想=quieres/want_to 回答 哪 一=un/a 个 问题 ？ | Sigue siendo muy grande. ¿Cuál es la pregunta que más quieres responder? | Still too big. What’s the one question you most want to answer? |
 | mali | 我 想=quiero/want_to 知道 “ 包子 ” 为什么 这么 难 翻译 。 | Quiero saber por qué es tan difícil traducir 包子. | I want to know why 包子 is so hard to translate. |
 | professor | 很 好 ！ 目标 明确 ， 题目 也 小 。 就 写 这个 吧 。 | ¡Muy bien! Es un objetivo claro y un tema pequeño. Escribe sobre eso. | Excellent! It’s a clear goal and a small topic. Write about that. |
 | mali | 我 可以 一边 吃 一边 思考 吗 ？ | ¿Puedo reflexionar mientras como? | May I eat while I think it over? |
-| professor | 当然 。 可是 参考 资料 不 能=puedes/can 吃 完 。 | Claro. Pero no te comas todo el material de consulta. | Of course. Just don’t eat all your source material. |
+| professor | 当然 。 可是 参考 资料 不 能=puede/can 吃 完 。 | Claro. Pero no te comas todo el material de consulta. | Of course. Just don’t eat all your source material. |
 
 ## text the-final-version
 
@@ -235,11 +237,11 @@ It opens the second clause and gives the result of the first, with the same subj
 
 | text | es | en |
 | --- | --- | --- |
-| 我 的 电脑 里=en/in 有=hay/there_is 一=un/a 个 文件 ， 叫 “ 论文 ” 。 | En mi computadora hay un archivo que se llama «Tesis». | On my computer, there’s a file called “Thesis.” |
+| 我=mi/my 的 电脑 里=en/in 有=hay/there_is 一=un/a 个 文件 ， 叫 “ 论文 ” 。 | En mi computadora hay un archivo que se llama «Tesis». | On my computer, there’s a file called “Thesis.” |
 | 它 旁边 是=es/is “ 论文 改 ” 、 “ 论文 再=luego/then 改 ” 、 “ 论文 最后 一=un/a 次 改 ” 。 | Junto a él están «Tesis corregida», «Tesis corregida otra vez» y «Tesis última corrección». | Next to it are “Thesis revised,” “Thesis revised again” and “Thesis last revision.” |
-| 再=luego/then 往 下 看 ， 是=es/is “ 论文 这 次 真 的 是=es/is 最后 一=un/a 次 ” 。 | Más abajo: «Tesis esta vez sí es la última». | Further down: “Thesis this really is the last time.” |
+| 再=luego/then 往 下=abajo/down 看 ， 是=es/is “ 论文 这 次 真 的 是=es/is 最后 一=un/a 次 ” 。 | Más abajo: «Tesis esta vez sí es la última». | Further down: “Thesis this really is the last time.” |
 | 昨天 晚上 十·一 点 五·十 分 ， 我 把 论文 提交 了 。 | Anoche, a las once cincuenta, la entregué. | Last night, at 11:50, I submitted it. |
-| 今天 早上 ， 教授 给=a/to 我 发 来=para/to 一=un/a 封 邮件 ， 只2 有=hay/there_is 一=un/a 句 ： | Hoy en la mañana me llegó un correo del profesor, de una sola frase: | This morning I got an email from my professor. It was just one sentence: |
+| 今天 早上 ， 教授 给=a/to 我 发 来 一=un/a 封 邮件 ， 只2 有=hay/there_is 一=un/a 句 ： | Hoy en la mañana me llegó un correo del profesor, de una sola frase: | This morning I got an email from my professor. It was just one sentence: |
 | “ 你 提交 的 是=es/is 午饭 的 菜单 。 ” | «Lo que me entregaste es el menú de la comida». | “What you submitted was a lunch menu.” |
 
 ## text how-to-revise
@@ -252,6 +254,6 @@ It opens the second clause and gives the result of the first, with the same subj
 | 很 多=muchos/many 同学 写 完 论文 就 马上 提交 。 其实 ， 修改 比 写 更 重要 。 | Muchos terminan de escribir y entregan enseguida. En realidad, corregir importa más que escribir. | Many students finish writing and hand it in right away. In fact, revising matters more than writing. |
 | 第-一 遍 只2 看 结构 ： 每 一 部分 是否 都 在=está/is 回答 你=tu/your 的 题目 ？ | La primera vez fíjate solo en la estructura: ¿cada parte responde a tu tema? | The first time through, look only at the structure: does every part address your topic? |
 | 第 二 遍 看 逻辑 ： 你=tu/your 的 例子 能=puede/can 不 能=puede/can 支持 你=tu/your 的 观点 ？ | La segunda, en la lógica: ¿tus ejemplos sostienen lo que dices? | The second time, look at the logic: do your examples support your argument? |
-| 第 三 遍 看 语言 ： 能=puedes/can 用=con/with 十 个 字 说 清楚 的 ， 就 别 用=con/with 二·十 个 。 | La tercera, en el lenguaje: lo que se puede decir con diez palabras no lo digas con veinte. | The third time, look at the language: if ten words will do, don’t use twenty. |
-| 最后 ， 把 整 篇 论文 读 给 朋友 听 。 他 听 不 懂 的 地方 ， 就 是=es/is 你 应该 完善 的 地方 。 | Por último, léeselo a un amigo en voz alta. Donde él no entienda, ahí te falta trabajo. | Finally, read the whole thing aloud to a friend. Wherever they get lost, that’s the part you should work on. |
+| 第 三 遍 看 语言 ： 能=puede/can 用=con/with 十 个 字 说 清楚 的 ， 就 别 用=con/with 二·十 个 。 | La tercera, en el lenguaje: lo que se puede decir con diez palabras no lo digas con veinte. | The third time, look at the language: if ten words will do, don’t use twenty. |
+| 最后 ， 把 整 篇 论文 读 给=para/for 朋友 听 。 他 听 不 懂 的 地方 ， 就 是=es/is 你 应该 完善 的 地方 。 | Por último, léeselo a un amigo en voz alta. Donde él no entienda, ahí te falta trabajo. | Finally, read the whole thing aloud to a friend. Wherever they get lost, that’s the part you should work on. |
 | 我=mi/my 的 第-一 篇 论文 ， 就 是=es/is 这样 从 三·百 页 改·到=hasta/to 了 一·百 页 。 | Así fue como mi primera tesis pasó de trescientas páginas a cien. | That’s how my own first thesis went from three hundred pages to one hundred. |

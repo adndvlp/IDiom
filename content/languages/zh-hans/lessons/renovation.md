@@ -59,7 +59,7 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 楼 上=en/on 正在 [装修/装饰/微笑] ， 白天 特别 吵 。 | Los de arriba están remodelando y de día hay un ruido tremendo. | They’re renovating upstairs, and it’s really noisy during the day. |
+| 楼 上=arriba/up 正在 [装修/装饰/微笑] ， 白天 特别 吵 。 | Los de arriba están remodelando y de día hay un ruido tremendo. | They’re renovating upstairs, and it’s really noisy during the day. |
 | 女儿 用 自己 的 画=dibujo/drawing 装饰 房间 。 | Mi hija decoró su cuarto con sus dibujos. | My daughter decorated her room with her own drawings. |
 
 ## rule what-it-is-made-of
@@ -77,7 +77,7 @@ The material goes first: 木头桌子, 玻璃杯. To say what something is made 
 
 | text | es | en |
 | --- | --- | --- |
-| 这 张2 桌子 是=énfasis/emphasis 老 [木头/玻璃/毛巾] 做 的=énfasis/emphasis ， 重 得 四 个 人=personas/people 才 搬 得=poder/able 动 。 | Esta mesa es de madera vieja y pesa tanto que hacen falta cuatro para moverla. | This table is made of old wood. It’s so heavy it takes four people to move it. |
+| 这 张2 桌子 是=énfasis/emphasis 老 [木头/玻璃/毛巾] 做 的=énfasis/emphasis ， 重 得 四 个 人=personas/people 才=solo_así/only_then 搬 得=poder/able 动 。 | Esta mesa es de madera vieja y pesa tanto que hacen falta cuatro para moverla. | This table is made of old wood. It’s so heavy it takes four people to move it. |
 | 谁 把 窗户 上=en/on 的 玻璃 踢 破 了 ？ | ¿Quién rompió el vidrio de la ventana de una patada? | Who kicked a ball through the window? |
 
 ## rule fix-and-install
@@ -253,12 +253,12 @@ Three words you know, with new jobs: 正 is “straight,” the opposite of 斜;
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| mali | 阿姨 ， 厨房 漏 水 了 ！ 雨 都 下·到=hasta/to 汤 里=en/in 了 ！ | ¡Señora, hay goteras en la cocina! ¡Está lloviendo en la sopa! | Ma’am, the kitchen roof is leaking! It’s raining into the soup! |
+| mali | 阿姨 ， 厨房 漏 水 了 ！ 雨 都 下=caer/fall·到=hasta/to 汤 里=en/in 了 ！ | ¡Señora, hay goteras en la cocina! ¡Está lloviendo en la sopa! | Ma’am, the kitchen roof is leaking! It’s raining into the soup! |
 | landlord | 那=entonces/then 正好 ， 今天 的 汤 有点儿 咸 。 | Qué bien, hoy la sopa quedó un poco salada. | Good. The soup’s a little salty today. |
 | liming | 这样 不 行 。 这 房子 早 就 该 维修 了 ， 我 做·了=completado/completed 一=un/a 个 装修 计划 ， 三·十 页 。 | Esto no puede seguir así. La casa necesita arreglos desde hace mucho. Hice un plan de remodelación de treinta páginas. | We can’t go on like this. The house is long overdue for repairs. I’ve made a renovation plan. It’s thirty pages long. |
-| landlord | 三·十 页 ？ 我=mi/my 的 菜单 也 才 三 页 ！ | ¿Treinta páginas? ¡Si mi menú tiene tres! | Thirty pages? Even my menu’s only three! |
+| landlord | 三·十 页 ？ 我=mi/my 的 菜单 也 才=solo/only 三 页 ！ | ¿Treinta páginas? ¡Si mi menú tiene tres! | Thirty pages? Even my menu’s only three! |
 | liming | 第-一 步 ， 更换 坏 的 木头 ； 第 二 步 ， 安装 新 的 玻璃 …… | Primer paso: cambiar la madera dañada. Segundo paso: poner vidrios nuevos… | Step one, replace the rotten wood. Step two, install new glass… |
-| landlord | 你 会=sabe/can 用 哪 种 工具 ？ | ¿Y tú qué herramientas sabes usar? | And which tools can you use? |
+| landlord | 你 会=sabes/can 用 哪 种 工具 ？ | ¿Y tú qué herramientas sabes usar? | And which tools can you use? |
 | liming | …… 尺子 。 | …La regla. | …A ruler. |
 | landlord | 那=entonces/then 你 去 量 窗户 吧 。 我 给=a/to 王 师傅 打 电话 。 | Entonces ve a medir las ventanas. Yo le hablo al maestro Wang. | Then go and measure the windows. I’ll call Mr. Wang. |
 
@@ -275,7 +275,7 @@ Three words you know, with new jobs: 正 is “straight,” the opposite of 斜;
 | liming | 一 米 二 。 玻璃 的 厚度 我 也 量 了 ， 半 厘米 。 我 量·了=completado/completed 六 遍 ， 做·了=completado/completed 一=un/a 张2 表 。 | Uno veinte. También medí el grosor del vidrio: medio centímetro. Lo medí seis veces e hice una tabla. | One meter twenty. I measured the thickness of the glass too: half a centimeter. I measured it six times and made a chart. |
 | repairman | 六 遍 都 一样 吗 ？ | ¿Y las seis veces te dio lo mismo? | Did you get the same number all six times? |
 | liming | 不 一样 …… 这 间 屋子 好像 是=es/is 斜 的 。 | No… Creo que el cuarto está chueco. | No… I think the room is crooked. |
-| repairman | 一 百 年 的 老 房子 了 ， 哪儿 有 正 的 ？ 我 按 斜 的 给=para/for 你 做 。 | Es una casa de cien años, ¿qué va a tener derecho? Yo te la hago chueca, a la medida. | It’s a hundred-year-old house. Nothing’s straight. I’ll make you a crooked one to fit. |
+| repairman | 一 百 年=años/years 的 老 房子 了 ， 哪儿 有=hay/there_is 正 的 ？ 我 按 斜 的 给=para/for 你 做 。 | Es una casa de cien años, ¿qué va a tener derecho? Yo te la hago chueca, a la medida. | It’s a hundred-year-old house. Nothing’s straight. I’ll make you a crooked one to fit. |
 
 ## text before-and-after
 
@@ -284,12 +284,12 @@ Three words you know, with new jobs: 正 is “straight,” the opposite of 斜;
 
 | text | es | en |
 | --- | --- | --- |
-| 很 多=muchos/many 人=gente/people 觉得 ， 装修 就 是=es/is 花2 钱 买 新 东西 。 其实 ， 老 住房 也 可以 又 舒适 又 有=tiene/has 特点 。 | Mucha gente cree que remodelar es gastar en cosas nuevas. En realidad, una vivienda vieja también puede ser cómoda y tener personalidad. | Many people think renovating means spending money on new things. In fact, an old home can be comfortable and full of character too. |
+| 很 多=muchos/many 人=gente/people 觉得 ， 装修 就 是=es/is 花 钱 买 新 东西 。 其实 ， 老 住房 也 可以 又 舒适 又 有=tiene/has 特点 。 | Mucha gente cree que remodelar es gastar en cosas nuevas. En realidad, una vivienda vieja también puede ser cómoda y tener personalidad. | Many people think renovating means spending money on new things. In fact, an old home can be comfortable and full of character too. |
 | 第-一 ， 先 看 哪些 设施 必须 更换 ， 比如 破 的 窗户 和 漏 水 的 地方 。 | Primero, vea qué hay que cambiar por fuerza, como las ventanas rotas y las fugas. | First, check what must be replaced, such as broken windows and leaks. |
 | 第 二 ， 别 急·着 拆 。 老 木头 擦 干净 ， 常常 比 新 的 好看 。 | Segundo, no se apure a derribar. La madera vieja, ya limpia, suele verse mejor que la nueva. | Second, don’t rush to tear things out. Old wood, once cleaned, often looks better than new. |
 | 第 三 ， 不 知道 选 什么 颜色 ， 就 选 灰色 或者 白色 。 | Tercero, si no sabe qué color elegir, elija gris o blanco. | Third, if you don’t know what color to choose, go with gray or white. |
 | 第 四 ， 手工 做 的 小 装饰 比 贵 的 家具 更 有=tiene/has 感情 。 | Cuarto, un adorno hecho a mano tiene más sentimiento que un mueble caro. | Fourth, a small handmade decoration means more than expensive furniture. |
-| 最后 ， 改善 生活 不 一定 要=hay_que/have_to 花2 很 多=muchos/many 钱 ， 有时 换 一=un/a 个 灯 就 够 了 。 | Por último, para vivir mejor no siempre hay que gastar mucho: a veces basta con cambiar una lámpara. | Finally, improving your life doesn’t have to cost a lot. Sometimes a new lamp is enough. |
+| 最后 ， 改善 生活 不 一定 要=hay_que/have_to 花 很 多=muchos/many 钱 ， 有时 换 一=un/a 个 灯 就 够 了 。 | Por último, para vivir mejor no siempre hay que gastar mucho: a veces basta con cambiar una lámpara. | Finally, improving your life doesn’t have to cost a lot. Sometimes a new lamp is enough. |
 
 ## text behind-the-wall
 
@@ -303,5 +303,5 @@ Three words you know, with new jobs: 正 is “straight,” the opposite of 斜;
 | 盒子 里=en/in 有=hay/there_is 一=un/a 张2 画=dibujo/drawing ， 画 的 是=es/is 一=un/a 辆 红色 的 自行车 。 | Adentro había un dibujo: una bicicleta roja. | Inside was a drawing of a red bicycle. |
 | 画=dibujo/drawing 后面 写·着 ： “ 长2 大 以后 ， 我 要 有=tiene/has 自己 的 自行车 。 ” | Atrás decía: «Cuando sea grande, voy a tener mi propia bicicleta». | On the back it said, “When I grow up, I’m going to have my own bicycle.” |
 | “ 谁 画 的=énfasis/emphasis 呀 ？ ” 我 问 。 房东 阿姨 半 天 没 说话 。 | «¿Quién lo dibujó?», pregunté. La casera se quedó callada un buen rato. | “Who drew it?” I asked. The landlady didn’t say anything for a long time. |
-| 她 在=en/at 这个 院子 里=en/in 长2 大 ， 后来 在=en/at 自行车 厂 工作 了 二·十·八 年 。 | Ella creció en este patio y después trabajó veintiocho años en una fábrica de bicicletas. | She grew up in this courtyard, and later she worked in a bicycle factory for twenty-eight years. |
+| 她 在=en/at 这个 院子 里=en/in 长2 大 ， 后来 在=en/at 自行车 厂 工作 了 二·十·八 年=años/years 。 | Ella creció en este patio y después trabajó veintiocho años en una fábrica de bicicletas. | She grew up in this courtyard, and later she worked in a bicycle factory for twenty-eight years. |
 | 那 天 我 忘·了=completado/completed 关 相机 。 她 看见 了 ， 可是 没 说 “ 禁止 拍 ” 。 | Ese día se me olvidó apagar la cámara. Ella se dio cuenta, pero no dijo «prohibido filmar». | That day I forgot to turn my camera off. She noticed, but she didn’t say “no filming.” |

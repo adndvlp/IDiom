@@ -59,9 +59,10 @@ Four ways to stop going to work. 辞职 is your own decision; 失业 happens to 
 
 | text | es | en |
 | --- | --- | --- |
-| 爷爷 [退休/失业/实习] 二·十 年 了 ， 可是 比 我 还=además/also 忙 。 | Mi abuelo lleva veinte años jubilado y está más ocupado que yo. | My grandfather’s been retired for twenty years, and he’s busier than I am. |
+| 爷爷 [退休/失业/实习] 二·十 年=años/years 了 ， 可是 比 我 还=aún/even 忙 。 | Mi abuelo lleva veinte años jubilado y está más ocupado que yo. | My grandfather’s been retired for twenty years, and he’s busier than I am. |
 | 工厂 关 了 以后 ， 三·百 人=personas/people 失业 。 | Al cerrar la fábrica, trescientas personas se quedaron sin empleo. | When the factory closed, three hundred people lost their jobs. |
 | 离职 以前 ， 请 把 电脑 还2 给=a/to 公司 。 | Antes de dejar el puesto, devuelva la computadora a la empresa. | Before you leave, please return your computer to the company. |
+| 她 离职 那 天=día/day ， 最 坚强 的 经理 也 哭 了 。 | El día que ella dejó la empresa, hasta el gerente más fuerte lloró. | The day she left the company, even the toughest manager cried. |
 
 ## rule making-up-your-mind
 
@@ -98,7 +99,7 @@ Four ways to stop going to work. 辞职 is your own decision; 失业 happens to 
 | --- | --- | --- |
 | 这 张2 椅子 [承受/维持/挣] 不 了 两 个 人=personas/people 。 | Esta silla no aguanta a dos personas. | This chair can’t hold two people. |
 | 她 很 坚强 ， 从来 不 在=en/at 别人 面前 哭 。 | Es fuerte, nunca llora delante de los demás. | She’s strong. She never cries in front of other people. |
-| 这 一点儿=un_poco/a_bit 钱 只2 能=puedes/can 维持 一=un/a 个 月 的 生活 。 | Con este poco dinero solo se puede vivir un mes. | This bit of money will only cover a month’s living expenses. |
+| 这 一点儿=un_poco/a_bit 钱 只2 能=puede/can 维持 一=un/a 个 月 的 生活 。 | Con este poco dinero solo se puede vivir un mes. | This bit of money will only cover a month’s living expenses. |
 
 ## rule earning-and-losing
 
@@ -133,7 +134,7 @@ Four ways to stop going to work. 辞职 is your own decision; 失业 happens to 
 
 | text | es | en |
 | --- | --- | --- |
-| 住·了=completado/completed 十 年 ， 真 舍不得 这 个 院子 。 | Diez años viviendo aquí… qué pena me da dejar este patio. | After ten years here, I really hate to leave this courtyard. |
+| 住·了=completado/completed 十 年=años/years ， 真 舍不得 这 个 院子 。 | Diez años viviendo aquí… qué pena me da dejar este patio. | After ten years here, I really hate to leave this courtyard. |
 | 奶奶 [舍不得/的确/根本] 穿 那 件 新 毛衣 。 | A mi abuela le da pena estrenar ese suéter. | Grandma can’t bring herself to wear that new sweater. |
 | 他 给=para/for 孩子 买 书 很 舍得 花 钱 。 | Para comprarle libros a su hijo no repara en gastos. | He doesn’t mind spending money on books for his kid. |
 
@@ -156,6 +157,8 @@ Four office words. A boss 批 a request: approves and signs it. 转告 is passin
 | 请 您 转告 他 ， 会议 推迟 到=hasta/to 周 五 。 | Dígale de mi parte que la reunión se pasa al viernes, por favor. | Please let him know that the meeting’s been moved to Friday. |
 | 公司 提供 交通 和 住宿 。 | La empresa cubre transporte y alojamiento. | The company covers transport and lodging. |
 | 忙碌 的 一=un/a 天=día/day 终于 结束 了 。 | Por fin terminó un día ajetreado. | A busy day was finally over. |
+| 有=hay/there_is 住宿 的 工作 不 多=muchos/many ， 她 决定 试·一·试 。 | No hay muchos trabajos con alojamiento, así que decidió probar. | There aren’t many jobs that come with lodging, so she decided to give it a try. |
+| 忙碌 的 时候 想=quiero/want_to 休息 ， 休息 的 时候 又 想=quiero/want_to 工作 。 | Cuando estoy ocupado quiero descansar, y cuando descanso quiero trabajar. | When I’m busy I want to rest, and when I’m resting I want to work. |
 
 ## rule anyway
 
@@ -173,7 +176,7 @@ Four office words. A boss 批 a request: approves and signs it. 转告 is passin
 | text | es | en |
 | --- | --- | --- |
 | 不 用 着急 ， [反正/的确/亲自] 已经 迟到 了 。 | No hay prisa, de todos modos ya vamos tarde. | No need to rush. We’re late anyway. |
-| 你们 去 吧 ， 反正 我 在=está/is 家=casa/home 也 没=no_tener/not_have 事 。 | Vayan ustedes, yo me quedo; total, no tengo nada que hacer. | You go ahead. I’ll mind things here; I’ve nothing on anyway. |
+| 你们 去 吧 ， 反正 我 在=en/at 家=casa/home 也=tampoco/either 没=no_tener/not_have 事 。 | Vayan ustedes, yo me quedo; total, no tengo nada que hacer. | You go ahead. I’ll mind things here; I’ve nothing on anyway. |
 
 ## rule not-in-the-least
 
@@ -218,14 +221,14 @@ It confirms what someone said or thought: yes, that’s so. Mind the reading: he
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| liming | 经理 ， 这 是=es/is 我 的 辞职 信 。 | Jefe, esta es mi carta de renuncia. | Sir, this is my letter of resignation. |
+| liming | 经理 ， 这 是=es/is 我=mi/my 的 辞职 信 。 | Jefe, esta es mi carta de renuncia. | Sir, this is my letter of resignation. |
 | boss | 只2 有=hay/there_is 三 句 ？ 你 下=tomar/make 决心 了 吗 ？ | ¿Solo tres frases? ¿Estás decidido? | Only three sentences? Have you really made up your mind? |
-| liming | 我 犹豫 了 三 个 月=mes/month ， 上 个 星期 ， 半夜 三 点 ， 终于 想 明白 了 。 | Lo dudé tres meses. La semana pasada, a las tres de la madrugada, por fin lo vi claro. | I went back and forth for three months. Last week, at three in the morning, it finally became clear. |
-| boss | 是=es/is 因为 工资 ， 还是 因为 咖啡 和 我 的 电脑 ？ | ¿Es por el sueldo, o por lo del café y mi computadora? | Is it the pay, or the coffee and my computer? |
+| liming | 我 犹豫 了 三 个 月=meses/months ， 上=pasado/last 个 星期 ， 半夜 三 点 ， 终于 想=pensar/think 明白 了 。 | Lo dudé tres meses. La semana pasada, a las tres de la madrugada, por fin lo vi claro. | I went back and forth for three months. Last week, at three in the morning, it finally became clear. |
+| boss | 是=es/is 因为 工资 ， 还是 因为 咖啡 和 我=mi/my 的 电脑 ？ | ¿Es por el sueldo, o por lo del café y mi computadora? | Is it the pay, or the coffee and my computer? |
 | liming | 都 不 是=es/is 。 我 想 自己 做 一=un/a 种 手机 ， 给=a/to 老人 用 。 | Ninguna de las dos. Quiero hacer un teléfono para personas mayores. | Neither. I want to make a phone for older people. |
 | boss | 做 手机 ？ 会=futuro/will 亏 钱 的 。 | ¿Teléfonos? Vas a perder dinero. | Phones? You’ll lose money. |
-| liming | 的确 有=hay/there_is 可能 。 反正 我 现在 也 没有=no_tener/not_have 多少 钱 。 | Es verdad, puede ser. Total, tampoco es que ahora tenga mucho. | True, I might. I don’t have much now anyway. |
-| boss | …… 这样 的 信 我 也 写·过 一=un/a 封 。 放=meter/put_in 了 十·五 年 ， 舍不得 扔 。 | …Yo también escribí una carta así. Lleva quince años guardada; no he sido capaz de tirarla. | …I wrote a letter like this once too. I’ve kept it for fifteen years. Couldn’t bring myself to throw it out. |
+| liming | 的确 有=hay/there_is 可能 。 反正 我 现在 也=tampoco/either 没有=no_tener/not_have 多少 钱 。 | Es verdad, puede ser. Total, tampoco es que ahora tenga mucho. | True, I might. I don’t have much now anyway. |
+| boss | …… 这样 的 信 我 也 写·过 一=un/a 封 。 放=meter/put_in 了 十·五 年=años/years ， 舍不得 扔 。 | …Yo también escribí una carta así. Lleva quince años guardada; no he sido capaz de tirarla. | …I wrote a letter like this once too. I’ve kept it for fifteen years. Couldn’t bring myself to throw it out. |
 | liming | 那=entonces/then 您 …… | Entonces, usted… | So you… |
 | boss | 我 批2 了 。 快 走 吧 ， 别 等 我 后悔 。 | Aprobada. Anda, vete antes de que me arrepienta. | Approved. Go on, get out of here before I change my mind. |
 
@@ -239,9 +242,9 @@ It confirms what someone said or thought: yes, that’s so. Mind the reading: he
 | 爸爸 、 妈妈 ： 我 辞职 了 。 别 担心 ， 不 是=es/is 失业 ， 是=es/is 我 自己 的 决定 。 | Papá, mamá: renuncié. No se preocupen, no me despidieron, fue decisión mía. | Dad, Mom: I’ve quit my job. Don’t worry, I wasn’t let go. It was my own decision. |
 | 你们 可能 会=futuro/will 问 ， 这么 稳定 的 工作 ， 我 怎么=por_qué/how_come 舍得 放弃 。 | Se preguntarán cómo pude dejar un trabajo tan estable. | You may ask how I could give up such a stable job. |
 | 其实 我 很 舍不得 ， 舍不得 同事 们 ， 也 舍不得 食堂 的 面2 。 | La verdad es que me da mucha pena: por mis compañeros y por los tallarines del comedor. | Honestly, I hate to leave: I’ll miss my coworkers, and I’ll miss the cafeteria noodles. |
-| 可是 每 次 教 奶奶 用 手机 ， 我 都 觉得 ， 不 是=es/is 她 学 不 会 ， 是=es/is 做 手机 的 人=personas/people 根本 没 想·到=lograr/manage 她 。 | Pero cada vez que le enseño a mi abuela a usar el celular pienso que no es que ella no aprenda: es que quienes lo hicieron nunca pensaron en ella. | But every time I teach Grandma to use her phone, I think: it isn’t that she can’t learn. It’s that the people who made it never thought about her at all. |
-| 我 的 存款 能=puedes/can 维持 半 年 。 半 年 以后 要是 还=todavía/still 不 行 ， 我 就 再 找 工作 。 | Mis ahorros dan para medio año. Si para entonces no funciona, busco otro trabajo. | My savings will last six months. If it still isn’t working by then, I’ll look for another job. |
-| 请 转告 奶奶 ： 她 是=es/is 我们 的 第-一 个 客户 。 | Díganle a mi abuela que ella es nuestra primera clienta. | Please tell Grandma she’s our first customer. |
+| 可是 每 次 教 奶奶 用 手机 ， 我 都 觉得 ， 不 是=es/is 她 学 不 会 ， 是=es/is 做 手机 的 人=personas/people 根本 没 想=pensar/think·到 她 。 | Pero cada vez que le enseño a mi abuela a usar el celular pienso que no es que ella no aprenda: es que quienes lo hicieron nunca pensaron en ella. | But every time I teach Grandma to use her phone, I think: it isn’t that she can’t learn. It’s that the people who made it never thought about her at all. |
+| 我=mi/my 的 存款 能=puede/can 维持 半 年 。 半 年 以后 要是 还=todavía/still 不 行 ， 我 就 再 找 工作 。 | Mis ahorros dan para medio año. Si para entonces no funciona, busco otro trabajo. | My savings will last six months. If it still isn’t working by then, I’ll look for another job. |
+| 请 转告 奶奶 ： 她 是=es/is 我们=nuestro/our 的 第-一 个 客户 。 | Díganle a mi abuela que ella es nuestra primera clienta. | Please tell Grandma she’s our first customer. |
 | 妈妈 的 回复 只2 有=hay/there_is 一=un/a 句 ：“ 你 爸爸 的确 有点儿 生气 ， 可是 他 刚才 问 我 ， 那 种 手机 在=en/at 哪里 买 。 ” | La respuesta de mi mamá fue una sola frase: «Tu papá está algo enojado, es cierto, pero acaba de preguntarme dónde se compra ese teléfono». | Mom’s reply was just one sentence: “Your dad is a bit upset, it’s true, but he’s just asked me where you can buy one of those phones.” |
 
 ## text before-you-quit
@@ -251,9 +254,9 @@ It confirms what someone said or thought: yes, that’s so. Mind the reading: he
 
 | text | es | en |
 | --- | --- | --- |
-| 每 周 一 早上 ， 都 有=hay/there_is 很 多=muchos/many 人=personas/people 想 辞职 。 先 别 急 ， 问·问 自己 。 | Todos los lunes por la mañana hay mucha gente que quiere renunciar. Calma: antes, hazte unas preguntas. | Every Monday morning, lots of people want to quit. Not so fast. Ask yourself a few things first. |
+| 每 周 一 早上 ， 都 有=hay/there_is 很 多=muchos/many 人=gente/people 想 辞职 。 先 别 急 ， 问·问 自己 。 | Todos los lunes por la mañana hay mucha gente que quiere renunciar. Calma: antes, hazte unas preguntas. | Every Monday morning, lots of people want to quit. Not so fast. Ask yourself a few things first. |
 | 第-一 ， 我 是=es/is 不 喜欢 这 份 工作 ， 还是 只2 是=es/is 没 睡 好=bien/well ？ | Primera: ¿no me gusta este trabajo, o solo dormí mal? | One: do I dislike this job, or did I just sleep badly? |
-| 第 二 ， 没有=no_tener/not_have 工资 的 压力 ， 我 能=puede/can 承受 几 个 月=mes/month ？ | Segunda: ¿cuántos meses aguanto la presión de no tener sueldo? | Two: how many months can I bear the pressure of having no pay? |
-| 第 三 ， 要是 工资 多 一 倍 ， 我 还 想 走 吗 ？ 要是 不 想 ， 你 应该 找 经理 谈·谈 。 | Tercera: si me pagaran el doble, ¿seguiría queriendo irme? Si no, con quien hay que hablar es con el gerente. | Three: if my pay were doubled, would I still want to leave? If not, it’s your manager you should be talking to. |
+| 第 二 ， 没有=no_tener/not_have 工资 的 压力 ， 我 能=puedo/can 承受 几 个 月=meses/months ？ | Segunda: ¿cuántos meses aguanto la presión de no tener sueldo? | Two: how many months can I bear the pressure of having no pay? |
+| 第 三 ， 要是 工资 多 一 倍 ， 我 还 想 走 吗 ？ 要是 不 想=quieres/want_to ， 你 应该 找 经理 谈·谈 。 | Tercera: si me pagaran el doble, ¿seguiría queriendo irme? Si no, con quien hay que hablar es con el gerente. | Three: if my pay were doubled, would I still want to leave? If not, it’s your manager you should be talking to. |
 | 第 四 ， 离开 以后 ， 我 要=ir_a/going_to 去 哪儿 ？ | Cuarta: ¿y después, a dónde voy? | Four: once I leave, where am I going? |
-| 最后 ， 别 在=en/at 生气 的 时候 发 辞职 信 。 写·完 先 放=meter/put_in 一=un/a 个 晚上 。 第 二 天=día/day 早上 还 想 发 ， 那=entonces/then 才 是=es/is 决心 。 | Por último: no mandes la carta estando enojado. Escríbela y déjala reposar una noche. Si por la mañana sigues queriendo mandarla, eso ya es una decisión. | Finally, don’t send your resignation while you’re angry. Write it, then leave it overnight. If you still want to send it in the morning, that’s resolve. |
+| 最后 ， 别 在=en/at 生气 的 时候 发 辞职 信 。 写·完 先 放 一=un/a 个 晚上 。 第 二 天=día/day 早上 还 想 发 ， 那=entonces/then 才=solo_así/only_then 是=es/is 决心 。 | Por último: no mandes la carta estando enojado. Escríbela y déjala reposar una noche. Si por la mañana sigues queriendo mandarla, eso ya es una decisión. | Finally, don’t send your resignation while you’re angry. Write it, then leave it overnight. If you still want to send it in the morning, that’s resolve. |

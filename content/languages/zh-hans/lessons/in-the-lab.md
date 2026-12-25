@@ -59,7 +59,7 @@ They sound almost the same. 实验 (shíyàn) checks an idea under controlled co
 | text | es | en |
 | --- | --- | --- |
 | 今天 的 [实验/结论/数据] 需要 三 个 小时 。 | El experimento de hoy lleva tres horas. | Today’s experiment takes three hours. |
-| 这 种 新 药 还=todavía/still 在=está/is 试验 ， 不 能=puedes/can 随便 用 。 | Esta nueva medicina todavía está a prueba, no se puede usar así nomás. | This new drug is still being tested. It can’t just be used freely. |
+| 这 种 新 药 还=todavía/still 在=está/is 试验 ， 不 能=puede/can 随便 用 。 | Esta nueva medicina todavía está a prueba, no se puede usar así nomás. | This new drug is still being tested. It can’t just be used freely. |
 | 她 每 天 在=en/at 实验室 待·到=hasta/to 晚上 十 点 。 | Todos los días se queda en el laboratorio hasta las diez de la noche. | She stays in the lab until ten every night. |
 
 ## rule physics-and-chemistry
@@ -77,8 +77,8 @@ Along with 数学 and 生物, these are the science subjects at school. In China
 
 | text | es | en |
 | --- | --- | --- |
-| 水 变成 冰 是=es/is [物理/化学/数学] 变化 ， 纸 着2 火 是=es/is 化学 变化 。 | Que el agua se haga hielo es un cambio físico; que el papel arda, un cambio químico. | Water turning to ice is a physical change. Paper burning is a chemical change. |
-| 高中 时 我 最 怕 物理 ， 没 想·到=lograr/manage 女儿 当·了=completado/completed 物理 老师 。 | En la prepa lo que más temía era la física, y resulta que mi hija es maestra de física. | In high school, physics was what I dreaded most, and now my daughter’s a physics teacher. |
+| 水 变成 冰 是=es/is [物理/化学/数学] 变化 ， 纸 着火 是=es/is 化学 变化 。 | Que el agua se haga hielo es un cambio físico; que el papel arda, un cambio químico. | Water turning to ice is a physical change. Paper burning is a chemical change. |
+| 高中 时 我 最 怕 物理 ， 没 想=pensar/think·到=lograr/manage 女儿 当·了=completado/completed 物理 老师 。 | En la prepa lo que más temía era la física, y resulta que mi hija es maestra de física. | In high school, physics was what I dreaded most, and now my daughter’s a physics teacher. |
 
 ## rule measuring-and-testing
 
@@ -96,7 +96,8 @@ Along with 数学 and 生物, these are the science subjects at school. In China
 | text | es | en |
 | --- | --- | --- |
 | 护士 每 天 早上 给=a/to 病人 [测/数2/念] 体温 。 | La enfermera les toma la temperatura a los pacientes cada mañana. | The nurse takes the patients’ temperatures every morning. |
-| 新 手机 要=hay_que/have_to 测试 几=unos/a_few 个 月 才 能=puede/can 卖 。 | Un celular nuevo se prueba varios meses antes de salir a la venta. | A new phone has to be tested for months before it can be sold. |
+| 新 手机 要=hay_que/have_to 测试 几=unos/a_few 个 月=meses/months 才=solo_así/only_then 能=puede/can 卖 。 | Un celular nuevo se prueba varios meses antes de salir a la venta. | A new phone has to be tested for months before it can be sold. |
+| 今天 测·了=completado/completed 三 次=veces/times ， 每 次 的 结果 都 不 一样 。 | Hoy lo medimos tres veces y cada vez dio algo distinto. | We measured it three times today, and each time the result was different. |
 
 ## rule how-did-it-react
 
@@ -113,7 +114,7 @@ It’s for chemicals and for people: 化学反应, 他没有反应. It’s also 
 
 | text | es | en |
 | --- | --- | --- |
-| 听·到=lograr/manage 这个 消息 ， 他 的 第-一 [反应/程序/用法] 是=es/is 不 相信 。 | Al oír la noticia, su primera reacción fue no creerla. | When he heard the news, his first reaction was not to believe it. |
+| 听·到=lograr/manage 这个 消息 ， 他=su/his 的 第-一 [反应/程序/用法] 是=es/is 不 相信 。 | Al oír la noticia, su primera reacción fue no creerla. | When he heard the news, his first reaction was not to believe it. |
 | 这 两 种 东西 放·在=en/at 一起 ， 会=futuro/will 发生 什么 反应 ？ | ¿Qué reacción se produce si juntas estas dos sustancias? | What reaction do you get if you put these two things together? |
 
 ## rule write-it-down
@@ -133,7 +134,7 @@ It’s for chemicals and for people: 化学反应, 他没有反应. It’s also 
 | --- | --- | --- |
 | 每 十 分钟 [记录/操作/重复] 一=un/a 次 温度 。 | Anota la temperatura cada diez minutos. | Record the temperature every ten minutes. |
 | 没有=no_hay/there_isn’t 数据 ， 谁 也=ni/even 不 会=futuro/will 相信 你=tu/your 的 观点 。 | Sin datos nadie va a creer lo que sostienes. | Without data, no one will believe your argument. |
-| 我 统计 了 一下 ： 这个 月 我们 开 了 四·十 次 会 。 | Saqué la cuenta: este mes tuvimos cuarenta juntas. | I worked it out: we’ve had forty meetings this month. |
+| 我 统计 了 一下 ： 这个 月 我们 开 了 四·十 次=veces/times 会2 。 | Saqué la cuenta: este mes tuvimos cuarenta juntas. | I worked it out: we’ve had forty meetings this month. |
 
 ## rule doing-the-math
 
@@ -152,7 +153,7 @@ It’s for chemicals and for people: 化学反应, 他没有反应. It’s also 
 | --- | --- | --- |
 | 请 [计算/念/参考] 一下 这 两 个 城市 之间 的 距离 。 | Calcula la distancia entre estas dos ciudades. | Calculate the distance between these two cities. |
 | 他 大学 学 的 是=es/is 计算机 专业 。 | En la universidad estudió Informática. | He majored in computer science in college. |
-| 第-一 台 计算机 比 我=mi/my 的 房间 还=además/also 大 。 | La primera computadora era más grande que mi cuarto. | The first computer was bigger than my room. |
+| 第-一 台 计算机 比 我=mi/my 的 房间 还=aún/even 大 。 | La primera computadora era más grande que mi cuarto. | The first computer was bigger than my room. |
 
 ## rule step-by-step-procedure
 
@@ -170,7 +171,7 @@ It’s for chemicals and for people: 化学反应, 他没有反应. It’s also 
 | text | es | en |
 | --- | --- | --- |
 | 这 台 洗衣机 [操作/表达/熬夜] 起来=al/when 很 简单 。 | Esta lavadora es muy fácil de manejar. | This washing machine is very easy to operate. |
-| 每 一 步 都 要=hay_que/have_to 按照 程序 做 ， 顺序 不 能=puedes/can 错 。 | Hay que seguir el procedimiento paso a paso, sin equivocarse de orden. | Every step has to follow the procedure, in the right order. |
+| 每 一 步 都 要=hay_que/have_to 按照 程序 做 ， 顺序 不 能=puede/can 错 。 | Hay que seguir el procedimiento paso a paso, sin equivocarse de orden. | Every step has to follow the procedure, in the right order. |
 | 她 十 岁 就 会=sabe/can 写 程序 了 。 | A los diez años ya sabía programar. | She could already write programs at ten. |
 
 ## rule careful-and-steady
@@ -208,7 +209,7 @@ It shows what a judgment is based on: 从数据来看, “judging from the data.
 | text | es | en |
 | --- | --- | --- |
 | [从/向/把] 数据 来=para/to 看 ， 今年 夏天 比 去年 热 得 多=más/more 。 | Según los datos, este verano es mucho más caluroso que el anterior. | Judging from the data, this summer is much hotter than last summer. |
-| 从 现在 的 情况 来=para/to 看 ， 实验 下 个 月 能=puede/can 结束 。 | Tal como van las cosas, el experimento puede terminar el mes que entra. | The way things look now, the experiment could be finished next month. |
+| 从 现在 的 情况 来=para/to 看 ， 实验 下=próximo/next 个 月 能=puede/can 结束 。 | Tal como van las cosas, el experimento puede terminar el mes que entra. | The way things look now, the experiment could be finished next month. |
 
 ## rule it-just-goes-to-show
 
@@ -267,8 +268,8 @@ It introduces the conclusion you draw from what’s just been said, and it opens
 | text | es | en |
 | --- | --- | --- |
 | 进入 实验室 以前 ， 请 先 读 完 这些 规则 。 | Antes de entrar al laboratorio, lea estas reglas completas. | Please read all of these rules before entering the lab. |
-| 一 、 老师 不 在 的 时候 ， 不 要=hay_que/have_to 自己 做 化学 实验 。 | 1. No haga experimentos de química si no está el profesor. | 1. Don’t do chemistry experiments when the teacher isn’t there. |
-| 二 、 数据 要=hay_que/have_to 当时 记录 ， 不 要=hay_que/have_to 回 家=casa/home 再=luego/then 想 。 | 2. Los datos se anotan en el momento, no de memoria en su casa. | 2. Write down data on the spot, not from memory at home. |
+| 一 、 老师 不 在 的 时候 ， 不要 自己 做 化学 实验 。 | 1. No haga experimentos de química si no está el profesor. | 1. Don’t do chemistry experiments when the teacher isn’t there. |
+| 二 、 数据 要=hay_que/have_to 当时 记录 ， 不要 回 家=casa/home 再=luego/then 想 。 | 2. Los datos se anotan en el momento, no de memoria en su casa. | 2. Write down data on the spot, not from memory at home. |
 | 三 、 结果 跟 理论 不同 时 ， 先 检查 程序 ， 再=luego/then 检查 理论 。 | 3. Si el resultado no coincide con la teoría, revise primero el procedimiento y después la teoría. | 3. If your result doesn’t match the theory, check your procedure first, then the theory. |
-| 四 、 冰箱 里=en/in 的 东西 不 能=puedes/can 吃 。 上 个 月 有=hay/there_is 人=gente/people 试·过 ， 他 现在 很 谨慎 。 | 4. Lo que hay en el refri no se come. El mes pasado alguien lo intentó; ahora es muy prudente. | 4. Do not eat what’s in the fridge. Someone tried last month. He’s very cautious now. |
-| 五 、 实验 失败 没 关系 。 没有=no_hay/there_isn’t 记录 ， 才 是=es/is 真正 的 失败 。 | 5. Que un experimento fracase no importa. El verdadero fracaso es no anotarlo. | 5. It’s fine if an experiment fails. The real failure is not writing it down. |
+| 四 、 冰箱 里=en/in 的 东西 不 能=puede/can 吃 。 上=pasado/last 个 月 有=hay/there_is 人=gente/people 试·过 ， 他 现在 很 谨慎 。 | 4. Lo que hay en el refri no se come. El mes pasado alguien lo intentó; ahora es muy prudente. | 4. Do not eat what’s in the fridge. Someone tried last month. He’s very cautious now. |
+| 五 、 实验 失败 没 关系 。 没有=no_hay/there_isn’t 记录 ， 才=solo_así/only_then 是=es/is 真正 的 失败 。 | 5. Que un experimento fracase no importa. El verdadero fracaso es no anotarlo. | 5. It’s fine if an experiment fails. The real failure is not writing it down. |

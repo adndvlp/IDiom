@@ -60,7 +60,7 @@ A 机器 is any machine; if it looks a bit like a person or does a person’s jo
 | --- | --- | --- |
 | 这 台 [机器/系统/产品] 又 坏 了 。 | Esta máquina se volvió a descomponer. | This machine’s broken again. |
 | 那 家=unidad/unit 饭馆 用 机器人 送 菜 。 | En ese restaurante los platos los lleva un robot. | That restaurant uses robots to bring out the food. |
-| 人工 智能 会=sabe/can 写 信 ， 可是 不 会=sabe/can 想 家=casa/home 。 | La inteligencia artificial sabe escribir cartas, pero no sabe extrañar su casa. | Artificial intelligence can write letters, but it can’t miss home. |
+| 人工 智能 会=sabe/can 写 信 ， 可是 不 会=sabe/can 想=extrañar/miss 家=casa/home 。 | La inteligencia artificial sabe escribir cartas, pero no sabe extrañar su casa. | Artificial intelligence can write letters, but it can’t miss home. |
 | 这 个 智能 手表 能=puede/can 告诉 你 睡 得 好 不 好 。 | Este reloj inteligente te dice si dormiste bien. | This smartwatch can tell you how well you slept. |
 
 ## rule from-idea-to-product
@@ -81,7 +81,9 @@ A 机器 is any machine; if it looks a bit like a person or does a person’s jo
 | 是=énfasis/emphasis 谁 [发明/更新/代替] 了 筷子 ？ | ¿Quién inventó los palillos? | Who invented chopsticks? |
 | 这 件 衣服 是=énfasis/emphasis 我 自己 设计 的=énfasis/emphasis 。 | Esta prenda la diseñé yo. | I designed this piece myself. |
 | 医院 正在 研制 一=un/a 种 新 药 。 | El hospital está desarrollando un nuevo medicamento. | The hospital is developing a new medicine. |
-| 公司 每 年 投入 很 多=más/more 资金 研发 新 产品 。 | La empresa invierte cada año muchos fondos en desarrollar productos nuevos. | Every year the company puts a lot of money into developing new products. |
+| 公司 每 年 投入 很 多=muchos/many 资金 研发 新 产品 。 | La empresa invierte cada año muchos fondos en desarrollar productos nuevos. | Every year the company puts a lot of money into developing new products. |
+| 这 种 药 从 研制 到=hasta/to 使用 ， 花·了=completado/completed 十 年=años/years 。 | Desde que se empezó a desarrollar esta medicina hasta que se usó pasaron diez años. | It took ten years for this medicine to go from development to use. |
+| 要是 没有=no_hay/there_isn’t 人=gente/people 发明 空调 ， 这 个 夏天 怎么 过2 ？ | Si nadie hubiera inventado el aire acondicionado, ¿cómo pasaríamos este verano? | If nobody had invented air conditioning, how would we get through this summer? |
 
 ## rule the-latest-equipment
 
@@ -99,8 +101,9 @@ A 机器 is any machine; if it looks a bit like a person or does a person’s jo
 | text | es | en |
 | --- | --- | --- |
 | 这 家=unidad/unit 医院 的 [设备/成本/人力] 很 先进 。 | Este hospital tiene un equipo muy avanzado. | This hospital has very advanced equipment. |
-| 系统 出 问题 了 ， 请 等2 一会儿 。 | Hay una falla en el sistema, espere un momento, por favor. | There’s a problem with the system. Please wait a moment. |
+| 系统 出 问题 了 ， 请 等 一会儿 。 | Hay una falla en el sistema, espere un momento, por favor. | There’s a problem with the system. Please wait a moment. |
 | 爷爷 说 ， 筷子 也 是=es/is 高科技 产品 。 | Mi abuelo dice que los palillos también son un producto de alta tecnología. | Grandpa says chopsticks are a high-tech product too. |
+| 这 家=unidad/unit 工厂 全 是=es/is 高科技 ， 可是 打扫 还=todavía/still 得2 用 人工 。 | Esta fábrica es pura alta tecnología, pero la limpieza todavía se hace a mano. | This factory is all high tech, but the cleaning still has to be done by hand. |
 
 ## rule getting-newer
 
@@ -117,9 +120,10 @@ A 机器 is any machine; if it looks a bit like a person or does a person’s jo
 
 | text | es | en |
 | --- | --- | --- |
-| 太阳 [升/签/投] 起来 了 。 | Salió el sol. | The sun has risen. |
-| 手机 正在 升级 ， 现在 不 能=puedes/can 用 。 | El teléfono se está actualizando, ahora no se puede usar. | The phone’s updating, so you can’t use it right now. |
+| 太阳 [升/签/投] 起来=arriba/up 了 。 | Salió el sol. | The sun has risen. |
+| 手机 正在 升级 ， 现在 不 能=puede/can 用 。 | El teléfono se está actualizando, ahora no se puede usar. | The phone’s updating, so you can’t use it right now. |
 | 这 个 网站 每 天 更新 。 | Esta página se actualiza todos los días. | This website is updated every day. |
+| 研发 团队 一直 工作·到=hasta/to 太阳 升·起来=arriba/up 。 | El equipo de desarrollo trabajó hasta que salió el sol. | The R&D team worked until the sun came up. |
 
 ## rule by-itself
 
@@ -136,9 +140,9 @@ A 机器 is any machine; if it looks a bit like a person or does a person’s jo
 
 | text | es | en |
 | --- | --- | --- |
-| 晚上 十 点 ， 灯 会=futuro/will [自动/亲自/毕竟] 关·上 。 | A las diez de la noche, las luces se apagan solas. | At ten at night, the lights turn off by themselves. |
+| 晚上 十 点 ， 灯 会=futuro/will [自动/亲自/毕竟] 关·上=cerrar/shut 。 | A las diez de la noche, las luces se apagan solas. | At ten at night, the lights turn off by themselves. |
 | 没有=no_hay/there_isn’t 牛奶 的话 ， 可以 用=con/with 豆浆 代替 。 | Si no hay leche, se puede usar leche de soya. | If there’s no milk, you can use soy milk instead. |
-| 谁 也 代替 不 了 妈妈 。 | A una madre nadie la puede sustituir. | Nobody can take a mother’s place. |
+| 谁 也=ni/even 代替 不 了 妈妈 。 | A una madre nadie la puede sustituir. | Nobody can take a mother’s place. |
 
 ## rule no-need-for-that
 
@@ -156,7 +160,7 @@ It’s 不用 with more feeling: “there’s no call for that,” sometimes wit
 | text | es | en |
 | --- | --- | --- |
 | 这么 小 的 事 ， [用不着/舍不得/进一步] 道歉 。 | Por algo tan pequeño no hace falta disculparse. | There’s no need to apologize over something so small. |
-| 我 自己 会=sabe/can 做 ， 用不着 你 教 。 | Sé hacerlo yo solo, no necesito que me enseñes. | I can do it myself. I don’t need you to show me. |
+| 我 自己 会=sé/can 做 ， 用不着 你 教 。 | Sé hacerlo yo solo, no necesito que me enseñes. | I can do it myself. I don’t need you to show me. |
 
 ## rule this-one-either-way
 
@@ -189,7 +193,7 @@ You name two opposite situations, and the answer is the same: it’s this one, f
 | meina | 是=es/is 不 是=es/is 没=no_tener/not_have 电 了 ？ | ¿No se habrá quedado sin batería? | Could it be out of battery? |
 | landlord | 不 是=es/is 。 猫 坐·在=en/at 它 上面 ， 它 不 敢 走 。 | No. Es que el gato se le sentó encima y no se atreve a moverse. | No. The cat’s sitting on it, and it doesn’t dare move. |
 | zhang | 这么 先进 的 机器 ， 也 怕 猫 ？ | ¿Una máquina tan avanzada y le tiene miedo al gato? | Such an advanced machine, and it’s afraid of a cat? |
-| landlord | 不然 怎么=por_qué/how_come 叫 “ 智能 ” 呢 ！ | ¡Por algo dicen que es inteligente! | Well, they do call it “smart”! |
+| landlord | 不然 怎么=por_qué/how_come 叫 “ 智能 ” 呢=énfasis/emphasis ！ | ¡Por algo dicen que es inteligente! | Well, they do call it “smart”! |
 | zhang | 那=entonces/then 今天 院子 谁 打扫 ？ | Entonces, ¿quién barre hoy el patio? | So who’s sweeping the courtyard today? |
 | landlord | …… 我 。 | …Yo. | …Me. |
 
@@ -203,9 +207,9 @@ You name two opposite situations, and the answer is the same: it’s this one, f
 | 父亲 一=un/a 个 人=personas/people 住 。 去年 ， 我 给=para/for 他 买 了 一=un/a 个 会=sabe/can 说话 的 小 机器人 。 | Mi padre vive solo. El año pasado le compré un robotcito que habla. | My father lives alone. Last year I bought him a little robot that talks. |
 | 刚 开始 他 很 不 高兴 ：“ 我 用不着 机器 陪 。 ” | Al principio no le hizo ninguna gracia: «No necesito que me acompañe una máquina». | He wasn’t pleased at first: “I don’t need a machine for company.” |
 | 每 天 晚上 八 点 ， 机器人 都 会=futuro/will 问 他 ：“ 您 今天 过2 得 怎么样 ？ ” 他 总是 说 ：“ 跟 昨天 一样 。 ” | Cada noche, a las ocho, el robot le pregunta: «¿Qué tal su día?». Y él siempre contesta: «Igual que ayer». | Every night at eight, the robot asks him, “How was your day?” And he always says, “Same as yesterday.” |
-| 上 个 月 ， 系统 更新 以后 ， 机器人 给=a/to 我 发 了 一=un/a 条 消息 ：“ 您 父亲 这 个 星期 问·了=completado/completed 我 六 次 ， 女儿 什么 时候 回来 。 ” | El mes pasado, tras una actualización, el robot me mandó un mensaje: «Esta semana su padre me ha preguntado seis veces cuándo vuelve su hija». | Last month, after a system update, the robot sent me a message: “This week your father has asked me six times when his daughter’s coming home.” |
+| 上=pasado/last 个 月 ， 系统 更新 以后 ， 机器人 给=a/to 我 发 了 一=un/a 条 消息 ：“ 您 父亲 这 个 星期 问·了=completado/completed 我 六 次=veces/times ， 女儿 什么 时候 回来 。 ” | El mes pasado, tras una actualización, el robot me mandó un mensaje: «Esta semana su padre me ha preguntado seis veces cuándo vuelve su hija». | Last month, after a system update, the robot sent me a message: “This week your father has asked me six times when his daughter’s coming home.” |
 | 现在 每 天 晚上 八 点 ， 给=a/to 父亲 打 电话 的=que/who 是=es/is 我 。 | Ahora, todas las noches a las ocho, la que llama a mi padre soy yo. | Now, every night at eight, the one who calls my father is me. |
-| 有=hay/there_is 的 产品 设计 得 真 好=bien/well ： 它 知道 什么 时候 应该 让=hacer_que/make 人=personas/people 代替 自己 。 | Hay productos muy bien diseñados: saben cuándo les toca dejar su lugar a una persona. | Some products are really well designed: they know when to let a person take their place. |
+| 有=hay/there_is 的 产品 设计 得 真 好=bien/well ： 它 知道 什么 时候 应该 让 人=gente/people 代替 自己 。 | Hay productos muy bien diseñados: saben cuándo les toca dejar su lugar a una persona. | Some products are really well designed: they know when to let a person take their place. |
 
 ## text a-robots-diary
 
@@ -214,8 +218,8 @@ You name two opposite situations, and the answer is the same: it’s this one, f
 
 | text | es | en |
 | --- | --- | --- |
-| 早上 七 点 ： 系统 自动 开 了 。 昨天 半夜 我 升级 了 ， 现在 会=sabe/can 用 四·十 种 语言 说 “ 对不起 ” 。 | Siete de la mañana. El sistema se encendió solo. Anoche me actualizaron: ya sé decir «perdón» en cuarenta idiomas. | Seven a.m. The system switched itself on. I was upgraded last night: now I can say “sorry” in forty languages. |
-| 十 点 ： 给=a/to 三·零·六 房间 送 咖啡 。 客人 说 ：“ 放=meter/put_in 那儿 吧 。 ” 我 放=meter/put_in 那儿 了 。 “ 那儿 ” 是=es/is 地面 。 | Diez. Llevo un café a la habitación 306. El huésped dice: «Déjalo ahí». Lo dejo ahí. «Ahí» era el suelo. | Ten a.m. Coffee for room 306. “Leave it there,” says the guest. I leave it there. “There” was the floor. |
-| 中午 ： 一=un/a 个 孩子 问 我 几=qué/what 岁 ， 我 说 八 个 月 。 他 送 了 我 一=un/a 块=trozo/piece 糖 。 我 不 能=puede/can 吃 糖 ， 可是 我 把 它 记·在=en/at 系统 里=en/in 了 。 | Mediodía. Un niño me pregunta cuántos años tengo. Le digo que ocho meses. Me regala un caramelo. No puedo comer caramelos, pero lo guardé en el sistema. | Noon. A child asks how old I am. I say eight months. He gives me a piece of candy. I can’t eat candy, but I’ve saved it in my system. |
+| 早上 七 点 ： 系统 自动 开 了 。 昨天 半夜 我 升级 了 ， 现在 会=sé/can 用 四·十 种 语言 说 “ 对不起 ” 。 | Siete de la mañana. El sistema se encendió solo. Anoche me actualizaron: ya sé decir «perdón» en cuarenta idiomas. | Seven a.m. The system switched itself on. I was upgraded last night: now I can say “sorry” in forty languages. |
+| 十 点 ： 给=a/to 三·零·六 房间 送 咖啡 。 客人 说 ：“ 放 那儿 吧 。 ” 我 放 那儿 了 。 “ 那儿 ” 是=es/is 地面 。 | Diez. Llevo un café a la habitación 306. El huésped dice: «Déjalo ahí». Lo dejo ahí. «Ahí» era el suelo. | Ten a.m. Coffee for room 306. “Leave it there,” says the guest. I leave it there. “There” was the floor. |
+| 中午 ： 一=un/a 个 孩子 问 我 几=qué/what 岁 ， 我 说 八 个 月=meses/months 。 他 送 了 我 一=un/a 块=trozo/piece 糖 。 我 不 能=puedo/can 吃 糖 ， 可是 我 把 它 记·在=en/at 系统 里=en/in 了 。 | Mediodía. Un niño me pregunta cuántos años tengo. Le digo que ocho meses. Me regala un caramelo. No puedo comer caramelos, pero lo guardé en el sistema. | Noon. A child asks how old I am. I say eight months. He gives me a piece of candy. I can’t eat candy, but I’ve saved it in my system. |
 | 下午 四 点 ： 电梯 里=en/in 人=personas/people 太 多=muchos/many 。 我 说 了 一·百 二·十 遍 “ 您 先 请 ” 。 | Cuatro de la tarde. El elevador va lleno. Dije ciento veinte veces «pase usted». | Four p.m. The elevator’s full. I’ve said “after you” a hundred and twenty times. |
-| 晚上 十 点 ： 大家 都 说 ， 机器人 早晚 会=futuro/will 代替 人 。 今天 我 看·了=completado/completed 一=un/a 天 他们 的 工作 …… 用不着 担心 。 | Diez de la noche. Todos dicen que tarde o temprano los robots sustituirán a las personas. Hoy estuve todo el día viendo cómo trabajan… No hay de qué preocuparse. | Ten p.m. Everyone says robots will replace people sooner or later. I watched them work all day today… No need to worry. |
+| 晚上 十 点 ： 大家 都 说 ， 机器人 早晚 会=futuro/will 代替 人 。 今天 我 看·了=completado/completed 一=un/a 天 他们=su/their 的 工作 …… 用不着 担心 。 | Diez de la noche. Todos dicen que tarde o temprano los robots sustituirán a las personas. Hoy estuve todo el día viendo cómo trabajan… No hay de qué preocuparse. | Ten p.m. Everyone says robots will replace people sooner or later. I watched them work all day today… No need to worry. |

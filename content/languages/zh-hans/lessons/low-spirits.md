@@ -58,9 +58,10 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 考试 以前 ， 她 的 [情绪/肌肉/信封] 有点儿 紧张 。 | Antes del examen anda algo tensa. | She’s a bit tense before the exam. |
+| 考试 以前 ， 她=su/her 的 [情绪/肌肉/信封] 有点儿 紧张 。 | Antes del examen anda algo tensa. | She’s a bit tense before the exam. |
 | 输 赢 不 重要 ， 重要 的 是=es/is 心态 。 | No importa ganar o perder, sino cómo te lo tomas. | Winning or losing doesn’t matter. It’s your attitude that counts. |
 | 她 在=en/at 大学 学 儿童 心理 。 | En la universidad estudia psicología infantil. | She’s studying child psychology at university. |
+| 年轻 不 年轻 ， 主要 看 心态 。 | Ser joven o no depende sobre todo de la actitud. | Whether you’re young or not is mostly about your outlook. |
 
 ## rule half-full-half-empty
 
@@ -79,6 +80,7 @@ review:
 | --- | --- | --- |
 | 爷爷 很 [乐观/消极/痛苦] ， 住院 的 时候 还 给=a/to 护士 讲 笑话 。 | El abuelo es muy optimista: hasta internado les cuenta chistes a las enfermeras. | Grandpa is an optimist. Even in the hospital, he tells the nurses jokes. |
 | 失败 一=un/a 次 就 放弃 ， 太 消极 了 。 | Rendirse al primer fracaso es demasiado negativo. | Giving up after one failure is too negative. |
+| 同样 下雨 ， 消极 的 人=personas/people 看·见 云 ， 乐观 的 人=personas/people 看·见 花2 。 | Llueve igual para todos: el pesimista ve nubes y el optimista ve flores. | It’s the same rain: the pessimist sees clouds and the optimist sees flowers. |
 
 ## rule calm-and-balance
 
@@ -96,7 +98,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 散步 可以 [缓解/忽视/抱怨] 压力 。 | Caminar alivia el estrés. | Taking a walk relieves stress. |
-| 他 的 声音 很 平静 ， 可是 手 在=está/is 动 。 | Su voz sonaba tranquila, pero le temblaban las manos. | His voice was calm, but his hands weren’t still. |
+| 他=su/his 的 声音 很 平静 ， 可是 手 在=está/is 动 。 | Su voz sonaba tranquila, pero le temblaban las manos. | His voice was calm, but his hands weren’t still. |
 | 工作 和 生活 要=hay_que/have_to 平衡 。 | Hay que equilibrar el trabajo y la vida. | You need a balance between work and life. |
 
 ## rule there-there
@@ -134,7 +136,7 @@ review:
 | --- | --- | --- |
 | 他 [忍/扶/伸] 着 疼 ， 走·到=hasta/to 了 医院 。 | Aguantándose el dolor, llegó a pie al hospital. | He walked to the hospital, bearing the pain. |
 | 听·完 他 唱 的 歌 ， 大家 沉默·了=completado/completed 几=unos/a_few 秒 。 | Cuando terminó de cantar, todos se quedaron callados unos segundos. | When he finished singing, everyone was silent for a few seconds. |
-| 地铁 里=en/in ， 人=personas/people 人=personas/people 都 低头 看 手机 。 | En el metro todos van con la cabeza agachada mirando el celular. | On the subway, everyone has their head down over their phone. |
+| 地铁 里=en/in ， 人 人 都 低头 看 手机 。 | En el metro todos van con la cabeza agachada mirando el celular. | On the subway, everyone has their head down over their phone. |
 | 我 忍 不 住 笑 了 出来 。 | No me aguanté la risa. | I couldn’t help laughing out loud. |
 
 ## rule grumbling
@@ -170,7 +172,7 @@ As an adjective, it’s “odd”: 味道很怪. As a verb, “blame”: 不怪�
 
 | text | es | en |
 | --- | --- | --- |
-| 这 不 能=puedes/can [怪/忍/扶] 你 ， 是=énfasis/emphasis 我 没 说 清楚 。 | No es culpa tuya, fui yo quien no lo explicó bien. | You can’t be blamed for this. I didn’t make it clear. |
+| 这 不 能=puede/can [怪/忍/扶] 你 ， 是=énfasis/emphasis 我 没 说 清楚 。 | No es culpa tuya, fui yo quien no lo explicó bien. | You can’t be blamed for this. I didn’t make it clear. |
 | 这 杯 牛奶 味道 很 怪 ， 别 喝 了 。 | Esta leche sabe raro, no te la tomes. | This milk tastes odd. Don’t drink it. |
 | 你=tu/your 的 猫 怪 可爱 的 ， 叫 什么 ？ | Tu gata está de lo más linda, ¿cómo se llama? | Your cat’s rather cute. What’s her name? |
 
@@ -189,7 +191,7 @@ As an adjective, it’s “odd”: 味道很怪. As a verb, “blame”: 不怪�
 
 | text | es | en |
 | --- | --- | --- |
-| 孩子 们 [精力/病情/税] 真 好 ， 跑·了=completado/completed 一=un/a 天 也 不 累 。 | Qué energía la de los niños: corrieron todo el día y no se cansan. | The children have so much energy. They’ve run around all day and aren’t tired. |
+| 孩子 们 [精力/病情/税] 真 好 ， 跑·了=completado/completed 一=un/a 天 也=ni/even 不 累 。 | Qué energía la de los niños: corrieron todo el día y no se cansan. | The children have so much energy. They’ve run around all day and aren’t tired. |
 | 您 今天 真 精神 ， 有=hay/there_is 什么 好 事 ？ | Hoy se ve usted muy bien, ¿qué buena noticia hay? | You’re looking lively today. Good news? |
 
 ## rule left-out
@@ -207,8 +209,8 @@ It’s to not give something the attention it deserves: your health, a child, a 
 
 | text | es | en |
 | --- | --- | --- |
-| 工作 再 忙 ， 也=ni/even 不 能=puedes/can [忽视/恢复/节省] 健康 。 | Por mucho trabajo que haya, no se puede descuidar la salud. | However busy work gets, you can’t neglect your health. |
-| 我们 常常 忽视 离 自己=propio/own 最 近 的 人=personas/people 。 | A menudo descuidamos a quienes tenemos más cerca. | We often neglect the people closest to us. |
+| 工作 再 忙 ， 也=ni/even 不 能=puede/can [忽视/恢复/节省] 健康 。 | Por mucho trabajo que haya, no se puede descuidar la salud. | However busy work gets, you can’t neglect your health. |
+| 我们 常常 忽视 离 自己 最 近 的 人=personas/people 。 | A menudo descuidamos a quienes tenemos más cerca. | We often neglect the people closest to us. |
 
 ## rule once-upon-a-time
 
@@ -270,8 +272,8 @@ Repeat the verb around 什么 to scold or say “enough!”: 哭什么哭, 笑�
 | text | es | en |
 | --- | --- | --- |
 | 小 雨 ， 你 好 。 我 换·了=completado/completed 工作 ， 搬·到=hasta/to 了 新 的 城市 ， 一=un/a 个 朋友 也=ni/even 没有=no_tener/not_have 。 | Hola, Xiao Yu. Cambié de trabajo, me mudé a otra ciudad y no tengo ni un amigo. | Dear Xiao Yu: I’ve changed jobs and moved to a new city, and I don’t have a single friend. |
-| 每 天 下班 回·到=hasta/to 家 ， 我 没有=no_tener/not_have 精力 做 任何 事 ， 情绪 也 越 来 越 差 。 我 是=soy/am 不 是=es/is 太 弱 了 ？ | Al volver del trabajo no me quedan fuerzas para nada y cada vez me siento peor. ¿Seré demasiado débil? | When I get home from work, I have no energy for anything, and I feel worse and worse. Am I just too weak? |
-| 你 好 ！ 你 不 弱 ， 你 累 了 。 换 工作 、 搬家 、 离开 朋友 ， 三 件 大 事 ， 你 一=un/a 个 月 就 做 完 了 。 | ¡Hola! No eres débil, estás cansado. Cambiar de trabajo, mudarte y dejar a tus amigos: tres cosas enormes, y las hiciste en un mes. | Hello! You’re not weak. You’re tired. A new job, a new home, leaving your friends: three huge things, and you did them all in a month. |
+| 每 天 下班 回·到=hasta/to 家=casa/home ， 我 没有=no_tener/not_have 精力 做 任何 事 ， 情绪 也 越来越 差 。 我 是=soy/am 不 是=es/is 太 弱 了 ？ | Al volver del trabajo no me quedan fuerzas para nada y cada vez me siento peor. ¿Seré demasiado débil? | When I get home from work, I have no energy for anything, and I feel worse and worse. Am I just too weak? |
+| 你 好 ！ 你 不 弱 ， 你 累 了 。 换 工作 、 搬家 、 离开 朋友 ， 三 件=unidad/unit 大 事 ， 你 一=un/a 个 月 就 做 完 了 。 | ¡Hola! No eres débil, estás cansado. Cambiar de trabajo, mudarte y dejar a tus amigos: tres cosas enormes, y las hiciste en un mes. | Hello! You’re not weak. You’re tired. A new job, a new home, leaving your friends: three huge things, and you did them all in a month. |
 | 先 从 小 事 开始 ： 每 天 出去 走 二·十 分钟=minutos/minutes ， 一=un/a 个 星期 给=a/to 老 朋友 打 一=un/a 次 电话 。 | Empieza por lo pequeño: sal a caminar veinte minutos al día y llama a un viejo amigo una vez por semana. | Start small: go out for a twenty-minute walk every day, and call an old friend once a week. |
 | 要是 情绪 一直 不 好 ， 别 一=un/a 个 人=personas/people 忍·着 ， 去 看 心理 医生 。 看 心理 医生 跟 看 感冒 一样 正常 。 | Si sigues mal, no te lo aguantes solo: ve con un psicólogo. Es tan normal como ir al médico por un catarro. | If your mood doesn’t lift, don’t bear it alone. See a therapist. It’s as normal as seeing a doctor for a cold. |
 | 还=además/also 有=hay/there_is ， 你 不 是=es/is 一=un/a 个 朋友 也=ni/even 没有=no_tener/not_have ： 你 刚 给=a/to 我 写·了=completado/completed 信 。 | Y otra cosa: no es verdad que no tengas ni un amigo. Acabas de escribirme a mí. | One more thing: it’s not true that you don’t have a single friend. You’ve just written to me. |
@@ -283,9 +285,9 @@ Repeat the verb around 什么 to scold or say “enough!”: 哭什么哭, 笑�
 
 | text | es | en |
 | --- | --- | --- |
-| 我们 公司 想·出 了 一=un/a 个 新 办法 ： 周 三 禁止 抱怨 ， 谁 抱怨 ， 谁 交 一=un/a 块 钱 。 | En la empresa se nos ocurrió algo nuevo: los miércoles está prohibido quejarse, y quien se queje paga un yuan. | Our company came up with something new: no complaining on Wednesdays, and anyone who does pays one yuan. |
-| 第-一 个 周 三 ， 到 中午 ， 盒子 里=en/in 就 有=hay/there_is 了 五·十·七 块 。 | El primer miércoles, a mediodía, ya había cincuenta y siete yuanes en la caja. | By noon on the first Wednesday, there were fifty-seven yuan in the box. |
-| 有=había/there_was 人=gente/people 抱怨 电梯 慢 ， 有=había/there_was 人=gente/people 抱怨 天气 怪 ， 有=había/there_was 人=gente/people 抱怨 不 能 抱怨 。 | Uno se quejó del elevador lento, otro del clima raro y otro de que no dejaran quejarse. | Someone complained about the slow elevator, someone about the odd weather, and someone about not being allowed to complain. |
-| 下午 ， 经理 低头 看·了=completado/completed 看 盒子 ， 说 ：“ 里面 有=hay/there_is 二·十 块 是=es/is 我 的 。 ” | En la tarde, el gerente bajó la cabeza, miró la caja y dijo: «Veinte de esos son míos». | In the afternoon, the manager looked down into the box and said, “Twenty of those are mine.” |
+| 我们 公司 想=pensar/think·出 了 一=un/a 个 新 办法 ： 周 三 禁止 抱怨 ， 谁 抱怨 ， 谁 交 一=un/a 块 钱 。 | En la empresa se nos ocurrió algo nuevo: los miércoles está prohibido quejarse, y quien se queje paga un yuan. | Our company came up with something new: no complaining on Wednesdays, and anyone who does pays one yuan. |
+| 第-一 个 周 三 ， 到=hasta/to 中午 ， 盒子 里=en/in 就 有=hay/there_is 了 五·十·七 块 。 | El primer miércoles, a mediodía, ya había cincuenta y siete yuanes en la caja. | By noon on the first Wednesday, there were fifty-seven yuan in the box. |
+| 有=hay/there_is 人=gente/people 抱怨 电梯 慢 ， 有=hay/there_is 人=gente/people 抱怨 天气 怪 ， 有=había/there_was 人=gente/people 抱怨 不 能 抱怨 。 | Uno se quejó del elevador lento, otro del clima raro y otro de que no dejaran quejarse. | Someone complained about the slow elevator, someone about the odd weather, and someone about not being allowed to complain. |
+| 下午 ， 经理 低头 看·了=completado/completed 看 盒子 ， 说 ：“ 里面 有=hay/there_is 二·十 块 是=es/is 我=mi/my 的 。 ” | En la tarde, el gerente bajó la cabeza, miró la caja y dijo: «Veinte de esos son míos». | In the afternoon, the manager looked down into the box and said, “Twenty of those are mine.” |
 | 周 五 ， 我们 用=con/with 这些 钱 买·了=completado/completed 一=un/a 个 大 蛋糕 。 大家 心情 都 好 极 了 。 | El viernes, con ese dinero, compramos un pastel enorme. Todos estábamos felices. | On Friday, we used the money to buy a huge cake, and everyone was in a great mood. |
-| 只2 有=hay/there_is 一=un/a 个 问题 ： 蛋糕 太 甜 了 。 可是 谁 也 没 敢 说 。 | Solo hubo un problema: el pastel estaba demasiado dulce. Pero nadie se atrevió a decirlo. | There was just one problem: the cake was too sweet. But no one dared say so. |
+| 只2 有=hay/there_is 一=un/a 个 问题 ： 蛋糕 太 甜 了 。 可是 谁 也=ni/even 没 敢 说 。 | Solo hubo un problema: el pastel estaba demasiado dulce. Pero nadie se atrevió a decirlo. | There was just one problem: the cake was too sweet. But no one dared say so. |

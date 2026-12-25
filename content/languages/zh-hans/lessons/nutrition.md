@@ -78,8 +78,9 @@ On labels: 含糖, 含有牛奶. The amount is the 含量, which is 高 or 低. 
 | text | es | en |
 | --- | --- | --- |
 | 这 种 饼干 [含有/保证/养成] 牛奶 和 鸡蛋 。 | Estas galletas contienen leche y huevo. | These cookies contain milk and eggs. |
-| 不 含 糖 的 汽水 也 不 能=puedes/can 喝 太 多=muchos/many 。 | Ni del refresco sin azúcar conviene tomar demasiado. | Even sugar-free soda isn’t something to drink too much of. |
+| 不 含 糖 的 汽水 也=tampoco/either 不 能=puede/can 喝 太 多=muchos/many 。 | Ni del refresco sin azúcar conviene tomar demasiado. | Even sugar-free soda isn’t something to drink too much of. |
 | 橙子 里=en/in 哪 种 营养 的 含量 最 高 ？ | ¿Qué nutriente es el más abundante en la naranja? | Which nutrient do oranges have the most of? |
+| 黄瓜 含 的 水分 特别 多=muchos/many 。 | El pepino contiene muchísima agua. | Cucumbers contain a great deal of water. |
 
 ## rule on-the-label
 
@@ -115,8 +116,8 @@ The 保质期 tells you how long something keeps: 保质期十二个月. It runs
 
 | text | es | en |
 | --- | --- | --- |
-| 这 瓶 牛奶 已经 [过期/过敏/消化] 三 天 了 ， 快=rápido/quickly 扔 了 吧 。 | Esta leche caducó hace tres días, tírala ya. | This milk expired three days ago. Throw it out. |
-| 这 种 面包 的 保质期 只2 有=hay/there_is 五 天 。 | Este pan dura solo cinco días. | This bread only keeps for five days. |
+| 这 瓶 牛奶 已经 [过期/过敏/消化] 三 天=días/days 了 ， 快=rápido/quickly 扔 了 吧 。 | Esta leche caducó hace tres días, tírala ya. | This milk expired three days ago. Throw it out. |
+| 这 种 面包 的 保质期 只2 有=hay/there_is 五 天=días/days 。 | Este pan dura solo cinco días. | This bread only keeps for five days. |
 
 ## rule stomach-matters
 
@@ -136,6 +137,7 @@ You can have 胃病 or 胃疼. 消化 also works for news and ideas: 太多了�
 | 晚上 吃 得 太 多=muchos/many ， [胃/腿/皮肤] 会=futuro/will 不 舒服 。 | Si cenas demasiado, te va a caer pesado. | If you eat too much at night, your stomach will feel bad. |
 | 吃 完 饭 走·一·走 ， 容易 消化 。 | Caminar un poco después de comer ayuda a la digestión. | A little walk after a meal helps digestion. |
 | 我 对=a/to 海鲜 [过敏/减肥/过期] ， 一=en_cuanto/as_soon_as 吃 就 难受 。 | Soy alérgico a los mariscos: en cuanto como, me siento mal. | I’m allergic to seafood. As soon as I eat it, I feel sick. |
+| 吃 得 太 快 ， 胃 来不及 消化 。 | Si comes muy rápido, al estómago no le da tiempo de digerir. | If you eat too fast, your stomach has no time to digest. |
 
 ## rule weight-and-figure
 
@@ -154,6 +156,7 @@ You’ll hear 减肥 every day. 身材 describes someone’s build: 身材高大
 | --- | --- | --- |
 | 不 吃 饭 不 是=es/is [减肥/过敏/消化] 的 好 办法 ， 对=a/to 身体 不 好 。 | Dejar de comer no es buena forma de bajar de peso: hace daño. | Not eating isn’t a good way to lose weight. It’s bad for you. |
 | 他 身材 不 高 ， 可是 跑 得 比 谁=nadie/anyone 都 快=rápido/quickly 。 | No es alto, pero corre más rápido que nadie. | He isn’t tall, but he runs faster than anyone. |
+| 别 为了 身材 每 天=día/day 饿·着 自己 。 | No pases hambre todos los días por la figura. | Don’t go hungry every day for the sake of your figure. |
 
 ## rule in-the-right-measure
 
@@ -170,7 +173,7 @@ You’ll hear 减肥 every day. 身材 describes someone’s build: 身材高大
 
 | text | es | en |
 | --- | --- | --- |
-| [适当/过度/过于] 运动 对 心情 也 有=tiene/has 好处 。 | El ejercicio moderado también es bueno para el ánimo. | Moderate exercise is good for your mood too. |
+| [适当/过度/过于] 运动 对=a/to 心情 也 有=tiene/has 好处 。 | El ejercicio moderado también es bueno para el ánimo. | Moderate exercise is good for your mood too. |
 | 过度 使用 手机 会=futuro/will 影响 睡觉 。 | Usar demasiado el celular afecta el sueño. | Using your phone too much can affect your sleep. |
 | 这 篇 文章 的 说法 [过于/适当/尽量] 简单 。 | Lo que dice ese artículo simplifica demasiado las cosas. | That article makes things sound far too simple. |
 
@@ -191,6 +194,7 @@ Both go with 对: 对身体有害, 对身体有益. There’s also a set phrase:
 | --- | --- | --- |
 | 吸 烟 对=a/to 身体 [有害/有益/合格] 。 | Fumar es dañino para la salud. | Smoking is harmful to your health. |
 | 多=más/more 读 书 ， 读 好 书 ， 一生 有益 。 | Leer mucho y leer buenos libros aprovecha toda la vida. | Reading a lot, and reading good books, will benefit you for life. |
+| 睡 得 过于 少 ， 时间 长 了 对=a/to 身体 有害 。 | Dormir demasiado poco, a la larga, es dañino para el cuerpo. | Sleeping too little is harmful to your body in the long run. |
 
 ## rule can-it-be-eaten
 
@@ -207,8 +211,8 @@ V得 and V不得 say whether something can or shouldn’t be done: 这种花吃�
 
 | text | es | en |
 | --- | --- | --- |
-| [过期/有益/适当] 的 东西 吃 不·得 。 | No hay que comer cosas caducadas. | You mustn’t eat anything that’s expired. |
-| 学 语言 急 不·得 ， 要=hay_que/have_to 一=un/a 天 一=un/a 天 地 积累 。 | Aprender un idioma no se puede apurar: hay que ir sumando día con día. | You can’t rush learning a language. You have to build it up day by day. |
+| [过期/有益/适当] 的 东西 吃 不·得=poder/able 。 | No hay que comer cosas caducadas. | You mustn’t eat anything that’s expired. |
+| 学 语言 急 不·得=poder/able ， 要=hay_que/have_to 一=un/a 天 一=un/a 天 地 积累 。 | Aprender un idioma no se puede apurar: hay que ir sumando día con día. | You can’t rush learning a language. You have to build it up day by day. |
 
 ## dialogue the-yogurt-in-the-fridge
 
@@ -217,14 +221,14 @@ V得 and V不得 say whether something can or shouldn’t be done: 这种花吃�
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| liming | 冰箱 里=en/in 这 瓶 酸奶 是=énfasis/emphasis 谁 的=énfasis/emphasis ？ 保质期 只2 有=hay/there_is 二·十·一 天 ， 它 已经 住·了=completado/completed 两 个 月 了 。 | ¿De quién es este yogur del refri? Dura veintiún días y lleva dos meses viviendo aquí. | Whose yogurt is this in the fridge? It keeps for twenty-one days, and it’s been living here for two months. |
-| mali | …… 是=es/is 我 的 。 我 忘 了 。 | …Es mío. Se me olvidó. | …It’s mine. I forgot about it. |
-| ali | 过期 一点儿 没 关系 吧 ？ 闻·着 也 不 臭 。 | Un poquito caducado no importa, ¿o sí? Ni siquiera huele mal. | It’s only a little past its date. Does it matter? It doesn’t even smell. |
-| liming | 吃 不·得 ！ 你 想=quiero/want_to 去 医院 住 两 个 月 吗 ？ | ¡Eso no se come! ¿Quieres irte dos meses al hospital? | Don’t eat that! Do you want to live in the hospital for two months? |
+| liming | 冰箱 里=en/in 这 瓶 酸奶 是=es/is 谁 的=énfasis/emphasis ？ 保质期 只2 有=hay/there_is 二·十·一 天=días/days ， 它 已经 住·了=completado/completed 两 个 月=meses/months 了 。 | ¿De quién es este yogur del refri? Dura veintiún días y lleva dos meses viviendo aquí. | Whose yogurt is this in the fridge? It keeps for twenty-one days, and it’s been living here for two months. |
+| mali | …… 是=es/is 我=mi/my 的 。 我 忘 了 。 | …Es mío. Se me olvidó. | …It’s mine. I forgot about it. |
+| ali | 过期 一点儿 没 关系 吧 ？ 闻·着 也=tampoco/either 不 臭 。 | Un poquito caducado no importa, ¿o sí? Ni siquiera huele mal. | It’s only a little past its date. Does it matter? It doesn’t even smell. |
+| liming | 吃 不·得=poder/able ！ 你 想=quieres/want_to 去 医院 住 两 个 月=meses/months 吗 ？ | ¡Eso no se come! ¿Quieres irte dos meses al hospital? | Don’t eat that! Do you want to live in the hospital for two months? |
 | mali | 那=entonces/then 这 瓶 豆浆 呢 ？ | ¿Y esta leche de soya? | What about this soy milk? |
 | liming | 成分 表 上=en/on 最 多=muchos/many 的 是=son/are 水 和 糖 …… 这=esto/this 也 算 豆浆 ？ | Lo que más lleva es agua y azúcar… ¿y a esto le dicen leche de soya? | It’s mostly water and sugar… and they call this soy milk? |
 | ali | 我 明白 了 。 所以 房东 阿姨 说 ， 自己 做 的 最 有=tiene/has 营养 。 | Ya entendí. Por eso la casera dice que lo más nutritivo es lo que hace uno mismo. | Now I get it. That’s why the landlady says the most nutritious food is what you make yourself. |
-| liming | 她 还 说 ， 早上 四 点 起床 对=a/to 身体 有益 呢 。 | También dice que levantarse a las cuatro de la mañana es muy sano. | She also says getting up at four in the morning is good for you. |
+| liming | 她 还 说 ， 早上 四 点 起床 对=a/to 身体 有益 呢=énfasis/emphasis 。 | También dice que levantarse a las cuatro de la mañana es muy sano. | She also says getting up at four in the morning is good for you. |
 
 ## text ask-the-doctor
 
@@ -234,7 +238,7 @@ V得 and V不得 say whether something can or shouldn’t be done: 这种花吃�
 | text | es | en |
 | --- | --- | --- |
 | 问 ： 不 吃 早饭 ， 可以 减肥 吗 ？ | Pregunta: ¿se baja de peso sin desayunar? | Question: Can you lose weight by skipping breakfast? |
-| 答 ： 不 吃 早饭 ， 上午 没有=no_hay/there_isn’t 力气 ， 中午 又 会=futuro/will 吃 太 多=muchos/many ， 胃 也 不 舒服 。 | Respuesta: sin desayuno, uno pasa la mañana sin fuerzas, come de más al mediodía y se lastima el estómago. | Answer: If you skip breakfast, you’ll have no energy all morning, eat too much at lunch and upset your stomach. |
+| 答 ： 不 吃 早饭 ， 上午 没有=no_hay/there_isn’t 力气 ， 中午 又 会=futuro/will 吃 太 多=muchos/many ， 胃 也=tampoco/either 不 舒服 。 | Respuesta: sin desayuno, uno pasa la mañana sin fuerzas, come de más al mediodía y se lastima el estómago. | Answer: If you skip breakfast, you’ll have no energy all morning, eat too much at lunch and upset your stomach. |
 | 问 ： 果汁 跟 水果 一样 有=tiene/has 营养 吗 ？ | Pregunta: ¿el jugo es tan nutritivo como la fruta? | Question: Is juice as nutritious as fruit? |
 | 答 ： 不 一样 。 一=un/a 杯 果汁 里=en/in 糖 的 含量 很 高 ， 适当 喝 一点儿 就 好 。 | Respuesta: no. Un vaso de jugo tiene mucha azúcar; con un poco basta. | Answer: No. A glass of juice is high in sugar, so a little is plenty. |
 | 问 ： 哪 种 食物 最 有益 健康 ？ | Pregunta: ¿qué alimento es el más sano? | Question: Which food is best for your health? |

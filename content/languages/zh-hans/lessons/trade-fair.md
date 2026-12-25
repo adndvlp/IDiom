@@ -58,10 +58,11 @@ You already know 出口 as “exit.” As a verb it means to export, and 进口 
 
 | text | es | en |
 | --- | --- | --- |
-| 这些 水果 是=eres/are 从 国 外 进口 的 。 | Estas frutas son importadas. | These fruits are imported. |
-| 我们 的 衣服 主要 出口=exportar/export 到=hasta/to [欧洲/大会/双方] 。 | Nuestra ropa se exporta sobre todo a Europa. | Our clothes are mainly exported to Europe. |
+| 这些 水果 是=son/are 从 国 外 进口 的 。 | Estas frutas son importadas. | These fruits are imported. |
+| 我们=nuestro/our 的 衣服 主要 出口=exportar/export 到=hasta/to [欧洲/大会/双方] 。 | Nuestra ropa se exporta sobre todo a Europa. | Our clothes are mainly exported to Europe. |
 | 工厂 [引进/接待/应对] 了 新 技术 。 | La fábrica introdujo una tecnología nueva. | The factory has brought in new technology. |
 | 交易 前 ， 请 先 看 清楚 价格 。 | Antes de cerrar la compra, fíjese bien en el precio. | Check the price carefully before you complete the transaction. |
+| 为了 引进 人才 ， 公司 提供 免费 住房 。 | Para atraer talento, la empresa ofrece vivienda gratis. | To bring in talent, the company offers free housing. |
 
 ## rule at-the-fair
 
@@ -78,11 +79,11 @@ You already know 出口 as “exit.” As a verb it means to export, and 进口 
 
 | text | es | en |
 | --- | --- | --- |
-| 今天 我们 [接待/进口/达成] 了 一·百 多=más/more 位 客人 。 | Hoy atendimos a más de cien visitantes. | We looked after more than a hundred visitors today. |
-| 节日 期间 ， 大批 游客 来=para/to 到=hasta/to 这里 。 | Durante las fiestas llega una gran cantidad de turistas. | Tourists come here in large numbers during the holidays. |
+| 今天 我们 [接待/进口/达成] 了 一·百 多=y_pico/plus 位 客人 。 | Hoy atendimos a más de cien visitantes. | We looked after more than a hundred visitors today. |
+| 节日 期间 ， 大批 游客 来 到=hasta/to 这里 。 | Durante las fiestas llega una gran cantidad de turistas. | Tourists come here in large numbers during the holidays. |
 | 请 写·下 商品 的 名称 和 数量 。 | Escriba el nombre y la cantidad de los productos. | Please write down the name and quantity of the goods. |
 | 大会 将 在=en/at 明天 上午 开始 。 | El congreso comienza mañana por la mañana. | The convention opens tomorrow morning. |
-| 他 爷爷 是=énfasis/emphasis 有名 的 [商人/名称/大会] 。 | Su abuelo fue un comerciante famoso. | His grandfather was a well-known merchant. |
+| 他 爷爷 是=es/is 有名 的 [商人/名称/大会] 。 | Su abuelo fue un comerciante famoso. | His grandfather was a well-known merchant. |
 
 ## rule making-a-deal
 
@@ -103,6 +104,7 @@ A negotiation has 双方, two sides, who try to 达成一致. 具体 asks for de
 | 你 能=puedes/can 说 得 具体 一点儿=un_poco/a_bit 吗 ？ | ¿Puedes ser un poco más concreto? | Could you be a little more specific? |
 | 会=sabe/can 说 三 种 语言 是=es/is 她=su/her 的 优势 。 | Hablar tres idiomas es su ventaja. | Speaking three languages gives her an edge. |
 | 公司 有=tiene/has 办法 应对 价格 变动 。 | La empresa sabe cómo hacer frente a los cambios de precio. | The company has ways to deal with price changes. |
+| 应对 紧张 的 办法 很 简单 ： 先 慢 慢 呼吸 。 | La forma de lidiar con los nervios es sencilla: primero, respirar despacio. | The way to deal with nerves is simple: first, breathe slowly. |
 
 ## rule busy-places
 
@@ -120,8 +122,10 @@ A negotiation has 双方, two sides, who try to 达成一致. 具体 asks for de
 | text | es | en |
 | --- | --- | --- |
 | 上海 的 商业 很 发达 。 | El comercio en Shanghái está muy desarrollado. | Commerce is highly developed in Shanghai. |
-| 这 条 街 以前 很 [繁荣/具体/密切] ， 现在 只2 剩 下 几=unos/a_few 家=unidad/unit 店 。 | Esta calle fue muy próspera; ahora solo quedan unas cuantas tiendas. | This street used to be thriving. Now there are only a few shops left. |
+| 这 条 街 以前 很 [繁荣/具体/密切] ， 现在 只2 剩·下=abajo/down 几=unas/a_few 家=unidad/unit 店 。 | Esta calle fue muy próspera; ahora solo quedan unas cuantas tiendas. | This street used to be thriving. Now there are only a few shops left. |
 | 两 国 之间 的 关系 非常 密切 。 | La relación entre los dos países es muy estrecha. | Relations between the two countries are very close. |
+| 交通 越 发达 ， 经济 越 繁荣 。 | Cuanto más desarrollado el transporte, más próspera la economía. | The better developed the transportation, the more prosperous the economy. |
+| 她 跟 老 同学 一直 保持·着 密切 的 联系 。 | Siempre ha mantenido un contacto estrecho con sus viejos compañeros. | She has always kept in close touch with her old classmates. |
 
 ## dialogue two-buttons-for-europe
 
@@ -131,13 +135,13 @@ A negotiation has 双方, two sides, who try to 达成一致. 具体 asks for de
 | who | text | es | en |
 | --- | --- | --- | --- |
 | buyer | 这个 手机 只2 有=tiene/has 两 个 键 ？ | ¿Este teléfono tiene solo dos teclas? | This phone only has two buttons? |
-| meina | 对 ， 这 就是 它=su/its 的 优势 。 老人 不 用 学 ， 拿 起来 就 会=sabe/can 用 。 | Sí, y esa es su ventaja. Los mayores no tienen que aprender nada: lo toman y ya saben usarlo. | Yes, and that’s its strength. Older people don’t need to learn a thing. They pick it up and it just works. |
-| buyer | 有意思 。 我=mi/my 的 公司 在=en/in 欧洲 有=tiene/has 四·十 家=unidad/unit 商店 。 我=mis/my 想=quieres/want_to 先 进口 五·千 个 。 | Interesante. Mi empresa tiene cuarenta tiendas en Europa. Para empezar, quisiera importar cinco mil. | Interesting. My company has forty stores in Europe. I’d like to import five thousand to start with. |
+| meina | 对 ， 这 就是 它=su/its 的 优势 。 老人 不 用 学 ， 拿 起来=arriba/up 就 会=sabe/can 用 。 | Sí, y esa es su ventaja. Los mayores no tienen que aprender nada: lo toman y ya saben usarlo. | Yes, and that’s its strength. Older people don’t need to learn a thing. They pick it up and it just works. |
+| buyer | 有意思 。 我=mi/my 的 公司 在=en/in 欧洲 有=tiene/has 四·十 家=unidad/unit 商店 。 我 想=quiero/want_to 先 进口 五·千 个 。 | Interesante. Mi empresa tiene cuarenta tiendas en Europa. Para empezar, quisiera importar cinco mil. | Interesting. My company has forty stores in Europe. I’d like to import five thousand to start with. |
 | liming | 五 、 五·千 个 ？ ！ | ¿Cinco… cinco mil? | Five… five thousand?! |
 | buyer | 不过 有=hay/there_is 一=un/a 个 具体 的 问题 。 “ 我 不 懂 ” 这个 键 ， 谁 来=para/to 接 ？ 我们 跟 中国 有=tiene/has 时差 。 | Pero hay un problema concreto. ¿Quién contesta la tecla de «No entiendo»? Tenemos diferencia de horario con China. | There’s one specific problem, though. Who answers the “I don’t get it” button? There’s a time difference with China. |
-| landlord | 我=mis/my 接 。 欧洲 晚上 八 点 ， 是=es/is 我们 早上 三 点 。 那=entonces/then 时候 我=mis/my 正好 起床 做 包子 。 | Yo. Cuando en Europa son las ocho de la noche, aquí son las tres de la mañana, justo cuando me levanto a hacer los baozi. | I do. Eight in the evening in Europe is three in the morning here. That’s exactly when I get up to make baozi. |
-| buyer | 您 会=sabe/can 说 外语 吗 ？ | ¿Y habla otros idiomas? | Do you speak any foreign languages? |
-| landlord | 不 会=sabe/can 。 可是 不 懂 手机 的 人=personas/people ， 我=mis/my 都 懂 。 | No. Pero a quien no entiende su teléfono, yo sí lo entiendo. | No. But anyone who doesn’t get their phone, I get them. |
+| landlord | 我 接 。 欧洲 晚上 八 点 ， 是=es/is 我们 早上 三 点 。 那=entonces/then 时候 我 正好 起床 做 包子 。 | Yo. Cuando en Europa son las ocho de la noche, aquí son las tres de la mañana, justo cuando me levanto a hacer los baozi. | I do. Eight in the evening in Europe is three in the morning here. That’s exactly when I get up to make baozi. |
+| buyer | 您 会 说 外语 吗 ？ | ¿Y habla otros idiomas? | Do you speak any foreign languages? |
+| landlord | 不 会=sabe/can 。 可是 不 懂 手机 的 人=personas/people ， 我 都 懂 。 | No. Pero a quien no entiende su teléfono, yo sí lo entiendo. | No. But anyone who doesn’t get their phone, I get them. |
 
 ## text a-notice-for-exhibitors
 
@@ -146,11 +150,11 @@ A negotiation has 双方, two sides, who try to 达成一致. 具体 asks for de
 
 | text | es | en |
 | --- | --- | --- |
-| 各位 商人 朋友 ： 欢迎 参加 本 市 第-十 届 国际 商业 大会 。 | Estimados comerciantes: sean bienvenidos al décimo Congreso Internacional de Comercio de nuestra ciudad. | Dear exhibitors, welcome to our city’s Tenth International Business Convention. |
+| 各位 商人 朋友 ： 欢迎 参加 本2 市 第-十 届 国际 商业 大会 。 | Estimados comerciantes: sean bienvenidos al décimo Congreso Internacional de Comercio de nuestra ciudad. | Dear exhibitors, welcome to our city’s Tenth International Business Convention. |
 | 今年 有=hay/there_is 三·百 家=unidad/unit 公司 参加 ， 其中 一·百 家=unidad/unit 来自 非洲 和 欧洲 。 | Este año participan trescientas empresas, de las cuales cien vienen de África y Europa. | Three hundred companies are taking part this year, a hundred of them from Africa and Europe. |
-| 每 家=unidad/unit 公司 必须 提前 一=un/a 天=días/days 登记 商品 的 名称 、 数量 和 价格 。 大会 期间 价格 如 有=hay/there_is 变动 ， 请 马上 通知 我们 。 | Cada empresa debe registrar con un día de anticipación el nombre, la cantidad y el precio de sus productos. Si durante el congreso cambia algún precio, avísenos de inmediato. | Every company must register the name, quantity and price of its goods one day in advance. If any prices change during the convention, please notify us right away. |
+| 每 家=unidad/unit 公司 必须 提前 一=un/a 天=día/day 登记 商品 的 名称 、 数量 和 价格 。 大会 期间 价格 如 有=hay/there_is 变动 ， 请 马上 通知 我们 。 | Cada empresa debe registrar con un día de anticipación el nombre, la cantidad y el precio de sus productos. Si durante el congreso cambia algún precio, avísenos de inmediato. | Every company must register the name, quantity and price of its goods one day in advance. If any prices change during the convention, please notify us right away. |
 | 每 天 都 有=hay/there_is 大批 客人 来 参观 ， 请 至少 安排 两 个 人=personas/people 接待 。 | Todos los días vienen muchísimos visitantes; asigne al menos dos personas para atenderlos. | Large numbers of visitors come every day, so please have at least two people on hand to receive them. |
-| 交易 双方 需 本人 签字 。 请 不 要 用=con/with “ 我 朋友 说 可以 ” 当2 合同 。 | Ambas partes deben firmar en persona. Un «mi amigo dijo que sí» no vale como contrato. | Both parties must sign in person. “My friend said it’s fine” doesn’t count as a contract. |
+| 交易 双方 需 本人 签字 。 请 不要 用=con/with “ 我 朋友 说 可以 ” 当2 合同 。 | Ambas partes deben firmar en persona. Un «mi amigo dijo que sí» no vale como contrato. | Both parties must sign in person. “My friend said it’s fine” doesn’t count as a contract. |
 
 ## text coffee-in-tea-country
 
@@ -159,8 +163,8 @@ A negotiation has 双方, two sides, who try to 达成一致. 具体 asks for de
 
 | text | es | en |
 | --- | --- | --- |
-| 三 年 前=antes/before ， 一=un/a 位 非洲 商人 带·着 两 吨 咖啡 来 参加 大会 。 他 想 ： 中国 有=hay/there_is 十·四 亿 人=personas/people ， 每 人=gente/people 喝 一=un/a 杯 就 够 了 ！ | Hace tres años, un comerciante africano llegó a una feria con dos toneladas de café. Pensaba: «En China hay mil cuatrocientos millones de personas; ¡con que cada una tome una taza!». | Three years ago, an African merchant came to a trade fair with two tons of coffee. “China has 1.4 billion people,” he thought. “If each of them drinks just one cup…” |
-| 可是 两 天=días/days 过2·去 了 ， 一=un/a 笔 交易 都=ya/already 没 达成 。 来 的 人=personas/people 都 很 客气 ：“ 谢谢 ， 我=mis/my 喝 茶 。 ” | Pasaron dos días y no cerró ni un trato. Todos los que se acercaban eran muy amables: «Gracias, yo tomo té». | Two days went by without a single deal. Everyone who stopped by was very polite. “Thank you, I drink tea.” |
-| 第-三 天=días/days 下午 两 点 ， 他 发现 接待 客人 的 人=personas/people 都 快 睡·着2 了 。 他 不 再 介绍 咖啡 ， 开始 煮 咖啡 。 | El tercer día, a las dos de la tarde, notó que los encargados de los puestos estaban a punto de quedarse dormidos. Entonces dejó de hablar del café y se puso a prepararlo. | At two on the third afternoon, he noticed the staff at the other stands were about to fall asleep. So he stopped talking about coffee and started brewing it. |
+| 三 年=años/years 前=antes/before ， 一=un/a 位 非洲 商人 带·着 两 吨 咖啡 来 参加 大会 。 他 想=pensar/think ： 中国 有=hay/there_is 十·四 亿 人=personas/people ， 每 人 喝 一=un/a 杯 就 够 了 ！ | Hace tres años, un comerciante africano llegó a una feria con dos toneladas de café. Pensaba: «En China hay mil cuatrocientos millones de personas; ¡con que cada una tome una taza!». | Three years ago, an African merchant came to a trade fair with two tons of coffee. “China has 1.4 billion people,” he thought. “If each of them drinks just one cup…” |
+| 可是 两 天=días/days 过2·去 了 ， 一=un/a 笔 交易 都=ni/even 没 达成 。 来 的 人=personas/people 都 很 客气 ：“ 谢谢 ， 我 喝 茶 。 ” | Pasaron dos días y no cerró ni un trato. Todos los que se acercaban eran muy amables: «Gracias, yo tomo té». | Two days went by without a single deal. Everyone who stopped by was very polite. “Thank you, I drink tea.” |
+| 第-三 天=días/days 下午 两 点 ， 他 发现 接待 客人 的 人=personas/people 都 快=casi/almost 睡·着2=dormido/asleep 了 。 他 不 再 介绍 咖啡 ， 开始 煮 咖啡 。 | El tercer día, a las dos de la tarde, notó que los encargados de los puestos estaban a punto de quedarse dormidos. Entonces dejó de hablar del café y se puso a prepararlo. | At two on the third afternoon, he noticed the staff at the other stands were about to fall asleep. So he stopped talking about coffee and started brewing it. |
 | 咖啡 香 迅速 传·开 ， 十 分钟=minutos/minutes 以后 ， 他=su/his 的 面前 排·起 了 队 。 | El aroma se extendió enseguida y a los diez minutos ya había fila frente a él. | The smell spread fast, and within ten minutes there was a line in front of him. |
 | 今天 ， 他=su/his 的 咖啡 出口=exportar/export 到=hasta/to 中国 二·十 个 省份 。 有=hay/there_is 人=gente/people 请教 他 成功 的 秘密=secreto/secret ， 他 说 ：“ 下午 两 点 。 ” | Hoy exporta su café a veinte provincias chinas. Cuando le preguntan el secreto de su éxito, responde: «Las dos de la tarde». | Today he exports coffee to twenty Chinese provinces. When people ask him the secret of his success, he says, “Two in the afternoon.” |

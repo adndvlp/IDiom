@@ -61,7 +61,7 @@ Los 折扣 se cuentan al revés que en español: 八折 es pagar el ochenta por 
 | --- | --- | --- |
 | 超市 正在 做 [促销/手术/诊断] ， 牛奶 买 二 送 一 。 | El súper está de promoción: en la leche, compra dos y te regalan una. | The supermarket’s having a sale: buy two cartons of milk, get one free. |
 | 学生 买 票 有=hay/there_is 优惠 吗 ？ | ¿Hay precio especial para estudiantes? | Is there a deal for students? |
-| 这 个 折扣 不 大 ， 我 再 等2·一·等2 。 | El descuento es muy chico, mejor me espero. | It’s not much of a discount. I’ll wait. |
+| 这 个 折扣 不 大 ， 我 再 等·一·等 。 | El descuento es muy chico, mejor me espero. | It’s not much of a discount. I’ll wait. |
 
 ## rule whose-name-is-on-it
 
@@ -78,7 +78,7 @@ Los 折扣 se cuentan al revés que en español: 八折 es pagar el ochenta por 
 
 | text | es | en |
 | --- | --- | --- |
-| 这 是=es/is 我们=nuestra/our 自己 的 [品牌/病情/情绪] ， 才 做 了 两 年 。 | Esta es nuestra propia marca, apenas tiene dos años. | This is our own brand. It’s only two years old. |
+| 这 是=es/is 我们 自己 的 [品牌/病情/情绪] ， 才=solo/only 做 了 两 年=años/years 。 | Esta es nuestra propia marca, apenas tiene dos años. | This is our own brand. It’s only two years old. |
 | 他 只2 穿 名牌 ， 不 看 价格 。 | Solo usa ropa de marca y ni ve el precio. | He only wears designer labels, and he never looks at the price. |
 
 ## rule how-good-is-it
@@ -98,7 +98,8 @@ Los 折扣 se cuentan al revés que en español: 八折 es pagar el ochenta por 
 | --- | --- | --- |
 | 我们 只2 用 [优质/二手/消极] 大米 。 | Solo usamos arroz de primera calidad. | We only use top-quality rice. |
 | 这 家=unidad/unit 酒店 很 高档 ， 可是 早饭 只2 有=hay/there_is 面包 。 | Este hotel es de lujo, pero de desayuno solo hay pan. | This hotel is high-end, but there’s only bread for breakfast. |
-| 品质 好=para_poder/so_that 的 东西 可以 用 很 多=muchos/many 年 。 | Las cosas de buena calidad duran muchos años. | Good-quality things last for years. |
+| 品质 好=para_poder/so_that 的 东西 可以 用 很 多=muchos/many 年=años/years 。 | Las cosas de buena calidad duran muchos años. | Good-quality things last for years. |
+| 越 高档 的 餐厅 ， 盘子 越 大 ， 菜 越 少 。 | Cuanto más elegante el restaurante, más grande el plato y menos comida. | The fancier the restaurant, the bigger the plate and the smaller the portion. |
 
 ## rule taking-it-back
 
@@ -116,8 +117,9 @@ Los 折扣 se cuentan al revés que en español: 八折 es pagar el ochenta por 
 | text | es | en |
 | --- | --- | --- |
 | 这 条=prenda/pair 裤子 太 长 了 ， 可以 [退/躲/填] 吗 ？ | Este pantalón me queda muy largo, ¿lo puedo devolver? | These pants are too long. Can I return them? |
-| 请 大家 往 后 退 一点儿=un_poco/a_bit 。 | Por favor, háganse un poco para atrás. | Step back a little, everyone, please. |
-| 活动 取消 了 ， 费用 三 天 内 退还 。 | Se canceló el evento; el pago se reembolsará en tres días. | The event has been canceled. Your money will be refunded within three days. |
+| 请 大家 往 后=atrás/back 退 一点儿=un_poco/a_bit 。 | Por favor, háganse un poco para atrás. | Step back a little, everyone, please. |
+| 活动 取消 了 ， 费用 三 天=días/days 内 退还 。 | Se canceló el evento; el pago se reembolsará en tres días. | The event has been canceled. Your money will be refunded within three days. |
+| 杯子 是=es/is 坏 的 ， 商家 马上 退还·了=completado/completed 钱 。 | La taza venía rota y la tienda devolvió el dinero enseguida. | The cup was broken, and the seller refunded the money right away. |
 
 ## rule buyers-and-sellers
 
@@ -134,7 +136,7 @@ Online, whoever sells is the 商家, whether it’s a company or a lady with two
 
 | text | es | en |
 | --- | --- | --- |
-| [商家/大脑/海关] 说 今天 下午 就 能=puedes/can 寄 出去 。 | El vendedor dice que hoy mismo en la tarde lo manda. | The seller says it can go out this afternoon. |
+| [商家/大脑/海关] 说 今天 下午 就 能=puede/can 寄 出去 。 | El vendedor dice que hoy mismo en la tarde lo manda. | The seller says it can go out this afternoon. |
 | 本2 店 不 出售 烟 和 酒 。 | En esta tienda no se venden cigarros ni alcohol. | This store does not sell tobacco or alcohol. |
 | 这 本=volumen/copy 新 书 的 售价 是=es/is 四·十·五 元 。 | El precio de este libro nuevo es de cuarenta y cinco yuanes. | This new book sells for forty-five yuan. |
 
@@ -154,7 +156,8 @@ Before buying online, people check two numbers: 销量, how many have been sold,
 | text | es | en |
 | --- | --- | --- |
 | 天气 一=en_cuanto/as_soon_as 冷 ， 帽子 的 [销量/品质/体力] 就=entonces/then 提高 了 。 | En cuanto hace frío suben las ventas de gorros. | As soon as it gets cold, hat sales go up. |
-| 这 家=unidad/unit 店 有=hay/there_is 一 万 多=más/more 条 好评 ， 应该 可靠 。 | Esta tienda tiene más de diez mil reseñas buenas, ha de ser confiable. | This store has more than ten thousand good reviews. It must be reliable. |
+| 这 家=unidad/unit 店 有=hay/there_is 一 万 多=y_pico/plus 条 好评 ， 应该 可靠 。 | Esta tienda tiene más de diez mil reseñas buenas, ha de ser confiable. | This store has more than ten thousand good reviews. It must be reliable. |
+| 品质 好 ， 好评 自然 就 多=más/more 。 | Si la calidad es buena, las buenas reseñas llegan solas. | If the quality is good, the good reviews come naturally. |
 
 ## rule second-hand
 
@@ -171,7 +174,7 @@ It goes before the noun: 二手车, 二手书, 二手房. There’s no shame in 
 
 | text | es | en |
 | --- | --- | --- |
-| 我 这 辆 自行车 是=es/is [二手/高档/单] 的 ， 才 八·十 块 。 | Mi bici es de segunda mano, me costó ochenta yuanes. | My bike is second-hand. It only cost eighty yuan. |
+| 我 这 辆 自行车 是=es/is [二手/高档/单] 的 ， 才=solo/only 八·十 块 。 | Mi bici es de segunda mano, me costó ochenta yuanes. | My bike is second-hand. It only cost eighty yuan. |
 | 刘 经理 又 收 了 几=unos/a_few 百 本=volumen/copy 二手 书 。 | El gerente Liu volvió a comprar varios cientos de libros usados. | Mr. Liu has bought another few hundred used books. |
 
 ## rule around-the-corner
@@ -192,6 +195,7 @@ At a 便利店 you can pay your electricity bill, heat up your lunch and buy 日
 | 牙膏 用 完 了 ， 我 去 楼 下=bajo/under 的 [便利店/急诊/车库] 买 。 | Se acabó la pasta de dientes, voy a la tienda de abajo. | We’re out of toothpaste. I’ll go to the convenience store downstairs. |
 | 日用品 都 在=en/in 二 层 。 | Los artículos de uso diario están en el segundo piso. | Everyday items are on the second floor. |
 | 这 种 沙发 有=tiene/has 三 种 样式 。 | Este sofá viene en tres modelos. | This sofa comes in three styles. |
+| 便利店 也 卖 日用品 ， 就是 贵 一点儿 。 | En la tienda de conveniencia también venden cosas de uso diario, solo que un poco más caras. | The convenience store sells everyday items too; they just cost a bit more. |
 
 ## rule one-at-a-time
 
@@ -209,7 +213,7 @@ As an adjective, it’s “single”: 单人床, a single bed. As a noun, it’s
 | text | es | en |
 | --- | --- | --- |
 | 我 想=quiero/want_to 订 一=un/a 个 [单/硬/二手] 人=personas/people 间 ， 住 两 晚 。 | Quiero reservar un cuarto individual por dos noches. | I’d like to book a single room for two nights. |
-| 今天 才 上午 十 点 ， 我们 已经 卖·了=completado/completed 一·百 单 。 | Apenas son las diez y ya vendimos cien pedidos. | It’s only ten in the morning, and we’ve already sold a hundred orders. |
+| 今天 才=solo/only 上午 十 点 ， 我们 已经 卖·了=completado/completed 一·百 单 。 | Apenas son las diez y ya vendimos cien pedidos. | It’s only ten in the morning, and we’ve already sold a hundred orders. |
 
 ## rule no-more-than
 
@@ -238,11 +242,11 @@ You know 不过 as “but.” Before a verb or an amount, it’s “no more than
 | --- | --- | --- | --- |
 | liming | 您 买·了=completado/completed 什么 ？ 门口 放·着 十 个 大 箱子 ！ | ¿Qué compró? ¡Hay diez cajas enormes en la entrada! | What did you buy? There are ten huge boxes at the door! |
 | landlord | 卫生 纸 。 昨天 晚上 十·二 点 促销 ， 折扣 特别 大 。 | Papel higiénico. Anoche a las doce hubo promoción, con un descuentazo. | Toilet paper. There was a sale at midnight, with a huge discount. |
-| liming | 您 一=un/a 个 人=personas/people 用 得 完 吗 ？ | ¿Y se lo va a acabar usted sola? | You live alone. Can you use it all? |
+| liming | 您 一=un/a 个 人=personas/people 用 得=poder/able 完 吗 ？ | ¿Y se lo va a acabar usted sola? | You live alone. Can you use it all? |
 | landlord | 纸 又 不 会=futuro/will 坏 。 而且 买 九 送 一 。 | El papel no se echa a perder. Y por nueve cajas te regalan una. | Paper doesn’t go bad. And if you buy nine boxes, you get one free. |
 | liming | 那=entonces/then 您 省2 了 多少 钱 ？ | ¿Y cuánto se ahorró? | So how much did you save? |
 | landlord | 省2 了 四·十 块 ， 花·了=completado/completed 六 百 。 …… 你 笑 什么 笑 ！ 这 都 是=es/is 优质 品牌 ！ | Me ahorré cuarenta y gasté seiscientos. …¡De qué te ríes! ¡Es una marca de primera! | I saved forty and spent six hundred. …What are you laughing at? It’s a top-quality brand! |
-| liming | 我 没 笑 。 我 是=énfasis/emphasis 在=está/is 想=pensar/think ， 这些 箱子 可以 做 沙发 。 | No me río. Es que estaba pensando que las cajas pueden servir de sofá. | I’m not laughing. I was just thinking the boxes would make a good sofa. |
+| liming | 我 没 笑 。 我 是=énfasis/emphasis 在=estoy/am 想=pensar/think ， 这些 箱子 可以 做 沙发 。 | No me río. Es que estaba pensando que las cajas pueden servir de sofá. | I’m not laughing. I was just thinking the boxes would make a good sofa. |
 
 ## text five-stars
 
@@ -252,8 +256,8 @@ You know 不过 as “but.” Before a verb or an amount, it’s “no more than
 | text | es | en |
 | --- | --- | --- |
 | 买 东西 以前 ， 我 喜欢 看·看 别 的 顾客 怎么 说 。 | Antes de comprar me gusta ver qué dicen los demás clientes. | Before I buy anything, I like to see what other customers say. |
-| 一=un/a 件 毛衣 的 下面 有=había/there_was 人=gente/people 写 ：“ 颜色 跟 图片 上=en/on 不 一样 ， 可是 我 妈妈 很 喜欢 。 毛衣 现在 是=es/is 她 的 了 。 ” | Debajo de un suéter alguien escribió: «El color no es como en la foto, pero a mi mamá le encantó. Ahora el suéter es de ella». | Under a sweater, someone wrote: “The color isn’t the same as in the picture, but my mom loves it. It’s hers now.” |
-| 一=un/a 把 椅子 的 下面 ：“ 我 还=todavía/still 没 坐·过 。 猫 不 让=hacer_que/make 。 猫 给=a/to 五 分 。 ” | Debajo de una silla: «Todavía no me he sentado. La gata no me deja. La gata le da cinco puntos». | Under a chair: “I haven’t sat in it yet. The cat won’t let me. The cat gives it five stars.” |
+| 一=un/a 件 毛衣 的 下面 有=había/there_was 人=gente/people 写 ：“ 颜色 跟 图片 上=en/on 不 一样 ， 可是 我 妈妈 很 喜欢 。 毛衣 现在 是=es/is 她=su/her 的 了 。 ” | Debajo de un suéter alguien escribió: «El color no es como en la foto, pero a mi mamá le encantó. Ahora el suéter es de ella». | Under a sweater, someone wrote: “The color isn’t the same as in the picture, but my mom loves it. It’s hers now.” |
+| 一=un/a 把 椅子 的 下面 ：“ 我 还=todavía/still 没 坐·过 。 猫 不 让=ceder/give_way 。 猫 给=a/to 五 分 。 ” | Debajo de una silla: «Todavía no me he sentado. La gata no me deja. La gata le da cinco puntos». | Under a chair: “I haven’t sat in it yet. The cat won’t let me. The cat gives it five stars.” |
 | 一=un/a 个 镜子 的 下面 ：“ 镜子 没=no_tener/not_have 问题 ， 问题 是=es/is 我 。 不 退 了 。 ” | Debajo de un espejo: «El espejo está bien, el problema soy yo. No lo devuelvo». | Under a mirror: “Nothing wrong with the mirror. The problem is me. I’m keeping it.” |
 | 商家 都 会=futuro/will 回复 。 镜子 的 商家 写 ：“ 您 没=no_tener/not_have 问题 ， 灯 有=tiene/has 问题 。 我们 也 卖 灯 。 ” | Los vendedores siempre contestan. El del espejo escribió: «Usted no tiene ningún problema, es su lámpara. También vendemos lámparas». | The sellers always reply. The mirror seller wrote: “There’s nothing wrong with you. It’s your lamp. We also sell lamps.” |
 
@@ -265,7 +269,7 @@ You know 不过 as “but.” Before a verb or an amount, it’s “no more than
 | text | es | en |
 | --- | --- | --- |
 | 出售 ： 二手 钢琴 一 架 。 | Se vende: un piano de segunda mano. | For sale: one second-hand piano. |
-| 名牌 ， 优质 木头 ， 样式 简单 漂亮 。 买·了=completado/completed 三 年 ， 只2 弹·过 三 次 ， 跟 新 的 差不多 。 | De marca, buena madera, diseño sencillo y elegante. Lo tengo hace tres años y lo he tocado tres veces: está casi nuevo. | Famous brand, top-quality wood, simple and elegant style. Bought three years ago and played three times. As good as new. |
+| 名牌 ， 优质 木头 ， 样式 简单 漂亮 。 买·了=completado/completed 三 年=años/years ， 只2 弹·过 三 次=veces/times ， 跟 新 的 差不多 。 | De marca, buena madera, diseño sencillo y elegante. Lo tengo hace tres años y lo he tocado tres veces: está casi nuevo. | Famous brand, top-quality wood, simple and elegant style. Bought three years ago and played three times. As good as new. |
 | 为什么 卖 ？ 因为 我 一=en_cuanto/as_soon_as 弹 ， 邻居 的 狗 就=entonces/then 跟·着 唱 ， 而且 唱 得 比 我 好=bien/well 。 | ¿Por qué lo vendo? Porque en cuanto toco, el perro del vecino canta conmigo, y canta mejor que yo. | Why am I selling? Because whenever I play, the neighbor’s dog sings along, and he sings better than I do. |
 | 售价 三·千 元 。 您 要是 今天 就 来 搬 ， 我 再 优惠 五·百 。 | Precio: tres mil yuanes. Si viene por él hoy mismo, se lo dejo en quinientos menos. | Price: three thousand yuan. If you come and move it today, I’ll take off another five hundred. |
-| 注意 ： 卖 出去 的 钢琴 不 能=puedes/can 退 。 真 的 ， 请 别 退 。 | Atención: el piano vendido no se devuelve. En serio, por favor no lo devuelva. | Please note: no returns. Really. Please don’t bring it back. |
+| 注意 ： 卖 出去 的 钢琴 不 能=puede/can 退 。 真 的 ， 请 别 退 。 | Atención: el piano vendido no se devuelve. En serio, por favor no lo devuelva. | Please note: no returns. Really. Please don’t bring it back. |

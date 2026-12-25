@@ -60,9 +60,11 @@ A 县 is made up of several 乡, and a 乡 of several villages. 乡村 is the co
 | text | es | en |
 | --- | --- | --- |
 | 旅行 时 ， 他 最 喜欢 跟 [当地/劳动/富有] 人=personas/people 聊天儿 。 | Cuando viaja, lo que más le gusta es platicar con la gente del lugar. | When he travels, he loves chatting with the locals. |
-| 我 是=es/is 本地 人=personas/people ， 可是 地铁 太 多=muchos/many 了 ， 我 也 会=futuro/will 迷路 。 | Yo soy de aquí, pero hay tantas líneas de metro que hasta yo me pierdo. | I’m from here, but there are so many subway lines that even I get lost. |
+| 我 是=es/is 本地 人 ， 可是 地铁 太 多=muchos/many 了 ， 我 也 会=futuro/will 迷路 。 | Yo soy de aquí, pero hay tantas líneas de metro que hasta yo me pierdo. | I’m from here, but there are so many subway lines that even I get lost. |
 | 这 个 县 有=tiene/has 十·二 个 乡 。 | Este condado tiene doce municipios. | This county has twelve townships. |
 | 城市 人 去 乡村 休闲 ， 乡村 人 去 城市 挣 钱 。 | La gente de la ciudad va al campo a descansar y la del campo va a la ciudad a ganar dinero. | City people go to the country to relax, and country people go to the city to earn money. |
+| 这些 蔬菜 是=énfasis/emphasis 本地 产 的=énfasis/emphasis ， 今天 早上 刚 摘 。 | Estas verduras son de la zona; las cortaron esta mañana. | These vegetables are grown locally and were picked just this morning. |
+| 乡 里=en/in 只2 有=hay/there_is 一=un/a 家=unidad/unit 银行 ， 中午 还=además/also 休息 。 | En el municipio hay un solo banco, y encima cierra al mediodía. | There’s only one bank in the township, and it closes at noon. |
 
 ## rule making-and-growing
 
@@ -82,7 +84,7 @@ Land 产 tea or fruit, and a factory 生产 shoes. 产量 is how much comes out.
 | 我=mi/my 老家 [产/摘/捡] 茶 ， 不 产 咖啡 。 | Mi tierra da té, no café. | Where I come from, they grow tea, not coffee. |
 | 这 家=unidad/unit 工厂 一=un/a 天=día/day 能=puede/can 生产 两 万 双 手套 。 | Esta fábrica produce veinte mil pares de guantes al día. | This factory can make twenty thousand pairs of gloves a day. |
 | 今年 雨水 充足 ， 玉米 的 产量 很 高 。 | Este año llovió bien y la producción de maíz es alta. | There was plenty of rain this year, so the corn yield is high. |
-| 她 大学 学 的 是=es/is 农业 ， 现在 用 手机 就 能=puedes/can 种2 菜 。 | Estudió Agronomía y ahora cultiva verduras desde el celular. | She studied agriculture, and now she can grow vegetables with her phone. |
+| 她 大学 学 的 是=es/is 农业 ， 现在 用 手机 就 能=puede/can 种2 菜 。 | Estudió Agronomía y ahora cultiva verduras desde el celular. | She studied agriculture, and now she can grow vegetables with her phone. |
 
 ## rule hands-at-work
 
@@ -100,9 +102,11 @@ You 摘 what hangs, whether it’s an apple or your glasses, and 捡 what’s on
 | text | es | en |
 | --- | --- | --- |
 | 苹果 熟 了 ， 我们 去 [摘/堆/盖] 吧=suposición/guess ！ | Ya maduraron las manzanas, ¡vamos a cortarlas! | The apples are ripe. Let’s go pick them! |
-| 谁 捡·到 一=un/a 只 红色 的 手套 ？ | ¿Alguien encontró un guante rojo? | Did anyone pick up a red glove? |
+| 谁 捡·到=lograr/manage 一=un/a 只 红色 的 手套 ？ | ¿Alguien encontró un guante rojo? | Did anyone pick up a red glove? |
 | 桌子 上=en/on 放·着 一=un/a 堆 没 改·完 的 作业 。 | En la mesa hay un montón de tareas sin calificar. | There’s a pile of ungraded homework on the desk. |
 | 这 顿 饭 是=es/is 我们 自己 的 劳动 果实 。 | Esta comida es fruto de nuestro propio trabajo. | This meal is the fruit of our own labor. |
+| 秋天 ， 树 上=en/on 挂·满 了 红色 的 果实 。 | En otoño los árboles están cargados de frutos rojos. | In autumn, the trees are heavy with red fruit. |
+| 我 在=en/at 公园 捡·到=lograr/manage 一=un/a 把 钥匙 ， 不 知道 是=es/is 谁 的 。 | Encontré una llave en el parque y no sé de quién es. | I picked up a key in the park, and I don’t know whose it is. |
 
 ## rule rich-and-poor
 
@@ -119,11 +123,13 @@ You 摘 what hangs, whether it’s an apple or your glasses, and 捡 what’s on
 
 | text | es | en |
 | --- | --- | --- |
-| 以前 我们 村 很 [穷/平/湿] ， 连 路 都 没有=o_no/or_not 。 | Antes mi pueblo era muy pobre, ni camino tenía. | Our village used to be so poor it didn’t even have a road. |
+| 以前 我们 村 很 [穷/平/湿] ， 连 路 都 没有=no_hay/there_isn’t 。 | Antes mi pueblo era muy pobre, ni camino tenía. | Our village used to be so poor it didn’t even have a road. |
 | 他 不 富 ， 可是 每 个 月=mes/month 都 给=a/to 学校 捐 书 。 | No es rico, pero cada mes le dona libros a la escuela. | He isn’t rich, but he donates books to the school every month. |
-| 这 位 老师 富有 耐心 ， 学生 都 喜欢 她=su/her 。 | Es una profesora con muchísima paciencia y sus alumnos la adoran. | She’s a teacher with endless patience, and her students love her. |
+| 这 位 老师 富有 耐心 ， 学生 都 喜欢 她=la/her 。 | Es una profesora con muchísima paciencia y sus alumnos la adoran. | She’s a teacher with endless patience, and her students love her. |
 | 尊重 老人 是=es/is 我们=nuestra/our 的 优良 传统 。 | El respeto a los mayores es una de nuestras buenas tradiciones. | Respect for elders is one of our fine traditions. |
 | 房东 真 能干 ， 一=una/one 个 人=personas/people 做 三·百 个 包子 。 | La casera es incansable: hace trescientos bollos ella sola. | The landlady’s a wonder. She makes three hundred buns all by herself. |
+| 他 富 了 以后 ， 还是=sigue/still 骑 那 辆 旧 自行车 。 | Aunque se hizo rico, sigue andando en aquella bicicleta vieja. | Even after he got rich, he still rides that old bicycle. |
+| 这 首 歌 富有 当地 特色 。 | Esta canción tiene mucho sabor local. | This song is full of local flavor. |
 
 ## rule women-at-work
 
@@ -151,10 +157,10 @@ You 摘 what hangs, whether it’s an apple or your glasses, and 捡 what’s on
 | who | text | es | en |
 | --- | --- | --- | --- |
 | farmer | 欢迎 来·到=hasta/to 我们 县 ！ 春天 是=es/is 摘 茶叶 的 季节 ， 今天 你们 也 参加 劳动 吧=suposición/guess 。 | ¡Bienvenidos al condado! En primavera se corta el té, así que hoy ustedes también trabajan. | Welcome to our county! Spring is tea-picking season, so today you’ll be working, too. |
-| dawei | 没 问题 ！ 我 手 快 。 | ¡Sin problema! Soy rápido con las manos. | No problem! I’ve got quick hands. |
+| dawei | 没=no_tener/not_have 问题 ！ 我 手 快 。 | ¡Sin problema! Soy rápido con las manos. | No problem! I’ve got quick hands. |
 | farmer | 只2 摘 最 上面 的 两 片 小 叶子 ， 别 的 不 要 。 | Corten solo las dos hojitas de la punta, lo demás no. | Pick only the two little leaves at the top. Leave the rest. |
-| mali | 当地 的 妇女 真 能干 ！ 她们 一=una/one 个 人=personas/people 一=un/a 天=día/day 能=puede/can 摘 多少 ？ | ¡Qué hábiles son las mujeres de aquí! ¿Cuánto corta cada una en un día? | The women here are amazing! How much can one of them pick in a day? |
-| farmer | 四 五 公斤 吧=suposición/guess 。 小伙子 ， 让=hacer_que/make 我 看·看 你=tu/your 的 …… 你 摘 了 一 大 堆 啊 ！ | Unos cuatro o cinco kilos. A ver, joven, enséñame lo tuyo… ¡Mira nada más qué montón! | Four or five kilos. Let me see yours, young man… What a big pile! |
+| mali | 当地 的 妇女 真 能干 ！ 她们 一=una/one 个 人=personas/people 一=un/a 天=día/day 能 摘 多少 ？ | ¡Qué hábiles son las mujeres de aquí! ¿Cuánto corta cada una en un día? | The women here are amazing! How much can one of them pick in a day? |
+| farmer | 四 五 公斤 吧=suposición/guess 。 小伙子 ， 让 我 看·看 你=tu/your 的 …… 你 摘 了 一 大 堆 啊 ！ | Unos cuatro o cinco kilos. A ver, joven, enséñame lo tuyo… ¡Mira nada más qué montón! | Four or five kilos. Let me see yours, young man… What a big pile! |
 | dawei | 怎么样 ？ 产量 高 吧=suposición/guess ？ | ¿Qué tal? Buena producción, ¿no? | How’s that? Not a bad yield, right? |
 | farmer | 高 。 可是 一半 是=es/is 草 。 | Buena, sí. Pero la mitad es pasto. | Not bad. But half of it is grass. |
 
@@ -165,11 +171,11 @@ You 摘 what hangs, whether it’s an apple or your glasses, and 捡 what’s on
 
 | text | es | en |
 | --- | --- | --- |
-| 你 知道 半 公斤 好 茶叶 要=necesitar/need 摘 多少 次=veces/times 吗 ？ 当地 人=personas/people 说 ， 差不多 六 万 次=veces/times 。 | ¿Sabes cuántas veces hay que estirar la mano para juntar medio kilo de buen té? La gente del lugar dice que unas sesenta mil. | Do you know how many times you have to reach out to pick half a kilo of good tea? The locals say about sixty thousand. |
-| 我=mis/my 在=en/in 山 上=en/on 站2 了 一=un/a 天=día/day ， 腰 又 酸 又 疼 ， 只2 摘 了 不 到 二·百 克 。 | Yo pasé un día entero de pie en la montaña, con la espalda deshecha, y no junté ni doscientos gramos. | I stood on the hillside all day until my back ached, and I picked less than two hundred grams. |
+| 你 知道 半 公斤 好 茶叶 要=necesitar/need 摘 多少 次=veces/times 吗 ？ 当地 人 说 ， 差不多 六 万 次=veces/times 。 | ¿Sabes cuántas veces hay que estirar la mano para juntar medio kilo de buen té? La gente del lugar dice que unas sesenta mil. | Do you know how many times you have to reach out to pick half a kilo of good tea? The locals say about sixty thousand. |
+| 我 在=en/in 山 上=en/on 站2 了 一=un/a 天=día/day ， 腰 又 酸 又 疼 ， 只2 摘 了 不 到 二·百 克 。 | Yo pasé un día entero de pie en la montaña, con la espalda deshecha, y no junté ni doscientos gramos. | I stood on the hillside all day until my back ached, and I picked less than two hundred grams. |
 | 旁边 的 阿姨 七·十 岁 了 ， 一边 摘 一边 唱 ， 手 像 小 鸟 一样 。 | La señora de al lado, de setenta años, cortaba cantando, y las manos se le movían como pajaritos. | The woman beside me, seventy years old, sang as she picked, her hands like little birds. |
-| 她 给=a/to 我=mi/my 看·了=completado/completed 她=su/her 的 手 ： 每 个 手指 都 是=es/is 绿色 的 。 | Me enseñó las manos: tenía todos los dedos verdes. | She showed me her hands. Every finger was green. |
-| 以前 喝 茶 ， 我=mis/my 常常 只2 喝 半 杯 就 倒 了 。 今天 晚上 ， 我=mis/my 一=un/one 口 也=ni/even 没 剩 。 | Antes me tomaba media taza y tiraba el resto. Esta noche no dejé ni un trago. | I used to drink half a cup of tea and pour out the rest. Tonight I didn’t leave a drop. |
+| 她 给=a/to 我=mí/me 看·了=completado/completed 她=su/her 的 手 ： 每 个 手指 都 是=es/is 绿色 的 。 | Me enseñó las manos: tenía todos los dedos verdes. | She showed me her hands. Every finger was green. |
+| 以前 喝 茶 ， 我 常常 只2 喝 半 杯 就 倒 了 。 今天 晚上 ， 我 一=un/one 口 也=ni/even 没 剩 。 | Antes me tomaba media taza y tiraba el resto. Esta noche no dejé ni un trago. | I used to drink half a cup of tea and pour out the rest. Tonight I didn’t leave a drop. |
 
 ## text the-road-back
 
@@ -178,8 +184,8 @@ You 摘 what hangs, whether it’s an apple or your glasses, and 捡 what’s on
 
 | text | es | en |
 | --- | --- | --- |
-| 十 年 前=antes/before ， 我=mis/my 离开 老家 去 大 城市 工作 。 那 时候 ， 村 里=en/in 很 穷 ， 年轻 人=personas/people 差不多 都 走·光 了 。 | Hace diez años dejé mi pueblo para trabajar en una gran ciudad. Entonces el pueblo era muy pobre y casi todos los jóvenes se habían ido. | Ten years ago, I left home to work in a big city. The village was poor back then, and nearly all the young people had gone. |
-| 在=en/in 城市 ， 我=mis/my 挣 得 多=muchos/many ， 花 得 也 多=muchos/many 。 我=mis/my 住·在=en/at 二·十 层 ， 却 不 知道 邻居 姓 什么 。 | En la ciudad ganaba mucho y gastaba mucho. Vivía en un piso veinte y no sabía ni cómo se apellidaban mis vecinos. | In the city I earned a lot and spent a lot. I lived on the twentieth floor and didn’t even know my neighbors’ last names. |
-| 去年 ， 我=mis/my 回来 了 。 我们 这儿 的 苹果 品种 优良 ， 只2 是=es/is 没有=o_no/or_not 人=personas/people 知道 。 我=mis/my 就 在=en/in 网上 开 直播 ， 一=un/a 个 月=mes/month 卖·出 了 三 万 斤 。 | El año pasado volví. Aquí tenemos una manzana de excelente variedad, pero nadie la conocía. Empecé a transmitir en vivo y en un mes vendimos quince toneladas. | Last year I came back. We have a wonderful variety of apple here, but nobody knew about it. I started livestreaming and sold fifteen tons in a month. |
+| 十 年=años/years 前=antes/before ， 我 离开 老家 去 大 城市 工作 。 那 时候 ， 村 里=en/in 很 穷 ， 年轻 人=gente/people 差不多 都 走·光 了 。 | Hace diez años dejé mi pueblo para trabajar en una gran ciudad. Entonces el pueblo era muy pobre y casi todos los jóvenes se habían ido. | Ten years ago, I left home to work in a big city. The village was poor back then, and nearly all the young people had gone. |
+| 在=en/in 城市 ， 我 挣 得 多=muchos/many ， 花 得 也 多=muchos/many 。 我 住·在=en/at 二·十 层 ， 却 不 知道 邻居 姓 什么 。 | En la ciudad ganaba mucho y gastaba mucho. Vivía en un piso veinte y no sabía ni cómo se apellidaban mis vecinos. | In the city I earned a lot and spent a lot. I lived on the twentieth floor and didn’t even know my neighbors’ last names. |
+| 去年 ， 我 回来 了 。 我们 这儿 的 苹果 品种 优良 ， 只2 是=es/is 没有=no_hay/there_isn’t 人=gente/people 知道 。 我 就 在=en/in 网上 开 直播 ， 一=un/a 个 月=mes/month 卖·出 了 三 万 斤 。 | El año pasado volví. Aquí tenemos una manzana de excelente variedad, pero nadie la conocía. Empecé a transmitir en vivo y en un mes vendimos quince toneladas. | Last year I came back. We have a wonderful variety of apple here, but nobody knew about it. I started livestreaming and sold fifteen tons in a month. |
 | 乡村 的 生活 也 有=tiene/has 缺点 ： 看 病 不 方便 ， 电影院 要=hay_que/have_to 开 一=un/a 个 小时=horas/hours 的 车 才 到 。 | La vida del campo también tiene sus desventajas: ir al médico es complicado y el cine queda a una hora en coche. | Country life has its downsides, too. Seeing a doctor isn’t easy, and the movie theater’s an hour’s drive away. |
-| 可是 晚上 我=mis/my 出·门 走·一·走 ， 每 个 人=personas/people 都 叫 得 出 我=mi/my 的 名字 。 | Pero en la noche salgo a caminar y todos me saludan por mi nombre. | But when I go out for a walk in the evening, everyone calls me by name. |
+| 可是 晚上 我 出·门 走·一·走 ， 每 个 人=personas/people 都 叫 得=poder/able 出 我=mi/my 的 名字 。 | Pero en la noche salgo a caminar y todos me saludan por mi nombre. | But when I go out for a walk in the evening, everyone calls me by name. |

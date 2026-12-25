@@ -59,7 +59,7 @@ A 夜市 opens at 傍晚, as the sun goes down, and runs until midnight. 傍晚 
 
 | text | es | en |
 | --- | --- | --- |
-| [傍晚/早晨/中午] ， 太阳 快要 下 山 了 ， 夜市 的 灯 一=un/a 个 一=un/a 个 亮·了=completado/completed 起来=empezar/start 。 | Al atardecer, cuando el sol está por ponerse, las luces del mercado nocturno se encienden una tras otra. | At dusk, as the sun is about to set, the lights of the night market come on one by one. |
+| [傍晚/早晨/中午] ， 太阳 快要 下=bajar/get_off 山 了 ， 夜市 的 灯 一=un/a 个 一=un/a 个 亮·了=completado/completed 起来=empezar/start 。 | Al atardecer, cuando el sol está por ponerse, las luces del mercado nocturno se encienden una tras otra. | At dusk, as the sun is about to set, the lights of the night market come on one by one. |
 | 我们 学校 后面 有=hay/there_is 一=un/a 个 很 热闹 的 夜市 。 | Detrás de nuestra escuela hay un mercado nocturno muy animado. | There’s a lively night market behind our school. |
 
 ## rule what-smells-so-good
@@ -79,7 +79,7 @@ Order 烧烤 skewers by the 串: 十串羊肉. 甜品 is any dessert, and a 雪�
 | --- | --- | --- |
 | 夏天 的 晚上 ， 吃 [烧烤/工具/粮食] 、 喝 啤酒 的 人 特别 多=muchos/many 。 | En las noches de verano, muchísima gente come parrilladas y toma cerveza. | On summer nights, lots of people are out eating barbecue and drinking beer. |
 | 吃 完 饭 ， 再 来 一=un/a 份 甜品 吧 。 | Ya que terminamos de cenar, pidamos un postre. | Now that we’ve finished dinner, let’s get some dessert. |
-| 天 太 热 ， 雪糕 还=todavía/still 没 吃 完 就 变成 水 了 。 | Hace tanto calor que la paleta se derritió antes de que me la acabara. | It was so hot that my ice cream bar melted before I could finish it. |
+| 天=tiempo/weather 太 热 ， 雪糕 还=todavía/still 没 吃 完 就 变成 水 了 。 | Hace tanto calor que la paleta se derritió antes de que me la acabara. | It was so hot that my ice cream bar melted before I could finish it. |
 
 ## rule only-found-here
 
@@ -98,6 +98,7 @@ A 特产 is grown or made in a place, and you take it home as a gift. 特色 is 
 | --- | --- | --- |
 | [老板/经理/演员] ， 你们 店 有=tiene/has 什么 特色 菜 ？ | Oiga, ¿cuál es la especialidad de la casa? | Excuse me, what’s your specialty here? |
 | 从 云南 回来 ， 他 给=para/for 每 个 人=personas/people 带·了=completado/completed 一=un/a 份 特产 。 | Volvió de Yunnan con un producto típico para cada quien. | He came back from Yunnan with a local treat for everyone. |
+| 这里 的 特产 是=es/is 一=un/a 种 用 大米 做 的 甜品 。 | El producto típico de aquí es un dulce hecho de arroz. | The local specialty here is a dessert made from rice. |
 
 ## rule fork-and-straw
 
@@ -150,7 +151,7 @@ It’s the opposite of 香. 臭豆腐 “stinks but tastes great”: 闻着臭�
 
 | text | es | en |
 | --- | --- | --- |
-| [沿/从/把] 着 这 条 河 走 十 分钟 ， 就 能=puedes/can 看见 夜市 。 | Camina diez minutos a lo largo de este río y verás el mercado nocturno. | Walk along this river for ten minutes, and you’ll see the night market. |
+| [沿/从/把] 着 这 条 河 走 十 分钟 ， 就 能=puede/can 看见 夜市 。 | Camina diez minutos a lo largo de este río y verás el mercado nocturno. | Walk along this river for ten minutes, and you’ll see the night market. |
 | 沿 路 都 是=es/is 卖 小吃 的 ， 走 两 步 就 想=quiero/want_to 停 下来 。 | A lo largo de la calle todo son puestos de comida: das dos pasos y ya quieres pararte. | There are snack stalls all along the street. You take two steps and want to stop. |
 
 ## rule in-the-crowd
@@ -169,7 +170,7 @@ It’s the opposite of 香. 臭豆腐 “stinks but tastes great”: 闻着臭�
 | text | es | en |
 | --- | --- | --- |
 | 门口 站2·着 一 [群/根/颗] 学生 ， 正在 等 老师 。 | En la entrada hay un grupo de estudiantes esperando al maestro. | There’s a group of students at the door, waiting for their teacher. |
-| 他 在=en/at 人群 里=en/in 找·了=completado/completed 半 天 ， 也 没 看见 女儿 。 | Buscó un buen rato entre la multitud, pero no vio a su hija. | He searched the crowd for ages but couldn’t see his daughter. |
+| 他 在=en/at 人群 里=en/in 找·了=completado/completed 半 天 ， 也=tampoco/either 没 看见 女儿 。 | Buscó un buen rato entre la multitud, pero no vio a su hija. | He searched the crowd for ages but couldn’t see his daughter. |
 | 早上 八 点 的 地铁 最 [挤/淡/臭] 。 | El metro va más lleno que nunca a las ocho de la mañana. | The subway is most crowded at eight in the morning. |
 
 ## rule while-you-re-at-it
@@ -188,7 +189,7 @@ It’s doing something effortlessly, in passing: 随手关门. It can also be ca
 | text | es | en |
 | --- | --- | --- |
 | 离开 房间 时 ， 请 [随手/多么/至今] 关 灯 。 | Al salir de la habitación, apague la luz. | Please turn off the lights when you leave the room. |
-| 我 随手 把 钥匙 放·在=en/at 桌子 上=en/on ， 现在 找 不 到 了 。 | Dejé las llaves en la mesa sin fijarme y ahora no las encuentro. | I left my keys on the table without thinking, and now I can’t find them. |
+| 我 随手 把 钥匙 放·在=en/at 桌子 上=en/on ， 现在 找 不 到=lograr/manage 了 。 | Dejé las llaves en la mesa sin fijarme y ahora no las encuentro. | I left my keys on the table without thinking, and now I can’t find them. |
 
 ## rule burning-and-boiling
 
@@ -207,7 +208,7 @@ It’s doing something effortlessly, in passing: 随手关门. It can also be ca
 | --- | --- | --- |
 | 水 [烧/煮/炒] 开 了 ， 可以 喝 茶 了 。 | Ya hirvió el agua, podemos tomar té. | The water’s boiled. We can have tea now. |
 | 他 把 她 写 的 信 都 烧 了 。 | Quemó todas las cartas que ella le había escrito. | He burned all the letters she’d written. |
-| 客人 六 点 到 ， 先 把 啤酒 冰 上=en/on 。 | Los invitados llegan a las seis; ve poniendo a enfriar la cerveza. | The guests are coming at six. Put the beer on ice. |
+| 客人 六 点 到 ， 先 把 啤酒 冰 上=puesto/on 。 | Los invitados llegan a las seis; ve poniendo a enfriar la cerveza. | The guests are coming at six. Put the beer on ice. |
 
 ## rule especially-so
 
@@ -225,7 +226,7 @@ It’s more than 很: out of the ordinary, usually for a reason you mention: 下
 | text | es | en |
 | --- | --- | --- |
 | 过节 的 时候 ， 夜市 [格外/稍微/尽量] 热闹 。 | En las fiestas, el mercado nocturno está más animado que nunca. | During the holidays, the night market is especially lively. |
-| 雨 停 了 ， 天 格外 蓝 。 | Dejó de llover y el cielo está de un azul increíble. | The rain has stopped, and the sky is unusually blue. |
+| 雨 停 了 ， 天=cielo/sky 格外 蓝 。 | Dejó de llover y el cielo está de un azul increíble. | The rain has stopped, and the sky is unusually blue. |
 
 ## rule as-if-it-were
 
@@ -261,7 +262,7 @@ In China you pay for nearly everything with one: you scan the seller’s, 扫二
 | text | es | en |
 | --- | --- | --- |
 | 扫 一下 桌子 上=en/on 的 [二维码/吸管/叉子] ， 就 能=puede/can 点2 菜 。 | Escanea el código QR de la mesa para pedir. | Scan the QR code on the table to order. |
-| 手机 没 电 了 ， 二维码 打 不 开 。 | Se me acabó la pila y no puedo abrir el código QR. | My phone’s dead, so I can’t open the QR code. |
+| 手机 没=no_tener/not_have 电 了 ， 二维码 打=abrir/open 不 开 。 | Se me acabó la pila y no puedo abrir el código QR. | My phone’s dead, so I can’t open the QR code. |
 
 ## dialogue the-stinky-tofu-test
 
@@ -300,10 +301,10 @@ In China you pay for nearly everything with one: you scan the seller’s, 扫二
 
 | text | es | en |
 | --- | --- | --- |
-| 学校 门口 的 夜市 里=en/in ， 有=hay/there_is 一 对=pareja/pair 卖 烧烤 的 夫妻 ， 一=en_cuanto/as_soon_as 卖 就 是=es/is 十·五 年 。 | En el mercado nocturno de la escuela hay una pareja que vende brochetas desde hace quince años. | At the night market by the school, there’s a couple who’ve been selling barbecue for fifteen years. |
+| 学校 门口 的 夜市 里=en/in ， 有=hay/there_is 一 对=pareja/pair 卖 烧烤 的 夫妻 ， 一=en_cuanto/as_soon_as 卖 就 是=es/is 十·五 年=años/years 。 | En el mercado nocturno de la escuela hay una pareja que vende brochetas desde hace quince años. | At the night market by the school, there’s a couple who’ve been selling barbecue for fifteen years. |
 | 他们=su/their 的 灯 比 别人 的 亮 ， 晚上 下课 的 学生 沿·着 小 路 走 ， 都 能=puede/can 看见 。 | Su lámpara alumbra más que las otras: los estudiantes que salen de noche la ven desde el camino. | Their lamp is brighter than the others, so students walking home along the path after evening classes can always see it. |
 | 去年 冬天 ， 老板 生病 住院 ， 那 天 晚上 ， 灯 没 亮 。 | El invierno pasado el dueño se enfermó y lo hospitalizaron, y la lámpara no se encendió. | Last winter, the owner fell ill and went into the hospital, and the lamp stayed dark. |
-| 第 二 天 ， 门 上=en/on 有=hay/there_is 人=gente/people 留·了=completado/completed 一=un/a 张2 条 ： “ 叔叔 ， 我们 等 您 回来 。 ” | Al día siguiente alguien dejó un papelito en la puerta: «Señor, lo esperamos de vuelta». | The next day, someone left a note on the door: “We’re waiting for you to come back.” |
-| 后来 条 越 来 越 多=muchos/many ， 像 一 群 小 鸟 似的 。 | Luego hubo más y más papelitos, como una bandada de pajaritos. | More and more notes appeared, like a flock of little birds. |
+| 第 二 天 ， 门 上=en/on 有=hay/there_is 人=gente/people 留·了=completado/completed 一=un/a 张2 条=nota/note ： “ 叔叔 ， 我们 等 您 回来 。 ” | Al día siguiente alguien dejó un papelito en la puerta: «Señor, lo esperamos de vuelta». | The next day, someone left a note on the door: “We’re waiting for you to come back.” |
+| 后来 条=notas/notes 越来越 多=muchos/many ， 像 一 群 小 鸟 似的 。 | Luego hubo más y más papelitos, como una bandada de pajaritos. | More and more notes appeared, like a flock of little birds. |
 | 一=un/a 个 月 以后 ， 灯 又 亮 了 ， 那 天 来 的 学生 格外 多=muchos/many 。 | Un mes después la lámpara volvió a encenderse, y ese día llegaron más estudiantes que nunca. | A month later, the lamp came back on, and more students came that day than ever. |
 | 老板 一边 烤 肉 一边 笑 ： “ 今天 不用 扫 二维码 ， 我 请客 ！ ” | El dueño asaba la carne y se reía: «Hoy no hay que escanear nada, ¡yo invito!». | The owner laughed as he grilled. “No need to scan the QR code today. It’s on me!” |

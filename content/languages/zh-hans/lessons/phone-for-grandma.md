@@ -81,6 +81,7 @@ review:
 | 您 能=puede/can 给=para/for 我 [推荐/改进/移动] 一=un/a 个 菜 吗 ？ | ¿Me recomienda algún plato? | Could you recommend a dish? |
 | 老师 们 正在 推广 这 种 学习 方法 。 | Los profesores están promoviendo este método de estudio. | The teachers are promoting this way of studying. |
 | 这 种 电动 车 很 快 就 会=futuro/will 走 进 大众 的 生活 。 | Este tipo de vehículo eléctrico pronto entrará en la vida de todos. | This kind of electric car will soon be part of everyone’s life. |
+| 科学 知识 需要 向 大众 推广 。 | El conocimiento científico hay que difundirlo entre el gran público. | Scientific knowledge needs to be brought to the general public. |
 
 ## rule finding-out-what-users-want
 
@@ -100,7 +101,8 @@ The 对象 is who something is aimed at; in another context, a partner: 找对�
 | 我们 发 了 三·百 份 [问卷/特征/屏幕] 。 | Repartimos trescientos cuestionarios. | We handed out three hundred questionnaires. |
 | 很 多=muchos/many 用户 反映 字 太 小 。 | Muchos usuarios se quejan de que la letra es demasiado pequeña. | Many users report that the text is too small. |
 | 这 门 课 的 对象 是=es/is 刚 开始 学 汉语 的 人=personas/people 。 | Este curso está pensado para quienes empiezan a estudiar chino. | This course is aimed at people just starting Chinese. |
-| 针对 这 个 问题 ， 公司 做·了=completado/completed 三 次 改进 。 | En respuesta a este problema, la empresa hizo tres mejoras. | To address this problem, the company made three improvements. |
+| 针对 这 个 问题 ， 公司 做·了=completado/completed 三 次=veces/times 改进 。 | En respuesta a este problema, la empresa hizo tres mejoras. | To address this problem, the company made three improvements. |
+| 说话 要=hay_que/have_to 看=leer/read 对象 ， 跟 孩子 说话 就 得2 简单 一点儿 。 | Al hablar hay que ver con quién: a un niño hay que hablarle sencillo. | How you speak depends on who you’re talking to: with a child, keep it simple. |
 
 ## rule settings-and-apps
 
@@ -118,9 +120,10 @@ Phone vocabulary: 设置 is the settings, and also setting them; 应用 are the 
 | text | es | en |
 | --- | --- | --- |
 | 飞机 要=ir_a/going_to 起飞 了 ， 请 打开 手机 的 飞行 [模式/对象/特征] 。 | Vamos a despegar, pongan el teléfono en modo avión. | We’re about to take off. Please put your phone in airplane mode. |
-| 这 种 技术 可以 应用 到=hasta/to 很 多=más/more 方面 。 | Esta tecnología se puede aplicar en muchos campos. | This technology can be applied in many areas. |
+| 这 种 技术 可以 应用 到=hasta/to 很 多=muchos/many 方面 。 | Esta tecnología se puede aplicar en muchos campos. | This technology can be applied in many areas. |
 | 有=hay/there_is 问题 ， 请 [拨打/推广/反映] 这 个 号码 。 | Si tiene algún problema, marque este número. | If you have any problems, please call this number. |
 | 铃 响 了 ， 快 去 开 门 。 | Está sonando el timbre, corre a abrir. | The bell’s ringing. Go get the door. |
+| 把 手机 设置·到=hasta/to 飞行 模式 ， 世界 就 安静 了 。 | Pones el celular en modo avión y el mundo se queda en silencio. | Set your phone to airplane mode and the world goes quiet. |
 
 ## rule moving-things
 
@@ -139,7 +142,9 @@ Phone vocabulary: 设置 is the settings, and also setting them; 应用 are the 
 | --- | --- | --- |
 | 请 把 桌子 往 右 [移/拼/搞] 一点儿 。 | Mueva la mesa un poco a la derecha, por favor. | Please shift the table a little to the right. |
 | 地图 上=en/on 那 个 移动 的 点=punto/dot 就 是=es/is 公共 汽车 。 | Ese punto que se mueve en el mapa es el autobús. | That moving dot on the map is the bus. |
-| 为了 这 个 项目 ， 大家 拼 了 三 个 月=mes/month 。 | Por este proyecto todos se dejaron la piel tres meses. | Everyone went all out for three months on this project. |
+| 为了 这 个 项目 ， 大家 拼 了 三 个 月=meses/months 。 | Por este proyecto todos se dejaron la piel tres meses. | Everyone went all out for three months on this project. |
+| 把 沙发 移·开 以后 ， 我们 找·到=lograr/manage 了 三 只 袜子 。 | Al mover el sofá encontramos tres calcetines. | When we moved the sofa, we found three socks. |
+| 大家 都 用 手机 以后 ， 移动 支付 就 流行 了 。 | Cuando todos tuvieron celular, se popularizó el pago móvil. | Once everybody was using cell phones, mobile payment caught on. |
 
 ## rule new-and-distinctive
 
@@ -166,14 +171,14 @@ Phone vocabulary: 设置 is the settings, and also setting them; 应用 are the 
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| liming | 张 爷爷 ， 我们 的 新型 手机 做·好=listo/done 了 ， 您 试·试 。 | Abuelo Zhang, ya está listo nuestro teléfono. Pruébelo. | Grandpa Zhang, our new phone’s ready. Give it a try. |
+| liming | 张 爷爷 ， 我们=nuestro/our 的 新型 手机 做·好=listo/done 了 ， 您 试·试 。 | Abuelo Zhang, ya está listo nuestro teléfono. Pruébelo. | Grandpa Zhang, our new phone’s ready. Give it a try. |
 | zhang | 铃 够 响 ， 字 也 够 大 。 可是 设置 里=en/in 有=hay/there_is 四·十 个 选择 。 我 想 给=a/to 儿子 打 电话 ， 按 哪 个 ？ | El timbre suena fuerte y la letra es grande. Pero en los ajustes hay cuarenta opciones. Si quiero llamar a mi hijo, ¿cuál toco? | The ringtone’s loud enough, and the text is big enough. But there are forty options in the settings. If I want to call my son, which one do I press? |
 | meina | 您 先 输入 号码 …… | Primero introduce el número… | First you enter the number… |
 | zhang | 我 不 要 输入 号码 。 我 要 按 一下 ， 就 听见 他=su/his 的 声音 。 | No quiero introducir ningún número. Quiero tocar una vez y oír su voz. | I don’t want to enter a number. I want to press once and hear his voice. |
-| liming | 好 ， 改 ！ 还=además/also 缺 什么 ？ | ¡Bien, se cambia! ¿Qué más falta? | Right, we’ll change it! What else is missing? |
-| zhang | 还=además/also 缺 一=un/a 个 “ 我 不 懂 ” 。 按 了 ， 就 有=hay/there_is 人=personas/people 来 帮 我 。 | Falta una tecla de «no entiendo». La toco y alguien viene a ayudarme. | It’s missing an “I don’t get it” button. I press it, and someone comes to help. |
-| meina | 真 有 您 的=que/who ！ 这 才 是=es/is 创新 ！ | ¡Qué ocurrencia! ¡Eso sí que es innovar! | You’re something else! Now that’s innovation! |
-| liming | 可是 谁 接 这 个 电话 呢=énfasis/emphasis ？ | Pero ¿y quién contesta esa llamada? | But who’s going to answer that call? |
+| liming | 好 ， 改 ！ 还=todavía/still 缺 什么 ？ | ¡Bien, se cambia! ¿Qué más falta? | Right, we’ll change it! What else is missing? |
+| zhang | 还=todavía/still 缺 一=un/a 个 “ 我 不 懂 ” 。 按 了 ， 就 有=hay/there_is 人=gente/people 来 帮 我 。 | Falta una tecla de «no entiendo». La toco y alguien viene a ayudarme. | It’s missing an “I don’t get it” button. I press it, and someone comes to help. |
+| meina | 真 有 您 的=que/who ！ 这 才=solo_así/only_then 是=es/is 创新 ！ | ¡Qué ocurrencia! ¡Eso sí que es innovar! | You’re something else! Now that’s innovation! |
+| liming | 可是 谁 接 这 个 电话 呢 ？ | Pero ¿y quién contesta esa llamada? | But who’s going to answer that call? |
 | landlord | 我 接 。 反正 你们 不 懂 的 时候 ， 也 都 来 问 我 。 | Yo. Al fin y al cabo, cuando ustedes no entienden algo, también vienen a preguntarme. | I will. When you lot don’t get something, you all come and ask me anyway. |
 
 ## text the-courtyard-phone
@@ -185,7 +190,7 @@ Phone vocabulary: 设置 is the settings, and also setting them; 应用 are the 
 | --- | --- | --- |
 | “ 院子 手机 ” 是=es/is 一=un/a 种 针对 老人 开发 的 新型 手机 。 它=su/its 的 特征 是=es/is ： 字 大 ， 铃 响 ， 键 少 。 | El Teléfono del Patio es un teléfono de nuevo tipo pensado para personas mayores. Sus rasgos: letra grande, timbre fuerte y pocas teclas. | The Courtyard Phone is a new type of phone developed for older people. Its features: big text, a loud ring, and very few buttons. |
 | 它 只2 有=tiene/has 两 个 键 。 第-一 个 是=es/is “ 家人 ” 。 不 用 拨打 号码 ， 按 一下 ， 您 最 想 的 人=personas/people 就 会=futuro/will 接 电话 。 | Solo tiene dos teclas. La primera es «familia». Sin marcar ningún número: con un toque contesta la persona a la que más extraña. | It has just two buttons. The first is “family.” No dialing: press once, and the person you miss most picks up. |
-| 第 二 个 是=es/is “ 我 不 懂 ” 。 按 一下 ， 一=un/a 位 阿姨 会=futuro/will 慢 慢 地 告诉 您 怎么 办 。 早上 七 点 以前 请 不 要 按 ， 她 在=está/is 做 包子 。 | La segunda es «no entiendo». Con un toque, una señora le explica con calma qué hacer. Antes de las siete de la mañana no la toque, por favor: está haciendo baozi. | The second is “I don’t get it.” Press once, and a lady will patiently tell you what to do. Please don’t press it before 7 a.m. She’s making baozi. |
+| 第 二 个 是=es/is “ 我 不 懂 ” 。 按 一下 ， 一=un/a 位 阿姨 会=futuro/will 慢 慢 地 告诉 您 怎么 办 。 早上 七 点 以前 请 不要 按 ， 她 在=está/is 做 包子 。 | La segunda es «no entiendo». Con un toque, una señora le explica con calma qué hacer. Antes de las siete de la mañana no la toque, por favor: está haciendo baozi. | The second is “I don’t get it.” Press once, and a lady will patiently tell you what to do. Please don’t press it before 7 a.m. She’s making baozi. |
 | 手机 不 见 了 怎么 办 ？ 您 叫 它=su/its 的 名字 ， 它 会=futuro/will 回答 ：“ 我 在 沙发 下面 ！ ” | ¿Y si se pierde el teléfono? Llámelo por su nombre y contestará: «¡Estoy debajo del sofá!». | What if you can’t find it? Call its name, and it’ll answer, “I’m under the sofa!” |
 | 第-一 批 三·百 个 ， 请 向 您=su/your 的 父母 推荐 。 | Primer lote: trescientas unidades. Recomiéndeselo a sus padres. | The first batch: three hundred phones. Please recommend it to your parents. |
 
@@ -197,7 +202,7 @@ Phone vocabulary: 设置 is the settings, and also setting them; 应用 are the 
 | text | es | en |
 | --- | --- | --- |
 | 开发 手机 以前 ， 我们 请 八·十 位 老人 写·了=completado/completed 问卷 。 | Antes de desarrollar el teléfono pedimos a ochenta personas mayores que respondieran un cuestionario. | Before we developed the phone, we asked eighty older people to fill in a questionnaire. |
-| “ 您 为什么 用 手机 ？ ” 七·十·九 个 人=personas/people 写 ：“ 给=a/to 孩子 打 电话 。 ” 一=un/a 个 人=personas/people 写 ：“ 孩子 让=hacer_que/make 我 用 。 ” | «¿Para qué usa el celular?» Setenta y nueve pusieron: «Para llamar a mis hijos». Una puso: «Porque mis hijos me obligan». | “Why do you use a phone?” Seventy-nine wrote, “To call my children.” One wrote, “My children make me.” |
-| “ 您 最 不 喜欢 手机 的 哪 一=una/one 点=aspecto/point ？ ” 很 多=muchos/many 人=personas/people 反映 ：“ 它 老是 更新 。 我 刚 学·会 ， 它 就 变 了 。 ” | «¿Qué es lo que menos le gusta del celular?» Muchos se quejaron: «Se actualiza a cada rato. En cuanto aprendo, cambia». | “What do you like least about your phone?” Many complained, “It’s always updating. I’ve just learned how to use it, and it changes.” |
+| “ 您 为什么 用 手机 ？ ” 七·十·九 个 人=personas/people 写 ：“ 给=a/to 孩子 打 电话 。 ” 一=un/a 个 人=personas/people 写 ：“ 孩子 让 我 用 。 ” | «¿Para qué usa el celular?» Setenta y nueve pusieron: «Para llamar a mis hijos». Una puso: «Porque mis hijos me obligan». | “Why do you use a phone?” Seventy-nine wrote, “To call my children.” One wrote, “My children make me.” |
+| “ 您 最 不 喜欢 手机 的 哪 一=una/one 点=aspecto/point ？ ” 很 多=muchos/many 人=gente/people 反映 ：“ 它 老是 更新 。 我 刚 学·会 ， 它 就 变 了 。 ” | «¿Qué es lo que menos le gusta del celular?» Muchos se quejaron: «Se actualiza a cada rato. En cuanto aprendo, cambia». | “What do you like least about your phone?” Many complained, “It’s always updating. I’ve just learned how to use it, and it changes.” |
 | “ 您 需要 几 个 应用 ？ ”“ 两 个 。 一=un/a 个 看 孙女 ， 一=un/a 个 看 天气 。 孙女 在=en/in 上海 ， 所以 我 看 上海 的 天气 。 ” | «¿Cuántas aplicaciones necesita?» «Dos: una para ver a mi nieta y otra para ver el tiempo. Mi nieta vive en Shanghái, así que miro el tiempo de Shanghái.» | “How many apps do you need?” “Two. One to see my granddaughter, one for the weather. She lives in Shanghai, so I check the weather in Shanghai.” |
-| 我们 研究 技术 ， 拼 了 三 个 月=mes/month 。 写 问卷 只2 用·了=completado/completed 一=un/a 个 上午 ， 可是 真正 的 改进 都 是=énfasis/emphasis 从=jamás/ever 这里 来 的=énfasis/emphasis 。 | Nos dejamos la piel tres meses con la parte técnica. Los cuestionarios se llenaron en una mañana, pero de ahí salieron las verdaderas mejoras. | We spent three months going all out on the technology. The questionnaires took one morning, but that’s where the real improvements came from. |
+| 我们 研究 技术 ， 拼 了 三 个 月=meses/months 。 写 问卷 只2 用·了=completado/completed 一=un/a 个 上午 ， 可是 真正 的 改进 都 是=énfasis/emphasis 从 这里 来 的=énfasis/emphasis 。 | Nos dejamos la piel tres meses con la parte técnica. Los cuestionarios se llenaron en una mañana, pero de ahí salieron las verdaderas mejoras. | We spent three months going all out on the technology. The questionnaires took one morning, but that’s where the real improvements came from. |

@@ -63,6 +63,8 @@ review:
 | 这 家=unidad/unit 企业 [拥有/等待/接收] 两·万 名 员工 。 | Esta empresa tiene veinte mil empleados. | This company has twenty thousand employees. |
 | 您 从事 什么 工作 ？ | ¿A qué se dedica usted? | What do you do for a living? |
 | 她 把 教育 当作 自己=propio/own 的 事业 。 | Para ella, la educación es la obra de su vida. | She sees education as her life’s work. |
+| 事业 再 成功 ， 也 要=hay_que/have_to 回 家=casa/home 吃 饭 。 | Por muy exitosa que sea tu carrera, hay que volver a casa a comer. | However successful your career is, you still have to go home for dinner. |
+| 这 场 会2 具有 重要 的 意义 。 | Esta reunión tiene una gran importancia. | This meeting is of great significance. |
 
 ## rule making-it-certain
 
@@ -80,7 +82,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 时间 [确定/拥有/代] 了 吗 ？ | ¿Ya quedó definida la hora? | Has the time been decided? |
-| 我=mis/my 不 确定 他 今天 来 不 来 。 | No estoy seguro de que venga hoy. | I’m not sure whether he’s coming today. |
+| 我 不 确定 他 今天 来 不 来 。 | No estoy seguro de que venga hoy. | I’m not sure whether he’s coming today. |
 | 请 确保 门 和 窗户 都 关·好=listo/done 了 。 | Asegúrense de que puertas y ventanas queden bien cerradas. | Please make sure all doors and windows are closed. |
 | 我们 正在 制订 明年 的 计划 。 | Estamos elaborando el plan del próximo año. | We’re drawing up next year’s plan. |
 | 他=su/his 的 汉语 已经 到·了=completado/completed 能=puede/can 看 小说 的 程度 。 | Su chino ya llegó al nivel de poder leer novelas. | His Chinese has reached the point where he can read novels. |
@@ -101,10 +103,11 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 菜 还=todavía/still 没 来 ， 你 去 [催/代/超出] 一下=un_momento/briefly 吧=suposición/guess 。 | La comida no llega, ve a apurarlos. | The food’s not here yet. Go and hurry them up. |
-| 别 催 我=mis/my ， 马上 就 好 ！ | ¡No me apures, ya casi termino! | Don’t rush me. I’m nearly done! |
+| 别 催 我 ， 马上 就 好 ！ | ¡No me apures, ya casi termino! | Don’t rush me. I’m nearly done! |
 | 等待 的 时间 总是 过2 得 很 慢 。 | El tiempo de espera siempre pasa lento. | Time always passes slowly when you’re waiting. |
 | 山 里=en/in 信号 弱 ， 手机 接收 不 到=lograr/manage 消息 。 | En la montaña la señal es débil y el celular no recibe mensajes. | The signal’s weak in the mountains, so phones can’t receive messages. |
 | 超市 晚上 九 点 以后 不 配送 。 | El súper no reparte después de las nueve de la noche. | The supermarket doesn’t deliver after nine at night. |
+| 新 公司 接收·了=completado/completed 所有 的 老 员工 。 | La nueva empresa se quedó con todos los empleados antiguos. | The new company took on all the old employees. |
 
 ## rule inside-outside-beyond
 
@@ -123,8 +126,10 @@ review:
 | --- | --- | --- |
 | 这 是=es/is 公司 [内部/超级/程度] 的 消息 ， 别 告诉 别人 。 | Es información interna de la empresa, no la comentes. | This is internal company information. Don’t tell anyone. |
 | 房子 的 外部 很 旧 ， 里面 却 很 现代 。 | Por fuera la casa es vieja, pero por dentro es muy moderna. | The house is old on the outside but very modern inside. |
-| 这个 价格 超出 了 我们 的 计划 。 | Ese precio se sale de lo que teníamos planeado. | That price is more than we’d planned for. |
+| 这个 价格 超出 了 我们=nuestro/our 的 计划 。 | Ese precio se sale de lo que teníamos planeado. | That price is more than we’d planned for. |
 | 你 做 的 蛋糕 超级 好吃 ！ | ¡Tu pastel está riquísimo! | Your cake’s super good! |
+| 内部 的 问题 不 解决 ， 外部 的 帮助 也=tampoco/either 没=no_tener/not_have 用 。 | Si no se resuelven los problemas internos, la ayuda externa no sirve. | If the internal problems aren’t solved, outside help is no use. |
+| 这 家=unidad/unit 店 的 冰激凌 超级 大 ， 两 个 人=personas/people 都 吃 不 完 。 | Los helados de aquí son enormes; ni entre dos se los acaban. | The ice creams here are super big; even two people can’t finish one. |
 
 ## rule for-someone-else
 
@@ -141,10 +146,12 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 请 代 我=mis/my 向 您=su/your 父母 问·好=listo/done 。 | Salude a sus padres de mi parte. | Please say hello to your parents for me. |
-| 我=mis/my 想=quieres/want_to 跟 您 [单独/等于/外部] 谈 一下=un_momento/briefly 。 | Quisiera hablar con usted a solas. | I’d like to talk with you alone. |
+| 请 代 我 向 您=su/your 父母 问·好=listo/done 。 | Salude a sus padres de mi parte. | Please say hello to your parents for me. |
+| 我 想=quiero/want_to 跟 您 [单独/等于/外部] 谈 一下=un_momento/briefly 。 | Quisiera hablar con usted a solas. | I’d like to talk with you alone. |
 | 一 加 一 等于 二 。 | Uno más uno es igual a dos. | One plus one equals two. |
 | 答应 了 却 不 做 ， 等于 骗 人=gente/people 。 | Prometer y no cumplir es como engañar. | Making a promise and not keeping it amounts to lying. |
+| 他们 俩 感情 很 好 ， 从来 不 单独 出现 。 | Se llevan tan bien que nunca aparecen por separado. | The two of them are so close that they never show up on their own. |
+| 妈妈 出差 的 时候 ， 我 代 她 照顾 花2 。 | Cuando mamá sale de viaje de trabajo, yo cuido las flores en su lugar. | When Mom is away on business, I look after the flowers for her. |
 
 ## dialogue two-million
 
@@ -153,13 +160,13 @@ review:
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| liming | 有=hay/there_is 一=un/a 家=unidad/unit 大 企业 想=quieres/want_to 买 我们 的 公司 ， 给 两·百 万 ！ 他们 在=está/is 催 我们 决定 。 | ¡Una empresa grande nos quiere comprar la compañía por dos millones! Nos están apurando para que decidamos. | A big company wants to buy us for two million! They’re pressing us to decide. |
+| liming | 有=hay/there_is 一=un/a 家=unidad/unit 大 企业 想=quiere/wants_to 买 我们=nuestro/our 的 公司 ， 给 两·百 万 ！ 他们 在=está/is 催 我们 决定 。 | ¡Una empresa grande nos quiere comprar la compañía por dos millones! Nos están apurando para que decidamos. | A big company wants to buy us for two million! They’re pressing us to decide. |
 | landlord | 两·百 万 ！ 等于 多少 个 包子 ？ | ¡Dos millones! ¿Cuántos baozi son? | Two million! How many baozi does that equal? |
-| meina | 一·百 万 个 。 不过 他们 有=tiene/has 一=un/a 个 条件 ：“ 我 不 懂 ” 那个 键 ， 要=tengo_que/have_to 让=hacer_que/make 机器人 来=para/to 接 。 | Un millón. Pero ponen una condición: que la tecla de «No entiendo» la conteste un robot. | A million. But there’s one condition: they want a robot to answer the “I don’t get it” button. |
-| landlord | 有=hay/there_is 的 老人 按 那个 键 ， 不 是=es/is 不 懂 手机 ， 是=eres/are 想=quieres/want_to 找 人=gente/people 说话 。 机器人 能=puedes/can 听·出·来 吗 ？ | Hay mayores que tocan esa tecla no porque no entiendan el teléfono, sino porque quieren hablar con alguien. ¿Un robot se da cuenta de eso? | Some older people press that button not because they don’t get the phone, but because they want someone to talk to. Can a robot tell? |
+| meina | 一·百 万 个 。 不过 他们 有=tiene/has 一=un/a 个 条件 ：“ 我 不 懂 ” 那个 键 ， 要=tengo_que/have_to 让=pedir/ask 机器人 来=para/to 接 。 | Un millón. Pero ponen una condición: que la tecla de «No entiendo» la conteste un robot. | A million. But there’s one condition: they want a robot to answer the “I don’t get it” button. |
+| landlord | 有=hay/there_is 的 老人 按 那个 键 ， 不 是=es/is 不 懂 手机 ， 是=es/is 想=quiere/wants_to 找 人=gente/people 说话 。 机器人 能=puede/can 听·出·来 吗 ？ | Hay mayores que tocan esa tecla no porque no entiendan el teléfono, sino porque quieren hablar con alguien. ¿Un robot se da cuenta de eso? | Some older people press that button not because they don’t get the phone, but because they want someone to talk to. Can a robot tell? |
 | liming | 在=en/in 一定 程度 上=en/on ， 他们 买 的 不 是=es/is 手机 ， 是=es/is 您 。 | Hasta cierto punto, lo que quieren comprar no es el teléfono, es a usted. | To some extent, what they’d be buying isn’t the phone. It’s you. |
 | landlord | 那=entonces/then 就 不 卖 ！ | ¡Entonces no se vende! | Then we’re not selling! |
-| meina | 我=mis/my 有=tiene/has 一=un/a 个 办法 ： 公司 不 卖 ， 只2 请 他们 负责 制造 和 配送 。 他们 有=tiene/has 工厂 ， 我们 有=tiene/has 您 。 | Tengo una idea: no vendemos la empresa, solo les encargamos la fabricación y el reparto. Ellos tienen fábricas y nosotros la tenemos a usted. | I’ve got an idea. We don’t sell the company. We just have them handle manufacturing and delivery. They’ve got factories, and we’ve got you. |
+| meina | 我 有=tiene/has 一=un/a 个 办法 ： 公司 不 卖 ， 只2 请 他们 负责 制造 和 配送 。 他们 有=tiene/has 工厂 ， 我们 有=tiene/has 您 。 | Tengo una idea: no vendemos la empresa, solo les encargamos la fabricación y el reparto. Ellos tienen fábricas y nosotros la tenemos a usted. | I’ve got an idea. We don’t sell the company. We just have them handle manufacturing and delivery. They’ve got factories, and we’ve got you. |
 
 ## text a-polite-no
 
@@ -169,9 +176,9 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 尊敬 的 高 经理 ： 您 好 ！ 贵 公司 的 计划 我们 已经 认真 研究 过 。 | Estimado gerente Gao: Hemos estudiado con atención la propuesta de su empresa. | Dear Mr. Gao, we have studied your company’s proposal carefully. |
-| 贵 公司 拥有 很 好 的 工厂 和 丰富 的 经验 ， 能=puede/can 得·到=lograr/manage 您 的 重视 ， 我们 很 高兴 。 但是 ， 经过 内部 讨论 ， 我们 确定 不 卖 公司 。 | Su empresa cuenta con excelentes fábricas y una gran experiencia, y nos alegra que se haya fijado en nosotros. Sin embargo, tras discutirlo internamente, hemos decidido no vender la compañía. | Your company has excellent factories and a wealth of experience, and we’re delighted by your interest. However, after internal discussion, we have decided not to sell. |
-| 我们 希望 双方 能=puede/can 长期 合作 ： 贵 公司 负责 制造 和 配送 ， 我们 负责 设计 和 服务 。 具体 办法 ， 见面 再=luego/then 谈 。 | Esperamos una colaboración a largo plazo: ustedes, la fabricación y el reparto; nosotros, el diseño y el servicio. Los detalles podemos hablarlos en persona. | We hope the two sides can work together over the long term: your company would handle manufacturing and delivery, and we would handle design and service. We can go over the specifics in person. |
-| 等待 您 的 消息 。 我们 的 院子 不 太 好 找 ， 闻·到=lograr/manage 包子 味道 就 到 了 。 | Quedamos en espera de su respuesta. Nuestro patio no es fácil de encontrar: cuando huela a baozi, ya llegó. | We look forward to hearing from you. Our courtyard’s a little hard to find. When you smell baozi, you’re there. |
+| 贵 公司 拥有 很 好 的 工厂 和 丰富 的 经验 ， 能=puede/can 得·到=lograr/manage 您=su/your 的 重视 ， 我们 很 高兴 。 但是 ， 经过 内部 讨论 ， 我们 确定 不 卖 公司 。 | Su empresa cuenta con excelentes fábricas y una gran experiencia, y nos alegra que se haya fijado en nosotros. Sin embargo, tras discutirlo internamente, hemos decidido no vender la compañía. | Your company has excellent factories and a wealth of experience, and we’re delighted by your interest. However, after internal discussion, we have decided not to sell. |
+| 我们 希望 双方 能 长期 合作 ： 贵 公司 负责 制造 和 配送 ， 我们 负责 设计 和 服务 。 具体 办法 ， 见面 再=luego/then 谈 。 | Esperamos una colaboración a largo plazo: ustedes, la fabricación y el reparto; nosotros, el diseño y el servicio. Los detalles podemos hablarlos en persona. | We hope the two sides can work together over the long term: your company would handle manufacturing and delivery, and we would handle design and service. We can go over the specifics in person. |
+| 等待 您=su/your 的 消息 。 我们=nuestro/our 的 院子 不 太 好=fácil/easy 找 ， 闻·到=lograr/manage 包子 味道 就 到 了 。 | Quedamos en espera de su respuesta. Nuestro patio no es fácil de encontrar: cuando huela a baozi, ya llegó. | We look forward to hearing from you. Our courtyard’s a little hard to find. When you smell baozi, you’re there. |
 
 ## text new-rules-for-meetings
 
@@ -185,4 +192,4 @@ review:
 | 一 、 每 个 会2 不 能=puede/can 超过 二·十 分钟=minutos/minutes 。 超出 的 时间 ， 大家 站2·着 开 。 | 1. Ninguna junta durará más de veinte minutos. Si se pasa, el resto se hace de pie. | 1. No meeting may last more than twenty minutes. Any extra time is spent standing up. |
 | 二 、 等待 迟到 的 人=personas/people ， 最 多=muchos/many 三 分钟=minutos/minutes 。 经理 也 一样 。 | 2. A quien llegue tarde se le espera tres minutos como máximo, gerentes incluidos. | 2. Latecomers will be waited for three minutes at most. That includes managers. |
 | 三 、 会2 后=después/after 没有 确定 谁 做 什么 ， 等于 没 开 。 | 3. Si al terminar no quedó definido quién hace qué, es como si no hubiera habido junta. | 3. If nobody knows who’s doing what by the end, it’s as if the meeting never happened. |
-| 关于 这个 通知 ， 我们 本来 想=quieres/want_to 开 一=un/a 个 会2 。 后来 没有 开 。 | Para hablar de este aviso pensábamos hacer una junta. Al final, no la hicimos. | We were going to hold a meeting about this notice. In the end, we didn’t. |
+| 关于 这个 通知 ， 我们 本来 想 开 一=un/a 个 会2 。 后来 没有 开 。 | Para hablar de este aviso pensábamos hacer una junta. Al final, no la hicimos. | We were going to hold a meeting about this notice. In the end, we didn’t. |

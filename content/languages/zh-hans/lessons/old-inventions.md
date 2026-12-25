@@ -59,7 +59,7 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 机会 要=hay_que/have_to 自己=propio/own [创造/印刷/改正] 。 | Las oportunidades se las crea uno mismo. | You have to create your own opportunities. |
+| 机会 要=hay_que/have_to 自己 [创造/印刷/改正] 。 | Las oportunidades se las crea uno mismo. | You have to create your own opportunities. |
 | 这 是=es/is 一=un/a 种 全新 的 学习 方法 。 | Es un método de estudio totalmente nuevo. | It’s a brand-new way to study. |
 | 他 最 大 的 成就 是=es/is 三 个 健康 的 孩子 。 | Su mayor logro son sus tres hijos sanos. | His greatest achievement is his three healthy kids. |
 | 有=hay/there_is 人=gente/people 在=en/in 这 棵 树 上=en/on 刻=grabó/carved 了=completado/completed 自己=propio/own 的 名字 。 | Alguien grabó su nombre en este árbol. | Somebody carved their name into this tree. |
@@ -79,9 +79,9 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 自从 有·了=completado/completed 手机 ， 我=mis/my 就 不 戴 手表 了 。 | Desde que tengo celular, ya no uso reloj. | Ever since I got a phone, I’ve stopped wearing a watch. |
+| 自从 有·了=completado/completed 手机 ， 我 就 不 戴 手表 了 。 | Desde que tengo celular, ya no uso reloj. | Ever since I got a phone, I’ve stopped wearing a watch. |
 | [自从/围绕/关于] 搬 到=hasta/to 这里 以后 ， 她 睡 得 好 多=más/more 了 。 | Desde que se mudó aquí, duerme mucho mejor. | Ever since she moved here, she’s been sleeping much better. |
-| 自从 那 次=veces/times 以后 ， 他 再=más/again 也 没有=o_no/or_not 迟到·过 。 | Desde aquella vez no ha vuelto a llegar tarde. | He’s never been late again since that time. |
+| 自从 那 次 以后 ， 他 再=más/again 也=ni/even 没有=no/not 迟到·过 。 | Desde aquella vez no ha vuelto a llegar tarde. | He’s never been late again since that time. |
 
 ## rule putting-it-to-use
 
@@ -98,11 +98,14 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 公司 [采用/小于/印刷]·了=completado/completed 她 的 设计 。 | La empresa adoptó su diseño. | The company went with her design. |
+| 公司 [采用/小于/印刷]·了=completado/completed 她=su/her 的 设计 。 | La empresa adoptó su diseño. | The company went with her design. |
 | 学·过 的 词 ， 要=hay_que/have_to 学·会 运用 。 | Las palabras que aprendes hay que saber usarlas. | You need to learn to use the words you’ve studied. |
 | 写·完 以后 ， 请 改正 错误 。 | Cuando termine de escribir, corrija los errores. | When you’ve finished writing, please correct your mistakes. |
 | 医生 建议 他 做 一=un/a 次 全面 检查 。 | El médico le recomendó un chequeo completo. | The doctor advised him to have a full checkup. |
 | 这 种 药 使用 得 很 [广泛/缓慢/全新] 。 | Este medicamento es de uso muy extendido. | This medicine is very widely used. |
+| 他=su/his 的 回答 很 全面 ， 就是 太 长 。 | Su respuesta fue muy completa, solo que demasiado larga. | His answer was very thorough; it was just too long. |
+| 她 把 数学 运用·到=hasta/to 了 做 饭 上=en/on 。 | Aplicó las matemáticas a la cocina. | She applied math to cooking. |
+| 学校 采用·了=completado/completed 学生 的 建议 ， 食堂 终于 有=tiene/has 了 辣 菜 。 | La escuela adoptó la propuesta de los alumnos y por fin hay comida picante en el comedor. | The school adopted the students’ suggestion, and the cafeteria finally has spicy food. |
 
 ## rule numbers-and-space
 
@@ -123,6 +126,10 @@ Said liàng, 量 is how much there is: 工作量, 用水量. 大于 and 小于 a
 | 年龄 小于 三 岁 的 儿童 不 用 买 票 。 | Los niños menores de tres años no pagan boleto. | Children under three don’t need a ticket. |
 | 如果 收入 [大于/属于/关于] 花费 ， 就 有=hay/there_is 钱 存 。 | Si los ingresos son mayores que los gastos, hay para ahorrar. | If income is greater than spending, there’s money to save. |
 | 手机 显示 空间 不 够 ， 要=hay_que/have_to 删 一些 照片 。 | El teléfono dice que no hay espacio: hay que borrar unas fotos. | The phone says it’s out of space. I need to delete some photos. |
+| 地图 显示 ， 我们 正 站2·在=en/at 河 里=en/in 。 | Según el mapa, estamos parados en medio del río. | According to the map, we are standing in the river. |
+| 我们 每 天=día/day 的 工作 量2 都 不 一样 。 | Nuestra carga de trabajo cambia cada día. | Our workload is different every day. |
+| 今天 参观 的 人数 小于 昨天 ， 可是 问题 更 多=más/more 。 | Hoy vinieron menos visitantes que ayer, pero hicieron más preguntas. | There were fewer visitors today than yesterday, but more questions. |
+| 对=a/to 他 来=para/to 说 ， 友谊 的 价值 大于 钱 。 | Para él, la amistad vale más que el dinero. | To him, friendship is worth more than money. |
 
 ## rule around-and-along
 
@@ -142,8 +149,9 @@ Said liàng, 量 is how much there is: 工作量, 用水量. 大于 and 小于 a
 | 地球 围绕 太阳 转 。 | La Tierra gira alrededor del Sol. | The Earth revolves around the Sun. |
 | 会2 上=en/on ， 大家 围绕 质量 问题 讨论·了=completado/completed 很 久 。 | En la reunión se discutió largo rato sobre el problema de la calidad. | At the meeting, everyone spent a long time discussing the quality problem. |
 | 他 [热爱/传递/显示] 自己=propio/own 的 工作 。 | Le apasiona su trabajo. | He loves his work. |
-| 一=un/a 个 微笑 也 能=puedes/can 传递 温暖 。 | Una sonrisa también transmite calidez. | Even a smile can pass on some warmth. |
+| 一=un/a 个 微笑 也 能=puede/can 传递 温暖 。 | Una sonrisa también transmite calidez. | Even a smile can pass on some warmth. |
 | 经济 恢复 得 比较 缓慢 。 | La economía se recupera con lentitud. | The economy is recovering rather slowly. |
+| 热爱 生活 的 人=personas/people ， 下雨 天=día/day 也 能=puede/can 找·到=lograr/manage 快乐 。 | Quien ama la vida encuentra alegría hasta en un día lluvioso. | People who love life can find joy even on a rainy day. |
 
 ## dialogue no-battery-needed
 
@@ -152,14 +160,14 @@ Said liàng, 量 is how much there is: 工作量, 用水量. 大于 and 小于 a
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| liming | 张 爷爷 ， 我=mis/my 一直 想=quieres/want_to 创造 一=un/a 个 伟大 的 产品 ： 大家 都 需要 ， 永远 流行 。 | Abuelo Zhang, siempre he querido crear un gran producto: que todos lo necesiten y que nunca pase de moda. | Grandpa Zhang, I’ve always wanted to create something great: something everyone needs that never goes out of date. |
+| liming | 张 爷爷 ， 我 一直 想=quiero/want_to 创造 一=un/a 个 伟大 的 产品 ： 大家 都 需要 ， 永远 流行 。 | Abuelo Zhang, siempre he querido crear un gran producto: que todos lo necesiten y que nunca pase de moda. | Grandpa Zhang, I’ve always wanted to create something great: something everyone needs that never goes out of date. |
 | zhang | 这样 的 产品 ， 早 就 有=hay/there_is 了 。 不 用 充电 ， 不 用 更新 ， 孩子 、 老人 都 会=sabe/can 用 。 | Eso ya existe desde hace mucho. No se carga ni se actualiza, y lo saben usar desde los niños hasta los viejos. | There’s already a product like that, and it’s been around for ages. No charging, no updates, and kids and old folks alike can use it. |
 | liming | 这么 完美 ？ 哪 家=unidad/unit 公司 的 ？ 占 多=cuánto/how 大 空间 ？ | ¿Tan perfecto? ¿De qué empresa es? ¿Cuánto espacio ocupa? | That perfect? Which company makes it? How much space does it take up? |
 | zhang | 一=un/a 双 筷子 的 空间 。 | El de un par de palillos. | As much as a pair of chopsticks. |
 | liming | 比 筷子 还=todavía/still 小 ？ 到底 是=es/is 什么 ？ | ¿Más chico que unos palillos? Pero ¿qué es? | Smaller than chopsticks? What on earth is it? |
-| zhang | 就 是=es/is 筷子 ！ 两·千 多=y_pico/plus 年 了 ， 谁 也 没 想·出 更 好 的 设计 。 | ¡Pues los palillos! Llevan más de dos mil años y a nadie se le ha ocurrido un diseño mejor. | It is chopsticks! It’s been over two thousand years, and nobody’s come up with a better design. |
+| zhang | 就 是=es/is 筷子 ！ 两·千 多=y_pico/plus 年=años/years 了 ， 谁 也=ni/even 没 想=pensar/think·出 更 好 的 设计 。 | ¡Pues los palillos! Llevan más de dos mil años y a nadie se le ha ocurrido un diseño mejor. | It is chopsticks! It’s been over two thousand years, and nobody’s come up with a better design. |
 | liming | 您 说 得 对 。 可是 ， 筷子 接 不 了2 电话 。 | Tiene razón. Pero con unos palillos no se contesta el teléfono. | You’re right. But you can’t answer a phone call with chopsticks. |
-| zhang | 所以 吃 饭 才 安静 啊 。 | Por eso se come tan tranquilo. | That’s why meals are so peaceful. |
+| zhang | 所以 吃 饭 才=solo_así/only_then 安静 啊 。 | Por eso se come tan tranquilo. | That’s why meals are so peaceful. |
 
 ## text one-character-at-a-time
 
@@ -168,12 +176,12 @@ Said liàng, 量 is how much there is: 工作量, 用水量. 大于 and 小于 a
 
 | text | es | en |
 | --- | --- | --- |
-| 一·千 年 前 ， 在=en/in 中国 印刷 一=un/a 本 书 非常 麻烦 。 每 一 页 都 要=hay_que/have_to 刻=grabar/carved 在=en/at 一=un/one 块=trozo/piece 木头 上=en/on 。 | Hace mil años, imprimir un libro en China era un trabajo enorme. Cada página se grababa en una tabla de madera. | A thousand years ago, printing a book in China was an enormous job. Every page had to be carved on a block of wood. |
-| 一=un/a 本 书 用·完 了 ， 几=unos/a_few 百 块=trozo/piece 木头 就 没有=no_hay/there_isn’t 用 了 。 要是 刻=grababa/carved 错 一=un/a 个 字 ， 整 页 都 得2 重新 来=para/to 。 | Terminado el libro, cientos de tablas ya no servían. Y si se grababa mal un solo carácter, había que rehacer la página entera. | When the book was done, hundreds of blocks were useless. And if one character was carved wrong, the whole page had to be redone. |
-| 后来 ， 一=un/a 个 叫 毕昇 的 普通 人=gente/people 想·出 了 全新 的 办法 ： 一=un/a 块=trozo/piece 土 ， 只2 刻=grabar/carve 一=un/a 个 字 ， 再 用=con/with 火 烧 硬 。 | Entonces a un hombre común llamado Bi Sheng se le ocurrió algo totalmente nuevo: en cada pieza de barro, un solo carácter, que luego endurecía al fuego. | Then an ordinary man named Bi Sheng came up with something brand-new. On each piece of clay he carved a single character, and he hardened it in the fire. |
+| 一·千 年=años/years 前 ， 在=en/in 中国 印刷 一=un/a 本 书 非常 麻烦 。 每 一 页 都 要=hay_que/have_to 刻=grabar/carved 在=en/at 一=un/one 块=trozo/piece 木头 上=en/on 。 | Hace mil años, imprimir un libro en China era un trabajo enorme. Cada página se grababa en una tabla de madera. | A thousand years ago, printing a book in China was an enormous job. Every page had to be carved on a block of wood. |
+| 一=un/a 本 书 用·完 了 ， 几=unos/a_few 百 块=trozo/piece 木头 就 没有=no_hay/there_isn’t 用 了 。 要是 刻=grababa/carved 错 一=un/a 个 字 ， 整 页 都 得2 重新 来=hacerlo/do 。 | Terminado el libro, cientos de tablas ya no servían. Y si se grababa mal un solo carácter, había que rehacer la página entera. | When the book was done, hundreds of blocks were useless. And if one character was carved wrong, the whole page had to be redone. |
+| 后来 ， 一=un/a 个 叫 毕昇 的 普通 人=gente/people 想=pensar/think·出 了 全新 的 办法 ： 一=un/a 块=trozo/piece 土 ， 只2 刻=grabar/carve 一=un/a 个 字 ， 再 用=con/with 火 烧 硬 。 | Entonces a un hombre común llamado Bi Sheng se le ocurrió algo totalmente nuevo: en cada pieza de barro, un solo carácter, que luego endurecía al fuego. | Then an ordinary man named Bi Sheng came up with something brand-new. On each piece of clay he carved a single character, and he hardened it in the fire. |
 | 印刷 的 时候 ， 把 字 一=un/one 个 一=un/one 个 排 好 ； 用·完 了 ， 下=próximo/next 一 页 再 用 。 常用 的 字 ， 他 准备·了=completado/completed 二·十 多=y_pico/plus 个 。 | Para imprimir, ponía los caracteres en fila, uno por uno; después los volvía a usar en la página siguiente. De los más comunes tenía más de veinte copias. | To print, he lined up the characters one by one, then used them again for the next page. Of the most common ones, he kept more than twenty copies. |
-| 这 是=es/is 印刷 历史 上=en/on 的 伟大 成就 。 可是 关于 毕昇 这 个 人=personas/people ， 书 上=en/on 只2 记载·了=completado/completed 几=unos/a_few 句 。 | Fue un gran logro en la historia de la imprenta. Sobre Bi Sheng, en cambio, los libros apenas dicen unas líneas. | It was a great achievement in the history of printing. About Bi Sheng himself, though, the books record only a few lines. |
-| 他 让=por/by 知识 流传 下来 ， 却 几乎 没有=o_no/or_not 留·下 自己=propio/own 的 故事 。 | Hizo que el saber perdurara, y de su propia historia casi no quedó nada. | He helped knowledge live on, and left almost nothing of his own story. |
+| 这 是=es/is 印刷 历史 上=en/on 的 伟大 成就 。 可是 关于 毕昇 这 个 人=personas/people ， 书 上=en/on 只2 记载·了=completado/completed 几=unas/a_few 句 。 | Fue un gran logro en la historia de la imprenta. Sobre Bi Sheng, en cambio, los libros apenas dicen unas líneas. | It was a great achievement in the history of printing. About Bi Sheng himself, though, the books record only a few lines. |
+| 他 让=hacer_que/make 知识 流传 下来 ， 却 几乎 没有=no/not 留下 自己=propio/own 的 故事 。 | Hizo que el saber perdurara, y de su propia historia casi no quedó nada. | He helped knowledge live on, and left almost nothing of his own story. |
 
 ## text papers-long-walk
 
@@ -182,8 +190,8 @@ Said liàng, 量 is how much there is: 工作量, 用水量. 大于 and 小于 a
 
 | text | es | en |
 | --- | --- | --- |
-| 今天 ， 我们 用 纸 用 得 非常 广泛 ： 写 字 、 画 画 、 包 东西 、 做 灯 。 可是 ， 它=su/its 的 旅行 走 得 很 缓慢 。 | Hoy usamos papel para todo: escribir, pintar, envolver, hacer lámparas. Pero su viaje por el mundo fue muy lento. | Today we use paper for everything: writing, painting, wrapping, making lamps. But it traveled the world very slowly. |
-| 早期 ， 中国 人=gente/people 在=en/at 竹子 上=en/on 写 字 ， 一=un/a 本 书 比 一=un/a 袋 米 还=todavía/still 重 。 自从 有·了=completado/completed 便宜 的 纸 ， 书 就 变·轻 了 ， 读书 的 人=personas/people 也 多=más/more 了 。 | Al principio, en China se escribía sobre bambú, y un libro pesaba más que un saco de arroz. Con el papel barato, los libros se volvieron ligeros y hubo más lectores. | At first, people in China wrote on bamboo, and a book weighed more than a sack of rice. Once there was cheap paper, books grew light, and more people read them. |
-| 这 个 方法 从 东 到=hasta/to 西 ， 一=un/one 个 城市 一=un/one 个 城市 地 传递 ， 走·了=completado/completed 差不多 一·千 年 ， 才 到 欧洲 。 | El método fue pasando de este a oeste, de ciudad en ciudad, y tardó casi mil años en llegar a Europa. | The method was passed on from east to west, city by city. It took almost a thousand years to reach Europe. |
-| 现在 ， 一=un/a 条=prenda/pair 消息 一=un/a 秒 就 能=puede/can 传 到=hasta/to 世界 另 一=un/one 边 。 | Hoy, un mensaje llega al otro lado del mundo en un segundo. | Today, a message reaches the other side of the world in a second. |
-| 但是 ， 看 完 就 忘 的 消息 ， 和 走·了=completado/completed 一·千 年 的 一=un/one 张2 纸 ， 哪 个 更 快 ， 哪 个 更 远 呢=ahora/now ？ | Pero entre un mensaje que se olvida al leerlo y una hoja de papel que caminó mil años, ¿cuál es más rápido?, ¿y cuál llega más lejos? | But between a message you forget as soon as you’ve read it and a sheet of paper that walked for a thousand years, which one is faster? And which one goes farther? |
+| 今天 ， 我们 用 纸 用 得 非常 广泛 ： 写 字 、 画 画=dibujo/drawing 、 包 东西 、 做 灯 。 可是 ， 它=su/its 的 旅行 走 得 很 缓慢 。 | Hoy usamos papel para todo: escribir, pintar, envolver, hacer lámparas. Pero su viaje por el mundo fue muy lento. | Today we use paper for everything: writing, painting, wrapping, making lamps. But it traveled the world very slowly. |
+| 早期 ， 中国 人 在=en/at 竹子 上=en/on 写 字 ， 一=un/a 本 书 比 一=un/a 袋 米 还=todavía/still 重 。 自从 有·了=completado/completed 便宜 的 纸 ， 书 就 变·轻 了 ， 读书 的 人=personas/people 也 多=más/more 了 。 | Al principio, en China se escribía sobre bambú, y un libro pesaba más que un saco de arroz. Con el papel barato, los libros se volvieron ligeros y hubo más lectores. | At first, people in China wrote on bamboo, and a book weighed more than a sack of rice. Once there was cheap paper, books grew light, and more people read them. |
+| 这 个 方法 从 东 到=hasta/to 西 ， 一=una/a 个 城市 一=una/a 个 城市 地 传递 ， 走·了=completado/completed 差不多 一·千 年=años/years ， 才 到 欧洲 。 | El método fue pasando de este a oeste, de ciudad en ciudad, y tardó casi mil años en llegar a Europa. | The method was passed on from east to west, city by city. It took almost a thousand years to reach Europe. |
+| 现在 ， 一=un/a 条 消息 一=un/a 秒 就 能=puede/can 传 到=hasta/to 世界 另 一=un/one 边 。 | Hoy, un mensaje llega al otro lado del mundo en un segundo. | Today, a message reaches the other side of the world in a second. |
+| 但是 ， 看 完 就 忘 的 消息 ， 和 走·了=completado/completed 一·千 年=años/years 的 一=una/a 张2 纸 ， 哪 个 更 快 ， 哪 个 更 远 呢 ？ | Pero entre un mensaje que se olvida al leerlo y una hoja de papel que caminó mil años, ¿cuál es más rápido?, ¿y cuál llega más lejos? | But between a message you forget as soon as you’ve read it and a sheet of paper that walked for a thousand years, which one is faster? And which one goes farther? |

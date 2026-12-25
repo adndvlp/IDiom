@@ -103,6 +103,7 @@ In reports, 较 works like 比: 较去年上升. The point of comparison comes a
 | 她 在=en/at 一=un/a 家=unidad/unit 汽车 公司 做 销售 。 | Trabaja en ventas en una empresa de autos. | She works in sales for a car company. |
 | 农民 通过 电商 把 苹果 卖·到=hasta/to 全 国 。 | Los campesinos venden sus manzanas a todo el país por internet. | Farmers sell their apples nationwide through e-commerce. |
 | 旅游 是=es/is 这里 最 重要 的 产业 。 | El turismo es la industria más importante de aquí. | Tourism is the most important industry here. |
+| 有=tiene/has 了 电商 ， 小 县·城 的 商品 也 能=puede/can 卖·到=hasta/to 大 城市 。 | Gracias al comercio electrónico, los productos de un pueblo también llegan a las grandes ciudades. | With e-commerce, goods from a small county town can be sold in big cities too. |
 
 ## rule whose-interest
 
@@ -122,6 +123,8 @@ In reports, 较 works like 比: 较去年上升. The point of comparison comes a
 | 这个 办法 对=a/to 双方 都 有利 。 | Esta solución les conviene a las dos partes. | This solution works in both sides’ favor. |
 | 长期 睡 不 好 对=a/to 身体 不利 。 | Dormir mal por mucho tiempo perjudica la salud. | Sleeping badly over the long term is bad for you. |
 | 不 能=puede/can 只2 看 短期 [利益/趋势/电商] 。 | No se puede mirar solo el beneficio inmediato. | You can’t only look at short-term gains. |
+| 短期 的 工作 有=hay/there_is 很 多=muchos/many ， 长期 的 却 很 难 找 。 | Hay muchos trabajos temporales; los de largo plazo cuestan más de encontrar. | There are plenty of short-term jobs, but long-term ones are hard to find. |
+| 天气 对=a/to 我们 有利 ， 现在 就 出发 ！ | El tiempo está a nuestro favor: ¡salgamos ya! | The weather is on our side; let’s set off now! |
 
 ## rule getting-the-word-out
 
@@ -139,8 +142,8 @@ In reports, 较 works like 比: 较去年上升. The point of comparison comes a
 | text | es | en |
 | --- | --- | --- |
 | 志愿者 在=está/is [宣传/上升/制造] 垃圾 分类 。 | Los voluntarios promueven la separación de basura. | Volunteers are promoting trash sorting. |
-| 一=un/a 家=unidad/unit 好 学校 能=puedes/can 带动 整 个 地区 发展 。 | Una buena escuela puede impulsar el desarrollo de toda una zona. | One good school can lift a whole area. |
-| 我们 近期 会=futuro/will 举办 一=un/a 次=veces/times 小型 音乐 会2 。 | Pronto organizaremos un pequeño concierto. | We’ll be holding a small concert soon. |
+| 一=un/a 家=unidad/unit 好 学校 能=puede/can 带动 整 个 地区 发展 。 | Una buena escuela puede impulsar el desarrollo de toda una zona. | One good school can lift a whole area. |
+| 我们 近期 会=futuro/will 举办 一=un/a 次 小型 音乐 会2 。 | Pronto organizaremos un pequeño concierto. | We’ll be holding a small concert soon. |
 | 经理 派 他们 去 农村 做 市场 调研 。 | El gerente los mandó al campo a hacer un estudio de mercado. | The manager sent them to the countryside to do market research. |
 
 ## dialogue who-buys-our-phone
@@ -152,9 +155,9 @@ In reports, 较 works like 比: 较去年上升. The point of comparison comes a
 | --- | --- | --- | --- |
 | meina | 你 看 ， 近期 销量 较=comparado_con/compared_with 上=en/on 个 月=mes/month 上升 了 两 倍 ！ | ¡Mira! ¡Las ventas de estas semanas son el triple que las del mes pasado! | Look! Recent sales are triple last month’s! |
 | liming | 可是 我们 没 做 宣传 啊 。 是=es/is 老人 们 互相 推荐 的 吗 ？ | Pero si no hicimos publicidad. ¿Se lo recomiendan los mayores entre ellos? | But we haven’t done any publicity. Are older people recommending it to each other? |
-| meina | 我=mis/my 也 觉得 奇怪 ， 就 做·了=completado/completed 一=un/a 次=veces/times 调研 。 对比 数据 以后 ， 我=mis/my 发现 ， 一半 的 顾客 是=es/is 二·十 几=unos/a_few 岁 的 年轻 人=gente/people 。 | A mí también me extrañó, así que hice un estudio. Al comparar los datos vi que la mitad de los clientes son jóvenes de veintitantos. | I thought it was odd too, so I did some research. When I compared the data, I found that half our customers are in their twenties. |
+| meina | 我 也 觉得 奇怪 ， 就 做·了=completado/completed 一=un/a 次 调研 。 对比 数据 以后 ， 我 发现 ， 一半 的 顾客 是=es/is 二·十 几=unos/a_few 岁 的 年轻 人=gente/people 。 | A mí también me extrañó, así que hice un estudio. Al comparar los datos vi que la mitad de los clientes son jóvenes de veintitantos. | I thought it was odd too, so I did some research. When I compared the data, I found that half our customers are in their twenties. |
 | liming | 年轻 人=gente/people ？ 他们 买·来 送·给=a/to 父母 ？ | ¿Jóvenes? ¿Lo compran para sus papás? | People in their twenties? They’re buying it for their parents? |
-| meina | 不 是=es/is ， 自己=propio/own 用 。 他们 说 ， 手机 越 简单 ， 晚上 睡 得 越 早 。 | No, para usarlo ellos. Dicen que con un teléfono más simple se duermen más temprano. | No, for themselves. They say the simpler the phone, the earlier they get to sleep. |
+| meina | 不 是=es/is ， 自己 用 。 他们 说 ， 手机 越 简单 ， 晚上 睡 得 越 早 。 | No, para usarlo ellos. Dicen que con un teléfono más simple se duermen más temprano. | No, for themselves. They say the simpler the phone, the earlier they get to sleep. |
 | liming | 那=entonces/then 他们 按 “ 我 不 懂 ” ， 都 问 什么 ？ | ¿Y qué preguntan cuando tocan «No entiendo»? | So what do they ask when they press “I don’t get it”? |
 | meina | 房东 说 ， 最 常 问 的 是=es/is ：“ 阿姨 ， 米饭 要=hay_que/have_to 放 多少 水 ？ ” | Dice la casera que lo más común es: «Señora, ¿cuánta agua lleva el arroz?». | The landlady says the most common one is, “How much water do you put in the rice?” |
 
@@ -168,7 +171,7 @@ In reports, 较 works like 比: 较去年上升. The point of comparison comes a
 | 近年来 ， 宠物 产业 加速 发展 。 调研 表明 ， 去年 宠物 用品 的 销售 较=comparado_con/compared_with 前年 有=tiene/has 明显 增长 。 | En los últimos años, la industria de las mascotas crece cada vez más rápido. Un estudio muestra que el año pasado las ventas de artículos para mascotas aumentaron claramente respecto al anterior. | In recent years, the pet industry has been growing faster and faster. Research shows that pet product sales rose markedly last year compared with the year before. |
 | 这个 趋势 也 带动 了 其他 产业 ： 宠物 医院 、 宠物 酒店 、 宠物 摄影 。 有=hay/there_is 一=un/a 家=unidad/unit 小型 工厂 ， 以前 造 家具 ， 现在 只2 造 猫 的 床 。 | Esta tendencia impulsó también otros negocios: hospitales, hoteles y estudios de foto para mascotas. Una pequeña fábrica que antes hacía muebles ahora solo hace camas para gatos. | The trend has given a boost to other businesses too: pet hospitals, pet hotels, pet photography. One small factory that used to make furniture now makes nothing but cat beds. |
 | 专家 认为 ， 从 长期 来 看 ， 市场 会=futuro/will 继续 扩大 ； 但是 近期 竞争 太 多=muchos/many ， 对=a/to 新 公司 不利 。 | Según los expertos, a largo plazo el mercado seguirá creciendo; pero por ahora hay demasiada competencia, y eso no favorece a las empresas nuevas. | Experts think the market will keep expanding in the long term. For now, though, there’s too much competition, which is bad news for new companies. |
-| 记者 询问 了 几=unos/a_few 位 顾客 。 其中 一=un/a 位 说 ：“ 我=mis/my 花 五·百 块 给=a/to 猫 买·了=completado/completed 一=un/a 张 床 。 它=sus/its 很 喜欢 ， 每 天 睡·在=en/at 装 床 的 箱子 里=en/in 。 ” | El reportero habló con varios clientes. Uno contó: «Le compré a mi gato una cama de quinientos yuanes. Le encanta: todos los días duerme en la caja donde venía». | Our reporter spoke to several customers. “I spent five hundred yuan on a bed for my cat,” said one. “He loves it. He sleeps every day in the box it came in.” |
+| 记者 询问 了 几=unas/a_few 位 顾客 。 其中 一=un/a 位 说 ：“ 我 花 五·百 块 给=a/to 猫 买·了=completado/completed 一=un/a 张2 床 。 它 很 喜欢 ， 每 天 睡·在=en/at 装 床 的 箱子 里=en/in 。 ” | El reportero habló con varios clientes. Uno contó: «Le compré a mi gato una cama de quinientos yuanes. Le encanta: todos los días duerme en la caja donde venía». | Our reporter spoke to several customers. “I spent five hundred yuan on a bed for my cat,” said one. “He loves it. He sleeps every day in the box it came in.” |
 
 ## text two-shops-across-the-street
 
@@ -180,5 +183,5 @@ In reports, 较 works like 比: 较去年上升. The point of comparison comes a
 | 街 两 边 各 有=hay/there_is 一=un/a 家=unidad/unit 早餐 店 。 左 边 的 包子 三 块 一=un/a 个 ， 右 边 的 也 三 块 。 | A cada lado de la calle hay un local de desayunos. En el de la izquierda, el baozi cuesta tres yuanes; en el de la derecha, también. | There’s a breakfast place on each side of the street. On the left, a baozi costs three yuan. On the right, it’s three yuan too. |
 | 有=hay/there_is 一=un/one 天=día/day ， 左 边 的 老板 在=en/in 门口 大 声 宣传 ：“ 今天 两 块 ！ ” 右 边 的 老板 听·见=percibir/perceive 了 ， 马上 喊 ：“ 我 也 两 块 ， 还=además/also 送 茶 ！ ” | Un día, el dueño de la izquierda se puso a anunciar en la puerta: «¡Hoy a dos yuanes!». El de la derecha lo oyó y gritó: «¡Yo también a dos, y además regalo el té!». | One day, the owner on the left stood at his door shouting, “Two yuan today!” The owner on the right heard him and shouted back, “Two yuan here too, and the tea’s free!” |
 | 他们 吵 得 越 厉害 ， 来 买 的 人=personas/people 就 越 多 。 每 天 不 到 八 点 ， 两 边 的 包子 就 都 卖·完 了 。 | Mientras más peleaban, más gente venía. Antes de las ocho ya no quedaba un baozi en ninguno de los dos lados. | The harder they fought, the more people came. By eight each morning, both sides were sold out. |
-| 我=mis/my 担心 地 问 左 边 的 老板 ：“ 长期 这样 ， 你们 不 会=futuro/will 都 亏 钱 吗 ？ ” | Preocupado, le pregunté al de la izquierda: «Si siguen así mucho tiempo, ¿no van a perder dinero los dos?». | I was worried, so I asked the owner on the left, “If you keep this up for long, won’t you both lose money?” |
-| 他 小 声 说 ：“ 放心 吧=suposición/guess ， 对面 的 老板 是=es/is 我=mi/my 的 哥哥 。 我们 的 利益 是=es/is 一致 的 。 ” | Él me dijo en voz baja: «No se preocupe. El dueño de enfrente es mi hermano mayor. Tenemos los mismos intereses». | He lowered his voice. “Don’t worry. The owner across the street is my brother. Our interests are exactly the same.” |
+| 我 担心 地 问 左 边 的 老板 ：“ 长期 这样 ， 你们 不 会=futuro/will 都 亏 钱 吗 ？ ” | Preocupado, le pregunté al de la izquierda: «Si siguen así mucho tiempo, ¿no van a perder dinero los dos?». | I was worried, so I asked the owner on the left, “If you keep this up for long, won’t you both lose money?” |
+| 他 小 声 说 ：“ 放心 吧=suposición/guess ， 对面 的 老板 是=es/is 我=mi/my 的 哥哥 。 我们=nuestro/our 的 利益 是=es/is 一致 的 。 ” | Él me dijo en voz baja: «No se preocupe. El dueño de enfrente es mi hermano mayor. Tenemos los mismos intereses». | He lowered his voice. “Don’t worry. The owner across the street is my brother. Our interests are exactly the same.” |

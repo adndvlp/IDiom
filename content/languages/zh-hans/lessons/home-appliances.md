@@ -59,7 +59,7 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 出门 旅行 以前 ， 请 关·上 所有 [电器/口袋/肌肉] 。 | Antes de salir de viaje, apague todos los aparatos eléctricos. | Turn off all electrical appliances before you go away. |
+| 出门 旅行 以前 ， 请 关·上=cerrar/shut 所有 [电器/口袋/肌肉] 。 | Antes de salir de viaje, apague todos los aparatos eléctricos. | Turn off all electrical appliances before you go away. |
 | 搬 进 新 家=casa/home ， 最 花 钱 的 是=es/is 买 家电 。 | Al estrenar casa, lo más caro es comprar los electrodomésticos. | When you move into a new home, the biggest expense is appliances. |
 
 ## rule what-is-it-for
@@ -80,6 +80,7 @@ review:
 | 这 个 手机 [功能/汇率/病情] 很 多=muchos/many ， 可是 我 只2 打电话 。 | Este celular tiene muchas funciones, pero yo solo hago llamadas. | This phone has lots of features, but I only make calls. |
 | 纸 的 用途 很 多=muchos/many ， 不 只2 是=es/is 写 字 。 | El papel sirve para muchas cosas, no solo para escribir. | Paper has many uses, not just writing. |
 | 这 两 个 问题 性质 不 一样 。 | Estos dos problemas son de naturaleza distinta. | These two problems are different in nature. |
+| 工作 的 性质 变·了=completado/completed ， 老 办法 也=tampoco/either 不 适用 了 。 | Cambió el tipo de trabajo y los métodos de antes ya no aplican. | The nature of the work has changed, and the old methods no longer apply. |
 
 ## rule three-words-one-sound
 
@@ -96,9 +97,10 @@ Careful with your ears: 试用 and 适用 sound the same, shìyòng; 实用 has 
 
 | text | es | en |
 | --- | --- | --- |
-| 这 种 洗衣机 可以 免费 [试用/适用/实用] 七 天 。 | Esta lavadora se puede probar gratis siete días. | You can try this washing machine free for seven days. |
+| 这 种 洗衣机 可以 免费 [试用/适用/实用] 七 天=días/days 。 | Esta lavadora se puede probar gratis siete días. | You can try this washing machine free for seven days. |
 | 这 条 规定 对=a/to 留学生 也 适用 。 | Esta regla también vale para los estudiantes extranjeros. | This rule applies to international students, too. |
 | 这 个 包 不 好看 ， 但是 非常 实用 。 | Esta bolsa no es bonita, pero sí muy práctica. | This bag isn’t pretty, but it’s very practical. |
+| 外观 好看 没=no_tener/not_have 用 ， 试用 一下=un_momento/briefly 才=solo_así/only_then 知道 。 | Que se vea bonito no sirve de nada; hay que probarlo para saber. | Looking good means nothing; you only know once you try it out. |
 
 ## rule what-it-looks-like
 
@@ -117,7 +119,9 @@ Careful with your ears: 试用 and 适用 sound the same, shìyòng; 实用 has 
 | --- | --- | --- |
 | 奶奶 做 的 饺子 ， [形状/功能/性质] 都 不 一样 。 | Los jiaozi de la abuela tienen cada uno una forma distinta. | No two of Grandma’s dumplings are the same shape. |
 | 这 辆 小 车 的 外形 像 一=un/a 个 鸡蛋 。 | Este cochecito tiene forma de huevo. | This little car is shaped like an egg. |
-| 手机 用·了=completado/completed 三 年 ， 外观 还 跟 新 的 一样 。 | El celular tiene tres años y por fuera sigue como nuevo. | The phone is three years old, and it still looks new. |
+| 手机 用·了=completado/completed 三 年=años/years ， 外观 还 跟 新 的 一样 。 | El celular tiene tres años y por fuera sigue como nuevo. | The phone is three years old, and it still looks new. |
+| 云 的 形状 一会儿 像 羊 ， 一会儿 像 山 。 | La forma de la nube parece a ratos una oveja y a ratos una montaña. | One minute the cloud is shaped like a sheep, the next like a mountain. |
+| 这 种 水果 外形 奇怪 ， 味道 可 好 了 。 | Esta fruta tiene una forma rara, pero sabe riquísima. | This fruit looks strange, but it tastes wonderful. |
 
 ## rule press-here
 
@@ -156,6 +160,7 @@ A 键 is a button or key; all together, they’re the 键盘. To turn something 
 | 牛奶 [加热/关闭/保留] 两 分钟=minutos/minutes 就 可以 了 。 | Basta con calentar la leche dos minutos. | Two minutes is enough to heat the milk. |
 | 飞机 起飞 时 ， 请 关闭 手机 。 | Durante el despegue, apague su celular. | Please switch off your phone during takeoff. |
 | 碗 都 放·在=en/at 水 池 里=en/in 了 ， 今天 该 谁 洗 ？ | Los platos ya están en el fregadero. ¿A quién le toca lavar hoy? | The dishes are in the sink. Whose turn is it to wash up? |
+| 院子 里=en/in 的 水·池 很 小 ， 只2 够 两 条 鱼 住 。 | El estanque del patio es muy chico: apenas caben dos peces. | The pond in the courtyard is tiny, just big enough for two fish. |
 
 ## rule something-s-wrong
 
@@ -191,8 +196,8 @@ It’s to not throw away, delete or lose something: 保留说明书, 保留传�
 
 | text | es | en |
 | --- | --- | --- |
-| 这 封 信 我 [保留/试用/加热] 了 二·十 年 。 | He guardado esta carta veinte años. | I’ve kept this letter for twenty years. |
-| 您 的 座位 只2 能=puedes/can 保留 十·五 分钟=minutos/minutes 。 | Solo podemos guardarle el lugar quince minutos. | We can only hold your seat for fifteen minutes. |
+| 这 封 信 我 [保留/试用/加热] 了 二·十 年=años/years 。 | He guardado esta carta veinte años. | I’ve kept this letter for twenty years. |
+| 您=su/your 的 座位 只2 能=puede/can 保留 十·五 分钟=minutos/minutes 。 | Solo podemos guardarle el lugar quince minutos. | We can only hold your seat for fifteen minutes. |
 
 ## rule cheap-to-run
 
@@ -221,11 +226,11 @@ Two words you know, with new uses. 经济 as an adjective is economical: 经济�
 | --- | --- | --- | --- |
 | operator | 您 好 ， 这里 是=es/is 家电 客服 ， 请 问 有=hay/there_is 什么 问题 ？ | Buenas tardes, atención al cliente de electrodomésticos. ¿En qué le ayudo? | Hello, appliance customer service. How can I help? |
 | landlord | 我 新 买 的 洗衣机 出 毛病 了 。 它 会=sabe/can 唱 歌 ！ | Mi lavadora nueva tiene una falla. ¡Canta! | There’s something wrong with my new washing machine. It sings! |
-| operator | 是=son/are 洗 完 以后 有=hay/there_is 音乐 吧 ？ 那 是=es/is 一=un/a 个 功能 ， 告诉 您 衣服 好 了 。 | ¿Suena una musiquita al terminar? Es una función: le avisa que la ropa está lista. | There’s music when it finishes? That’s a feature. It’s telling you the laundry’s done. |
+| operator | 是=es/is 洗 完 以后 有=hay/there_is 音乐 吧 ？ 那 是=es/is 一=un/a 个 功能 ， 告诉 您 衣服 好 了 。 | ¿Suena una musiquita al terminar? Es una función: le avisa que la ropa está lista. | There’s music when it finishes? That’s a feature. It’s telling you the laundry’s done. |
 | landlord | 我 还=todavía/still 以为 它 坏 了 。 那=entonces/then 声音 能=puede/can 调 吗 ？ | Y yo que la creía descompuesta. ¿Y se le puede mover al volumen? | And I thought it was broken. Can I adjust the volume, then? |
-| operator | 能=puedes/can 。 您 按 右边 第 三 个 键 ， 就=entonces/then 可以 把 声音 关闭 。 | Sí. Con el tercer botón de la derecha se apaga el sonido. | Yes. Press the third button on the right to turn the sound off. |
-| landlord | 谁 说 我 要=necesitar/need 关 ？ 我 要=necesitar/need 调 大 一点儿=un_poco/a_bit ， 在=en/at 院子 里=en/in 听 不 见 ！ | ¿Quién dijo que la quiero apagar? ¡La quiero más fuerte, en el patio no se oye! | Who said I want it off? I want it louder. I can’t hear it from the courtyard! |
-| operator | …… 好 的 。 请 问 ， 您 对 这 次 服务 满意 吗 ？ | …Muy bien. ¿Quedó satisfecha con el servicio? | …Certainly. Are you satisfied with our service today? |
+| operator | 能=puede/can 。 您 按 右边 第 三 个 键 ， 就=entonces/then 可以 把 声音 关闭 。 | Sí. Con el tercer botón de la derecha se apaga el sonido. | Yes. Press the third button on the right to turn the sound off. |
+| landlord | 谁 说 我 要 关 ？ 我 要 调 大 一点儿=un_poco/a_bit ， 在=en/at 院子 里=en/in 听 不 见 ！ | ¿Quién dijo que la quiero apagar? ¡La quiero más fuerte, en el patio no se oye! | Who said I want it off? I want it louder. I can’t hear it from the courtyard! |
+| operator | …… 好 的 。 请 问 ， 您 对=a/to 这 次 服务 满意 吗 ？ | …Muy bien. ¿Quedó satisfecha con el servicio? | …Certainly. Are you satisfied with our service today? |
 | landlord | 满意 。 它 能=puede/can 换 一=un/a 首 歌 吗 ？ | Sí. ¿Y no puede cantar otra canción? | Yes. Could it sing a different song? |
 
 ## text the-smart-pot
@@ -236,9 +241,9 @@ Two words you know, with new uses. 经济 as an adjective is economical: 经济�
 | text | es | en |
 | --- | --- | --- |
 | 谢谢 您 购买 我们=nuestra/our 的 “ 什么 都 能=puede/can ” 锅 ！ 使用 以前 ， 请 先 看 说明书 。 | ¡Gracias por comprar nuestra olla «Lo puede todo»! Antes de usarla, lea el manual. | Thank you for buying our “Can Do Anything” pot! Please read the manual before use. |
-| 一 、 把 锅 洗 干净 ， 放·上 大米 和 水 。 水 比 大米 高 一=un/a 个 手指 就 可以 了 。 | 1. Lave la olla y ponga el arroz y el agua. El agua debe quedar un dedo por encima del arroz. | 1. Wash the pot, then add rice and water. The water should come one finger above the rice. |
+| 一 、 把 锅 洗 干净 ， 放·上=en/on 大米 和 水 。 水 比 大米 高 一=un/a 个 手指 就 可以 了 。 | 1. Lave la olla y ponga el arroz y el agua. El agua debe quedar un dedo por encima del arroz. | 1. Wash the pot, then add rice and water. The water should come one finger above the rice. |
 | 二 、 按 “ 米饭 ” 键 开始 加热 。 您 可以 去 休息 ， 做 好=listo/done 了 它 会=futuro/will 叫 您 。 | 2. Presione la tecla «Arroz» para empezar a calentar. Puede irse a descansar: la olla le avisará al terminar. | 2. Press “Rice” to start heating. You can go and rest. It will call you when it’s done. |
-| 三 、 这个 锅 可以 做 饭 、 做 汤 、 做 蛋糕 。 有=había/there_was 顾客 问 能=puedes/can 不 能=puedes/can 洗 袜子 。 不 能=puedes/can 。 | 3. Sirve para arroz, sopa y pastel. Unos clientes preguntaron si se pueden lavar calcetines. No se puede. | 3. You can make rice, soup and cake in it. Some customers have asked about washing socks. You can’t. |
+| 三 、 这个 锅 可以 做 饭 、 做 汤 、 做 蛋糕 。 有=hay/there_is 顾客 问 能=puede/can 不 能=puede/can 洗 袜子 。 不 能=puede/can 。 | 3. Sirve para arroz, sopa y pastel. Unos clientes preguntaron si se pueden lavar calcetines. No se puede. | 3. You can make rice, soup and cake in it. Some customers have asked about washing socks. You can’t. |
 | 要是 出 了 毛病 ， 别 自己 拆 开 ， 请 联系 客服 。 | Si falla, no la desarme: comuníquese con atención al cliente. | If something goes wrong, don’t take it apart. Contact customer service. |
 
 ## text nobody-knows
@@ -249,7 +254,7 @@ Two words you know, with new uses. 经济 as an adjective is economical: 经济�
 | text | es | en |
 | --- | --- | --- |
 | 奶奶 家=casa/home 有=hay/there_is 一=un/a 个 旧 电器 ， 方 的 ， 很 重 ， 上面 只2 有=hay/there_is 一=un/a 个 键 。 | En casa de mi abuela hay un aparato viejo, cuadrado, pesado, con un solo botón. | At Grandma’s house there’s an old appliance: square, heavy, with a single button. |
-| 按 一下 ， 灯 就=entonces/then 亮 ； 再 按 一下 ， 灯 就=entonces/then 关·上 。 别 的 什么 也=ni/even 不 发生 。 | Lo aprietas y se prende una lucecita; lo aprietas otra vez y se apaga. No pasa nada más. | Press it, and a light comes on. Press it again, and the light goes off. Nothing else happens. |
-| 爸爸 说 是=es/is 加热 用 的 ， 叔叔 说 是=es/is 听 音乐 用 的 ， 两 个 人=personas/people 讨论 了 十 年 。 | Mi papá dice que es para calentar; mi tío, que para oír música. Llevan diez años discutiéndolo. | Dad says it’s for heating things. My uncle says it’s for playing music. They’ve been debating it for ten years. |
+| 按 一下 ， 灯 就=entonces/then 亮 ； 再 按 一下 ， 灯 就=entonces/then 关·上=cerrar/shut 。 别 的 什么 也=ni/even 不 发生 。 | Lo aprietas y se prende una lucecita; lo aprietas otra vez y se apaga. No pasa nada más. | Press it, and a light comes on. Press it again, and the light goes off. Nothing else happens. |
+| 爸爸 说 是=es/is 加热 用 的 ， 叔叔 说 是=es/is 听 音乐 用 的 ， 两 个 人=personas/people 讨论 了 十 年=años/years 。 | Mi papá dice que es para calentar; mi tío, que para oír música. Llevan diez años discutiéndolo. | Dad says it’s for heating things. My uncle says it’s for playing music. They’ve been debating it for ten years. |
 | 我 问 奶奶 ， 为什么 还 保留·着 它 ， 又 不 实用 。 | Le pregunté a mi abuela por qué lo conservaba, si ni sirve. | I asked Grandma why she still kept it when it wasn’t even useful. |
 | 奶奶 笑·着 说 ：“ 怎么=por_qué/how_come 不 实用 ？ 因为 它 ， 你=tu/your 爸爸 和 叔叔 每 个 周末 都 来 。 ” | Mi abuela sonrió: «¿Cómo que no? Gracias a él, tu papá y tu tío vienen todos los fines de semana». | Grandma smiled. “Of course it’s useful. Because of it, your dad and your uncle come here every weekend.” |

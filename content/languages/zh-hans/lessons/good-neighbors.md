@@ -60,8 +60,9 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 他 性格 好 ， 跟 谁 都=todo/anyone [相处/握手/打听] 得 不错 。 | Tiene buen carácter y se lleva bien con todos. | He’s easygoing and gets along with everyone. |
-| 她们 做·了=completado/completed 三·十 年 邻居 ， 早 就 了解 [彼此/各位/其他] 的 习惯 。 | Llevan treinta años de vecinas y conocen de sobra las costumbres una de la otra. | They’ve been neighbors for thirty years and know each other’s habits inside out. |
+| 她们 做·了=completado/completed 三·十 年=años/years 邻居 ， 早 就 了解 [彼此/各位/其他] 的 习惯 。 | Llevan treinta años de vecinas y conocen de sobra las costumbres una de la otra. | They’ve been neighbors for thirty years and know each other’s habits inside out. |
 | 刚 开始 一起 住 ， 彼此 都 要=hay_que/have_to 多=más/more 理解 一点儿=un_poco/a_bit 。 | Al principio de vivir juntos hay que tenerse un poco de paciencia. | When you first move in together, you both need to be a little more understanding. |
+| 好=fácil/easy 相处 的 人=gente/people ， 说话 往往 很 亲切 。 | La gente fácil de tratar suele hablar con cariño. | People who are easy to get along with tend to speak warmly. |
 
 ## rule strangers-and-friends
 
@@ -117,6 +118,7 @@ A 热心 person helps without being asked. A 善良 person has a good heart. 亲
 | 张 大爷 特别 [热心/陌生/安静] ， 谁 家=casa/home 的 灯 坏 了 ， 他 都 去 帮忙 修 。 | El señor Zhang es muy servicial: si a alguien se le descompone un foco, va a arreglarlo. | Mr. Zhang loves to help. If anyone’s light goes out, he goes over to fix it. |
 | 她 不 爱 说话 ， 但是 心 很 善良 。 | Habla poco, pero tiene muy buen corazón. | She doesn’t say much, but she has a kind heart. |
 | 在=en/at 外国 听·到=lograr/manage 有=hay/there_is 人=gente/people 说 中文 ， 觉得 很 [亲切/热心/严格] 。 | Cuando oyes hablar chino en el extranjero, te sientes en casa. | Hearing Chinese spoken abroad makes you feel at home. |
+| 善良 的 人=gente/people 帮·了=completado/completed 你 ， 自己 常常 不 记得 。 | La gente buena te ayuda y muchas veces ni se acuerda. | Kind people help you and often don’t even remember it. |
 
 ## rule polite-names
 
@@ -134,7 +136,7 @@ A 热心 person helps without being asked. A 善良 person has a good heart. 亲
 | text | es | en |
 | --- | --- | --- |
 | 请问 您 [贵姓/名人/称] ？ 我 帮 您 查 一下 座位 。 | ¿Me da su apellido, por favor? Voy a buscar su mesa. | May I have your surname, please? I’ll find your table. |
-| 高 [小姐/大爷/大妈] ， 您 的 房间 已经 准备 好=listo/done 了 。 | Señorita Gao, su habitación está lista. | Miss Gao, your room is ready. |
+| 高 [小姐/大爷/大妈] ， 您=su/your 的 房间 已经 准备 好=listo/done 了 。 | Señorita Gao, su habitación está lista. | Miss Gao, your room is ready. |
 | 这 位 是=es/is 我=mi/my 太太 ， 姓 陈 。 | Le presento a mi esposa, de apellido Chen. | This is my wife. Her surname is Chen. |
 
 ## rule neighborhood-names
@@ -207,7 +209,7 @@ It’s 遇见 in everyday talk: by chance, out and about. With people, 碰见 an
 | text | es | en |
 | --- | --- | --- |
 | [哎/嗯/吧] ， 你=tu/your 的 钥匙 掉 了 ！ | ¡Oye, se te cayeron las llaves! | Hey, you dropped your keys! |
-| 呀 ， 外面 下 雪 了 ！ | ¡Ay, está nevando! | Oh, it’s snowing! |
+| 呀 ， 外面 下=caer/fall 雪 了 ！ | ¡Ay, está nevando! | Oh, it’s snowing! |
 | 原来 是=es/is 你 呀 ！ 快 请 进 ！ | ¡Ah, eres tú! ¡Pasa, pasa! | Oh, it’s you! Come in, come in! |
 
 ## rule to-be-called
@@ -280,7 +282,7 @@ As a noun, 条 is a strip, and also a slip of paper with a message: 便条, 字�
 | text | es | en |
 | --- | --- | --- |
 | 妈妈 在=en/at 冰箱 上=en/on 留·了=completado/completed 一=un/a 张2 [条/课/封] ： “ 饭 在=en/in 里面 ， 自己 热=calentar/heat 。 ” | Mamá dejó un papelito en el refri: «La comida está adentro, caliéntala tú». | Mom left a note on the fridge: “Food’s inside. Heat it up yourself.” |
-| 生病 不 能=puedes/can 上课 ， 要=hay_que/have_to 写 请假 条 。 | Si estás enfermo y no puedes ir a clase, hay que entregar un justificante. | If you’re sick and can’t come to class, you need to write an absence note. |
+| 生病 不 能=puede/can 上课 ， 要=hay_que/have_to 写 请假 条=nota/note 。 | Si estás enfermo y no puedes ir a clase, hay que entregar un justificante. | If you’re sick and can’t come to class, you need to write an absence note. |
 
 ## dialogue everyone-has-questions
 
@@ -293,9 +295,9 @@ As a noun, 条 is a strip, and also a slip of paper with a message: 便条, 字�
 | ali | 大妈 好 ， 叫 我 阿里 就 行 。 | Buenos días, señora. Dígame Ali. | Good morning, ma’am. Just call me Ali. |
 | neighbor | 哪 国 人 ？ 多=cuánto/how 大 了 ？ 结婚 了 没有=o_no/or_not ？ | ¿De qué país? ¿Cuántos años tienes? ¿Estás casado? | Where are you from? How old are you? Are you married? |
 | ali | 埃及 人 ， 二·十·六 岁 ， 还=todavía/still 没 。 | Soy de Egipto, tengo veintiséis y todavía no. | I’m from Egypt, I’m twenty-six, and no, not yet. |
-| neighbor | 学 什么 的 ？ 将来 好 找 工作 吗 ？ | ¿Qué estudias? ¿Se consigue trabajo con eso? | What are you studying? Will you be able to find a job? |
-| ali | 学 拍 电影 。 工作 …… 不 太 好 找 。 | Cine. Trabajo… no se consigue fácil. | Filmmaking. Jobs… aren’t so easy to find. |
-| neighbor | 没 事 ！ 我 认识 的 人 多=muchos/many ， 帮 你 打听 打听 。 | ¡No te preocupes! Conozco a mucha gente, yo te averiguo. | Don’t worry! I know a lot of people. I’ll ask around for you. |
+| neighbor | 学 什么 的 ？ 将来 好=fácil/easy 找 工作 吗 ？ | ¿Qué estudias? ¿Se consigue trabajo con eso? | What are you studying? Will you be able to find a job? |
+| ali | 学 拍 电影 。 工作 …… 不 太 好=fácil/easy 找 。 | Cine. Trabajo… no se consigue fácil. | Filmmaking. Jobs… aren’t so easy to find. |
+| neighbor | 没=no_tener/not_have 事 ！ 我 认识 的 人 多=muchos/many ， 帮 你 打听 打听 。 | ¡No te preocupes! Conozco a mucha gente, yo te averiguo. | Don’t worry! I know a lot of people. I’ll ask around for you. |
 | ali | 谢谢 大妈 ， 您 真 热心 ！ | ¡Gracias, señora! ¡Qué amable! | Thank you, ma’am! You’re so helpful! |
 | neighbor | 什么 谢谢 不 谢谢 的 ！ 对 了 ， 你 一=un/a 个 月 房租 多少 钱 呀 ？ | ¡Qué gracias ni qué nada! Oye, ¿y cuánto pagas de renta al mes? | Don’t mention it! By the way, how much rent do you pay? |
 
@@ -319,10 +321,10 @@ As a noun, 条 is a strip, and also a slip of paper with a message: 便条, 字�
 
 | text | es | en |
 | --- | --- | --- |
-| 王 先生 和 周 小姐 是=son/are 邻居 ， 住 对 门 ， 可是 四 年 来 从来 没 说·过 “ 你 好 ” 。 | El señor Wang y la señorita Zhou son vecinos, puerta con puerta, pero en cuatro años nunca se habían dicho ni «hola». | Mr. Wang and Miss Zhou are neighbors, right across the hall, but in four years they’d never even said hello. |
+| 王 先生 和 周 小姐 是=son/are 邻居 ， 住 对=enfrente/opposite 门 ， 可是 四 年=años/years 来 从来 没 说·过 “ 你 好 ” 。 | El señor Wang y la señorita Zhou son vecinos, puerta con puerta, pero en cuatro años nunca se habían dicho ni «hola». | Mr. Wang and Miss Zhou are neighbors, right across the hall, but in four years they’d never even said hello. |
 | 在=en/at 电梯 里=en/in 碰见 ， 彼此 也 只2 是=es/is 看 手机 。 | Si se encontraban en el elevador, cada quien miraba su celular. | When they ran into each other in the elevator, they both just looked at their phones. |
-| 有=hay/there_is 一=un/a 天 晚上 ， 整 座 楼 突然 没 电 了 。 | Una noche se fue la luz en todo el edificio. | One night, the power went out in the whole building. |
+| 有=hay/there_is 一=un/a 天 晚上 ， 整 座 楼 突然 没=no_tener/not_have 电 了 。 | Una noche se fue la luz en todo el edificio. | One night, the power went out in the whole building. |
 | 王 先生 开·门 一=en_cuanto/as_soon_as 看 ， 对面 的 门 也 开·着 ， 门口 站2·着 一=un/a 个 陌生 又 熟悉 的 人 。 | El señor Wang abrió la puerta y vio abierta también la de enfrente: en la entrada estaba alguien desconocido y familiar a la vez. | Mr. Wang opened his door and saw the one across from him was open too. In the doorway stood someone who was both a stranger and a familiar face. |
-| “ 您 家=casa/home 也 没有=no_tener/not_have 灯 ？ ” “ 没有=no_tener/not_have 。 不过 我 有=tengo/have 一=un/a 个 生日 蛋糕 ， 上面 有=hay/there_is 三·十 根 …… 会=sabe/can 亮 的 东西 。 ” | «¿Usted tampoco tiene luz?» «No. Pero tengo un pastel de cumpleaños con treinta… cositas que alumbran». | “No lights at your place either?” “No. But I have a birthday cake with thirty… little things that light up.” |
+| “ 您 家=casa/home 也=tampoco/either 没有=no_tener/not_have 灯 ？ ” “ 没有=no_tener/not_have 。 不过 我 有=tengo/have 一=un/a 个 生日 蛋糕 ， 上面 有=hay/there_is 三·十 根 …… 会=sabe/can 亮 的 东西 。 ” | «¿Usted tampoco tiene luz?» «No. Pero tengo un pastel de cumpleaños con treinta… cositas que alumbran». | “No lights at your place either?” “No. But I have a birthday cake with thirty… little things that light up.” |
 | 那 天 晚上 ， 十 二 层 的 邻居 都 来 了 ， 大家 吃·着 蛋糕 ， 第-一 次 认识 了 彼此 。 | Esa noche llegaron todos los vecinos del piso doce y, comiendo pastel, se conocieron por primera vez. | That night, all the neighbors on the twelfth floor came over. Eating cake, they got to know each other for the first time. |
 | 电 来 的 时候 ， 似乎 没 人=gente/people 高兴 。 | Cuando volvió la luz, pareció que a nadie le daba gusto. | When the power came back, no one seemed happy about it. |

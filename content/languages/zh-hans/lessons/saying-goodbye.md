@@ -59,9 +59,10 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 他 没有=o_no/or_not 向 大家 [告别/原有/在内] 就 走 了 。 | Se fue sin despedirse de nadie. | He left without saying goodbye to anyone. |
+| 他 没有=no/not 向 大家 [告别/原有/在内] 就 走 了 。 | Se fue sin despedirse de nadie. | He left without saying goodbye to anyone. |
 | 今天 太 晚 了 ， 改天 再=luego/then 聊 吧=suposición/guess 。 | Hoy ya es muy tarde, platicamos otro día. | It’s too late today. Let’s talk some other time. |
 | 愿 你 平安 、 健康 ！ | ¡Que estés bien y con salud! | May you be safe and well! |
+| 告别 的 时候 ， 他 拥抱·了=completado/completed 每 一=una/one 个 同事 。 | Al despedirse abrazó a cada uno de sus compañeros. | When he said goodbye, he hugged every one of his colleagues. |
 
 ## rule to-remember-you-by
 
@@ -83,6 +84,9 @@ review:
 | 他 又 忘 了 结婚 纪念日 ， 妻子 很 生气 。 | Volvió a olvidar el aniversario de bodas y su esposa está furiosa. | He forgot their wedding anniversary again, and his wife is furious. |
 | 在=en/at 我=mi/my 的 记忆 里=en/in ， 夏天 总是 很 长 。 | En mi memoria, los veranos siempre son largos. | In my memory, summers are always long. |
 | 书 的 第-一 页 写·着 ：“ 赠 李明 。” | En la primera página del libro dice: «Para Li Ming». | On the book’s first page it says, “For Li Ming.” |
+| 今天 是=es/is 我们 认识 十 周年 的 纪念日 。 | Hoy se cumplen diez años de que nos conocemos. | Today is the tenth anniversary of the day we met. |
+| 味道 往往 比 照片 更 能=puede/can 留·住 记忆 。 | Los sabores suelen guardar mejor los recuerdos que las fotos. | Flavors often hold memories better than photos do. |
+| 照片 背后 写·着 ：“ 赠 我 最 好 的 朋友 。” | Detrás de la foto dice: «Para mi mejor amigo». | On the back of the photo it says, “To my best friend.” |
 
 ## rule still-and-lasting
 
@@ -99,10 +103,10 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 二·十 年 过2 去 了 ， 她 依然 那么 年轻 。 | Pasaron veinte años y ella sigue igual de joven. | Twenty years have gone by, and she still looks just as young. |
+| 二·十 年=años/years 过2 去 了 ， 她 依然 那么 年轻 。 | Pasaron veinte años y ella sigue igual de joven. | Twenty years have gone by, and she still looks just as young. |
 | 做 决定 以前 ， 要=hay_que/have_to 有=hay/there_is 足够 的 时间 考虑 。 | Antes de decidir hay que tener tiempo suficiente para pensar. | Before you decide, you need enough time to think. |
 | 谢谢 您 [宝贵/在内/缓慢] 的 意见 。 | Gracias por su valiosa opinión. | Thank you for your valuable feedback. |
-| 真诚 的 友谊 才 能=puedes/can 长久 。 | Solo la amistad sincera perdura. | Only a sincere friendship lasts. |
+| 真诚 的 友谊 才=solo_así/only_then 能=puede/can 长久 。 | Solo la amistad sincera perdura. | Only a sincere friendship lasts. |
 
 ## rule before-and-behind
 
@@ -122,8 +126,10 @@ review:
 | [原/隔/愿] 计划 是=es/is 八 月 出发 ， 现在 要=hay_que/have_to 提前 了 。 | El plan original era salir en agosto, pero ahora hay que adelantarlo. | The original plan was to leave in August. Now we have to move it up. |
 | 修 房子 的 时候 ， 原有 的 门 和 窗户 都 留 了 下来 。 | En la remodelación se conservaron las puertas y ventanas originales. | When the house was renovated, the original doors and windows were kept. |
 | 包括 司机 [在内/足够/改天] ， 车 上=en/on 一共 三·十 个 人=personas/people 。 | Contando al chofer, en el autobús van treinta personas. | Including the driver, there are thirty people on the bus. |
-| 不 要=hay_que/have_to 在=en/at 背后 说 别人 的 缺点 。 | No critiques a nadie a sus espaldas. | Don’t criticize people behind their backs. |
-| 请 在=en/at 这里 填·写 您 的 姓名 和 住址 。 | Escriba aquí su nombre y su domicilio. | Please fill in your name and home address here. |
+| 不要 在=en/at 背后 说 别人 的 缺点 。 | No critiques a nadie a sus espaldas. | Don’t criticize people behind their backs. |
+| 请 在=en/at 这里 填·写 您=su/your 的 姓名 和 住址 。 | Escriba aquí su nombre y su domicilio. | Please fill in your name and home address here. |
+| 原 住址 已经 不 用 了 ， 请 寄·到=hasta/to 新 住址 。 | La dirección anterior ya no se usa; por favor envíelo a la nueva. | The old address is no longer in use; please send it to the new one. |
+| 在=en/in 原有 的 基础 上=en/on ， 我们 增加·了=completado/completed 三 门 课 。 | Sobre la base que ya teníamos, añadimos tres materias. | Building on what we already had, we added three courses. |
 
 ## rule hold-on-to-it
 
@@ -140,10 +146,10 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 机会 不 多=más/more ， 要=hay_que/have_to 把握 好 。 | No hay muchas oportunidades, hay que aprovecharlas. | Chances are few. Make the most of them. |
-| 这 次=veces/times 考试 ， 你 有=tengo/have [把握/背后/住址] 吗 ？ | ¿Te sientes seguro para este examen? | Do you feel confident about this exam? |
-| 这 种 药 每 隔 八 个 小时=horas/hours 吃 一=un/one 次 。 | Este medicamento se toma cada ocho horas. | Take this medicine every eight hours. |
-| 我们 两 家=casa/home 只2 隔·着 一=un/a 条=prenda/pair 街 。 | Nuestras casas están separadas por una sola calle. | Only one street separates our two homes. |
+| 机会 不 多=muchos/many ， 要=hay_que/have_to 把握 好 。 | No hay muchas oportunidades, hay que aprovecharlas. | Chances are few. Make the most of them. |
+| 这 次 考试 ， 你 有=tienes/have [把握/背后/住址] 吗 ？ | ¿Te sientes seguro para este examen? | Do you feel confident about this exam? |
+| 这 种 药 每 隔 八 个 小时=horas/hours 吃 一=una/a 次 。 | Este medicamento se toma cada ocho horas. | Take this medicine every eight hours. |
+| 我们 两 家=casa/home 只2 隔·着 一=un/a 条 街 。 | Nuestras casas están separadas por una sola calle. | Only one street separates our two homes. |
 
 ## dialogue which-day-is-some-other-day
 
@@ -155,12 +161,12 @@ review:
 | landlord | 东西 都 带 了=énfasis/emphasis 吗 ？ 护照 ？ 机票 ？ 被子 ？ | ¿Llevas todo? ¿El pasaporte? ¿El boleto? ¿La cobija? | Got everything? Passport? Ticket? Quilt? |
 | ali | 阿姨 ， 埃及 很 热 ， 不 用 被子 。 | Señora, en Egipto hace mucho calor. No necesito cobija. | It’s hot in Egypt, ma’am. I don’t need a quilt. |
 | landlord | 你 第-一 天=día/day 来 的 时候 就 没 带 被子 。 | El primer día también llegaste sin cobija. | You didn’t have a quilt the day you got here, either. |
-| ali | 所以 我=mis/my 才 认识 了 您 。 这 个 送 给=para/for 您 做 纪念 ： 全 年 的 照片 ， 包括 猫 在内 ， 一共 一·千 张2 。 | Y por eso la conocí. Esto es para usted, de recuerdo: las fotos de todo el año, mil en total, contando las del gato. | And that’s how I met you. This is for you, to remember us by: a whole year of photos. A thousand, including the cat’s. |
+| ali | 所以 我 才=solo_así/only_then 认识 了 您 。 这 个 送 给=para/for 您 做 纪念 ： 全 年 的 照片 ， 包括 猫 在内 ， 一共 一·千 张2 。 | Y por eso la conocí. Esto es para usted, de recuerdo: las fotos de todo el año, mil en total, contando las del gato. | And that’s how I met you. This is for you, to remember us by: a whole year of photos. A thousand, including the cat’s. |
 | landlord | 猫 有=tiene/has 多=cuánto/how 少 张2 ？ | ¿Y cuántas son del gato? | How many are of the cat? |
 | ali | 八·百 张2 。 | Ochocientas. | Eight hundred. |
 | landlord | 好 吧=suposición/guess 。 改天 再=luego/then 来 吃 包子 ！ | Bueno. ¡Otro día vienes a comer baozi! | All right, then. Come back for baozi some other day! |
-| ali | 我=mis/my 现在 知道 了 ， “ 改天 ” 不 是=es/is 真 的 哪 一=un/a 天=día/day 。 | Ahora ya sé que «otro día» no es ningún día. | I know now that “some other day” isn’t an actual day. |
-| landlord | 对 别人 不 是=es/is 。 对 你 ， 是=es/is 每 天 。 | Para los demás, no. Para ti, es cualquier día. | Not for other people. For you, it’s any day. |
+| ali | 我 现在 知道 了 ， “ 改天 ” 不 是=es/is 真 的 哪 一=un/a 天=día/day 。 | Ahora ya sé que «otro día» no es ningún día. | I know now that “some other day” isn’t an actual day. |
+| landlord | 对=a/to 别人 不 是=es/is 。 对 你 ， 是=es/is 每 天 。 | Para los demás, no. Para ti, es cualquier día. | Not for other people. For you, it’s any day. |
 
 ## text half-an-eraser
 
@@ -169,11 +175,11 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 同学 们 ， 一=un/a 年 前 的 第-一 节 课 ， 我=mis/my 赠送 给=para/for 每 个 人=personas/people 一=un/one 块=trozo/piece 橡皮 。 大家 都 觉得 奇怪 ： 大学生 还=todavía/still 用 橡皮 吗 ？ | Queridos alumnos: hace un año, en la primera clase, le regalé a cada uno una goma de borrar. A todos les pareció raro: ¿un universitario todavía usa goma? | A year ago, in our first class, I gave each of you an eraser. You all thought it was odd. Do college students still use erasers? |
-| 当时 我=mis/my 说 ：“ 学 中文 ， 一定 会=futuro/will 写 错 、 说 错 。 改正 就 好 。 ” | Entonces les dije: «Estudiando chino van a escribir mal y a hablar mal. Se corrige y ya». | I told you then, “When you learn Chinese, you will write things wrong and say things wrong. You fix it and move on.” |
+| 同学 们 ， 一=un/a 年 前 的 第-一 节 课 ， 我 赠送 给=para/for 每 个 人=personas/people 一=un/one 块=trozo/piece 橡皮 。 大家 都 觉得 奇怪 ： 大学生 还=todavía/still 用 橡皮 吗 ？ | Queridos alumnos: hace un año, en la primera clase, le regalé a cada uno una goma de borrar. A todos les pareció raro: ¿un universitario todavía usa goma? | A year ago, in our first class, I gave each of you an eraser. You all thought it was odd. Do college students still use erasers? |
+| 当时 我 说 ：“ 学 中文 ， 一定 会=futuro/will 写 错 、 说 错 。 改正 就 好 。 ” | Entonces les dije: «Estudiando chino van a escribir mal y a hablar mal. Se corrige y ya». | I told you then, “When you learn Chinese, you will write things wrong and say things wrong. You fix it and move on.” |
 | 今天 ， 请 大家 把 橡皮 拿·出·来 ， 看看 剩 多=cuánto/how 少 。 橡皮 越 小 ， 你 学 得 越 多=más/more 。 | Hoy, saquen esa goma y vean cuánto queda. Mientras más pequeña esté, más aprendieron. | Today, please take that eraser out and see how much is left. The smaller it is, the more you’ve learned. |
-| 有=hay/there_is 一=un/a 位 同学 的 橡皮 依然 是=es/is 全新 的 。 他 告诉 我=mi/my ， 他 怕 写 错 ， 所以 写 得 很 少 。 | La goma de un compañero sigue nueva. Me dijo que tenía miedo de equivocarse y por eso escribía muy poco. | One student’s eraser is still brand-new. He told me he was afraid of making mistakes, so he wrote very little. |
-| 我=mis/my 想=quieres/want_to 对 他 说 ： 错误 是=es/is 宝贵 的 ， 每 一=un/one 个 错误 背后 ， 都 有=hay/there_is 一=un/a 次=veces/times 勇敢 的 尝试 。 | Quiero decirle que los errores valen mucho: detrás de cada uno hay un intento valiente. | I’d like to tell him that mistakes are precious. Behind every one of them is a brave attempt. |
+| 有=hay/there_is 一=un/a 位 同学 的 橡皮 依然 是=es/is 全新 的 。 他 告诉 我=me/me ， 他 怕 写 错 ， 所以 写 得 很 少 。 | La goma de un compañero sigue nueva. Me dijo que tenía miedo de equivocarse y por eso escribía muy poco. | One student’s eraser is still brand-new. He told me he was afraid of making mistakes, so he wrote very little. |
+| 我 想=quiero/want_to 对=a/to 他 说 ： 错误 是=es/is 宝贵 的 ， 每 一=un/one 个 错误 背后 ， 都 有=hay/there_is 一=un/a 次 勇敢 的 尝试 。 | Quiero decirle que los errores valen mucho: detrás de cada uno hay un intento valiente. | I’d like to tell him that mistakes are precious. Behind every one of them is a brave attempt. |
 | 愿 你们 以后 有=hay/there_is 足够 的 勇气 ， 也 有=hay/there_is 足够 的 橡皮 。 | Que en adelante no les falte valor. Ni goma. | From now on, may you have enough courage. And enough eraser. |
 
 ## text to-whoever-lives-here-next
@@ -183,10 +189,10 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 你 好 ！ 我=mis/my 不 认识 你 ， 可是 你 即将 住·进 我=mi/my 的 房间 。 有=hay/there_is 几=unos/a_few 件 事 ， 我=mis/my 想=quieres/want_to 告诉 你 。 | ¡Hola! No te conozco, pero estás por mudarte a mi cuarto y hay algunas cosas que quiero contarte. | Hello! I don’t know you, but you’re about to move into my room, and there are a few things I’d like to tell you. |
-| 第-一 ， 书架 是=énfasis/emphasis 用=con/with 二·十·三 个 盒子 做 的=énfasis/emphasis 。 看 起来=al/when 很 普通 ， 可是 它=sus/its 比 我=mi/my 想象 的 长久 。 | Primero: el librero está hecho con veintitrés cajas. No parece gran cosa, pero ha durado más de lo que yo imaginaba. | First, the bookshelf is made of twenty-three boxes. It doesn’t look like much, but it’s lasted longer than I ever imagined. |
-| 第 二 ， 别 对 房东 说 “ 不 饿 ” 。 她 听 不 懂 。 | Segundo: no le digas a la casera que no tienes hambre. No entiende esas palabras. | Second, don’t tell the landlady you’re not hungry. She doesn’t understand the words. |
-| 第 三 ， 每 隔 一=un/one 天 ， 窗台 上=en/on 会=futuro/will 来 一=un/a 只 很 胖 的 灰色 的 猫 。 它=sus/its 不 是=es/is 你=tu/your 的 ， 你 是=es/is 它=su/its 的 。 | Tercero: un día sí y otro no, vendrá a la ventana un gato gris y muy gordo. No es tuyo; tú eres de él. | Third, every other day, a very fat gray cat will turn up on the windowsill. He isn’t yours. You’re his. |
+| 你 好 ！ 我 不 认识 你 ， 可是 你 即将 住·进 我=mi/my 的 房间 。 有=hay/there_is 几=unas/a_few 件=unidad/unit 事 ， 我 想=quiero/want_to 告诉 你 。 | ¡Hola! No te conozco, pero estás por mudarte a mi cuarto y hay algunas cosas que quiero contarte. | Hello! I don’t know you, but you’re about to move into my room, and there are a few things I’d like to tell you. |
+| 第-一 ， 书架 是=énfasis/emphasis 用=con/with 二·十·三 个 盒子 做 的=énfasis/emphasis 。 看 起来=al/when 很 普通 ， 可是 它 比 我 想象 的 长久 。 | Primero: el librero está hecho con veintitrés cajas. No parece gran cosa, pero ha durado más de lo que yo imaginaba. | First, the bookshelf is made of twenty-three boxes. It doesn’t look like much, but it’s lasted longer than I ever imagined. |
+| 第 二 ， 别 对=a/to 房东 说 “ 不 饿 ” 。 她 听 不 懂 。 | Segundo: no le digas a la casera que no tienes hambre. No entiende esas palabras. | Second, don’t tell the landlady you’re not hungry. She doesn’t understand the words. |
+| 第 三 ， 每 隔 一=un/one 天 ， 窗台 上=en/on 会=futuro/will 来 一=un/a 只 很 胖 的 灰色 的 猫 。 它 不 是=es/is 你=tu/your 的 ， 你 是=es/is 它=su/its 的 。 | Tercero: un día sí y otro no, vendrá a la ventana un gato gris y muy gordo. No es tuyo; tú eres de él. | Third, every other day, a very fat gray cat will turn up on the windowsill. He isn’t yours. You’re his. |
 | 第 四 ， 想=extrañar/miss 家=casa/home 的 时候 ， 去 院子 里=en/in 坐 一会儿 ， 一定 会=futuro/will 有=hay/there_is 人=gente/people 问 你 ：“ 吃 了=énfasis/emphasis 吗 ？ ” | Cuarto: cuando extrañes tu casa, siéntate un rato en el patio. Seguro que alguien te pregunta: «¿Ya comiste?». | Fourth, when you miss home, go and sit in the courtyard for a while. Somebody’s sure to ask you, “Have you eaten?” |
-| 我=mis/my 来 的 时候 ， 以为 自己=propio/own 只2 是=es/is 住 一=un/a 年 。 现在 我=mis/my 才 明白 ， 有=hay/there_is 的 地方 ， 你 离开 了 ， 也 依然 住 在=en/in 里面 。 | Cuando llegué, creía que solo iba a vivir aquí un año. Ahora entiendo que hay lugares donde uno sigue viviendo aunque se haya ido. | When I came, I thought I’d only be living here for a year. Now I understand that there are places you go on living in even after you’ve left. |
+| 我 来 的 时候 ， 以为 自己 只2 是=es/is 住 一=un/a 年 。 现在 我 才 明白 ， 有=hay/there_is 的 地方 ， 你 离开 了 ， 也 依然 住 在=en/in 里面 。 | Cuando llegué, creía que solo iba a vivir aquí un año. Ahora entiendo que hay lugares donde uno sigue viviendo aunque se haya ido. | When I came, I thought I’d only be living here for a year. Now I understand that there are places you go on living in even after you’ve left. |
 | 对 了 ， 小心 门口 的 台阶 。 欢迎 你 ！ | Ah, y cuidado con el escalón de la entrada. ¡Bienvenido! | Oh, and watch the step at the entrance. Welcome! |

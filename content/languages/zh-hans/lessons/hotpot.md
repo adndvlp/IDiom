@@ -58,7 +58,7 @@ With 火锅, everyone cooks their own food in a shared pot. If some people eat s
 
 | text | es | en |
 | --- | --- | --- |
-| 天 冷 了 ， 咱们 去 吃 [火锅/冰激凌/食品] 吧 ！ | Ya hace frío, ¡vamos a comer hotpot! | It’s getting cold. Let’s go for hotpot! |
+| 天=tiempo/weather 冷 了 ， 咱们 去 吃 [火锅/冰激凌/食品] 吧 ！ | Ya hace frío, ¡vamos a comer hotpot! | It’s getting cold. Let’s go for hotpot! |
 | 锅 里=en/in 的 肉 熟 了 ， 快=rápido/quickly 吃 ！ | Ya está la carne de la olla, ¡cómansela! | The meat in the pot is done. Dig in! |
 
 ## rule ways-to-cook
@@ -77,8 +77,8 @@ First you 切, cut, and then you cook: 煮, in water; 炸, in lots of oil; 炒, 
 | text | es | en |
 | --- | --- | --- |
 | 鸡蛋 [煮/炒/炸] 三 分钟 就 行 ， 水 开 以后 再=luego/then 放 。 | El huevo se hierve tres minutos y listo; échalo cuando hierva el agua. | Boil the egg for just three minutes. Put it in once the water’s boiling. |
-| 昨天 剩·下 的 米饭 ， 今天 可以 做 炒 饭 。 | Con el arroz que sobró ayer hoy se puede hacer arroz frito. | We can make fried rice today with yesterday’s leftover rice. |
-| 医生 让 他 少 吃 [炸/煮/切] 的 东西 。 | El médico le dijo que comiera menos cosas fritas. | The doctor told him to eat less deep-fried food. |
+| 昨天 剩·下=abajo/down 的 米饭 ， 今天 可以 做 炒 饭 。 | Con el arroz que sobró ayer hoy se puede hacer arroz frito. | We can make fried rice today with yesterday’s leftover rice. |
+| 医生 让=pedir/ask 他 少 吃 [炸/煮/切] 的 东西 。 | El médico le dijo que comiera menos cosas fritas. | The doctor told him to eat less deep-fried food. |
 | 肉 要=hay_que/have_to 切 得 小 一点儿=un_poco/a_bit ， 一=en_cuanto/as_soon_as 煮 就 熟 。 | Hay que cortar la carne en trozos chicos: así se cuece enseguida. | Cut the meat into small pieces, and it’ll cook in no time. |
 
 ## rule in-the-basket
@@ -117,7 +117,7 @@ First you 切, cut, and then you cook: 煮, in water; 炸, in lots of oil; 炒, 
 | text | es | en |
 | --- | --- | --- |
 | 住·在=en/at 海 边 的 人 常 吃 [海鲜/火锅/零食] 。 | La gente que vive junto al mar come mariscos a menudo. | People who live by the sea often eat seafood. |
-| 对 我 来 说 ， 奶奶 做 的 面条儿 就 是=es/is 最 好 的 美味 。 | Para mí, los fideos de mi abuela son el mejor manjar. | To me, Grandma’s noodles are the best food in the world. |
+| 对=a/to 我 来=para/to 说 ， 奶奶 做 的 面条儿 就 是=es/is 最 好 的 美味 。 | Para mí, los fideos de mi abuela son el mejor manjar. | To me, Grandma’s noodles are the best food in the world. |
 
 ## rule strong-or-mild
 
@@ -135,7 +135,7 @@ They describe taste, and also tea, color and scent: 浓茶, 淡蓝色. Someone�
 | text | es | en |
 | --- | --- | --- |
 | 这 汤 有点儿 [淡/浓/厚] ， 再=luego/then 加 一点儿=un_poco/a_bit 盐 吧 。 | Esta sopa está un poco desabrida, ponle más sal. | This soup is a little bland. Add some salt. |
-| 晚上 别 喝 浓 茶 ， 不然 睡 不 着2 。 | De noche no tomes té cargado, que no vas a dormir. | Don’t drink strong tea at night, or you won’t be able to sleep. |
+| 晚上 别 喝 浓 茶 ， 不然 睡 不 着2=dormido/asleep 。 | De noche no tomes té cargado, que no vas a dormir. | Don’t drink strong tea at night, or you won’t be able to sleep. |
 | 南方 人 和 北方 人 的 [口味/味/火锅] 不 太 一样 。 | Los gustos del sur y del norte no son muy iguales. | People in the south and the north have different tastes. |
 
 ## rule restaurant-trade
@@ -153,9 +153,10 @@ They describe taste, and also tea, color and scent: 浓茶, 淡蓝色. Someone�
 
 | text | es | en |
 | --- | --- | --- |
-| 他 做·了=completado/completed 二·十 年 [餐饮/美味/火锅] 生意 ， 从 一=un/a 家=unidad/unit 小吃 店 开始 。 | Lleva veinte años en el negocio de la comida; empezó con un puesto. | He’s been in the food business for twenty years. He started with one snack shop. |
-| 把 蔬菜 放·在=en/at 盆 里=en/in ， 多=más/more 洗 几=unos/a_few 遍 。 | Pon las verduras en una palangana y lávalas varias veces. | Put the vegetables in a basin and wash them a few times. |
+| 他 做·了=completado/completed 二·十 年=años/years [餐饮/美味/火锅] 生意 ， 从 一=un/a 家=unidad/unit 小吃 店 开始 。 | Lleva veinte años en el negocio de la comida; empezó con un puesto. | He’s been in the food business for twenty years. He started with one snack shop. |
+| 把 蔬菜 放·在=en/at 盆 里=en/in ， 多=más/more 洗 几=unas/a_few 遍 。 | Pon las verduras en una palangana y lávalas varias veces. | Put the vegetables in a basin and wash them a few times. |
 | 窗台 上=en/on 有=hay/there_is 一 盆 花2 。 | En la ventana hay una maceta con flores. | There’s a potted plant on the windowsill. |
+| 做 餐饮 的 人=gente/people 都 知道 ， 美味 不 一定 贵 。 | Quien trabaja en restaurantes lo sabe: lo delicioso no siempre es caro. | Anyone in the restaurant business knows it: delicious doesn’t have to mean expensive. |
 
 ## rule each-one-separately
 
@@ -251,7 +252,7 @@ After 得 you can also put a set phrase: 吃得满头大汗, “eat until you’
 
 | text | es | en |
 | --- | --- | --- |
-| 中国 人 爱 吃 火锅 ， 不过 各 地 的 口味 很 不 一样 。 | A los chinos les encanta el hotpot, pero en cada lugar tiene un sabor muy distinto. | Chinese people love hotpot, but the flavor varies a lot from place to place. |
+| 中国 人 爱 吃 火锅 ， 不过 各 地2=lugar/place 的 口味 很 不 一样 。 | A los chinos les encanta el hotpot, pero en cada lugar tiene un sabor muy distinto. | Chinese people love hotpot, but the flavor varies a lot from place to place. |
 | 成都 的 火锅 又 香 又 辣 ， 汤 是=es/is 红色 的 ， 越 煮 味道 越 浓 。 | El de Chengdu es aromático y picante; el caldo es rojo y, mientras más hierve, más fuerte sabe. | Chengdu hotpot is fragrant and spicy. The broth is red, and the longer it boils, the stronger it gets. |
 | 老 北京 的 火锅 汤 很 淡 ， 几乎 只2 是=es/is 水 ， 吃 的 是=es/is 羊 肉 的 鲜 味 。 | El del viejo Beijing lleva un caldo muy suave, casi agua sola: lo que se disfruta es el sabor del cordero. | Old Beijing hotpot has a very light broth, not much more than water. It’s all about the taste of the lamb. |
 | 南方 海 边 的 城市 ， 锅 里=en/in 放 的 常常 是=es/is 刚 从 船 上=en/on 拿 下来 的 海鲜 。 | En las ciudades costeras del sur, lo que se echa a la olla suelen ser mariscos recién bajados del barco. | In the southern cities by the sea, what goes in the pot is often seafood straight off the boat. |
@@ -265,7 +266,7 @@ After 得 you can also put a set phrase: 吃得满头大汗, “eat until you’
 | text | es | en |
 | --- | --- | --- |
 | 在=en/at 中国 ， 很 多=muchos/many 人=gente/people 觉得 ， 一=un/a 个 人=personas/people 去 吃 火锅 有点儿 奇怪 。 | En China, a mucha gente le parece un poco raro ir sola a comer hotpot. | In China, many people think it’s a bit strange to go out for hotpot alone. |
-| 去年 冬天 ， 一=un/a 位 年轻 的 护士 下 了 夜 班=turno/shift ， 走·进 一=un/a 家=unidad/unit 二·十·四 小时 的 火锅 店 。 | El invierno pasado, una enfermera joven salió del turno de noche y entró a un restaurante de hotpot abierto las veinticuatro horas. | Last winter, a young nurse finished her night shift and walked into a hotpot restaurant that was open 24 hours. |
+| 去年 冬天 ， 一=un/a 位 年轻 的 护士 下=terminar/finish 了 夜 班=turno/shift ， 走·进 一=un/a 家=unidad/unit 二·十·四 小时 的 火锅 店 。 | El invierno pasado, una enfermera joven salió del turno de noche y entró a un restaurante de hotpot abierto las veinticuatro horas. | Last winter, a young nurse finished her night shift and walked into a hotpot restaurant that was open 24 hours. |
 | 她 点2·了=completado/completed 一=un/a 盘 蔬菜 、 一=un/a 盘 肉 ， 低·着 头 看 手机 。 | Pidió un plato de verduras y uno de carne, y se puso a ver el celular con la cabeza baja. | She ordered a plate of vegetables and a plate of meat, then sat with her head down, looking at her phone. |
 | 过2·了=completado/completed 一会儿 ， 她 抬·起 头 ， 发现 对面 坐·着 一=un/a 只 大熊猫 ， 当然 ， 是=es/is 假2 的 。 | Al rato levantó la cabeza y vio que enfrente estaba sentado un panda. De peluche, claro. | After a while, she looked up and saw a panda sitting across from her. Not a real one, of course. |
 | 它 前面 有=hay/there_is 一=un/a 个 碗 、 一=un/a 双 筷子 ， 还 有=hay/there_is 一=un/a 张2 卡 ： “ 我 也 是=soy/am 一=un/a 个 人=personas/people ， 一起 吃 吧 。 ” | Tenía enfrente un plato, unos palillos y una tarjeta: «Yo también vengo solo. ¿Comemos juntos?». | In front of it were a bowl, a pair of chopsticks and a card: “I’m on my own too. Let’s eat together.” |

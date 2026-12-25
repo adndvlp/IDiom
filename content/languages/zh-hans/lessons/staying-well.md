@@ -77,9 +77,10 @@ In speech, it’s just 药. 药物 is medication, for what it does in the body; 
 
 | text | es | en |
 | --- | --- | --- |
-| [药品/手指/肌肉] 要=hay_que/have_to 放·在=en/at 孩子 拿 不 到 的 地方=lugares/places 。 | Los medicamentos deben guardarse fuera del alcance de los niños. | Keep medicines out of children’s reach. |
-| 这 种 药物 不 能=puedes/can 和 酒 一起 用 。 | Este medicamento no debe tomarse con alcohol. | This medication mustn’t be taken with alcohol. |
+| [药品/手指/肌肉] 要=hay_que/have_to 放·在=en/at 孩子 拿 不 到=lograr/manage 的 地方=lugares/places 。 | Los medicamentos deben guardarse fuera del alcance de los niños. | Keep medicines out of children’s reach. |
+| 这 种 药物 不 能=puede/can 和 酒 一起 用 。 | Este medicamento no debe tomarse con alcohol. | This medication mustn’t be taken with alcohol. |
 | 中药 有点儿 苦 ， 喝 完 可以 吃 块=trozo/piece 糖 。 | La medicina china es algo amarga, después puedes comerte un dulce. | Chinese medicine is a bit bitter. You can have a candy afterwards. |
+| 奶奶 说 ， 中药 越 苦 越 有用 。 | Mi abuela dice que la medicina china, cuanto más amarga, más sirve. | Grandma says that the more bitter the Chinese medicine, the better it works. |
 
 ## rule what-a-doctor-does
 
@@ -96,9 +97,10 @@ First the doctor 诊断, says what’s wrong; then comes 治疗, the treatment. 
 
 | text | es | en |
 | --- | --- | --- |
-| 医生 的 [诊断/包装/手续] 是=es/is 流感 ， 让=hacer_que/make 他 在=en/at 家=casa/home 休息 。 | El diagnóstico fue gripe; el médico lo mandó a descansar a su casa. | The doctor’s diagnosis was flu, and he was told to rest at home. |
+| 医生 的 [诊断/包装/手续] 是=es/is 流感 ， 让=pedir/ask 他 在=en/at 家=casa/home 休息 。 | El diagnóstico fue gripe; el médico lo mandó a descansar a su casa. | The doctor’s diagnosis was flu, and he was told to rest at home. |
 | 这 种 病 早 发现 、 早 治疗 ， 效果 很 好 。 | Si esta enfermedad se detecta y se trata a tiempo, los resultados son muy buenos. | Caught and treated early, this illness responds very well. |
-| 是=énfasis/emphasis 一=un/a 位 老 中医 治 好=bien/well 了 我 的 腰 疼 。 | Un viejo médico tradicional me curó el dolor de espalda. | It was an old Chinese medicine doctor who cured my back pain. |
+| 是=fue/was 一=un/a 位 老 中医 治 好=bien/well 了 我=mi/my 的 腰 疼 。 | Un viejo médico tradicional me curó el dolor de espalda. | It was an old Chinese medicine doctor who cured my back pain. |
+| 定期 检查 ， 能=puede/can 早 一点儿 诊断·出 问题 。 | Con chequeos periódicos se puede diagnosticar antes un problema. | Regular checkups can catch a problem earlier. |
 
 ## rule big-words-for-health
 
@@ -153,7 +155,7 @@ You 预约 with a doctor, a museum or a barber: you reserve a time. 预订 is fo
 | text | es | en |
 | --- | --- | --- |
 | 这 位 大夫 的 门诊 要=hay_que/have_to 提前 一=un/a 个 星期 [预约/恢复/存放] 。 | Con esta doctora hay que hacer cita una semana antes. | You have to book a week ahead to see this doctor. |
-| 对不起 ， 没有=o_no/or_not 预约 不 能=puedes/can 进 。 | Lo siento, sin cita no se puede entrar. | I’m sorry, you can’t go in without an appointment. |
+| 对不起 ， 没有=sin/without 预约 不 能=puede/can 进 。 | Lo siento, sin cita no se puede entrar. | I’m sorry, you can’t go in without an appointment. |
 
 ## rule inside-the-body
 
@@ -170,7 +172,7 @@ You 预约 with a doctor, a museum or a barber: you reserve a time. 预订 is fo
 
 | text | es | en |
 | --- | --- | --- |
-| 睡觉 的 时候 ， 我们 的 [大脑/信封/汽油] 也 在=está/is 工作 。 | Mientras dormimos, el cerebro también trabaja. | While we’re asleep, our brains are still at work. |
+| 睡觉 的 时候 ， 我们=nuestro/our 的 [大脑/信封/汽油] 也 在=está/is 工作 。 | Mientras dormimos, el cerebro también trabaja. | While we’re asleep, our brains are still at work. |
 | 笑 一=un/a 次 ， 脸 上=en/on 要=hay_que/have_to 用=con/with 十 几 块=trozo/piece 肌肉 。 | Para sonreír una vez se usan más de diez músculos de la cara. | A single smile uses more than ten muscles in your face. |
 | 这 本=volumen/copy 书 用=con/with 图片 介绍 人体 。 | Este libro explica el cuerpo humano con ilustraciones. | This book explains the human body with pictures. |
 
@@ -189,7 +191,7 @@ It says something goes on without a break, usually followed by how long: 持续�
 
 | text | es | en |
 | --- | --- | --- |
-| 如果 发烧 [持续/预计/节省] 三 天 以上 ， 要=hay_que/have_to 马上 去 医院 。 | Si la fiebre dura más de tres días, vaya al hospital de inmediato. | If the fever lasts more than three days, go to the hospital right away. |
+| 如果 发烧 [持续/预计/节省] 三 天=días/days 以上 ， 要=hay_que/have_to 马上 去 医院 。 | Si la fiebre dura más de tres días, vaya al hospital de inmediato. | If the fever lasts more than three days, go to the hospital right away. |
 | 大 雾 持续·了=completado/completed 一=un/a 个 星期 。 | La niebla duró una semana entera. | The thick fog went on for a whole week. |
 
 ## rule weak
@@ -208,7 +210,7 @@ It’s the opposite of 强: a body, a light, a signal, a team. It’s also for w
 | text | es | en |
 | --- | --- | --- |
 | 他 刚 出院 ， 身体 还 很 [弱/滑/紧] 。 | Acaba de salir del hospital y todavía está débil. | He’s just out of the hospital and still weak. |
-| 我 的 听力 比较 弱 ， 每 天 要=necesitar/need 多 练 。 | Mi comprensión oral es floja, tengo que practicar más cada día. | My listening is rather weak, so I need to practice more every day. |
+| 我=mi/my 的 听力 比较 弱 ， 每 天 要=hay_que/have_to 多 练 。 | Mi comprensión oral es floja, tengo que practicar más cada día. | My listening is rather weak, so I need to practice more every day. |
 
 ## rule two-verbs-one-reason
 
@@ -226,7 +228,7 @@ Two verbs in a row, with no conjunction, can hide a reason: 生病没来. Or say
 | text | es | en |
 | --- | --- | --- |
 | 小 高 得2 流感 没 来 上班 。 | Xiao Gao no vino a trabajar porque tiene gripe. | Xiao Gao isn’t in today. She’s down with the flu. |
-| 奶奶 拉·着 我 的 手 不 放 。 | La abuela me agarró la mano y no me soltaba. | Grandma took my hand and wouldn’t let go. |
+| 奶奶 拉·着 我=mi/my 的 手 不 放=soltar/let_go 。 | La abuela me agarró la mano y no me soltaba. | Grandma took my hand and wouldn’t let go. |
 | 我 有=hay/there_is 办法 解决 这个 问题 。 | Tengo cómo resolver este problema. | I have a way to solve this problem. |
 
 ## dialogue the-doctor-knows
@@ -238,7 +240,7 @@ Two verbs in a row, with no conjunction, can hide a reason: 生病没来. Or say
 | --- | --- | --- | --- |
 | chen | 大夫 ， 您 好 ， 我 预约 了 上午 十 点 。 | Buenos días, doctora. Tengo cita a las diez. | Good morning, Doctor. I have an appointment at ten. |
 | doctor | 请 坐 ， 把 手 放·在=en/at 这儿 。 …… 你 昨天 晚上 两 点 才 睡 。 | Siéntese y ponga la mano aquí. …Anoche se durmió a las dos. | Have a seat and put your hand here. …You didn’t get to sleep until two last night. |
-| chen | 哎 ， 这 也 能=puedes/can 看·出来 ？ | Ay, ¿eso también se nota? | Oh! You can tell that, too? |
+| chen | 哎 ， 这 也 能=puede/can 看·出来 ？ | Ay, ¿eso también se nota? | Oh! You can tell that, too? |
 | doctor | 你 早上 喝·了=completado/completed 冰 咖啡 ， 没 吃 早饭 ， 还 在=en/at 外面 着·了=completado/completed 凉 。 | Hoy tomó café helado, no desayunó y encima se enfrió en la calle. | This morning you had an iced coffee, no breakfast, and you caught a chill outside. |
 | chen | 中医 真 厉害 ！ 只2 看 手 就 什么 都 知道 了 。 | ¡Qué impresionante es la medicina china! Con solo ver la mano lo sabe todo. | Chinese medicine is amazing! You can tell everything just from my hand. |
 | doctor | 跟 手 没=no_tener/not_have 关系 。 你 刚才 在=en/at 门口 给=a/to 朋友 打电话 ， 声音 挺 大 。 | La mano no tuvo nada que ver. Hace rato, en la puerta, hablaba por teléfono con una amiga, y bien fuerte. | It’s got nothing to do with your hand. You were on the phone with a friend outside my door just now, and you weren’t quiet. |
@@ -253,10 +255,10 @@ Two verbs in a row, with no conjunction, can hide a reason: 生病没来. Or say
 | text | es | en |
 | --- | --- | --- |
 | 同学 们 ： 天气 变 冷 ， 流感 的 季节 又 到 了 。 | Estudiantes: el tiempo se enfría y vuelve la temporada de gripe. | Dear students: It’s getting cold, and flu season is here again. |
-| 学校 医院 从 下 周-一 开始 给=a/to 大家 打针 ， 请 提前 在=en/at 网上 预约 。 | Desde el lunes, la clínica de la universidad pondrá vacunas; haga su cita en línea. | From Monday, the campus clinic will be giving flu shots. Please book online in advance. |
+| 学校 医院 从 下=próximo/next 周-一 开始 给=a/to 大家 打针 ， 请 提前 在=en/at 网上 预约 。 | Desde el lunes, la clínica de la universidad pondrá vacunas; haga su cita en línea. | From Monday, the campus clinic will be giving flu shots. Please book online in advance. |
 | 怎么 预防 ？ 多 洗 手 ， 多 运动 ， 每 天 打开 窗户 换·一·换 空气 。 | ¿Cómo prevenirla? Lávense las manos, hagan ejercicio y abran la ventana cada día para ventilar. | How can you prevent it? Wash your hands often, get some exercise and open a window every day to let in fresh air. |
 | 要是 发烧 了 ， 请 在=en/at 宿舍 休息 ， 别 来 上课 。 老师 不 会=futuro/will 生气 ， 同学 会=futuro/will 感谢 你 。 | Si tienen fiebre, quédense en la residencia y no vengan a clase. El profesor no se enojará y sus compañeros se lo agradecerán. | If you have a fever, stay in your dorm and don’t come to class. Your teacher won’t be angry, and your classmates will thank you. |
-| 最后 ， 天 冷 ， 小心 着凉 ， 多 穿 一点儿=un_poco/a_bit 。 这 一=un/a 条 是=énfasis/emphasis 你们=su/your 的 妈妈 让=hacer_que/make 我们 写 的=énfasis/emphasis 。 | Por último: hace frío, no se vayan a enfriar, abríguense. Este punto nos lo pidieron sus mamás. | Finally, it’s cold, so don’t catch a chill. Dress warmly. Your mothers asked us to add this one. |
+| 最后 ， 天=tiempo/weather 冷 ， 小心 着凉 ， 多 穿 一点儿=un_poco/a_bit 。 这 一=un/a 条 是=es/is 你们=su/your 的 妈妈 让=pedir/ask 我们 写 的=énfasis/emphasis 。 | Por último: hace frío, no se vayan a enfriar, abríguense. Este punto nos lo pidieron sus mamás. | Finally, it’s cold, so don’t catch a chill. Dress warmly. Your mothers asked us to add this one. |
 
 ## text a-busy-organ
 
@@ -265,8 +267,8 @@ Two verbs in a row, with no conjunction, can hide a reason: 生病没来. Or say
 
 | text | es | en |
 | --- | --- | --- |
-| 我 是=soy/am 你=tu/your 的 大脑 。 我 不 重 ， 才 一 公斤 多=más/more ， 可是 我 吃 得 很 多=muchos/many 。 | Soy tu cerebro. No peso mucho, apenas un kilo y pico, pero como bastante. | I’m your brain. I don’t weigh much, just over a kilo, but I eat a lot. |
-| 你 休息 ， 我 不 休息 。 你 睡·着2 了 ， 我 还=todavía/still 在=está/is 整理 你 白天 学 的 新 词 。 | Tú descansas y yo no. Te duermes y yo sigo ordenando las palabras nuevas que aprendiste en el día. | You rest, but I don’t. When you fall asleep, I’m still sorting the new words you learned that day. |
+| 我 是=soy/am 你=tu/your 的 大脑 。 我 不 重 ， 才=solo/only 一 公斤 多=y_pico/plus ， 可是 我 吃 得 很 多=muchos/many 。 | Soy tu cerebro. No peso mucho, apenas un kilo y pico, pero como bastante. | I’m your brain. I don’t weigh much, just over a kilo, but I eat a lot. |
+| 你 休息 ， 我 不 休息 。 你 睡·着2=dormido/asleep 了 ， 我 还=todavía/still 在=estoy/am 整理 你 白天 学 的 新 词 。 | Tú descansas y yo no. Te duermes y yo sigo ordenando las palabras nuevas que aprendiste en el día. | You rest, but I don’t. When you fall asleep, I’m still sorting the new words you learned that day. |
 | 所以 ， 考试 以前 别 一 夜 不 睡 。 你 不 睡 ， 我 怎么 整理 ？ | Así que no pases la noche en vela antes de un examen. Si no duermes, ¿cómo ordeno? | So don’t stay up all night before an exam. If you don’t sleep, how can I sort anything? |
 | 我 跟 肌肉 一样 ， 用=con/with 得 越 多=muchos/many ， 越 不 会=futuro/will 变 弱 。 学 一 门 外语 就 是=es/is 很 好 的 运动 。 | Soy como los músculos: cuanto más me usas, menos me debilito. Aprender un idioma es un ejercicio excelente. | I’m like a muscle: the more you use me, the less I weaken. Learning a language is excellent exercise. |
 | 这 篇 短 文章 你 看 懂 了 吧 ？ 是=énfasis/emphasis 我 看 的=énfasis/emphasis 。 不 客气 。 | ¿Entendiste este texto? Lo leí yo. De nada. | Did you understand this piece? That was me reading. You’re welcome. |

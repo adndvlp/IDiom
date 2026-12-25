@@ -58,9 +58,11 @@ The 天气预报 tells you tomorrow’s weather. 预测 is working out what’s 
 
 | text | es | en |
 | --- | --- | --- |
-| 天气 [预报/损失/措施] 说 明天 晴 ， 所以 我=mis/my 带 了 伞 。 | El pronóstico dice que mañana estará despejado, así que me llevo el paraguas. | The forecast says it’ll be sunny tomorrow, so I’m taking an umbrella. |
-| 谁 也 预测 不 了 这 场 比赛 的 比分 。 | Nadie puede predecir el marcador de este partido. | No one can predict the score of this game. |
+| 天气 [预报/损失/措施] 说 明天 晴 ， 所以 我 带 了 伞 。 | El pronóstico dice que mañana estará despejado, así que me llevo el paraguas. | The forecast says it’ll be sunny tomorrow, so I’m taking an umbrella. |
+| 谁 也=ni/even 预测 不 了 这 场 比赛 的 比分 。 | Nadie puede predecir el marcador de este partido. | No one can predict the score of this game. |
 | 这 个 周末 北方 升温 ， 南方 有=hay/there_are 降水 。 | Este fin de semana sube la temperatura en el norte y habrá lluvias en el sur. | This weekend it’ll warm up in the north, with rain in the south. |
+| 预报 说 今天 降水 不 多=muchos/many ， 可是 街 上=en/on 已经 能=puede/can 划 船 了 。 | El pronóstico decía que llovería poco, pero en la calle ya se puede remar. | The forecast said there wouldn’t be much rain, but you could already row a boat down the street. |
+| 三 月 一=en_cuanto/as_soon_as 升温 ， 花2 就 都 开 了 。 | En marzo, en cuanto sube la temperatura, se abren todas las flores. | In March, as soon as it warms up, all the flowers come out. |
 
 ## rule danger
 
@@ -77,11 +79,11 @@ The 天气预报 tells you tomorrow’s weather. 预测 is working out what’s 
 
 | text | es | en |
 | --- | --- | --- |
-| 那 场 [暴雨/预报/措施] 下 了 一=un/a 天=día/day 一 晚上 。 | Aquella tormenta duró un día y una noche. | That storm lasted a day and a night. |
+| 那 场 [暴雨/预报/措施] 下=caer/fall 了 一=un/a 天=día/day 一 晚上 。 | Aquella tormenta duró un día y una noche. | That storm lasted a day and a night. |
 | 奶奶 用 桶 接 雨水 浇 花2 。 | Mi abuela junta agua de lluvia en una cubeta para regar las flores. | Grandma collects rainwater in a bucket for the flowers. |
-| 地震 时 ， 不 要 坐 电梯 。 | En un temblor no uses el elevador. | Don’t take the elevator in an earthquake. |
+| 地震 时 ， 不要 坐 电梯 。 | En un temblor no uses el elevador. | Don’t take the elevator in an earthquake. |
 | 最 可怕 的 不 是=es/is 失败 ， 是=es/is 不 敢 开始 。 | Lo peor no es fracasar, sino no atreverse a empezar. | The scariest thing isn’t failing. It’s being afraid to start. |
-| 环境 污染 威胁 着 很 多=más/more 动物 的 生存 。 | La contaminación amenaza la supervivencia de muchos animales. | Pollution threatens the survival of many animals. |
+| 环境 污染 威胁 着 很 多=muchos/many 动物 的 生存 。 | La contaminación amenaza la supervivencia de muchos animales. | Pollution threatens the survival of many animals. |
 
 ## rule before-its-too-late
 
@@ -98,10 +100,11 @@ The 天气预报 tells you tomorrow’s weather. 预测 is working out what’s 
 
 | text | es | en |
 | --- | --- | --- |
-| 医院 宣布 了 几=unos/a_few 条 新 [措施/损失/威胁] ， 不 让=hacer_que/make 病人 等 太 久 。 | El hospital anunció nuevas medidas para que los pacientes no esperen tanto. | The hospital announced new steps to keep patients from waiting too long. |
+| 医院 宣布 了 几=unas/a_few 条 新 [措施/损失/威胁] ， 不 让=hacer_que/make 病人 等 太 久 。 | El hospital anunció nuevas medidas para que los pacientes no esperen tanto. | The hospital announced new steps to keep patients from waiting too long. |
 | 公司 晚上 十 点 开 紧急 会2 。 | La empresa convocó a una junta urgente a las diez de la noche. | The company called an emergency meeting at ten at night. |
 | 这 种 手机 防 水 ， 但是 不 防 猫 。 | Este celular es a prueba de agua, pero no de gatos. | This phone is waterproof, but not cat-proof. |
 | 把 剪刀 放·好=listo/done ， 防止 孩子 受伤 。 | Guarda bien las tijeras para que los niños no se lastimen. | Put the scissors away so the children don’t get hurt. |
+| 为了 防止 忘记 ， 我 把 密码 写·在=en/at 了 手 上=en/on 。 | Para que no se me olvidara, me escribí la contraseña en la mano. | To keep from forgetting it, I wrote the password on my hand. |
 
 ## rule what-it-cost
 
@@ -137,11 +140,12 @@ What 造成 brings is always bad: 造成事故, 造成影响. 损失 is what’s
 
 | text | es | en |
 | --- | --- | --- |
-| 路 上=en/on [堵/盖/防] 车 ， 我=mis/my 可能 晚 到 十 分钟=minutos/minutes 。 | Hay mucho tráfico, a lo mejor llego diez minutos tarde. | Traffic’s jammed. I may be ten minutes late. |
-| 对·不·起 ， 您=su/your 的 箱子 挡 路 了 。 | Disculpe, su maleta estorba el paso. | Excuse me, your suitcase is in the way. |
+| 路 上=en/on [堵/盖/防] 车 ， 我 可能 晚 到 十 分钟=minutos/minutes 。 | Hay mucho tráfico, a lo mejor llego diez minutos tarde. | Traffic’s jammed. I may be ten minutes late. |
+| 对不起 ， 您=su/your 的 箱子 挡 路 了 。 | Disculpe, su maleta estorba el paso. | Excuse me, your suitcase is in the way. |
 | 天气 冷 ， 睡觉 时 盖·好=listo/done 被子 。 | Hace frío, tápate bien al dormir. | It’s cold. Cover yourself up well when you sleep. |
 | 学校 后面 正在 盖 一=un/a 座 新 图书馆 。 | Detrás de la escuela están construyendo una biblioteca nueva. | They’re building a new library behind the school. |
 | 我们 困·在=en/at 电梯 里=en/in 了 ， 快=rápido/quickly 来 人 ！ | ¡Nos quedamos atrapados en el elevador, vengan rápido! | We’re stuck in the elevator. Somebody come quick! |
+| 树 倒2 了 ， 把 路 堵·住 了 。 | Se cayó un árbol y bloqueó el camino. | A tree fell and blocked the road. |
 
 ## rule a-change-that-stays
 
@@ -159,9 +163,9 @@ These endings also mark changes of state. With 起来, something starts and buil
 | text | es | en |
 | --- | --- | --- |
 | 老师 一=en_cuanto/as_soon_as 进 教室 ， 大家 就 安静 [下来/起来/出来] 了 。 | En cuanto entró el maestro, todos se callaron. | As soon as the teacher walked in, everyone quieted down. |
-| 天 黑 下来 了 ， 路 灯 一=una/one 个 一=una/one 个 亮 了 。 | Oscureció y se fueron encendiendo los faroles uno por uno. | Night fell, and the streetlights came on one by one. |
-| 雨 越 下 越 大 ， 风 也 大 起来=empezar/start 了 。 | Llovía cada vez más fuerte y también empezó a arreciar el viento. | The rain got heavier and heavier, and the wind picked up, too. |
-| 喝 了 一=un/a 碗 热 汤 ， 他 才 暖和 过来 。 | Entró en calor hasta que se tomó un plato de sopa. | He didn’t warm up until he’d had a bowl of hot soup. |
+| 天=cielo/sky 黑 下来 了 ， 路 灯 一=una/one 个 一=una/one 个 亮 了 。 | Oscureció y se fueron encendiendo los faroles uno por uno. | Night fell, and the streetlights came on one by one. |
+| 雨 越 下=caer/fall 越 大 ， 风 也 大 起来=empezar/start 了 。 | Llovía cada vez más fuerte y también empezó a arreciar el viento. | The rain got heavier and heavier, and the wind picked up, too. |
+| 喝 了 一=un/a 碗 热 汤 ， 他 才=solo_así/only_then 暖和 过来 。 | Entró en calor hasta que se tomó un plato de sopa. | He didn’t warm up until he’d had a bowl of hot soup. |
 
 ## dialogue two-bags-of-flour
 
@@ -173,10 +177,10 @@ These endings also mark changes of state. With 起来, something starts and buil
 | liming | 雨水 进 院子 了 ！ 快=rápido/quickly ， 拿 什么 挡 一下=un_momento/briefly ！ | ¡Se está metiendo el agua al patio! ¡Rápido, hay que poner algo! | Water’s getting into the courtyard! Quick, we need something to block it! |
 | landlord | 用 我=mi/my 那 两 袋 面2 ！ 放·在=en/at 门口 ！ | ¡Usen mis dos sacos de harina! ¡Pónganlos en la entrada! | Use my two bags of flour! Put them by the door! |
 | mali | 那=entonces/then 您 明天 用 什么 做 包子 ？ | ¿Y mañana con qué va a hacer los bollos? | Then what will you make your buns with tomorrow? |
-| landlord | 人 安全 就 好 。 包子 的 损失 ， 我=mis/my 后天 再=luego/then 算 。 | Lo importante es que estemos bien. Lo de los bollos lo calculo pasado mañana. | As long as everyone’s safe. I’ll count my bun losses the day after tomorrow. |
+| landlord | 人 安全 就 好 。 包子 的 损失 ， 我 后天 再=luego/then 算 。 | Lo importante es que estemos bien. Lo de los bollos lo calculo pasado mañana. | As long as everyone’s safe. I’ll count my bun losses the day after tomorrow. |
 | zhang | 我=mi/my 的 字 ！ 我=mi/my 的 字 都 在=en/in 地面 上=en/on ！ | ¡Mis caligrafías! ¡Están todas en el suelo! | My calligraphy! It’s all on the floor! |
-| dawei | 救 出来 了 ！ 可是 …… 这 张 上=en/on 一=un/one 个 字 也=ni/even 没有=o_no/or_not 了 。 | ¡Ya las rescaté! Pero… en esta no quedó ni un carácter. | I saved them! But… there’s not a single character left on this one. |
-| zhang | 那 张 没 关系 ， 我 还=todavía/still 没 写 呢=énfasis/emphasis 。 | Esa no importa, todavía no la escribía. | Never mind that one. I hadn’t written on it yet. |
+| dawei | 救 出来 了 ！ 可是 …… 这 张2 上=en/on 一=un/one 个 字 也=ni/even 没有=no_hay/there_isn’t 了 。 | ¡Ya las rescaté! Pero… en esta no quedó ni un carácter. | I saved them! But… there’s not a single character left on this one. |
+| zhang | 那 张2 没 关系 ， 我 还=todavía/still 没 写 呢=énfasis/emphasis 。 | Esa no importa, todavía no la escribía. | Never mind that one. I hadn’t written on it yet. |
 
 ## text urgent-notice
 
@@ -186,8 +190,8 @@ These endings also mark changes of state. With 起来, something starts and buil
 | text | es | en |
 | --- | --- | --- |
 | 紧急 通知 ： 预计 今天 十·八 点 到=hasta/to 明天 六 点 ， 我 市 将 有=hay/there_is 暴雨 和 大 风 。 | Aviso urgente: entre las 18:00 de hoy y las 6:00 de mañana se prevén en la ciudad lluvias torrenciales y vientos fuertes. | Urgent notice: Between 6 p.m. today and 6 a.m. tomorrow, the city can expect heavy rain and strong winds. |
-| 请 居民 尽量 减少 出行 ， 停止 一切 户外 活动 ， 不 要 靠近 河流 。 | Se pide a los vecinos salir lo menos posible, suspender toda actividad al aire libre y no acercarse a los ríos. | Residents are asked to avoid going out, stop all outdoor activities, and keep away from rivers. |
-| 不 要 站2 在=en/in 树 下 或者 旧 墙 旁边 。 开 车 时 ， 如果 水 太 深 ， 千万 不 要 试·着 开 过去 。 | No se paren debajo de los árboles ni junto a muros viejos. Si va manejando y el agua está muy honda, no intente pasar por ningún motivo. | Don’t stand under trees or beside old walls. If you’re driving and the water’s too deep, never try to drive through. |
+| 请 居民 尽量 减少 出行 ， 停止 一切 户外 活动 ， 不要 靠近 河流 。 | Se pide a los vecinos salir lo menos posible, suspender toda actividad al aire libre y no acercarse a los ríos. | Residents are asked to avoid going out, stop all outdoor activities, and keep away from rivers. |
+| 不要 站2 在=en/in 树 下=bajo/under 或者 旧 墙 旁边 。 开 车 时 ， 如果 水 太 深 ， 千万 不要 试·着 开 过去 。 | No se paren debajo de los árboles ni junto a muros viejos. Si va manejando y el agua está muy honda, no intente pasar por ningún motivo. | Don’t stand under trees or beside old walls. If you’re driving and the water’s too deep, never try to drive through. |
 | 住·在=en/at 一=un/a 层 的 居民 ， 请 提前 做·好=listo/done 防 水 措施 。 | Quienes viven en planta baja, tomen con anticipación medidas contra el agua. | Ground-floor residents, please take steps against flooding in advance. |
 | 如果 被 困 ， 请 马上 拨打 一·一·九 。 | Si queda atrapado, llame de inmediato al 119. | If you’re trapped, call 119 immediately. |
 
@@ -198,9 +202,9 @@ These endings also mark changes of state. With 起来, something starts and buil
 
 | text | es | en |
 | --- | --- | --- |
-| 四川 有=hay/there_is 一=un/a 所 中学 ， 教室 楼 又 旧 又 危险 。 校长 花 了 几=unos/a_few 年 时间 ， 到处 请求 帮助 ， 一=un/a 层 一=un/a 层 地 把 它=su/its 加强 了 。 | En Sichuan había una secundaria con un edificio viejo y peligroso. El director pasó años pidiendo ayuda por todas partes y lo reforzó piso por piso. | In Sichuan, there was a middle school with an old, unsafe building. The principal spent years asking for help everywhere, and had it reinforced floor by floor. |
-| 他 还=además/also 决定 ， 每 个 学期 整·个 学校 都 要 练习 怎么 离开 教室 ： 哪 个 班 走 哪 个 楼梯 ， 都 有=tiene/has 顺序 。 | También decidió que cada semestre toda la escuela practicara la evacuación: qué grupo por qué escalera, todo con un orden. | He also decided that every semester the whole school would practice evacuating, with each class assigned its own stairs and turn. |
+| 四川 有=hay/there_is 一=un/a 所 中学 ， 教室 楼 又 旧 又 危险 。 校长 花 了 几=unos/a_few 年=años/years 时间 ， 到处 请求 帮助 ， 一=un/a 层 一=un/a 层 地 把 它 加强 了 。 | En Sichuan había una secundaria con un edificio viejo y peligroso. El director pasó años pidiendo ayuda por todas partes y lo reforzó piso por piso. | In Sichuan, there was a middle school with an old, unsafe building. The principal spent years asking for help everywhere, and had it reinforced floor by floor. |
+| 他 还=además/also 决定 ， 每 个 学期 整·个 学校 都 要=hay_que/have_to 练习 怎么 离开 教室 ： 哪 个 班 走 哪 个 楼梯 ， 都 有=tiene/has 顺序 。 | También decidió que cada semestre toda la escuela practicara la evacuación: qué grupo por qué escalera, todo con un orden. | He also decided that every semester the whole school would practice evacuating, with each class assigned its own stairs and turn. |
 | 有=hay/there_is 人=gente/people 笑 他 ：“ 白 浪费 时间 。 ” | Había quien se burlaba: «Pura pérdida de tiempo». | Some people laughed at him: “What a waste of time.” |
 | 二·零·零·八 年 五 月=mes/month 十·二 号 下午 ， 四川 发生 了 一=un/a 场 可怕 的 大 地震 ， 造成 了 极 大 的 损失 。 | La tarde del 12 de mayo de 2008, un terrible terremoto sacudió Sichuan y causó pérdidas enormes. | On the afternoon of May 12, 2008, a terrible earthquake struck Sichuan, causing enormous losses. |
-| 在=en/in 这 所 学校 ， 两·千 多=más/more 名 学生 和 老师 ， 只2 用 了 一=una/one 分 三·十·六 秒 就 全 站·到=hasta/to 了 操场 上=en/on 。 | En esta escuela, más de dos mil alumnos y maestros tardaron solo un minuto y treinta y seis segundos en estar todos en el patio. | At this school, it took more than two thousand students and teachers just one minute and thirty-six seconds to reach the yard. |
-| 校长 数2 了 又 数2 ： 一=una/one 个 也 不 少 。 | El director los contó una y otra vez: no faltaba nadie. | The principal counted them again and again. Not one was missing. |
+| 在=en/in 这 所 学校 ， 两·千 多=y_pico/plus 名 学生 和 老师 ， 只2 用 了 一=una/one 分 三·十·六 秒 就 全 站·到=hasta/to 了 操场 上=en/on 。 | En esta escuela, más de dos mil alumnos y maestros tardaron solo un minuto y treinta y seis segundos en estar todos en el patio. | At this school, it took more than two thousand students and teachers just one minute and thirty-six seconds to reach the yard. |
+| 校长 数2 了 又 数2 ： 一=una/one 个 也=ni/even 不 少 。 | El director los contó una y otra vez: no faltaba nadie. | The principal counted them again and again. Not one was missing. |

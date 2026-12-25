@@ -60,7 +60,8 @@ A 车祸 involves cars and is often serious. 事故 is broader: 交通事故, an
 | text | es | en |
 | --- | --- | --- |
 | 高速 公路 上=en/on 发生 了 一 起 [事故/行人/保险] 。 | Hubo un accidente en la autopista. | There’s been an accident on the highway. |
-| 那 场 车祸 以后 ， 他 再 也 没 开·过 车 。 | Después de aquel accidente no volvió a manejar. | After that car accident, he never drove again. |
+| 那 场 车祸 以后 ， 他 再 也=ni/even 没 开·过 车 。 | Después de aquel accidente no volvió a manejar. | After that car accident, he never drove again. |
+| 很 多=muchos/many 车祸 都 是=es/is 因为 司机 看=leer/read 手机 。 | Muchos choques ocurren porque el conductor va viendo el celular. | Many car crashes happen because the driver is looking at a phone. |
 
 ## rule behind-the-wheel
 
@@ -77,9 +78,11 @@ A person 驾驶; a vehicle 行驶. In conversation it’s all 开车. You take a
 
 | text | es | en |
 | --- | --- | --- |
-| 喝·了=completado/completed 酒 ， 不 能=puedes/can [驾驶/报警/停留] 汽车 。 | Si tomó alcohol, no puede manejar. | If you’ve been drinking, you can’t drive. |
+| 喝·了=completado/completed 酒 ， 不 能=puede/can [驾驶/报警/停留] 汽车 。 | Si tomó alcohol, no puede manejar. | If you’ve been drinking, you can’t drive. |
 | 公交车 正在 往 南 行驶 ， 前面 突然 跑·出 一=un/a 只 狗 。 | El autobús circulaba hacia el sur cuando de pronto salió un perro corriendo. | The bus was heading south when a dog suddenly ran out in front. |
-| 哥哥 考·了=completado/completed 四 次 ， 才 拿·到=lograr/manage 驾照 。 | Mi hermano presentó el examen cuatro veces antes de sacar la licencia. | It took my brother four tries to get his driver’s license. |
+| 哥哥 考·了=completado/completed 四 次=veces/times ， 才 拿·到=lograr/manage 驾照 。 | Mi hermano presentó el examen cuatro veces antes de sacar la licencia. | It took my brother four tries to get his driver’s license. |
+| 他 会=sabe/can 驾驶 飞机 ， 可是 不 会=sabe/can 停车 。 | Sabe pilotar aviones, pero no sabe estacionarse. | He can fly a plane, but he can’t park. |
+| 高铁 行驶 的 时候 ， 杯子 里=en/in 的 水 一点儿 也=ni/even 不 动 。 | Cuando el tren de alta velocidad va en marcha, el agua del vaso ni se mueve. | When the high-speed train is running, the water in your cup doesn’t move at all. |
 
 ## rule crash-or-touch
 
@@ -97,7 +100,7 @@ A person 驾驶; a vehicle 行驶. In conversation it’s all 开车. You take a
 | text | es | en |
 | --- | --- | --- |
 | 他 只2 看 手机 ， [撞/赔/保]·到=hasta/to 了 树 上=en/on 。 | Por ir viendo el celular se estrelló contra un árbol. | He was looking at his phone and walked right into a tree. |
-| 这些 画=dibujo/drawing 只2 能=puede/can 看 ， 不 能=puedes/can 碰 。 | Estos cuadros se miran y no se tocan. | You can look at these paintings, but you can’t touch them. |
+| 这些 画=dibujo/drawing 只2 能=puede/can 看 ， 不 能=puede/can 碰 。 | Estos cuadros se miran y no se tocan. | You can look at these paintings, but you can’t touch them. |
 | 两 辆 车 碰 了 一下 ， 人=personas/people 都 没事 。 | Los dos coches apenas se tocaron, no le pasó nada a nadie. | The two cars bumped lightly, and everyone’s fine. |
 
 ## rule breaking-the-rules
@@ -115,8 +118,9 @@ A person 驾驶; a vehicle 行驶. In conversation it’s all 开车. You take a
 
 | text | es | en |
 | --- | --- | --- |
-| 前方 有=hay/there_is 学校 ， 请 不 要=hay_que/have_to [超速/报警/前往] 。 | Hay una escuela adelante, no exceda la velocidad. | School ahead. Do not speed. |
+| 前方 有=hay/there_is 学校 ， 请 不要 [超速/报警/前往] 。 | Hay una escuela adelante, no exceda la velocidad. | School ahead. Do not speed. |
 | 没有=no_tener/not_have 驾照 就 开车 是=es/is 违法 的 。 | Manejar sin licencia es ilegal. | Driving without a license is illegal. |
+| 违法 停车 的=que/who 那 辆 ， 好像 是=es/is 警察 自己=propio/own 的 车 。 | El que está mal estacionado parece ser el coche del propio policía. | The illegally parked one seems to be the police officer’s own car. |
 
 ## rule on-foot
 
@@ -190,6 +194,7 @@ You buy 保险: 买保险. As an adjective, it’s “safe, to be on the safe si
 | 后面 的 乘客 也 要=hay_que/have_to 用 [安全带/保险/驾照] 。 | Los pasajeros de atrás también deben usar el cinturón. | Passengers in the back have to wear their seat belts too. |
 | 我=mi/my 的 车 有=tiene/has 保险 ， 修 车 不用 自己 花 钱 。 | Mi coche tiene seguro, no tengo que pagar la reparación. | My car’s insured, so I don’t have to pay for the repairs myself. |
 | 奶奶 在 车 里=en/in 挂·了=completado/completed 一=un/a 个 “ 福 ” 字 ， 说 能=puede/can 保 安全 。 | Mi abuela colgó un 福 en el coche; dice que protege. | Grandma hung a 福 in the car. She says it keeps you safe. |
+| 这 件=unidad/unit 事 交·给=a/to 我=mí/me ， 保 你 满意 。 | Déjame este asunto a mí: te garantizo que quedas satisfecho. | Leave this to me; I guarantee you’ll be happy with it. |
 
 ## rule a-stroke-of-luck
 
@@ -218,11 +223,11 @@ It’s to be lucky in something that matters. It’s also a way to express grati
 | --- | --- | --- | --- |
 | police | 你们 好 。 刚才 是=énfasis/emphasis 谁 报警 的=énfasis/emphasis ？ | Buenas tardes. ¿Quién llamó? | Hello. Who called us? |
 | liming | 是=es/is 我 。 我=mi/my 的 车 停·在=en/at 路边 ， 被 撞 了 。 | Yo. Mi coche estaba estacionado y me lo chocaron. | I did. My car was parked at the side of the road, and it got hit. |
-| police | 撞 你 的 那 辆 车 呢 ？ 车主 在=está/is 哪儿 ？ | ¿Y el coche que lo chocó? ¿Dónde está el dueño? | Where’s the car that hit you? Where’s the owner? |
-| liming | 不 是=es/is 车 …… 是=es/is 这 头 牛 。 | No fue un coche… fue esta vaca. | It wasn’t a car… it was this cow. |
+| police | 撞 你=tu/your 的 那 辆 车 呢 ？ 车主 在=está/is 哪儿 ？ | ¿Y el coche que lo chocó? ¿Dónde está el dueño? | Where’s the car that hit you? Where’s the owner? |
+| liming | 不 是=es/is 车 …… 是=es/is 这 头=cabeza/head 牛 。 | No fue un coche… fue esta vaca. | It wasn’t a car… it was this cow. |
 | police | 牛 ？ 那=entonces/then 农民 呢 ？ | ¿Una vaca? ¿Y el campesino? | A cow? Where’s the farmer? |
-| liming | 去 找 另外 三 头 了 。 警察 先生 ， 这 种 事故 ， 保险 赔 不 赔 ？ | Fue a buscar a las otras tres. Oficial, ¿el seguro cubre este tipo de accidentes? | He’s gone to look for the other three. Officer, does insurance cover this kind of accident? |
-| police | 牛 没 超速 ， 也 不 用 驾照 …… 我 先 打 个 电话 问 一下 。 | La vaca no iba a exceso de velocidad ni necesita licencia… Déjeme hacer una llamada. | The cow wasn’t speeding, and it doesn’t need a license… Let me make a call. |
+| liming | 去 找 另外 三 头=cabeza/head 了 。 警察 先生 ， 这 种 事故 ， 保险 赔 不 赔 ？ | Fue a buscar a las otras tres. Oficial, ¿el seguro cubre este tipo de accidentes? | He’s gone to look for the other three. Officer, does insurance cover this kind of accident? |
+| police | 牛 没 超速 ， 也=tampoco/either 不 用 驾照 …… 我 先 打=hacer/make 个 电话 问 一下 。 | La vaca no iba a exceso de velocidad ni necesita licencia… Déjeme hacer una llamada. | The cow wasn’t speeding, and it doesn’t need a license… Let me make a call. |
 
 ## text what-to-do-after-a-crash
 
@@ -231,12 +236,12 @@ It’s to be lucky in something that matters. It’s also a way to express grati
 
 | text | es | en |
 | --- | --- | --- |
-| 发生 交通 事故 以后 ， 先 冷静 下来 ， 然后 做 下面 几=unos/a_few 件 事 。 | Después de un accidente de tráfico, primero tranquilícese y luego haga lo siguiente. | After a traffic accident, first calm down, and then do the following. |
+| 发生 交通 事故 以后 ， 先 冷静 下来 ， 然后 做 下面 几=unas/a_few 件=unidad/unit 事 。 | Después de un accidente de tráfico, primero tranquilícese y luego haga lo siguiente. | After a traffic accident, first calm down, and then do the following. |
 | 一 、 检查 是否 有=hay/there_is 人=gente/people 受伤 。 要是 有=hay/there_is ， 立刻 叫 救护车 。 | 1. Revise si hay heridos. Si los hay, llame de inmediato a una ambulancia. | 1. Check whether anyone is hurt. If so, call an ambulance immediately. |
 | 二 、 停 车 ， 开 灯 ， 然后 离开 马路 ， 站2·到=hasta/to 安全 的 地方 。 | 2. Detenga el coche, encienda las luces y aléjese de la calle a un lugar seguro. | 2. Stop the car, turn on your lights, then get off the road to a safe place. |
 | 三 、 报警 。 说 清楚 地点 、 时间 和 车 的 号码 。 | 3. Llame a la policía. Diga con claridad el lugar, la hora y las placas. | 3. Call the police. Clearly state the place, the time and the license plate numbers. |
-| 四 、 拍照 ， 记·下 其他 车主 的 姓名 和 电话 ， 通知 保险 公司 。 | 4. Tome fotos, anote nombre y teléfono de los otros conductores y avise a su aseguradora. | 4. Take photos, write down the other owners’ names and phone numbers, and notify your insurance company. |
-| 五 、 不 要=hay_que/have_to 在 路上 吵 。 谁 承担 责任 ， 由 警察 判断 。 | 5. No discuta en la calle. La policía decidirá quién es responsable. | 5. Don’t argue in the street. The police will decide who’s responsible. |
+| 四 、 拍照 ， 记·下=anotar/down 其他 车主 的 姓名 和 电话 ， 通知 保险 公司 。 | 4. Tome fotos, anote nombre y teléfono de los otros conductores y avise a su aseguradora. | 4. Take photos, write down the other owners’ names and phone numbers, and notify your insurance company. |
+| 五 、 不要 在 路上 吵 。 谁 承担 责任 ， 由 警察 判断 。 | 5. No discuta en la calle. La policía decidirá quién es responsable. | 5. Don’t argue in the street. The police will decide who’s responsible. |
 
 ## text the-seat-belt
 
@@ -247,7 +252,7 @@ It’s to be lucky in something that matters. It’s also a way to express grati
 | --- | --- | --- |
 | 爸爸 开车 有=tiene/has 一=un/a 个 习惯 ： 没=no_tener/not_have 人=gente/people 用 安全带 ， 他 就 不 开 。 | Mi papá tenía una costumbre al manejar: si alguien no traía el cinturón, no arrancaba. | My father had a habit when he drove: if anyone wasn’t wearing a seat belt, he wouldn’t start the car. |
 | 即使 只2 开 两 分钟=minutos/minutes ， 他 也 要=hay_que/have_to 检查 每 一=un/a 个 座位 。 我 总 觉得 他 太 小心 了 。 | Aunque fueran dos minutos, revisaba asiento por asiento. A mí me parecía que exageraba. | Even for a two-minute drive, he’d check every seat. I always thought he was too careful. |
-| 去年 冬天 ， 有=hay/there_is 一=un/a 辆 车 超速 ， 从 后面 撞·上 了 我 。 | El invierno pasado, un coche que iba a exceso de velocidad me chocó por atrás. | Last winter, a speeding car hit me from behind. |
+| 去年 冬天 ， 有=hay/there_is 一=un/a 辆 车 超速 ， 从 后面 撞·上=contra/into 了 我 。 | El invierno pasado, un coche que iba a exceso de velocidad me chocó por atrás. | Last winter, a speeding car hit me from behind. |
 | 车 全 坏 了 ， 我 只是 胳膊 有点儿 疼 。 医生 说 ， 我 很 幸运 。 | El coche quedó inservible y a mí solo me dolía un poco el brazo. El médico dijo que tuve suerte. | The car was a wreck, but all I had was a sore arm. The doctor said I was lucky. |
 | 我 知道 ， 那=entonces/then 不 是=es/is 幸运 ， 是=es/is 爸爸 。 | Yo sé que no fue suerte: fue mi papá. | I know it wasn’t luck. It was my dad. |
 | 昨天 ， 我 儿子 坐·在=en/at 后面 喊 ：“ 妈妈 ， 开 吧 ！ ” 我 说 ：“ 等 一下 ， 你=tu/your 的 安全带 呢 ？ ” | Ayer mi hijo gritó desde atrás: «¡Arranca, mamá!». Le dije: «Espérate, ¿y tu cinturón?». | Yesterday, my son shouted from the back, “Mom, let’s go!” I said, “Hold on. Where’s your seat belt?” |

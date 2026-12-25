@@ -59,9 +59,9 @@ You write with a 毛笔, which is 书法, and you paint with it too, which is �
 | text | es | en |
 | --- | --- | --- |
 | 奶奶 每 天 早上 练 一=un/a 个 小时=horas/hours [书法/国画/道理] ， 写·完 才 吃 早饭 。 | Mi abuela practica caligrafía una hora cada mañana y no desayuna hasta terminar. | Grandma practices calligraphy for an hour every morning and won’t eat breakfast until she’s done. |
-| 这 支 毛笔 跟 了 他 三·十 年 。 | Este pincel lo ha acompañado treinta años. | This brush has been with him for thirty years. |
+| 这 支 毛笔 跟 了 他 三·十 年=años/years 。 | Este pincel lo ha acompañado treinta años. | This brush has been with him for thirty years. |
 | 墙 上=en/on 挂·着 一=un/a 幅 国画 。 | En la pared cuelga una pintura tradicional china. | There’s a traditional Chinese painting hanging on the wall. |
-| 握 笔 的 时候 ， 手 不 要 太 紧张 。 | Al sostener el pincel, no pongas la mano tan tensa. | Don’t tense your hand when you hold the brush. |
+| 握 笔 的 时候 ， 手 不要 太 紧张 。 | Al sostener el pincel, no pongas la mano tan tensa. | Don’t tense your hand when you hold the brush. |
 
 ## rule counting-brushes
 
@@ -97,9 +97,10 @@ It counts long, thin things, like a brush or a cigarette, and also songs and tea
 
 | text | es | en |
 | --- | --- | --- |
-| 天 [渐渐/果然/连续] 黑 了 ， 街 上=en/on 的 灯 都 亮 了 。 | Fue oscureciendo y se encendieron las luces de la calle. | It gradually got dark, and the streetlights all came on. |
+| 天=cielo/sky [渐渐/果然/连续] 黑 了 ， 街 上=en/on 的 灯 都 亮 了 。 | Fue oscureciendo y se encendieron las luces de la calle. | It gradually got dark, and the streetlights all came on. |
 | 我 渐渐 习惯 了 这里 的 生活 。 | Poco a poco me fui acostumbrando a la vida de aquí. | I gradually got used to life here. |
-| 我们 要=ir_a/going_to 逐步 提高 服务 水平 。 | Vamos a mejorar el servicio paso a paso. | We’re going to improve our service step by step. |
+| 我们 要=hay_que/have_to 逐步 提高 服务 水平 。 | Vamos a mejorar el servicio paso a paso. | We’re going to improve our service step by step. |
+| 学 书法 要=hay_que/have_to 逐步 来=hacerlo/do ， 先 写 大 字 ， 再=luego/then 写 小 字 。 | La caligrafía se aprende paso a paso: primero caracteres grandes, luego pequeños. | You learn calligraphy step by step: big characters first, then small ones. |
 
 ## rule just-as-i-thought
 
@@ -116,7 +117,7 @@ It says that what was expected, or what someone had predicted, did happen. It go
 
 | text | es | en |
 | --- | --- | --- |
-| 她 说 今天 会=futuro/will 下雨 ， [果然/至少/万一] 下 了 。 | Dijo que hoy llovería, y efectivamente llovió. | She said it would rain today, and sure enough, it did. |
+| 她 说 今天 会=futuro/will 下雨 ， [果然/至少/万一] 下=caer/fall 了 。 | Dijo que hoy llovería, y efectivamente llovió. | She said it would rain today, and sure enough, it did. |
 | 朋友·们 都 说 这 家=unidad/unit 店 好吃 ， 我 去 尝·了·尝 ， 果然 不错 。 | Mis amigos decían que se come rico en este lugar. Fui a probar y sí, tenían razón. | My friends all said this place was good. I went to try it, and they were right. |
 
 ## rule parting-and-each-one
@@ -135,7 +136,7 @@ As a verb, it’s to part or be apart: 分别十年. As an adverb, it shares thi
 | text | es | en |
 | --- | --- | --- |
 | 兄弟 俩 [分别/互相/渐渐] 学 了 法律 和 医学 。 | De los dos hermanos, uno estudió derecho y el otro, medicina. | The two brothers studied law and medicine, respectively. |
-| 分别 十 年 以后 ， 他们 又 见面 了 。 | Tras diez años separados, volvieron a verse. | After ten years apart, they met again. |
+| 分别 十 年=años/years 以后 ， 他们 又 见面 了 。 | Tras diez años separados, volvieron a verse. | After ten years apart, they met again. |
 
 ## rule what-makes-a-picture
 
@@ -152,10 +153,12 @@ Parts 构成 a whole. What can’t be seen 体现 in what can: your character, i
 
 | text | es | en |
 | --- | --- | --- |
-| 几=unos/a_few 片 叶子 就 构成 了 一=un/a 幅 画 。 | Unas cuantas hojas bastan para formar un cuadro. | A few leaves are enough to make a painting. |
+| 几=unas/a_few 片 叶子 就 构成 了 一=un/a 幅 画=dibujo/drawing 。 | Unas cuantas hojas bastan para formar un cuadro. | A few leaves are enough to make a painting. |
 | 大家 常 说 ， 字 能=puede/can [体现/构成/交换] 一=un/a 个 人=personas/people 的 性格 。 | Suele decirse que la letra refleja el carácter de una persona. | People often say handwriting reflects a person’s character. |
 | 他们 俩 的 感情 十分 深厚 。 | Los une un cariño muy profundo. | They share a very deep bond. |
-| 这些 照片 对=pareja/pair 我 来=para/to 说 非常 珍贵 。 | Estas fotos son muy valiosas para mí. | These photos are very precious to me. |
+| 这些 照片 对=a/to 我 来=para/to 说 非常 珍贵 。 | Estas fotos son muy valiosas para mí. | These photos are very precious to me. |
+| 几=unos/a_few 个 简单 的 字 ， 体现 了 父亲 深厚 的 爱 。 | Unas cuantas palabras sencillas muestran el amor profundo de un padre. | A few simple words show a father’s deep love. |
+| 山 、 水 和 一=un/a 条 小 船 ， 构成 了 整 幅 画=dibujo/drawing 。 | Una montaña, agua y una barquita componen el cuadro entero. | A mountain, water and a small boat make up the whole picture. |
 
 ## rule smaller-and-closer
 
@@ -174,7 +177,8 @@ Parts 构成 a whole. What can’t be seen 体现 in what can: your character, i
 | --- | --- | --- |
 | 开车 的 时候 要=hay_que/have_to [集中/缩小/连续] 精力 ， 别 看 手机 。 | Al manejar hay que concentrarse, nada de mirar el celular. | When you’re driving, you have to concentrate. Stay off your phone. |
 | 请 把 这 张2 图片 缩小 一点儿=un_poco/a_bit 。 | Haz esta imagen un poco más pequeña, por favor. | Please make this picture a little smaller. |
-| 这里 连续 下 了 三 天=días/days 雨 。 | Aquí llovió tres días seguidos. | It rained here for three days in a row. |
+| 这里 连续 下=caer/fall 了 三 天=días/days 雨 。 | Aquí llovió tres días seguidos. | It rained here for three days in a row. |
+| 有=tiene/has 了 高铁 ， 城市 之间 的 距离 好像 缩小 了 。 | Con el tren de alta velocidad parece que se acortó la distancia entre las ciudades. | With high-speed rail, the distance between cities seems to have shrunk. |
 
 ## rule green-hills
 
@@ -194,6 +198,7 @@ Parts 构成 a whole. What can’t be seen 体现 in what can: your character, i
 | 春天 一=en_cuanto/as_soon_as 到 ， 山 就 [青/安/慢] 了 。 | En cuanto llega la primavera, la montaña reverdece. | As soon as spring comes, the hills turn green. |
 | 门口 新 安 了 一=un/a 个 灯 。 | Pusieron una luz nueva en la entrada. | They’ve put in a new light at the entrance. |
 | 他 骗 了 朋友 ， 心里 一直 不 安 。 | Engañó a un amigo y desde entonces no está en paz. | He lied to a friend and hasn’t felt easy about it since. |
+| 爷爷 最 爱 画 青 山 和 小 桥 。 | Lo que más le gusta pintar al abuelo son montañas verdes y puentecitos. | What Grandpa loves painting most is green mountains and little bridges. |
 
 ## dialogue three-weeks-of-one
 
@@ -202,12 +207,12 @@ Parts 构成 a whole. What can’t be seen 体现 in what can: your character, i
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| zhang | 笔 要=hay_que/have_to 握·好=listo/done ， 手 不 要 动 。 好 ， 写 “ 一 ” 。 | Sujeta bien el pincel, sin mover la mano. Eso, escribe «uno». | Hold the brush properly, and keep your hand still. Good. Write “one.” |
+| zhang | 笔 要=hay_que/have_to 握·好=listo/done ， 手 不要 动 。 好 ， 写 “ 一 ” 。 | Sujeta bien el pincel, sin mover la mano. Eso, escribe «uno». | Hold the brush properly, and keep your hand still. Good. Write “one.” |
 | ali | 张 爷爷 ， 我 已经 连续 写 了 三 个 星期 “ 一 ” 了 ！ | ¡Abuelo Zhang, llevo tres semanas seguidas escribiendo «uno»! | Grandpa Zhang, I’ve been writing “one” for three weeks straight! |
 | zhang | “ 一 ” 写·好=listo/done 了 ， “ 二 ” 和 “ 三 ” 也 就=entonces/then 会=sabe/can 了 。 | Cuando te salga bien el «uno», ya sabrás el «dos» y el «tres». | Once you’ve got “one” down, you’ll know “two” and “three” as well. |
-| ali | 那=entonces/then “ 一·万 ” 呢 ？ 写 一·万 下 ？ | ¿Y «diez mil»? ¿Diez mil trazos? | What about “ten thousand”? Do I draw ten thousand lines? |
+| ali | 那=entonces/then “ 一·万 ” 呢 ？ 写 一·万 下=vez/time ？ | ¿Y «diez mil»? ¿Diez mil trazos? | What about “ten thousand”? Do I draw ten thousand lines? |
 | zhang | “ 万 ” 只2 要=necesitar/need 三 笔 。 集中 精力 ， 别 看 猫 ！ | «Diez mil» solo lleva tres. ¡Concéntrate y no mires al gato! | “Ten thousand” only takes three. Focus, and stop looking at the cat! |
-| ali | 不 是=es/is 我 看 它 ， 是=énfasis/emphasis 它 在=está/is 看 我 …… 哎 ！ 它 从 纸 上=en/on 走 过去 了 ！ | Yo no lo miro, es él quien me mira a mí… ¡Eh, que pasó por encima del papel! | I’m not looking at it. It’s looking at me… Hey! It just walked across the paper! |
+| ali | 不 是=es/is 我 看 它 ， 是=es/is 它 在=está/is 看 我 …… 哎 ！ 它 从 纸 上=en/on 走 过去 了 ！ | Yo no lo miro, es él quien me mira a mí… ¡Eh, que pasó por encima del papel! | I’m not looking at it. It’s looking at me… Hey! It just walked across the paper! |
 | zhang | 嗯 ， 果然 比 你 写 得 有力 。 | Mm. Tal como pensaba: tiene más fuerza que lo tuyo. | Mm. Just as I thought: more strength in it than in yours. |
 
 ## text bamboo-in-mind
@@ -217,11 +222,11 @@ Parts 构成 a whole. What can’t be seen 体现 in what can: your character, i
 
 | text | es | en |
 | --- | --- | --- |
-| 很 久 以前 ， 有=hay/there_is 一=un/a 位 画家 特别 会=sabe/can 画 竹子 。 很 多=muchos/many 人=personas/people 从 很 远 的 地方 来 看 他 画 。 | Hace mucho tiempo, hubo un pintor que pintaba el bambú como nadie. La gente venía de muy lejos para verlo pintar. | Long ago, there was a painter who was especially good at bamboo. People came from far away to watch him work. |
+| 很 久 以前 ， 有=hay/there_is 一=un/a 位 画家 特别 会=sabe/can 画 竹子 。 很 多=muchos/many 人=gente/people 从 很 远 的 地方 来 看 他 画 。 | Hace mucho tiempo, hubo un pintor que pintaba el bambú como nadie. La gente venía de muy lejos para verlo pintar. | Long ago, there was a painter who was especially good at bamboo. People came from far away to watch him work. |
 | 他 家=casa/home 周围 都 是=es/is 竹子 。 春天 看 ， 冬天 看 ； 太阳 大 的 时候 看 ， 下雨 的 时候 也 看 。 | Su casa estaba rodeada de bambúes. Los miraba en primavera y en invierno, bajo el sol y bajo la lluvia. | His house was surrounded by bamboo. He looked at it in spring and in winter, in bright sun and in the rain. |
-| 渐渐·地2 ， 叶子 在=en/at 风 里=en/in 是=es/is 什么 样子 ， 在=en/at 雪 里=en/in 是=es/is 什么 样子 ， 他 都 记·在=en/at 了 心里 。 | Poco a poco se le fue quedando grabado cómo eran las hojas con el viento y cómo eran con la nieve. | Little by little, he came to know by heart what the leaves looked like in the wind and in the snow. |
+| 渐渐·地 ， 叶子 在=en/at 风 里=en/in 是=es/is 什么 样子 ， 在=en/at 雪 里=en/in 是=es/is 什么 样子 ， 他 都 记·在=en/at 了 心里 。 | Poco a poco se le fue quedando grabado cómo eran las hojas con el viento y cómo eran con la nieve. | Little by little, he came to know by heart what the leaves looked like in the wind and in the snow. |
 | 有=tiene/has 人=gente/people 问 他 ：“ 画 竹子 有=hay/there_is 什么 秘密 ？ ” 他 说 ：“ 拿 起 笔 以前 ， 我 心里 已经 有=hay/there_is 一 支 竹子 了 。 ” | Alguien le preguntó: «¿Cuál es el secreto para pintar bambú?». Él respondió: «Antes de tomar el pincel, ya tengo un bambú en la cabeza». | Someone asked him, “What’s the secret to painting bamboo?” He said, “Before I pick up the brush, there’s already a bamboo in my mind.” |
-| 现在 ， 做 事 以前 就 已经 想·好=listo/done 了 的 人 ， 大家 还=todavía/still 说 他 “ 心里 有=tiene/has 竹子 ” 。 | Todavía hoy, de quien lo tiene todo pensado antes de empezar se dice que ya lleva el bambú dentro. | Even now, when someone has everything thought out before they begin, people say they have “bamboo in mind.” |
+| 现在 ， 做 事 以前 就 已经 想=pensar/think·好=listo/done 了 的 人 ， 大家 还=todavía/still 说 他 “ 心里 有=tiene/has 竹子 ” 。 | Todavía hoy, de quien lo tiene todo pensado antes de empezar se dice que ya lleva el bambú dentro. | Even now, when someone has everything thought out before they begin, people say they have “bamboo in mind.” |
 
 ## text closed-today
 
