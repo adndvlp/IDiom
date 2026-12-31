@@ -103,7 +103,38 @@ Todo se veía con el modo oscuro. Ese navegador no tiene voces, así que el soni
 
 Al abrir palabras sueltas se vio que algunas frases de HSK 5 daban un sentido que no era el suyo: 把握 salía como «agarrar» donde quiere decir «seguridad», y 打 como «jugar» en 打电话. También había lecturas equivocadas de caracteres con más de una, como 两, 只, 得 o 过, que la segunda lectura no había visto, y palabras del curso escritas por partes, como 一起. Se repasaron las palabras de todas las frases del nivel y se corrigieron 788 líneas en las 82 lecciones, en el commit `e1e88027`. Las frases y sus traducciones completas no cambian; HSK 1 a HSK 4, tampoco.
 
-En HSK 1 a HSK 4 no se ha hecho ese repaso, y 打 también sale como «jugar» en varias frases con 电话.
+## Repaso de HSK 1 a HSK 4
+
+El mismo día se hizo ese repaso en los cuatro niveles anteriores, en el commit `0b6f542a`. Se miraron las palabras de todas las frases, los diálogos, los textos y los ejercicios, con sus glosas en español y en inglés, y se corrigieron las que no encajaban con su frase:
+
+| | HSK 1 | HSK 2 | HSK 3 | HSK 4 | Total |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Lecciones corregidas | 4 de 22 | 15 de 16 | 32 de 32 | 52 de 52 | 103 de 122 |
+| Filas corregidas | 9 | 138 | 630 | 1 871 | 2 648 |
+| Glosas | 9 | 157 | 805 | 3 016 | 3 987 |
+| Lecturas | 0 | 0 | 4 | 162 | 166 |
+| Palabras partidas | 0 | 1 | 35 | 122 | 158 |
+
+Más de la mitad de las lecturas eran 得, que salía como dé, «sacar una nota», donde es la partícula de. Otras 36 eran 张 para contar, que salía como el apellido Zhang. Entre las glosas, 打 salía como «jugar» en 打电话, 下 como «debajo» en 下雨 y 就 como «justo» donde quiere decir «entonces» o «ya». Entre las palabras partidas estaban 打电话, 听见 y 搬家.
+
+Se comparó cada fila con la de `6b4616ad` sin glosas ni separadores: ninguna frase ni ninguna traducción completa cambia. Las lecciones de HSK 5 tampoco.
+
+Quedan dos cosas anotadas. En HSK 5, 就, 好 y 说 siguen mostrando casi siempre su primer sentido, «justo», «bien» y «hablar», también donde la frase pide «entonces», «bueno» o «decir». En la lección `online-shopping`, 倒 se lee dǎo en 它刚才自己倒了, pero esa lectura se enseña en HSK 5; ahí solo se corrigió la glosa.
+
+Ejecutadas sobre `0b6f542a`, en Linux con Node 26.13.1:
+
+| Comando | Resultado |
+| --- | --- |
+| `npm run content:validate` | Válido, 4 idiomas |
+| `npm run content:generate -- --check` | 5505 archivos verificados |
+| `npm run typecheck` | Sin errores |
+| `npm test` | 131 pruebas, 0 fallos |
+| `npm run verify:static` | 5964 páginas verificadas en cada artefacto; pruebas de artefacto sin fallos |
+| `npm run verify:navigation` | 74 páginas verificadas |
+| `npm run verify:publication` | Validado, 2749 fichas bilingües; estándar pendiente |
+| `npm run verify:release` | Revisión completa |
+
+El sitio para `/IDiom/` pesa 374,5 MB y la página media del curso, 46,5 KB. El límite es 48 KB.
 
 ## Peso
 
