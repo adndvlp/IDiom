@@ -63,7 +63,7 @@ To say hello, name the person and add 好. 您 is the respectful form of 你. It
 | 您 好 ！ | ¡Hola! (de usted) | Hello! (polite) |
 | 老师 好 ！ | ¡Hola, profesor! | Hello, teacher! |
 | 大家 [好/谢谢/再见] ！ | ¡Hola a todos! | Hello, everyone! |
-| 老师 早 ！ | ¡Buenos días, profesor! | Good morning, teacher! |
+| 老师 早=buenos_días/morning ！ | ¡Buenos días, profesor! | Good morning, teacher! |
 
 ## rule plural-men
 
@@ -133,8 +133,8 @@ Add 们 to a pronoun or a word for a person to talk about several. Do not use it
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| wang | 同学·们 早 ！ | ¡Buenos días, clase! | Good morning, class! |
-| liming | 王 老师=profesora 早 ！ | ¡Buenos días, profesora Wang! | Good morning, Ms. Wang! |
+| wang | 同学·们 早=buenos_días/morning ！ | ¡Buenos días, clase! | Good morning, class! |
+| liming | 王 老师=profesora 早=buenos_días/morning ！ | ¡Buenos días, profesora Wang! | Good morning, Ms. Wang! |
 | mali | 老师=profesora ， 对不起 ！ | ¡Perdón, profesora! | Sorry, teacher! |
 | wang | 没关系 ！ | ¡No pasa nada! | It’s all right! |
 | mali | 同学 ， 你好 ！ | ¡Hola, compañero! | Hello, classmate! |

@@ -56,9 +56,9 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 我=mi/my 的 伞 [被/把/跟] 同学 拿·走 了 。 | Un compañero se llevó mi paraguas. | A classmate took my umbrella. |
+| 我=mi/my 的 伞 [被/把/跟] 同学 拿=tomar/take·走=lejos/away 了 。 | Un compañero se llevó mi paraguas. | A classmate took my umbrella. |
 | 桌子 上=en/on 的 面包 被 小 猫 吃 了 。 | El gatito se comió el pan de la mesa. | The kitten ate the bread on the table. |
-| 他=su/his 的 自行车 被 借·走 了 。 | Su bicicleta está prestada. | His bike has been borrowed. |
+| 他=su/his 的 自行车 被 借·走=lejos/away 了 。 | Su bicicleta está prestada. | His bike has been borrowed. |
 
 ## rule lost-or-gone
 
@@ -76,7 +76,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 我 把 护照 [丢/带/办] 了 ， 怎么办 ？ | Perdí el pasaporte, ¿qué hago? | I’ve lost my passport. What should I do? |
-| 刚才 还=todavía/still 在=está/is 这儿 ， 怎么 不见 了 ？ | Hace un momento estaba aquí, ¿cómo que ya no está? | It was here a moment ago. Where has it gone? |
+| 刚才 还=todavía/still 在=está/is 这儿 ， 怎么=por_qué/how_come 不见 了 ？ | Hace un momento estaba aquí, ¿cómo que ya no está? | It was here a moment ago. Where has it gone? |
 
 ## rule thought-wrongly
 
@@ -94,7 +94,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 我 [以为/放心/忘记] 今天 是 星期·六 ， 其实 是 星期·五 。 | Creí que hoy era sábado, pero es viernes. | I thought today was Saturday, but it’s actually Friday. |
-| 啊 ， 你 还=todavía/still 在=está/is 这儿 ！ 我 以为 你 走 了 。 | ¡Ah, sigues aquí! Creí que te habías ido. | Oh, you’re still here! I thought you’d left. |
+| 啊 ， 你 还=todavía/still 在=está/is 这儿 ！ 我 以为 你 走=irse/leave 了 。 | ¡Ah, sigues aquí! Creí que te habías ido. | Oh, you’re still here! I thought you’d left. |
 
 ## rule finally-suddenly
 
@@ -111,8 +111,8 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 我 找·了=completado/completed 半天 ， [终于/突然/以后] 找·到 了 。 | Busqué un buen rato y por fin lo encontré. | I looked for a long while and finally found it. |
-| 刚才 天气 还=todavía/still 很 好 ， 突然 下雨 了 。 | Hace un momento hacía buen tiempo y de repente empezó a llover. | The weather was fine a moment ago, and suddenly it started raining. |
+| 我 找·了=completado/completed 半天 ， [终于/突然/以后] 找·到=lograr/manage 了 。 | Busqué un buen rato y por fin lo encontré. | I looked for a long while and finally found it. |
+| 刚才 天气 还=todavía/still 很 好=bueno/good ， 突然 下雨 了 。 | Hace un momento hacía buen tiempo y de repente empezó a llover. | The weather was fine a moment ago, and suddenly it started raining. |
 | 开始=al_principio/at_first 我 觉得 汉语 很 难 ， 后来 越来越 喜欢 。 | Al principio el chino me parecía muy difícil; después me fue gustando cada vez más. | At first I found Chinese very hard. Later I came to like it more and more. |
 
 ## rule a-long-while
@@ -130,8 +130,8 @@ Besides “half a day”, 半天 means “a long while”, usually as a complain
 
 | text | es | en |
 | --- | --- | --- |
-| 你 怎么 才 来 ？ 我 等·了=completado/completed 你 [半天/刚才/以前] ！ | ¿Por qué llegas apenas ahora? ¡Te esperé un buen rato! | Why are you only getting here now? I’ve been waiting for ages! |
-| 大卫 想·了=completado/completed 半天 ， 还是=aún_así/still 不 知道 怎么 回答 。 | David lo pensó un buen rato y siguió sin saber qué contestar. | David thought for a long while and still didn’t know what to answer. |
+| 你 怎么=por_qué/how_come 才 来 ？ 我 等·了=completado/completed 你 [半天/刚才/以前] ！ | ¿Por qué llegas apenas ahora? ¡Te esperé un buen rato! | Why are you only getting here now? I’ve been waiting for ages! |
+| 大卫 想=pensar/think·了=completado/completed 半天 ， 还是=aún_así/still 不 知道 怎么 回答 。 | David lo pensó un buen rato y siguió sin saber qué contestar. | David thought for a long while and still didn’t know what to answer. |
 
 ## rule everywhere
 
@@ -149,8 +149,8 @@ Besides “half a day”, 半天 means “a long while”, usually as a complain
 | text | es | en |
 | --- | --- | --- |
 | 他 [到处/一共/一样] 找 手机 ， 其实 手机 就 在=está/is 他 手 里 。 | Busca el celular por todas partes y en realidad lo tiene en la mano. | He’s looking for his phone everywhere, but actually it’s right in his hand. |
-| 屋子 里 到处 都 是 书 。 | En el cuarto hay libros por todos lados. | There are books all over the room. |
-| 雨 太 大=fuerte/heavy ， 我 哪儿=ningún_lado/anywhere 都 不 想=quiero/want_to 去 。 | Llueve muchísimo, no quiero ir a ningún lado. | It’s raining so hard. I don’t want to go anywhere. |
+| 屋子 里 到处 都=todo/all 是 书 。 | En el cuarto hay libros por todos lados. | There are books all over the room. |
+| 雨 太 大=fuerte/heavy ， 我 哪儿=ningún_lado/anywhere 都=ni/even 不 想=quiero/want_to 去 。 | Llueve muchísimo, no quiero ir a ningún lado. | It’s raining so hard. I don’t want to go anywhere. |
 
 ## rule forget-discover
 
@@ -168,7 +168,7 @@ Besides “half a day”, 半天 means “a long while”, usually as a complain
 | text | es | en |
 | --- | --- | --- |
 | 今天 下雨 ， 我 又 [忘记/放心/发现] 带 伞 了 。 | Hoy llueve y otra vez se me olvidó el paraguas. | It’s raining today, and I forgot my umbrella again. |
-| 下 车 以后 ， 她 才 发现 书包 不见 了 。 | Solo al bajar del autobús se dio cuenta de que no traía la mochila. | It was only after getting off the bus that she noticed her bag was gone. |
+| 下=bajar/get_off 车 以后 ， 她 才 发现 书包 不见 了 。 | Solo al bajar del autobús se dio cuenta de que no traía la mochila. | It was only after getting off the bus that she noticed her bag was gone. |
 
 ## rule what-happened
 
@@ -186,8 +186,8 @@ Besides “half a day”, 半天 means “a long while”, usually as a complain
 | text | es | en |
 | --- | --- | --- |
 | 外面 [发生/发现/放心] 什么 事 了 ？ 怎么=por_qué/how_come 这么 多=muchos/many 人=gente/people ？ | ¿Qué pasó afuera? ¿Por qué hay tanta gente? | What’s happened outside? Why are there so many people? |
-| 奇怪 ， 电脑 打 不 开=encender/on 了 ， 这 是 怎么 回=asunto/matter 事 ？ | Qué raro, la computadora ya no enciende, ¿qué pasa? | That’s strange, the computer won’t turn on. What’s going on? |
-| 这 把 伞 我 丢·过 三 回=veces/times ， 可是 每 次 都 找·到 了 。 | Este paraguas lo he perdido tres veces, pero siempre lo he encontrado. | I’ve lost this umbrella three times, but I’ve always found it. |
+| 奇怪 ， 电脑 打=encender/turn_on 不 开=encender/on 了 ， 这 是 怎么 回=asunto/matter 事 ？ | Qué raro, la computadora ya no enciende, ¿qué pasa? | That’s strange, the computer won’t turn on. What’s going on? |
+| 这 把=unidad/unit 伞 我 丢·过 三 回=veces/times ， 可是 每 次 都 找·到=lograr/manage 了 。 | Este paraguas lo he perdido tres veces, pero siempre lo he encontrado. | I’ve lost this umbrella three times, but I’ve always found it. |
 
 ## rule worry-or-not
 
@@ -204,8 +204,8 @@ They are opposites. 放心吧 reassures someone who is worried. 对他不放心 
 
 | text | es | en |
 | --- | --- | --- |
-| [放心/担心/小心] 吧 ， 我 一定 把 伞 还2·给=a/to 你 。 | Tranquilo, te devuelvo el paraguas sin falta. | Don’t worry, I’ll definitely give you back the umbrella. |
-| 妈妈 担心 我 在=en/at 外国 吃 得 不 好 。 | A mi mamá le preocupa que no coma bien en el extranjero. | My mom worries that I don’t eat well abroad. |
+| [放心/担心/小心] 吧 ， 我 一定=sin_falta/be_sure_to 把 伞 还2·给=a/to 你 。 | Tranquilo, te devuelvo el paraguas sin falta. | Don’t worry, I’ll definitely give you back the umbrella. |
+| 妈妈 担心 我 在=en/at 外国 吃 得 不 好=bien/well 。 | A mi mamá le preocupa que no coma bien en el extranjero. | My mom worries that I don’t eat well abroad. |
 
 ## rule notice-chu
 
@@ -222,7 +222,7 @@ After 看, 听 or 想, 出 says that something comes to light: 看出, “tell b
 
 | text | es | en |
 | --- | --- | --- |
-| 我们 终于 想 [出/过/着] 了=completado/completed 一=un/a 个 好 办法 。 | Por fin se nos ocurrió una buena solución. | We finally came up with a good solution. |
+| 我们 终于 想=idear/come_up_with [出/过/着]=lograr/up_with 了=completado/completed 一=un/a 个 好=bueno/good 办法 。 | Por fin se nos ocurrió una buena solución. | We finally came up with a good solution. |
 | 这 两 把=unidades/unit 伞 ， 你 能 看 出=distinguir/tell 哪 把=unidad/one 是 我=mi/my 的=uno/one 吗 ？ | De estos dos paraguas, ¿puedes ver cuál es el mío? | Can you tell which of these two umbrellas is mine? |
 
 ## dialogue twenty-umbrellas
@@ -235,8 +235,8 @@ After 看, 听 or 想, 出 says that something comes to light: 看出, “tell b
 | dawei | 您 好 ， 我 昨天 在=en/at 这儿 丢·了=completado/completed 一 把=unidad/unit 伞 。 | Buenas tardes, ayer perdí aquí un paraguas. | Hello, I lost an umbrella here yesterday. |
 | clerk | 什么 颜色 的=uno/one ？ | ¿De qué color? | What color was it? |
 | dawei | 黑色 的=uno/one ， 不 大 也 不 小 。 | Negro, ni grande ni chico. | Black, not big and not small. |
-| clerk | 你 看 ， 这里 有=hay/there_is 二·十 把=unidades/unit 黑色 的=enlace/link 伞 。 你 看 得=poder/able_to 出=distinguir/tell 哪 把=unidad/one 是 你=tu/your 的=uno/one 吗 ？ | Mire, aquí hay veinte paraguas negros. ¿Puede ver cuál es el suyo? | Look, there are twenty black umbrellas here. Can you tell which one is yours? |
-| dawei | 看 不 出=distinguir/tell 。 …… 哪 把=unidad/one 都 行 ， 外面 突然 下雨 了 ！ | No. … Cualquiera está bien, ¡es que se soltó la lluvia! | No, I can’t. … Any of them will do. It’s suddenly started raining! |
+| clerk | 你 看=mira/look ， 这里 有=hay/there_is 二·十 把=unidades/unit 黑色 的=enlace/link 伞 。 你 看 得=poder/able_to 出=distinguir/tell 哪 把=unidad/one 是 你=tu/your 的=uno/one 吗 ？ | Mire, aquí hay veinte paraguas negros. ¿Puede ver cuál es el suyo? | Look, there are twenty black umbrellas here. Can you tell which one is yours? |
+| dawei | 看 不 出=distinguir/tell 。 …… 哪 把=unidad/one 都=cualquiera/any 行 ， 外面 突然 下雨 了 ！ | No. … Cualquiera está bien, ¡es que se soltó la lluvia! | No, I can’t. … Any of them will do. It’s suddenly started raining! |
 
 ## dialogue passport-hunt
 
@@ -245,11 +245,11 @@ After 看, 听 or 想, 出 says that something comes to light: 看出, “tell b
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| anna | 玛丽 ， 我=mi/my 的 护照 不见 了 ！ 我 到处 都 找·过 了 ！ | ¡María, no encuentro mi pasaporte! ¡Ya busqué por todas partes! | María, my passport is gone! I’ve looked everywhere! |
+| anna | 玛丽 ， 我=mi/my 的 护照 不见 了 ！ 我 到处 都=todo/all 找·过 了 ！ | ¡María, no encuentro mi pasaporte! ¡Ya busqué por todas partes! | María, my passport is gone! I’ve looked everywhere! |
 | mali | 别 担心 。 你 最近 什么 时候 用·过 ？ | No te preocupes. ¿Cuándo lo usaste por última vez? | Don’t worry. When did you last use it? |
 | anna | 昨天 在=en/at 银行 。 后来 我 去 超市 买·了=completado/completed 牛奶 和 鸡蛋 ， 就=entonces/then 回 家=casa/home 了 。 | Ayer en el banco. Después fui al súper por leche y huevos, y me vine a casa. | Yesterday at the bank. Then I went to the supermarket for milk and eggs, and came home. |
 | mali | 你 看·过 冰箱 吗 ？ | ¿Ya viste en el refrigerador? | Have you looked in the fridge? |
-| anna | 冰箱 ？ 护照 怎么 会=futuro/will 在=está/is …… 啊 ！ 终于 找·到 了 ！ | ¿En el refrigerador? ¿Cómo va a estar…? ¡Ah! ¡Por fin apareció! | The fridge? How could my passport be in… Oh! Found it at last! |
+| anna | 冰箱 ？ 护照 怎么=por_qué/how_come 会=futuro/will 在=está/is …… 啊 ！ 终于 找·到=lograr/manage 了 ！ | ¿En el refrigerador? ¿Cómo va a estar…? ¡Ah! ¡Por fin apareció! | The fridge? How could my passport be in… Oh! Found it at last! |
 | mali | 这 不 奇怪 。 上=pasado/last 次=veces/times 我 在=en/at 里面 发现·了=completado/completed 你=tu/your 的 手机 。 | No me extraña. La otra vez encontré ahí tu celular. | That’s not strange. Last time I found your phone in there. |
 
 ## text lost-bag-notice
@@ -259,10 +259,10 @@ After 看, 听 or 想, 出 says that something comes to light: 看出, “tell b
 
 | text | es | en |
 | --- | --- | --- |
-| 五 月 八 号 下午 ， 我 在=en/at 图书馆 二 楼 丢·了=completado/completed 一=un/a 个 蓝 书包 。 | El 8 de mayo por la tarde perdí una mochila azul en el segundo piso de la biblioteca. | On the afternoon of May 8, I lost a blue school bag on the second floor of the library. |
+| 五 月 八 号 下午 ， 我 在=en/at 图书馆 二 楼=piso/floor 丢·了=completado/completed 一=un/a 个 蓝 书包 。 | El 8 de mayo por la tarde perdí una mochila azul en el segundo piso de la biblioteca. | On the afternoon of May 8, I lost a blue school bag on the second floor of the library. |
 | 里面 有=hay/there_is 一=una/one 本 词典 、 一=un/a 个 笔记本 和 一=una/one 件=prenda/item 黄色 的=enlace/link 雨衣 。 | Tiene adentro un diccionario, una libreta y un impermeable amarillo. | Inside there are a dictionary, a notebook and a yellow raincoat. |
 | 词典 是=es/is 爷爷 送·给=a/to 我 的=énfasis/emphasis ， 对=a/to 我 特别 有用 。 | El diccionario me lo regaló mi abuelo y me es muy útil. | The dictionary was a present from my grandpa, and it’s very useful to me. |
-| 如果 您 看见 了 ， 请 打 电话 告诉 我 。 谢谢 您 ！ 李明 | Si la ve, llámeme, por favor. ¡Muchas gracias! Li Ming | If you see it, please call me. Thank you! Li Ming |
+| 如果 您 看见 了 ， 请 打电话 告诉 我 。 谢谢 您 ！ 李明 | Si la ve, llámeme, por favor. ¡Muchas gracias! Li Ming | If you see it, please call me. Thank you! Li Ming |
 
 ## text the-umbrella-that-came-back
 
@@ -274,5 +274,5 @@ After 看, 听 or 想, 出 says that something comes to light: 看出, “tell b
 | 上=pasado/last 个 月 的 一 天 ， 我 正 等 公交车 ， 突然 下雨 了 。 | Un día del mes pasado estaba esperando el autobús y de repente empezó a llover. | One day last month I was waiting for the bus when it suddenly started raining. |
 | 旁边 的 一=una/one 位 阿姨 把 伞 给·了=completado/completed 我 ， 说=dice/says ： “ 拿·着 吧 ， 我 有=tengo/have 雨衣 。 ” 我 忘记 问 她=su/her 的 名字 了 。 | Una señora que estaba al lado me dio su paraguas y me dijo: «Tómalo, yo traigo impermeable». Se me olvidó preguntarle su nombre. | A woman next to me gave me her umbrella and said, “Take it, I have a raincoat.” I forgot to ask her name. |
 | 后来 我 每 天 都 带·着 那 把=unidad/unit 伞 ， 可是 没 再 看见 她 。 | Después llevé ese paraguas todos los días, pero no la volví a ver. | After that I carried the umbrella every day, but I didn’t see her again. |
-| 昨天 又 下 大=fuerte/heavy 雨 ， 我 看见 一=un/a 个 学生 没 带 伞 ， 就=entonces/then 把 它 给 她 了 。 | Ayer volvió a llover fuerte, vi a una estudiante sin paraguas y se lo di. | Yesterday it rained hard again. I saw a student without an umbrella, so I gave it to her. |
+| 昨天 又 下=caer/fall 大=fuerte/heavy 雨 ， 我 看见 一=un/a 个 学生 没 带 伞 ， 就=entonces/then 把 它 给 她 了 。 | Ayer volvió a llover fuerte, vi a una estudiante sin paraguas y se lo di. | Yesterday it rained hard again. I saw a student without an umbrella, so I gave it to her. |
 | 今天 早上 ， 我 终于 又 看见 那 位 阿姨 了 。 她 拿·着 那 把=unidad/unit 伞 ， 旁边 站2·着 她 女儿 ， 就 是 昨天 的 那 个 学生 ！ | Esta mañana por fin volví a ver a la señora. Llevaba aquel paraguas y a su lado estaba su hija: ¡la estudiante de ayer! | This morning I finally saw the woman again. She was holding that umbrella, and next to her stood her daughter: the student from yesterday! |

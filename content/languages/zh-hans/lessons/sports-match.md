@@ -77,9 +77,9 @@ You 赢 or 输 a match, or to someone. Scores use 比: 三比二. 打败 takes t
 
 | text | es | en |
 | --- | --- | --- |
-| 昨天 那 场 球 我们 [赢/输/推迟] 了 ， 大家 高兴 死 了 。 | Ayer ganamos el partido y todos estaban felices. | We won yesterday’s match, and everyone was thrilled. |
+| 昨天 那 场 球 我们 [赢/输/推迟] 了 ， 大家 高兴 死=a_morir/to_death 了 。 | Ayer ganamos el partido y todos estaban felices. | We won yesterday’s match, and everyone was thrilled. |
 | 比赛 都 有=tiene/has 输 有=tiene/has 赢 ， 别 难过 。 | En todo partido se gana o se pierde, no te pongas triste. | You win some, you lose some. Don’t be sad. |
-| 他们 打败·了=completado/completed 去年 的 第-一=primer/first 名 。 | Derrotaron al campeón del año pasado. | They defeated last year’s champions. |
+| 他们 打败·了=completado/completed 去年 的 第-一=primer/first 名=puesto/place 。 | Derrotaron al campeón del año pasado. | They defeated last year’s champions. |
 
 ## rule watching-a-match
 
@@ -96,9 +96,9 @@ You 赢 or 输 a match, or to someone. Scores use 比: 三比二. 打败 takes t
 
 | text | es | en |
 | --- | --- | --- |
-| 这 [场/篇/顿] 比赛 真 精彩 ， 最后 一=un/a 分钟 才 知道 谁 赢 。 | ¡Qué partidazo! No se supo quién ganaba hasta el último minuto. | What a brilliant match! We didn’t know who’d win until the final minute. |
+| 这 [场/篇/顿] 比赛 真 精彩 ， 最后=último/last 一=un/a 分钟 才 知道 谁 赢 。 | ¡Qué partidazo! No se supo quién ganaba hasta el último minuto. | What a brilliant match! We didn’t know who’d win until the final minute. |
 | 有=hay/there_is 三 万 人=personas/people 观看·了=completado/completed 昨天 的 比赛 。 | Treinta mil personas vieron el partido de ayer. | Thirty thousand people watched yesterday’s match. |
-| 昨天 夜 里=en/in 下·了=completado/completed 一=un/a 场 大 雪 。 | Anoche cayó una gran nevada. | It snowed heavily last night. |
+| 昨天 夜 里=en/in 下=caer/fall·了=completado/completed 一=un/a 场 大 雪 。 | Anoche cayó una gran nevada. | It snowed heavily last night. |
 
 ## rule cheering
 
@@ -115,8 +115,8 @@ You 赢 or 输 a match, or to someone. Scores use 比: 三比二. 打败 takes t
 
 | text | es | en |
 | --- | --- | --- |
-| 考试 [加油/打败/可惜] ！ 我 相信 你 ！ | ¡Mucha suerte en el examen! ¡Confío en ti! | Good luck on the exam! I believe in you! |
-| 球迷 们 穿·着 一样 的 衣服 ， 给=para/for 自己 的 球队 加油 。 | Los aficionados, vestidos igual, animan a su equipo. | The fans, all dressed alike, cheer for their team. |
+| 考试 [加油/打败/可惜]=ánimo/good_luck ！ 我 相信 你 ！ | ¡Mucha suerte en el examen! ¡Confío en ti! | Good luck on the exam! I believe in you! |
+| 球迷 们 穿·着 一样 的 衣服 ， 给=para/for 自己=propio/own 的 球队 加油 。 | Los aficionados, vestidos igual, animan a su equipo. | The fans, all dressed alike, cheer for their team. |
 
 ## rule competing-for-prizes
 
@@ -134,7 +134,7 @@ You 赢 or 输 a match, or to someone. Scores use 比: 三比二. 打败 takes t
 | text | es | en |
 | --- | --- | --- |
 | 今年 有=hay/there_is 四·十 个 国家 的 运动员 [参赛/打败/受伤] 。 | Este año compiten atletas de cuarenta países. | Athletes from forty countries are competing this year. |
-| 他 参加·了=completado/completed 八 次 比赛 ， 只2 得·过 一=un/a 个 奖 。 | Compitió ocho veces y ganó un solo premio. | He competed eight times and won only one prize. |
+| 他 参加·了=completado/completed 八 次 比赛=competencia/competition ， 只2 得3=ganar/win·过 一=un/a 个 奖 。 | Compitió ocho veces y ganó un solo premio. | He competed eight times and won only one prize. |
 | 这个 奖 是=es/is 大家 的 ， 不 是=es/is 我 一=un/a 个 人=personas/people 的 。 | Este premio es de todos, no solo mío. | This award belongs to all of us, not just me. |
 
 ## rule excellent-or-fierce
@@ -154,7 +154,7 @@ You 赢 or 输 a match, or to someone. Scores use 比: 三比二. 打败 takes t
 | --- | --- | --- |
 | 她 会=sabe/can 说 六 种 语言 ， 真 [厉害/严重/丰富] ！ | Habla seis idiomas, ¡qué bárbara! | She speaks six languages. That’s amazing! |
 | 学校 每 年 都 会=futuro/will 表扬 优秀 的 学生 。 | Cada año la escuela reconoce a los alumnos sobresalientes. | Every year the school honors its outstanding students. |
-| 我 的 头 疼 得3 厉害 ， 想 早 一点儿 回去 。 | Me duele muchísimo la cabeza, quisiera irme antes. | My head hurts terribly. I’d like to go home early. |
+| 我 的 头 疼 得 厉害=fuerte/badly ， 想 早 一点儿 回去 。 | Me duele muchísimo la cabeza, quisiera irme antes. | My head hurts terribly. I’d like to go home early. |
 
 ## rule injuries
 
@@ -171,8 +171,8 @@ It splits: 受了伤, 受过伤. The injured part goes first: 腿受伤了.
 
 | text | es | en |
 | --- | --- | --- |
-| 他 踢 足球 的 时候 腿 [受伤/参赛/减轻] 了 ， 暂时 不 能=puede/can 参加 比赛 。 | Se lastimó la pierna jugando fútbol y por ahora no puede competir. | He hurt his leg playing soccer and can’t compete for now. |
-| 运动 以前 先 动·一·动 ， 就 不 容易 受伤 。 | Si calientas antes del ejercicio, es más difícil que te lastimes. | If you warm up before exercising, you’re less likely to get hurt. |
+| 他 踢=jugar/play 足球 的 时候 腿 [受伤/参赛/减轻] 了 ， 暂时 不 能=puede/can 参加 比赛=competencia/competition 。 | Se lastimó la pierna jugando fútbol y por ahora no puede competir. | He hurt his leg playing soccer and can’t compete for now. |
+| 运动=hacer_ejercicio/exercise 以前 先 动·一·动 ， 就=entonces/then 不 容易 受伤 。 | Si calientas antes del ejercicio, es más difícil que te lastimes. | If you warm up before exercising, you’re less likely to get hurt. |
 
 ## rule what-a-pity
 
@@ -190,7 +190,7 @@ It regrets something. It opens the sentence or works as an adjective: 太可惜�
 | text | es | en |
 | --- | --- | --- |
 | 那 场 晚会 特别 有意思 ， [可惜/究竟/千万] 你 没 来 。 | La gala estuvo muy divertida; lástima que no viniste. | The gala was a lot of fun. It’s a pity you didn’t come. |
-| 这么 好 的 菜 ， 扔 了 太 可惜 了 。 | Es una lástima tirar una comida tan buena. | It’d be such a shame to throw out food this good. |
+| 这么 好=bueno/good 的 菜 ， 扔 了=completado/completed 太 可惜 了=énfasis/emphasis 。 | Es una lástima tirar una comida tan buena. | It’d be such a shame to throw out food this good. |
 
 ## rule can-or-can-t-liao
 
@@ -207,8 +207,8 @@ Here 了 is read liǎo: it says whether something can be done or finished: 去�
 
 | text | es | en |
 | --- | --- | --- |
-| 这么 多 菜 ， 我们 三 个 人=personas/people 吃 [不/没/别] 了2 。 | Es demasiada comida, entre tres no nos la acabamos. | This is so much food. The three of us can’t finish it. |
-| 这个 箱子 你 一=un/a 个 人=personas/people 拿 得3 了2 吗 ？ | ¿Puedes con esta caja sin ayuda? | Can you manage this box by yourself? |
+| 这么 多=muchos/many 菜 ， 我们 三 个 人=personas/people 吃 [不/没/别] 了2 。 | Es demasiada comida, entre tres no nos la acabamos. | This is so much food. The three of us can’t finish it. |
+| 这个 箱子 你 一=un/a 个 人=personas/people 拿=cargar/carry 得=se_puede/able_to 了2 吗 ？ | ¿Puedes con esta caja sin ayuda? | Can you manage this box by yourself? |
 | 我 明天 有=tiene/has 课 ， 去 不 了2 机场 接 你 了 。 | Mañana tengo clase, no voy a poder ir por ti al aeropuerto. | I have class tomorrow, so I can’t pick you up at the airport. |
 
 ## rule racket-sports
@@ -237,13 +237,13 @@ You 打 it, like tennis and volleyball. In China people play it in almost every 
 | who | text | es | en |
 | --- | --- | --- | --- |
 | dawei | 张 爷爷 ， 您 会=sabe/can 打 乒乓球 吗 ？ 我 在=en/at 西班牙 是=fue/was 学校 球队 的=uno/one 。 | Abuelo Zhang, ¿sabe jugar tenis de mesa? En España yo estaba en el equipo de la escuela. | Grandpa Zhang, do you play ping-pong? I was on my school team back in Spain. |
-| zhang | 会=sé/can 一点儿 。 你 年轻 ， 轻 一点儿 打 。 | Un poquito. Tú eres joven, pégale con suavidad. | A little. You’re young, so go easy on me. |
-| dawei | 您 放心 ， 我 不 会=futuro/will 让=hacer_que/make 您 输 得3 太 难看 。 | No se preocupe, no lo voy a dejar en ridículo. | Don’t worry, I won’t beat you too badly. |
+| zhang | 会=sé/can 一点儿 。 你 年轻 ， 轻=suave/gentle 一点儿 打 。 | Un poquito. Tú eres joven, pégale con suavidad. | A little. You’re young, so go easy on me. |
+| dawei | 您 放心 ， 我 不 会=futuro/will 让=hacer_que/make 您 输 得 太 难看 。 | No se preocupe, no lo voy a dejar en ridículo. | Don’t worry, I won’t beat you too badly. |
 | zhang | （ 五 分钟 以后 ） 十·一 比 零 。 还=todavía/still 打 吗 ？ | (Cinco minutos después) Once a cero. ¿Le seguimos? | (Five minutes later) Eleven to nothing. Shall we keep going? |
 | dawei | 您 怎么=por_qué/how_come 这么 厉害 ！ | ¡¿Cómo es que juega tan bien?! | How are you this good?! |
-| zhang | 五·十 年 前 ， 我 是=fue/was 市 队 的 队长 。 | Hace cincuenta años era el capitán del equipo de la ciudad. | Fifty years ago, I was captain of the city team. |
-| dawei | 您 刚才 说 只2 会=sabe/can 一点儿 ！ | ¡Pero si dijo que sabía un poquito! | You just said you only play a little! |
-| zhang | 对 啊 ， 跟 我 爱人 比 ， 就 是 一点儿 。 | Claro: comparado con mi esposa, es un poquito. | That’s right. Compared with my wife, it is a little. |
+| zhang | 五·十 年 前=hace/ago ， 我 是=fue/was 市 队 的 队长 。 | Hace cincuenta años era el capitán del equipo de la ciudad. | Fifty years ago, I was captain of the city team. |
+| dawei | 您 刚才 说=decir/say 只2 会=sabe/can 一点儿 ！ | ¡Pero si dijo que sabía un poquito! | You just said you only play a little! |
+| zhang | 对 啊 ， 跟 我 爱人=esposa/wife 比 ， 就 是 一点儿 。 | Claro: comparado con mi esposa, es un poquito. | That’s right. Compared with my wife, it is a little. |
 
 ## dialogue after-the-final
 
@@ -252,14 +252,14 @@ You 打 it, like tennis and volleyball. In China people play it in almost every 
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| reporter | 太 精彩 了 ！ 你们 是=énfasis/emphasis 第-一=primer/first 次 打败 北方 大学 队 ， 现在 心情 怎么样 ？ | ¡Qué partidazo! Es la primera vez que derrotan a la Universidad del Norte. ¿Cómo se siente? | What a match! This is the first time you’ve beaten Northern University. How do you feel? |
-| captain | 高兴 ！ 也 累 死 了 ， 我 现在 只2 想 躺·下 。 | ¡Feliz! Y muerta de cansancio: solo quiero acostarme. | Happy! And exhausted. I just want to lie down. |
-| reporter | 最后 五 分钟 你 的 手 受伤 了 ， 为什么 还=todavía/still 要=ir_a/going_to 打 ？ | En los últimos cinco minutos se lastimó la mano. ¿Por qué siguió jugando? | You hurt your hand in the last five minutes. Why did you keep playing? |
+| reporter | 太 精彩 了=énfasis/emphasis ！ 你们 是=énfasis/emphasis 第-一=primer/first 次 打败 北方 大学 队 ， 现在 心情 怎么样 ？ | ¡Qué partidazo! Es la primera vez que derrotan a la Universidad del Norte. ¿Cómo se siente? | What a match! This is the first time you’ve beaten Northern University. How do you feel? |
+| captain | 高兴 ！ 也 累 死=a_morir/to_death 了 ， 我 现在 只2 想 躺·下=abajo/down 。 | ¡Feliz! Y muerta de cansancio: solo quiero acostarme. | Happy! And exhausted. I just want to lie down. |
+| reporter | 最后=último/last 五 分钟 你 的 手 受伤 了 ， 为什么 还=todavía/still 要=ir_a/going_to 打 ？ | En los últimos cinco minutos se lastimó la mano. ¿Por qué siguió jugando? | You hurt your hand in the last five minutes. Why did you keep playing? |
 | captain | 我 是=soy/am 队长 ， 要是 我 停 了 ， 队员 们 会=futuro/will 紧张 。 | Soy la capitana: si yo paraba, las demás se iban a poner nerviosas. | I’m the captain. If I’d stopped, my teammates would have gotten nervous. |
-| reporter | 你 想 对=a/to 今天 来 加油 的 球迷 说 什么 ？ | ¿Qué les quiere decir a los aficionados que vinieron a apoyarlas? | What would you like to say to the fans who came to cheer today? |
-| captain | 谢谢 大家 ！ 有 一=un/a 位 老 爷爷 ， 我们 输 的 时候 ， 他 加油 的 声音 比 赢 的 时候 还 大 。 | ¡Gracias a todos! Había un abuelo que, cuando íbamos perdiendo, nos animaba más fuerte que cuando ganábamos. | Thank you all! There was one old man who cheered even louder when we were losing than when we were winning. |
+| reporter | 你 想 对=a/to 今天 来 加油 的 球迷 说=decir/say 什么 ？ | ¿Qué les quiere decir a los aficionados que vinieron a apoyarlas? | What would you like to say to the fans who came to cheer today? |
+| captain | 谢谢 大家 ！ 有=haber/there_is 一=un/a 位 老 爷爷 ， 我们 输 的 时候 ， 他 加油 的 声音 比 赢 的 时候 还=aún_más/even 大 。 | ¡Gracias a todos! Había un abuelo que, cuando íbamos perdiendo, nos animaba más fuerte que cuando ganábamos. | Thank you all! There was one old man who cheered even louder when we were losing than when we were winning. |
 | reporter | 那 位 是=es/is …… | ¿Y ese señor es…? | And he is…? |
-| captain | 我 爷爷 ， 他 看 不 懂 排球 。 | Mi abuelo. No entiende nada de voleibol. | My grandpa. He doesn’t understand volleyball at all. |
+| captain | 我 爷爷 ， 他 看=ver/watch 不 懂 排球 。 | Mi abuelo. No entiende nada de voleibol. | My grandpa. He doesn’t understand volleyball at all. |
 
 ## text fans-of-the-worst-team
 
@@ -270,10 +270,10 @@ You 打 it, like tennis and volleyball. In China people play it in almost every 
 | --- | --- | --- |
 | 我们 市 的 足球 队 很 有名 ： 三 年 没 赢·过 一=un/a 场 比赛 。 | El equipo de fútbol de mi ciudad es famoso: lleva tres años sin ganar un partido. | Our city’s soccer team is famous. It hasn’t won a match in three years. |
 | 可是 每 场 比赛 ， 都 有=hay/there_is 六 千 多=más/more 球迷 去 观看 。 | Pero a cada partido van más de seis mil aficionados. | Yet over six thousand fans turn up for every match. |
-| 有=hay/there_is 人=gente/people 问 我 爸爸 ： “ 你们 队 老 输 ， 你 怎么=por_qué/how_come 还=todavía/still 去 ？ ” | Alguien le preguntó a mi papá: «Si siempre pierden, ¿para qué sigues yendo?». | Someone asked my dad, “Your team always loses. Why do you still go?” |
-| 爸爸 说 ： “ 赢 的 时候 ， 谁 都 会=sabe/can 加油 。 输 的 时候 ， 他们 才 需要 我 。 ” | «Cuando ganan, cualquiera los anima —contestó—. Cuando pierden es cuando me necesitan». | “Anyone can cheer when they’re winning,” he said. “It’s when they’re losing that they need me.” |
+| 有=hay/there_is 人=gente/people 问 我 爸爸 ： “ 你们 队 老=siempre/always 输 ， 你 怎么=por_qué/how_come 还=todavía/still 去 ？ ” | Alguien le preguntó a mi papá: «Si siempre pierden, ¿para qué sigues yendo?». | Someone asked my dad, “Your team always loses. Why do you still go?” |
+| 爸爸 说=decir/say ： “ 赢 的 时候 ， 谁 都=todos/everyone 会=sabe/can 加油 。 输 的 时候 ， 他们 才 需要 我 。 ” | «Cuando ganan, cualquiera los anima —contestó—. Cuando pierden es cuando me necesitan». | “Anyone can cheer when they’re winning,” he said. “It’s when they’re losing that they need me.” |
 | 上=pasado/last 个 星期天 ， 他们 终于 赢 了 ， 一 比 零 。 可惜 那 天 爸爸 感冒 了 ， 没 去 。 | El domingo pasado por fin ganaron, uno a cero. Lástima que ese día mi papá estaba resfriado y no fue. | Last Sunday they finally won, one to nothing. Too bad Dad had a cold that day and didn’t go. |
-| 他 说 下=próximo/next 场 还=todavía/still 不 去 ， 因为 他 怕 影响 他们 。 | Dice que al próximo tampoco va, no vaya a ser que les traiga mala suerte. | He says he’s skipping the next one too, in case he jinxes them. |
+| 他 说=decir/say 下=próximo/next 场 还=todavía/still 不 去 ， 因为 他 怕 影响 他们 。 | Dice que al próximo tampoco va, no vaya a ser que les traiga mala suerte. | He says he’s skipping the next one too, in case he jinxes them. |
 
 ## text the-youngest-player
 
@@ -282,8 +282,8 @@ You 打 it, like tennis and volleyball. In China people play it in almost every 
 
 | text | es | en |
 | --- | --- | --- |
-| 昨天 的 乒乓球 比赛 一共 有=hay/there_is 九·十 名 运动员 参赛 ， 年龄 最 小 的 才 十 岁 。 | En el torneo de tenis de mesa de ayer compitieron noventa jugadores; la más joven tiene apenas diez años. | Ninety players competed in yesterday’s ping-pong tournament. The youngest is only ten. |
-| 她 个子 矮 ， 站 在=en/at 桌子 后面 ， 只2 能=puede/can 看见 半 张 脸 。 | Es tan bajita que detrás de la mesa solo se le ve media cara. | She’s so short that only half her face shows above the table. |
-| 可是 ， 她 一=un/a 场 接·着 一=un/a 场 地2 赢 ， 获得 了 第 三 名 ， 得 的 奖 比 她 的 头 还 大 。 | Pero fue ganando partido tras partido y quedó en tercer lugar: el premio era más grande que su cabeza. | But she won match after match and finished third. Her trophy was bigger than her head. |
-| 教练 说 ， 她 最 优秀 的 地方 不 是=es/is 力气 ， 是=es/is 冷静 。 | Su entrenadora dice que lo mejor que tiene no es la fuerza, sino la calma. | Her coach says her greatest strength isn’t power, but staying calm. |
-| 比赛 以后 ， 有=hay/there_is 人=gente/people 问 她 想 要 什么 礼物 。 她 说 ： “ 一 张 矮 一点儿 的 桌子 。 ” | Al terminar le preguntaron qué quería de regalo. «Una mesa más bajita», contestó. | Afterward, someone asked what she wanted as a gift. “A shorter table,” she said. |
+| 昨天 的 乒乓球 比赛=competencia/competition 一共 有=hay/there_is 九·十 名 运动员 参赛 ， 年龄 最 小 的 才=apenas/only 十 岁 。 | En el torneo de tenis de mesa de ayer compitieron noventa jugadores; la más joven tiene apenas diez años. | Ninety players competed in yesterday’s ping-pong tournament. The youngest is only ten. |
+| 她 个子 矮 ， 站2 在=en/at 桌子 后面 ， 只2 能=puede/can 看见 半=medio/half 张2 脸 。 | Es tan bajita que detrás de la mesa solo se le ve media cara. | She’s so short that only half her face shows above the table. |
+| 可是 ， 她 一=un/a 场 接着=tras/after 一=un/a 场 地 赢 ， 获得 了=completado/completed 第 三 名=puesto/place ， 得3=ganar/win 的 奖 比 她 的 头 还=aún_más/even 大 。 | Pero fue ganando partido tras partido y quedó en tercer lugar: el premio era más grande que su cabeza. | But she won match after match and finished third. Her trophy was bigger than her head. |
+| 教练 说=decir/say ， 她 最 优秀 的 地方 不 是=es/is 力气 ， 是=es/is 冷静 。 | Su entrenadora dice que lo mejor que tiene no es la fuerza, sino la calma. | Her coach says her greatest strength isn’t power, but staying calm. |
+| 比赛 以后 ， 有=hay/there_is 人=gente/people 问 她 想 要 什么 礼物 。 她 说=decir/say ： “ 一 张2 矮 一点儿 的 桌子 。 ” | Al terminar le preguntaron qué quería de regalo. «Una mesa más bajita», contestó. | Afterward, someone asked what she wanted as a gift. “A shorter table,” she said. |

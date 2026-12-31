@@ -88,9 +88,9 @@ They say that something is about to happen, and 了 closes the sentence. If you 
 | text | es | en |
 | --- | --- | --- |
 | 快要 下雨 了 ， 别 出门 。 | Está por llover, no salgas. | It is about to rain. Don’t go out. |
-| 地铁 快=por/about_to 到=llegar/arrive 站 [了/着/过]=ya/now 。 | El metro está por llegar a la estación. | The subway is about to reach the station. |
+| 地铁 快=por/about_to 到=llegar/arrive 站=estación/station [了/着/过]=ya/now 。 | El metro está por llegar a la estación. | The subway is about to reach the station. |
 | 火车 十 点 就=a_punto/about·要=de/to 开=salir/leave 了 ！ | ¡El tren sale a las diez! | The train is leaving at ten! |
-| 要=va_a/going_to 上课 了 ， 快=rápido/quickly 走 ！ | Ya va a empezar la clase, ¡rápido! | Class is about to start, hurry! |
+| 要=va_a/going_to 上课 了 ， 快=rápido/quickly 走=vamos/let’s_go ！ | Ya va a empezar la clase, ¡rápido! | Class is about to start, hurry! |
 
 ## rule already-dou
 
@@ -108,7 +108,7 @@ With a time, an age or an amount, 都…了 says “already” with surprise or 
 | text | es | en |
 | --- | --- | --- |
 | [都/就/还]=ya/already 十·一 点 了 ， 快=rápido/quickly 去 睡觉 吧 ！ | ¡Ya son las once, vete a dormir! | It is already eleven. Hurry up and go to bed! |
-| 他 都=ya/already 六·十 岁 了 ， 每 天 还=todavía/still 踢 足球 ！ | ¡Ya tiene sesenta años y todavía juega al fútbol todos los días! | He is already sixty, and he still plays soccer every day! |
+| 他 都=ya/already 六·十 岁 了 ， 每 天 还=todavía/still 踢=jugar/play 足球 ！ | ¡Ya tiene sesenta años y todavía juega al fútbol todos los días! | He is already sixty, and he still plays soccer every day! |
 
 ## rule still-hai
 
@@ -174,10 +174,10 @@ With a time, an age or an amount, 都…了 says “already” with surprise or 
 | --- | --- | --- | --- |
 | mali | 大卫 ， 电影 七 点 就=a_punto/about·要=de/to 开始 了 ， 你 在=estás/are 哪儿 ？ | David, la película empieza a las siete, ¿dónde estás? | David, the movie starts at seven. Where are you? |
 | dawei | 我 已经 在=estoy/am 路上 了 。 | Ya voy en camino. | I am already on my way. |
-| mali | 在=en/on 路上 ？ 是=es/is 在=estás/are 车 上 还是 在=estás/are 家=casa/home 里 ？ | ¿En camino? ¿Estás en el auto o en tu casa? | On your way? Are you in a car or at home? |
-| dawei | 在=estoy/am 家=casa/home 门口 …… 现在 就 出门 ！ | En la puerta de mi casa… ¡Salgo ahora mismo! | At my front door… I am leaving right now! |
+| mali | 在=en/on 路上 ？ 是=es/is 在=estás/are 车 上=en/on 还是 在=estás/are 家=casa/home 里 ？ | ¿En camino? ¿Estás en el auto o en tu casa? | On your way? Are you in a car or at home? |
+| dawei | 在=estoy/am 家=casa/home 门口 …… 现在 就=enseguida/right_away 出门 ！ | En la puerta de mi casa… ¡Salgo ahora mismo! | At my front door… I am leaving right now! |
 | mali | 都=ya/already 六 点 二·十 了 ！ 你 坐=vienes_en/taking 地铁 还是 打车 ？ | ¡Ya son las seis y veinte! ¿Vienes en metro o en taxi? | It is already twenty past six! Are you taking the subway or a taxi? |
-| dawei | 打车 吧 ， 地铁 站 离 我 家=casa/home 有点儿 远 。 | En taxi, el metro me queda un poco lejos. | A taxi. The subway station is a little far from my home. |
+| dawei | 打车 吧 ， 地铁 站=estación/station 离 我 家=casa/home 有点儿 远 。 | En taxi, el metro me queda un poco lejos. | A taxi. The subway station is a little far from my home. |
 | mali | 现在 路上=en_la_calle/on_the_road 车=autos/cars 太 多 了=énfasis/emphasis ， 你 还是=mejor/better 坐=ven_en/take 地铁 吧 。 | A esta hora hay demasiados autos, mejor ven en metro. | There is too much traffic right now. You had better take the subway. |
 | dawei | 好 ， 你 等 我=me/me 一会儿 ！ | Bueno, ¡espérame un rato! | OK, wait for me a little while! |
 
@@ -193,7 +193,7 @@ With a time, an age or an amount, 都…了 says “already” with surprise or 
 | anna | 一=una/an 个 小时 ？ 您 不 累 吗 ？ | ¿Una hora? ¿No se cansa? | An hour? Don’t you get tired? |
 | wang | 不 累 ， 路上 我 可以 想想 今天 的 课 。 | No, por el camino puedo pensar en la clase de hoy. | No, on the way I can think about the day’s class. |
 | anna | 那=entonces/then 今天 您 是=es/is 走路 还是 坐=en/on 地铁 ？ | ¿Y hoy vino a pie o en metro? | So did you walk or take the subway today? |
-| wang | 今天 我 打车 ！ 你 看 ， 都=ya/already 八 点 了 ， 快要 上课 了 。 | ¡Hoy tomé un taxi! Mira, ya son las ocho y la clase está por empezar. | I took a taxi today! Look, it is already eight, and class is about to start. |
+| wang | 今天 我 打车 ！ 你 看=mira/look ， 都=ya/already 八 点 了 ， 快要 上课 了 。 | ¡Hoy tomé un taxi! Mira, ya son las ocho y la clase está por empezar. | I took a taxi today! Look, it is already eight, and class is about to start. |
 
 ## dialogue taxi-messages
 

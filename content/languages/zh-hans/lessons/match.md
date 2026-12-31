@@ -56,8 +56,8 @@ Between two numbers, 比 is the “to” in a score: 三比二, “three to two�
 | --- | --- | --- |
 | 现在 几=qué/what 比=a/to 几=qué/what ？ | ¿Cómo van? | What’s the score? |
 | 最后=final/final 得分=marcador/score 是=fue/was 三 [比/和/离]=a/to 二 。 | El marcador final fue de tres a dos. | The final score was three to two. |
-| 她 一=una/one 个 人=personas/people 就 得3·了=completado/completed 二·十 分=puntos/points 。 | Ella sola anotó veinte puntos. | She scored twenty points all by herself. |
-| 他 跑 得 快 ， 可是 很 少 得分 。 | Corre rápido, pero casi nunca anota. | He runs fast, but he rarely scores. |
+| 她 一=una/one 个 人=personas/people 就=ya/already 得3=anotar/score·了=completado/completed 二·十 分=puntos/points 。 | Ella sola anotó veinte puntos. | She scored twenty points all by herself. |
+| 他 跑 得 快 ， 可是 很 少=raras_veces/rarely 得分 。 | Corre rápido, pero casi nunca anota. | He runs fast, but he rarely scores. |
 
 ## rule join-in
 
@@ -75,7 +75,7 @@ It is followed by the activity: a match, a meeting, an exam. It is not used with
 | text | es | en |
 | --- | --- | --- |
 | 你 [参加/帮助/介绍] 运动会 吗 ？ | ¿Vas a participar en la jornada deportiva? | Are you taking part in the sports day? |
-| 有=hay/there_is 五·十 多=y_pico/plus 个 学生 参加·了=completado/completed 跑步 比赛 。 | Más de cincuenta estudiantes participaron en la carrera. | More than fifty students took part in the race. |
+| 有=hay/there_is 五·十 多=y_pico/plus 个 学生 参加·了=completado/completed 跑步 比赛=competencia/competition 。 | Más de cincuenta estudiantes participaron en la carrera. | More than fifty students took part in the race. |
 
 ## rule almost-all
 
@@ -93,7 +93,7 @@ It is followed by the activity: a match, a meeting, an exam. It is not used with
 | text | es | en |
 | --- | --- | --- |
 | 他 [几乎/刚刚/马上] 每 天 都 去 打 羽毛球 。 | Va a jugar bádminton casi todos los días. | He plays badminton almost every day. |
-| 我 对=en/in 体育 不 感兴趣 ， 几乎 不 看 比赛 。 | No me interesan los deportes, casi no veo partidos. | I’m not interested in sports. I hardly ever watch matches. |
+| 我 对=en/in 体育 不 感兴趣 ， 几乎 不 看=ver/watch 比赛 。 | No me interesan los deportes, casi no veo partidos. | I’m not interested in sports. I hardly ever watch matches. |
 
 ## rule its-just-that
 
@@ -129,8 +129,8 @@ Games played with the hands or a racket take 打: 打网球, 打羽毛球, 打�
 
 | text | es | en |
 | --- | --- | --- |
-| 星期·天 我们 去 打 [网球/足球/游泳] 吧 ， 我 知道 一=un/a 个 不错 的 球场 。 | Vamos a jugar tenis el domingo, conozco una buena cancha. | Let’s play tennis on Sunday. I know a good court. |
-| 姐姐 从小 就 打 排球 ， 跳=saltar/jump 得 特别 高 。 | Mi hermana juega voleibol desde niña y salta altísimo. | My sister has played volleyball since she was little. She jumps really high. |
+| 星期天 我们 去 打 [网球/足球/游泳] 吧 ， 我 知道 一=un/a 个 不错 的 球场 。 | Vamos a jugar tenis el domingo, conozco una buena cancha. | Let’s play tennis on Sunday. I know a good court. |
+| 姐姐 从小 就=ya/already 打 排球 ， 跳=saltar/jump 得 特别 高 。 | Mi hermana juega voleibol desde niña y salta altísimo. | My sister has played volleyball since she was little. She jumps really high. |
 
 ## rule where-we-play
 
@@ -148,8 +148,8 @@ Games played with the hands or a racket take 打: 打网球, 打羽毛球, 打�
 | text | es | en |
 | --- | --- | --- |
 | 下午 有=hay/there_is [体育/身高/得分] 课 ， 别 忘·了=completado/completed 换 鞋 。 | En la tarde hay educación física, no olvides cambiarte los zapatos. | We have PE this afternoon. Don’t forget to change your shoes. |
-| 下 雨 了 ， [球场/盘子/生日] 上 一 个 人=personas/people 都=ni/even 没有 。 | Está lloviendo y no hay nadie en la cancha. | It’s raining, and there’s no one on the court. |
-| 学校 的 体育馆 周末 也 开 门 。 | El gimnasio de la escuela también abre los fines de semana. | The school gym is open on weekends too. |
+| 下=caer/fall 雨 了 ， [球场/盘子/生日] 上=en/on 一 个 人=personas/people 都=ni/even 没有=no_haber/there_is_no 。 | Está lloviendo y no hay nadie en la cancha. | It’s raining, and there’s no one on the court. |
+| 学校 的 体育馆 周末 也 开=abrir/open 门 。 | El gimnasio de la escuela también abre los fines de semana. | The school gym is open on weekends too. |
 
 ## rule athletes-and-stars
 
@@ -184,7 +184,7 @@ Games played with the hands or a racket take 打: 打网球, 打羽毛球, 打�
 
 | text | es | en |
 | --- | --- | --- |
-| 运动会 上 ， 李明 参加 跳=salto/jump·高=de_altura/high ， 大卫 参加 跳=salto/jump·远=de_longitud/long 。 | En la jornada, Li Ming compite en salto de altura y David, en salto de longitud. | On sports day, Li Ming is doing the high jump and David the long jump. |
+| 运动会 上=en/at ， 李明 参加 跳=salto/jump·高=de_altura/high ， 大卫 参加 跳=salto/jump·远=de_longitud/long 。 | En la jornada, Li Ming compite en salto de altura y David, en salto de longitud. | On sports day, Li Ming is doing the high jump and David the long jump. |
 | 谁 [跳/画/刮]=saltar/jump 得 最 远 ？ | ¿Quién salta más lejos? | Who can jump the farthest? |
 
 ## dialogue nine-nil
@@ -197,11 +197,11 @@ Games played with the hands or a racket take 打: 打网球, 打羽毛球, 打�
 | mali | 大卫 ， 你 在=estás/are 跟 张 爷爷 打 羽毛球 啊 ？ 几=qué/what 比=a/to 几=qué/what 了 ？ | David, ¿estás jugando bádminton con el abuelo Zhang? ¿Cómo van? | David, are you playing badminton with Grandpa Zhang? What’s the score? |
 | dawei | 九 比=a/to 零 。 | Nueve a cero. | Nine to zero. |
 | mali | 你 得3·了=completado/completed 九 分=puntos/points ？ 真 不错 ！ | ¿Llevas nueve puntos? ¡Muy bien! | You’ve got nine points? Not bad! |
-| dawei | …… 九 分=puntos/points 是=énfasis/emphasis 他 得3 的=énfasis/emphasis 。 | … Los nueve son de él. | … The nine points are his. |
+| dawei | …… 九 分=puntos/points 是=énfasis/emphasis 他 得3=anotar/score 的=énfasis/emphasis 。 | … Los nueve son de él. | … The nine points are his. |
 | zhang | 大卫 跑 得 很 快 ， 只是=solo_que/just 方向 不 对 。 | David corre muy rápido, solo que hacia el otro lado. | David runs very fast. It’s just in the wrong direction. |
 | dawei | 张 爷爷 ， 您 打 羽毛球 多=cuánto/how 久 了 ？ | Abuelo Zhang, ¿cuánto lleva jugando? | Grandpa Zhang, how long have you been playing badminton? |
 | zhang | 才=apenas/only 五·十 年 。 年轻 的 时候 ， 我 是=fue/was 运动员 。 | Apenas cincuenta años. De joven fui deportista. | Only fifty years. I was an athlete when I was young. |
-| dawei | 您 怎么=por_qué/how_come 不 早=antes/sooner 说 啊 ！ | ¡Me lo hubiera dicho antes! | Why didn’t you say so sooner! |
+| dawei | 您 怎么=por_qué/how_come 不 早=antes/sooner 说=decir/say 啊 ！ | ¡Me lo hubiera dicho antes! | Why didn’t you say so sooner! |
 
 ## dialogue who-wants-to-run
 
@@ -211,7 +211,7 @@ Games played with the hands or a racket take 打: 打网球, 打羽毛球, 打�
 | who | text | es | en |
 | --- | --- | --- | --- |
 | wang | 下=próxima/next 个 星期 有=hay/there_is 运动会 ， 谁 想=quiere/wants_to 参加 ？ | La próxima semana es la jornada deportiva, ¿quién quiere participar? | Sports day is next week. Who wants to take part? |
-| anna | 老师 ， 我 参加 网球 比赛 。 | Profesora, yo me apunto al tenis. | Professor, I’ll play tennis. |
+| anna | 老师 ， 我 参加 网球 比赛=competencia/competition 。 | Profesora, yo me apunto al tenis. | Professor, I’ll play tennis. |
 | mali | 我 想=quiero/want_to 跑步 ， 五·千 米 。 | Yo quiero correr cinco mil metros. | I’d like to run five thousand meters. |
 | wang | 太 好 了=énfasis/emphasis ！ 大卫 ， 你 身高 多少 ？ | ¡Muy bien! David, ¿cuánto mides? | Great! David, how tall are you? |
 | dawei | 一 米 八 五 。 | Uno ochenta y cinco. | One meter eighty-five. |
@@ -228,7 +228,7 @@ Games played with the hands or a racket take 打: 打网球, 打羽毛球, 打�
 | 上=pasado/last 个 星期·六 ， 我们=nuestra/our 学校 开=celebrar/hold 运动会 ， 三·百 多=y_pico/plus 个 学生 参加 。 | El sábado pasado se celebró la jornada deportiva de nuestra escuela, con más de trescientos estudiantes. | Our school held its sports day last Saturday, with more than three hundred students taking part. |
 | 体育馆 里 的=de/of 女生 排球 比赛 最 好看 ， 打·了=completado/completed 两 个 小时 才 结束 。 | El partido más emocionante fue el de voleibol femenino en el gimnasio, que duró dos horas. | The best match was the women’s volleyball in the gym, which lasted two hours. |
 | 留学生 大卫 参加·了=completado/completed 跳=salto/jump·高=de_altura/high ， 他 跳=saltar/jump·了=completado/completed 一 米 二 。 | El estudiante extranjero David compitió en salto de altura y saltó un metro veinte. | International student David did the high jump and cleared one meter twenty. |
-| 虽然 得分=puntuación/score 不 高 ， 可是 大家 都 记·住=bien/firmly 了=completado/completed 他=lo/him ： 他=su/his 的 鞋 飞·到=a/to 了=completado/completed 老师 的 桌子 上 。 | Aunque su puntuación fue baja, nadie lo olvidará: su zapato fue a dar a la mesa de los profesores. | His score wasn’t high, but no one will forget him: his shoe landed on the teachers’ table. |
+| 虽然 得分=puntuación/score 不 高 ， 可是 大家 都 记=memorizar/remember·住=bien/firmly 了=completado/completed 他=lo/him ： 他=su/his 的 鞋 飞·到=a/to 了=completado/completed 老师 的 桌子 上 。 | Aunque su puntuación fue baja, nadie lo olvidará: su zapato fue a dar a la mesa de los profesores. | His score wasn’t high, but no one will forget him: his shoe landed on the teachers’ table. |
 
 ## text the-last-runner
 
@@ -237,7 +237,7 @@ Games played with the hands or a racket take 打: 打网球, 打羽毛球, 打�
 
 | text | es | en |
 | --- | --- | --- |
-| 我 跑·了=completado/completed 五·千 米 ， 跑 得 很 慢 ， 是=fue/was 最后 一=una/one 个 。 | Corrí los cinco mil metros muy despacio y me quedé en último lugar. | I ran the five thousand meters very slowly and was in last place. |
+| 我 跑·了=completado/completed 五·千 米 ， 跑 得 很 慢 ， 是=fue/was 最后=último/last 一=una/one 个 。 | Corrí los cinco mil metros muy despacio y me quedé en último lugar. | I ran the five thousand meters very slowly and was in last place. |
 | 别人 都 跑·完 了 ， 几乎 只2 有=hay/there_is 我 一=una/one 个 人=persona/person 还=todavía/still 在=estoy/am 跑 。 | Todos los demás habían terminado y casi la única que seguía corriendo era yo. | Everyone else had finished, and I was almost the only one still running. |
 | 我 正 想=pensar/think “ 别 跑 了=ya/anymore 吧 ” ， 突然 听见 有=hay/there_is 人=alguien/someone 叫=llamar/call 我=mi/my 的 名字 。 | Estaba pensando «mejor ya no corro» cuando de repente oí mi nombre. | I was just thinking, “Maybe I should stop,” when I suddenly heard someone call my name. |
 | 是=fue/was 安娜 、 大卫 和 李明 ， 他们 都 过来 跟 我 一起 跑 ！ | Eran Anna, David y Li Ming, ¡que venían a correr conmigo! | It was Anna, David and Li Ming, coming over to run with me! |

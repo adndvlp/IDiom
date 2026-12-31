@@ -98,7 +98,7 @@ Chinese puts a measure word between the amount and the noun. 个 works for almos
 
 | text | es | en |
 | --- | --- | --- |
-| 李明 家 有=hay/has 几 口 人 ？ | ¿Cuántos son en la familia de Li Ming? | How many people are in Li Ming’s family? |
+| 李明 家 有=hay/has 几 口=miembro/member 人 ？ | ¿Cuántos son en la familia de Li Ming? | How many people are in Li Ming’s family? |
 | 你 有=tienes 几 [个/的/和] 姐姐 ？ | ¿Cuántas hermanas mayores tienes? | How many older sisters do you have? |
 
 ## rule and-he
@@ -130,7 +130,7 @@ Chinese puts a measure word between the amount and the noun. 个 works for almos
 | mali | 这=esta/this 是=es/is 我=mi/my 姐姐 。 | Es mi hermana mayor. | This is my older sister. |
 | dawei | 那 是=es/is 你=tu/your 哥哥 吗 ？ | ¿Ese es tu hermano mayor? | Is that your older brother? |
 | mali | 不 是=es/is ， 那 是=es/is 我=mi/my 弟弟 。 我 没有=no_tengo/don’t_have 哥哥 。 | No, es mi hermano menor. No tengo hermanos mayores. | No, that is my younger brother. I do not have an older brother. |
-| dawei | 你=tu/your 家 有=hay/has 几 口 人 ？ | ¿Cuántos son en tu familia? | How many people are in your family? |
+| dawei | 你=tu/your 家 有=hay/has 几 口=miembro/member 人 ？ | ¿Cuántos son en tu familia? | How many people are in your family? |
 | mali | 爸爸 、 妈妈 、 姐姐 、 弟弟 和 我 。 | Mi papá, mi mamá, mi hermana, mi hermano y yo. | Dad, mom, my sister, my brother and me. |
 | dawei | 你=tu/your 的 家人 也 会=saben/can 说 汉语 吗 ？ | ¿Tu familia también sabe hablar chino? | Can your family speak Chinese too? |
 | mali | 他们 不 会=saben/can 。 | No, no saben. | No, they cannot. |

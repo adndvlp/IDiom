@@ -131,8 +131,8 @@ Before the sentence it means “in the end”, and it closes a series with 先 a
 
 | text | es | en |
 | --- | --- | --- |
-| 开·了=completado/completed 三 次=veces/times 会2 ， [最后/平时/以上] 大家 都 同意 了 。 | Hubo tres reuniones y al final todos estuvieron de acuerdo. | We had three meetings, and in the end everyone agreed. |
-| 她 是=fue/was 最后 一=una/one 个 到 的=énfasis/emphasis 。 | Fue la última en llegar. | She was the last to arrive. |
+| 开=tener/hold·了=completado/completed 三 次=veces/times 会2 ， [最后/平时/以上] 大家 都 同意 了 。 | Hubo tres reuniones y al final todos estuvieron de acuerdo. | We had three meetings, and in the end everyone agreed. |
+| 她 是=fue/was 最后=último/last 一=una/one 个 到 的=énfasis/emphasis 。 | Fue la última en llegar. | She was the last to arrive. |
 
 ## rule on-and-off
 
@@ -150,7 +150,7 @@ They are for phones, computers and other devices. For the light, use 开灯 and 
 | text | es | en |
 | --- | --- | --- |
 | 开会 的 时候 请 [关机/关心/开学] 。 | Apaguen el celular durante la reunión, por favor. | Please turn off your phones during the meeting. |
-| 他 关机 了 ， 我 晚上 再 打=llamar/call 吧 。 | Tiene el celular apagado, llamaré otra vez en la noche. | His phone is off. I’ll call again this evening. |
+| 他 关机 了 ， 我 晚上 再=luego/then 打=llamar/call 吧 。 | Tiene el celular apagado, llamaré otra vez en la noche. | His phone is off. I’ll call again this evening. |
 | 我=mi/my 的 电脑 开机 要=tomar/take 十 分钟=minutos/minutes ！ | ¡Mi computadora tarda diez minutos en encender! | My computer takes ten minutes to start up! |
 
 ## rule rooms-with-shi
@@ -204,8 +204,8 @@ It is a list of people. Someone on it is 在名单上.
 
 | text | es | en |
 | --- | --- | --- |
-| 你 看 一下=un_momento/briefly [名单/太阳/地图] ， 上面 有=hay/there_is 你=tu/your 的 名字 吗 ？ | Mira la lista, ¿está tu nombre? | Check the list. Is your name on it? |
-| 请 把 名字 写·在=en/at 名单 上 。 | Escriban su nombre en la lista, por favor. | Please write your name on the list. |
+| 你 看=mirar/look_at 一下=un_momento/briefly [名单/太阳/地图] ， 上面 有=hay/there_is 你=tu/your 的 名字 吗 ？ | Mira la lista, ¿está tu nombre? | Check the list. Is your name on it? |
+| 请 把 名字 写·在=en/at 名单 上=en/on 。 | Escriban su nombre en la lista, por favor. | Please write your name on the list. |
 
 ## dialogue wrong-mailbox
 
@@ -216,7 +216,7 @@ It is a list of people. Someone on it is 在名单上.
 | --- | --- | --- | --- |
 | manager | 李明 ， 我 要=pedir/ask_for 的=que/that 名单 呢=ahora/now ？ | Li Ming, ¿y la lista que te pedí? | Li Ming, where’s the list I asked for? |
 | liming | 昨天 晚上 就=ya/already 发·给=a/to 您 了 。 您 没 收到 吗 ？ | Se la mandé anoche. ¿No le llegó? | I sent it to you last night. Didn’t you get it? |
-| manager | 没有 啊 。 你 发·到=a/to 哪个 邮箱 了 ？ | No. ¿A qué dirección la mandaste? | No. Which address did you send it to? |
+| manager | 没有=no/not 啊 。 你 发·到=a/to 哪个 邮箱 了 ？ | No. ¿A qué dirección la mandaste? | No. Which address did you send it to? |
 | liming | 我 看=a_ver/see 一下=un_momento/briefly …… 对不起 ， 我 发·给=a/to 我 妈妈 了 ！ | A ver… ¡Perdón, se la mandé a mi mamá! | Let me see… Sorry, I sent it to my mom! |
 | manager | 没事 ， 再 发 一 次=veces/times 。 你 妈妈 回=contestar/reply 邮件 了 吗 ？ | No pasa nada, mándala otra vez. ¿Y te contestó tu mamá? | No problem, send it again. Did your mom reply? |
 | liming | 回=contestar/reply 了 。 她 说=dice/says ： “ 收到 。 第-三=tercer/third 个 名字 写·错 了 。 ” | Sí. Dice: «Recibido. El tercer nombre está mal escrito». | She did. She says, “Got it. The third name is misspelled.” |
@@ -229,9 +229,9 @@ It is a list of people. Someone on it is 在名单上.
 | who | text | es | en |
 | --- | --- | --- | --- |
 | manager | 大家 都 到 了 ， 开会 吧 。 今天 只2 有=hay/there_is 一=una/a 件=asunto/matter 事 ： 周末 几=qué/what 点 关 门 ？ | Ya estamos todos, empecemos. Hoy hay un solo asunto: ¿a qué hora cerramos los fines de semana? | Everyone’s here, so let’s start. There’s only one item today: what time do we close on weekends? |
-| clerk | 现在 是=son/are 九 点 。 其实 八 点 以后 就 没有 客人 了=ya/anymore 。 | Ahora, a las nueve. En realidad, después de las ocho ya no viene nadie. | At nine now. Actually, there are no customers after eight. |
+| clerk | 现在 是=son/are 九 点 。 其实 八 点 以后 就=ya/already 没有=no_haber/there_is_no 客人 了=ya/anymore 。 | Ahora, a las nueve. En realidad, después de las ocho ya no viene nadie. | At nine now. Actually, there are no customers after eight. |
 | liming | 可是 有些 客人 下班 以后 才 有=tiene/has 时间 来 。 | Pero algunos clientes solo pueden venir al salir del trabajo. | But some customers only have time to come after work. |
-| manager | 你们 说 得 都 对 。 八 点 半 ， 怎么样 ？ | Los dos tienen razón. ¿Qué tal a las ocho y media? | You’re both right. How about half past eight? |
+| manager | 你们 说=decir/say 得 都 对 。 八 点 半 ， 怎么样 ？ | Los dos tienen razón. ¿Qué tal a las ocho y media? | You’re both right. How about half past eight? |
 | clerk | 行 。 会2 结束 了 吗 ？ | Bien. ¿Ya terminó la reunión? | OK. Is the meeting over? |
 | manager | 结束 了 。 一共 五 分钟=minutos/minutes ！ | Terminó. ¡Cinco minutos en total! | It is. Five minutes altogether! |
 | liming | 经理 ， 我 最 喜欢 跟 您 开会 ！ | Jefe, ¡me encantan las reuniones con usted! | Boss, I love having meetings with you! |
@@ -243,7 +243,7 @@ It is a list of people. Someone on it is 在名单上.
 
 | text | es | en |
 | --- | --- | --- |
-| 时间 ： 星期·四 下午 三 点 到=a/to 四 点 半 。 地点 ： 二 楼 会议·室 。 | Hora: jueves, de tres a cuatro y media de la tarde. Lugar: sala de reuniones del segundo piso. | Time: Thursday, three to half past four in the afternoon. Place: second-floor meeting room. |
+| 时间 ： 星期·四 下午 三 点 到=a/to 四 点 半 。 地点 ： 二 楼=piso/floor 会议·室 。 | Hora: jueves, de tres a cuatro y media de la tarde. Lugar: sala de reuniones del segundo piso. | Time: Thursday, three to half past four in the afternoon. Place: second-floor meeting room. |
 | 谁 要=tener_que/have_to 来 ， 请 看 下面 的 名单 。 | Las personas convocadas están en la lista de abajo. | See the list below for who needs to come. |
 | 开会 以前 请 关机 ， 结束 以后 再=luego/then 开机 。 | Apaguen el celular antes de empezar y enciéndanlo al terminar. | Please turn off your phones before the meeting and turn them on again after it ends. |
 | 不 能=puedo/can 来 的=que/who 同事 ， 请 今天 给=a/to 我 发 邮件 。 刘 经理 | Quien no pueda venir, que me mande hoy un correo. Gerente Liu | If you can’t come, please email me today. Mr. Liu |
@@ -259,4 +259,4 @@ It is a list of people. Someone on it is 在名单上.
 | 星期·四 开会 ， 我 会=futuro/will 晚 到 十 分钟=minutos/minutes ， 因为 学校 三 点 才 下课 。 | El jueves llegaré diez minutos tarde a la reunión, porque mis clases terminan a las tres. | On Thursday I’ll be ten minutes late for the meeting, because my class doesn’t finish until three. |
 | 新 书 的=de/of 名字 我 都 写·好=listo/done 了 ， 跟 这 封 邮件 一起 发·给=a/to 您 。 | Ya tengo lista la relación de los libros nuevos. Se la mando con este correo. | I’ve finished listing the new books. I’m sending the list with this email. |
 | 最后 ， 还=además/also 有=hay/there_is 一=una/a 件=cosa/thing 小 事 ： 会议·室 的 空调 太 冷 ， 请 大家 多=más/more 穿 一点儿=un_poco/a_bit 。 | Por último, un detalle: el aire acondicionado de la sala enfría demasiado, traigan algo para abrigarse. | Finally, one small thing: the air conditioning in the meeting room is too cold, so please dress warmly. |
-| 这 次=veces/times 我 看·了=completado/completed 三 遍 才 发 ， 没 发·给=a/to 妈妈 。 李明 | Esta vez lo leí tres veces antes de mandarlo, y no se lo mandé a mi mamá. Li Ming | This time I read it three times before sending it, and I didn’t send it to my mom. Li Ming |
+| 这 次=veces/times 我 看=leer/read·了=completado/completed 三 遍 才 发 ， 没 发·给=a/to 妈妈 。 李明 | Esta vez lo leí tres veces antes de mandarlo, y no se lo mandé a mi mamá. Li Ming | This time I read it three times before sending it, and I didn’t send it to my mom. Li Ming |

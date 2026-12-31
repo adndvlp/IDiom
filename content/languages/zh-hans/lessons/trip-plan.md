@@ -57,7 +57,7 @@ It goes before what someone plans to do. It is also a noun: 有什么打算？, 
 | --- | --- | --- |
 | 放假 以后 你 [打算/觉得/同意] 做 什么 ？ | ¿Qué piensas hacer en las vacaciones? | What are you planning to do over the vacation? |
 | 这 个 周末 我 没有 什么=ningún/any 打算=plan/plans 。 | Este fin de semana no tengo planes. | I don’t have any plans this weekend. |
-| 后天 就 是=es/is 周末 了=ya/anymore ， 你 有=tiene/has 时间 吗 ？ | Pasado mañana ya es fin de semana, ¿tienes tiempo? | The weekend starts the day after tomorrow. Are you free? |
+| 后天 就=ya/already 是=es/is 周末 了=ya/anymore ， 你 有=tiene/has 时间 吗 ？ | Pasado mañana ya es fin de semana, ¿tienes tiempo? | The weekend starts the day after tomorrow. Are you free? |
 
 ## rule days-off
 
@@ -114,7 +114,7 @@ With a route, it means “straight ahead”: 一直走. With time, it means “n
 | text | es | en |
 | --- | --- | --- |
 | 一直=derecho/straight 走 ， 到 路口 再=luego/then 往 左 走 。 | Siga derecho y en la esquina doble a la izquierda. | Go straight ahead, then turn left at the corner. |
-| 昨天 下午 [一直/一定/一样] 在=estoy/am 下雨 。 | Ayer llovió toda la tarde. | It rained all afternoon yesterday. |
+| 昨天 下午 [一直/一定/一样] 在=está/is 下雨 。 | Ayer llovió toda la tarde. | It rained all afternoon yesterday. |
 | 从 去年 到=a/to 现在 ， 他 一直 住·在=en/at 北京 。 | Desde el año pasado vive en Beijing. | He’s been living in Beijing since last year. |
 
 ## rule they-say
@@ -151,8 +151,8 @@ In a question with 吗, or after 好像, these words mean “something”, “so
 | text | es | en |
 | --- | --- | --- |
 | 我 有点儿 饿 ， 有=hay/there_is [什么/哪儿/谁]=algo/something 吃 的=cosas/things 吗 ？ | Tengo un poco de hambre, ¿hay algo de comer? | I’m a bit hungry. Is there anything to eat? |
-| 这 个 周末 你 想=quieres/want_to 去 哪儿=algún_lugar/somewhere 玩 吗 ？ | ¿Quieres ir a algún lado este fin de semana? | Do you want to go somewhere this weekend? |
-| 外面 好像 有=hay/there_is 谁=alguien/someone 在=estoy/am 说话 。 | Parece que alguien está hablando afuera. | It sounds like someone is talking outside. |
+| 这 个 周末 你 想=quieres/want_to 去 哪儿=algún_lugar/somewhere 玩=divertirse/have_fun 吗 ？ | ¿Quieres ir a algún lado este fin de semana? | Do you want to go somewhere this weekend? |
+| 外面 好像 有=hay/there_is 谁=alguien/someone 在=está/is 说话 。 | Parece que alguien está hablando afuera. | It sounds like someone is talking outside. |
 
 ## rule fall-for
 
@@ -169,7 +169,7 @@ After these verbs, 上 marks the start of a feeling that lasts.
 
 | text | es | en |
 | --- | --- | --- |
-| 来 成都 第-一=primer/first 天 ， 她 就 爱·上=quedar_prendado/fall_for 了=completado/completed 这儿 的 菜 。 | Desde su primer día en Chengdu se enamoró de la comida. | She fell in love with the food on her very first day in Chengdu. |
+| 来 成都 第-一=primer/first 天 ， 她 就=ya/already 爱·上=quedar_prendado/fall_for 了=completado/completed 这儿 的 菜 。 | Desde su primer día en Chengdu se enamoró de la comida. | She fell in love with the food on her very first day in Chengdu. |
 | 他 最近 喜欢 [上/下/出]=tomar_gusto/take_to 了=completado/completed 骑 自行车 。 | Últimamente le ha tomado gusto a andar en bicicleta. | He’s recently taken to cycling. |
 
 ## rule city-names
@@ -189,7 +189,7 @@ After these verbs, 上 marks the start of a feeling that lasts.
 | --- | --- | --- |
 | 上海 是=es/is 一=una/a 个 很 大 的=de/of [城市/校园/房间] 。 | Shanghái es una ciudad muy grande. | Shanghai is a very big city. |
 | 成都·市 有=tiene/has 两·千 多=y_pico/plus 万 人=personas/people 。 | La ciudad de Chengdu tiene más de veinte millones de habitantes. | The city of Chengdu has more than twenty million people. |
-| 这 张2 地图 上 有=hay/there_are 北京·市 的 每 一=una/one 条 路 。 | En este mapa están todas las calles de la ciudad de Beijing. | This map shows every street in the city of Beijing. |
+| 这 张2 地图 上=en/on 有=hay/there_are 北京·市 的 每 一=una/one 条 路 。 | En este mapa están todas las calles de la ciudad de Beijing. | This map shows every street in the city of Beijing. |
 
 ## rule hotels-and-fame
 
@@ -206,7 +206,7 @@ After these verbs, 上 marks the start of a feeling that lasts.
 
 | text | es | en |
 | --- | --- | --- |
-| 你 看 地图 ， [宾馆/假期/周末] 就 在=está/is 地铁·站 旁边 。 | Mira el mapa, el hotel está justo al lado del metro. | Look at the map. The hotel is right next to the subway station. |
+| 你 看=leer/read 地图 ， [宾馆/假期/周末] 就 在=está/is 地铁·站=estación/station 旁边 。 | Mira el mapa, el hotel está justo al lado del metro. | Look at the map. The hotel is right next to the subway station. |
 | 那儿 最 [有名/满意/安全] 的 菜 是=es/is 什么 ？ | ¿Cuál es el platillo más famoso de ahí? | What’s the most famous dish there? |
 
 ## dialogue where-to-go
@@ -220,7 +220,7 @@ After these verbs, 上 marks the start of a feeling that lasts.
 | anna | 我 对=en/in 历史 感兴趣 ， 想=quiero/want_to 去 西安 。 | Me interesa la historia, quiero ir a Xi’an. | I’m interested in history, so I’d like to go to Xi’an. |
 | dawei | 我 对=en/in 历史 没有 兴趣 ， 对=en/in 吃 有=tengo/have 兴趣 。 | A mí la historia no me interesa. La comida, sí. | I’m not interested in history. I’m interested in eating. |
 | mali | 那=entonces/then 我们 去 成都 吧 ！ 听说 那儿 的 菜 特别 有名 ， 也 特别 辣 。 | ¡Entonces vamos a Chengdu! Dicen que la comida es famosísima, y que pica muchísimo. | Then let’s go to Chengdu! I hear the food there is really famous, and really spicy. |
-| dawei | 你 能=puedes/can 吃 辣 的=cosas/things ， 我 一=en_cuanto/as_soon_as 吃 就 哭 。 | Tú aguantas el picante, pero yo lloro al primer bocado. | You can eat spicy food. I start crying at the first bite. |
+| dawei | 你 能=puedes/can 吃 辣 的=cosas/things ， 我 一=en_cuanto/as_soon_as 吃 就=entonces/then 哭 。 | Tú aguantas el picante, pero yo lloro al primer bocado. | You can eat spicy food. I start crying at the first bite. |
 | liming | 没事 ， 成都 也 有=hay/there_is 不 辣 的=cosas/things ： 米饭 。 | No te preocupes, en Chengdu también hay algo que no pica: el arroz. | Don’t worry, Chengdu also has something that isn’t spicy: rice. |
 
 ## dialogue a-good-hotel
@@ -230,9 +230,9 @@ After these verbs, 上 marks the start of a feeling that lasts.
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| mali | 我 在 网上 找·到=dar_con/succeed 一=un/a 家=unidad/unit 宾馆 ， 又 干净 又 便宜 。 | Encontré en internet un hotel limpio y barato. | I found a hotel online that’s both clean and cheap. |
-| anna | 离 地铁·站 远 不 远 ？ | ¿Queda lejos del metro? | Is it far from the subway? |
-| mali | 我 看 一下=un_momento/briefly 地图 …… 出·了=completado/completed 地铁·站 一直=derecho/straight 走 ， 十 分钟=minutos/minutes 就=entonces/then 到 。 | A ver el mapa… Saliendo del metro, todo derecho, se llega en diez minutos. | Let me look at the map… You leave the subway, go straight ahead, and you’re there in ten minutes. |
+| mali | 我 在=en/on 网上 找·到=dar_con/succeed 一=un/a 家=unidad/unit 宾馆 ， 又=además/also 干净 又=además/also 便宜 。 | Encontré en internet un hotel limpio y barato. | I found a hotel online that’s both clean and cheap. |
+| anna | 离 地铁·站=estación/station 远 不 远 ？ | ¿Queda lejos del metro? | Is it far from the subway? |
+| mali | 我 看=mirar/look_at 一下=un_momento/briefly 地图 …… 出·了=completado/completed 地铁·站=estación/station 一直=derecho/straight 走 ， 十 分钟=minutos/minutes 就=entonces/then 到 。 | A ver el mapa… Saliendo del metro, todo derecho, se llega en diez minutos. | Let me look at the map… You leave the subway, go straight ahead, and you’re there in ten minutes. |
 | anna | 一=una/one 个 晚上 多少 钱 ？ | ¿Cuánto cuesta la noche? | How much is it for one night? |
 | mali | 平时 两·百 八 ， 周末 三·百 五 。 | Entre semana, doscientos ochenta, y el fin de semana, trescientos cincuenta. | Two hundred and eighty on weekdays and three hundred and fifty on weekends. |
 | anna | 那=entonces/then 咱们 星期·一 到 ， 周末 以前 回来 。 | Entonces lleguemos el lunes y volvamos antes del fin de semana. | Then let’s arrive on Monday and come back before the weekend. |
@@ -258,7 +258,7 @@ After these verbs, 上 marks the start of a feeling that lasts.
 | text | es | en |
 | --- | --- | --- |
 | 爷爷 有=tiene/has 一=un/a 张2 很 旧 的=de/of 中国 地图 。 | Mi abuelo tiene un mapa de China muy viejo. | My grandpa has a very old map of China. |
-| 每 去 一=una/one 个 城市 ， 他 就 在=en/at 旁边 写·上=anotar/down 是=fue/was 哪 一=una/one 年 去 的=énfasis/emphasis 。 | Cada vez que visita una ciudad, anota al lado el año en que fue. | Every time he visits a city, he writes down the year next to it. |
+| 每 去 一=una/one 个 城市 ， 他 就=entonces/then 在=en/at 旁边 写·上=anotar/down 是=fue/was 哪 一=una/one 年 去 的=énfasis/emphasis 。 | Cada vez que visita una ciudad, anota al lado el año en que fue. | Every time he visits a city, he writes down the year next to it. |
 | 只2 有=hay/there_is 一=una/one 个 地方 ， 他 没 写 哪 一=una/one 年 ， 写 的=cosas/things 是=es/is “ 跟 她 一起 ” 。 | Solo hay un lugar donde no puso el año, sino «con ella». | There is only one place where he didn’t write the year. He wrote “with her”. |
 | 那 是=es/is 成都 ， 他 跟 奶奶 就 是=fue/was 在=en/at 那儿 认识 的=énfasis/emphasis 。 | Es Chengdu. Ahí se conocieron él y mi abuela. | It’s Chengdu. That’s where he and my grandma met. |
-| 这 个 假期 ， 我 打算 带 他们 再 去 一 次=veces/times 。 | En estas vacaciones pienso llevarlos otra vez. | This vacation, I’m planning to take them there again. |
+| 这 个 假期 ， 我 打算 带=llevar/take 他们 再 去 一 次=veces/times 。 | En estas vacaciones pienso llevarlos otra vez. | This vacation, I’m planning to take them there again. |

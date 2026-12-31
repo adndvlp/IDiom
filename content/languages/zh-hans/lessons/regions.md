@@ -63,7 +63,7 @@ With 部, a direction is a part of something: 云南南部, “southern Yunnan.�
 | --- | --- | --- |
 | 上海 在=está/is 中国 [东部/西部/北部] ， 离 海 很 近 。 | Shanghái está en el este de China, muy cerca del mar. | Shanghai is in eastern China, very close to the sea. |
 | 这 个 省 的 北部 有=hay/there_is 很 多=muchos/many 山 。 | En el norte de esta provincia hay muchas montañas. | There are many mountains in the north of this province. |
-| 云南 南部 的 冬天 一点儿 也 不 冷 。 | En el sur de Yunnan el invierno no es nada frío. | Winters in southern Yunnan aren’t cold at all. |
+| 云南 南部 的 冬天 一点儿=nada/at_all 也 不 冷 。 | En el sur de Yunnan el invierno no es nada frío. | Winters in southern Yunnan aren’t cold at all. |
 
 ## rule from-big-to-small
 
@@ -82,7 +82,7 @@ A Chinese address goes from big to small: province, city, district, street, numb
 | --- | --- | --- |
 | 昆明 是=es/is 云南 [省/村/区] 最 大 的 城市 。 | Kunming es la ciudad más grande de la provincia de Yunnan. | Kunming is the largest city in Yunnan Province. |
 | 这 条 街道 太 小 ， 汽车 开 不 进去 。 | Esta calle es muy angosta y no caben los coches. | This street is too narrow for cars. |
-| 你 住·在=en/at 哪 个 区 ？ | ¿En qué distrito vives? | Which district do you live in? |
+| 你 住·在=en/at 哪个 区 ？ | ¿En qué distrito vives? | Which district do you live in? |
 
 ## rule downtown
 
@@ -100,7 +100,7 @@ It’s the built-up part of a city. A Chinese “city” also takes in mountains
 | text | es | en |
 | --- | --- | --- |
 | 从 机场 到=hasta/to [市区/家乡/民族] 有=hay/there_is 三·十 公里 。 | Del aeropuerto a la ciudad hay treinta kilómetros. | It’s thirty kilometers from the airport into the city. |
-| 市区 的 房子 太 贵 ， 他们 搬·到=hasta/to 了 城市 的 北部 。 | Las casas del centro eran carísimas y se mudaron al norte de la ciudad. | Homes downtown were too expensive, so they moved to the north of the city. |
+| 市区 的 房子 太 贵 ， 他们 搬·到=hasta/to 了=completado/completed 城市 的 北部 。 | Las casas del centro eran carísimas y se mudaron al norte de la ciudad. | Homes downtown were too expensive, so they moved to the north of the city. |
 
 ## rule country-life
 
@@ -117,7 +117,7 @@ It’s the built-up part of a city. A Chinese “city” also takes in mountains
 
 | text | es | en |
 | --- | --- | --- |
-| 奶奶 喜欢 住·在=en/at [农村/市区/民族] ， 因为 那儿 安静 ， 可以 种2 菜 。 | A mi abuela le gusta vivir en el campo porque es tranquilo y puede sembrar verduras. | My grandma likes living in the countryside because it’s quiet and she can grow vegetables. |
+| 奶奶 喜欢 住·在=en/at [农村/市区/民族] ， 因为 那儿 安静 ， 可以 种2 菜=verdura/vegetables 。 | A mi abuela le gusta vivir en el campo porque es tranquilo y puede sembrar verduras. | My grandma likes living in the countryside because it’s quiet and she can grow vegetables. |
 | 我们 村 只2 有=hay/there_is 二·十 家=familias/families 人=personas/people ， 大家 都 认识 。 | En mi pueblo solo hay veinte familias y todos nos conocemos. | There are only twenty families in our village, and everyone knows everyone. |
 
 ## rule where-im-from
@@ -135,8 +135,8 @@ It’s the place you grew up, said with affection. 老家 is more casual and can
 
 | text | es | en |
 | --- | --- | --- |
-| 不论 走 多 远 ， 他 都 忘 不 了2 [家乡/街道/市区] 的 味道 。 | Por lejos que esté, no olvida el sabor de su tierra. | No matter how far he goes, he can’t forget the taste of home. |
-| 他=su/his 的 家乡 在=está/is 农村 ， 空气 特别 好 。 | Es de un lugar en el campo, con un aire muy limpio. | His hometown is in the countryside, where the air is really good. |
+| 不论 走 多=qué_tan/how 远 ， 他 都=siempre/always 忘 不 了2 [家乡/街道/市区] 的 味道 。 | Por lejos que esté, no olvida el sabor de su tierra. | No matter how far he goes, he can’t forget the taste of home. |
+| 他=su/his 的 家乡 在=está/is 农村 ， 空气 特别 好=bueno/good 。 | Es de un lugar en el campo, con un aire muy limpio. | His hometown is in the countryside, where the air is really good. |
 
 ## rule peoples-of-china
 
@@ -154,7 +154,7 @@ There are 56 民族 in China. The Han are the great majority; the other 55, such
 | text | es | en |
 | --- | --- | --- |
 | 中国 有=tiene/has 五·十·六 个 [民族/省/村] 。 | En China hay cincuenta y seis etnias. | There are fifty-six ethnic groups in China. |
-| 很 多=muchos/many 少数民族 有=tiene/has 自己 的 语言 和 节日 。 | Muchas minorías étnicas tienen su propia lengua y sus propias fiestas. | Many ethnic minorities have their own languages and festivals. |
+| 很 多=muchos/many 少数民族 有=tiene/has 自己=propio/own 的 语言 和 节日 。 | Muchas minorías étnicas tienen su propia lengua y sus propias fiestas. | Many ethnic minorities have their own languages and festivals. |
 
 ## rule divided-into
 
@@ -191,7 +191,7 @@ It follows the two things it separates or joins: A和B之间. It also works with
 | text | es | en |
 | --- | --- | --- |
 | 两 座 山 [之间/之中/其中] 有=hay/there_is 一=un/a 条 河 。 | Entre las dos montañas corre un río. | There’s a river between the two mountains. |
-| 朋友 之间 不 用=hacer_falta/need 这么 客气 。 | Entre amigos no hace falta tanta cortesía. | There’s no need to be so polite between friends. |
+| 朋友 之间 不用 这么 客气 。 | Entre amigos no hace falta tanta cortesía. | There’s no need to be so polite between friends. |
 
 ## rule among-many
 
@@ -209,7 +209,7 @@ It picks one out of a group, or marks something under way. It’s the 中 of wri
 | text | es | en |
 | --- | --- | --- |
 | 三 个 孩子 [之中/其中/分为] ， 她 最 像 妈妈 。 | De los tres hijos, ella es la que más se parece a su mamá. | Of the three children, she’s the most like her mother. |
-| 春天 来 了 ， 整个 村 都 在=está/is 花 之中 。 | Llegó la primavera y el pueblo entero está entre flores. | Spring is here, and the whole village is surrounded by flowers. |
+| 春天 来 了 ， 整个 村 都=todo/all 在=está/is 花2 之中 。 | Llegó la primavera y el pueblo entero está entre flores. | Spring is here, and the whole village is surrounded by flowers. |
 
 ## rule of-which
 
@@ -280,8 +280,8 @@ It rarely stands alone: 多种多样 is “of every kind,” and 丰富多样 is
 
 | text | es | en |
 | --- | --- | --- |
-| 云南 的 花 多·种 [多样/所有/美丽] ， 四季 都 能=puede/can 看·到=lograr/manage 。 | En Yunnan hay flores de todo tipo y se ven en las cuatro estaciones. | Yunnan has flowers of every kind, and you can see them all year round. |
-| 学校 的 活动 丰富 多样 ， 谁 都 能=puede/can 找·到=lograr/manage 喜欢 的 。 | Las actividades de la escuela son muy variadas y cualquiera encuentra alguna que le guste. | The school’s activities are so varied that there’s something for everyone. |
+| 云南 的 花2 多·种 [多样/所有/美丽] ， 四季 都=todo/all 能=puede/can 看=ver/see·到=lograr/manage 。 | En Yunnan hay flores de todo tipo y se ven en las cuatro estaciones. | Yunnan has flowers of every kind, and you can see them all year round. |
+| 学校 的 活动 丰富 多样 ， 谁 都=todos/everyone 能=puede/can 找·到=lograr/manage 喜欢 的 。 | Las actividades de la escuela son muy variadas y cualquiera encuentra alguna que le guste. | The school’s activities are so varied that there’s something for everyone. |
 
 ## dialogue big-to-small
 
@@ -290,11 +290,11 @@ It rarely stands alone: 多种多样 is “of every kind,” and 丰富多样 is
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| courier | 您 这 个 地址 ， 我 从 下 往 上 才 看 懂 。 | Su dirección solo la entendí leyéndola de abajo hacia arriba. | I could only make sense of your address by reading it from the bottom up. |
+| courier | 您 这 个 地址 ， 我 从 下=abajo/bottom 往 上=arriba/up 才 看=leer/read 懂 。 | Su dirección solo la entendí leyéndola de abajo hacia arriba. | I could only make sense of your address by reading it from the bottom up. |
 | meina | 在=en/at 印度 ， 我们 先 写 名字 ， 再=luego/then 写 街道 ， 最后 写 城市 。 | En la India primero escribimos el nombre, luego la calle y al final la ciudad. | In India we write the name first, then the street, and the city last. |
-| courier | 这儿 正好 相反 ： 先 写 省 ， 再=luego/then 写 市 、 区 、 街道 。 | Aquí es justo al revés: primero la provincia y luego la ciudad, el distrito y la calle. | Here it’s just the opposite: first the province, then the city, district and street. |
+| courier | 这儿 正好=justo/exactly 相反 ： 先 写 省 ， 再=luego/then 写 市 、 区 、 街道 。 | Aquí es justo al revés: primero la provincia y luego la ciudad, el distrito y la calle. | Here it’s just the opposite: first the province, then the city, district and street. |
 | meina | 为什么 要=hay_que/have_to 从 大 到=hasta/to 小 呢=énfasis/emphasis ？ | ¿Y por qué de grande a chico? | Why go from big to small? |
-| courier | 因为 东西 就 是=énfasis/emphasis 这么 走 的=énfasis/emphasis ： 先 到 省 里=en/in ， 再=luego/then 到 市 里=en/in ， 最后 才 到=hasta/to 您=su/your 家=casa/home 门口 。 | Porque así viajan los paquetes: llegan a la provincia, luego a la ciudad y al final a su puerta. | Because that’s how packages travel: to the province, then to the city, and only at the end to your door. |
+| courier | 因为 东西 就 是=énfasis/emphasis 这么 走=viajar/travel 的=énfasis/emphasis ： 先 到 省 里=en/in ， 再=luego/then 到 市 里=en/in ， 最后 才 到=hasta/to 您=su/your 家=casa/home 门口 。 | Porque así viajan los paquetes: llegan a la provincia, luego a la ciudad y al final a su puerta. | Because that’s how packages travel: to the province, then to the city, and only at the end to your door. |
 | meina | 有意思 ！ 那=entonces/then 我=mi/my 的 名字 写·在=en/at 哪儿 ？ | ¡Qué interesante! ¿Y dónde pongo mi nombre? | That’s interesting! So where do I write my name? |
 | courier | 写·在=en/at 最后 。 中国 这么 大 ， 您 是=son/are 其中 最 小 的 一=un/a 个 。 | Al final. China es enorme, y usted es lo más chiquito de todo. | At the end. China’s this big, and you’re the smallest part of it. |
 
@@ -306,11 +306,11 @@ It rarely stands alone: 多种多样 is “of every kind,” and 丰富多样 is
 | who | text | es | en |
 | --- | --- | --- | --- |
 | professor | 玛丽 ， 你 为什么 选 云南 ？ | María, ¿por qué elegiste Yunnan? | María, why did you choose Yunnan? |
-| mali | 因为 我 去·过 ， 而且 那儿 的 文化 特别 丰富 。 在=en/at 云南 生活 着 二·十 多=y_pico/plus 个 民族 。 | Porque ya fui y porque su cultura es riquísima. Ahí viven más de veinte etnias. | Because I’ve been there, and it has such a rich culture. More than twenty ethnic groups live there. |
-| professor | 很 好 。 你 觉得 云南 最 美丽 的 地方 是=es/is 哪儿 ？ | Muy bien. ¿Cuál es para ti el lugar más bello de Yunnan? | Very good. What do you think is the most beautiful place in Yunnan? |
+| mali | 因为 我 去·过 ， 而且=además/besides 那儿 的 文化 特别 丰富 。 在=en/at 云南 生活=vivir/live 着 二·十 多=y_pico/plus 个 民族 。 | Porque ya fui y porque su cultura es riquísima. Ahí viven más de veinte etnias. | Because I’ve been there, and it has such a rich culture. More than twenty ethnic groups live there. |
+| professor | 很 好=bueno/good 。 你 觉得 云南 最 美丽 的 地方 是=es/is 哪儿 ？ | Muy bien. ¿Cuál es para ti el lugar más bello de Yunnan? | Very good. What do you think is the most beautiful place in Yunnan? |
 | mali | 一=un/a 个 小 村 ， 在=está/is 两 座 山 之间 。 我 忘·了=completado/completed 它 叫 什么 。 | Un pueblito entre dos montañas. Se me olvidó cómo se llama. | A little village between two mountains. I’ve forgotten its name. |
-| professor | 李明 的 计划 里=en/in 有=había/there_was 所有 的 景点 ， 怎么 没有 这 个 村 ？ | En el programa de Li Ming estaban todos los sitios turísticos. ¿Por qué ese pueblo no? | Li Ming’s plan had every single sight in it. Why not this village? |
-| mali | 因为 那 天 我们 走·错 路 了 。 | Porque ese día nos perdimos. | Because we got lost that day. |
+| professor | 李明 的 计划 里=en/in 有=había/there_was 所有 的 景点 ， 怎么=por_qué/how_come 没有=no_haber/there_is_no 这 个 村 ？ | En el programa de Li Ming estaban todos los sitios turísticos. ¿Por qué ese pueblo no? | Li Ming’s plan had every single sight in it. Why not this village? |
+| mali | 因为 那 天 我们 走=ir/go·错 路 了 。 | Porque ese día nos perdimos. | Because we got lost that day. |
 | professor | 那=entonces/then 你 应该 介绍 这 个 村 。 别的 ， 网上 都 有=hay/there_is 。 | Entonces presenta ese pueblo. Lo demás está en internet. | Then that village is what you should talk about. The rest is all online. |
 
 ## text the-same-clock
@@ -321,11 +321,11 @@ It rarely stands alone: 多种多样 is “of every kind,” and 丰富多样 is
 | text | es | en |
 | --- | --- | --- |
 | 中国 从 东 到=hasta/to 西 有=hay/there_is 五·千 多=y_pico/plus 公里 。 然而 ， 所有 地方 用 的 都 是=es/is 北京 时间 。 | De este a oeste, China mide más de cinco mil kilómetros. Sin embargo, en todas partes se usa la hora de Beijing. | China stretches more than five thousand kilometers from east to west. However, every part of it runs on Beijing time. |
-| 冬天 早上 八 点 ， 东部 的 人=gente/people 已经 在=en/at 上班 的 路 上=en/on 了 。 | En invierno, a las ocho de la mañana, la gente del este ya va camino al trabajo. | At eight on a winter morning, people in the east are already on their way to work. |
-| 而 在=en/at 最 西部 的 城市 ， 天=cielo/sky 还=todavía/still 没 亮 ， 街道 上=en/on 一=un/a 个 人=personas/people 也=ni/even 没有 。 | En cambio, en las ciudades más occidentales todavía no amanece y no hay un alma en la calle. | But in the westernmost cities it’s still dark, and there isn’t a soul on the streets. |
-| 那儿 的 学生 十 点 左右 才 上 第-一=primer/first 节 课 ， 下午 两 点 吃 午饭 。 | Allá los estudiantes empiezan la primera clase como a las diez y comen a las dos de la tarde. | Students there start their first class around ten and have lunch at two in the afternoon. |
-| 夏天 晚上 十 点 ， 东部 的 孩子 已经 睡 了 ， 西部 的 孩子 还=todavía/still 在 太阳 下 踢 足球 。 | En verano, a las diez de la noche, los niños del este ya duermen y los del oeste siguen jugando fútbol bajo el sol. | At ten on a summer night, children in the east are asleep, while children in the west are still playing soccer in the sun. |
-| 所以 ， 在=en/at 中国 问 “ 几 点 了 ” 很 简单 ， 问 “ 是=es/is 早上 还是 晚上 ” 就 不 简单 了 。 | Por eso, en China es fácil preguntar qué hora es; lo difícil es saber si ya es de día. | So in China, “What time is it?” is an easy question. “Is it morning yet?” isn’t so easy. |
+| 冬天 早上 八 点 ， 东部 的 人=gente/people 已经 在=en/at 上班 的 路上 了 。 | En invierno, a las ocho de la mañana, la gente del este ya va camino al trabajo. | At eight on a winter morning, people in the east are already on their way to work. |
+| 而=mientras_que/while 在=en/at 最 西部 的 城市 ， 天=cielo/sky 还=todavía/still 没 亮=amanecer/get_light ， 街道 上=en/on 一=un/a 个 人=personas/people 也=ni/even 没有=no_haber/there_is_no 。 | En cambio, en las ciudades más occidentales todavía no amanece y no hay un alma en la calle. | But in the westernmost cities it’s still dark, and there isn’t a soul on the streets. |
+| 那儿 的 学生 十 点 左右 才 上=tener/have 第-一=primer/first 节 课 ， 下午 两 点 吃 午饭 。 | Allá los estudiantes empiezan la primera clase como a las diez y comen a las dos de la tarde. | Students there start their first class around ten and have lunch at two in the afternoon. |
+| 夏天 晚上 十 点 ， 东部 的 孩子 已经 睡 了 ， 西部 的 孩子 还=todavía/still 在=en/in 太阳 下 踢=jugar/play 足球 。 | En verano, a las diez de la noche, los niños del este ya duermen y los del oeste siguen jugando fútbol bajo el sol. | At ten on a summer night, children in the east are asleep, while children in the west are still playing soccer in the sun. |
+| 所以 ， 在=en/at 中国 问 “ 几 点 了 ” 很 简单 ， 问 “ 是=es/is 早上 还是 晚上 ” 就=entonces/then 不 简单 了 。 | Por eso, en China es fácil preguntar qué hora es; lo difícil es saber si ya es de día. | So in China, “What time is it?” is an easy question. “Is it morning yet?” isn’t so easy. |
 
 ## text a-village-in-yunnan
 
@@ -334,8 +334,8 @@ It rarely stands alone: 多种多样 is “of every kind,” and 丰富多样 is
 
 | text | es | en |
 | --- | --- | --- |
-| 云南 在=está/is 中国 的 西南 ， 是=es/is 少数民族 最 多=más/more 的 省 ， 其中 傣族 主要 生活 在=en/at 南部 。 | Yunnan está en el suroeste de China y es la provincia con más minorías étnicas. Una de ellas, los dai, vive sobre todo en el sur. | Yunnan is in southwest China and has more ethnic minorities than any other province. One of them, the Dai, live mainly in the south. |
+| 云南 在=está/is 中国 的 西南 ， 是=es/is 少数民族 最 多=más/more 的 省 ， 其中 傣族 主要 生活=vivir/live 在=en/at 南部 。 | Yunnan está en el suroeste de China y es la provincia con más minorías étnicas. Una de ellas, los dai, vive sobre todo en el sur. | Yunnan is in southwest China and has more ethnic minorities than any other province. One of them, the Dai, live mainly in the south. |
 | 我=mi/my 的 家乡 就 是=es/is 一=un/a 个 傣族 村 ， 在=está/is 河 和 树林 之间 。 | Mi tierra es un pueblo dai, entre el río y el bosque. | My hometown is a Dai village between a river and a forest. |
-| 四 月 过=celebrar/celebrate 新年 的 时候 ， 我们 用 水 庆祝 ： 别人 倒=echar/pour·在=en/at 你 衣服 上=en/on 的 水 越 多=más/more ， 你 这 一=un/a 年 就 越 幸福 。 | En abril celebramos el Año Nuevo con agua: cuanta más te echen en la ropa, más feliz serás ese año. | In April we celebrate the New Year with water: the more people pour on your clothes, the happier your year will be. |
-| 去年 ， 一=un/a 位 北京 来 的 游客 问 我 ： “ 我 只2 看 ， 不 参加 ， 可以 吗 ？ ” 我 说 当然 可以 。 | El año pasado, un turista de Beijing me preguntó: «¿Puedo solo mirar, sin participar?». Le dije que claro. | Last year, a tourist from Beijing asked me, “Can I just watch and not join in?” I said of course. |
+| 四 月 过2=celebrar/celebrate 新年 的 时候 ， 我们 用=con/with 水 庆祝 ： 别人 倒=echar/pour·在=en/at 你 衣服 上=en/on 的 水 越 多=más/more ， 你 这 一=un/a 年 就=ya/already 越 幸福 。 | En abril celebramos el Año Nuevo con agua: cuanta más te echen en la ropa, más feliz serás ese año. | In April we celebrate the New Year with water: the more people pour on your clothes, the happier your year will be. |
+| 去年 ， 一=un/a 位 北京 来 的 游客 问 我 ： “ 我 只2 看 ， 不 参加 ， 可以 吗 ？ ” 我 说=decir/say 当然 可以 。 | El año pasado, un turista de Beijing me preguntó: «¿Puedo solo mirar, sin participar?». Le dije que claro. | Last year, a tourist from Beijing asked me, “Can I just watch and not join in?” I said of course. |
 | 两 分钟 之后 ， 他 跑 回来 问 ： “ 哪儿 有=hay/there_is 卖 桶 的=de/of ？ 要=necesitar/need 最 大 的 ！ ” | A los dos minutos regresó corriendo: «¿Dónde venden cubetas? ¡Quiero la más grande!». | Two minutes later he came running back. “Where can I buy a bucket? The biggest one there is!” |

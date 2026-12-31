@@ -115,7 +115,7 @@ The number goes before 年级, and the class, 班, comes after: 二年级一班,
 | --- | --- | --- |
 | 你 会=sabe/can 说 几 个 外语 ？ | ¿Cuántos idiomas extranjeros hablas? | How many foreign languages do you speak? |
 | 学 一=un/a 个 新 的=enlace/link 语言 要=hace_falta/takes 时间 。 | Aprender un idioma nuevo lleva tiempo. | Learning a new language takes time. |
-| 在=en/in 中国 ， 很 多 小学生 从 三 年级 开始 学 外语 。 | En China muchos niños empiezan a estudiar un idioma extranjero en tercero de primaria. | In China, many children start learning a foreign language in third grade. |
+| 在=en/in 中国 ， 很 多=muchos/many 小学生 从 三 年级 开始 学 外语 。 | En China muchos niños empiezan a estudiar un idioma extranjero en tercero de primaria. | In China, many children start learning a foreign language in third grade. |
 
 ## rule we-zanmen
 
@@ -132,9 +132,9 @@ The number goes before 年级, and the class, 班, comes after: 二年级一班,
 
 | text | es | en |
 | --- | --- | --- |
-| 你 好 了 吗 ？ [咱们/他们/她们] 走 吧 ！ | ¿Ya estás? ¡Vámonos! | Are you ready? Let’s go! |
-| 我们 要 去 吃 饭 ， 你 也 来 吧 ， 咱们 一起 去 。 | Vamos a ir a comer. Ven tú también, vamos juntos. | We are going to eat. Come too, let’s all go together. |
-| 咱们 都 是 同学 ， 别 叫 我 “ 先生 ” 。 | Somos compañeros, no me digas «señor». | We are classmates, so don’t call me “sir”. |
+| 你 好=listo/ready 了 吗 ？ [咱们/他们/她们] 走=irse/leave 吧 ！ | ¿Ya estás? ¡Vámonos! | Are you ready? Let’s go! |
+| 我们 要=ir_a/going_to 去 吃 饭 ， 你 也 来 吧 ， 咱们 一起 去 。 | Vamos a ir a comer. Ven tú también, vamos juntos. | We are going to eat. Come too, let’s all go together. |
+| 咱们 都 是 同学 ， 别 叫=llamar/call 我 “ 先生 ” 。 | Somos compañeros, no me digas «señor». | We are classmates, so don’t call me “sir”. |
 
 ## rule same-yiyang
 
@@ -152,7 +152,7 @@ This says that two things are the same. To deny it, put 不 before 一样, not b
 | text | es | en |
 | --- | --- | --- |
 | 我=mi/my 的 书包 跟 你=tu/your 的=uno/one 一样 。 | Mi mochila es igual a la tuya. | My school bag is the same as yours. |
-| 这 两 个 字 不 [一样/一起/一些] ， 你 再 看·看 。 | Estos dos caracteres no son iguales, míralos otra vez. | These two characters are not the same. Look again. |
+| 这 两 个 字 不 [一样/一起/一些] ， 你 再 看看 。 | Estos dos caracteres no son iguales, míralos otra vez. | These two characters are not the same. Look again. |
 | 今天 的 课 跟 昨天 的=uno/one 不 一样 。 | La clase de hoy no es como la de ayer. | Today’s class is different from yesterday’s. |
 
 ## rule same-plus-quality
@@ -226,7 +226,7 @@ Repeated, 或者 presents two full options: “either… or…”.
 
 | text | es | en |
 | --- | --- | --- |
-| 星期天 我 或者 睡觉 ， 或者 看 书 。 | Los domingos o duermo o leo. | On Sundays I either sleep or read. |
+| 星期天 我 或者 睡觉 ， 或者 看=leer/read 书 。 | Los domingos o duermo o leo. | On Sundays I either sleep or read. |
 | [或者/虽然/因为] 你 来 我=mi/my 家=casa/home ， 或者 我 去 你=tu/your 家=casa/home ， 都 可以 。 | O vienes a mi casa o voy a la tuya, las dos cosas están bien. | Either you come to my place or I go to yours. Both are fine. |
 
 ## rule others-bieren
@@ -245,7 +245,7 @@ Repeated, 或者 presents two full options: “either… or…”.
 | text | es | en |
 | --- | --- | --- |
 | 这 是 [别人/大家/咱们] 的 手机 ， 不 是 我=mi/my 的=uno/one 。 | Este celular es de otra persona, no es mío. | This phone is someone else’s, not mine. |
-| 别 看 别人 的=uno/one ， 自己 写 ！ | ¡No veas lo de los demás, escribe tú solo! | Don’t look at other people’s work. Write your own! |
+| 别 看=mirar/look_at 别人 的=uno/one ， 自己 写 ！ | ¡No veas lo de los demás, escribe tú solo! | Don’t look at other people’s work. Write your own! |
 
 ## dialogue first-day-new-class
 
@@ -255,10 +255,10 @@ Repeated, 或者 presents two full options: “either… or…”.
 | who | text | es | en |
 | --- | --- | --- | --- |
 | wang | 同学·们 好 ！ 新 学期 开始 了 。 咱们=nuestro/our 班 有=hay/there_are 五 个 男生 、 六 个 女生 ， 来自 七 个 国家 。 | ¡Hola a todos! Empieza un nuevo semestre. En nuestro grupo hay cinco chicos y seis chicas, de siete países. | Hello, everyone! A new semester is starting. Our class has five boys and six girls, from seven countries. |
-| dawei | 老师 ， 您 说·错 了 ， 是 六 个 男生 ！ | Profesora, se equivocó, ¡son seis chicos! | Ms. Wang, that’s not right. There are six boys! |
+| dawei | 老师 ， 您 说=decir/say·错 了 ， 是 六 个 男生 ！ | Profesora, se equivocó, ¡son seis chicos! | Ms. Wang, that’s not right. There are six boys! |
 | wang | 是 吗 ？ 那=entonces/then 谁 没 来 ？ | ¿Ah, sí? ¿Y quién no vino? | Really? Then who is missing? |
 | mali | 老师 ， 他 是 二 班 的=énfasis/emphasis ！ | ¡Profesora, él es del grupo dos! | Ms. Wang, he is in Class 2! |
-| dawei | 啊 ？ 这儿 不 是 二 班 吗 ？ 对不起 ， 我 走·错 教室 了 ！ | ¿Eh? ¿Este no es el grupo dos? ¡Perdón, me equivoqué de salón! | Huh? Isn’t this Class 2? Sorry, I’m in the wrong classroom! |
+| dawei | 啊 ？ 这儿 不 是 二 班 吗 ？ 对不起 ， 我 走=ir/go·错 教室 了 ！ | ¿Eh? ¿Este no es el grupo dos? ¡Perdón, me equivoqué de salón! | Huh? Isn’t this Class 2? Sorry, I’m in the wrong classroom! |
 | wang | 没关系 。 学期 是 新 的=énfasis/emphasis ， 可是 你 跟 以前 一样 ！ | No pasa nada. El semestre es nuevo, ¡pero tú sigues igual que antes! | That’s all right. The semester is new, but you are the same as before! |
 
 ## dialogue where-to-chat
@@ -272,7 +272,7 @@ Repeated, 或者 presents two full options: “either… or…”.
 | mali | 我 想 找 一=un/a 个 中国 学生 ， 每 个 星期 一起 聊天儿 。 我 说 汉语 ， 他 说 外语 。 | Quiero encontrar a un estudiante chino para platicar cada semana. Yo hablo chino y él, otro idioma. | I want to find a Chinese student to chat with every week. I speak Chinese, and he speaks a foreign language. |
 | liming | 那=entonces/then 别 找 别人 了=ya/anymore ， 咱们 两 个 人 聊 吧 ！ 星期·三 或者 星期·五 ， 我 都 有=tengo/have 时间 。 | Entonces no busques a nadie más, ¡platiquemos tú y yo! Los miércoles o los viernes tengo tiempo. | Then don’t look for anyone else. Let’s chat, you and I! I’m free on Wednesdays and Fridays. |
 | mali | 太 好 了=énfasis/emphasis ！ 在=en/at 教室 还是=o/or 在=en/at 校园 里 ？ | ¡Qué bien! ¿En un salón o en el campus? | Great! In a classroom or somewhere on campus? |
-| liming | 哪儿 都 一样 ， 有=hay/there_is 咖啡 就=entonces/then 好 ！ | Me da igual, ¡mientras haya café! | Anywhere is fine, as long as there is coffee! |
+| liming | 哪儿=cualquier_lugar/anywhere 都=cualquiera/any 一样 ， 有=hay/there_is 咖啡 就=entonces/then 好 ！ | Me da igual, ¡mientras haya café! | Anywhere is fine, as long as there is coffee! |
 
 ## text class-introduction
 
@@ -285,7 +285,7 @@ Repeated, 或者 presents two full options: “either… or…”.
 | 我们 来自 不同 的=enlace/link 国家 ， 年级 也 不 一样 。 | Somos de países distintos y no estamos en el mismo año. | We come from different countries, and we are not all in the same year. |
 | 有的 同学 学·过 三 个 外语 ， 有的 同学 是 第-一=primera/one 次 学 外语 。 | Unos ya han estudiado tres idiomas y para otros es la primera vez. | Some of us have studied three foreign languages, and for others this is the first one. |
 | 下课 以后 ， 大家 或者 去 打 球 ， 或者 在=en/at 校园 里 聊天儿 。 | Después de clase, unos juegan a la pelota y otros platican en el campus. | After class, people either play ball or chat on campus. |
-| 我们=nuestra/our 语言 不同 ， 可是 都 喜欢 一=un/a 件 事 ： 吃 饺子 ！ | Hablamos idiomas distintos, pero a todos nos gusta una cosa: ¡comer empanadillas! | Our languages are different, but we all like one thing: eating dumplings! |
+| 我们=nuestra/our 语言 不同 ， 可是 都 喜欢 一=un/a 件=unidad/unit 事 ： 吃 饺子 ！ | Hablamos idiomas distintos, pero a todos nos gusta una cosa: ¡comer empanadillas! | Our languages are different, but we all like one thing: eating dumplings! |
 
 ## text why-study-abroad
 
@@ -295,7 +295,7 @@ Repeated, 或者 presents two full options: “either… or…”.
 | text | es | en |
 | --- | --- | --- |
 | 来 中国 留学 以前 ， 我 觉得 每 个 国家 的 大学 都 一样 。 | Antes de venir a estudiar a China, pensaba que las universidades eran iguales en todos los países. | Before I came to study in China, I thought universities were the same in every country. |
-| 来·了=completado/completed 以后 我 知道 了 ， 很 多 事情 都 不同 。 | Cuando llegué me di cuenta de que muchas cosas son distintas. | After I arrived, I found out that many things are different. |
+| 来·了=completado/completed 以后 我 知道 了 ， 很 多=muchas/many 事情 都 不同 。 | Cuando llegué me di cuenta de que muchas cosas son distintas. | After I arrived, I found out that many things are different. |
 | 这里 的 校园 很 大 ， 里面 有=hay/there_are 商店 、 饭馆 和 医院 。 | Aquí el campus es enorme y tiene tiendas, restaurantes y un hospital. | The campus here is huge, with stores, restaurants and a hospital inside. |
 | 学生·们 住 在=en/at 学校 里 ， 一=un/a 个 房间 住 四 个 人=personas/people 。 | Los estudiantes viven en la escuela, cuatro en cada cuarto. | Students live at the school, four to a room. |
 | 在=en/in 法国 ， 我 是 一=una/one 个 人=persona/person 吃 饭 ， 在=en/in 这儿 ， 是 跟 一=una/one 班 人=gente/people 一起 吃 ！ | En Francia yo comía sola. ¡Aquí como con todo un grupo! | In France I ate alone. Here, I eat with a whole class! |

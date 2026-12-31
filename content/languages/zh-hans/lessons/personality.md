@@ -77,7 +77,7 @@ review:
 | --- | --- | --- |
 | 我 弟弟 [比较/还是/已经] 高 ， 我 比较 矮 。 | Mi hermano es más bien alto y yo, más bien bajo. | My brother is rather tall, and I am rather short. |
 | 考试 以前 ， 大家 都 比较 忙 。 | Antes de los exámenes todos andan bastante ocupados. | Before exams everyone is rather busy. |
-| 看·了=completado/completed 我 写 的=que/that 字 ， 老师 有些=algo/somewhat 难过 。 | Al ver mi letra, la profesora se puso un poco triste. | When she saw my handwriting, the teacher was a little sad. |
+| 看=leer/read·了=completado/completed 我 写 的=que/that 字 ， 老师 有些=algo/somewhat 难过 。 | Al ver mi letra, la profesora se puso un poco triste. | When she saw my handwriting, the teacher was a little sad. |
 
 ## rule especially-tebie
 
@@ -112,7 +112,7 @@ Con 比 no se usan 很 ni 非常. Para decir «todavía más», va 更 o 还 del
 
 | text | es | en |
 | --- | --- | --- |
-| 姐姐 很 努力 ， 妹妹 比 她 [更/很/最] 努力 。 | La mayor es muy trabajadora y la menor lo es todavía más. | The older sister works hard, and the younger one works even harder. |
+| 姐姐 很 努力=trabajador/hardworking ， 妹妹 比 她 [更/很/最] 努力=trabajador/hardworking 。 | La mayor es muy trabajadora y la menor lo es todavía más. | The older sister works hard, and the younger one works even harder. |
 | 昨天 很 热 ， 今天 比 昨天 还=aún_más/even 热 。 | Ayer hizo mucho calor y hoy hace todavía más. | It was hot yesterday, and today is even hotter. |
 | 他 以前 喜欢 茶 ， 现在 更 喜欢 咖啡 。 | Antes le gustaba el té, ahora prefiere el café. | He used to like tea. Now he likes coffee more. |
 
@@ -131,9 +131,9 @@ This links two qualities or two actions of the same person or thing: “both… 
 
 | text | es | en |
 | --- | --- | --- |
-| 你=tu/your 女儿 又 聪明 又 可爱 。 | Tu hija es inteligente y además tierna. | Your daughter is both clever and cute. |
-| 孩子·们 [又/或/也] 唱 又 跳 ， 特别 开心 。 | Los niños cantan y bailan, felices de la vida. | The children are singing and dancing, happy as can be. |
-| 这 家=unidad/unit 饭馆 又 贵 又 不 好吃 。 | Este restaurante es caro y además malo. | This restaurant is both expensive and bad. |
+| 你=tu/your 女儿 又=además/also 聪明 又=además/also 可爱 。 | Tu hija es inteligente y además tierna. | Your daughter is both clever and cute. |
+| 孩子·们 [又/或/也]=además/also 唱 又=además/also 跳 ， 特别 开心 。 | Los niños cantan y bailan, felices de la vida. | The children are singing and dancing, happy as can be. |
+| 这 家=unidad/unit 饭馆 又=además/also 贵 又=además/also 不 好吃 。 | Este restaurante es caro y además malo. | This restaurant is both expensive and bad. |
 
 ## rule start-qilai
 
@@ -170,7 +170,7 @@ The person you are angry with goes before, with 跟. You will also hear 生我�
 | text | es | en |
 | --- | --- | --- |
 | 别 跟 弟弟 生气 ， 他 还=todavía/still 小 。 | No te enojes con tu hermano, todavía es chico. | Don’t get angry with your brother. He is still little. |
-| 你 怎么 不 说话 ？ 你 [生气/开心/努力] 了 吗 ？ | ¿Por qué no dices nada? ¿Te enojaste? | Why aren’t you saying anything? Are you angry? |
+| 你 怎么=por_qué/how_come 不 说话 ？ 你 [生气/开心/努力] 了 吗 ？ | ¿Por qué no dices nada? ¿Te enojaste? | Why aren’t you saying anything? Are you angry? |
 
 ## rule hard-work
 
@@ -187,9 +187,9 @@ These qualities tell how something is done when 地 joins them to the verb. In c
 
 | text | es | en |
 | --- | --- | --- |
-| 她 每 天 认真 地 写 汉字 。 | Todos los días escribe caracteres con esmero. | She writes characters carefully every day. |
-| 你 要=debes/should 认真 [地/的/得] 想·想 。 | Tienes que pensarlo en serio. | You should think it over seriously. |
-| 哥哥 工作 特别 努力 。 | Mi hermano trabaja con muchas ganas. | My brother works especially hard. |
+| 她 每 天 认真=con_esmero/carefully 地 写 汉字 。 | Todos los días escribe caracteres con esmero. | She writes characters carefully every day. |
+| 你 要=debes/should 认真=con_esmero/carefully [地/的/得] 想想 。 | Tienes que pensarlo en serio. | You should think it over seriously. |
+| 哥哥 工作 特别 努力=trabajador/hardworking 。 | Mi hermano trabaja con muchas ganas. | My brother works especially hard. |
 
 ## rule opinion-renwei
 
@@ -225,7 +225,7 @@ These qualities tell how something is done when 地 joins them to the verb. In c
 
 | text | es | en |
 | --- | --- | --- |
-| 爷爷 很 [关心/生气/难过] 我们 ， 每 天 都 打 电话 。 | El abuelo está muy pendiente de nosotros, llama todos los días. | Grandpa cares about us a lot. He calls every day. |
+| 爷爷 很 [关心/生气/难过] 我们 ， 每 天 都 打电话 。 | El abuelo está muy pendiente de nosotros, llama todos los días. | Grandpa cares about us a lot. He calls every day. |
 | 谢谢 大家 的 关心=interés/concern ， 我 没事 了=ya/anymore 。 | Gracias a todos por preocuparse, ya estoy bien. | Thank you all for your concern. I’m fine now. |
 
 ## dialogue new-friend-xiaochen
@@ -238,10 +238,10 @@ These qualities tell how something is done when 地 joins them to the verb. In c
 | mali | 李明 ， 你 最近 挺 开心 的=énfasis/emphasis 。 有=tengo/have 女朋友 了 ？ | Li Ming, últimamente andas muy contento. ¿Ya tienes novia? | Li Ming, you’ve been pretty happy lately. Do you have a girlfriend? |
 | liming | 不 是 女朋友 ， 是 一=un/a 个 新 同学 ， 姓 陈 。 | No es mi novia, es una compañera nueva, se apellida Chen. | She isn’t my girlfriend. She’s a new classmate. Her surname is Chen. |
 | mali | 她 怎么样 ？ | ¿Y cómo es? | What is she like? |
-| liming | 又 聪明 又 努力 ， 笑 起来=al/when 特别 好看 。 | Inteligente, trabajadora y muy bonita cuando sonríe. | She’s smart and hardworking, and she looks lovely when she smiles. |
+| liming | 又=además/also 聪明 又=además/also 努力=trabajador/hardworking ， 笑 起来=al/when 特别 好看 。 | Inteligente, trabajadora y muy bonita cuando sonríe. | She’s smart and hardworking, and she looks lovely when she smiles. |
 | mali | 她 知道 你 喜欢 她 吗 ？ | ¿Y sabe que te gusta? | Does she know you like her? |
-| liming | 我 没 说 。 可是 我 每 天 帮 她 买 早饭 。 | No le he dicho. Pero todos los días le compro el desayuno. | I haven’t told her. But I buy her breakfast every day. |
-| mali | 那=entonces/then 她 早 就 知道 了 ！ | ¡Entonces ya lo sabe desde hace rato! | Then she has known for a long time! |
+| liming | 我 没 说=decir/say 。 可是 我 每 天 帮 她 买 早饭 。 | No le he dicho. Pero todos los días le compro el desayuno. | I haven’t told her. But I buy her breakfast every day. |
+| mali | 那=entonces/then 她 早 就=ya/already 知道 了 ！ | ¡Entonces ya lo sabe desde hace rato! | Then she has known for a long time! |
 
 ## dialogue why-crying
 
@@ -250,12 +250,12 @@ These qualities tell how something is done when 地 joins them to the verb. In c
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| dawei | 安娜 ， 你 哭 了 ？ 谁 让 你 难过 了 ？ | Anna, ¿estás llorando? ¿Quién te puso triste? | Anna, are you crying? Who made you sad? |
-| anna | 没有 人 。 我 在 看 一=un/a 个 电影 ， 里面 的 小 狗 等·了=completado/completed 他=su/his 的 朋友 九 年 。 | Nadie. Estoy viendo una película en la que un perrito espera nueve años a su amigo. | Nobody did. I’m watching a movie where a little dog waits nine years for his friend. |
+| dawei | 安娜 ， 你 哭 了 ？ 谁 让=hacer_que/make 你 难过 了 ？ | Anna, ¿estás llorando? ¿Quién te puso triste? | Anna, are you crying? Who made you sad? |
+| anna | 没有=no_haber/there_is_no 人 。 我 在=estoy/am 看=ver/watch 一=un/a 个 电影 ， 里面 的 小 狗 等·了=completado/completed 他=su/his 的 朋友 九 年 。 | Nadie. Estoy viendo una película en la que un perrito espera nueve años a su amigo. | Nobody did. I’m watching a movie where a little dog waits nine years for his friend. |
 | dawei | 是 电影 啊 ， 别 难过 了=ya/anymore 。 | Es una película, no te pongas triste. | It’s only a movie. Don’t be sad. |
-| anna | 你 坐·下 看=leer/read 一会儿 吧 。 | Siéntate y mírala un rato. | Sit down and watch for a while. |
-| dawei | 好 吧 ， 就 看 五 分钟=minutos/minutes 。 | Bueno, nada más cinco minutos. | All right, just five minutes. |
-| anna | 大卫 ？ 你=tu/your 脸 上 是 什么 ？ | ¿David? ¿Qué tienes en la cara? | David? What’s that on your face? |
+| anna | 你 坐=sentarse/sit·下=abajo/down 看=leer/read 一会儿 吧 。 | Siéntate y mírala un rato. | Sit down and watch for a while. |
+| dawei | 好 吧 ， 就=solo/only 看 五 分钟=minutos/minutes 。 | Bueno, nada más cinco minutos. | All right, just five minutes. |
+| anna | 大卫 ？ 你=tu/your 脸 上=en/on 是 什么 ？ | ¿David? ¿Qué tienes en la cara? | David? What’s that on your face? |
 | dawei | 没事 ， 是 水 ！ 我 去 洗·洗 脸 ！ | ¡No es nada, es agua! ¡Voy a lavarme la cara! | It’s nothing, just water! I’ll go wash my face! |
 
 ## text my-sister-by-liming
@@ -268,8 +268,8 @@ These qualities tell how something is done when 地 joins them to the verb. In c
 | 我 妹妹 今年 十·二 岁 ， 个子 不 高 ， 脸 小·小 的=énfasis/emphasis ， 眼睛 大·大 的=énfasis/emphasis ， 很 可爱 。 | Mi hermana tiene doce años. Es bajita, de cara chiquita y ojos grandes, muy tierna. | My little sister is twelve. She is not tall, with a small face and big eyes, very cute. |
 | 她 对=a/to 人 特别 热情 ， 认识 楼 里 的 每 一=una/one 个 人=persona/person 。 | Es muy cálida con la gente y conoce a todos los del edificio. | She is very warm with people and knows everyone in the building. |
 | 老师 认为 她 很 聪明 ， 可是 不 太 认真 。 | Su maestra opina que es muy inteligente, pero poco aplicada. | Her teacher thinks she is very clever, but not very careful. |
-| 妹妹 有些=algo/somewhat 难过 ， 开始 努力 学习 ， 每 天 晚上 都 看=leer/read 书 。 | Mi hermana se puso algo triste y empezó a estudiar en serio: todas las noches lee. | My sister was a little sad and began to study hard. She reads every night. |
-| 昨天 晚上 我 进去 看·了=completado/completed 看 ， 她 在 看 书 ， 书 下面 有=hay/there_is 一=un/a 个 手机 ！ | Anoche entré a ver. Estaba leyendo, ¡y debajo del libro tenía un celular! | Last night I went in to check. She was reading, and under the book there was a phone! |
+| 妹妹 有些=algo/somewhat 难过 ， 开始 努力 学习 ， 每 天 晚上 都=siempre/always 看=leer/read 书 。 | Mi hermana se puso algo triste y empezó a estudiar en serio: todas las noches lee. | My sister was a little sad and began to study hard. She reads every night. |
+| 昨天 晚上 我 进去 看=mirar/look_at·了=completado/completed 看 ， 她 在=está/is 看=leer/read 书 ， 书 下面 有=hay/there_is 一=un/a 个 手机 ！ | Anoche entré a ver. Estaba leyendo, ¡y debajo del libro tenía un celular! | Last night I went in to check. She was reading, and under the book there was a phone! |
 
 ## text two-friends-anna
 
@@ -278,8 +278,8 @@ These qualities tell how something is done when 地 joins them to the verb. In c
 
 | text | es | en |
 | --- | --- | --- |
-| 玛丽 和 大卫 都 是 我=mi/my 的 好 朋友 ， 可是 他们 非常 不同 。 | María y David son muy buenos amigos míos, pero son muy distintos. | María and David are both good friends of mine, but they are very different. |
+| 玛丽 和 大卫 都=los_dos/both 是 我=mi/my 的 好=bueno/good 朋友 ， 可是 他们 非常 不同 。 | María y David son muy buenos amigos míos, pero son muy distintos. | María and David are both good friends of mine, but they are very different. |
 | 玛丽 做=hace/does 事 特别 认真 ， 每 次 都 早 到 十 分钟=minutos/minutes 。 | María se esmera en todo y siempre llega diez minutos antes. | María takes everything seriously and always arrives ten minutes early. |
-| 大卫 比较 慢 ， 每 次 都 晚 到 半 个 小时 ， 可 他 很 关心 朋友 。 | David es más lento y siempre llega media hora tarde, pero está muy pendiente de sus amigos. | David is slower and always arrives half an hour late, but he cares about his friends. |
-| 上=pasada/last 个 星期 我 病 了 ， 玛丽 给=a/to 我 买 药 ， 大卫 给=a/to 我 唱 歌 。 | La semana pasada me enfermé. María me compró medicinas y David me cantó. | Last week I was ill. María bought me medicine, and David sang to me. |
-| 吃·了=completado/completed 药 ， 我 好·了=completado/completed 一半 ； 听·了=completado/completed 大卫 的 歌 ， 我 笑 起来=empezar/start 了 ， 好 得 更 快 ！ | Con la medicina mejoré a medias; con la canción de David me eché a reír ¡y mejoré más rápido! | The medicine got me halfway better. David’s song made me laugh, and I got better even faster! |
+| 大卫 比较 慢 ， 每 次 都 晚 到 半=medio/half 个 小时 ， 可 他 很 关心 朋友 。 | David es más lento y siempre llega media hora tarde, pero está muy pendiente de sus amigos. | David is slower and always arrives half an hour late, but he cares about his friends. |
+| 上=pasada/last 个 星期 我 病=estar_enfermo/be_sick 了 ， 玛丽 给=a/to 我 买 药 ， 大卫 给=a/to 我 唱 歌 。 | La semana pasada me enfermé. María me compró medicinas y David me cantó. | Last week I was ill. María bought me medicine, and David sang to me. |
+| 吃=tomar/take·了=completado/completed 药 ， 我 好=sanar/better·了=completado/completed 一半 ； 听·了=completado/completed 大卫 的 歌 ， 我 笑 起来=empezar/start 了 ， 好 得 更 快 ！ | Con la medicina mejoré a medias; con la canción de David me eché a reír ¡y mejoré más rápido! | The medicine got me halfway better. David’s song made me laugh, and I got better even faster! |

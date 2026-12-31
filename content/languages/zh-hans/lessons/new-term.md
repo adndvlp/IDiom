@@ -130,7 +130,7 @@ In a statement, 几 means “a few”, and 十几个 is anything from eleven to 
 | 桌子 上 有=hay/there_are 几=unos/a_few 本 书=libros/books 。 | En la mesa hay unos libros. | There are a few books on the table. |
 | 我们=nuestro/our 班 有=tiene/has 二·十·[多/少/大]=y_pico/plus 个 人=personas/people 。 | En nuestro grupo somos veintitantos. | There are twenty-some people in our class. |
 | 我 在=en/at 书店 看=leí/read·了=completado/completed 三 个 多=más_de/more_than 小时=horas/hours 书 。 | Estuve más de tres horas leyendo en la librería. | I read at the bookstore for more than three hours. |
-| 开学 的=de/of 时候 ， 学校 里=en/in 有=hay/there_are 好·多=muchos/many 新 同学=estudiantes/students 。 | Al empezar las clases hay muchísimos estudiantes nuevos en la escuela. | When classes start, there are lots of new students at school. |
+| 开学 的=de/of 时候 ， 学校 里=en/in 有=hay/there_are 好=muy/very·多=muchos/many 新 同学=estudiantes/students 。 | Al empezar las clases hay muchísimos estudiantes nuevos en la escuela. | When classes start, there are lots of new students at school. |
 
 ## rule rooms-jian
 
@@ -179,7 +179,7 @@ Before a verb, 准备 says what you plan to do and 开始 what you start doing. 
 | mali | 对不起 ， 老师=profesora ， 我=mi/my 的 书包 忘=olvidé/forgot 在=en/in 房间 里 了 。 | Perdón, profesora, dejé la mochila en mi habitación. | Sorry, Ms. Wang, I left my school bag in my room. |
 | wang | 没关系 。 谁 能=puede/can 帮 玛丽 ？ | No pasa nada. ¿Quién puede ayudar a María? | It’s all right. Who can help María? |
 | anna | 我 有=tengo 两 个 新 本子=cuadernos/notebooks ， 给=doy/give 你 一 个 。 | Tengo dos cuadernos nuevos, te doy uno. | I have two new notebooks. I will give you one. |
-| liming | 我 有=tengo 好·多=muchos/lots_of 笔=bolígrafos/pens ， 黑色 的=enlace/link 、 红色 的=enlace/link 都=todos/all 有=tengo ！ | Tengo muchos bolígrafos, ¡negros y rojos! | I have lots of pens, both black and red! |
+| liming | 我 有=tengo 好=muy/very·多=muchos/lots_of 笔=bolígrafos/pens ， 黑色 的=enlace/link 、 红色 的=enlace/link 都=todos/all 有=tengo ！ | Tengo muchos bolígrafos, ¡negros y rojos! | I have lots of pens, both black and red! |
 | mali | 你们 真 好=amables/kind ， 谢谢 ！ | ¡Qué amables son, gracias! | You are so kind, thank you! |
 | wang | 好=bien/OK ， 现在 我们 开始 学=aprender/learning 新 词=palabras/words 。 | Bien, ahora empecemos con las palabras nuevas. | OK, now let’s start learning new words. |
 
@@ -195,7 +195,7 @@ Before a verb, 准备 says what you plan to do and 开始 what you start doing. 
 | zhang | 我 想 给=a/to 女儿 打电话 ， 但是 这个 新 手机 我 不 会=sé/can 开=encender/turn_on 。 | Quiero llamar a mi hija, pero no sé encender este celular nuevo. | I want to call my daughter, but I do not know how to turn on this new phone. |
 | dawei | 我 帮=ayudo/help 您=le/you 看=mirar/look 一下 …… 它 已经 开=encendido/on·着 呢=énfasis/emphasis ！ | Déjeme ver… ¡Si ya está encendido! | Let me have a look for you… It is already on! |
 | zhang | 真 的=enlace/link ？ 从=por/from 哪儿 开始=empiezo/start ？ | ¿De verdad? ¿Y por dónde empiezo? | Really? Where do I start? |
-| dawei | 您 看=mire/look ， 女儿 的 名字 在=está/is 这里 。 好 了 ， 您 说话=hable 吧 ！ | Mire, aquí está el nombre de su hija. Listo, ¡hable! | Look, your daughter’s name is here. There you go, you can talk now! |
+| dawei | 您 看=mire/look ， 女儿 的 名字 在=está/is 这里 。 好=listo/done 了 ， 您 说话=hable 吧 ！ | Mire, aquí está el nombre de su hija. Listo, ¡hable! | Look, your daughter’s name is here. There you go, you can talk now! |
 | zhang | 喂 ， 女儿 啊 ！ …… 大卫 ， 你 帮=hiciste/did·了=completado/completed 我 一=un/a 个 大 忙=favor/favor ！ | ¿Bueno? ¡Hija!… David, ¡me hiciste un gran favor! | Hello, my dear daughter!… David, you did me a big favor! |
 
 ## text new-term-text

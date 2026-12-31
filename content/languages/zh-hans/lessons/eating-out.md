@@ -69,7 +69,7 @@ When ordering in a restaurant, people often use 来, “bring me”. To ask for 
 | text | es | en |
 | --- | --- | --- |
 | [来/去/做]=tráigame/bring_me 一 杯 咖啡 ， 谢谢 。 | Un café, por favor. | A cup of coffee, please. |
-| 再 来=tráigame/bring_me 一 杯 奶茶 吧 。 | Otro té con leche, por favor. | Another milk tea, please. |
+| 再=más/more 来=tráigame/bring_me 一 杯 奶茶 吧 。 | Otro té con leche, por favor. | Another milk tea, please. |
 | 你们=su/your 这儿 有=hay/there_is 什么 好吃 的=cosa/thing ？ | ¿Qué tienen de rico aquí? | What is good here? |
 
 ## rule tea-colors
@@ -126,7 +126,7 @@ The tea that English calls black is “red” in Chinese, after the color of the
 
 | text | es | en |
 | --- | --- | --- |
-| 他 爱 吃 包子 、 饺子 什么=cosas/things 的=así/like_that 。 | Le encantan los bollos rellenos, las empanadillas y cosas así. | He loves stuffed buns, dumplings and things like that. |
+| 他 爱=gustar/like 吃 包子 、 饺子 什么=cosas/things 的=así/like_that 。 | Le encantan los bollos rellenos, las empanadillas y cosas así. | He loves stuffed buns, dumplings and things like that. |
 | 桌子 上 有=hay/there_is 茶 、 水果 [什么/哪个/怎么]=cosas/things 的=así/like_that ， 你 吃 一点儿 吧 。 | En la mesa hay té, fruta y esas cosas, come algo. | There is tea, fruit and so on on the table. Have a little. |
 
 ## rule excuse-me
@@ -162,7 +162,7 @@ What describes a dish goes before it, with 的: 没有肉的菜, “dishes witho
 
 | text | es | en |
 | --- | --- | --- |
-| 我 不 吃 肉 ， 有 没有 没有=sin/without 肉 的=que/that 菜=platos/dishes ？ | No como carne, ¿tiene platos sin carne? | I don’t eat meat. Do you have any dishes without meat? |
+| 我 不 吃 肉 ， 有=haber/there_is 没有=no_haber/there_is_no 没有=sin/without 肉 的=que/that 菜=platos/dishes ？ | No como carne, ¿tiene platos sin carne? | I don’t eat meat. Do you have any dishes without meat? |
 | 这个 菜=plato/dish 里=dentro/inside 有=hay/there_is 没有=no_hay/there_is_not 牛肉 ？ | ¿Este plato lleva carne de res? | Is there any beef in this dish? |
 
 ## rule once-a-week
@@ -193,11 +193,11 @@ To say how often, the period comes first and the number of times goes after the 
 | --- | --- | --- | --- |
 | waiter | 您 好 ， 请问 几 位 ？ | Buenas noches, ¿cuántos son? | Hello, how many people? |
 | liming | 三 位 。 现在 可以 点2 菜=platos/dishes 吗 ？ | Tres. ¿Podemos pedir ya? | Three. Can we order now? |
-| waiter | 可以 ， 今天 的 鱼 和 牛肉 都 很 好 。 | Claro. Hoy el pescado y la carne de res están muy buenos. | Of course. The fish and the beef are both very good today. |
-| dawei | 好 ， 来=tráigame/bring_me 一=un/a 个 鱼 ， 一=uno/a 个 牛肉 ， 再 来=tráigame/bring_me 二·十 个 饺子 ！ | Bien, un pescado, una carne de res ¡y además veinte empanadillas! | Good. One fish, one beef, and twenty dumplings too! |
+| waiter | 可以 ， 今天 的 鱼 和 牛肉 都 很 好=bueno/good 。 | Claro. Hoy el pescado y la carne de res están muy buenos. | Of course. The fish and the beef are both very good today. |
+| dawei | 好 ， 来=tráigame/bring_me 一=un/a 个 鱼 ， 一=uno/a 个 牛肉 ， 再=más/more 来=tráigame/bring_me 二·十 个 饺子 ！ | Bien, un pescado, una carne de res ¡y además veinte empanadillas! | Good. One fish, one beef, and twenty dumplings too! |
 | anna | 不好意思 ， 我 不 吃 肉 。 哪些 菜=platos/dishes 没有=no_llevan/don’t_have 肉 ？ | Perdón, yo no como carne. ¿Qué platos no llevan carne? | Excuse me, I don’t eat meat. Which dishes have no meat? |
 | waiter | 我们=nuestros/our 的 鸡蛋 面条儿 没有 肉 ， 很 不错 。 | Nuestros fideos con huevo no llevan carne y son muy buenos. | Our egg noodles have no meat, and they are very good. |
-| anna | 那=entonces/then 我 点2 这个 ， 再 来=tráigame/bring_me 一 杯 绿茶 。 | Entonces pido eso y un té verde. | Then I will have that, and a green tea. |
+| anna | 那=entonces/then 我 点2 这个 ， 再=más/more 来=tráigame/bring_me 一 杯 绿茶 。 | Entonces pido eso y un té verde. | Then I will have that, and a green tea. |
 | liming | 大卫 ， 我们 是=somos/are 三 个 人=personas/people ， 不 是 八 个 人=personas/people ， 你 点2 得 太 多 了=énfasis/emphasis ！ | David, somos tres, no ocho. ¡Pediste demasiado! | David, there are three of us, not eight. You ordered too much! |
 | dawei | 不 多 ！ 饺子 你们 吃 三 个 ， 我 吃 十·七 个 。 | ¡No es mucho! De las empanadillas, ustedes comen tres y yo, diecisiete. | It’s not too much! You two eat three dumplings, and I will eat seventeen. |
 
@@ -214,7 +214,7 @@ To say how often, the period comes first and the number of times goes after the 
 | waiter | 对不起 ， 我 拿=tomar/take·错 了 。 这 是 那 位 先生 的=de/’s 鱼 。 | Perdón, me equivoqué. Este pescado es de aquel señor. | Sorry, I brought the wrong thing. This fish is for that gentleman over there. |
 | anna | 没关系 …… 大卫 ！ 你 也 在=en/at 这儿 吃 饭 啊 ？ | No se preocupe… ¡David! ¿Tú también comes aquí? | That’s all right… David! Are you eating here too? |
 | dawei | 安娜 ！ 我 等·了=completado/completed 三·十 分钟=minutos/minutes 了 ， 我=mi/my 的 鱼 在=está/is 哪儿 ？ | ¡Anna! Llevo treinta minutos esperando, ¿dónde está mi pescado? | Anna! I have been waiting for thirty minutes. Where is my fish? |
-| anna | 在=está/is 我 这儿 。 你=tu/your 的 鱼 也 走·错 路 了 ！ | Aquí, conmigo. ¡Tu pescado también se equivocó de camino! | Right here with me. Your fish went the wrong way too! |
+| anna | 在=está/is 我 这儿 。 你=tu/your 的 鱼 也 走=ir/go·错 路 了 ！ | Aquí, conmigo. ¡Tu pescado también se equivocó de camino! | Right here with me. Your fish went the wrong way too! |
 
 ## dialogue who-cooks
 
@@ -224,8 +224,8 @@ To say how often, the period comes first and the number of times goes after the 
 | who | text | es | en |
 | --- | --- | --- | --- |
 | liming | 安娜 ， 你 觉得=te_parece/think 中国 菜=comida/food 怎么样 ？ | Anna, ¿qué te parece la comida china? | Anna, what do you think of Chinese food? |
-| anna | 很 好吃 ， 我 最 爱=me_encanta/love 吃 面条儿 。 你 会 做饭 吗 ？ | Muy rica, y lo que más me gusta son los fideos. ¿Tú sabes cocinar? | It is very good, and I love noodles most of all. Can you cook? |
-| liming | 会 一点儿 。 我 做 鱼 做 得 还=bastante/fairly 可以=bien/OK 。 | Un poco. El pescado no me queda mal. | A little. My fish is not bad. |
+| anna | 很 好吃 ， 我 最 爱=me_encanta/love 吃 面条儿 。 你 会=sabes/can 做饭 吗 ？ | Muy rica, y lo que más me gusta son los fideos. ¿Tú sabes cocinar? | It is very good, and I love noodles most of all. Can you cook? |
+| liming | 会=sé/can 一点儿 。 我 做 鱼 做 得 还=bastante/fairly 可以=bien/OK 。 | Un poco. El pescado no me queda mal. | A little. My fish is not bad. |
 | anna | 你 常 自己 做 吗 ？ | ¿Cocinas a menudo? | Do you often cook? |
 | liming | 一=una/a 个 星期 做 一 次 。 奶奶 做饭 做 得 比 我 好 多=mucho/much 了=énfasis/emphasis ！ | Una vez por semana. ¡Mi abuela cocina muchísimo mejor que yo! | Once a week. Grandma cooks much better than I do! |
 | anna | 那=entonces/then 我 可以 跟=con/from 她 学=aprender/learn 做 饺子 吗 ？ 没有=sin/without 肉 的=enlace/link ！ | ¿Entonces puedo aprender con ella a hacer empanadillas? ¡Sin carne! | Then can I learn to make dumplings from her? The kind without meat! |
@@ -239,9 +239,9 @@ To say how often, the period comes first and the number of times goes after the 
 | text | es | en |
 | --- | --- | --- |
 | 奶茶 ： 大 杯 二·十 元 ， 小 杯 十·五 元 。 | Té con leche: vaso grande, 20 yuanes; chico, 15 yuanes. | Milk tea: large 20 yuan, small 15 yuan. |
-| 红茶 、 绿茶 ： 一 杯 十·八 元 ， 再 来=tráigame/bring_me 一 杯 ， 便宜 八 元 。 | Té negro y té verde: 18 yuanes la taza. La segunda cuesta 8 yuanes menos. | Black tea and green tea: 18 yuan a cup. The second cup is 8 yuan off. |
-| 咖啡 ： 冷 的=uno/one 热=caliente/hot 的=uno/one 都 有 ， 二·十·二 元 。 | Café: frío o caliente, 22 yuanes. | Coffee: hot or cold, 22 yuan. |
-| 下午 三 点 到 五 点 ， 点2=pida/order 一 杯 咖啡 ， 给 您 一=un/a 个 小 面包 。 | De tres a cinco de la tarde, con cada café le damos un pan pequeño. | From three to five in the afternoon, order a coffee and we give you a small bun. |
+| 红茶 、 绿茶 ： 一 杯 十·八 元 ， 再=más/more 来=tráigame/bring_me 一 杯 ， 便宜 八 元 。 | Té negro y té verde: 18 yuanes la taza. La segunda cuesta 8 yuanes menos. | Black tea and green tea: 18 yuan a cup. The second cup is 8 yuan off. |
+| 咖啡 ： 冷 的=uno/one 热=caliente/hot 的=uno/one 都 有=haber/there_is ， 二·十·二 元 。 | Café: frío o caliente, 22 yuanes. | Coffee: hot or cold, 22 yuan. |
+| 下午 三 点 到=hasta/to 五 点 ， 点2=pida/order 一 杯 咖啡 ， 给 您 一=un/a 个 小 面包 。 | De tres a cinco de la tarde, con cada café le damos un pan pequeño. | From three to five in the afternoon, order a coffee and we give you a small bun. |
 | 在=en/at 这里 喝 还是=o/or 拿=tomar/take·走=llevárselo/away ， 请 告诉 我们 。 | Díganos si es para tomar aquí o para llevar. | Please tell us if it is for here or to go. |
 
 ## text what-maria-eats
@@ -255,4 +255,4 @@ To say how often, the period comes first and the number of times goes after the 
 | 在=en/in 中国 ， 我 常 去 学校 旁边 的 小 饭馆 吃 早饭 ， 喝 一 杯 热=caliente/hot 牛奶 ， 吃 两 个 包子 。 | En China suelo desayunar en un restaurancito junto a la escuela: un vaso de leche caliente y dos bollos rellenos. | In China, I often have breakfast at a little restaurant next to the school: a glass of hot milk and two stuffed buns. |
 | 第-一=primera/one 次 点2 菜=platos/dishes 的=de/of 时候 ， 我 不 认识=conocía/know 菜=platos/dishes 的 名字 ， 就=entonces/so 点2·了=completado/completed 三 个 最 便宜 的=uno/one 。 | La primera vez que pedí no conocía los nombres de los platos, así que pedí los tres más baratos. | The first time I ordered, I did not know the names of the dishes, so I ordered the three cheapest ones. |
 | 菜=platos/dishes 来·了=completado/completed ， 是 米饭 、 面条儿 和 包子 ！ | Llegaron los platos: ¡arroz, fideos y bollos! | The dishes came: rice, noodles and buns! |
-| 现在 我 能 看=leer/read·懂 很 多 菜=platos/dishes 的 名字 了 ， 去 饭馆 的=de/of 时候 ， 朋友·们 都 让=piden/ask 我 点2 。 | Ahora ya entiendo los nombres de muchos platos, y cuando vamos a un restaurante mis amigos me piden que ordene yo. | Now I can read the names of many dishes, and when we go to a restaurant, my friends all ask me to order. |
+| 现在 我 能 看=leer/read·懂 很 多=muchos/many 菜=platos/dishes 的 名字 了 ， 去 饭馆 的=de/of 时候 ， 朋友·们 都=siempre/always 让=piden/ask 我 点2 。 | Ahora ya entiendo los nombres de muchos platos, y cuando vamos a un restaurante mis amigos me piden que ordene yo. | Now I can read the names of many dishes, and when we go to a restaurant, my friends all ask me to order. |

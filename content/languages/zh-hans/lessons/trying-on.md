@@ -56,7 +56,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 您 好 ， 我 可以 [试/查/讲] 一下=un_momento/briefly 吗 ？ | Disculpe, ¿me lo puedo probar? | Excuse me, may I try it on? |
-| 这 个 办法 不 错=mal/bad ， 咱们 试·试 吧 。 | No es mala idea, vamos a intentarlo. | That’s not a bad idea. Let’s try it. |
+| 这 个 办法 不错 ， 咱们 试·试 吧 。 | No es mala idea, vamos a intentarlo. | That’s not a bad idea. Let’s try it. |
 | ~ 我 试·了=completado/completed 三 件=prenda/item 衬衫 。 | Me probé tres camisas. | I tried on three shirts. |
 
 ## rule counting-clothes
@@ -76,7 +76,7 @@ review:
 | --- | --- | --- |
 | 我 想 买 一 [双/条/件] 黑色 的=enlace/link 鞋 。 | Quiero comprar unos zapatos negros. | I want to buy a pair of black shoes. |
 | 这 条 裙子 比 那 条 长 。 | Esta falda es más larga que esa. | This skirt is longer than that one. |
-| 请 再 给 我们 一 双 筷子 。 | Otro par de palillos, por favor. | Could we have another pair of chopsticks, please? |
+| 请 再=más/more 给 我们 一 双 筷子 。 | Otro par de palillos, por favor. | Could we have another pair of chopsticks, please? |
 | 外面 很 冷 ， 穿 那 件=prenda/item 大衣 吧 。 | Hace mucho frío afuera, ponte ese abrigo. | It’s very cold outside. Wear that coat. |
 
 ## rule looks-like
@@ -94,8 +94,8 @@ They give a first impression: “seem”, “look”. 其实 can then introduce 
 
 | text | es | en |
 | --- | --- | --- |
-| 这 双 鞋 看 [起来/进来/回来]=se_ve/looks 很 贵 ， 其实 不 到 一·百 块 。 | Estos zapatos se ven caros, pero en realidad no llegan a cien yuanes. | These shoes look expensive, but actually they’re under a hundred yuan. |
-| 你 看·上去=te_ves/look 有点儿 累 ， 昨天 没 睡·好 吗 ？ | Te ves un poco cansado, ¿no dormiste bien ayer? | You look a bit tired. Didn’t you sleep well last night? |
+| 这 双 鞋 看=parecer/seem [起来/进来/回来]=se_ve/looks 很 贵 ， 其实 不 到 一·百 块 。 | Estos zapatos se ven caros, pero en realidad no llegan a cien yuanes. | These shoes look expensive, but actually they’re under a hundred yuan. |
+| 你 看·上去=te_ves/look 有点儿 累 ， 昨天 没 睡·好=bien/well 吗 ？ | Te ves un poco cansado, ¿no dormiste bien ayer? | You look a bit tired. Didn’t you sleep well last night? |
 
 ## rule actually-qishi
 
@@ -112,8 +112,8 @@ It corrects an idea or tells the other person something they don’t know. It ca
 
 | text | es | en |
 | --- | --- | --- |
-| 大家 都 说 好看 ， [其实/当然/如果] 我 不 太 喜欢 。 | Todos dicen que está bonito, pero en realidad a mí no me gusta mucho. | Everyone says it looks good, but actually I don’t like it much. |
-| 他 其实 会=sabe/can 说 中文 ， 可是 不好意思 说 。 | En realidad sabe chino, pero le da pena hablarlo. | He can actually speak Chinese, but he’s too shy to. |
+| 大家 都 说=decir/say 好看 ， [其实/当然/如果] 我 不 太 喜欢 。 | Todos dicen que está bonito, pero en realidad a mí no me gusta mucho. | Everyone says it looks good, but actually I don’t like it much. |
+| 他 其实 会=sabe/can 说 中文 ， 可是 不好意思 说=decir/say 。 | En realidad sabe chino, pero le da pena hablarlo. | He can actually speak Chinese, but he’s too shy to. |
 
 ## rule extremely
 
@@ -167,7 +167,7 @@ A quality followed by 什么 rejects what was just said: 贵什么！, “Expens
 | text | es | en |
 | --- | --- | --- |
 | “ 你=tu/your 的 上衣 真 好看 ！ ” “ 好看 什么 ， 都=ya/already 旧 了 。 ” | —¡Qué bonita chamarra! —Qué va, si ya está vieja. | “Your jacket is so nice!” “Nice? It’s old by now.” |
-| 这 家=unidad/unit 店 的 衣服 不 [怎么样/什么/多少]=gran_cosa/great ， 又 贵 又 难看 。 | La ropa de esta tienda no vale la pena: es cara y fea. | The clothes in this store aren’t great. They’re expensive and ugly. |
+| 这 家=unidad/unit 店 的 衣服 不 [怎么样/什么/多少]=gran_cosa/great ， 又=además/also 贵 又=además/also 难看 。 | La ropa de esta tienda no vale la pena: es cara y fea. | The clothes in this store aren’t great. They’re expensive and ugly. |
 
 ## rule blue-and-yellow
 
@@ -252,9 +252,9 @@ To give advice, use 应该 or 不能 with 穿. 再……也…… means “no ma
 | clerk | 有=tiene/has 。 您 去 里面 试·试 。 …… 啊 ， 漂亮 极 了=énfasis/emphasis ！ | Sí. Pase a probársela. … ¡Ay, le queda preciosa! | Yes, we do. You can try it on inside. … Oh, it looks gorgeous! |
 | anna | 玛丽 ， 你 觉得 呢 ？ | María, ¿tú qué dices? | María, what do you think? |
 | mali | 颜色 很 好看 ， 可是 有点儿 短 。 | El color es muy bonito, pero te queda un poco corta. | The color is lovely, but it’s a little short. |
-| anna | 短 什么 ！ 大小 正 合适 。 我 满意 极 了=énfasis/emphasis ！ 多少 钱 ？ | ¡Qué va a estar corta! Es justo mi talla. ¡Me encanta! ¿Cuánto cuesta? | Short? No way! It’s just my size. I love it! How much is it? |
+| anna | 短 什么 ！ 大小 正=justo/just 合适 。 我 满意 极 了=énfasis/emphasis ！ 多少 钱 ？ | ¡Qué va a estar corta! Es justo mi talla. ¡Me encanta! ¿Cuánto cuesta? | Short? No way! It’s just my size. I love it! How much is it? |
 | clerk | 九·百 八 。 | Novecientos ochenta. | Nine hundred and eighty. |
-| anna | …… 玛丽 ， 其实 你 说 得 对 ， 是=sí/indeed 有点儿 短 。 | … María, en realidad tienes razón, sí está un poco corta. | … María, actually you’re right. It is a little short. |
+| anna | …… 玛丽 ， 其实 你 说=decir/say 得 对 ， 是=sí/indeed 有点儿 短 。 | … María, en realidad tienes razón, sí está un poco corta. | … María, actually you’re right. It is a little short. |
 
 ## dialogue two-left-shoes
 
@@ -266,8 +266,8 @@ To give advice, use 应该 or 不能 with 穿. 再……也…… means “no ma
 | dawei | 你好 ， 这 双 鞋 是=énfasis/emphasis 我 昨天 买 的=énfasis/emphasis 。 能 换 一下=un_momento/briefly 吗 ？ | Hola, estos zapatos los compré ayer. ¿Me los pueden cambiar? | Hi, I bought these shoes yesterday. Can I exchange them? |
 | clerk | 可以 。 大小 不 合适 吗 ？ | Sí. ¿No le quedaron? | Sure. Aren’t they the right size? |
 | dawei | 大小 合适 ， 颜色 我 也 很 满意 。 | Sí me quedan, y el color me gusta mucho. | The size is right, and I’m very happy with the color too. |
-| clerk | 那=entonces/then 有=hay/there_is 什么 问题 呢=énfasis/emphasis ？ | ¿Entonces cuál es el problema? | Then what’s the problem? |
-| dawei | 两 只=unidades/of_them 都 是 左 边 的=uno/one 。 | Es que los dos son del pie izquierdo. | They’re both for the left foot. |
+| clerk | 那=entonces/then 有=hay/there_is 什么 问题=problema/problem 呢=énfasis/emphasis ？ | ¿Entonces cuál es el problema? | Then what’s the problem? |
+| dawei | 两 只=unidades/of_them 都=los_dos/both 是 左边 的=uno/one 。 | Es que los dos son del pie izquierdo. | They’re both for the left foot. |
 | clerk | 真 对不起 ！ 您 昨天 没 试 吗 ？ | ¡Qué pena! ¿No se los probó ayer? | I’m so sorry! Didn’t you try them on yesterday? |
 | dawei | 试 了 。 我 还=hasta/even 说=dije/said “ 舒服 得 很 ” 。 | Sí. Y hasta dije: «Son comodísimos». | I did. I even said, “They’re really comfortable.” |
 
@@ -279,9 +279,9 @@ To give advice, use 应该 or 不能 with 穿. 再……也…… means “no ma
 | text | es | en |
 | --- | --- | --- |
 | 上=pasado/last 个 星期 ， 我 在=en/at 网上 买·了=completado/completed 一 件=prenda/item 黄色 的=enlace/link 衬衫 ， 才=solo/only 五·十 块 。 | La semana pasada compré por internet una camisa amarilla, a solo cincuenta yuanes. | Last week I bought a yellow shirt online for only fifty yuan. |
-| 照片 上=en/on 看·起来=se_veía/looked 不错 ， 其实 颜色 很 难看 ， 大小 也 不 对 。 | En la foto se veía bien, pero en realidad el color es feo y tampoco es mi talla. | It looked fine in the photo, but actually the color is ugly, and it’s the wrong size. |
+| 照片 上=en/on 看=parecer/seem·起来=se_veía/looked 不错 ， 其实 颜色 很 难看 ， 大小 也 不 对 。 | En la foto se veía bien, pero en realidad el color es feo y tampoco es mi talla. | It looked fine in the photo, but actually the color is ugly, and it’s the wrong size. |
 | 安娜 说=dice/says 一点儿=nada/at_all 也=ni/even 不 难看 ， 跟 咱们 的=de/of 沙发 一样 。 | Anna dice que no es nada fea, que es igual a nuestro sofá. | Anna says it isn’t ugly at all. It’s just like our sofa. |
-| 现在 那 件=prenda/item 衬衫 就 在=está/is 沙发 上=en/on ， 谁 都 看 不 见 它 。 | Ahora la camisa está sobre el sofá y nadie la ve. | Now the shirt is on the sofa, and nobody can see it. |
+| 现在 那 件=prenda/item 衬衫 就 在=está/is 沙发 上=en/on ， 谁 都=ni/even 看=ver/see 不 见=percibir/perceive 它 。 | Ahora la camisa está sobre el sofá y nadie la ve. | Now the shirt is on the sofa, and nobody can see it. |
 
 ## text what-to-wear
 

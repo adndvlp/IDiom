@@ -57,7 +57,7 @@ With 都, 除了 leaves something out: “everyone except…”. 以外 can be d
 | text | es | en |
 | --- | --- | --- |
 | 除了 大卫 以外 ， 大家 [都/还/也] 到 了 。 | Excepto David, ya llegaron todos. | Everyone is here except David. |
-| 除了 鱼 ， 我 什么 都=todo/anything 吃 。 | Como de todo menos pescado. | I eat anything except fish. |
+| 除了 鱼 ， 我 什么=todo/everything 都=todo/anything 吃 。 | Como de todo menos pescado. | I eat anything except fish. |
 
 ## rule besides-chule
 
@@ -74,8 +74,8 @@ With 还 or 也, 除了 adds: “besides…”. Look at the second part: 都 tak
 
 | text | es | en |
 | --- | --- | --- |
-| 除了 书 以外 ， 这里 [还/都/就]=también/also 可以 借 电影 。 | Además de libros, aquí también se pueden pedir películas. | Besides books, you can also borrow movies here. |
-| 除了 我 ， 我 弟弟 也 想 来 。 | Además de mí, mi hermano también quiere venir. | Besides me, my brother wants to come too. |
+| 除了=además_de/besides 书 以外 ， 这里 [还/都/就]=también/also 可以 借 电影 。 | Además de libros, aquí también se pueden pedir películas. | Besides books, you can also borrow movies here. |
+| 除了=además_de/besides 我 ， 我 弟弟 也 想 来 。 | Además de mí, mi hermano también quiere venir. | Besides me, my brother wants to come too. |
 
 ## rule only-zhi
 
@@ -110,9 +110,9 @@ Read zhǐ, 只 means “only” and always goes before the verb, not the noun: �
 
 | text | es | en |
 | --- | --- | --- |
-| 这 [种/遍/层] 药 一 天 吃 三 次 。 | Esta medicina se toma tres veces al día. | This medicine is taken three times a day. |
+| 这 [种/遍/层] 药 一 天 吃=tomar/take 三 次 。 | Esta medicina se toma tres veces al día. | This medicine is taken three times a day. |
 | 你 喜欢 看=leer/read 哪 种 书 ？ | ¿Qué tipo de libros te gusta leer? | What kind of books do you like to read? |
-| 苹果 有=hay/there_is 很 多 种 ， 这 种 最 好吃 。 | Hay muchos tipos de manzanas, este es el más rico. | There are many kinds of apples. This kind tastes the best. |
+| 苹果 有=hay/there_is 很 多=muchos/many 种 ， 这 种 最 好吃 。 | Hay muchos tipos de manzanas, este es el más rico. | There are many kinds of apples. This kind tastes the best. |
 
 ## rule other-qita
 
@@ -203,7 +203,7 @@ They go after the number: 十岁以下, “ten and under”; 三天以上, “th
 | text | es | en |
 | --- | --- | --- |
 | 十·二 岁 [以下/以后/下面] 的 孩子 不用 买 票 。 | Los niños de doce años o menos no pagan boleto. | Children twelve and under don’t need a ticket. |
-| 五·百 块 以上 的 东西 可以 送·到=a/to 家=casa/home 。 | Las compras de quinientos yuanes o más se llevan a domicilio. | Purchases of five hundred yuan or more can be delivered. |
+| 五·百 块 以上 的 东西 可以 送=entregar/deliver·到=a/to 家=casa/home 。 | Las compras de quinientos yuanes o más se llevan a domicilio. | Purchases of five hundred yuan or more can be delivered. |
 
 ## rule useful-common
 
@@ -233,8 +233,8 @@ They go after the number: 十岁以下, “ten and under”; 三天以上, “th
 | --- | --- | --- | --- |
 | mali | 您 好 ， 我 想 借 书 。 | Buenos días, quisiera sacar unos libros. | Hello, I’d like to borrow some books. |
 | librarian | 你 有=tiene/has 图书馆 的 卡 吗 ？ | ¿Tienes tarjeta de la biblioteca? | Do you have a library card? |
-| mali | 还=todavía/still 没有 。 我 是 刚 来 的=enlace/link 留学生 。 | Todavía no. Soy estudiante internacional, acabo de llegar. | Not yet. I’m an international student and I’ve just arrived. |
-| librarian | 没关系 ， 请 在 这儿 写 姓名 和 电话 。 好=listo/done ， 这 是=es/is 你=tu/your 的 卡 。 | No hay problema, escribe aquí tu nombre y tu teléfono. Listo, esta es tu tarjeta. | No problem. Write your name and phone number here. There, this is your card. |
+| mali | 还=todavía/still 没有=no/not 。 我 是 刚 来 的=enlace/link 留学生 。 | Todavía no. Soy estudiante internacional, acabo de llegar. | Not yet. I’m an international student and I’ve just arrived. |
+| librarian | 没关系 ， 请 在=en/at 这儿 写 姓名 和 电话 。 好=listo/done ， 这 是=es/is 你=tu/your 的 卡 。 | No hay problema, escribe aquí tu nombre y tu teléfono. Listo, esta es tu tarjeta. | No problem. Write your name and phone number here. There, this is your card. |
 | mali | 一=una/one 次 可以 借 几 本 ？ | ¿Cuántos libros puedo llevar a la vez? | How many can I borrow at a time? |
 | librarian | 一共 十 本 ， 可以 借 一=un/a 个 月=mes/month 。 除了 词典 以外 ， 都 可以 借 。 | Diez en total, por un mes. Todos se prestan menos los diccionarios. | Ten altogether, for a month. You can borrow anything except the dictionaries. |
 | mali | 啊 ， 可是 我 只2 想 借 词典 ！ | Ay, ¡es que yo solo quería un diccionario! | Oh, but a dictionary is the only thing I wanted! |
@@ -248,8 +248,8 @@ They go after the number: 十岁以下, “ten and under”; 三天以上, “th
 | --- | --- | --- | --- |
 | anna | 李明 ， 你 看=leer/read 电子书 吗 ？ | Li Ming, ¿lees libros electrónicos? | Li Ming, do you read e-books? |
 | liming | 看=leer/read ， 手机 里 有=tengo/have 一·百 本 以上 。 | Sí, tengo más de cien en el celular. | Yes, I have over a hundred on my phone. |
-| anna | 这么 多=muchos/many ！ 你 都 看·完 了 ？ | ¡Tantos! ¿Ya los leíste todos? | So many! Have you read them all? |
-| liming | 没有=o_no/or_not ， 只2 看·完 了 一 本 ， 其他 的=cosas/things 还=todavía/still 没 打开 。 | No, solo terminé uno, los demás ni los he abierto. | No, I’ve only finished one. I haven’t opened the others yet. |
+| anna | 这么 多=muchos/many ！ 你 都 看=leer/read·完 了 ？ | ¡Tantos! ¿Ya los leíste todos? | So many! Have you read them all? |
+| liming | 没有=o_no/or_not ， 只2 看=leer/read·完 了=completado/completed 一 本 ， 其他 的=cosas/things 还=todavía/still 没 打开 。 | No, solo terminé uno, los demás ni los he abierto. | No, I’ve only finished one. I haven’t opened the others yet. |
 | anna | 那=entonces/then 你 为什么 还=todavía/still 买 新 的=uno/one ？ | ¿Y por qué sigues comprando? | Then why do you keep buying new ones? |
 | liming | 选 书 比 看=leer/read 书 有意思 ！ | ¡Es que elegir libros es más divertido que leerlos! | Choosing books is more fun than reading them! |
 
@@ -260,10 +260,10 @@ They go after the number: 十岁以下, “ten and under”; 三天以上, “th
 
 | text | es | en |
 | --- | --- | --- |
-| 图书馆 从 早上 八 点 开·到=hasta/until 晚上 十 点 ， 星期·一 上午 休息 。 | La biblioteca abre de ocho de la mañana a diez de la noche; los lunes por la mañana descansa. | The library is open from eight in the morning until ten at night, and closed on Monday mornings. |
+| 图书馆 从 早上 八 点 开=abrir/open·到=hasta/until 晚上 十 点 ， 星期·一 上午 休息 。 | La biblioteca abre de ocho de la mañana a diez de la noche; los lunes por la mañana descansa. | The library is open from eight in the morning until ten at night, and closed on Monday mornings. |
 | 每 个 人=gente/people 可以 借 十 本 以下 ， 一=un/a 个 月=mes/month 以后 必须 还2 。 | Cada persona puede llevar hasta diez libros y debe devolverlos en un mes. | Each person may borrow up to ten books and must return them after a month. |
-| 除了 水 以外 ， 其他 吃 的=cosas/things 、 喝 的=cosas/things 都 不 可以 拿 进来 。 | No se permite entrar con comida ni bebida, excepto agua. | No food or drink may be brought in except water. |
-| 请 安静 。 打 电话 或 聊天儿 ， 请 去 外面 。 | Guarde silencio. Para hablar por teléfono o platicar, salga. | Please be quiet. To make a call or chat, please go outside. |
+| 除了 水 以外 ， 其他 吃 的=cosas/things 、 喝 的=cosas/things 都 不 可以 拿=tomar/take 进来 。 | No se permite entrar con comida ni bebida, excepto agua. | No food or drink may be brought in except water. |
+| 请 安静 。 打电话 或 聊天儿 ， 请 去 外面 。 | Guarde silencio. Para hablar por teléfono o platicar, salga. | Please be quiet. To make a call or chat, please go outside. |
 
 ## text a-useful-book
 
@@ -274,6 +274,6 @@ They go after the number: 十岁以下, “ten and under”; 三天以上, “th
 | --- | --- | --- |
 | 昨天 我 去 图书馆 选 书 ， 一共 看·了=completado/completed 三 种 。 | Ayer fui a la biblioteca a elegir un libro y vi de tres tipos. | Yesterday I went to the library to choose a book, and I looked at three kinds. |
 | 第-一=primer/first 种 都 是 常用 字 ， 很 有用 ， 可是 没意思 。 | El primero traía solo caracteres frecuentes: muy útil, pero aburrido. | The first kind was all common characters: very useful, but boring. |
-| 第-二=segundo/second 种 很 有意思 ， 可是 我 一=una/one 页 都=ni/even 看 不 懂 。 | El segundo era muy interesante, pero no entendía ni una página. | The second kind was very interesting, but I couldn’t understand a single page. |
-| 第-三=tercer/third 种 是=es/is 给=para/for 六 岁 以下 的=enlace/link 孩子 看 的=énfasis/emphasis ， 一 页 只2 有=tiene/has 一=un/a 个 句子 。 | El tercero era para niños de seis años o menos y traía una sola oración por página. | The third kind was for children six and under, with only one sentence on each page. |
-| 我 选·了=completado/completed 第-三=tercer/third 种 。 昨天 晚上 我 就=ya/already 把 它 看·完 了 ！ | Elegí el tercero. ¡Y anoche mismo lo terminé! | I chose the third kind. And I finished it last night! |
+| 第-二=segundo/second 种 很 有意思 ， 可是 我 一=una/one 页 都=ni/even 看=leer/read 不 懂 。 | El segundo era muy interesante, pero no entendía ni una página. | The second kind was very interesting, but I couldn’t understand a single page. |
+| 第-三=tercer/third 种 是=es/is 给=para/for 六 岁 以下 的=enlace/link 孩子 看=leer/read 的=énfasis/emphasis ， 一 页 只2 有=tiene/has 一=un/a 个 句子 。 | El tercero era para niños de seis años o menos y traía una sola oración por página. | The third kind was for children six and under, with only one sentence on each page. |
+| 我 选·了=completado/completed 第-三=tercer/third 种 。 昨天 晚上 我 就=ya/already 把 它 看=leer/read·完 了 ！ | Elegí el tercero. ¡Y anoche mismo lo terminé! | I chose the third kind. And I finished it last night! |

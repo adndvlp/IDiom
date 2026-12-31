@@ -59,8 +59,8 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 请 再 说 一=una/one [遍/句/段] ， 我 没 听 懂 。 | Repítalo, por favor, no le entendí. | Please say it again. I didn’t understand. |
-| 这 个 电影 我 看·过 三 遍 。 | He visto esta película tres veces. | I’ve watched this movie three times. |
+| 请 再 说=decir/say 一=una/one [遍/句/段] ， 我 没 听 懂 。 | Repítalo, por favor, no le entendí. | Please say it again. I didn’t understand. |
+| 这 个 电影 我 看=ver/watch·过 三 遍 。 | He visto esta película tres veces. | I’ve watched this movie three times. |
 | 课文 要=hay_que/have_to 先 听 两 遍 ， 再=luego/then 读 。 | El texto se escucha primero dos veces y luego se lee. | Listen to the text twice first, and then read it. |
 
 ## rule one-by-one
@@ -99,7 +99,7 @@ After 写, 记 or 画, 下来 says that something is kept for later: 写下来, 
 | --- | --- | --- |
 | 请 把 作业 写 [下来/上来/出去]=para_guardarlo/down 。 | Anoten la tarea, por favor. | Please write down the homework. |
 | 他 说 得=tan/so 太 快 ， 我 没 记 下来=para_guardarlo/down 。 | Habló muy rápido y no lo anoté. | He spoke too fast, and I didn’t write it down. |
-| 他 写 下=en_el_papel/down 自己 的 名字 就=entonces/then 走 了 。 | Escribió su nombre y se fue. | He wrote down his name and left. |
+| 他 写 下=en_el_papel/down 自己=propio/own 的 名字 就=entonces/then 走=irse/leave 了 。 | Escribió su nombre y se fue. | He wrote down his name and left. |
 
 ## rule memorize-ji
 
@@ -117,8 +117,8 @@ After 写, 记 or 画, 下来 says that something is kept for later: 写下来, 
 | text | es | en |
 | --- | --- | --- |
 | 上课 的 时候 ， 我 喜欢 [记/练/借] 笔记 。 | En clase me gusta tomar apuntes. | I like to take notes in class. |
-| 今天 的 词 你 都 记·住=retener/keep 了 吗 ？ | ¿Ya te aprendiste todas las palabras de hoy? | Have you learned all of today’s words? |
-| 我 记 不 住=retener/keep 他=su/his 的 名字 。 | No logro aprenderme su nombre. | I can never remember his name. |
+| 今天 的 词 你 都 记=memorizar/remember·住=retener/keep 了 吗 ？ | ¿Ya te aprendiste todas las palabras de hoy? | Have you learned all of today’s words? |
+| 我 记=memorizar/remember 不 住=retener/keep 他=su/his 的 名字 。 | No logro aprenderme su nombre. | I can never remember his name. |
 
 ## rule how-long-doing
 
@@ -135,7 +135,7 @@ When a verb has an object and you also say how long or how well, repeat the verb
 
 | text | es | en |
 | --- | --- | --- |
-| ~ 他 看=leer/read 书 看·了=completado/completed 一 天 。 | Estuvo leyendo todo el día. | He read all day. |
+| ~ 他 看=leer/read 书 看=leer/read·了=completado/completed 一 天 。 | Estuvo leyendo todo el día. | He read all day. |
 | 我 写 作业 写·了=completado/completed 三 个 小时 。 | Estuve tres horas haciendo la tarea. | I spent three hours on my homework. |
 | 她 写 汉字 [写/做/练] 得 很 好看 。 | Escribe los caracteres muy bonito. | She writes characters beautifully. |
 
@@ -154,8 +154,8 @@ The number comes first: 第十页, “page ten”; 第二段, “the second para
 
 | text | es | en |
 | --- | --- | --- |
-| 请 大家 打开 课本 ， 看 第-八 [页/遍/本] 。 | Abran el libro en la página ocho. | Please open your books to page eight. |
-| 这 课 的 课文 有=tiene/has 四 段 。 | El texto de esta lección tiene cuatro párrafos. | The text in this lesson has four paragraphs. |
+| 请 大家 打开 课本 ， 看=leer/read 第-八 [页/遍/本] 。 | Abran el libro en la página ocho. | Please open your books to page eight. |
+| 这 课=lección/lesson 的 课文 有=tiene/has 四 段 。 | El texto de esta lección tiene cuatro párrafos. | The text in this lesson has four paragraphs. |
 | 第-二=segundo/second 段 有=hay/there_is 一=un/a 个 句子 我 不 懂 。 | En el segundo párrafo hay una oración que no entiendo. | There’s a sentence in the second paragraph that I don’t understand. |
 
 ## rule on-the-board
@@ -174,7 +174,7 @@ The number comes first: 第十页, “page ten”; 第二段, “the second para
 | text | es | en |
 | --- | --- | --- |
 | 老师 把 新 词 写·在=en/at 黑板 [上/里/下]=en/on 。 | La profesora escribe las palabras nuevas en el pizarrón. | The teacher writes the new words on the board. |
-| 在=en/in 学习 上=en/on ， 她 帮助·过 我 很 多 次=veces/times 。 | En los estudios me ha ayudado muchas veces. | She has helped me with my studies many times. |
+| 在=en/in 学习=estudio/study 上=en/on ， 她 帮助·过 我 很 多=muchas/many 次=veces/times 。 | En los estudios me ha ayudado muchas veces. | She has helped me with my studies many times. |
 
 ## rule practice-review
 
@@ -191,8 +191,8 @@ The number comes first: 第十页, “page ten”; 第二段, “the second para
 
 | text | es | en |
 | --- | --- | --- |
-| 明天 考试 ， 今天 晚上 我 要=tengo_que/have_to [复习/练习/介绍] 前 五 课 。 | Mañana hay examen, esta noche tengo que repasar las primeras cinco lecciones. | There’s a test tomorrow, so tonight I have to review the first five lessons. |
-| 我 每 天 练 半 个 小时 字 。 | Todos los días practico caligrafía media hora. | I practice my handwriting for half an hour every day. |
+| 明天 考试 ， 今天 晚上 我 要=tengo_que/have_to [复习/练习/介绍] 前=primeras/first 五 课=lección/lesson 。 | Mañana hay examen, esta noche tengo que repasar las primeras cinco lecciones. | There’s a test tomorrow, so tonight I have to review the first five lessons. |
+| 我 每 天 练 半=medio/half 个 小时 字 。 | Todos los días practico caligrafía media hora. | I practice my handwriting for half an hour every day. |
 | 这 页 的 练习=ejercicios/exercises 我 都 做·完 了 。 | Ya terminé todos los ejercicios de esta página. | I’ve finished all the exercises on this page. |
 
 ## rule more-and-more
@@ -210,8 +210,8 @@ The number comes first: 第十页, “page ten”; 第二段, “the second para
 
 | text | es | en |
 | --- | --- | --- |
-| 你=tu/your 的 汉语 [越来越/特别/非常] 好 了 ！ | ¡Tu chino es cada vez mejor! | Your Chinese is getting better and better! |
-| 天气 越来越 热 ， 教室 里 没有 空调 。 | Hace cada vez más calor y en el salón no hay aire acondicionado. | It’s getting hotter and hotter, and there’s no air conditioning in the classroom. |
+| 你=tu/your 的 汉语 [越来越/特别/非常] 好=bueno/good 了 ！ | ¡Tu chino es cada vez mejor! | Your Chinese is getting better and better! |
+| 天气 越来越 热 ， 教室 里 没有=no_haber/there_is_no 空调 。 | Hace cada vez más calor y en el salón no hay aire acondicionado. | It’s getting hotter and hotter, and there’s no air conditioning in the classroom. |
 
 ## rule dictionary-points
 
@@ -228,8 +228,8 @@ The number comes first: 第十页, “page ten”; 第二段, “the second para
 
 | text | es | en |
 | --- | --- | --- |
-| 这 个 字 怎么 读 ？ 我 看 一下=un_momento/briefly [字典/黑板/作业] 。 | ¿Cómo se lee este carácter? Voy a ver el diccionario. | How do you read this character? Let me check the dictionary. |
-| 老师 说·了=completado/completed 三 点=puntos/points ， 我 就=solo/only 记·住=retener/keep 了 一 点=punto/point 。 | La profesora dijo tres puntos y yo solo retuve uno. | The teacher made three points, and I only remember one. |
+| 这 个 字 怎么 读 ？ 我 看=leer/read 一下=un_momento/briefly [字典/黑板/作业] 。 | ¿Cómo se lee este carácter? Voy a ver el diccionario. | How do you read this character? Let me check the dictionary. |
+| 老师 说=decir/say·了=completado/completed 三 点=puntos/points ， 我 就=solo/only 记=memorizar/remember·住=retener/keep 了=completado/completed 一 点=punto/point 。 | La profesora dijo tres puntos y yo solo retuve uno. | The teacher made three points, and I only remember one. |
 
 ## dialogue in-class
 
@@ -238,12 +238,12 @@ The number comes first: 第十页, “page ten”; 第二段, “the second para
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| wang | 同学·们 ， 请 看 黑板 。 今天 我们 学 一=un/a 个 新 对话=diálogo/dialogue 。 | Miren el pizarrón, por favor. Hoy vamos a estudiar un diálogo nuevo. | Class, please look at the board. Today we’re learning a new dialogue. |
+| wang | 同学·们 ， 请 看=mirar/look_at 黑板 。 今天 我们 学 一=un/a 个 新 对话=diálogo/dialogue 。 | Miren el pizarrón, por favor. Hoy vamos a estudiar un diálogo nuevo. | Class, please look at the board. Today we’re learning a new dialogue. |
 | dawei | 老师 ， 在=está/is 课本 第-几 页 ？ | Profesora, ¿en qué página del libro está? | Ms. Wang, what page is it on? |
-| wang | 第-九 页 。 先 听 一=una/one 遍 ， 别 看 书 。 | En la página nueve. Primero lo escuchan una vez, sin ver el libro. | Page nine. First listen once, without looking at the book. |
-| wang | 听·懂 了 吗 ？ 大卫 ， 他们 在 说 什么 ？ | ¿Entendieron? David, ¿de qué hablan? | Did you understand? David, what are they talking about? |
-| dawei | 他们 在 说 …… 吃 饭 ！ | Hablan de… ¡comer! | They’re talking about… eating! |
-| wang | 不 对 ， 他们 在 聊 考试 。 你 早上 没 吃 饭 吧=suposición/guess ？ | No, hablan de un examen. No desayunaste, ¿verdad? | No, they’re discussing an exam. You didn’t have breakfast, did you? |
+| wang | 第-九 页 。 先 听 一=una/one 遍 ， 别 看=leer/read 书 。 | En la página nueve. Primero lo escuchan una vez, sin ver el libro. | Page nine. First listen once, without looking at the book. |
+| wang | 听·懂 了 吗 ？ 大卫 ， 他们 在=están/are 说=decir/say 什么 ？ | ¿Entendieron? David, ¿de qué hablan? | Did you understand? David, what are they talking about? |
+| dawei | 他们 在=están/are 说=decir/say …… 吃 饭 ！ | Hablan de… ¡comer! | They’re talking about… eating! |
+| wang | 不 对 ， 他们 在=están/are 聊 考试 。 你 早上 没 吃 饭 吧=suposición/guess ？ | No, hablan de un examen. No desayunaste, ¿verdad? | No, they’re discussing an exam. You didn’t have breakfast, did you? |
 
 ## dialogue how-do-you-memorize
 
@@ -252,12 +252,12 @@ The number comes first: 第十页, “page ten”; 第二段, “the second para
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| dawei | 玛丽 ， 你 每 次 都 考 得 那么 好 ， 有 什么 办法 ？ | María, siempre te va tan bien en los exámenes, ¿cómo le haces? | María, you always do so well on tests. How do you do it? |
-| mali | 我 把 新 词 写·在=en/at 笔记本 上 ， 每 天 复习 一=una/one 遍 。 | Anoto las palabras nuevas en una libreta y las repaso todos los días. | I write the new words in a notebook and go over them every day. |
+| dawei | 玛丽 ， 你 每 次 都 考 得 那么 好=bien/well ， 有 什么 办法 ？ | María, siempre te va tan bien en los exámenes, ¿cómo le haces? | María, you always do so well on tests. How do you do it? |
+| mali | 我 把 新 词 写·在=en/at 笔记本 上=en/on ， 每 天 复习 一=una/one 遍 。 | Anoto las palabras nuevas en una libreta y las repaso todos los días. | I write the new words in a notebook and go over them every day. |
 | dawei | 就 这样 ？ 我 也 记 笔记 啊 。 | ¿Nada más? Yo también tomo apuntes. | That’s all? I take notes too. |
 | mali | 我 看=a_ver/see 一下=un_momento/briefly 你=tu/your 的 笔记本 。 这 页 是 小 狗 ， 这 页 是 小 猫 …… 你 画 得 真 不错 。 | A ver tu libreta. En esta página hay un perrito, en esta un gatito… Dibujas muy bien. | Let me see your notebook. A puppy on this page, a kitten on this one… You draw really well. |
 | dawei | 上课 的 时候 ， 我 越来越 会=sabe/can 画 了 。 | Es que en clase dibujo cada vez mejor. | I’ve been getting better and better at drawing in class. |
-| mali | 那=entonces/then 你 把 每 个 词 都 画 下来=para_guardarlo/down 吧 ， 这样 你 就=entonces/then 能 记·住=retener/keep 了 ！ | Entonces dibuja cada palabra, ¡así sí te las aprenderás! | Then draw every word. That way you’ll remember them! |
+| mali | 那=entonces/then 你 把 每 个 词 都 画 下来=para_guardarlo/down 吧 ， 这样 你 就=entonces/then 能 记=memorizar/remember·住=retener/keep 了 ！ | Entonces dibuja cada palabra, ¡así sí te las aprenderás! | Then draw every word. That way you’ll remember them! |
 
 ## text maria-studies
 
@@ -267,9 +267,9 @@ The number comes first: 第十页, “page ten”; 第二段, “the second para
 | text | es | en |
 | --- | --- | --- |
 | 每 天 下课 以后 ， 我 先 写 作业 ， 再=luego/then 复习 。 | Todos los días, después de clase, primero hago la tarea y luego repaso. | Every day after class I first do my homework and then review. |
-| 我 把 课文 读 两 遍 ， 第-一=primera/first 遍 看 意思 ， 第-二=segunda/second 遍 练 说 。 | Leo el texto dos veces: la primera me fijo en el sentido y la segunda practico en voz alta. | I read the text twice: the first time for the meaning, and the second to practice speaking. |
-| 不 懂 的=enlace/link 句子 ， 我 用 铅笔 写 一=un/a 个 “ 问 ” 字 ， 第-二=segundo/next 天 问 老师 。 | En las oraciones que no entiendo escribo con lápiz el carácter 问 y al otro día le pregunto a la profesora. | Next to sentences I don’t understand I write the character 问 in pencil, and the next day I ask the teacher. |
-| 现在 我=mi/my 的 课本 上 “ 问 ” 字 越来越 少 了 。 | Ahora en mi libro hay cada vez menos 问. | Now there are fewer and fewer 问s in my textbook. |
+| 我 把 课文 读 两 遍 ， 第-一=primera/first 遍 看=leer/read 意思 ， 第-二=segunda/second 遍 练 说 。 | Leo el texto dos veces: la primera me fijo en el sentido y la segunda practico en voz alta. | I read the text twice: the first time for the meaning, and the second to practice speaking. |
+| 不 懂 的=enlace/link 句子 ， 我 用=con/with 铅笔 写 一=un/a 个 “ 问 ” 字 ， 第-二=segundo/next 天 问 老师 。 | En las oraciones que no entiendo escribo con lápiz el carácter 问 y al otro día le pregunto a la profesora. | Next to sentences I don’t understand I write the character 问 in pencil, and the next day I ask the teacher. |
+| 现在 我=mi/my 的 课本 上=en/on “ 问 ” 字 越来越 少=menos/less 了 。 | Ahora en mi libro hay cada vez menos 问. | Now there are fewer and fewer 问s in my textbook. |
 
 ## text li-mings-dictionary
 
@@ -279,7 +279,7 @@ The number comes first: 第十页, “page ten”; 第二段, “the second para
 | text | es | en |
 | --- | --- | --- |
 | 李明 有=tiene/has 一=una/one 本 旧 词典 ， 是=es/is 他 爷爷 送 的=énfasis/emphasis 。 | Li Ming tiene un diccionario viejo que le regaló su abuelo. | Li Ming has an old dictionary that his grandpa gave him. |
-| 爷爷 年轻 的 时候 ， 晚上 没有 电 ， 他 就=entonces/then 在=en/at 外面 的 灯 下 看=leer/read 词典 。 | De joven, el abuelo no tenía luz por la noche y leía el diccionario afuera, bajo un farol. | When Grandpa was young there was no electricity at night, so he read the dictionary outside under a lamp. |
-| 他 一 页 一 页 地 看 ， 一 句 一 句 地 记 。 | Lo leía página por página y lo memorizaba frase por frase. | He read it page by page and memorized it sentence by sentence. |
+| 爷爷 年轻 的 时候 ， 晚上 没有=no_haber/there_is_no 电 ， 他 就=entonces/then 在=en/at 外面 的 灯 下 看=leer/read 词典 。 | De joven, el abuelo no tenía luz por la noche y leía el diccionario afuera, bajo un farol. | When Grandpa was young there was no electricity at night, so he read the dictionary outside under a lamp. |
+| 他 一 页 一 页 地 看=leer/read ， 一 句 一 句 地 记=memorizar/memorize 。 | Lo leía página por página y lo memorizaba frase por frase. | He read it page by page and memorized it sentence by sentence. |
 | 现在 李明 都 用 手机 ， 可是 这 本 词典 他 还=todavía/still 放·在=en/at 桌子 上 。 | Ahora Li Ming usa el celular para todo, pero todavía tiene ese diccionario en su escritorio. | Now Li Ming uses his phone for everything, but he still keeps that dictionary on his desk. |
 | 他 说=dice/says ： “ 看见 它 ， 我 就=entonces/then 想 努力 学习 。 ” | Dice: «Nada más de verlo me dan ganas de estudiar». | He says, “When I see it, I want to study hard.” |

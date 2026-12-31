@@ -94,7 +94,7 @@ The place comes first, then the verb, and last whoever appears, leaves or is the
 | --- | --- | --- |
 | 前面 来·了=completado/completed 几=unos/a_few 位 游客 。 | Por allí vienen unos turistas. | Some tourists are coming this way. |
 | 树 上 飞·走=irse/away·了=completado/completed 一=una/a 只 鸟 。 | Del árbol salió volando un pájaro. | A bird flew out of the tree. |
-| 草地 上 坐 [着/过/得] 很 多=muchos/many 人=gente/people 。 | Hay mucha gente sentada en el pasto. | There are a lot of people sitting on the grass. |
+| 草地 上 坐=sentarse/sit [着/过/得] 很 多=muchos/many 人=gente/people 。 | Hay mucha gente sentada en el pasto. | There are a lot of people sitting on the grass. |
 
 ## rule surely-will
 
@@ -133,7 +133,7 @@ Here it is not about the past: it adds force to an opinion or an assurance. It o
 | 请 大家 往 中间 站2 ， 准备 照相 ！ | ¡Júntense al centro, va la foto! | Move in to the middle, everyone. Get ready for the photo! |
 | 他们 在=están/are 照相 ， 我们 等 一会儿 再=luego/then 过去 。 | Se están tomando una foto, esperemos un momento antes de pasar. | They’re taking a photo. Let’s wait a moment before we go past. |
 | 这儿 不 能 拍照 。 | Aquí no se permite tomar fotos. | You can’t take photos here. |
-| 爷爷 的 相机 很 旧 ， 可是 照 得 很 好 。 | La cámara de mi abuelo es vieja, pero toma muy buenas fotos. | Grandpa’s camera is old, but it takes good photos. |
+| 爷爷 的 相机 很 旧 ， 可是 照 得 很 好=bien/well 。 | La cámara de mi abuelo es vieja, pero toma muy buenas fotos. | Grandpa’s camera is old, but it takes good photos. |
 
 ## rule keeping-pets
 
@@ -151,7 +151,7 @@ Here it is not about the past: it adds force to an opinion or an assurance. It o
 | text | es | en |
 | --- | --- | --- |
 | 你们 家=casa/home [养/带/搬] 狗 吗 ？ | ¿Tienen perro en su casa? | Do you have a dog at home? |
-| 奶奶 养·了=completado/completed 很 多=muchos/many 花2 。 | Mi abuela tiene muchas flores. | My grandma keeps a lot of flowers. |
+| 奶奶 养=cultivar/grow·了=completado/completed 很 多=muchos/many 花2 。 | Mi abuela tiene muchas flores. | My grandma keeps a lot of flowers. |
 
 ## rule meters
 
@@ -204,8 +204,8 @@ It ends the names of many places: 花园, 校园, 动物园. It stands alone onl
 
 | text | es | en |
 | --- | --- | --- |
-| 这 个 周末 我 想=quiero/want_to 去 [动物园/办公室/洗手间] 看 马 。 | Este fin de semana quiero ir al zoológico a ver los caballos. | This weekend I want to go to the zoo to see the horses. |
-| 大熊猫·园 早上 七 点 半 开 门 。 | El parque de los pandas abre a las siete y media de la mañana. | The panda park opens at seven thirty in the morning. |
+| 这 个 周末 我 想=quiero/want_to 去 [动物园/办公室/洗手间] 看=mirar/look_at 马 。 | Este fin de semana quiero ir al zoológico a ver los caballos. | This weekend I want to go to the zoo to see the horses. |
+| 大熊猫·园 早上 七 点 半 开=abrir/open 门 。 | El parque de los pandas abre a las siete y media de la mañana. | The panda park opens at seven thirty in the morning. |
 | 花园 里 的 草 长2 得 真 快 ！ | ¡Qué rápido crece el pasto del jardín! | The grass in the garden grows so fast! |
 
 ## rule about-pandas
@@ -223,8 +223,8 @@ In speech it is shortened to 熊猫, “bear cat”. Early morning, when they ea
 
 | text | es | en |
 | --- | --- | --- |
-| 大熊猫 一半 时间 在=estoy/am 吃 ， 一半 时间 在=estoy/am 睡 。 | El panda pasa la mitad del tiempo comiendo y la otra mitad durmiendo. | Pandas spend half their time eating and the other half sleeping. |
-| 想=pensar/think 看 大熊猫 ， [最好/终于/突然] 早 一点儿=más/a_bit 去 。 | Para ver a los pandas, lo mejor es ir temprano. | If you want to see the pandas, you’d better go early. |
+| 大熊猫 一半 时间 在=está/is 吃 ， 一半 时间 在=está/is 睡 。 | El panda pasa la mitad del tiempo comiendo y la otra mitad durmiendo. | Pandas spend half their time eating and the other half sleeping. |
+| 想=pensar/think 看=mirar/look_at 大熊猫 ， [最好/终于/突然] 早 一点儿=más/a_bit 去 。 | Para ver a los pandas, lo mejor es ir temprano. | If you want to see the pandas, you’d better go early. |
 
 ## dialogue ten-photos
 
@@ -233,10 +233,10 @@ In speech it is shortened to 熊猫, “bear cat”. Early morning, when they ea
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| mali | 快=rápido/quickly 看 ， 树 上 有=hay/there_is 一=una/one 只 ！ | ¡Miren, hay uno en el árbol! | Look, there’s one in the tree! |
+| mali | 快=rápido/quickly 看=mira/look ， 树 上 有=hay/there_is 一=una/one 只 ！ | ¡Miren, hay uno en el árbol! | Look, there’s one in the tree! |
 | anna | 真 可爱 ！ 它 怎么=por_qué/how_come 一直 不 动 ？ | ¡Qué tierno! ¿Por qué no se mueve? | So cute! Why isn’t it moving? |
-| dawei | 因为 它 吃·饱 了 。 我 吃·饱 了 也 这样 。 | Porque ya se llenó. Yo también me pongo así. | Because it’s full. I’m the same when I’m full. |
-| mali | 大卫 ， 用=con/with 你=tu/your 的 相机 给 我们 照 一 张2 吧 。 | David, tómanos una con tu cámara. | David, take one of us with your camera. |
+| dawei | 因为 它 吃·饱 了 。 我 吃·饱 了=completado/completed 也 这样 。 | Porque ya se llenó. Yo también me pongo así. | Because it’s full. I’m the same when I’m full. |
+| mali | 大卫 ， 用=con/with 你=tu/your 的 相机 给=para/for 我们 照 一 张2 吧 。 | David, tómanos una con tu cámara. | David, take one of us with your camera. |
 | dawei | 好 …… 往 左 一点儿=más/a_bit …… 笑 一下=un_momento/briefly …… 啊 ， 没 电 了=ya/anymore ！ | Va… Un poco a la izquierda… Sonrían… ¡Ay, se acabó la batería! | OK… A bit to the left… Smile… Oh no, the battery’s dead! |
 | anna | 那=entonces/then 用=con/with 我=mi/my 的 手机 照 。 | Entonces tómala con mi celular. | Then use my phone. |
 | mali | …… 大卫 ， 这 十 张2 照片 里 怎么=por_qué/how_come 只2 有=hay/there_is 你 自己 ？ | … David, ¿por qué en las diez fotos sales solo tú? | … David, why are you the only one in all ten photos? |
@@ -249,12 +249,12 @@ In speech it is shortened to 熊猫, “bear cat”. Early morning, when they ea
 | who | text | es | en |
 | --- | --- | --- | --- |
 | passerby | 您 好 ， 请问 大熊猫 在=está/is 哪儿 ？ | Buenos días, ¿dónde están los pandas? | Hello, where are the pandas, please? |
-| clerk | 过2·了=completado/completed 草地 往 右 ， 大概 三·百 米 。 | Pasando el césped, a la derecha, a unos trescientos metros. | Past the lawn and to the right, about three hundred meters. |
+| clerk | 过2=pasar/go_through·了=completado/completed 草地 往 右 ， 大概 三·百 米 。 | Pasando el césped, a la derecha, a unos trescientos metros. | Past the lawn and to the right, about three hundred meters. |
 | passerby | 我 带·了=completado/completed 苹果 ， 可以 给 它们 吃 吗 ？ | Traje manzanas, ¿se las puedo dar? | I’ve brought some apples. Can I give them to them? |
 | clerk | 不行 ， 它们 会=futuro/will 生病 的=énfasis/emphasis 。 | No, se pueden enfermar. | No, they could get ill. |
 | passerby | 那=entonces/then 我 可以 拍照 吗 ？ | ¿Y puedo tomar fotos? | Can I take photos, then? |
 | clerk | 可以 ， 但是 要=hay_que/have_to 安静 一点儿=más/a_bit ， 它们 在=están/are 睡觉 。 | Sí, pero sin hacer ruido, que están durmiendo. | Yes, but please be quiet. They’re sleeping. |
-| passerby | 才 十 点 ， 就=ya/already 睡觉 了 ？ | ¿Apenas son las diez y ya están durmiendo? | It’s only ten, and they’re already asleep? |
+| passerby | 才=apenas/only 十 点 ， 就=ya/already 睡觉 了 ？ | ¿Apenas son las diez y ya están durmiendo? | It’s only ten, and they’re already asleep? |
 | clerk | 它们 早上 八 点 “ 上班 ” ， 吃 两 个 小时 ， 就=ya/already “ 下班 ” 了 。 | A las ocho «entran a trabajar», comen dos horas y «salen». | They “start work” at eight, eat for two hours, and “finish work”. |
 
 ## text zoo-rules
@@ -278,7 +278,7 @@ In speech it is shortened to 熊猫, “bear cat”. Early morning, when they ea
 | text | es | en |
 | --- | --- | --- |
 | 爸爸 、 妈妈 ： 我 在=en/at 成都 ， 今天 终于 看见 大熊猫 了 ！ | Papá, mamá: estoy en Chengdu, ¡y hoy por fin vi a los pandas! | Mom, Dad: I’m in Chengdu, and today I finally saw the pandas! |
-| 它们 又 大 又 胖 ， 一会儿=a_ratos/one_minute 爬 树 ， 一会儿=a_ratos/the_next 在=en/at 草地 上 睡觉 。 | Son grandes y gordos, y a ratos trepan a los árboles y a ratos duermen en el pasto. | They’re big and fat. One minute they’re climbing trees, and the next they’re asleep on the grass. |
+| 它们 又=además/also 大 又=además/also 胖 ， 一会儿=a_ratos/one_minute 爬 树 ， 一会儿=a_ratos/the_next 在=en/at 草地 上 睡觉 。 | Son grandes y gordos, y a ratos trepan a los árboles y a ratos duermen en el pasto. | They’re big and fat. One minute they’re climbing trees, and the next they’re asleep on the grass. |
 | 有=hay/there_is 一=una/one 只 小 的=uno/one 爬·到=a/to 两 米 高 ， 不 会=sabe/can 下来 了=ya/anymore 。 它 妈妈 在=en/at 下面 吃 东西 ， 一点儿=nada/at_all 也=ni/even 不 着急 。 | Uno pequeño trepó dos metros y ya no supo bajar. Su mamá siguió comiendo abajo, de lo más tranquila. | A little one climbed two meters up and couldn’t get down. Its mother went on eating below, not worried at all. |
-| 身边 的 游客 都 在=estoy/am 拍照 ， 有=hay/there_is 一=una/one 个 男人 没有 相机 ， 他 在=estoy/am 画 它们 。 | Todos los turistas a mi alrededor tomaban fotos, pero había un hombre sin cámara que los dibujaba. | The tourists around me were all taking photos, but there was one man without a camera who was drawing them. |
+| 身边 的 游客 都 在=están/are 拍照 ， 有=hay/there_is 一=una/one 个 男人 没有 相机 ， 他 在=está/is 画 它们 。 | Todos los turistas a mi alrededor tomaban fotos, pero había un hombre sin cámara que los dibujaba. | The tourists around me were all taking photos, but there was one man without a camera who was drawing them. |
 | 他 画 得 比 照片 还=aún/even 好看 。 我 买·了=completado/completed 一 张2 ， 送·给=a/to 你们 。 | Sus dibujos eran más bonitos que las fotos. Les compré uno. | His drawings were even nicer than the photos. I bought one for you. |

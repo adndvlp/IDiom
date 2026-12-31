@@ -77,9 +77,9 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 过2 [安检/签证/费用] 的 时候 ， 水 不 能=puede/can 带 进去 。 | Al pasar por seguridad no se puede llevar agua. | You can’t take water through security. |
-| 我 在=en/at 三 号 出口 等 你 ， 我 手 里=en/in 拿·着 一=un/a 本 大 词典 。 | Te espero en la salida 3; llevo en la mano un diccionario enorme. | I’ll be waiting at Exit 3, holding a huge dictionary. |
-| 大厅 的 入口 就 在=está/is 那 家 咖啡 店 旁边 。 | La entrada a la sala está justo al lado de la cafetería. | The entrance to the hall is right next to the coffee shop. |
+| 过2=pasar/go_through [安检/签证/费用] 的 时候 ， 水 不 能=puede/can 带=llevar/take 进去 。 | Al pasar por seguridad no se puede llevar agua. | You can’t take water through security. |
+| 我 在=en/at 三 号=número/number 出口 等 你 ， 我 手 里=en/in 拿·着 一=un/a 本 大 词典 。 | Te espero en la salida 3; llevo en la mano un diccionario enorme. | I’ll be waiting at Exit 3, holding a huge dictionary. |
+| 大厅 的 入口 就 在=está/is 那 家=unidad/unit 咖啡 店 旁边 。 | La entrada a la sala está justo al lado de la cafetería. | The entrance to the hall is right next to the coffee shop. |
 
 ## rule passenger-or-traveler
 
@@ -96,8 +96,8 @@ A 乘客 is someone on board a vehicle; a 旅客 is someone on a journey, whatev
 
 | text | es | en |
 | --- | --- | --- |
-| 这 辆 公交车 最 多=más/more 能=puede/can 坐 四·十 位 [乘客/导游/顾客] 。 | En este autobús caben cuarenta pasajeros como máximo. | This bus holds forty passengers at most. |
-| 过年 的 时候 ， 车站 里=en/in 都 是=son/are 拿·着 箱子 的 旅客 。 | En Año Nuevo, la estación está llena de viajeros con maletas. | At Chinese New Year the station is full of travelers with suitcases. |
+| 这 辆 公交车 最 多=más/more 能=puede/can 坐=sentarse/sit 四·十 位 [乘客/导游/顾客] 。 | En este autobús caben cuarenta pasajeros como máximo. | This bus holds forty passengers at most. |
+| 过年 的 时候 ， 车站=estación/station 里=en/in 都 是=son/are 拿=cargar/carry·着 箱子 的 旅客 。 | En Año Nuevo, la estación está llena de viajeros con maletas. | At Chinese New Year the station is full of travelers with suitcases. |
 
 ## rule taking-transport
 
@@ -115,8 +115,8 @@ A 乘客 is someone on board a vehicle; a 旅客 is someone on a journey, whatev
 | text | es | en |
 | --- | --- | --- |
 | 去 五 层 的 客人 ， 请 [乘坐/推迟/降落] 左边 的 电梯 。 | Para el quinto piso, tomen el elevador de la izquierda. | For the fifth floor, please take the elevator on the left. |
-| 从 这里 乘 地铁 去 机场 ， 只2 要=necesitar/need 半 个 小时 。 | De aquí al aeropuerto es media hora en metro. | It’s only half an hour to the airport by subway. |
-| 我 回 国 得2 转机 ， 路 上=en/on 一共 要=necesitar/need 二·十·六 个 小时 。 | Para volver a mi país tengo que hacer escala: son veintiséis horas en total. | I have to change planes to get home. The whole trip takes twenty-six hours. |
+| 从 这里 乘 地铁 去 机场 ， 只2 要=necesitar/need 半=medio/half 个 小时 。 | De aquí al aeropuerto es media hora en metro. | It’s only half an hour to the airport by subway. |
+| 我 回 国 得2 转机 ， 路上 一共 要=necesitar/need 二·十·六 个 小时 。 | Para volver a mi país tengo que hacer escala: son veintiséis horas en total. | I have to change planes to get home. The whole trip takes twenty-six hours. |
 
 ## rule late-or-on-time
 
@@ -133,8 +133,8 @@ A 乘客 is someone on board a vehicle; a 旅客 is someone on a journey, whatev
 
 | text | es | en |
 | --- | --- | --- |
-| 因为 下 大 雨 ， 运动会 [推迟/准时/降落]·到=hasta/to 下=próximo/next 周 了 。 | Por la lluvia, el torneo se aplazó hasta la próxima semana. | Because of the heavy rain, the sports meet was postponed until next week. |
-| 高铁 一般 都 很 准时 ， 晚·了=completado/completed 一=un/a 分钟 就 坐 不 上 了 。 | El tren rápido suele ser puntual: si llegas un minuto tarde, te deja. | High-speed trains are usually on time. Get there a minute late and you’ve missed it. |
+| 因为 下=caer/fall 大 雨 ， 运动会 [推迟/准时/降落]·到=hasta/to 下=próximo/next 周 了 。 | Por la lluvia, el torneo se aplazó hasta la próxima semana. | Because of the heavy rain, the sports meet was postponed until next week. |
+| 高铁 一般 都=siempre/always 很 准时 ， 晚·了=completado/completed 一=un/a 分钟 就=ya/already 坐 不 上=lograr/manage 了 。 | El tren rápido suele ser puntual: si llegas un minuto tarde, te deja. | High-speed trains are usually on time. Get there a minute late and you’ve missed it. |
 
 ## rule time-enough-or-not
 
@@ -152,7 +152,7 @@ They say whether there is enough time, alone or with a verb after: 来不及吃�
 | text | es | en |
 | --- | --- | --- |
 | 电影 七 点 才 开始 ， 别 着急 ， [来得及/来不及/推迟] 。 | La película no empieza hasta las siete. Tranquilo, sí llegamos. | The movie doesn’t start until seven. Don’t worry, we’ll make it. |
-| 我 早上 起 晚 了 ， 来不及 吃 早饭 。 | Me levanté tarde y no me dio tiempo de desayunar. | I got up late and didn’t have time for breakfast. |
+| 我 早上 起=levantarse/get_up 晚 了 ， 来不及 吃 早饭 。 | Me levanté tarde y no me dio tiempo de desayunar. | I got up late and didn’t have time for breakfast. |
 
 ## rule originally-or-turns-out
 
@@ -170,7 +170,7 @@ It has two uses: “originally, before,” and the discovery, “so that’s it,
 | text | es | en |
 | --- | --- | --- |
 | 她 [原来/将来/究竟] 是=fue/was 厨师 ， 现在 教 汉语 。 | Antes era cocinera; ahora da clases de chino. | She used to be a chef. Now she teaches Chinese. |
-| 找·了=completado/completed 半天 手机 ， 原来 就 在=está/is 我 手 里=en/in ！ | Busqué el celular un buen rato, ¡y resulta que lo traía en la mano! | I looked for my phone forever, and it turned out it was in my hand! |
+| 找·了=completado/completed 半天 手机 ， 原来=resulta_que/it_turns_out 就 在=está/is 我 手 里=en/in ！ | Busqué el celular un buen rato, ¡y resulta que lo traía en la mano! | I looked for my phone forever, and it turned out it was in my hand! |
 | 飞机 晚点 了 ， 我们 只好 取消 原来 的 计划 。 | El avión se retrasó y tuvimos que cancelar el plan original. | The plane was late, so we had to cancel our original plan. |
 
 ## rule heavy-and-weight
@@ -188,8 +188,8 @@ The opposite is 轻, “light.” After an amount it gives the weight: 二十公
 
 | text | es | en |
 | --- | --- | --- |
-| 这个 箱子 太 [重/熟/懒] 了 ， 得2 两 个 人=personas/people 抬 。 | Esta maleta pesa demasiado: hay que cargarla entre dos. | This suitcase is too heavy. It takes two people to lift it. |
-| 刚 出生 的 大熊猫 还=todavía/still 没有 一=un/a 个 苹果 重 。 | Un panda recién nacido pesa menos que una manzana. | A newborn panda weighs less than an apple. |
+| 这个 箱子 太 [重/熟/懒] 了=énfasis/emphasis ， 得2 两 个 人=personas/people 抬=cargar/carry 。 | Esta maleta pesa demasiado: hay que cargarla entre dos. | This suitcase is too heavy. It takes two people to lift it. |
+| 刚 出生 的 大熊猫 还=todavía/still 没有=no_llegar_a/not_as 一=un/a 个 苹果 重=de_peso/in_weight 。 | Un panda recién nacido pesa menos que una manzana. | A newborn panda weighs less than an apple. |
 
 ## rule im-afraid
 
@@ -224,8 +224,8 @@ It is hurrying to make something: 赶火车, 赶时间 “be in a rush,” 赶�
 
 | text | es | en |
 | --- | --- | --- |
-| 对不起 ， 我 得2 去 [赶/剩/挂] 六 点 的 火车 ， 先 走 了 。 | Perdón, me voy: tengo que alcanzar el tren de las seis. | Sorry, I’ve got to run. I have a six o’clock train to catch. |
-| 接·到=lograr/manage 电话 ， 她 十 分钟 就 赶·到=lograr/manage 了 医院 。 | Recibió la llamada y en diez minutos llegó corriendo al hospital. | She got the call and rushed to the hospital in ten minutes. |
+| 对不起 ， 我 得2 去 [赶/剩/挂]=alcanzar/catch 六 点 的 火车 ， 先 走=irse/leave 了 。 | Perdón, me voy: tengo que alcanzar el tren de las seis. | Sorry, I’ve got to run. I have a six o’clock train to catch. |
+| 接=contestar/answer·到=lograr/manage 电话=llamada/call ， 她 十 分钟 就=ya/already 赶·到=lograr/manage 了=completado/completed 医院 。 | Recibió la llamada y en diez minutos llegó corriendo al hospital. | She got the call and rushed to the hospital in ten minutes. |
 
 ## rule so-be-it
 
@@ -242,9 +242,9 @@ It accepts something you don’t like: 贵就贵吧, “so it’s expensive, oh 
 
 | text | es | en |
 | --- | --- | --- |
-| 晚 就 晚 [吧/呢/吗] ， 安全 最 重要 。 | Si llegamos tarde, ni modo: lo importante es la seguridad. | If we’re late, we’re late. Safety comes first. |
-| 贵 就 贵 吧 ， 一=un/a 年 只2 过 一=un/a 次 生日 。 | Es caro, ni modo: solo se cumplen años una vez al año. | It’s expensive, but so be it. You only have one birthday a year. |
-| ~ 旅客 应该 提前 两 个 小时 到 机场 。 | Los viajeros deben llegar al aeropuerto con dos horas de anticipación. | Travelers should get to the airport two hours early. |
+| 晚 就=entonces/then 晚 [吧/呢/吗] ， 安全=seguridad/safety 最 重要 。 | Si llegamos tarde, ni modo: lo importante es la seguridad. | If we’re late, we’re late. Safety comes first. |
+| 贵 就=entonces/then 贵 吧 ， 一=un/a 年 只2 过2=celebrar/celebrate 一=un/a 次 生日 。 | Es caro, ni modo: solo se cumplen años una vez al año. | It’s expensive, but so be it. You only have one birthday a year. |
+| ~ 旅客 应该 提前=con_anticipación/ahead_of_time 两 个 小时 到 机场 。 | Los viajeros deben llegar al aeropuerto con dos horas de anticipación. | Travelers should get to the airport two hours early. |
 
 ## dialogue four-hours-early
 
@@ -253,14 +253,14 @@ It accepts something you don’t like: 贵就贵吧, “so it’s expensive, oh 
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| mali | 现在 才 五 点 ， 我们 九 点 二·十 登机 ， 来得及 ！ | Apenas son las cinco y abordamos a las nueve y veinte. ¡Sobra tiempo! | It’s only five, and we board at nine twenty. We have plenty of time! |
-| liming | 早 到 比 来不及 好 。 走 ， 先 去 过2 安检 。 | Más vale temprano que tarde. Vamos, primero a seguridad. | Better early than too late. Come on, let’s get through security first. |
+| mali | 现在 才=apenas/only 五 点 ， 我们 九 点 二·十 登机 ， 来得及 ！ | Apenas son las cinco y abordamos a las nueve y veinte. ¡Sobra tiempo! | It’s only five, and we board at nine twenty. We have plenty of time! |
+| liming | 早 到 比 来不及 好 。 走 ， 先 去 过2=pasar/go_through 安检 。 | Más vale temprano que tarde. Vamos, primero a seguridad. | Better early than too late. Come on, let’s get through security first. |
 | mali | 大卫 ， 那边 是 出口 ！ | ¡David, por ahí es la salida! | David, that’s the exit! |
-| dawei | 我 知道 ， 可是 你们 看 那个 牌子 ： 我们 的 航班 推迟 了 三 个 小时 。 | Ya sé, pero miren la pantalla: nuestro vuelo se retrasó tres horas. | I know, but look at the board. Our flight’s been delayed three hours. |
-| mali | 也 就 是 说 ， 我们 得2 在=en/at 这儿 坐 七 个 小时 ？ | O sea que ¿vamos a estar aquí siete horas? | So we’ll be sitting here for seven hours? |
+| dawei | 我 知道 ， 可是 你们 看=mirar/look_at 那个 牌子=letrero/sign ： 我们 的 航班 推迟 了=completado/completed 三 个 小时 。 | Ya sé, pero miren la pantalla: nuestro vuelo se retrasó tres horas. | I know, but look at the board. Our flight’s been delayed three hours. |
+| mali | 也 就 是 说=decir/say ， 我们 得2 在=en/at 这儿 坐=sentarse/sit 七 个 小时 ？ | O sea que ¿vamos a estar aquí siete horas? | So we’ll be sitting here for seven hours? |
 | liming | 恐怕 是=es/is 的 …… 原来 的 时间表 不 能=puede/can 用 了 。 | Me temo que sí… El programa ya no sirve. | I’m afraid so… The original schedule is no good anymore. |
-| dawei | 推迟 就 推迟 吧 ， 我 带·了=completado/completed 很 多 零食 。 | Ni modo, que se retrase. Traje mucha comida. | So it’s delayed. Fine by me, I brought plenty of snacks. |
-| mali | 大卫 ， 这 可能 是=es/is 你 第-一=primer/first 次 准备 得3 比 李明 好 。 | David, creo que es la primera vez que vienes mejor preparado que Li Ming. | David, this may be the first time you’ve ever been better prepared than Li Ming. |
+| dawei | 推迟 就=entonces/then 推迟 吧 ， 我 带·了=completado/completed 很 多=muchos/many 零食 。 | Ni modo, que se retrase. Traje mucha comida. | So it’s delayed. Fine by me, I brought plenty of snacks. |
+| mali | 大卫 ， 这 可能 是=es/is 你 第-一=primer/first 次 准备 得 比 李明 好=bien/well 。 | David, creo que es la primera vez que vienes mejor preparado que Li Ming. | David, this may be the first time you’ve ever been better prepared than Li Ming. |
 
 ## dialogue twelve-books
 
@@ -269,13 +269,13 @@ It accepts something you don’t like: 贵就贵吧, “so it’s expensive, oh 
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| clerk | 您 的 箱子 三·十·一 公斤 重 。 这个 航班 每 位 乘客 只2 能=puede/can 带 二·十 公斤 。 | Su maleta pesa treinta y un kilos. En este vuelo cada pasajero puede llevar solo veinte. | Your suitcase weighs thirty-one kilos. Each passenger on this flight is allowed only twenty. |
-| chen | 里面 都 是=son/are 书 。 我 想 在=en/at 飞机 上=en/on 了解 一下 云南 的 历史 。 | Son puros libros. Quería enterarme en el avión de la historia de Yunnan. | It’s all books. I wanted to read up on the history of Yunnan on the plane. |
-| clerk | 十·二 本 ？ 从 起飞 到=hasta/to 降落 只2 有=hay/there_is 三 个 半 小时 。 | ¿Doce? Del despegue al aterrizaje son solo tres horas y media. | Twelve of them? It’s only three and a half hours from takeoff to landing. |
-| chen | 要是 衣服 ， 我 可以 都 穿·上 。 可是 书 …… | Si fuera ropa, me la pondría toda. Pero libros… | If they were clothes, I could put them all on. But books… |
-| liming | 我 说·过 “ 一=un/a 本 就 够 了 ” 。 来 ， 放·到=hasta/to 大卫 的 背包 里=en/in 。 | Te dije que con uno bastaba. A ver, pásalos a la mochila de David. | I told you one was enough. Here, put them in David’s backpack. |
-| chen | 大卫 的 背包 里=en/in 有=hay/there_is 什么 ？ 怎么 比 我 的 书 还 重 ？ | ¿Qué trae David en la mochila? ¿Cómo es que pesa más que mis libros? | What’s in David’s backpack? How is it heavier than my books? |
-| liming | 我 看看 …… 原来 是=son/are 二·十 袋 饼干 ！ | A ver… ¡Resulta que son veinte bolsas de galletas! | Let me see… So that’s it: twenty bags of cookies! |
+| clerk | 您 的 箱子 三·十·一 公斤 重=de_peso/in_weight 。 这个 航班 每 位 乘客 只2 能=puede/can 带 二·十 公斤 。 | Su maleta pesa treinta y un kilos. En este vuelo cada pasajero puede llevar solo veinte. | Your suitcase weighs thirty-one kilos. Each passenger on this flight is allowed only twenty. |
+| chen | 里面 都=todo/all 是=son/are 书 。 我 想 在=en/at 飞机 上=en/on 了解 一下 云南 的 历史 。 | Son puros libros. Quería enterarme en el avión de la historia de Yunnan. | It’s all books. I wanted to read up on the history of Yunnan on the plane. |
+| clerk | 十·二 本 ？ 从 起飞 到=hasta/to 降落 只2 有=hay/there_is 三 个 半=medio/half 小时 。 | ¿Doce? Del despegue al aterrizaje son solo tres horas y media. | Twelve of them? It’s only three and a half hours from takeoff to landing. |
+| chen | 要是 衣服 ， 我 可以 都 穿·上=puesto/on 。 可是 书 …… | Si fuera ropa, me la pondría toda. Pero libros… | If they were clothes, I could put them all on. But books… |
+| liming | 我 说=decir/say·过 “ 一=un/a 本 就=entonces/then 够 了 ” 。 来 ， 放·到=hasta/to 大卫 的 背包 里=en/in 。 | Te dije que con uno bastaba. A ver, pásalos a la mochila de David. | I told you one was enough. Here, put them in David’s backpack. |
+| chen | 大卫 的 背包 里=en/in 有=hay/there_is 什么 ？ 怎么=por_qué/how_come 比 我 的 书 还=aún_más/even 重 ？ | ¿Qué trae David en la mochila? ¿Cómo es que pesa más que mis libros? | What’s in David’s backpack? How is it heavier than my books? |
+| liming | 我 看看 …… 原来=resulta_que/it_turns_out 是=son/are 二·十 袋 饼干 ！ | A ver… ¡Resulta que son veinte bolsas de galletas! | Let me see… So that’s it: twenty bags of cookies! |
 
 ## text grandmas-first-flight
 
@@ -285,11 +285,11 @@ It accepts something you don’t like: 贵就贵吧, “so it’s expensive, oh 
 | text | es | en |
 | --- | --- | --- |
 | 我 奶奶 七·十·八 岁 才 第-一=primer/first 次 乘 飞机 。 | Mi abuela viajó en avión por primera vez a los setenta y ocho años. | My grandma took her first flight at seventy-eight. |
-| 过2 安检 的 时候 ， 她 问 那 位 小伙子 吃 饭 了 没有 。 | Al pasar por seguridad, le preguntó al muchacho si ya había comido. | At security, she asked the young man whether he’d eaten yet. |
+| 过2=pasar/go_through 安检 的 时候 ， 她 问 那 位 小伙子 吃 饭 了 没有=o_no/or_not 。 | Al pasar por seguridad, le preguntó al muchacho si ya había comido. | At security, she asked the young man whether he’d eaten yet. |
 | 登机 以后 ， 她 觉得 有点儿 热 ， 想 打开 窗户 。 | Ya a bordo, sintió calor y quiso abrir la ventanilla. | Once on board, she felt a little warm and wanted to open the window. |
-| 飞机 起飞 的 时候 ， 她 紧张 得3 拉·着 旁边 乘客 的 手 。 | Al despegar, de los nervios le agarró la mano al pasajero de al lado. | During takeoff she was so nervous that she held the hand of the passenger next to her. |
-| 飞机 准时 降落 的 时候 ， 他们 俩 已经 是=son/are 好 朋友 了 。 | Cuando el avión aterrizó, puntual, los dos ya eran buenos amigos. | By the time the plane landed, right on time, the two of them were good friends. |
-| 奶奶 说 ： “ 原来 坐 飞机 跟 坐 公交车 差不多 ， 就 是 中间 不 能=puede/can 下 车 。 ” | «Resulta que volar es casi como ir en autobús —dijo—, solo que no te puedes bajar a medio camino». | “It turns out flying is a lot like taking the bus,” she said. “You just can’t get off halfway.” |
+| 飞机 起飞 的 时候 ， 她 紧张 得 拉·着 旁边 乘客 的 手 。 | Al despegar, de los nervios le agarró la mano al pasajero de al lado. | During takeoff she was so nervous that she held the hand of the passenger next to her. |
+| 飞机 准时 降落 的 时候 ， 他们 俩 已经 是=son/are 好=bueno/good 朋友 了 。 | Cuando el avión aterrizó, puntual, los dos ya eran buenos amigos. | By the time the plane landed, right on time, the two of them were good friends. |
+| 奶奶 说=decir/say ： “ 原来=resulta_que/it_turns_out 坐 飞机 跟 坐 公交车 差不多=casi_igual/about_the_same ， 就=solo/just 是 中间 不 能=puede/can 下=bajar/get_off 车 。 ” | «Resulta que volar es casi como ir en autobús —dijo—, solo que no te puedes bajar a medio camino». | “It turns out flying is a lot like taking the bus,” she said. “You just can’t get off halfway.” |
 
 ## text airport-announcement
 
@@ -299,8 +299,8 @@ It accepts something you don’t like: 贵就贵吧, “so it’s expensive, oh 
 | text | es | en |
 | --- | --- | --- |
 | 各位 旅客 请 注意 ， 飞 上海 的 航班 现在 开始 登机 。 | Atención, viajeros: comienza el abordaje del vuelo con destino a Shanghái. | Attention, passengers: the flight to Shanghai is now boarding. |
-| 请 您 带·好 自己 的 行李 ， 从 十·二 号 门 登机 。 | Tomen su equipaje y aborden por la puerta 12. | Please take your belongings and board at Gate 12. |
+| 请 您 带·好=bien/properly 自己=propio/own 的 行李 ， 从 十·二 号=número/number 门 登机 。 | Tomen su equipaje y aborden por la puerta 12. | Please take your belongings and board at Gate 12. |
 | 需要 转机 的 旅客 ， 请 乘坐 电梯 到 三 层 大厅 。 | Quienes hagan escala, tomen el elevador a la sala del tercer piso. | Connecting passengers, please take the elevator to the third-floor hall. |
-| 飞 西安 的 航班 因为 天气 不 好 ， 推迟·到=hasta/to 下午 四 点 。 | El vuelo a Xi’an se retrasa hasta las cuatro de la tarde por el mal tiempo. | The flight to Xi’an has been delayed until 4 p.m. due to bad weather. |
-| 大厅 入口 旁边 为 您 准备·了=completado/completed 热 水 和 牛奶 。 | Junto a la entrada de la sala hay agua caliente y leche a su disposición. | Hot water and milk are available next to the hall entrance. |
-| 最后 ， 哪 位 旅客 丢·了=completado/completed 一=un/a 只 红色 的 袜子 ？ 请 到 一 号 门 来 取 。 | Por último, ¿a quién se le perdió un calcetín rojo? Pase por él a la puerta 1. | Finally, has anyone lost a red sock? Please pick it up at Gate 1. |
+| 飞 西安 的 航班 因为 天气 不 好=bueno/good ， 推迟·到=hasta/to 下午 四 点 。 | El vuelo a Xi’an se retrasa hasta las cuatro de la tarde por el mal tiempo. | The flight to Xi’an has been delayed until 4 p.m. due to bad weather. |
+| 大厅 入口 旁边 为 您 准备·了=completado/completed 热=caliente/hot 水 和 牛奶 。 | Junto a la entrada de la sala hay agua caliente y leche a su disposición. | Hot water and milk are available next to the hall entrance. |
+| 最后 ， 哪 位 旅客 丢·了=completado/completed 一=un/a 只 红色 的 袜子 ？ 请 到 一 号=número/number 门 来 取 。 | Por último, ¿a quién se le perdió un calcetín rojo? Pase por él a la puerta 1. | Finally, has anyone lost a red sock? Please pick it up at Gate 1. |

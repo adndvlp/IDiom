@@ -85,7 +85,7 @@ Add 人 to the country to say where someone is from. To ask, use 哪国人.
 | text | es | en |
 | --- | --- | --- |
 | 你 好 吗 ？ | ¿Cómo estás? | How are you? |
-| 我 很 好 ， 谢谢 。 你 呢 ？ | Muy bien, gracias. ¿Y tú? | I am fine, thank you. And you? |
+| 我 很 好=bien/well ， 谢谢 。 你 呢 ？ | Muy bien, gracias. ¿Y tú? | I am fine, thank you. And you? |
 
 ## rule hen-adjective
 
@@ -169,8 +169,8 @@ In Chinese an adjective works as a verb and does not take 是. A simple statemen
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| liming | 玛丽 ， 早 ！ | ¡Buenos días, María! | Good morning, María! |
-| mali | 早 ！ 他 是=es/is 大卫 ， 我=mi/my 的 朋友 。 | ¡Buenos días! Él es David, mi amigo. | Good morning! This is David, my friend. |
+| liming | 玛丽 ， 早=buenos_días/morning ！ | ¡Buenos días, María! | Good morning, María! |
+| mali | 早=buenos_días/morning ！ 他 是=es/is 大卫 ， 我=mi/my 的 朋友 。 | ¡Buenos días! Él es David, mi amigo. | Good morning! This is David, my friend. |
 | liming | 你好 ， 大卫 ！ 你 也 是=eres/are 墨西哥·人 吗 ？ | ¡Hola, David! ¿También eres mexicano? | Hello, David! Are you Mexican too? |
 | dawei | 不 是=es/is ， 我 是=soy/am 西班牙·人 。 | No, soy español. | No, I am Spanish. |
 | liming | 认识=conocerte/meet 你 很 高兴 。 | Mucho gusto en conocerte. | Nice to meet you. |

@@ -58,8 +58,8 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 好久 不 见 ！ 你 最近 忙 吗 ？ | ¡Cuánto tiempo sin verte! ¿Has estado ocupado últimamente? | Long time no see! Have you been busy lately? |
-| 我 [好久/以后/多少] 没 看 电影 了 。 | Hace mucho que no veo una película. | I haven’t watched a movie in a long time. |
-| 他 好久 没 给=a/to 妈妈 打 电话 了 。 | Hace mucho que no llama a su mamá. | He hasn’t called his mom in a long time. |
+| 我 [好久/以后/多少] 没 看=ver/watch 电影 了 。 | Hace mucho que no veo una película. | I haven’t watched a movie in a long time. |
+| 他 好久 没 给=a/to 妈妈 打电话 了 。 | Hace mucho que no llama a su mamá. | He hasn’t called his mom in a long time. |
 
 ## rule how-long-jiu
 
@@ -77,7 +77,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 你 等·了=completado/completed 多=cuánto/how 久 ？ | ¿Cuánto tiempo esperaste? | How long did you wait? |
-| 对不起 ， 让 你 等·了=completado/completed 很 [久/多/远] 。 | Perdón por hacerte esperar tanto. | Sorry I kept you waiting so long. |
+| 对不起 ， 让=hacer_que/make 你 等·了=completado/completed 很 [久/多/远] 。 | Perdón por hacerte esperar tanto. | Sorry I kept you waiting so long. |
 | 来 北京 不久 ， 我 就=entonces/then 认识·了=completado/completed 李明 。 | Al poco tiempo de llegar a Beijing conocí a Li Ming. | Not long after coming to Beijing, I met Li Ming. |
 
 ## rule meet-jianmian
@@ -135,8 +135,8 @@ After an action or a length of time, 以前 and 以后 mean “before” and “
 | --- | --- | --- |
 | 睡觉 以前 我 喜欢 看=leer/read 一会儿 书 。 | Antes de dormir me gusta leer un rato. | I like to read for a while before going to sleep. |
 | 下课 [以后/以前/后面]=después/after ， 我们 一起 去 吃 饭 吧 。 | Después de clase vamos a comer juntos. | Let’s go eat together after class. |
-| 两 年 以前 ， 这里 没有 地铁 。 | Hace dos años aquí no había metro. | Two years ago there was no subway here. |
-| 三 天 以后 我 就 回来 。 | En tres días estoy de vuelta. | I will be back in three days. |
+| 两 年 以前 ， 这里 没有=no_haber/there_is_no 地铁 。 | Hace dos años aquí no había metro. | Two years ago there was no subway here. |
+| 三 天 以后 我 就=entonces/then 回来 。 | En tres días estoy de vuelta. | I will be back in three days. |
 
 ## rule time-since
 
@@ -172,7 +172,7 @@ To say how long it has been since something, put the time after it and end with 
 
 | text | es | en |
 | --- | --- | --- |
-| 天气 变 冷 了 。 | El tiempo se puso frío. | The weather has turned cold. |
+| 天气 变=volverse/become 冷 了 。 | El tiempo se puso frío. | The weather has turned cold. |
 | 好久 不 见 ， 你 没 [变/穿/读] ！ | ¡Cuánto tiempo! No has cambiado. | Long time no see! You haven’t changed. |
 | 北京 的 变化 很 大 ， 我 都=ya/already 不 认识 路 了 。 | Beijing cambió mucho, ya no conozco las calles. | Beijing has changed a lot. I don’t know the streets anymore. |
 | 最近 他 有 什么 变化 吗 ？ | ¿Ha cambiado en algo últimamente? | Has he changed in any way lately? |
@@ -193,8 +193,8 @@ Use 高 or 矮 for height and 胖 or 瘦 for build. Among Chinese friends it is 
 | text | es | en |
 | --- | --- | --- |
 | 哥哥 很 高 ， 弟弟 比 他 [矮/瘦/短] 一点儿 。 | El hermano mayor es muy alto y el menor es un poco más bajo. | The older brother is very tall, and the younger one is a little shorter. |
-| 你 比 以前 瘦 了 ， 最近 吃 得 不 好 吗 ？ | Estás más delgado que antes, ¿no has comido bien últimamente? | You are thinner than before. Haven’t you been eating well lately? |
-| 过年 以后 ， 我们=nuestra/our 家 的 猫 变 胖 了 。 | Después del Año Nuevo, nuestro gato engordó. | After New Year our cat got fat. |
+| 你 比 以前 瘦 了 ， 最近 吃 得 不 好=bien/well 吗 ？ | Estás más delgado que antes, ¿no has comido bien últimamente? | You are thinner than before. Haven’t you been eating well lately? |
+| 过年 以后 ， 我们=nuestra/our 家=casa/home 的 猫 变=volverse/become 胖 了 。 | Después del Año Nuevo, nuestro gato engordó. | After New Year our cat got fat. |
 
 ## rule hair-length
 
@@ -212,7 +212,7 @@ Hair and clothes are 长 or 短, not 高 or 矮. To describe someone, name the p
 | text | es | en |
 | --- | --- | --- |
 | 安娜 头发 很 [短/矮/少] 。 | Anna tiene el pelo muy corto. | Anna has very short hair. |
-| 这 条=prenda/pair 裤子 短 了 一点儿 。 | Este pantalón me queda un poco corto. | These pants are a little too short. |
+| 这 条=prenda/pair 裤子 短 了=completado/completed 一点儿 。 | Este pantalón me queda un poco corto. | These pants are a little too short. |
 | 小时候 她=su/her 头发 很 长 。 | De niña tenía el pelo muy largo. | As a child she had very long hair. |
 
 ## rule but-keshi
@@ -250,8 +250,8 @@ The person you chat with goes before, with 跟. The topic goes after 聊: 聊工
 | text | es | en |
 | --- | --- | --- |
 | 奶奶 喜欢 跟 朋友 [聊天儿/说/介绍] 。 | A mi abuela le gusta platicar con sus amigas. | Grandma likes chatting with her friends. |
-| 你们 在 聊 什么 ？ 这么 高兴 ！ | ¿De qué platican? ¡Qué contentos están! | What are you talking about? You look so happy! |
-| 我们 聊·了=completado/completed 一会儿 工作 ， 也 聊·了=completado/completed 一会儿 足球 。 | Platicamos un rato del trabajo y otro del fútbol. | We talked for a while about work, and for a while about soccer. |
+| 你们 在=están/are 聊 什么 ？ 这么 高兴 ！ | ¿De qué platican? ¡Qué contentos están! | What are you talking about? You look so happy! |
+| 我们 聊·了=completado/completed 一会儿 工作=trabajo/work ， 也 聊·了=completado/completed 一会儿 足球 。 | Platicamos un rato del trabajo y otro del fútbol. | We talked for a while about work, and for a while about soccer. |
 
 ## dialogue anna-is-back
 
@@ -261,11 +261,11 @@ The person you chat with goes before, with 跟. The topic goes after 聊: 聊工
 | who | text | es | en |
 | --- | --- | --- | --- |
 | mali | 安娜 ！ 好久 不 见 ！ 你 是=énfasis/emphasis 哪=qué/which 天 回来 的=énfasis/emphasis ？ | ¡Anna! ¡Cuánto tiempo! ¿Qué día volviste? | Anna! Long time no see! What day did you get back? |
-| anna | 昨天 晚上 到 的=énfasis/emphasis 。 啊 ， 我 都=ya/already 想 学校 的 饺子 了 ！ | Llegué anoche. ¡Ay, ya extrañaba las empanadillas de la escuela! | I arrived last night. Oh, I was already missing the dumplings at school! |
-| mali | 你=tu/your 头发 变 短 了 ！ 真 好看 ！ | ¡Traes el pelo corto! ¡Qué bien se te ve! | Your hair is short now! It looks great! |
+| anna | 昨天 晚上 到 的=énfasis/emphasis 。 啊 ， 我 都=ya/already 想=extrañar/miss 学校 的 饺子 了 ！ | Llegué anoche. ¡Ay, ya extrañaba las empanadillas de la escuela! | I arrived last night. Oh, I was already missing the dumplings at school! |
+| mali | 你=tu/your 头发 变=volverse/become 短 了 ！ 真 好看 ！ | ¡Traes el pelo corto! ¡Qué bien se te ve! | Your hair is short now! It looks great! |
 | anna | 谢谢 ！ 我 妈妈 说=dice/says ， 短 头发 洗 得 快=rápido/quickly 。 | ¡Gracias! Mi mamá dice que el pelo corto se lava rápido. | Thank you! My mom says short hair is quick to wash. |
 | mali | 你 跟 大卫 见面 了 吗 ？ | ¿Ya te viste con David? | Have you met up with David yet? |
-| anna | 还=todavía/still 没有 。 他 最近 怎么样 ？ | Todavía no. ¿Cómo ha estado? | Not yet. How has he been lately? |
+| anna | 还=todavía/still 没有=no/not 。 他 最近 怎么样 ？ | Todavía no. ¿Cómo ha estado? | Not yet. How has he been lately? |
 | mali | 他 也 变 了 ， 可是 不 是 头发 ！ | Él también cambió, ¡pero no en el pelo! | He has changed too, but not his hair! |
 
 ## dialogue david-got-fat
@@ -276,8 +276,8 @@ The person you chat with goes before, with 跟. The topic goes after 聊: 聊工
 | who | text | es | en |
 | --- | --- | --- | --- |
 | liming | 大卫 ， 你 是 不 是 胖 了 ？ | David, ¿no estás más gordo? | David, have you put on some weight? |
-| dawei | 没有=o_no/or_not 啊 ！ 是 这 条=prenda/pair 裤子 变 小 了 。 | ¡Claro que no! Es que este pantalón se encogió. | I have not! These pants got smaller. |
-| liming | 裤子 变 小 了 ？ 过年 的 时候 你 吃·了=completado/completed 多少 饺子 ？ | ¿Se encogió el pantalón? ¿Cuántas empanadillas te comiste en Año Nuevo? | The pants got smaller? How many dumplings did you eat over New Year? |
+| dawei | 没有=o_no/or_not 啊 ！ 是 这 条=prenda/pair 裤子 变=volverse/become 小 了 。 | ¡Claro que no! Es que este pantalón se encogió. | I have not! These pants got smaller. |
+| liming | 裤子 变=volverse/become 小 了 ？ 过年 的 时候 你 吃·了=completado/completed 多少 饺子 ？ | ¿Se encogió el pantalón? ¿Cuántas empanadillas te comiste en Año Nuevo? | The pants got smaller? How many dumplings did you eat over New Year? |
 | dawei | 不 多 ， 每 天 三·十 个 。 | No muchas, treinta al día. | Not many. Thirty a day. |
 | liming | 以后 你 跟 我 一起 去 跑步 吧 。 我 以前 也 胖 ， 你 看 现在 ！ | De ahora en adelante ven a correr conmigo. Yo antes también estaba gordo, ¡y mírame ahora! | From now on, come running with me. I used to be fat too, and look at me now! |
 | dawei | 好 ！ 可是 跑步 以前 能 不 能 吃 几=unas/a_few 个 饺子 ？ | ¡Va! Pero ¿puedo comer unas empanadillas antes de correr? | OK! But can I have a few dumplings before the run? |
@@ -289,7 +289,7 @@ The person you chat with goes before, with 跟. The topic goes after 聊: 聊工
 
 | text | es | en |
 | --- | --- | --- |
-| 陈 老师=profesora/teacher ： 您 好 ！ 好久 没 给=a/to 您 打 电话 了 ， 您 最近 身体=de_salud/health 好 吗 ？ | Profesora Chen: ¡Buenas tardes! Hace mucho que no la llamo. ¿Cómo ha estado de salud? | Dear Ms. Chen: Hello! I haven’t called you in a long time. How is your health these days? |
+| 陈 老师=profesora/teacher ： 您 好 ！ 好久 没 给=a/to 您 打电话 了 ， 您 最近 身体=de_salud/health 好=bueno/good 吗 ？ | Profesora Chen: ¡Buenas tardes! Hace mucho que no la llamo. ¿Cómo ha estado de salud? | Dear Ms. Chen: Hello! I haven’t called you in a long time. How is your health these days? |
 | 我 上=pasado/last 个 月 开始 在=en/in 上海 工作 。 公司 很 大 ， 我 每 天 都 很 忙 。 | El mes pasado empecé a trabajar en Shanghái. La empresa es muy grande y todos los días estoy muy ocupado. | Last month I started working in Shanghai. The company is big, and I am busy every day. |
 | 以前 您 常 说=dice/says ： “ 小=joven/young 王 ， 你 太 瘦 了=énfasis/emphasis ， 多=más/more 吃 一点儿 ！ ” 现在 我 不 瘦 了=ya/anymore 。 | Antes usted siempre me decía: «Wang, estás muy delgado, ¡come más!». Ahora ya no estoy delgado. | You always used to say, “Wang, you are too thin. Eat more!” Well, I am not thin anymore. |
 | 下=próximo/next 个 月 我 回 北京 ， 希望 能 跟 您 见·见=vernos/meet 面=cara/face 、 聊·聊=platicar/chat 天=charla/chat 。 | El próximo mes vuelvo a Beijing. Espero que podamos vernos y platicar un rato. | Next month I am coming back to Beijing. I hope we can meet and have a chat. |
@@ -303,7 +303,7 @@ The person you chat with goes before, with 跟. The topic goes after 聊: 聊工
 | --- | --- | --- |
 | 昨天 我 跟 张 爷爷 聊天儿 ， 他 告诉 我 ， 三·十 年 以前 的 北京 不 是 这样 。 | Ayer platiqué con el abuelo Zhang y me contó que hace treinta años Beijing no era así. | Yesterday I chatted with Grandpa Zhang, and he told me that Beijing was not like this thirty years ago. |
 | 那 时候 ， 路上 车 很 少 ， 楼 也 很 矮=bajos/low 。 | En esa época había pocos autos en las calles y los edificios eran bajos. | Back then there were few cars on the roads, and the buildings were low. |
-| “ 地铁 有 了 ， 楼 高 了 ， 可是 路上 的 车 变 慢 了 ！ ” 他 笑·着 说=dice/says 。 | «Ya hay metro y los edificios son altos, ¡pero los autos van más lentos!», dice riéndose. | “We have the subway now, and the buildings are tall, but the cars got slower!” he says with a laugh. |
-| 他 住 在 这儿 很 久 了 ， 每 一=un/one 年 都 能 看见 变化 。 | Vive aquí desde hace mucho y cada año ve cambios. | He has lived here for a long time, and every year he sees changes. |
+| “ 地铁 有=haber/there_is 了 ， 楼 高 了 ， 可是 路上 的 车 变=volverse/become 慢 了 ！ ” 他 笑·着 说=dice/says 。 | «Ya hay metro y los edificios son altos, ¡pero los autos van más lentos!», dice riéndose. | “We have the subway now, and the buildings are tall, but the cars got slower!” he says with a laugh. |
+| 他 住 在=en/at 这儿 很 久 了 ， 每 一=un/one 年 都 能 看见 变化 。 | Vive aquí desde hace mucho y cada año ve cambios. | He has lived here for a long time, and every year he sees changes. |
 | 我 问 他 ： “ 您 呢 ？ 您 变 了 吗 ？ ” | Le pregunté: «¿Y usted? ¿Ha cambiado?». | I asked him, “What about you? Have you changed?” |
-| 他 想·了=completado/completed 一会儿 ， 说=dijo/said ： “ 我 没 变 ， 是 头发 变 了 ， 以前 是 黑色 的=uno/one ， 现在 是 白色 的=uno/one ！ ” | Lo pensó un momento y dijo: «Yo no he cambiado, el que cambió es el pelo: antes era negro ¡y ahora es blanco!». | He thought for a while and said, “I haven’t changed. My hair has. It used to be black, and now it’s white!” |
+| 他 想=pensar/think·了=completado/completed 一会儿 ， 说=dijo/said ： “ 我 没 变 ， 是 头发 变 了 ， 以前 是 黑色 的=uno/one ， 现在 是 白色 的=uno/one ！ ” | Lo pensó un momento y dijo: «Yo no he cambiado, el que cambió es el pelo: antes era negro ¡y ahora es blanco!». | He thought for a while and said, “I haven’t changed. My hair has. It used to be black, and now it’s white!” |

@@ -60,7 +60,7 @@ At the counter you hear 填表; on a notice you read 请填写表格. 填写 tak
 | text | es | en |
 | --- | --- | --- |
 | 请 先 [填写/复习/打扫] 这 张2 表格 。 | Primero llene este formulario, por favor. | Please fill in this form first. |
-| 这 张2 表 太 长 了 ， 我 写·了=completado/completed 半 个 小时 。 | Este formulario es larguísimo, tardé media hora. | This form is so long. It took me half an hour. |
+| 这 张2 表 太 长 了=énfasis/emphasis ， 我 写·了=completado/completed 半=medio/half 个 小时 。 | Este formulario es larguísimo, tardé media hora. | This form is so long. It took me half an hour. |
 
 ## rule on-the-form
 
@@ -78,7 +78,7 @@ A form uses more formal words than conversation: 年龄 for 多大, 国籍 for �
 | text | es | en |
 | --- | --- | --- |
 | 国籍 ： 墨西哥 ， 性别 ： 女 ， 年龄 ： 二·十·四 岁 。 | Nacionalidad: mexicana; sexo: F; edad: 24 años | Nationality: Mexican; sex: F; age: 24 |
-| “ [职业/年龄/日期] ” 这里 ， 写 “ 学生 ” 就 行 。 | En «ocupación», basta con poner «estudiante». | Under “occupation,” just put “student.” |
+| “ [职业/年龄/日期] ” 这里 ， 写 “ 学生 ” 就=entonces/then 行 。 | En «ocupación», basta con poner «estudiante». | Under “occupation,” just put “student.” |
 | 别 问 女士 的 年龄 。 | A las señoras no se les pregunta la edad. | Never ask a lady her age. |
 
 ## rule men-and-women
@@ -96,10 +96,10 @@ A form uses more formal words than conversation: 年龄 for 多大, 国籍 for �
 
 | text | es | en |
 | --- | --- | --- |
-| 这里 只2 卖 [男士/儿子/职业] 衬衫 ， 女士 的 在=en/at 楼 上 。 | Aquí solo hay camisas de caballero, las de dama están arriba. | We only sell men’s shirts here. Women’s are upstairs. |
-| 那 位 男士 的 行李 忘·在=en/at 车 上 了 。 | A ese caballero se le olvidó el equipaje en el coche. | That gentleman left his luggage in the car. |
-| 看 这 本 书 的 人=gente/people ， 男性 比 女性 少 。 | Entre quienes leen este libro hay menos hombres que mujeres. | Fewer men than women read this book. |
-| 这 种 病 ， 女性 和 男性 都 可能 得=contraer/get 。 | Esta enfermedad la pueden tener tanto mujeres como hombres. | Both women and men can get this illness. |
+| 这里 只2 卖 [男士/儿子/职业] 衬衫 ， 女士 的 在=en/at 楼 上=arriba/upstairs 。 | Aquí solo hay camisas de caballero, las de dama están arriba. | We only sell men’s shirts here. Women’s are upstairs. |
+| 那 位 男士 的 行李 忘·在=en/at 车 上=en/on 了 。 | A ese caballero se le olvidó el equipaje en el coche. | That gentleman left his luggage in the car. |
+| 看=leer/read 这 本 书 的 人=gente/people ， 男性 比 女性 少=menos/less 。 | Entre quienes leen este libro hay menos hombres que mujeres. | Fewer men than women read this book. |
+| 这 种 病 ， 女性 和 男性 都=los_dos/both 可能 得=contraer/get 。 | Esta enfermedad la pueden tener tanto mujeres como hombres. | Both women and men can get this illness. |
 
 ## rule making-qualities
 
@@ -117,7 +117,7 @@ A form uses more formal words than conversation: 年龄 for 多大, 国籍 for �
 | text | es | en |
 | --- | --- | --- |
 | 老师 又 讲·了=completado/completed 一=un/a 遍 复习 的 重要=importancia/importance·[性/员/子] 。 | El maestro volvió a explicar la importancia de repasar. | The teacher explained the importance of reviewing once more. |
-| 明天 下 雪 的 可能=posibilidad/chance·性 很 大 。 | Es muy posible que mañana nieve. | There’s a good chance of snow tomorrow. |
+| 明天 下=caer/fall 雪 的 可能=posibilidad/chance·性 很 大 。 | Es muy posible que mañana nieve. | There’s a good chance of snow tomorrow. |
 
 ## rule papers
 
@@ -134,9 +134,9 @@ A form uses more formal words than conversation: 年龄 for 多大, 国籍 for �
 
 | text | es | en |
 | --- | --- | --- |
-| 您 好 ， 请 给 我 看·看 您=su/your 的 [证件/礼物/眼镜] 。 | Buenos días, ¿me permite ver su identificación? | Hello, may I see your ID, please? |
+| 您 好 ， 请 给=a/to 我 看看 您=su/your 的 [证件/礼物/眼镜] 。 | Buenos días, ¿me permite ver su identificación? | Hello, may I see your ID, please? |
 | 我 不 是 中国 人 ， 没有 身份证 ， 护照 可以 吗 ？ | No soy china, no tengo cédula. ¿Sirve el pasaporte? | I’m not Chinese, so I don’t have an ID card. Is a passport all right? |
-| 学生 证 丢 了 ， 要=se_necesita/need 几 天 才 能=puede/can 办·好=listo/done ？ | Perdí la credencial de estudiante. ¿En cuántos días dan otra? | I lost my student card. How many days does it take to get a new one? |
+| 学生 证 丢 了 ， 要=se_necesita/need 几 天 才=solo_así/only_then 能=puede/can 办·好=listo/done ？ | Perdí la credencial de estudiante. ¿En cuántos días dan otra? | I lost my student card. How many days does it take to get a new one? |
 
 ## rule handle-paperwork
 
@@ -171,8 +171,8 @@ It means “whether or not” in writing and paperwork. It goes before the verb 
 
 | text | es | en |
 | --- | --- | --- |
-| 请 写·清楚 您 [是否/如果/虽然] 有 工作 。 | Escriba claramente si tiene trabajo o no. | Please state clearly whether you have a job. |
-| ~ 学校 还=todavía/still 没 决定 是否 参加 比赛 。 | La escuela todavía no decide si participa en la competencia. | The school hasn’t decided yet whether to take part in the competition. |
+| 请 写·清楚 您 [是否/如果/虽然] 有 工作=trabajo/job 。 | Escriba claramente si tiene trabajo o no. | Please state clearly whether you have a job. |
+| ~ 学校 还=todavía/still 没 决定 是否 参加 比赛=competencia/competition 。 | La escuela todavía no decide si participa en la competencia. | The school hasn’t decided yet whether to take part in the competition. |
 
 ## rule hand-in
 
@@ -190,7 +190,7 @@ You hand something to whoever asks for it: 交作业, 交表. It is also to pay 
 | text | es | en |
 | --- | --- | --- |
 | 写·完 的 同学 可以 把 本子 [交/戴/骑]·给=a/to 我=me/me 。 | Los que terminaron pueden entregarme el cuaderno. | If you’ve finished, you can hand in your notebook to me. |
-| 房子 看·好 了 ， 可是 还 没 交 钱 。 | Ya elegimos el departamento, pero todavía no pagamos. | We’ve chosen the apartment, but we haven’t paid yet. |
+| 房子 看·好=decidido/decided 了 ， 可是 还=todavía/still 没 交=pagar/pay 钱 。 | Ya elegimos el departamento, pero todavía no pagamos. | We’ve chosen the apartment, but we haven’t paid yet. |
 
 ## rule careful-zixi
 
@@ -207,8 +207,8 @@ You hand something to whoever asks for it: 交作业, 交表. It is also to pay 
 
 | text | es | en |
 | --- | --- | --- |
-| 你 再 [仔细/热情/聪明] 看·看 ， 眼镜 就 在=está/is 你 头 上 。 | Mira bien: traes los lentes en la cabeza. | Take a closer look. Your glasses are on your head. |
-| 她 检查 得 很 仔细 ， 一=un/a 个 错 字 都=ni/even 没有 。 | Revisó con mucho cuidado y no hay ni un carácter mal. | She checked it very carefully. There isn’t a single wrong character. |
+| 你 再 [仔细/热情/聪明] 看看 ， 眼镜 就 在=está/is 你 头 上 。 | Mira bien: traes los lentes en la cabeza. | Take a closer look. Your glasses are on your head. |
+| 她 检查 得 很 仔细 ， 一=un/a 个 错 字 都=ni/even 没有=no_haber/there_is_no 。 | Revisó con mucho cuidado y no hay ni un carácter mal. | She checked it very carefully. There isn’t a single wrong character. |
 
 ## rule copy-once
 
@@ -226,7 +226,7 @@ With 把, a short verb can’t stand alone: repeat it with 一 or add 一下. �
 | text | es | en |
 | --- | --- | --- |
 | 请 您 把 身份证 [复印/见面/休息] 一下 。 | Por favor, saque una copia de su cédula. | Please make a copy of your ID card. |
-| 交 以前 ， 把 日期 再 看·一·看 。 | Antes de entregarlo, vuelve a mirar la fecha. | Before you hand it in, check the date again. |
+| 交 以前 ， 把 日期 再 看=mirar/look_at·一·看 。 | Antes de entregarlo, vuelve a mirar la fecha. | Before you hand it in, check the date again. |
 
 ## dialogue a-room-form
 
@@ -241,7 +241,7 @@ With 把, a short verb can’t stand alone: repeat it with 一 or add 一下. �
 | clerk | 您 是 来=para/to 学习 的 ， 写 “ 学生 ” 。 日期 别 忘 了 。 | Vino a estudiar, así que ponga «estudiante». Y no olvide la fecha. | You’re here to study, so put “student.” And don’t forget the date. |
 | meina | 这里 还=además/also 问 “ 是否 结婚 ” ， 为什么 要=necesitar/need 知道 这个 ？ | También pregunta si estoy casada. ¿Para qué quieren saberlo? | It also asks whether I’m married. Why do you need to know that? |
 | clerk | 我 也 不 知道 ， 这 张2 表 比 我 的 年龄 都=hasta/even 大 。 | Yo tampoco lo sé, este formulario tiene más años que yo. | I don’t know either. This form is older than I am. |
-| meina | 写·好 了 。 护照 要 复印 吗 ？ | Ya está. ¿Hay que fotocopiar el pasaporte? | All done. Do you need a copy of my passport? |
+| meina | 写·好=listo/done 了 。 护照 要=hay_que/have_to 复印 吗 ？ | Ya está. ¿Hay que fotocopiar el pasaporte? | All done. Do you need a copy of my passport? |
 | clerk | 要 。 复印·完 ， 一起 交·给=a/to 我=me/me 。 | Sí. Cuando tenga la copia, me entrega todo junto. | Yes. Once you’ve copied it, hand everything in to me together. |
 
 ## dialogue zhang-and-the-form
@@ -251,12 +251,12 @@ With 把, a short verb can’t stand alone: repeat it with 一 or add 一下. �
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| zhang | 大卫 ， 我 要=querer/want 参加 老人 羽毛球 比赛 ， 你 帮 我 看·看 这 张2 表 。 | David, quiero entrar al torneo de bádminton para mayores. Ayúdame a ver este formulario. | David, I want to enter the seniors’ badminton tournament. Help me with this form. |
+| zhang | 大卫 ， 我 要=querer/want 参加 老人 羽毛球 比赛=competencia/competition ， 你 帮 我 看看 这 张2 表 。 | David, quiero entrar al torneo de bádminton para mayores. Ayúdame a ver este formulario. | David, I want to enter the seniors’ badminton tournament. Help me with this form. |
 | dawei | 行 。 您 的 国籍 …… 中国 。 身高 呢 ？ | Claro. Su nacionalidad… china. ¿Y su estatura? | Sure. Nationality… Chinese. And your height? |
 | zhang | 一 米 八 。 | Uno ochenta. | One meter eighty. |
-| dawei | 张 爷爷 ， 我 才 一 米 八 ， 您 比 我 矮 一=un/a 个 头 。 | Abuelo Zhang, el que mide uno ochenta soy yo. Usted es una cabeza más bajo. | Grandpa Zhang, I’m one meter eighty. You’re a head shorter than me. |
+| dawei | 张 爷爷 ， 我 才=apenas/only 一 米 八 ， 您 比 我 矮 一=un/a 个 头 。 | Abuelo Zhang, el que mide uno ochenta soy yo. Usted es una cabeza más bajo. | Grandpa Zhang, I’m one meter eighty. You’re a head shorter than me. |
 | zhang | 那 是 我 年轻 时候 的 身高 。 年龄 你 也 写 三·十 吧 。 | Esa era mi estatura de joven. En la edad ponme treinta también. | That was my height when I was young. And put thirty for my age. |
-| dawei | 不 行 ！ 他们 会=futuro/will 看 您=su/your 的 身份证 。 | ¡No se puede! Van a ver su cédula. | I can’t! They’ll look at your ID card. |
+| dawei | 不行 ！ 他们 会=futuro/will 看 您=su/your 的 身份证 。 | ¡No se puede! Van a ver su cédula. | I can’t! They’ll look at your ID card. |
 | zhang | 他们 看 得 那么 仔细 吗 ？ | ¿Tan a fondo revisan? | Do they really check that carefully? |
 
 ## text lost-card-notice
@@ -268,8 +268,8 @@ With 把, a short verb can’t stand alone: repeat it with 一 or add 一下. �
 | --- | --- | --- |
 | 学生 证 是 重要 的 证件 ， 如果 丢 了 ， 请 马上 办理 新 的=uno/one 。 | La credencial de estudiante es un documento importante. Si la pierde, tramite otra de inmediato. | Your student card is an important document. If you lose it, apply for a new one right away. |
 | 一 、 在=en/at 网上 填写 表格 ， 写·清楚 姓名 、 国籍 和 班级 。 | Uno: llene el formulario en línea con su nombre, nacionalidad y grupo. | One: fill in the form online with your name, nationality and class. |
-| 二 、 带 护照 或者 身份证 ， 到 一=un/a 层 办公室 交 二·十 块 钱 。 | Dos: lleve el pasaporte o la cédula a la oficina de la planta baja y pague veinte yuanes. | Two: take your passport or ID card to the office on the first floor and pay twenty yuan. |
-| 三 、 五 天 以后 来 拿 证 ， 请 仔细 检查 姓名 和 日期 。 | Tres: venga por la credencial a los cinco días y revise bien el nombre y la fecha. | Three: come back for your card after five days and check the name and date carefully. |
+| 二 、 带=llevar/carry 护照 或者 身份证 ， 到 一=un/a 层 办公室 交=pagar/pay 二·十 块 钱 。 | Dos: lleve el pasaporte o la cédula a la oficina de la planta baja y pague veinte yuanes. | Two: take your passport or ID card to the office on the first floor and pay twenty yuan. |
+| 三 、 五 天 以后 来 拿=tomar/take 证 ， 请 仔细 检查 姓名 和 日期 。 | Tres: venga por la credencial a los cinco días y revise bien el nombre y la fecha. | Three: come back for your card after five days and check the name and date carefully. |
 | 如果 旧 证 又 找·到=lograr/manage 了 ， 请 交·回来 。 | Si encuentra la credencial anterior, devuélvala. | If you find the old card, please hand it in. |
 
 ## text my-name-does-not-fit
@@ -279,8 +279,8 @@ With 把, a short verb can’t stand alone: repeat it with 一 or add 一下. �
 
 | text | es | en |
 | --- | --- | --- |
-| 中国 的 表格 上 ， 写 姓名 的 地方 很 小 ， 只2 能=puede/can 写 四 个 字 。 | En los formularios chinos el espacio para el nombre es muy chico, solo caben cuatro caracteres. | On Chinese forms, the space for your name is tiny. It only fits four characters. |
-| 可是 在=en/at 我 的 护照 上 ， 姓名 一共 有 四 个 词 。 | Pero en mi pasaporte el nombre tiene en total cuatro palabras. | But in my passport, my name is four words long. |
+| 中国 的 表格 上=en/on ， 写 姓名 的 地方 很 小 ， 只2 能=puede/can 写 四 个 字 。 | En los formularios chinos el espacio para el nombre es muy chico, solo caben cuatro caracteres. | On Chinese forms, the space for your name is tiny. It only fits four characters. |
+| 可是 在=en/at 我 的 护照 上=en/on ， 姓名 一共 有 四 个 词 。 | Pero en mi pasaporte el nombre tiene en total cuatro palabras. | But in my passport, my name is four words long. |
 | 银行 的 女士 看·了=completado/completed 半天 ， 问 我 ： “ 这 是 几 个 人 ？ ” | La señora del banco lo miró un buen rato y me preguntó: «¿Cuántas personas son?». | The woman at the bank looked at it for a long time and asked me, “How many people is this?” |
-| 我 说 就 一=un/a 个 人 ， 她 笑 了 ， 去 拿·来 一=una/a 张2 大 一点儿 的 表 。 | Le dije que una sola. Se rio y fue por un formulario más grande. | I told her just one. She laughed and went to get a bigger form. |
-| 现在 我 每 次 填写 表格 以前 ， 都 先 看·看 纸 有 多 大 。 | Ahora, antes de llenar un formulario, primero me fijo en el tamaño de la hoja. | Now, before I fill in any form, I check how big the paper is. |
+| 我 说=decir/say 就=solo/only 一=un/a 个 人 ， 她 笑 了 ， 去 拿=tomar/take·来=acá/here 一=una/a 张2 大 一点儿 的 表 。 | Le dije que una sola. Se rio y fue por un formulario más grande. | I told her just one. She laughed and went to get a bigger form. |
+| 现在 我 每 次 填写 表格 以前 ， 都 先 看看 纸 有 多=qué_tan/how 大 。 | Ahora, antes de llenar un formulario, primero me fijo en el tamaño de la hoja. | Now, before I fill in any form, I check how big the paper is. |

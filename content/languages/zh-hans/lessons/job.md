@@ -108,8 +108,8 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 他 没 接=contestar/answer 电话 ， [看来/可是/如果] 还=todavía/still 在=estoy/am 睡觉 。 | No contestó el teléfono, por lo visto sigue dormido. | He didn’t answer the phone. It seems he’s still asleep. |
-| 在=para/to 我=mí/me 看来=ver/mind ， 第-一=primer/first 个 办法 更 好 。 | En mi opinión, el primer método es mejor. | In my opinion, the first method is better. |
+| 他 没 接=contestar/answer 电话=llamada/call ， [看来/可是/如果] 还=todavía/still 在=está/is 睡觉 。 | No contestó el teléfono, por lo visto sigue dormido. | He didn’t answer the phone. It seems he’s still asleep. |
+| 在=para/to 我=mí/me 看来=ver/mind ， 第-一=primer/first 个 办法 更 好=bueno/good 。 | En mi opinión, el primer método es mejor. | In my opinion, the first method is better. |
 
 ## rule inside-zhong
 
@@ -162,7 +162,7 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 从 明天 [起/上/完]=en_adelante/on ， 你 就 是=son/are 我们=nuestra/our 店·员=empleado/staff 了=ya/anymore 。 | A partir de mañana ya eres empleado de la tienda. | From tomorrow on, you’re a member of our staff. |
+| 从 明天 [起/上/完]=en_adelante/on ， 你 就=ya/already 是=son/are 我们=nuestra/our 店·员=empleado/staff 了=ya/anymore 。 | A partir de mañana ya eres empleado de la tienda. | From tomorrow on, you’re a member of our staff. |
 | 从 九·月 起=en_adelante/on ， 图书馆 晚上 十 点 关 门 。 | A partir de septiembre la biblioteca cierra a las diez de la noche. | From September on, the library closes at ten at night. |
 
 ## rule good-chance
@@ -181,7 +181,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 有=tengo/have [机会/成绩/季节] 的话 ， 我 想=quiero/want_to 去 外国 工作 。 | Si tengo la oportunidad, me gustaría trabajar en el extranjero. | If I get the chance, I’d like to work abroad. |
-| 这 是=es/is 一=una/a 个 很 好 的=de/of 机会 ， 你 应该 去 试·试=probar/give_it_a_try 。 | Es una muy buena oportunidad, deberías intentarlo. | It’s a very good opportunity. You should give it a try. |
+| 这 是=es/is 一=una/a 个 很 好=bueno/good 的=de/of 机会 ， 你 应该 去 试·试=probar/give_it_a_try 。 | Es una muy buena oportunidad, deberías intentarlo. | It’s a very good opportunity. You should give it a try. |
 
 ## rule asking-about-jobs
 
@@ -199,8 +199,8 @@ This is how you ask about someone’s job. You answer with 我是…… or 我�
 | text | es | en |
 | --- | --- | --- |
 | “ 您 做 什么 工作=trabajo/work ？ ” “ 我 是=soy/am 出租车 [司机/机会/号码] 。 ” | —¿A qué se dedica? —Soy taxista. | “What do you do?” “I’m a taxi driver.” |
-| 那 位 司机 开 得 又 快 又 好 。 | Ese chofer maneja rápido y bien. | That driver is both fast and good. |
-| 银行 工作日 九 点 开 门 ， 周末 十 点 。 | El banco abre a las nueve los días laborables y a las diez los fines de semana. | The bank opens at nine on workdays and at ten on weekends. |
+| 那 位 司机 开 得 又=además/also 快 又=además/also 好=bien/well 。 | Ese chofer maneja rápido y bien. | That driver is both fast and good. |
+| 银行 工作日 九 点 开=abrir/open 门 ， 周末 十 点 。 | El banco abre a las nueve los días laborables y a las diez los fines de semana. | The bank opens at nine on workdays and at ten on weekends. |
 
 ## dialogue job-interview
 
@@ -209,13 +209,13 @@ This is how you ask about someone’s job. You answer with 我是…… or 我�
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| manager | 请 坐 ！ 我 姓 刘 ， 是=soy/am 这儿 的 经理 。 你 为什么 想=quieres/want_to 来 书店 工作 ？ | ¡Siéntate! Me apellido Liu y soy el gerente. ¿Por qué quieres trabajar en una librería? | Have a seat! My name is Liu, and I’m the manager here. Why do you want to work in a bookstore? |
-| liming | 刘 经理 ， 您 好 ！ 我 从小 就 爱 看=leer/read 书 。 | Mucho gusto, señor Liu. Me encanta leer desde niño. | Nice to meet you, Mr. Liu. I’ve loved reading since I was little. |
-| manager | 爱 看=leer/read 书 的=que/who 人=personas/people ， 上班 的 时候 会=futuro/will 不 会=futuro/will 也 看=leer/read ？ | A quienes les encanta leer, ¿no leen también en horas de trabajo? | Don’t people who love reading also read during working hours? |
+| manager | 请 坐=sentarse/sit ！ 我 姓 刘 ， 是=soy/am 这儿 的 经理 。 你 为什么 想=quieres/want_to 来 书店 工作 ？ | ¡Siéntate! Me apellido Liu y soy el gerente. ¿Por qué quieres trabajar en una librería? | Have a seat! My name is Liu, and I’m the manager here. Why do you want to work in a bookstore? |
+| liming | 刘 经理 ， 您 好 ！ 我 从小 就=ya/already 爱=gustar/like 看=leer/read 书 。 | Mucho gusto, señor Liu. Me encanta leer desde niño. | Nice to meet you, Mr. Liu. I’ve loved reading since I was little. |
+| manager | 爱=gustar/like 看=leer/read 书 的=que/who 人=personas/people ， 上班 的 时候 会=futuro/will 不 会=futuro/will 也 看=leer/read ？ | A quienes les encanta leer, ¿no leen también en horas de trabajo? | Don’t people who love reading also read during working hours? |
 | liming | 不 会=futuro/will 的=énfasis/emphasis ！ 我 只2 在=en/at 休息 的 时候 看=leer/read 。 | ¡No, para nada! Yo solo leo en los descansos. | Not at all! I only read on my breaks. |
 | manager | 这儿 主要=sobre_todo/mainly 是=es/is 介绍 书 、 搬 书 ， 有时 很 累 。 | Aquí se trata sobre todo de recomendar libros y cargarlos. A veces cansa. | Here it’s mainly recommending books and carrying them. It can be tiring. |
-| liming | 没 问题 ！ 我 帮 朋友 搬·过=alguna_vez/before 家=casa/home ， 五 楼 ， 没有 电梯 。 | ¡No hay problema! Una vez ayudé a unas amigas a mudarse a un quinto piso sin elevador. | No problem! I once helped some friends move to the fifth floor, with no elevator. |
-| manager | 太 好 了=énfasis/emphasis ！ 下 个 星期·一 ， 你 来 上班 吧 。 | ¡Perfecto! Empiezas el próximo lunes. | Great! You can start next Monday. |
+| liming | 没 问题=problema/problem ！ 我 帮 朋友 搬·过=alguna_vez/before 家=casa/home ， 五 楼=piso/floor ， 没有=no_haber/there_is_no 电梯 。 | ¡No hay problema! Una vez ayudé a unas amigas a mudarse a un quinto piso sin elevador. | No problem! I once helped some friends move to the fifth floor, with no elevator. |
+| manager | 太 好 了=énfasis/emphasis ！ 下=próximo/next 个 星期·一 ， 你 来 上班 吧 。 | ¡Perfecto! Empiezas el próximo lunes. | Great! You can start next Monday. |
 
 ## dialogue the-best-book
 
@@ -224,13 +224,13 @@ This is how you ask about someone’s job. You answer with 我是…… or 我�
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| passerby | 你 好 ， 我 想=quiero/want_to 找 一=un/a 本 关于 画 马 的=que/that 书 。 | Hola, busco un libro sobre cómo pintar caballos. | Hi, I’m looking for a book on how to paint horses. |
-| liming | 这 本 最 好 ， 是=es/is 一=un/a 位 有名 的 画家 写 的=énfasis/emphasis 。 | Este es el mejor, lo escribió un pintor famoso. | This is the best one. It’s by a famous painter. |
+| passerby | 你好 ， 我 想=quiero/want_to 找 一=un/a 本 关于 画 马 的=que/that 书 。 | Hola, busco un libro sobre cómo pintar caballos. | Hi, I’m looking for a book on how to paint horses. |
+| liming | 这 本 最 好=bueno/good ， 是=es/is 一=un/a 位 有名 的 画家 写 的=énfasis/emphasis 。 | Este es el mejor, lo escribió un pintor famoso. | This is the best one. It’s by a famous painter. |
 | passerby | 这 本 啊 …… 在=para/to 我=mí/me 看来=ver/mind ， 他 画 得 很 一般=regular/nothing_special 。 | Ah, ese… En mi opinión, no pinta nada del otro mundo. | Oh, that one… In my opinion, his painting is nothing special. |
 | liming | 怎么 会=futuro/will ？ 我 看=leer/read·了=completado/completed 三 遍 ！ 您 也 懂 画=pintura/painting 吗 ？ | ¿Cómo cree? ¡Yo lo he leído tres veces! ¿Usted sabe de pintura? | What? I’ve read it three times! Do you know about painting? |
-| passerby | 懂 一点儿 。 你 看 一下=un_momento/briefly 最 后面 的 照片 。 | Un poco. Mira la foto que viene al final. | A little. Take a look at the photo at the very back. |
+| passerby | 懂 一点儿 。 你 看=mirar/look_at 一下=un_momento/briefly 最 后面 的 照片 。 | Un poco. Mira la foto que viene al final. | A little. Take a look at the photo at the very back. |
 | liming | …… 啊 ！ 这 不 是=es/is 您 吗 ？ | … ¡Ah! ¿No es usted? | … Oh! Isn’t this you? |
-| passerby | 是 我 。 你 说 得 对 ， 这 本 最 好 。 | Sí, soy yo. Tienes razón, este es el mejor. | It is. And you’re right, this is the best one. |
+| passerby | 是 我 。 你 说=decir/say 得 对 ， 这 本 最 好=bueno/good 。 | Sí, soy yo. Tienes razón, este es el mejor. | It is. And you’re right, this is the best one. |
 
 ## text help-wanted
 
@@ -242,7 +242,7 @@ This is how you ask about someone’s job. You answer with 我是…… or 我�
 | 我们 书店 找 一 名 店·员=empleado/staff 。 | Nuestra librería busca un empleado o empleada. | Our bookstore is looking for a sales assistant. |
 | 主要 工作=trabajo/work ： 介绍 书 、 搬 书 、 打扫 书店 。 | Tareas principales: recomendar libros, cargarlos y limpiar la librería. | Main duties: recommending books, carrying books and cleaning the store. |
 | 时间 ： 工作日 下午 四 点 到=a/to 八 点 ， 周末 休息 。 | Horario: días laborables de cuatro a ocho de la tarde, fines de semana libres. | Hours: workdays from four to eight in the afternoon, weekends off. |
-| 要求=requisitos/requirements ： 认真 、 热情 ， 喜欢 看=leer/read 书 ， 会=sabe/can 外语 更 好 。 | Requisitos: persona responsable, amable y aficionada a la lectura. Se valoran los idiomas. | Requirements: conscientious, friendly and fond of reading. Foreign languages are a plus. |
+| 要求=requisitos/requirements ： 认真 、 热情 ， 喜欢 看=leer/read 书 ， 会=sabe/can 外语 更 好=bueno/good 。 | Requisitos: persona responsable, amable y aficionada a la lectura. Se valoran los idiomas. | Requirements: conscientious, friendly and fond of reading. Foreign languages are a plus. |
 | 感兴趣 的=que/who 朋友 ， 请 在=en/at 工作日 来 找 刘 经理 。 | Las personas interesadas pueden preguntar por el señor Liu en días laborables. | If you’re interested, please come and see Mr. Liu on a workday. |
 
 ## text first-day-at-work
@@ -252,7 +252,7 @@ This is how you ask about someone’s job. You answer with 我是…… or 我�
 
 | text | es | en |
 | --- | --- | --- |
-| 今天 我 第-一=primer/first 天 上班 。 四 点 开始 ， 我 三 点 就 到 了 。 | Hoy fue mi primer día de trabajo. Empezaba a las cuatro y llegué a las tres. | Today was my first day at work. I started at four, but I got there at three. |
+| 今天 我 第-一=primer/first 天 上班 。 四 点 开始 ， 我 三 点 就=ya/already 到 了 。 | Hoy fue mi primer día de trabajo. Empezaba a las cuatro y llegué a las tres. | Today was my first day at work. I started at four, but I got there at three. |
 | 我 以为 在=en/at 书店 工作 可以 天·天=todos_los_días/every_day 看=leer/read 书 ， 其实 是=énfasis/emphasis 天·天=todos_los_días/every_day 搬 书 。 | Creía que en una librería uno se la pasaba leyendo, pero más bien se la pasa cargando libros. | I thought working in a bookstore meant reading books every day. Actually, it means carrying them every day. |
 | 同事·们 都 很 热情 。 有=hay/there_is 一=un/a 位 客人 认得 我 ， 她 是=fue/was 我=mi/my 小学 老师=profesora/teacher 。 | Mis compañeros son muy amables. Una clienta me reconoció: era mi maestra de la primaria. | My colleagues are all very friendly. One customer recognized me: she was my elementary school teacher. |
 | 晚上 八 点 下班 ， 我=mi/my 腿 都=hasta/even 不 会=futuro/will 走 了=ya/anymore 。 | Salí a las ocho de la noche y las piernas ya no me respondían. | I finished at eight in the evening, and my legs would hardly move. |

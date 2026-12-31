@@ -70,7 +70,7 @@ To say that the result did not happen, put 没 in front of it all, with no 了. 
 
 | text | es | en |
 | --- | --- | --- |
-| 对不起 ， 我 [没/不/别] 听=oír/listen·懂 ， 你 能 再 说 一=una/one 次 吗 ？ | Perdón, no entendí, ¿puedes repetirlo? | Sorry, I did not understand. Could you say it again? |
+| 对不起 ， 我 [没/不/别] 听=oír/listen·懂 ， 你 能 再 说=decir/say 一=una/one 次 吗 ？ | Perdón, no entendí, ¿puedes repetirlo? | Sorry, I did not understand. Could you say it again? |
 | 饭 做=hecha/made·好=lista/ready 了 没有=o_no/or_not ？ | ¿Ya está lista la comida? | Is the food ready yet? |
 | 我 还=todavía/still 没 准备 好=listo/ready 。 | Todavía no estoy listo. | I am not ready yet. |
 
@@ -108,7 +108,7 @@ They go before the verb. 常 means the same as 经常 and is common in 不常, �
 | text | es | en |
 | --- | --- | --- |
 | 我们 经常 在=en/in 这个 教室 上课=clase/class 。 | Tenemos clase con frecuencia en este salón. | We often have class in this classroom. |
-| 我 不 常 看 电视 。 | No veo la televisión a menudo. | I do not watch TV often. |
+| 我 不 常 看=ver/watch 电视 。 | No veo la televisión a menudo. | I do not watch TV often. |
 | 他 有时 坐=va_en/goes_by 车 ， 有=algunas/some·时候=veces/times 跑步 去 学校 。 | A veces va en auto y a veces va corriendo a la escuela. | Sometimes he goes to school by car, and sometimes he runs there. |
 
 ## rule dont-bie
@@ -126,7 +126,7 @@ They go before the verb. 常 means the same as 经常 and is common in 不常, �
 
 | text | es | en |
 | --- | --- | --- |
-| 上课 的=de/of 时候 [别/没/不] 看 手机 。 | En clase no mires el celular. | Don’t look at your phone in class. |
+| 上课 的=de/of 时候 [别/没/不] 看=mirar/look_at 手机 。 | En clase no mires el celular. | Don’t look at your phone in class. |
 | 别 说话 了 ， 电影 开始=empieza/starting 了=ya/now 。 | Dejen de hablar, que ya empieza la película. | Stop talking, the movie is starting. |
 
 ## rule tell-gaosu
@@ -186,12 +186,12 @@ To ask what something means, say 是什么意思. 你的意思是… checks what
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| wang | 考试 现在 开始 。 大家 别 说话 ， 也 别 看 书=libro/book 。 | El examen empieza ahora. No hablen ni miren el libro. | The exam starts now. No talking, please, and don’t look at your books. |
+| wang | 考试 现在 开始 。 大家 别 说话 ， 也 别 看=leer/read 书=libro/book 。 | El examen empieza ahora. No hablen ni miren el libro. | The exam starts now. No talking, please, and don’t look at your books. |
 | anna | 老师=profesora ， 我们 几 点 考·完 ？ | Profesora, ¿a qué hora terminamos? | Ms. Wang, what time do we finish? |
 | wang | 十 点 半 。 没 看=leer/read·懂 的=enlace/link 题=preguntas/questions 可以 问 我=me/me 。 | A las diez y media. Pueden consultarme las preguntas que no entiendan. | At half past ten. You can ask me about any question you do not understand. |
 | dawei | 老师=profesora ， 我 写·完=terminé/finished 了 ！ | Profesora, ¡ya terminé de escribir! | Ms. Wang, I have finished! |
 | wang | 真 快 ！ 你 再 看看 ， 有 没有=o_no/or_not 写·错=mal/wrong 的=enlace/link 字=caracteres/characters ？ | ¡Qué rápido! Míralo otra vez, ¿no hay ningún carácter mal escrito? | That was fast! Take another look. Did you write any characters wrong? |
-| dawei | 我 看看 …… 啊=ah/oh ！ 我 写·错=mal/wrong 了 自己=propio/own 的 名字 ！ | A ver… ¡Ah! ¡Escribí mal mi propio nombre! | Let me see… Oh! I wrote my own name wrong! |
+| dawei | 我 看看 …… 啊=ah/oh ！ 我 写·错=mal/wrong 了=completado/completed 自己=propio/own 的 名字 ！ | A ver… ¡Ah! ¡Escribí mal mi propio nombre! | Let me see… Oh! I wrote my own name wrong! |
 
 ## text study-plan
 
@@ -201,11 +201,11 @@ To ask what something means, say 是什么意思. 你的意思是… checks what
 | text | es | en |
 | --- | --- | --- |
 | 我 每 天 早上 都=siempre/always 听 二·十 分钟=minutos/minutes 汉语 ， 有时 听 歌=canciones/songs ， 有时 听 课=clases/lessons 。 | Todas las mañanas escucho chino veinte minutos: a veces canciones y a veces clases. | Every morning I listen to Chinese for twenty minutes, sometimes songs and sometimes lessons. |
-| 没 听·懂 的=que/that 词=palabras/words ， 我 都=todas/all 写 在=en/in 本子 上 。 | Todas las palabras que no entiendo las escribo en el cuaderno. | I write all the words I do not understand in my notebook. |
+| 没 听·懂 的=que/that 词=palabras/words ， 我 都=todas/all 写 在=en/in 本子 上=en/on 。 | Todas las palabras que no entiendo las escribo en el cuaderno. | I write all the words I do not understand in my notebook. |
 | 下午 我 经常 跟 李明 一起 学习 ： 他 帮 我 学 汉语 ， 我 给=a/to 他 介绍 墨西哥 的 歌=canciones/songs 。 | Por la tarde estudio con frecuencia con Li Ming: él me ayuda con el chino y yo le presento canciones mexicanas. | In the afternoon I often study with Li Ming. He helps me with Chinese, and I introduce Mexican songs to him. |
-| 每 个 星期 我 看 一=una/a 个 中国 电影 ， 看 两 次=veces/times 。 | Cada semana veo una película china, dos veces. | Every week I watch a Chinese movie, twice. |
+| 每 个 星期 我 看=ver/watch 一=una/a 个 中国 电影 ， 看 两 次=veces/times 。 | Cada semana veo una película china, dos veces. | Every week I watch a Chinese movie, twice. |
 | 第-一=primera/one 次 看=veo/watch·懂=entiendo/understand 一半 ， 第-二=segunda/two 次 都=todo/all 懂 了 ！ | La primera vez entiendo la mitad; la segunda, ¡ya entiendo todo! | The first time I understand half of it, and the second time I understand it all! |
-| 王 老师=profesora 常 告诉 我们=nos/us ： “ 学习 很 好 ， 但 别 忘=olviden/forget·了=completado/completed 休息 ！ ” | La profesora Wang nos dice a menudo: «Estudiar está muy bien, ¡pero no se olviden de descansar!». | Ms. Wang often tells us, “Studying is good, but don’t forget to rest!” |
+| 王 老师=profesora 常 告诉 我们=nos/us ： “ 学习 很 好=bueno/good ， 但 别 忘=olviden/forget·了=completado/completed 休息 ！ ” | La profesora Wang nos dice a menudo: «Estudiar está muy bien, ¡pero no se olviden de descansar!». | Ms. Wang often tells us, “Studying is good, but don’t forget to rest!” |
 
 ## text exam-rules
 

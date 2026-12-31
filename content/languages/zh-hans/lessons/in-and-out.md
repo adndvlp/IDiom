@@ -59,7 +59,7 @@ review:
 | 外边 太 冷 ， 快=rápido/quickly [进来/进去/出去] 吧 ！ | Afuera hace mucho frío, ¡entra ya! | It is so cold out there. Come in, quick! |
 | 老师=profesora 在=está/is 里边 ， 你 进去 找=ver/see 她 吧 。 | La profesora está adentro, entra a verla. | The teacher is inside. Go in and see her. |
 | 电影 完=terminó/over 了 ， 我们 回去 吧 。 | La película terminó, volvamos. | The movie is over. Let’s go back. |
-| 弟弟 出去 玩 了 ， 还=todavía/still 没 回来 。 | Mi hermano menor salió a jugar y todavía no vuelve. | My younger brother went out to play, and he is not back yet. |
+| 弟弟 出去 玩=divertirse/have_fun 了 ， 还=todavía/still 没 回来 。 | Mi hermano menor salió a jugar y todavía no vuelve. | My younger brother went out to play, and he is not back yet. |
 
 ## rule up-down
 
@@ -114,7 +114,7 @@ The place goes in the middle, before 来 or 去: 回家去, “go back home”. 
 | --- | --- | --- |
 | 下雨 了 ， 快=rápido/quickly 进 房间 [来/回/过] 。 | Está lloviendo, entra rápido a la habitación. | It is raining. Quick, come into the room. |
 | 李明 不 在=está/is ， 他 回 家=casa/home 去 了 。 | Li Ming no está, se fue a su casa. | Li Ming is not here. He has gone back home. |
-| 你 什么 时候 上=subir/come_up 楼 来 ？ | ¿Cuándo subes? | When are you coming up? |
+| 你 什么 时候 上=subir/come_up 楼=escaleras/stairs 来 ？ | ¿Cuándo subes? | When are you coming up? |
 
 ## rule verb-direction
 
@@ -136,7 +136,7 @@ A verb of movement joined to another verb says where the action goes: 走进, �
 | 她 从 书包 里 拿=tomar/take·出=sacó/out 一=una/an 个 苹果 。 | Sacó una manzana de la mochila. | She took an apple out of her school bag. |
 | 每 天 早上 他 都 跑·过2=pasa/past 我 家=casa/home 门口 。 | Todas las mañanas pasa corriendo por la puerta de mi casa. | Every morning he runs past my front door. |
 | 你=tu/your 的 本子 我 已经 拿=llevado/taken·回=de_vuelta/back 家=casa/home 了 。 | Ya me llevé tu cuaderno a casa. | I have already taken your notebook home. |
-| 孩子·们 跑·上=arriba/up 楼 去 了 。 | Los niños subieron corriendo. | The children ran upstairs. |
+| 孩子·们 跑·上=arriba/up 楼=escaleras/stairs 去 了 。 | Los niños subieron corriendo. | The children ran upstairs. |
 
 ## rule two-directions
 
@@ -154,7 +154,7 @@ The direction and the point of view come together after the verb: 跑出去 is t
 | text | es | en |
 | --- | --- | --- |
 | 猫 从 房间 里 跑 [出去/起来/上来] 了 。 | El gato salió corriendo de la habitación. | The cat ran out of the room. |
-| 你 看 ， 她 走 过来 了 ！ | ¡Mira, viene hacia acá! | Look, she is walking over here! |
+| 你 看=mira/look ， 她 走 过来 了 ！ | ¡Mira, viene hacia acá! | Look, she is walking over here! |
 | 你=tu/your 的 手机 我 拿=traído/brought 上来 了 。 | Ya te subí el celular. | I have brought your phone up. |
 | 下雨 了=ya/now ， 快=rápido/quickly 跑 进去 ！ | Está lloviendo, ¡entra corriendo! | It is raining. Run inside, quick! |
 | 三 楼=piso/floor 不 高=alto/high ， 我们 走 上去 吧 。 | El tercer piso no está muy alto, subamos a pie. | The third floor is not that high. Let’s walk up. |
@@ -195,8 +195,8 @@ The direction and the point of view come together after the verb: 跑出去 is t
 
 | text | es | en |
 | --- | --- | --- |
-| 我 一=en_cuanto/as_soon_as 到 家=casa/home 就 给=a/to 你=ti/you 打电话 。 | En cuanto llegue a casa te llamo. | I will call you as soon as I get home. |
-| 妈妈 [一/也/还]=en_cuanto/as_soon_as 出门 ， 猫 就 上=se_sube_a/gets_on 桌子 。 | En cuanto mi mamá sale de casa, el gato se sube a la mesa. | As soon as Mom leaves the house, the cat gets on the table. |
+| 我 一=en_cuanto/as_soon_as 到 家=casa/home 就=entonces/then 给=a/to 你=ti/you 打电话 。 | En cuanto llegue a casa te llamo. | I will call you as soon as I get home. |
+| 妈妈 [一/也/还]=en_cuanto/as_soon_as 出门 ， 猫 就=entonces/then 上=se_sube_a/gets_on 桌子 。 | En cuanto mi mamá sale de casa, el gato se sube a la mesa. | As soon as Mom leaves the house, the cat gets on the table. |
 
 ## dialogue lost-cat
 
@@ -206,11 +206,11 @@ The direction and the point of view come together after the verb: 跑出去 is t
 | who | text | es | en |
 | --- | --- | --- | --- |
 | mali | 李明 ， 我=mi/my 的 小 猫 跑 出去 了 ！ 你 看见 它 了 吗 ？ | Li Ming, ¡se me escapó el gatito! ¿Lo viste? | Li Ming, my kitten has run off! Have you seen it? |
-| liming | 我 一=en_cuanto/as_soon_as 进 门 就 看见 它 了 ， 它 坐=sentado/sitting 在=en/at 楼 门口 。 | Lo vi en cuanto entré, está sentado en la entrada del edificio. | I saw it as soon as I came in. It is sitting at the entrance to the building. |
+| liming | 我 一=en_cuanto/as_soon_as 进 门 就=entonces/then 看见 它 了 ， 它 坐=sentado/sitting 在=en/at 楼 门口 。 | Lo vi en cuanto entré, está sentado en la entrada del edificio. | I saw it as soon as I came in. It is sitting at the entrance to the building. |
 | mali | 那=entonces/then 你 能=puedes/can 让=hacer_que/get 它 上来 吗 ？ | ¿Y puedes hacer que suba? | Then can you get it to come up? |
-| liming | 不 能 啊 ！ 我 走 过去 ， 它 就 跑 ； 我 走 回来 ， 它 就 跟=sigue/follow·着 我 。 | ¡No! Si me acerco, sale corriendo; si me vuelvo, me sigue. | I can’t! When I walk over, it runs away. When I walk back, it follows me. |
+| liming | 不 能 啊 ！ 我 走 过去 ， 它 就=entonces/then 跑 ； 我 走 回来 ， 它 就=entonces/then 跟=sigue/follow·着 我 。 | ¡No! Si me acerco, sale corriendo; si me vuelvo, me sigue. | I can’t! When I walk over, it runs away. When I walk back, it follows me. |
 | mali | 那=entonces/then 你 别 看 它 ， 自己 上来 吧 。 | Entonces no lo mires y sube tú. | Then don’t look at it. Just come up by yourself. |
-| liming | 好 …… 你 看 ， 它 也 跟=siguiendo/following·着 我 上来 了 ！ | Bueno… ¡Mira, también subió detrás de mí! | OK… Look, it has followed me up! |
+| liming | 好 …… 你 看=mira/look ， 它 也 跟=siguiendo/following·着 我 上来 了 ！ | Bueno… ¡Mira, también subió detrás de mí! | OK… Look, it has followed me up! |
 | mali | 它 喜欢=gustas/likes 你 ， 但是 不 想=quiere/want_to 告诉 你 。 | Le gustas, pero no quiere decírtelo. | It likes you, but it does not want to tell you. |
 
 ## dialogue wrong-notebook
@@ -235,9 +235,9 @@ The direction and the point of view come together after the verb: 跑出去 is t
 
 | text | es | en |
 | --- | --- | --- |
-| 听 老师 说 ， 一起 做 。 | Escuchen al profesor y háganlo todos juntos. | Listen to the teacher and do it together. |
+| 听 老师 说=decir/say ， 一起 做 。 | Escuchen al profesor y háganlo todos juntos. | Listen to the teacher and do it together. |
 | 一 、 请 起来 ， 走 出去 。 | 1. Levántense y salgan. | 1. Get up and walk out. |
-| 二 、 从 门口 走 进来 ， 说 “ 早上 好=buenos/good ” 。 | 2. Entren por la puerta y digan «buenos días». | 2. Walk in through the door and say “good morning”. |
+| 二 、 从 门口 走 进来 ， 说=decir/say “ 早上 好=buenos/good ” 。 | 2. Entren por la puerta y digan «buenos días». | 2. Walk in through the door and say “good morning”. |
 | 三 、 拿=tomar/take·出=saquen/out 一=un/a 个 本子 ， 给=denlo/give_to 旁边 的 同学 。 | 3. Saquen un cuaderno y dénselo al compañero de al lado. | 3. Take out a notebook and give it to the classmate next to you. |
 | 四 、 走 过去 找 老师 ， 再=luego/then 走 回来 。 | 4. Vayan hasta donde está el profesor y vuelvan. | 4. Walk over to the teacher, and then walk back. |
 | 五 、 坐=sentarse/sit·下=siéntense/down 。 你们 都 做·对=bien/right 了 吗 ？ | 5. Siéntense. ¿Lo hicieron todo bien? | 5. Sit down. Did you all do it right? |
@@ -251,7 +251,7 @@ The direction and the point of view come together after the verb: 跑出去 is t
 | --- | --- | --- |
 | 早上 七 点 ， 楼 里 的 人=gente/people 都 出来 了 。 | A las siete de la mañana sale toda la gente del edificio. | At seven in the morning, everyone in the building comes out. |
 | 孩子·们 跑 下去 ， 爸爸 、 妈妈 跟=siguen/following·着 走 下去 。 | Los niños bajan corriendo y los papás los siguen a pie. | The children run down, and their moms and dads walk down after them. |
-| 张 爷爷 一=en_cuanto/as_soon_as 看见 我 就 问 ： “ 大卫 ， 起来 了 ？ 吃 早饭 了 吗 ？ ” | En cuanto me ve, el abuelo Zhang pregunta: «David, ¿ya te levantaste? ¿Ya desayunaste?». | As soon as he sees me, Grandpa Zhang asks, “David, are you up? Have you had breakfast?” |
+| 张 爷爷 一=en_cuanto/as_soon_as 看见 我 就=entonces/then 问 ： “ 大卫 ， 起来 了 ？ 吃 早饭 了 吗 ？ ” | En cuanto me ve, el abuelo Zhang pregunta: «David, ¿ya te levantaste? ¿Ya desayunaste?». | As soon as he sees me, Grandpa Zhang asks, “David, are you up? Have you had breakfast?” |
 | 陈 奶奶 从 外边 回来 ， 拿=tomar/take·出=saca/out 两 个 包子 ， 让=pide_que/asks 我=me/me 在=en/on 路上 吃 。 | La abuela Chen vuelve de la calle, saca dos bollos rellenos y me pide que los coma en el camino. | Grandma Chen comes back from outside, takes out two steamed buns and tells me to eat them on the way. |
-| 我 跑·出=salgo/out 楼 ， 跑·过2=paso/past 小学 ， 跑·进=entro/into 地铁 站 。 | Salgo corriendo del edificio, paso la escuela primaria y entro corriendo en el metro. | I run out of the building, past the elementary school and into the subway station. |
+| 我 跑·出=salgo/out 楼 ， 跑·过2=paso/past 小学 ， 跑·进=entro/into 地铁 站=estación/station 。 | Salgo corriendo del edificio, paso la escuela primaria y entro corriendo en el metro. | I run out of the building, past the elementary school and into the subway station. |
 | 到·了=completado/completed 大学 我 想=pensar/think 起来=surgir/come_up 了 ： 今天 是=es/is 星期·六 ！ | Al llegar a la universidad me acuerdo: ¡hoy es sábado! | When I get to the university, I remember that today is Saturday! |

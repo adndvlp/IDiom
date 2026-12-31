@@ -140,6 +140,6 @@ Animals are counted with 只. To refer to them use 它, or 它们 for several.
 | --- | --- | --- |
 | 北京 一·月 很 冷 ， 有=hay/there_is 雪 。 | En enero hace mucho frío en Beijing y hay nieve. | January is very cold in Beijing, and there is snow. |
 | 七·月 很 热 ， 雨 也 很 多 。 | En julio hace mucho calor y también llueve mucho. | July is very hot, and there is a lot of rain too. |
-| 我 觉得=creo/think 九·月 的 天气 非常 好 。 | Creo que en septiembre el tiempo es buenísimo. | I think the weather in September is great. |
+| 我 觉得=creo/think 九·月 的 天气 非常 好=bueno/good 。 | Creo que en septiembre el tiempo es buenísimo. | I think the weather in September is great. |
 | 我=mi/my 的 狗 很 爱=le_encanta/loves 雪 ， 猫 爱=le_encanta/loves 睡觉 。 | A mi perro le encanta la nieve y al gato, dormir. | My dog loves snow, and the cat loves sleeping. |
 | 天气 冷 的=enlace/link 时候=cuando/when ， 它们 都=los_dos/both 在=están/are_at 我=mi/my 的 房间 里 。 | Cuando hace frío, los dos están en mi habitación. | When it is cold, they are both in my room. |

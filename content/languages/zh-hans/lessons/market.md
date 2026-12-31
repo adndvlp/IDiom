@@ -56,7 +56,7 @@ In China people buy by the 斤, half a kilo. You ask the price with 多少钱一
 | --- | --- | --- |
 | 苹果 多少 钱 一 [斤/瓶/盘] ？ | ¿A cuánto el medio kilo de manzanas? | How much is half a kilo of apples? |
 | 一 公斤 就 是 两 斤 。 | Un kilo son dos 斤. | One kilo is two 斤. |
-| 我 要 半 斤 牛肉 。 | Deme un cuarto de res. | I’d like a quarter kilo of beef. |
+| 我 要 半=medio/half 斤 牛肉 。 | Deme un cuarto de res. | I’d like a quarter kilo of beef. |
 
 ## rule animals-and-meat
 
@@ -93,8 +93,8 @@ Both give an approximate figure. 大概 also means “probably”. 差不多 can
 | text | es | en |
 | --- | --- | --- |
 | 从 这儿 到=a/to 超市 [大概/一定/突然] 要=tomar/take 十 分钟=minutos/minutes 。 | De aquí al súper se hacen más o menos diez minutos. | It takes about ten minutes to get to the supermarket from here. |
-| 这 两 个 蛋糕 [差不多/大概/好多] 大 ， 买 便宜 的=uno/one 吧 。 | Los dos pasteles son casi del mismo tamaño, compra el barato. | These two cakes are about the same size. Get the cheap one. |
-| 饭 差不多 做·好 了 ， 快=rápido/quickly 去 洗 手 。 | La comida ya casi está, ve a lavarte las manos. | The food is almost ready. Go and wash your hands. |
+| 这 两 个 蛋糕 [差不多/大概/好多]=casi_igual/about_the_same 大 ， 买 便宜 的=uno/one 吧 。 | Los dos pasteles son casi del mismo tamaño, compra el barato. | These two cakes are about the same size. Get the cheap one. |
+| 饭 差不多 做·好=listo/done 了 ， 快=rápido/quickly 去 洗 手 。 | La comida ya casi está, ve a lavarte las manos. | The food is almost ready. Go and wash your hands. |
 
 ## rule two-or-three
 
@@ -112,7 +112,7 @@ Two numbers in a row give an approximate amount: 两三个, 七八岁. You don�
 | text | es | en |
 | --- | --- | --- |
 | 给 我 两-三 个 香蕉 就=entonces/then 行 。 | Con dos o tres plátanos me basta. | Two or three bananas will be enough. |
-| 楼 下 有=hay/there_are 五-六 个 小朋友 在=en/at 吃 冰激凌 。 | Abajo hay cinco o seis niños comiendo helado. | There are five or six kids eating ice cream downstairs. |
+| 楼 下=abajo/downstairs 有=hay/there_are 五-六 个 小朋友 在=en/at 吃 冰激凌 。 | Abajo hay cinco o seis niños comiendo helado. | There are five or six kids eating ice cream downstairs. |
 
 ## rule more-or-less-of
 
@@ -166,7 +166,7 @@ Two numbers in a row give an approximate amount: 两三个, 七八岁. You don�
 
 | text | es | en |
 | --- | --- | --- |
-| 这 条 鱼 很 [新鲜/安静/热情] ， 你 看 ， 它 还=todavía/still 在 动 ！ | Este pescado está fresquísimo, mira, ¡todavía se mueve! | This fish is really fresh. Look, it’s still moving! |
+| 这 条 鱼 很 [新鲜/安静/热情] ， 你 看=mira/look ， 它 还=todavía/still 在=está/is 动 ！ | Este pescado está fresquísimo, mira, ¡todavía se mueve! | This fish is really fresh. Look, it’s still moving! |
 | 早上 的 菜 最 新鲜 。 | La verdura de la mañana es la más fresca. | Morning vegetables are the freshest. |
 
 ## rule add-jia
@@ -185,7 +185,7 @@ Two numbers in a row give an approximate amount: 两三个, 七八岁. You don�
 | text | es | en |
 | --- | --- | --- |
 | 两 斤 苹果 [加/向/离]=más/plus 一 斤 香蕉 ， 一共 多少 钱 ？ | Un kilo de manzanas más medio de plátanos, ¿cuánto es en total? | A kilo of apples plus half a kilo of bananas, how much is that altogether? |
-| 面条儿 里 再 加 一=un/a 个 鸡蛋 。 | Póngale otro huevo a los fideos. | Add another egg to the noodles. |
+| 面条儿 里 再=más/more 加=añadir/add 一=un/a 个 鸡蛋 。 | Póngale otro huevo a los fideos. | Add another egg to the noodles. |
 
 ## rule lots-haoduo
 
@@ -202,8 +202,8 @@ Two numbers in a row give an approximate amount: 两三个, 七八岁. You don�
 
 | text | es | en |
 | --- | --- | --- |
-| 星期·天 超市 里 有=hay/there_is [好多/多少/不但] 人=gente/people 。 | Los domingos hay un montón de gente en el súper. | There are lots of people in the supermarket on Sundays. |
-| 你 买·了=completado/completed 好多 东西 ， 我 帮 你 拿 吧 。 | Compraste un montón de cosas, te ayudo. | You’ve bought so many things. Let me help you carry them. |
+| 星期天 超市 里 有=hay/there_is [好多/多少/不但] 人=gente/people 。 | Los domingos hay un montón de gente en el súper. | There are lots of people in the supermarket on Sundays. |
+| 你 买·了=completado/completed 好多 东西 ， 我 帮 你 拿=cargar/carry 吧 。 | Compraste un montón de cosas, te ayudo. | You’ve bought so many things. Let me help you carry them. |
 
 ## rule quick-snacks
 
@@ -220,7 +220,7 @@ Two numbers in a row give an approximate amount: 两三个, 七八岁. You don�
 
 | text | es | en |
 | --- | --- | --- |
-| 他 不 会=sabe/can 做 饭 ， 天·天=todos_los_días/every_day 吃 [方便面/手表/礼物] 。 | No sabe cocinar, come fideos instantáneos todos los días. | He can’t cook. He eats instant noodles every day. |
+| 他 不 会=sabe/can 做饭 ， 天·天=todos_los_días/every_day 吃 [方便面/手表/礼物] 。 | No sabe cocinar, come fideos instantáneos todos los días. | He can’t cook. He eats instant noodles every day. |
 | 生日 蛋糕 你 吃 一=una/one 块=rebanada/slice 还是 两 块=rebanadas/slices ？ | ¿Quieres una o dos rebanadas del pastel de cumpleaños? | Would you like one slice of birthday cake or two? |
 | 这么 冷 ， 你 还=todavía/still 吃 冰激凌 ！ | ¡Con este frío y tú comiendo helado! | It’s so cold, and you’re still eating ice cream! |
 
@@ -234,9 +234,9 @@ Two numbers in a row give an approximate amount: 两三个, 七八岁. You don�
 | mali | 您 好 ， 西瓜 怎么 卖 ？ | Buenas, ¿a cómo la sandía? | Hi, how much are the watermelons? |
 | clerk | 两 块 五 一 斤 ， 今天 早上 刚 到 的=énfasis/emphasis ， 新鲜 极 了=énfasis/emphasis ！ | A dos cincuenta el medio kilo. Llegaron hoy en la mañana, ¡fresquísimas! | Two fifty for half a kilo. They arrived just this morning, so they’re really fresh! |
 | mali | 有点儿 贵 ， 两 块 行 不 行 ？ | Está un poco cara, ¿a dos? | That’s a bit expensive. How about two? |
-| clerk | 行 ， 你 选 一=un/a 个 吧 。 …… 这 个 差不多 七 斤 ， 十·五 块 。 | Está bien, escoge una. … Esta pesa casi tres kilos y medio, son quince. | All right, pick one. … This one is about three and a half kilos. Fifteen yuan. |
+| clerk | 行 ， 你 选 一=un/a 个 吧 。 …… 这 个 差不多=más_o_menos/about 七 斤 ， 十·五 块 。 | Está bien, escoge una. … Esta pesa casi tres kilos y medio, son quince. | All right, pick one. … This one is about three and a half kilos. Fifteen yuan. |
 | mali | 七 斤 ， 两 块 一 斤 ， 是 十·四 块 啊 。 | Siete por dos son catorce. | Seven times two is fourteen. |
-| clerk | 你=tu/your 中文 好 ， 数学 也 好 ！ 十·四 就 十·四 ！ | ¡Hablas bien chino y también sabes contar! ¡Pues catorce! | Your Chinese is good, and so is your math! Fourteen it is! |
+| clerk | 你=tu/your 中文 好 ， 数学 也 好=bueno/good ！ 十·四 就=entonces/then 十·四 ！ | ¡Hablas bien chino y también sabes contar! ¡Pues catorce! | Your Chinese is good, and so is your math! Fourteen it is! |
 
 ## dialogue eight-guests
 
@@ -246,12 +246,12 @@ Two numbers in a row give an approximate amount: 两三个, 七八岁. You don�
 | who | text | es | en |
 | --- | --- | --- | --- |
 | grandma | 明天 有=hay/there_are 八 个 客人 ， 咱们 得2 买 多少 肉 ？ | Mañana vienen ocho invitados, ¿cuánta carne compramos? | We have eight guests tomorrow. How much meat should we buy? |
-| liming | 一=una/one 个 人=persona/person 大概 半 斤 ， 买 四 斤 就=entonces/then 行 。 | Como un cuarto por persona, con dos kilos basta. | About a quarter kilo per person, so two kilos will do. |
-| grandma | 不行 ， 得2 多=más/more 买 两-三 斤 。 再 买 一=una/one 只=unidad/unit 鸡 、 两 条 鱼 。 | No, hay que comprar un kilo más, y también un pollo y dos pescados. | No, we need another kilo or so. And a chicken and two fish. |
+| liming | 一=una/one 个 人=persona/person 大概 半=medio/half 斤 ， 买 四 斤 就=entonces/then 行 。 | Como un cuarto por persona, con dos kilos basta. | About a quarter kilo per person, so two kilos will do. |
+| grandma | 不行 ， 得2 多=más/more 买 两-三 斤 。 再=más/more 买 一=una/one 只=unidad/unit 鸡 、 两 条 鱼 。 | No, hay que comprar un kilo más, y también un pollo y dos pescados. | No, we need another kilo or so. And a chicken and two fish. |
 | liming | 奶奶 ， 上=pasada/last 次=veces/times 您 也 多=de_más/extra 买·了=completado/completed 好多 ， 我们 吃·了=completado/completed 一=una/one 个 星期 ！ | Abuela, la otra vez también compró de más, ¡estuvimos comiendo lo mismo una semana! | Grandma, you bought too much last time too. We were eating it for a week! |
-| grandma | 客人 吃 不 饱 怎么办 ？ 再 加 一=un/a 个 大 蛋糕 ！ | ¿Y si los invitados se quedan con hambre? ¡Agrega un pastel grande! | What if the guests are still hungry? Let’s add a big cake! |
+| grandma | 客人 吃 不 饱 怎么办 ？ 再=más/more 加=añadir/add 一=un/a 个 大 蛋糕 ！ | ¿Y si los invitados se quedan con hambre? ¡Agrega un pastel grande! | What if the guests are still hungry? Let’s add a big cake! |
 | liming | 蛋糕 也 吃 不 完 啊 。 | Tampoco nos vamos a acabar el pastel. | We won’t finish the cake either. |
-| grandma | 怎么 吃 不 完 ？ 不 是 还=además/also 有=hay/there_is 你 吗 ？ | ¿Cómo que no? ¿Para qué estás tú? | Of course we will. We have you, don’t we? |
+| grandma | 怎么=por_qué/how_come 吃 不 完 ？ 不 是 还=además/also 有=hay/there_is 你 吗 ？ | ¿Cómo que no? ¿Para qué estás tú? | Of course we will. We have you, don’t we? |
 
 ## text saturday-offers
 
@@ -273,6 +273,6 @@ Two numbers in a row give an approximate amount: 两三个, 七八岁. You don�
 | text | es | en |
 | --- | --- | --- |
 | 妈妈 常 说=dice/says ： “ 饿 的 时候 不要 去 超市 。 ” 昨天 我 终于 明白 了 。 | Mi mamá siempre dice: «No vayas al súper con hambre». Ayer por fin lo entendí. | My mom often says, “Don’t go to the supermarket hungry.” Yesterday I finally understood. |
-| 我 只2 想=quiero/want_to 买 两 包 方便面 ， 可是 进·了=completado/completed 超市 ， 看见 什么 都=todo/everything 想=quiero/want_to 买 。 | Solo quería dos paquetes de fideos instantáneos, pero ya adentro quería comprar todo lo que veía. | I only wanted two packs of instant noodles, but once inside, I wanted to buy everything I saw. |
-| 蛋糕 、 冰激凌 、 三-四 斤 牛肉 、 好多 水果 …… 一共 差不多 有=hay/there_is 十 公斤 ！ | Pastel, helado, kilo y medio o dos de res, un montón de fruta… ¡en total casi diez kilos! | Cake, ice cream, a kilo and a half or two of beef, lots of fruit… almost ten kilos altogether! |
-| 回 到=a/to 家=casa/home ， 我 累 坏=muchísimo/terribly 了 ， 什么 都=nada/nothing 不 想=quiero/want_to 做 ， 就=entonces/then 吃·了=completado/completed 一 包 方便面 。 | Llegué a casa agotado, sin ganas de hacer nada, y me comí un paquete de fideos instantáneos. | By the time I got home I was worn out and didn’t feel like doing anything, so I ate a pack of instant noodles. |
+| 我 只2 想=quiero/want_to 买 两 包 方便面 ， 可是 进·了=completado/completed 超市 ， 看见 什么=todo/everything 都=todo/everything 想=quiero/want_to 买 。 | Solo quería dos paquetes de fideos instantáneos, pero ya adentro quería comprar todo lo que veía. | I only wanted two packs of instant noodles, but once inside, I wanted to buy everything I saw. |
+| 蛋糕 、 冰激凌 、 三-四 斤 牛肉 、 好多 水果 …… 一共 差不多=más_o_menos/about 有=hay/there_is 十 公斤 ！ | Pastel, helado, kilo y medio o dos de res, un montón de fruta… ¡en total casi diez kilos! | Cake, ice cream, a kilo and a half or two of beef, lots of fruit… almost ten kilos altogether! |
+| 回 到=a/to 家=casa/home ， 我 累 坏=muchísimo/terribly 了 ， 什么=nada/anything 都=nada/nothing 不 想=quiero/want_to 做 ， 就=entonces/then 吃·了=completado/completed 一 包 方便面 。 | Llegué a casa agotado, sin ganas de hacer nada, y me comí un paquete de fideos instantáneos. | By the time I got home I was worn out and didn’t feel like doing anything, so I ate a pack of instant noodles. |

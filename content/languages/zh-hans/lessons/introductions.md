@@ -228,7 +228,7 @@ In a question, 吧 shows that you already expect the answer. 啊 does not change
 
 | text | es | en |
 | --- | --- | --- |
-| 我 姓=me_apellido/surname_is 李 ， 我们=nuestra/our 家 有=son/has 六 口 人=personas/people 。 | Me apellido Li y en mi familia somos seis. | My surname is Li, and there are six people in my family. |
+| 我 姓=me_apellido/surname_is 李 ， 我们=nuestra/our 家 有=son/has 六 口=miembro/member 人=personas/people 。 | Me apellido Li y en mi familia somos seis. | My surname is Li, and there are six people in my family. |
 | 爷爷 今年 八·十 岁 ， 奶奶 七·十·九 岁 。 | Mi abuelo tiene ochenta años y mi abuela, setenta y nueve. | My grandpa is eighty years old, and my grandma is seventy-nine. |
 | 妈妈 是=es/is 一=una/a 名 老师=maestra ， 教=enseña/teaches 小学生=alumnos_de_primaria/elementary_school_students 读书 、 写 字=caracteres/characters 。 | Mi mamá es maestra y enseña a leer y escribir a niños de primaria. | My mom is a teacher, and she teaches elementary school students to read and write. |
 | 妹妹 白天 上学=va_a_la_escuela/goes_to_school ， 晚上 奶奶 教=enseña/teaches 她=le/her 写 汉字=caracteres_chinos/Chinese_characters 。 | Mi hermana va a la escuela de día y por la noche mi abuela le enseña a escribir caracteres. | My sister goes to school during the day, and in the evening Grandma teaches her to write characters. |

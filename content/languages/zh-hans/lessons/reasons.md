@@ -237,7 +237,7 @@ They work like an adjective, for both things and people: 她很有意思 says th
 | 我=mi/my 爸爸 在=en/at 一=una/a 家=unidad/unit 大 公司 工作 ， 事情 非常 多 。 | Mi papá trabaja en una empresa grande y siempre tiene muchísimas cosas que hacer. | My dad works at a big company, and he always has a great deal to do. |
 | 他 早上 七 点 去 上班 ， 晚上 八 点 下班 。 | Se va a trabajar a las siete de la mañana y sale a las ocho de la noche. | He goes to work at seven in the morning and gets off at eight in the evening. |
 | 因为 太 忙 ， 所以 他 不 能=puede/can 跟 我们 一起 吃 晚饭 。 | Está tan ocupado que no puede cenar con nosotros. | He is so busy that he cannot have dinner with us. |
-| 我 问=pregunté/asked 他=le/him ： “ 工作 很 累=cansado/tiring ， 您 为什么 喜欢=gusta ？ ” | Le pregunté: «El trabajo cansa mucho, ¿por qué le gusta?». | I asked him, “The work is tiring. Why do you like it?” |
+| 我 问=pregunté/asked 他=le/him ： “ 工作=trabajo/work 很 累=cansado/tiring ， 您 为什么 喜欢=gusta ？ ” | Le pregunté: «El trabajo cansa mucho, ¿por qué le gusta?». | I asked him, “The work is tiring. Why do you like it?” |
 | 爸爸 说=dijo/said ： “ 因为 跟 大家 一起 做 事=cosas/things 很 有意思 。 ” | Mi papá dijo: «Porque es muy interesante hacer cosas con todos los demás». | Dad said, “Because it is very interesting to do things together with everyone.” |
 | 妈妈 说=dijo/said ： “ 他 星期天 也 想 去 公司 ！ ” | Mi mamá dijo: «¡Hasta los domingos quiere ir a la empresa!». | Mom said, “He wants to go to the office even on Sundays!” |
 | 所以 现在 星期天 妈妈 不 让=deja/let 他 看=mirar/look_at 手机 。 | Por eso, ahora los domingos mi mamá no lo deja mirar el celular. | So now, on Sundays, Mom does not let him look at his phone. |

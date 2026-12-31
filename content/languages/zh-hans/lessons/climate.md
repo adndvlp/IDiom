@@ -60,7 +60,7 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 云南 的 [气候/阳光/云] 很 舒服 ， 一=un/a 年 四 季 都 有=hay/there_is 花 。 | El clima de Yunnan es muy agradable: hay flores todo el año. | Yunnan has a lovely climate. There are flowers all year round. |
+| 云南 的 [气候/阳光/云] 很 舒服 ， 一=un/a 年 四季 都=todo/all 有=hay/there_is 花2 。 | El clima de Yunnan es muy agradable: hay flores todo el año. | Yunnan has a lovely climate. There are flowers all year round. |
 | 这里 夏天 不 热 ， 冬天 不 冷 ， 我 很 喜欢 这样 的 气候 。 | Aquí ni el verano es caluroso ni el invierno frío; me encanta este clima. | Summers here aren’t hot and winters aren’t cold. I love this kind of climate. |
 
 ## rule how-many-degrees
@@ -96,8 +96,8 @@ These are words for news and notices: 高温天气. On the street people say 太
 
 | text | es | en |
 | --- | --- | --- |
-| [高温/低温/寒冷] 天气 ， 中午 少 出门 ， 多=más/more 喝 水 。 | Con calor extremo, salgan poco a mediodía y tomen más agua. | In extreme heat, avoid going out at midday and drink more water. |
-| 手机 在=en/at 低温 下=con/in 很 快 就 没 电 了 。 | Con el frío extremo el celular se queda sin batería muy rápido. | In very low temperatures, your phone dies fast. |
+| [高温/低温/寒冷] 天气 ， 中午 少=menos/less 出门 ， 多=más/more 喝 水 。 | Con calor extremo, salgan poco a mediodía y tomen más agua. | In extreme heat, avoid going out at midday and drink more water. |
+| 手机 在=en/at 低温 下=con/in 很 快=pronto/soon 就=ya/already 没 电=batería/battery 了 。 | Con el frío extremo el celular se queda sin batería muy rápido. | In very low temperatures, your phone dies fast. |
 
 ## rule below-zero
 
@@ -115,7 +115,7 @@ These are words for news and notices: 高温天气. On the street people say 太
 | text | es | en |
 | --- | --- | --- |
 | 今天 晚上 [零下/以下/至少] 八 度 ， 别 忘·了=completado/completed 关 窗户 。 | Hoy en la noche estaremos a ocho bajo cero: no olvides cerrar la ventana. | It’ll be eight below zero tonight. Don’t forget to close the window. |
-| 水 到=hasta/to 一·百 摄氏度 就 开=hervir/boil 了 。 | El agua hierve a cien grados. | Water boils at one hundred degrees Celsius. |
+| 水 到=hasta/to 一·百 摄氏度 就=entonces/then 开=hervir/boil 了 。 | El agua hierve a cien grados. | Water boils at one hundred degrees Celsius. |
 
 ## rule decimals
 
@@ -132,8 +132,8 @@ The point is read 点, and what follows is read digit by digit: 3.14 is 三点�
 
 | text | es | en |
 | --- | --- | --- |
-| 他 的 体温 是=es/is 三·十·六 [点/分/块] 五 ， 很 正常 。 | Tiene treinta y seis punto cinco de temperatura, normal. | His temperature is thirty-six point five, which is normal. |
-| 从 我 家=casa/home 到=hasta/to 地铁 站 是=es/is 一 点=punto/point 二 公里 。 | De mi casa a la estación del metro hay uno punto dos kilómetros. | It’s one point two kilometers from my place to the subway station. |
+| 他 的 体温 是=es/is 三·十·六 [点/分/块]=punto/point 五 ， 很 正常 。 | Tiene treinta y seis punto cinco de temperatura, normal. | His temperature is thirty-six point five, which is normal. |
+| 从 我 家=casa/home 到=hasta/to 地铁 站=estación/station 是=es/is 一 点=punto/point 二 公里 。 | De mi casa a la estación del metro hay uno punto dos kilómetros. | It’s one point two kilometers from my place to the subway station. |
 
 ## rule coming-down
 
@@ -150,9 +150,9 @@ The point is read 点, and what follows is read digit by digit: 3.14 is 三点�
 
 | text | es | en |
 | --- | --- | --- |
-| 过·了=completado/completed 十 月 ， 气温 开始 [下降/降落/减轻] 。 | Pasando octubre, la temperatura empieza a bajar. | After October, temperatures start to fall. |
+| 过2·了=completado/completed 十 月 ， 气温 开始 [下降/降落/减轻] 。 | Pasando octubre, la temperatura empieza a bajar. | After October, temperatures start to fall. |
 | 商店 降低·了=completado/completed 价格 ， 客人 马上 多=más/more 了 。 | La tienda bajó los precios y enseguida llegó más gente. | The store lowered its prices, and right away there were more customers. |
-| 吃·了=completado/completed 药 ， 他 的 体温 降·到=hasta/to 了 三·十·七 度 。 | Con la medicina la temperatura le bajó a treinta y siete. | After he took the medicine, his temperature came down to thirty-seven. |
+| 吃=tomar/take·了=completado/completed 药 ， 他 的 体温 降·到=hasta/to 了=completado/completed 三·十·七 度 。 | Con la medicina la temperatura le bajó a treinta y siete. | After he took the medicine, his temperature came down to thirty-seven. |
 
 ## rule a-cold-snap
 
@@ -170,7 +170,7 @@ It is a verb and object in one: “the temperature drops.” It takes no other o
 | text | es | en |
 | --- | --- | --- |
 | 听说 周末 要=ir_a/going_to [降温/降落/吹] ， 我们 下=próximo/next 周 再=luego/then 去 爬 山 吧 。 | Dicen que el fin de semana va a bajar la temperatura; mejor vamos a la montaña la próxima semana. | They say it’s going to get colder this weekend. Let’s go hiking next week instead. |
-| 这 次 降温 来 得3 太 突然 ， 很 多=muchos/many 人=gente/people 都 感冒 了 。 | El frío llegó tan de repente que mucha gente se resfrió. | This cold snap came so suddenly that a lot of people caught colds. |
+| 这 次 降温 来 得 太 突然=repentino/sudden ， 很 多=muchos/many 人=gente/people 都 感冒 了 。 | El frío llegó tan de repente que mucha gente se resfrió. | This cold snap came so suddenly that a lot of people caught colds. |
 
 ## rule above-and-below
 
@@ -223,9 +223,9 @@ It is a verb and object in one: “the temperature drops.” It takes no other o
 
 | text | es | en |
 | --- | --- | --- |
-| 这 双 新 袜子 真 [暖和/寒冷/凉快] ， 脚 一点儿 也=ni/even 不 冷 了 。 | Qué calientitos son estos calcetines nuevos; ya no tengo nada de frío en los pies. | These new socks are so warm. My feet aren’t cold at all anymore. |
-| 北方 的 冬天 又 长 又 寒冷 。 | El invierno del norte es largo y crudo. | Winters in the north are long and bitterly cold. |
-| 快 进来 喝 杯 热 茶 ， 暖和 暖和 ！ | ¡Pasa a tomarte un té para que entres en calor! | Come in, have some hot tea and warm up! |
+| 这 双 新 袜子 真 [暖和/寒冷/凉快] ， 脚 一点儿=nada/at_all 也=ni/even 不 冷 了 。 | Qué calientitos son estos calcetines nuevos; ya no tengo nada de frío en los pies. | These new socks are so warm. My feet aren’t cold at all anymore. |
+| 北方 的 冬天 又=además/also 长 又=además/also 寒冷 。 | El invierno del norte es largo y crudo. | Winters in the north are long and bitterly cold. |
+| 快=rápido/quickly 进来 喝 杯 热=caliente/hot 茶 ， 暖和 暖和 ！ | ¡Pasa a tomarte un té para que entres en calor! | Come in, have some hot tea and warm up! |
 
 ## rule up-in-the-sky
 
@@ -242,9 +242,9 @@ It is a verb and object in one: “the temperature drops.” It takes no other o
 
 | text | es | en |
 | --- | --- | --- |
-| 风 太 大 ， 我 的 伞 被 [吹/挂/降]·走 了 。 | El viento estaba tan fuerte que se llevó mi paraguas. | The wind was so strong that it blew my umbrella away. |
-| ~ 今天 一=un/a 片 云 也=ni/even 没有 。 | Hoy no hay ni una nube. | There isn’t a single cloud today. |
-| 客厅 里=en/in 阳光 好 ， 猫 总是 躺·在=en/at 那儿 睡觉 。 | En la sala da muy bien el sol y el gato siempre duerme ahí. | The living room gets lots of sunlight, and the cat always sleeps there. |
+| 风 太 大 ， 我 的 伞 被 [吹/挂/降]·走=lejos/away 了 。 | El viento estaba tan fuerte que se llevó mi paraguas. | The wind was so strong that it blew my umbrella away. |
+| ~ 今天 一=un/a 片 云 也=ni/even 没有=no_haber/there_is_no 。 | Hoy no hay ni una nube. | There isn’t a single cloud today. |
+| 客厅 里=en/in 阳光 好=bueno/good ， 猫 总是 躺·在=en/at 那儿 睡觉 。 | En la sala da muy bien el sol y el gato siempre duerme ahí. | The living room gets lots of sunlight, and the cat always sleeps there. |
 
 ## dialogue warm-up-in-the-fridge
 
@@ -255,11 +255,11 @@ It is a verb and object in one: “the temperature drops.” It takes no other o
 | --- | --- | --- | --- |
 | mali | 大卫 ， 你 到=hasta/to 哈尔滨 了 吗 ？ 那儿 冷 不 冷 ？ | David, ¿ya llegaste a Harbin? ¿Hace frío? | David, are you in Harbin yet? Is it cold there? |
 | dawei | 零下 二·十·六 度 ！ 我 穿·了=completado/completed 三 双 袜子 、 四 件=prenda/item 毛衣 。 | ¡Veintiséis bajo cero! Traigo tres pares de calcetines y cuatro suéteres. | Twenty-six below! I’m wearing three pairs of socks and four sweaters. |
-| mali | 那=entonces/then 你 还=todavía/still 能=puedes/can 走 路 吗 ？ | ¿Y así puedes caminar? | Can you even walk like that? |
-| dawei | 能=puedo/can ， 就是 胳膊 放 不 下来 。 最 奇怪 的 是=es/is ， 路边 的 人=personas/people 都 在 吃 冰激凌 ！ | Sí, pero no puedo bajar los brazos. Lo más raro es que en la calle todos comen helado. | Yes, but I can’t put my arms down. The weirdest thing is, everyone on the street is eating ice cream! |
+| mali | 那=entonces/then 你 还=todavía/still 能=puedes/can 走路 吗 ？ | ¿Y así puedes caminar? | Can you even walk like that? |
+| dawei | 能=puedo/can ， 就是=solo_que/only 胳膊 放=bajar/put 不 下来 。 最 奇怪 的 是=es/is ， 路边 的 人=personas/people 都 在=están/are 吃 冰激凌 ！ | Sí, pero no puedo bajar los brazos. Lo más raro es que en la calle todos comen helado. | Yes, but I can’t put my arms down. The weirdest thing is, everyone on the street is eating ice cream! |
 | mali | 不 冷 吗 ？ | ¿No les da frío? | Aren’t they cold? |
-| dawei | 卖 冰激凌 的 阿姨 说 ： “ 冰激凌 才 零下 十·八 度 ， 比 外面 暖和 多 了 。 ” | La señora que los vende me dijo: «El helado está apenas a dieciocho bajo cero, mucho más calientito que aquí afuera». | The lady selling it told me, “Ice cream’s only eighteen below. That’s a lot warmer than out here.” |
-| mali | 她 说 得3 对 ！ 那=entonces/then 她 的 冰箱 做 什么 用 ？ | ¡Tiene razón! ¿Y entonces para qué usa el refrigerador? | She’s right! So what does she use her fridge for? |
+| dawei | 卖 冰激凌 的 阿姨 说=decir/say ： “ 冰激凌 才=apenas/only 零下 十·八 度 ， 比 外面 暖和 多 了 。 ” | La señora que los vende me dijo: «El helado está apenas a dieciocho bajo cero, mucho más calientito que aquí afuera». | The lady selling it told me, “Ice cream’s only eighteen below. That’s a lot warmer than out here.” |
+| mali | 她 说=decir/say 得 对 ！ 那=entonces/then 她 的 冰箱 做 什么 用=uso/use ？ | ¡Tiene razón! ¿Y entonces para qué usa el refrigerador? | She’s right! So what does she use her fridge for? |
 | dawei | 放 水果 。 她 怕 水果 冷 ！ | Para guardar la fruta. ¡Teme que pase frío! | For the fruit. She’s worried it’ll get cold! |
 
 ## dialogue one-degree-a-year
@@ -269,14 +269,14 @@ It is a verb and object in one: “the temperature drops.” It takes no other o
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| chen | 林 教授 ， 您 看 这 篇 文章 。 过去 五·十 年 ， 这里 夏天 的 高温 天气 越来越 多=muchos/many ， 气温 高 了 大约 一 点=punto/point 五 度 。 | Profesor Lin, mire este artículo: en los últimos cincuenta años aquí hay cada vez más días de calor extremo y la temperatura subió alrededor de uno punto cinco grados. | Professor Lin, look at this article. Over the past fifty years, extreme heat has become more and more common here in summer, and temperatures have gone up by about one point five degrees. |
-| liming | 才 一 点=punto/point 五 度 ？ 我 今天 脱 件=prenda/item 毛衣 就 行 了 。 | ¿Apenas uno punto cinco? Me quito un suéter y listo. | Only one point five? I’ll just take off a sweater. |
+| chen | 林 教授 ， 您 看=leer/read 这 篇 文章 。 过去2=pasado/past 五·十 年 ， 这里 夏天 的 高温 天气 越来越 多=muchos/many ， 气温 高 了=completado/completed 大约 一 点=punto/point 五 度 。 | Profesor Lin, mire este artículo: en los últimos cincuenta años aquí hay cada vez más días de calor extremo y la temperatura subió alrededor de uno punto cinco grados. | Professor Lin, look at this article. Over the past fifty years, extreme heat has become more and more common here in summer, and temperatures have gone up by about one point five degrees. |
+| liming | 才=apenas/only 一 点=punto/point 五 度 ？ 我 今天 脱 件=prenda/item 毛衣 就=entonces/then 行 了 。 | ¿Apenas uno punto cinco? Me quito un suéter y listo. | Only one point five? I’ll just take off a sweater. |
 | professor | 李明 ， 你=tu/your 的 体温 平时 是=es/is 多少 ？ | Li Ming, ¿cuál es tu temperatura normal? | Li Ming, what’s your normal body temperature? |
 | liming | 三·十·六 度 五 。 | Treinta y seis punto cinco. | Thirty-six point five. |
 | professor | 要是 也 高 一 点=punto/point 五 度 呢=énfasis/emphasis ？ | ¿Y si también te sube uno punto cinco? | And if it went up by one point five too? |
 | liming | 三·十·八 度 …… 我 发烧 了 ！ | Treinta y ocho… ¡Tendría fiebre! | Thirty-eight… I’d have a fever! |
 | professor | 对 ， 气候 也 是=énfasis/emphasis 这样 “ 生 病 ” 的 。 | Exacto. Así es como «se enferma» también el clima. | Exactly. That’s how the climate “gets sick” too. |
-| chen | 怎么 才 能=puede/can 让=hacer_que/make 它 不 发烧 呢=énfasis/emphasis ？ | ¿Y cómo se le baja la fiebre? | So how do we bring its fever down? |
+| chen | 怎么 才=solo_así/only_then 能=puede/can 让=hacer_que/make 它 不 发烧 呢=énfasis/emphasis ？ | ¿Y cómo se le baja la fiebre? | So how do we bring its fever down? |
 | professor | 很 多=muchos/many ， 比如 把 空调 的 温度 降低 两 度 ， 自己 多=más/more 穿 一=un/a 件=prenda/item 毛衣 。 | Muchas cosas: por ejemplo, ponerle dos grados menos a la calefacción y ponerse un suéter más. | Lots of ways. For example, turn the heating down two degrees and put on another sweater. |
 
 ## text tonight-s-weather
@@ -288,11 +288,11 @@ It is a verb and object in one: “the temperature drops.” It takes no other o
 | --- | --- | --- |
 | 下面 是=es/is 今天 晚上 和 明天 的 天气 情况 。 | A continuación, el tiempo para esta noche y mañana. | Here is the weather for tonight and tomorrow. |
 | 今天 夜 里=en/in ， 北京 会=futuro/will 刮 大 风 ， 气温 下降 八 度 左右 ， 最 低 零下 十·二 摄氏度 。 | Esta noche habrá viento fuerte en Beijing y la temperatura bajará unos ocho grados, con mínima de doce bajo cero. | Tonight Beijing will see strong winds, with temperatures dropping by about eight degrees to a low of minus twelve. |
-| 明天 白天 没有=no_tener/not_have 云 ， 阳光 很 好 ， 可是 气温 还是 低于 零 度 。 | Mañana de día no habrá nubes y lucirá el sol, pero seguiremos por debajo de cero. | Tomorrow will be sunny with no clouds, but temperatures will stay below zero. |
+| 明天 白天 没有=no_tener/not_have 云 ， 阳光 很 好=bueno/good ， 可是 气温 还是=aun_así/still 低于 零 度 。 | Mañana de día no habrá nubes y lucirá el sol, pero seguiremos por debajo de cero. | Tomorrow will be sunny with no clouds, but temperatures will stay below zero. |
 | 星期·五 以后 ， 气温 还 会=futuro/will 降 三 度 。 | Después del viernes bajará otros tres grados. | After Friday, it will drop another three degrees. |
-| 低温 天气 容易 引起 感冒 ， 老人 和 儿童 应该 减少 出门 的 时间 。 | Con temperaturas tan bajas es fácil resfriarse: los ancianos y los niños deben salir menos. | Colds are common in low temperatures. Older people and children should spend less time outside. |
-| 开 车 的 朋友 请 注意 ： 路 上=en/on 可能 有=hay/there_is 冰 ， 车速 不 能=puede/can 高于 四·十 公里 。 | Quienes manejan, atención: puede haber hielo en el camino y no conviene pasar de cuarenta kilómetros por hora. | Drivers, take note: there may be ice on the roads. Keep your speed under forty kilometers an hour. |
-| 最后 ， 别 忘·了=completado/completed 给=a/to 妈妈 打 个 电话 ， 告诉 她 你 穿 得3 很 暖和 。 | Por último, no olviden llamar a su mamá para decirle que andan bien abrigados. | Finally, don’t forget to call your mom and tell her you’re dressed warmly. |
+| 低温 天气 容易 引起 感冒=catarro/cold ， 老人 和 儿童 应该 减少 出门 的 时间 。 | Con temperaturas tan bajas es fácil resfriarse: los ancianos y los niños deben salir menos. | Colds are common in low temperatures. Older people and children should spend less time outside. |
+| 开车 的 朋友 请 注意 ： 路 上=en/on 可能 有=hay/there_is 冰 ， 车速 不 能=puede/can 高于 四·十 公里 。 | Quienes manejan, atención: puede haber hielo en el camino y no conviene pasar de cuarenta kilómetros por hora. | Drivers, take note: there may be ice on the roads. Keep your speed under forty kilometers an hour. |
+| 最后 ， 别 忘·了=completado/completed 给=a/to 妈妈 打=hacer/make 个 电话=llamada/call ， 告诉 她 你 穿 得 很 暖和 。 | Por último, no olviden llamar a su mamá para decirle que andan bien abrigados. | Finally, don’t forget to call your mom and tell her you’re dressed warmly. |
 
 ## text a-hotel-for-one-winter
 
@@ -301,10 +301,10 @@ It is a verb and object in one: “the temperature drops.” It takes no other o
 
 | text | es | en |
 | --- | --- | --- |
-| 每 年 冬天 ， 哈尔滨 的 工人 从 河 里=en/in 搬·来 很 大 的 冰 ， 用 它们 做 一=un/a 家 酒店 。 | Cada invierno, en Harbin, los trabajadores sacan enormes bloques de hielo del río y con ellos hacen un hotel. | Every winter in Harbin, workers haul huge blocks of ice from the river and use them to make a hotel. |
-| 酒店 里=en/in ， 床 、 桌子 和 椅子 都 是=son/are 冰 做 的 。 | En el hotel, las camas, las mesas y las sillas son de hielo. | In the hotel, the beds, tables and chairs are all made of ice. |
-| 房间 里=en/in 是=es/is 零下 五 度 ， 比 外面 高 二·十 多=y_pico/plus 度 ， 所以 客人 进来 以后 常常 说 ： “ 真 暖和 ！ ” | Adentro hay cinco grados bajo cero, veintitantos más que afuera, así que los huéspedes suelen decir al entrar: «¡Qué calientito!». | Inside it’s five below, over twenty degrees warmer than outside, so guests often say as they come in, “It’s so warm!” |
-| 住 一 夜 不 便宜 ， 可是 一 到=hasta/to 周末 就 订 不 到=lograr/manage 房间 。 | Una noche no es barata, pero los fines de semana no se consigue cuarto. | A night there isn’t cheap, but on weekends you can’t get a room. |
-| 经理 说 ， 他 最 怕 的 不 是=es/is 寒冷 ， 而 是=es/is 春天 的 阳光 。 | El gerente dice que lo que más teme no es el frío, sino el sol de la primavera. | The manager says that what he fears most isn’t the bitter cold but the spring sunlight. |
-| 三 月 ， 暖和 的 风 一=en_cuanto/as_soon_as 吹 ， 他 的 酒店 就 会=futuro/will 变成 水 ， 回·到 河 里=en/in 。 | En marzo, en cuanto sopla el aire tibio, su hotel se vuelve agua y regresa al río. | In March, as soon as the warm wind blows, his hotel turns to water and goes back to the river. |
-| “ 没关系 ， ” 他 说 ， “ 明年 我 又 有=tengo/have 新 酒店 了 。 ” | «No importa —dice—. El año que entra voy a tener un hotel nuevo otra vez». | “That’s all right,” he says. “Next year I’ll have a brand-new hotel again.” |
+| 每 年 冬天 ， 哈尔滨 的 工人 从 河 里=en/in 搬·来=acá/here 很 大 的 冰 ， 用=con/with 它们 做 一=un/a 家=unidad/unit 酒店 。 | Cada invierno, en Harbin, los trabajadores sacan enormes bloques de hielo del río y con ellos hacen un hotel. | Every winter in Harbin, workers haul huge blocks of ice from the river and use them to make a hotel. |
+| 酒店 里=en/in ， 床 、 桌子 和 椅子 都=los_dos/both 是=son/are 冰 做 的 。 | En el hotel, las camas, las mesas y las sillas son de hielo. | In the hotel, the beds, tables and chairs are all made of ice. |
+| 房间 里=en/in 是=es/is 零下 五 度 ， 比 外面 高 二·十 多=y_pico/plus 度 ， 所以 客人 进来 以后 常常 说=decir/say ： “ 真 暖和 ！ ” | Adentro hay cinco grados bajo cero, veintitantos más que afuera, así que los huéspedes suelen decir al entrar: «¡Qué calientito!». | Inside it’s five below, over twenty degrees warmer than outside, so guests often say as they come in, “It’s so warm!” |
+| 住 一 夜 不 便宜 ， 可是 一 到=hasta/to 周末 就=entonces/then 订 不 到=lograr/manage 房间 。 | Una noche no es barata, pero los fines de semana no se consigue cuarto. | A night there isn’t cheap, but on weekends you can’t get a room. |
+| 经理 说=decir/say ， 他 最 怕 的 不 是=es/is 寒冷 ， 而=sino/but 是=es/is 春天 的 阳光 。 | El gerente dice que lo que más teme no es el frío, sino el sol de la primavera. | The manager says that what he fears most isn’t the bitter cold but the spring sunlight. |
+| 三 月 ， 暖和 的 风 一=en_cuanto/as_soon_as 吹 ， 他 的 酒店 就=entonces/then 会=futuro/will 变成 水 ， 回·到=a/to 河 里=en/in 。 | En marzo, en cuanto sopla el aire tibio, su hotel se vuelve agua y regresa al río. | In March, as soon as the warm wind blows, his hotel turns to water and goes back to the river. |
+| “ 没关系 ， ” 他 说=decir/say ， “ 明年 我 又 有=tengo/have 新 酒店 了 。 ” | «No importa —dice—. El año que entra voy a tener un hotel nuevo otra vez». | “That’s all right,” he says. “Next year I’ll have a brand-new hotel again.” |

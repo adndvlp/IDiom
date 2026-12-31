@@ -57,9 +57,9 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 他们 在 找 [房子/屋子/教室] ， 想 住 得 离 公司 近 一点儿 。 | Están buscando departamento, quieren vivir más cerca de la empresa. | They are looking for an apartment. They want to live closer to work. |
+| 他们 在=están/are 找 [房子/屋子/教室] ， 想 住 得 离 公司 近 一点儿 。 | Están buscando departamento, quieren vivir más cerca de la empresa. | They are looking for an apartment. They want to live closer to work. |
 | 这 个 房子 有=tiene/has 三 个 房间 、 两 个 卫生间 。 | Este departamento tiene tres cuartos y dos baños. | This apartment has three rooms and two bathrooms. |
-| 屋子 里 太 热 了=énfasis/emphasis ， 我们 去 花园 坐·坐 吧 。 | En el cuarto hace mucho calor, vamos a sentarnos al jardín. | It’s too hot in the room. Let’s go sit in the garden. |
+| 屋子 里 太 热 了=énfasis/emphasis ， 我们 去 花园 坐·坐=sentarse/sit 吧 。 | En el cuarto hace mucho calor, vamos a sentarnos al jardín. | It’s too hot in the room. Let’s go sit in the garden. |
 
 ## rule which-floor
 
@@ -78,7 +78,7 @@ review:
 | --- | --- | --- |
 | 那 个 楼 有=tiene/has 二·十 [层/楼梯/个] 。 | Ese edificio tiene veinte pisos. | That building has twenty floors. |
 | 我 住 五 楼=piso/floor ， 你 呢 ？ | Yo vivo en el quinto piso, ¿y tú? | I live on the fifth floor. How about you? |
-| 没有 电梯 ， 要=hay_que/have_to 走 楼梯 上去 。 | No hay elevador, hay que subir por las escaleras. | There is no elevator. You have to take the stairs. |
+| 没有=no_haber/there_is_no 电梯 ， 要=hay_que/have_to 走 楼梯 上去 。 | No hay elevador, hay que subir por las escaleras. | There is no elevator. You have to take the stairs. |
 
 ## rule nearby-fujin
 
@@ -95,7 +95,7 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 学校 [附近/近/外面]=cerca/near 有=hay/there_is 很 多 小 饭馆 。 | Cerca de la escuela hay muchos restaurantes pequeños. | There are lots of small restaurants near the school. |
+| 学校 [附近/近/外面]=cerca/near 有=hay/there_is 很 多=muchos/many 小 饭馆 。 | Cerca de la escuela hay muchos restaurantes pequeños. | There are lots of small restaurants near the school. |
 | 请问 ， 这 附近 有=hay/there_is 药店 吗 ？ | Disculpe, ¿hay una farmacia por aquí cerca? | Excuse me, is there a pharmacy around here? |
 
 ## rule if-ruguo
@@ -113,8 +113,8 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| [如果/虽然/因为] 明天 下 雨 ， 我们 就=entonces/then 不 去 了=ya/anymore 。 | Si mañana llueve, ya no vamos. | If it rains tomorrow, we won’t go. |
-| 如果 你 有=tiene/has 问题 ， 就=entonces/then 给=a/to 我 打 电话 。 | Si tienes alguna duda, llámame. | If you have any questions, call me. |
+| [如果/虽然/因为] 明天 下=caer/fall 雨 ， 我们 就=entonces/then 不 去 了=ya/anymore 。 | Si mañana llueve, ya no vamos. | If it rains tomorrow, we won’t go. |
+| 如果 你 有=tiene/has 问题 ， 就=entonces/then 给=a/to 我 打电话 。 | Si tienes alguna duda, llámame. | If you have any questions, call me. |
 | 如果 房子 太 贵 ， 我 就=entonces/then 跟 朋友 一起 住 。 | Si el departamento es muy caro, lo comparto con una amiga. | If the apartment is too expensive, I’ll share it with a friend. |
 
 ## rule if-dehua
@@ -151,8 +151,8 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 我们 [先/以前/最] 吃 饭 ， 再=luego/then 去 看 电影 吧 。 | Primero comamos y luego vamos al cine. | Let’s eat first and then go to the movies. |
-| ~ 你 先 想·想 ， 然后 告诉 我 。 | Primero piénsalo y después me dices. | Think about it first, and then tell me. |
+| 我们 [先/以前/最] 吃 饭 ， 再=luego/then 去 看=ver/watch 电影 吧 。 | Primero comamos y luego vamos al cine. | Let’s eat first and then go to the movies. |
+| ~ 你 先 想想 ， 然后 告诉 我 。 | Primero piénsalo y después me dices. | Think about it first, and then tell me. |
 | 先 坐 地铁 ， 然后 走 十 分钟=minutos/minutes ， 就=entonces/then 到 了 。 | Tomas el metro, luego caminas diez minutos y llegas. | Take the subway, then walk ten minutes, and you’re there. |
 
 ## rule neither-nor
@@ -170,7 +170,7 @@ With two opposite one-syllable qualities, 不……不…… says something is j
 
 | text | es | en |
 | --- | --- | --- |
-| 这 件=prenda/item 衣服 不 长 不 [短/矮/少] ， 正 合适 。 | Esta prenda no es ni larga ni corta, queda perfecta. | This is neither too long nor too short. It fits just right. |
+| 这 件=prenda/item 衣服 不 长 不 [短/矮/少] ， 正=justo/just 合适 。 | Esta prenda no es ni larga ni corta, queda perfecta. | This is neither too long nor too short. It fits just right. |
 | 今天 不 冷 不 热 ， 真 舒服 。 | Hoy no hace ni frío ni calor, qué agradable. | It’s neither cold nor hot today. How nice! |
 
 ## rule right-for
@@ -207,9 +207,9 @@ Everything that describes goes before the noun: first whose or which, then how m
 
 | text | es | en |
 | --- | --- | --- |
-| 她 找·到=encontró/found 了=completado/completed 一=un/a 个 又 安静 又 便宜 的=enlace/link 房子 。 | Encontró un departamento tranquilo y barato. | She found an apartment that is quiet and cheap. |
+| 她 找·到=encontró/found 了=completado/completed 一=un/a 个 又=además/also 安静 又=además/also 便宜 的=enlace/link 房子 。 | Encontró un departamento tranquilo y barato. | She found an apartment that is quiet and cheap. |
 | ~ 这 是 我 去年 住 的=que/that 地方 。 | Este es el lugar donde viví el año pasado. | This is the place where I lived last year. |
-| 我 想 看·看 那 张2 白色 的=enlace/link 大 桌子 。 | Quiero ver esa mesa grande blanca. | I’d like to see that big white table. |
+| 我 想 看看 那 张2 白色 的=enlace/link 大 桌子 。 | Quiero ver esa mesa grande blanca. | I’d like to see that big white table. |
 
 ## rule surroundings
 
@@ -226,8 +226,8 @@ Everything that describes goes before the noun: first whose or which, then how m
 
 | text | es | en |
 | --- | --- | --- |
-| 那里 [环境/变化/关系] 很 好 ， 有=hay/there_is 花园 ， 也 有=hay/there_is 鸟 。 | El entorno es muy bueno, hay jardín y hay pájaros. | The surroundings are lovely, with a garden and birds. |
-| 请 安静 ， 孩子 在 睡觉 。 | Silencio, por favor, el niño está durmiendo. | Quiet, please. The child is sleeping. |
+| 那里 [环境/变化/关系] 很 好=bueno/good ， 有=hay/there_is 花园 ， 也 有=hay/there_is 鸟 。 | El entorno es muy bueno, hay jardín y hay pájaros. | The surroundings are lovely, with a garden and birds. |
+| 请 安静 ， 孩子 在=está/is 睡觉 。 | Silencio, por favor, el niño está durmiendo. | Quiet, please. The child is sleeping. |
 
 ## dialogue with-the-agent
 
@@ -237,12 +237,12 @@ Everything that describes goes before the noun: first whose or which, then how m
 | who | text | es | en |
 | --- | --- | --- | --- |
 | agent | 你们 好 ！ 你们 想 住 在=en/at 哪儿 附近 ？ | ¡Buenas! ¿Cerca de dónde quieren vivir? | Hello! What area would you like to live in? |
-| mali | 大学 附近 。 房子 不 要 太 大 ， 两 个 房间 就 可以 。 | Cerca de la universidad. No muy grande, con dos cuartos basta. | Near the university. It needn’t be big. Two rooms are enough. |
-| agent | 这 个 怎么样 ？ 小区 很 新 ， 环境 也 好 ， 楼 下 就 是 超市 。 | ¿Qué les parece este? El conjunto es nuevo, el entorno es bueno y abajo hay un supermercado. | How about this one? The complex is new, the surroundings are nice, and there’s a supermarket downstairs. |
+| mali | 大学 附近 。 房子 不 要 太 大 ， 两 个 房间 就=entonces/then 可以 。 | Cerca de la universidad. No muy grande, con dos cuartos basta. | Near the university. It needn’t be big. Two rooms are enough. |
+| agent | 这 个 怎么样 ？ 小区 很 新 ， 环境 也 好=bueno/good ， 楼 下=abajo/downstairs 就 是 超市 。 | ¿Qué les parece este? El conjunto es nuevo, el entorno es bueno y abajo hay un supermercado. | How about this one? The complex is new, the surroundings are nice, and there’s a supermarket downstairs. |
 | anna | 在=en/at 几=qué/what 层 ？ 有=hay/there_is 电梯 吗 ？ | ¿En qué piso está? ¿Hay elevador? | What floor is it on? Is there an elevator? |
-| agent | 六 层 ， 没有 电梯 。 走 楼梯 对=a/to 身体 好 ！ | En el sexto, sin elevador. ¡Subir escaleras es bueno para la salud! | The sixth floor, no elevator. Taking the stairs is good for you! |
+| agent | 六 层 ， 没有=no_haber/there_is_no 电梯 。 走 楼梯 对=a/to 身体=salud/health 好=bueno/good ！ | En el sexto, sin elevador. ¡Subir escaleras es bueno para la salud! | The sixth floor, no elevator. Taking the stairs is good for you! |
 | mali | 安娜 ， 你 觉得 呢 ？ | Anna, ¿tú qué opinas? | Anna, what do you think? |
-| anna | 如果 大卫 来 玩 ， 他 每 次 都 能 瘦 一点儿 。 | Si David viene de visita, cada vez adelgazará un poco. | If David comes to visit, he’ll get a little thinner each time. |
+| anna | 如果 大卫 来 玩=divertirse/have_fun ， 他 每 次 都 能 瘦 一点儿 。 | Si David viene de visita, cada vez adelgazará un poco. | If David comes to visit, he’ll get a little thinner each time. |
 
 ## dialogue grandpa-zhangs-complex
 
@@ -251,13 +251,13 @@ Everything that describes goes before the noun: first whose or which, then how m
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| zhang | 玛丽 ， 你们 在 找 房子 ？ 来 我们 小区 吧 ！ | María, ¿están buscando departamento? ¡Vengan a mi conjunto! | María, are you looking for an apartment? Come to our complex! |
-| mali | 您 住 的 地方 环境 真 好 ， 可是 贵 不 贵 ？ | Donde vive usted está muy bonito, pero ¿no es caro? | It’s really nice where you live, but is it expensive? |
-| zhang | 不 贵 不 贵 。 我 楼 上 有=hay/there_is 一=un/a 个 房子 ， 两 个 房间 ， 一=un/a 个 卫生间 。 | No, no es caro. Arriba de mí hay un departamento con dos cuartos y un baño. | Not at all. There’s an apartment above mine, with two rooms and a bathroom. |
+| zhang | 玛丽 ， 你们 在=están/are 找 房子 ？ 来 我们 小区 吧 ！ | María, ¿están buscando departamento? ¡Vengan a mi conjunto! | María, are you looking for an apartment? Come to our complex! |
+| mali | 您 住 的 地方 环境 真 好=bueno/good ， 可是 贵 不 贵 ？ | Donde vive usted está muy bonito, pero ¿no es caro? | It’s really nice where you live, but is it expensive? |
+| zhang | 不 贵 不 贵 。 我 楼 上=arriba/upstairs 有=hay/there_is 一=un/a 个 房子 ， 两 个 房间 ， 一=un/a 个 卫生间 。 | No, no es caro. Arriba de mí hay un departamento con dos cuartos y un baño. | Not at all. There’s an apartment above mine, with two rooms and a bathroom. |
 | mali | 太 好 了=énfasis/emphasis ！ 我们 什么 时候 可以 看 ？ | ¡Qué bien! ¿Cuándo podemos verlo? | Great! When can we see it? |
-| zhang | 现在 就 可以 。 你们 先 上去 看 ， 然后 来 我=mi/my 家=casa/home 喝 茶 。 | Ahora mismo. Primero suban a verlo y luego vienen a mi casa a tomar té. | Right now. Go up and see it first, and then come to my place for tea. |
+| zhang | 现在 就=entonces/then 可以 。 你们 先 上去 看=mira/look ， 然后 来 我=mi/my 家=casa/home 喝 茶 。 | Ahora mismo. Primero suban a verlo y luego vienen a mi casa a tomar té. | Right now. Go up and see it first, and then come to my place for tea. |
 | mali | 您 知道 晚上 安静 吗 ？ | ¿Sabe si es tranquilo de noche? | Do you know if it’s quiet at night? |
-| zhang | 很 安静 ！ 我=mi/my 爱人 白天 跳舞 ， 晚上 都 睡 得 很 早 。 | ¡Muy tranquilo! Mi esposa baila de día y de noche se duerme muy temprano. | Very quiet! My wife dances during the day and goes to sleep very early. |
+| zhang | 很 安静 ！ 我=mi/my 爱人=esposa/wife 白天 跳舞 ， 晚上 都=siempre/always 睡 得 很 早 。 | ¡Muy tranquilo! Mi esposa baila de día y de noche se duerme muy temprano. | Very quiet! My wife dances during the day and goes to sleep very early. |
 
 ## text room-notice
 
@@ -268,9 +268,9 @@ Everything that describes goes before the noun: first whose or which, then how m
 | --- | --- | --- |
 | 大学 附近 有=hay/there_is 一=un/a 个 房子 ， 在=en/at 三 层 ， 有=tiene/has 两 个 房间 、 一=un/a 个 卫生间 。 | Departamento cerca de la universidad, tercer piso, dos cuartos y un baño. | Apartment near the university: third floor, two rooms, one bathroom. |
 | 小区 里 有=hay/there_is 花园 ， 环境 安静 ， 楼 里 有=hay/there_is 电梯 。 | El conjunto tiene jardín, el ambiente es tranquilo y hay elevador. | The complex has a garden, it is quiet, and there is an elevator. |
-| 走路 十 分钟=minutos/minutes 就 到 地铁 站 ， 去 哪儿 都 方便 。 | A diez minutos a pie del metro, bien comunicado con todo. | Ten minutes’ walk from the subway, convenient for going anywhere. |
+| 走路 十 分钟=minutos/minutes 就=ya/already 到 地铁 站=estación/station ， 去 哪儿 都 方便 。 | A diez minutos a pie del metro, bien comunicado con todo. | Ten minutes’ walk from the subway, convenient for going anywhere. |
 | 每 个 月 三 千 块 。 学生 住 的话 ， 可以 便宜 一点儿 。 | Tres mil yuanes al mes. Para estudiantes, un poco menos. | Three thousand yuan a month. A little cheaper for students. |
-| 想 看 房子 ， 请 先 打 电话 。 | Para verlo, llame antes por teléfono. | To see the apartment, please call first. |
+| 想 看 房子 ， 请 先 打电话 。 | Para verlo, llame antes por teléfono. | To see the apartment, please call first. |
 
 ## text we-found-it
 
@@ -280,8 +280,8 @@ Everything that describes goes before the noun: first whose or which, then how m
 | text | es | en |
 | --- | --- | --- |
 | 这 个 月 我 和 安娜 看·了=completado/completed 八 个 房子 。 | Este mes Anna y yo vimos ocho departamentos. | This month Anna and I looked at eight apartments. |
-| 有的 太 贵 ， 有的 太 远 ， 还=además/also 有 一=un/a 个 没有 卫生间 ！ | Unos eran muy caros, otros quedaban muy lejos, ¡y hubo uno sin baño! | Some were too expensive, some were too far, and one had no bathroom! |
+| 有的 太 贵 ， 有的 太 远 ， 还=además/also 有=haber/there_is 一=un/a 个 没有=sin/without 卫生间 ！ | Unos eran muy caros, otros quedaban muy lejos, ¡y hubo uno sin baño! | Some were too expensive, some were too far, and one had no bathroom! |
 | 今天 看 的=que/that 这 个 在=está/is 张 爷爷 的 小区 里 ， 屋子 不 大 不 小 ， 外面 就 是 花园 。 | El que vimos hoy está en el conjunto del abuelo Zhang: los cuartos no son ni grandes ni chicos y afuera está el jardín. | The one we saw today is in Grandpa Zhang’s complex. The rooms are neither big nor small, and the garden is right outside. |
-| 房子 在=está/is 五 层 ， 没有 电梯 ， 可是 我们 都 很 年轻 ， 没 问题 。 | Está en el quinto piso y no hay elevador, pero somos jóvenes, no hay problema. | It is on the fifth floor with no elevator, but we are young, so no problem. |
+| 房子 在=está/is 五 层 ， 没有=no_haber/there_is_no 电梯 ， 可是 我们 都 很 年轻 ， 没 问题=problema/problem 。 | Está en el quinto piso y no hay elevador, pero somos jóvenes, no hay problema. | It is on the fifth floor with no elevator, but we are young, so no problem. |
 | 我 问 安娜 ： “ 你 觉得 这 个 地方 合适 吗 ？ ” | Le pregunté a Anna: «¿Te parece un buen lugar?». | I asked Anna, “Do you think this place is right for us?” |
-| 安娜 说=dijo/said ： “ 合适 ！ 楼 下 就 有=hay/there_is 饺子 ！ ” | Anna dijo: «¡Perfecto! ¡Abajo venden empanadillas!». | Anna said, “Perfect! There are dumplings right downstairs!” |
+| 安娜 说=dijo/said ： “ 合适 ！ 楼 下=abajo/downstairs 就=entonces/then 有=hay/there_is 饺子 ！ ” | Anna dijo: «¡Perfecto! ¡Abajo venden empanadillas!». | Anna said, “Perfect! There are dumplings right downstairs!” |

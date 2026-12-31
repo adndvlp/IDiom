@@ -96,7 +96,7 @@ Two nouns in a row, with no 的 or comma, can point to the same person: 我朋�
 | text | es | en |
 | --- | --- | --- |
 | 这 是 我 同学 大卫 。 | Este es mi compañero David. | This is my classmate David. |
-| 你们 男生 踢 足球 ， 我们 女生 做 什么 ？ | Ustedes los chicos juegan al fútbol. ¿Y nosotras qué hacemos? | You boys are playing soccer. What do we girls do? |
+| 你们 男生 踢=jugar/play 足球 ， 我们 女生 做 什么 ？ | Ustedes los chicos juegan al fútbol. ¿Y nosotras qué hacemos? | You boys are playing soccer. What do we girls do? |
 | 我 是=énfasis/emphasis 跟 朋友 安娜 一起 去 的=énfasis/emphasis 。 | Fui con mi amiga Anna. | I went with my friend Anna. |
 
 ## rule grow-up
@@ -114,7 +114,7 @@ Read zhǎng, 长 means “grow”: 长大, “grow up”; 长高, “get taller�
 
 | text | es | en |
 | --- | --- | --- |
-| 你 长2·大 了 想 做 什么 ？ | ¿Qué quieres ser de grande? | What do you want to be when you grow up? |
+| 你 长2·大 了=completado/completed 想 做 什么 ？ | ¿Qué quieres ser de grande? | What do you want to be when you grow up? |
 | 一=un/one 年 没 见 ， 孩子 又 长2·高 了 。 | Un año sin verlo y el niño volvió a crecer. | I hadn’t seen him in a year, and the boy has grown again. |
 | 她 妹妹 [长2/像/变] 得 很 漂亮 。 | Su hermana es muy bonita. | Her younger sister is very pretty. |
 
@@ -134,8 +134,8 @@ Read zhǎng, 长 means “grow”: 长大, “grow up”; 长高, “get taller�
 | text | es | en |
 | --- | --- | --- |
 | 大家 都 说=dijeron/said 我 长2 得 像 爸爸 。 | Todos dicen que me parezco a mi papá. | Everyone says I look like my dad. |
-| ~ 她 像 妈妈 一样 热情 。 | Es tan cálida como su mamá. | She is as warm as her mother. |
-| 那 只 猫 又 胖 又 大 ， [像/跟/比] 一=un/a 只 小 狗 。 | Ese gato es tan gordo y grande que parece un perrito. | That cat is so fat and big that it looks like a little dog. |
+| ~ 她 像=como/like 妈妈 一样 热情 。 | Es tan cálida como su mamá. | She is as warm as her mother. |
+| 那 只 猫 又=además/also 胖 又=además/also 大 ， [像/跟/比] 一=un/a 只 小 狗 。 | Ese gato es tan gordo y grande que parece un perrito. | That cat is so fat and big that it looks like a little dog. |
 
 ## rule marry-jiehun
 
@@ -208,7 +208,7 @@ To say when or where someone was born, put it before 出生, with 是……的.
 
 | text | es | en |
 | --- | --- | --- |
-| 您=su/your 爱人 在=en/at 哪儿 工作 ？ | ¿Dónde trabaja su esposa? | Where does your wife work? |
+| 您=su/your 爱人=esposa/wife 在=en/at 哪儿 工作 ？ | ¿Dónde trabaja su esposa? | Where does your wife work? |
 | 他们 是=son/are 同学 ， 也 是 [夫妻/爱人/姐妹] ， 去年 结婚 的=énfasis/emphasis 。 | Son compañeros de clase y también esposos: se casaron el año pasado. | They are classmates and also husband and wife. They got married last year. |
 
 ## rule look-after
@@ -244,7 +244,7 @@ The other person goes with 跟, and the relationship is 好 or 不好: 我跟她
 
 | text | es | en |
 | --- | --- | --- |
-| 我 跟 姐姐 [关系/认识/见面] 特别 好 。 | Mi hermana y yo nos llevamos muy bien. | My sister and I are very close. |
+| 我 跟 姐姐 [关系/认识/见面] 特别 好=bueno/good 。 | Mi hermana y yo nos llevamos muy bien. | My sister and I are very close. |
 | 你 跟 那 个 人=gente/people 是 什么 关系 ？ | ¿Qué relación tienes con esa persona? | What is your relationship with that person? |
 
 ## dialogue looking-at-photos
@@ -258,8 +258,8 @@ The other person goes with 跟, and the relationship is 好 or 不好: 我跟她
 | liming | 是 我 ！ 那 时候 我 三 岁 ， 很 胖 。 | ¡Soy yo! Tenía tres años y estaba muy gordito. | It’s me! I was three and very chubby. |
 | mali | 你 长2 得 像 妈妈 。 旁边 这 位 年轻 人 呢 ？ | Te pareces a tu mamá. ¿Y este joven de al lado? | You look like your mom. And the young man next to you? |
 | liming | 是 我 叔叔 ， 我 爸爸 的 弟弟 。 他 小时候 是 我 爸爸 照顾 的=énfasis/emphasis 。 | Es mi tío, el hermano menor de mi papá. De niño lo cuidaba mi papá. | That’s my uncle, my dad’s younger brother. My dad looked after him when he was little. |
-| mali | 别人 怎么 叫 他们 ？ 都 姓 李 啊 。 | ¿Y cómo les dice la gente? Los dos se apellidan Li. | What do people call them? They are both named Li. |
-| liming | 叫 我 爸爸 “ 老 李 ” ， 叫 叔叔 “ 小 李 ” 。 | A mi papá le dicen «Lao Li» y a mi tío, «Xiao Li». | They call my dad “Old Li” and my uncle “Little Li”. |
+| mali | 别人 怎么 叫=llamar/call 他们 ？ 都 姓 李 啊 。 | ¿Y cómo les dice la gente? Los dos se apellidan Li. | What do people call them? They are both named Li. |
+| liming | 叫=llamar/call 我 爸爸 “ 老 李 ” ， 叫=llamar/call 叔叔 “ 小 李 ” 。 | A mi papá le dicen «Lao Li» y a mi tío, «Xiao Li». | They call my dad “Old Li” and my uncle “Little Li”. |
 | mali | 那=entonces/then 你 爷爷 呢 ？ | ¿Y a tu abuelo? | And your grandpa? |
 | liming | 叫 “ 老 老 李 ” ！ | ¡«Lao Lao Li»! | “Old Old Li”! |
 
@@ -271,7 +271,7 @@ The other person goes with 跟, and the relationship is 好 or 不好: 我跟她
 | who | text | es | en |
 | --- | --- | --- | --- |
 | liming | 玛丽 ， 我 叔叔 星期·六 结婚 ， 你 来 吧 ！ | María, mi tío se casa el sábado, ¡ven! | María, my uncle is getting married on Saturday. Come along! |
-| mali | 真 的=énfasis/emphasis ？ 我 能 去 吗 ？ 我 还=todavía/still 没 见·过 他 呢=énfasis/emphasis 。 | ¿De veras? ¿Puedo ir? Todavía no lo conozco. | Really? Can I go? I haven’t even met him yet. |
+| mali | 真 的=énfasis/emphasis ？ 我 能 去 吗 ？ 我 还=todavía/still 没 见=ver/see·过 他 呢=énfasis/emphasis 。 | ¿De veras? ¿Puedo ir? Todavía no lo conozco. | Really? Can I go? I haven’t even met him yet. |
 | liming | 没关系 ， 他 很 热情 ， 人=gente/people 多 他 更 高兴 。 | No importa, es muy cálido: con más gente, más contento. | That’s fine. He’s very friendly. The more people, the happier he is. |
 | mali | 那=entonces/then 我 要=tengo_que/have_to 送 什么 呢=énfasis/emphasis ？ 花2 可以 吗 ？ | ¿Y qué le regalo? ¿Flores está bien? | What should I give them? Are flowers all right? |
 | liming | 送 红包 吧 。 别 送 白色 的=uno/one ！ | Mejor un sobre rojo. ¡Que no sea blanco! | Give them a red envelope. Not a white one! |
@@ -283,11 +283,11 @@ The other person goes with 跟, and the relationship is 好 or 不好: 我跟她
 
 | text | es | en |
 | --- | --- | --- |
-| 星期·六 我 去·了=completado/completed 李明 叔叔 家 。 他=su/his 爱人 姓 王 ， 大家 叫 她 小 王 。 | El sábado fui a casa del tío de Li Ming. Su esposa se apellida Wang y todos le dicen Xiao Wang. | On Saturday I went to Li Ming’s uncle’s home. His wife’s surname is Wang, and everyone calls her Xiao Wang. |
-| 他们 是=énfasis/emphasis 在=en/at 火车 上 认识 的=énfasis/emphasis ： 叔叔 坐·错 了 车 ， 她 帮 他 看·了=completado/completed 票 。 | Se conocieron en un tren: él se equivocó de tren y ella le revisó el boleto. | They met on a train: he got on the wrong one, and she checked his ticket for him. |
+| 星期·六 我 去·了=completado/completed 李明 叔叔 家=casa/home 。 他=su/his 爱人=esposa/wife 姓 王 ， 大家 叫=llamar/call 她 小 王 。 | El sábado fui a casa del tío de Li Ming. Su esposa se apellida Wang y todos le dicen Xiao Wang. | On Saturday I went to Li Ming’s uncle’s home. His wife’s surname is Wang, and everyone calls her Xiao Wang. |
+| 他们 是=énfasis/emphasis 在=en/at 火车 上=en/on 认识 的=énfasis/emphasis ： 叔叔 坐·错 了=completado/completed 车 ， 她 帮 他 看·了=completado/completed 票 。 | Se conocieron en un tren: él se equivocó de tren y ella le revisó el boleto. | They met on a train: he got on the wrong one, and she checked his ticket for him. |
 | 结婚 那 天 ， 夫妻 两 个 人 都 穿·着 红色 的 衣服 ， 特别 好看 。 | El día de la boda los novios iban vestidos de rojo, guapísimos. | On their wedding day the couple both wore red and looked wonderful. |
-| 老人 和 孩子 坐 在=en/at 前面 ， 年轻 人 在=en/at 后面 唱 歌 。 | Los mayores y los niños se sentaron adelante y los jóvenes cantaban atrás. | The elderly and the children sat in front, and the young people sang at the back. |
-| 李明 的 爷爷 又 哭 又 笑 ： “ 小 儿子 也 长2·大 了 ！ ” | El abuelo de Li Ming lloraba y reía: «¡El menor también se hizo grande!». | Li Ming’s grandpa was crying and laughing: “My little boy has grown up too!” |
+| 老人 和 孩子 坐=sentarse/sit 在=en/at 前面 ， 年轻 人 在=en/at 后面 唱 歌 。 | Los mayores y los niños se sentaron adelante y los jóvenes cantaban atrás. | The elderly and the children sat in front, and the young people sang at the back. |
+| 李明 的 爷爷 又=además/also 哭 又=además/also 笑 ： “ 小 儿子 也 长2·大 了 ！ ” | El abuelo de Li Ming lloraba y reía: «¡El menor también se hizo grande!». | Li Ming’s grandpa was crying and laughing: “My little boy has grown up too!” |
 | 叔叔 今年 三·十·八 岁 。 | El tío tiene treinta y ocho años. | The uncle is thirty-eight. |
 
 ## text anna-family-photo
@@ -298,7 +298,7 @@ The other person goes with 跟, and the relationship is 好 or 不好: 我跟她
 | text | es | en |
 | --- | --- | --- |
 | 桌子 上 有=hay/there_is 一=una/one 张2 老 照片 ， 是=énfasis/emphasis 我 出生 那 年 的=uno/one 。 | En la mesa hay una foto vieja, del año en que nací. | On my desk there is an old photo from the year I was born. |
-| 前面 坐·着 的=enlace/link 两 位 老人 是 我=mi/my 爷爷 和 奶奶 ， 他们 结婚 五·十 年 了 。 | Los dos mayores sentados adelante son mis abuelos, que llevan cincuenta años casados. | The two elderly people sitting in front are my grandparents. They have been married for fifty years. |
-| 后面 的 三 姐妹 是 我 妈妈 和 两 位 阿姨 。 她们 长2 得 很 像 ， 我 小时候 常 叫·错 。 | Las tres hermanas de atrás son mi mamá y mis dos tías. Se parecen mucho y de niña las confundía. | The three sisters behind them are my mom and my two aunts. They look so alike that as a child I often mixed them up. |
-| 大 阿姨 比较 高 ， 小 阿姨 头发 短 ， 我 妈妈 最 爱 笑 。 | La tía mayor es más bien alta, la menor tiene el pelo corto y mi mamá es la más risueña. | My older aunt is rather tall, my younger aunt has short hair, and my mom laughs the most. |
-| 现在 她们 都 老 了 一点儿 ， 可是 关系 跟 以前 一样 好 。 | Ahora están un poco mayores, pero se llevan tan bien como antes. | They are a little older now, but they are as close as ever. |
+| 前面 坐=sentarse/sit·着 的=enlace/link 两 位 老人 是 我=mi/my 爷爷 和 奶奶 ， 他们 结婚 五·十 年 了 。 | Los dos mayores sentados adelante son mis abuelos, que llevan cincuenta años casados. | The two elderly people sitting in front are my grandparents. They have been married for fifty years. |
+| 后面 的 三 姐妹 是 我 妈妈 和 两 位 阿姨 。 她们 长2 得 很 像 ， 我 小时候 常 叫=llamar/call·错 。 | Las tres hermanas de atrás son mi mamá y mis dos tías. Se parecen mucho y de niña las confundía. | The three sisters behind them are my mom and my two aunts. They look so alike that as a child I often mixed them up. |
+| 大=mayor/older 阿姨 比较 高 ， 小 阿姨 头发 短 ， 我 妈妈 最 爱=gustar/like 笑 。 | La tía mayor es más bien alta, la menor tiene el pelo corto y mi mamá es la más risueña. | My older aunt is rather tall, my younger aunt has short hair, and my mom laughs the most. |
+| 现在 她们 都 老 了=completado/completed 一点儿 ， 可是 关系 跟 以前 一样 好 。 | Ahora están un poco mayores, pero se llevan tan bien como antes. | They are a little older now, but they are as close as ever. |

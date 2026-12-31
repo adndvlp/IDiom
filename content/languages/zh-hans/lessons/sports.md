@@ -73,9 +73,9 @@ Games played with the hands take 打, and soccer takes 踢. 打球 and 踢球 ar
 
 | text | es | en |
 | --- | --- | --- |
-| 你 会=sabes/can [踢/打/跑] 足球 吗 ？ | ¿Sabes jugar al fútbol? | Can you play soccer? |
+| 你 会=sabes/can [踢/打/跑]=jugar/play 足球 吗 ？ | ¿Sabes jugar al fútbol? | Can you play soccer? |
 | 哥哥 下班 后=después_de/after 跟 朋友 去 打 篮球 。 | Mi hermano mayor va a jugar al baloncesto con sus amigos después del trabajo. | My older brother goes to play basketball with his friends after work. |
-| 雨 太 大=fuerte/heavy 了=énfasis/emphasis ， 我们 不 踢 球 了=ya/anymore 。 | Llueve muchísimo, ya no jugamos. | It is raining too hard, so we are not playing anymore. |
+| 雨 太 大=fuerte/heavy 了=énfasis/emphasis ， 我们 不 踢=jugar/play 球 了=ya/anymore 。 | Llueve muchísimo, ya no jugamos. | It is raining too hard, so we are not playing anymore. |
 
 ## rule how-well-de
 
@@ -111,8 +111,8 @@ When there is an object, 得 cannot come after it: repeat the verb, 打篮球打
 
 | text | es | en |
 | --- | --- | --- |
-| 她 打=jugando/playing 篮球 [打/踢/去]=juega/plays 得 非常 好 。 | Juega muy bien al baloncesto. | She plays basketball extremely well. |
-| 你 汉语 说=hablas/speak 得 真 好 ！ | ¡Qué bien hablas chino! | You speak Chinese really well! |
+| 她 打=jugando/playing 篮球 [打/踢/去]=juega/plays 得 非常 好=bien/well 。 | Juega muy bien al baloncesto. | She plays basketball extremely well. |
+| 你 汉语 说=hablas/speak 得 真 好=bien/well ！ | ¡Qué bien hablas chino! | You speak Chinese really well! |
 | 你=tu/your 弟弟 足球 踢=juega/play 得 怎么样 ？ | ¿Qué tal juega al fútbol tu hermano menor? | How well does your little brother play soccer? |
 
 ## rule play-how-long
@@ -182,10 +182,10 @@ Repeating the verb makes the action lighter: a little, for a moment. Say 想想 
 | --- | --- | --- | --- |
 | dawei | 李明 ， 你 喜欢=te_gusta 什么 运动 ？ | Li Ming, ¿qué deporte te gusta? | Li Ming, what sport do you like? |
 | liming | 我 喜欢=me_gusta 打 篮球 。 你 呢 ？ | Me gusta el baloncesto. ¿Y a ti? | I like basketball. What about you? |
-| dawei | 我 从小 踢 足球 ， 踢 得 非常 好 ！ | Juego al fútbol desde niño, ¡y juego muy bien! | I have played soccer since I was a child, and I am really good at it! |
+| dawei | 我 从小 踢=jugar/play 足球 ， 踢=jugar/play 得 非常 好=bien/well ！ | Juego al fútbol desde niño, ¡y juego muy bien! | I have played soccer since I was a child, and I am really good at it! |
 | liming | 真 的=enlace/link ？ 那=entonces/then 你 跑 得 快 吗 ？ | ¿De verdad? ¿Entonces corres rápido? | Really? So do you run fast? |
 | dawei | 跑 得 很 慢 。 | Corro muy despacio. | I run very slowly. |
-| liming | 那=entonces/then 你 踢 得 好 ？ | ¿Y dices que juegas bien? | And you say you play well? |
+| liming | 那=entonces/then 你 踢=jugar/play 得 好=bien/well ？ | ¿Y dices que juegas bien? | And you say you play well? |
 | dawei | 对=claro/that’s_right ， 我 不 跑 ， 我 让=hago_que/make 球 跑 ！ | Claro. Yo no corro, ¡hago correr el balón! | That’s right. I don’t run, I make the ball run! |
 
 ## dialogue at-the-pool
@@ -196,9 +196,9 @@ Repeating the verb makes the action lighter: a little, for a moment. Say 想想 
 | who | text | es | en |
 | --- | --- | --- | --- |
 | mali | 安娜 ， 你 为什么 不 游 ？ | Anna, ¿por qué no nadas? | Anna, why aren’t you swimming? |
-| anna | 我 游 得 不 好 ， 这里 人=gente/people 也 太 多 了=énfasis/emphasis 。 | No nado bien, y además aquí hay demasiada gente. | I am not a good swimmer, and there are too many people here. |
+| anna | 我 游 得 不 好=bien/well ， 这里 人=gente/people 也 太 多 了=énfasis/emphasis 。 | No nado bien, y además aquí hay demasiada gente. | I am not a good swimmer, and there are too many people here. |
 | mali | 没关系 ， 你 慢·慢=poco_a_poco/little_by_little 学 ， 我 帮 你=te/you 。 | No importa, aprende poco a poco. Yo te ayudo. | That’s all right. Take your time, I will help you. |
-| anna | 你 看 ， 那个 小朋友 游 得 真 快 ！ | Mira, ¡qué rápido nada esa niña! | Look, that little girl swims so fast! |
+| anna | 你 看=mira/look ， 那个 小朋友 游 得 真 快 ！ | Mira, ¡qué rápido nada esa niña! | Look, that little girl swims so fast! |
 | mali | 她 是=es/is 王 老师=profesora 的 女儿 ， 三 岁 开始 学 游泳 。 我们 让=pidamos/ask 她=le/her 教=enseñe/teach 你=te/you 吧 ！ | Es la hija de la profesora Wang, empezó a nadar a los tres años. ¡Pidámosle que te enseñe! | She is Ms. Wang’s daughter. She started swimming when she was three. Let’s ask her to teach you! |
 | anna | 好 ！ 小朋友 ， 你 能=puedes/can 帮 姐姐 一=un/a 个 忙=favor/favor 吗 ？ | ¡Bueno! Pequeña, ¿me haces un favor? | OK! Hi there, can you do me a favor? |
 
@@ -223,9 +223,9 @@ Repeating the verb makes the action lighter: a little, for a moment. Say 想想 
 
 | text | es | en |
 | --- | --- | --- |
-| 你 爱=te_gusta/like 运动 吗 ？ 来 跟 我们 一起 玩 吧 ！ | ¿Te gusta el deporte? ¡Ven a jugar con nosotros! | Do you like sports? Come and play with us! |
+| 你 爱=te_gusta/like 运动=hacer_ejercicio/exercise 吗 ？ 来 跟 我们 一起 玩=divertirse/have_fun 吧 ！ | ¿Te gusta el deporte? ¡Ven a jugar con nosotros! | Do you like sports? Come and play with us! |
 | 篮球 ： 星期·一 、 星期·三 ， 下午 四 点 到=a/to 六 点 | Baloncesto: lunes y miércoles, de 4 a 6 de la tarde | Basketball: Monday and Wednesday, 4 to 6 p.m. |
 | 足球 ： 星期·二 、 星期·四 ， 下午 五 点 到=a/to 七 点 | Fútbol: martes y jueves, de 5 a 7 de la tarde | Soccer: Tuesday and Thursday, 5 to 7 p.m. |
 | 游泳 ： 星期·六 ， 上午 九 点 到=a/to 十·一 点 | Natación: sábados, de 9 a 11 de la mañana | Swimming: Saturday, 9 to 11 a.m. |
-| 打 得 不 好 ？ 跑 得 慢 ？ 没关系 ， 老师 教=enseña/teach 你=te/you ！ | ¿Juegas mal? ¿Corres despacio? No importa, ¡el profesor te enseña! | Not good at it? Slow at running? That’s all right, the teacher will teach you! |
+| 打 得 不 好=bien/well ？ 跑 得 慢 ？ 没关系 ， 老师 教=enseña/teach 你=te/you ！ | ¿Juegas mal? ¿Corres despacio? No importa, ¡el profesor te enseña! | Not good at it? Slow at running? That’s all right, the teacher will teach you! |
 | 想=quieren/want_to 来 的=que/who 同学=estudiantes/students ， 请 去 二 零 三 教室 找=ver/see 李 老师 。 | Quienes quieran venir, busquen al profesor Li en el salón 203. | If you would like to join, please go and see Mr. Li in classroom 203. |

@@ -72,7 +72,7 @@ To describe what is in a place, the place comes first and the thing or person co
 | 门 上=en/on 写·着 大卫 的 名字 。 | En la puerta está escrito el nombre de David. | David’s name is written on the door. |
 | 椅子 上=en/on 坐=sentado/sitting·[着/过/得]=sigue_así/ongoing 一=un/a 个 小孩儿 。 | En la silla está sentado un niño. | A little child is sitting on the chair. |
 | 楼 上=arriba/upstairs 住·着 一 家=familia/family 法国·人 。 | Arriba vive una familia francesa. | A French family lives upstairs. |
-| 这个 本子 上=en/on 画·着 很 多 小 鸟 。 | En este cuaderno hay dibujados muchos pajaritos. | There are lots of little birds drawn in this notebook. |
+| 这个 本子 上=en/on 画·着 很 多=muchos/many 小 鸟 。 | En este cuaderno hay dibujados muchos pajaritos. | There are lots of little birds drawn in this notebook. |
 
 ## rule going-on-zhe
 
@@ -89,7 +89,7 @@ To describe what is in a place, the place comes first and the thing or person co
 
 | text | es | en |
 | --- | --- | --- |
-| 外面 下=cae/falling·着 雨 呢=ahora/now ， 等 一会儿 再=luego/then 走 吧 。 | Afuera está lloviendo, espera un rato antes de irte. | It is raining outside. Wait a while before you go. |
+| 外面 下=cae/falling·着 雨 呢=ahora/now ， 等 一会儿 再=luego/then 走=irse/leave 吧 。 | Afuera está lloviendo, espera un rato antes de irte. | It is raining outside. Wait a while before you go. |
 | 他们 唱=cantando/singing·着 歌 呢=ahora/now ， 没 听见 我 说话 。 | Estaban cantando y no me oyeron hablar. | They were singing and did not hear me talking. |
 
 ## rule done-washing
@@ -126,7 +126,7 @@ The thing that receives the action can come first, without saying who did it: �
 
 | text | es | en |
 | --- | --- | --- |
-| 请 打开 书 ， 看 第 十 课 。 | Abran el libro en la lección 10, por favor. | Please open your books to Lesson 10. |
+| 请 打开 书 ， 看=leer/read 第 十 课=lección/lesson 。 | Abran el libro en la lección 10, por favor. | Please open your books to Lesson 10. |
 | 房间 里 有点儿 热 ， [打开/打车/起来]=abre/open 门 吧 。 | Hace un poco de calor en la habitación, abre la puerta. | It is a little hot in the room. Open the door. |
 
 ## rule broken-huai
@@ -146,7 +146,7 @@ The thing that receives the action can come first, without saying who did it: �
 | --- | --- | --- |
 | 我=mi/my 的 电脑 坏 了 ， 不 能 上网 。 | Se descompuso mi computadora y no puedo conectarme a internet. | My computer is broken, so I cannot go online. |
 | 洗手间 的 门 坏 了 ， 进去 的=de/of 时候 慢 一点儿=más/a_bit 。 | La puerta del baño está descompuesta, entra con cuidado. | The restroom door is broken. Go in slowly. |
-| 这个 苹果 坏 了 ， 别 吃 了=ya/anymore 。 | Esta manzana está podrida, no te la comas. | This apple has gone bad. Don’t eat it. |
+| 这个 苹果 坏=echarse_a_perder/go_bad 了 ， 别 吃 了=ya/anymore 。 | Esta manzana está podrida, no te la comas. | This apple has gone bad. Don’t eat it. |
 
 ## rule dont-touch
 
@@ -164,7 +164,7 @@ The thing that receives the action can come first, without saying who did it: �
 | text | es | en |
 | --- | --- | --- |
 | 别 [动/洗/走]=toques/touch 我=mis/my 的 东西 ！ | ¡No toques mis cosas! | Don’t touch my things! |
-| 坐=sentarse/sit·好=bien/properly ， 别 动 ， 我 要 画 你=tus/your 的 眼睛 。 | Siéntate bien y no te muevas, que voy a dibujar tus ojos. | Sit up and don’t move. I am going to draw your eyes. |
+| 坐=sentarse/sit·好=bien/properly ， 别 动 ， 我 要=ir_a/going_to 画 你=tus/your 的 眼睛 。 | Siéntate bien y no te muevas, que voy a dibujar tus ojos. | Sit up and don’t move. I am going to draw your eyes. |
 
 ## rule two-flowers
 
@@ -206,14 +206,14 @@ The thing that receives the action can come first, without saying who did it: �
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| mali | 朋友·们 七 点 来 ， 我们 还=todavía/still 有 一=una/one 个 小时 。 谁 来 帮忙 ？ | Los amigos llegan a las siete, nos queda una hora. ¿Quién ayuda? | Our friends are coming at seven, so we have an hour left. Who will help? |
+| mali | 朋友·们 七 点 来 ， 我们 还=todavía/still 有=quedar/be_left 一=una/one 个 小时 。 谁 来 帮忙 ？ | Los amigos llegan a las siete, nos queda una hora. ¿Quién ayuda? | Our friends are coming at seven, so we have an hour left. Who will help? |
 | liming | 我 洗 水果 和 杯子 。 | Yo lavo la fruta y los vasos. | I will wash the fruit and the glasses. |
 | anna | 鱼 已经 做=hecho/made·好=listo/ready 了 ， 在=está/is 桌子 上面 。 | El pescado ya está hecho, está en la mesa. | The fish is already cooked. It is on the table. |
-| mali | 大卫 ， 椅子 都 在=están/are 外面 ， 你 拿 进来 吧 。 | David, las sillas están todas afuera, mételas. | David, the chairs are all outside. Bring them in. |
+| mali | 大卫 ， 椅子 都 在=están/are 外面 ， 你 拿=tomar/take 进来 吧 。 | David, las sillas están todas afuera, mételas. | David, the chairs are all outside. Bring them in. |
 | dawei | 好 ， 我 去 打开 门 。 | Bien, voy a abrir la puerta. | OK, I will go and open the door. |
 | liming | 玛丽 ， 你=tu/your 的 小 猫 进来 了 ！ 它 上=se_subió_a/got_on 桌子 了 ！ | María, ¡entró tu gatito! ¡Se subió a la mesa! | María, your kitten came in! It is on the table! |
 | anna | 别 动=toques/touch 我=mi/my 的 鱼 ！ | ¡No toques mi pescado! | Don’t touch my fish! |
-| mali | 没事 ， 大家 可以 吃 水果 。 猫 不 爱 吃 水果 。 | No pasa nada, podemos comer fruta. A los gatos no les gusta la fruta. | It’s fine, we can all eat fruit. Cats don’t like fruit. |
+| mali | 没事 ， 大家 可以 吃 水果 。 猫 不 爱=gustar/like 吃 水果 。 | No pasa nada, podemos comer fruta. A los gatos no les gusta la fruta. | It’s fine, we can all eat fruit. Cats don’t like fruit. |
 
 ## dialogue where-restroom
 
@@ -237,7 +237,7 @@ The thing that receives the action can come first, without saying who did it: �
 | --- | --- | --- |
 | 爸爸 做 早饭 ， 妈妈 做 晚饭 。 | Papá hace el desayuno y mamá, la cena. | Dad makes breakfast, and Mom makes dinner. |
 | 李明 洗 杯子 ， 妹妹 洗 水果 。 | Li Ming lava los vasos y su hermana menor, la fruta. | Li Ming washes the cups, and his younger sister washes the fruit. |
-| 星期·六 上午 ， 每 个 人=persona/person 洗 自己 的 衣服 。 | El sábado por la mañana cada quien lava su ropa. | On Saturday morning, everyone washes their own clothes. |
+| 星期·六 上午 ， 每 个 人=persona/person 洗 自己=propio/own 的 衣服 。 | El sábado por la mañana cada quien lava su ropa. | On Saturday morning, everyone washes their own clothes. |
 | 爷爷 和 奶奶 休息 ， 别 让 他们 做 事 。 | Los abuelos descansan, no los dejen trabajar. | Grandpa and Grandma rest. Don’t let them do any work. |
 | 手机 坏 了 ， 电视 坏 了 ， 都 找=busquen_a/ask 李明 。 | Si se descompone un celular o el televisor, busquen a Li Ming. | If a phone or the TV breaks, ask Li Ming. |
 
@@ -248,7 +248,7 @@ The thing that receives the action can come first, without saying who did it: �
 
 | text | es | en |
 | --- | --- | --- |
-| 爷爷 、 奶奶 的 房间 外面 有=hay/there_are 很 多 花2=flores/flowers ， 花2=flores/flowers 旁边 住·着 一=un/a 只 小 鸟 。 | Afuera del cuarto de mis abuelos hay muchas flores, y junto a las flores vive un pajarito. | There are many flowers outside my grandparents’ room, and a little bird lives next to them. |
-| 每 天 早上 ， 爷爷 一=en_cuanto/as_soon_as 打开 门 ， 小 鸟 就 唱 歌 ， 爷爷 也 跟=siguiendo/following·着 唱 。 | Todas las mañanas, en cuanto mi abuelo abre la puerta, el pajarito canta y mi abuelo canta con él. | Every morning, as soon as Grandpa opens the door, the little bird sings, and Grandpa sings along. |
+| 爷爷 、 奶奶 的 房间 外面 有=hay/there_are 很 多=muchas/many 花2=flores/flowers ， 花2=flores/flowers 旁边 住·着 一=un/a 只 小 鸟 。 | Afuera del cuarto de mis abuelos hay muchas flores, y junto a las flores vive un pajarito. | There are many flowers outside my grandparents’ room, and a little bird lives next to them. |
+| 每 天 早上 ， 爷爷 一=en_cuanto/as_soon_as 打开 门 ， 小 鸟 就=entonces/then 唱 歌 ， 爷爷 也 跟=siguiendo/following·着 唱 。 | Todas las mañanas, en cuanto mi abuelo abre la puerta, el pajarito canta y mi abuelo canta con él. | Every morning, as soon as Grandpa opens the door, the little bird sings, and Grandpa sings along. |
 | 今天 早上 ， 小 鸟 不 唱 了=ya/anymore ， 也 不 动 。 爷爷 说=dijo/said ： “ 它 病=enfermo/sick 了 吧=suposición/guess ？ ” | Esta mañana el pajarito no cantaba ni se movía. Mi abuelo dijo: «¿Estará enfermo?». | This morning, the little bird was not singing or moving. Grandpa said, “Is it sick?” |
 | 奶奶 笑=riendo/laughing·着 说=dijo/said ： “ 它 没 病=enfermo/sick 。 今天 你 唱·错 了 ， 它 在=está/is 听 呢=ahora/now ！ ” | Mi abuela dijo riéndose: «No está enfermo. Es que hoy cantaste mal, ¡y te está escuchando!». | Grandma laughed and said, “It is not sick. You got the song wrong today, and it is listening!” |

@@ -92,8 +92,8 @@ It denies that one is more than the other: they may be the same. A没有B clearl
 
 | text | es | en |
 | --- | --- | --- |
-| 昨天 刚 下·了=completado/completed 雪 ， 今天 [又/再/更]=otra_vez/again 下 了 。 | Ayer nevó y hoy volvió a nevar. | It snowed yesterday, and today it’s snowed again. |
-| 春天 开花 的 时候 ， 我们 [再/又/刚] 来 吧 。 | Volvamos en primavera, cuando esté en flor. | Let’s come again in spring, when everything is in bloom. |
+| 昨天 刚 下=caer/fall·了=completado/completed 雪 ， 今天 [又/再/更]=otra_vez/again 下=caer/fall 了 。 | Ayer nevó y hoy volvió a nevar. | It snowed yesterday, and today it’s snowed again. |
+| 春天 开花 的 时候 ， 我们 [再/又/刚]=luego/then 来 吧 。 | Volvamos en primavera, cuando esté en flor. | Let’s come again in spring, when everything is in bloom. |
 | 冬天 又=otra_vez/again 要=ir_a/about_to 来 了=ya/anymore 。 | Ya viene otra vez el invierno. | Winter is coming again. |
 
 ## rule sentence-as-subject
@@ -111,7 +111,7 @@ A whole sentence can be the subject. What you think of it comes after.
 
 | text | es | en |
 | --- | --- | --- |
-| 你 能=puedes/can 来 真 好 ！ | ¡Qué bueno que pudiste venir! | I’m so glad you could come! |
+| 你 能=puedes/can 来 真 好=bueno/good ！ | ¡Qué bueno que pudiste venir! | I’m so glad you could come! |
 | 夏天 下雨 很 [常见/满意/着急] 。 | Es muy común que llueva en verano. | Rain is very common in summer. |
 
 ## rule wind-blows
@@ -166,7 +166,7 @@ Both “come out” with 出来. 日 and 月, which you already know, are now th
 | text | es | en |
 | --- | --- | --- |
 | 早上 六 点 ， [太阳/月亮/耳朵] 出来 了 。 | A las seis de la mañana salió el sol. | The sun came out at six in the morning. |
-| 你 看 ， 今天 晚上 的 月亮 真 漂亮 ！ | ¡Mira qué bonita está la luna esta noche! | Look, the moon is so beautiful tonight! |
+| 你 看=mira/look ， 今天 晚上 的 月亮 真 漂亮 ！ | ¡Mira qué bonita está la luna esta noche! | Look, the moon is so beautiful tonight! |
 
 ## rule by-the-water
 
@@ -220,7 +220,7 @@ A plant 开花; the flower itself 开. So you say 树开花了 and 花开了.
 | text | es | en |
 | --- | --- | --- |
 | 大熊猫 是=es/is 孩子·们 最 [喜爱/害怕/爱好] 的 动物 。 | El panda es el animal que más les gusta a los niños. | The panda is the animal children love most. |
-| 那儿 四季 都 像 春天 。 | Ahí todo el año parece primavera. | It’s like spring there all year round. |
+| 那儿 四季 都=todo/all 像=como/like 春天 。 | Ahí todo el año parece primavera. | It’s like spring there all year round. |
 
 ## dialogue best-season
 
@@ -231,11 +231,11 @@ A plant 开花; the flower itself 开. So you say 树开花了 and 花开了.
 | --- | --- | --- | --- |
 | liming | 玛丽 ， 墨西哥 也 有=tiene/has 四季 吗 ？ | María, ¿en México también hay cuatro estaciones? | María, does Mexico have four seasons too? |
 | mali | 我 家=casa/home 那儿 只2 有=hay/there_is 两 个 季节 ： 雨·季=temporada_de_lluvias/rainy_season 和 不 下雨 的 时候 。 | Donde vive mi familia solo hay dos: la temporada de lluvias y cuando no llueve. | Where my family lives there are only two: the rainy season and when it doesn’t rain. |
-| liming | 真 好 。 北京 的 夏天 太 热 ， 冬天 又=además/also 太 冷 。 | Qué bien. En Beijing el verano es demasiado caluroso y el invierno, demasiado frío. | Lucky you. In Beijing, summer is too hot and winter is too cold. |
+| liming | 真 好=bueno/good 。 北京 的 夏天 太 热 ， 冬天 又=además/also 太 冷 。 | Qué bien. En Beijing el verano es demasiado caluroso y el invierno, demasiado frío. | Lucky you. In Beijing, summer is too hot and winter is too cold. |
 | anna | 春天 呢 ？ | ¿Y la primavera? | What about spring? |
-| liming | 春天 常常 刮 风 。 花2 刚 开=abrirse/open ， 就 被 刮·走=lejos/away 了 。 | En primavera hay mucho viento. Apenas se abren las flores, se las lleva. | It’s often windy in spring. The flowers have only just opened when the wind blows them away. |
-| anna | 那=entonces/then 什么 时候 最 好 ？ | Entonces, ¿cuál es la mejor época? | So when is the best time? |
-| liming | 秋天 ！ 又 凉快 又 漂亮 ， 人·人=todo_el_mundo/everyone 都 喜欢 。 | ¡El otoño! Es fresco y bonito, a todo el mundo le gusta. | Fall! It’s cool and beautiful. Everyone loves it. |
+| liming | 春天 常常 刮 风 。 花2 刚 开=abrirse/open ， 就=entonces/then 被 刮·走=lejos/away 了 。 | En primavera hay mucho viento. Apenas se abren las flores, se las lleva. | It’s often windy in spring. The flowers have only just opened when the wind blows them away. |
+| anna | 那=entonces/then 什么 时候 最 好=bueno/good ？ | Entonces, ¿cuál es la mejor época? | So when is the best time? |
+| liming | 秋天 ！ 又=además/also 凉快 又=además/also 漂亮 ， 人·人=todo_el_mundo/everyone 都 喜欢 。 | ¡El otoño! Es fresco y bonito, a todo el mundo le gusta. | Fall! It’s cool and beautiful. Everyone loves it. |
 | mali | 秋天 有=tiene/has 多=cuánto/how 久 ？ | ¿Cuánto dura? | How long does it last? |
 | liming | …… 大概 两 个 星期 。 | … Unas dos semanas. | … About two weeks. |
 
@@ -247,9 +247,9 @@ A plant 开花; the flower itself 开. So you say 树开花了 and 花开了.
 | who | text | es | en |
 | --- | --- | --- | --- |
 | dawei | 这 个 周末 我们 去 海·边=playa/seaside 吧 ！ | ¡Vamos a la playa este fin de semana! | Let’s go to the beach this weekend! |
-| mali | 天气 怎么样 ？ 上=pasada/last 次=veces/times 去 ， 下·了=completado/completed 两 天 雨 。 | ¿Qué tiempo va a hacer? La otra vez que fuimos llovió dos días. | What’s the weather going to be like? Last time we went, it rained for two days. |
+| mali | 天气 怎么样 ？ 上=pasada/last 次=veces/times 去 ， 下=caer/fall·了=completado/completed 两 天 雨 。 | ¿Qué tiempo va a hacer? La otra vez que fuimos llovió dos días. | What’s the weather going to be like? Last time we went, it rained for two days. |
 | dawei | 星期·六 晴 ， 有=hay/there_is 一点儿=un_poco/a_bit 风 ， 不 比 今天 热 。 | El sábado estará despejado, con un poco de viento, y no hará más calor que hoy. | Saturday will be sunny with a little wind, and no hotter than today. |
-| mali | 太 好 了=énfasis/emphasis ！ 早上 咱们 可以 看 太阳 从 海 里 出来 ！ | ¡Qué bien! ¡En la mañana podemos ver salir el sol del mar! | Great! In the morning we can watch the sun come up out of the sea! |
+| mali | 太 好 了=énfasis/emphasis ！ 早上 咱们 可以 看=mirar/look_at 太阳 从 海 里 出来 ！ | ¡Qué bien! ¡En la mañana podemos ver salir el sol del mar! | Great! In the morning we can watch the sun come up out of the sea! |
 | dawei | 好 啊 ， 几=qué/what 点 起床 ？ | Va, ¿a qué hora nos levantamos? | Sure. What time do we get up? |
 | mali | 三 点 半 。 | A las tres y media. | Half past three. |
 | dawei | …… 其实 ， 我 更 喜欢 月亮 。 | … La verdad, a mí me gusta más la luna. | … Actually, I like the moon better. |
@@ -264,7 +264,7 @@ A plant 开花; the flower itself 开. So you say 树开花了 and 花开了.
 | 北京 ： 上午 晴 ， 下午 刮 风 ， 晚上 比较 冷 ， 请 多=más/more 穿 衣服 。 | Beijing: despejado en la mañana, viento en la tarde y algo de frío en la noche. Abríguense. | Beijing: sunny in the morning, windy in the afternoon and rather cold in the evening. Dress warmly. |
 | 上海 ： 白天 有=hay/there_is 雨 ， 开车 要=hay_que/have_to 小心 。 | Shanghái: lluvia durante el día. Manejen con cuidado. | Shanghai: rain during the day. Drive carefully. |
 | 西安 ： 不 比 今天 冷 ， 中午 可以 看见 太阳 。 | Xi’an: no hará más frío que hoy, y al mediodía saldrá el sol. | Xi’an: no colder than today, with some sun around noon. |
-| 成都 ： 今天 刚 下·完 雨 ， 明天 又=otra_vez/again 要=ir_a/going_to 下 了=ya/anymore 。 别 忘·了=completado/completed 伞 ！ | Chengdu: hoy apenas dejó de llover y mañana lloverá otra vez. ¡No olviden el paraguas! | Chengdu: the rain has only just stopped, and tomorrow it will be back. Don’t forget your umbrella! |
+| 成都 ： 今天 刚 下=caer/fall·完 雨 ， 明天 又=otra_vez/again 要=ir_a/going_to 下=caer/fall 了=ya/anymore 。 别 忘·了=completado/completed 伞 ！ | Chengdu: hoy apenas dejó de llover y mañana lloverá otra vez. ¡No olviden el paraguas! | Chengdu: the rain has only just stopped, and tomorrow it will be back. Don’t forget your umbrella! |
 
 ## text the-same-river
 

@@ -61,7 +61,7 @@ review:
 | --- | --- | --- |
 | 老师 讲 得 很 慢 ， 我 听 [得/在/过]=se_puede/able_to 懂 。 | La profesora explica despacio y la entiendo. | The teacher explains slowly, and I can understand her. |
 | 这么 多=muchos/many 作业 ， 今天 写 [不/没/别] 完 ！ | ¡Con tanta tarea, hoy no termino! | There’s so much homework that I can’t finish it today! |
-| 黑板 上=en/on 的 字 太 小 ， 你 看 得=se_puede/able_to 见 看 不=no_se_puede/not_able_to 见 ？ | Las letras del pizarrón son muy chicas, ¿alcanzas a verlas? | The writing on the board is so small. Can you see it? |
+| 黑板 上=en/on 的 字 太 小 ， 你 看=ver/see 得=se_puede/able_to 见=percibir/perceive 看=ver/see 不=no_se_puede/not_able_to 见=percibir/perceive ？ | Las letras del pizarrón son muy chicas, ¿alcanzas a verlas? | The writing on the board is so small. Can you see it? |
 
 ## rule for-someone
 
@@ -78,8 +78,8 @@ It says for whom an opinion holds true: 对我来说, “for me”. It usually o
 
 | text | es | en |
 | --- | --- | --- |
-| [对/跟/给]=para/for 我 来·说=en_mi_caso/in_my_case ， 说 汉语 不 难 ， 写 汉字 难 。 | Para mí hablar chino no es difícil, lo difícil es escribir caracteres. | For me, speaking Chinese isn’t hard. Writing characters is. |
-| 对=para/for 孩子 来·说=en_su_caso/in_their_case ， 玩 也 是 学习 。 | Para los niños, jugar también es aprender. | For children, playing is learning too. |
+| [对/跟/给]=para/for 我 来=al/to·说=en_mi_caso/in_my_case ， 说 汉语 不 难 ， 写 汉字 难 。 | Para mí hablar chino no es difícil, lo difícil es escribir caracteres. | For me, speaking Chinese isn’t hard. Writing characters is. |
+| 对=para/for 孩子 来=al/to·说=en_su_caso/in_their_case ， 玩 也 是 学习 。 | Para los niños, jugar también es aprender. | For children, playing is learning too. |
 
 ## rule hard-easy
 
@@ -98,7 +98,7 @@ Before a verb, they say whether something takes effort: 难写, “hard to write
 | --- | --- | --- |
 | 新 词 很 [容易/简单/清楚] 忘 ， 要=hay_que/have_to 经常 复习 。 | Las palabras nuevas se olvidan fácil, hay que repasarlas seguido. | New words are easy to forget, so you have to review them often. |
 | 这 个 字 太 难 写 了=énfasis/emphasis ！ | ¡Qué difícil es escribir este carácter! | This character is so hard to write! |
-| 这 个 题 很 简单 ， 我 两 分钟=minutos/minutes 就 做·完 了 。 | Este problema es muy sencillo, lo terminé en dos minutos. | This problem is very simple. I finished it in two minutes. |
+| 这 个 题 很 简单 ， 我 两 分钟=minutos/minutes 就=ya/already 做·完 了 。 | Este problema es muy sencillo, lo terminé en dos minutos. | This problem is very simple. I finished it in two minutes. |
 
 ## rule score-points
 
@@ -170,7 +170,7 @@ As a noun, 分 is a point on a grade. It goes with 得, read dé, or with 考: �
 
 | text | es | en |
 | --- | --- | --- |
-| 你 说 [清楚/容易/安静] 一点儿=más/a_bit ， 是 四 点 还是 十 点 ？ | Dilo más claro: ¿a las cuatro o a las diez? | Say it more clearly. Is it four or ten o’clock? |
+| 你 说=decir/say [清楚/容易/安静] 一点儿=más/a_bit ， 是 四 点 还是 十 点 ？ | Dilo más claro: ¿a las cuatro o a las diez? | Say it more clearly. Is it four or ten o’clock? |
 | 啊 ， 我 明白 你 的 意思 了 ！ | Ah, ¡ya entendí lo que quieres decir! | Oh, now I see what you mean! |
 
 ## rule improve-tigao
@@ -189,7 +189,7 @@ As a noun, 分 is a point on a grade. It goes with 得, read dé, or with 考: �
 | text | es | en |
 | --- | --- | --- |
 | 你=tu/your 的 汉语 水平 [提高/完成/打开] 得 很 快 。 | Tu nivel de chino ha subido muy rápido. | Your Chinese has improved very quickly. |
-| 想=quieres/want_to 提高 成绩 ， 就=entonces/then 得2 认真 听 课 。 | Si quieres mejorar tus notas, tienes que poner atención en clase. | If you want to improve your grades, you have to pay attention in class. |
+| 想=quieres/want_to 提高 成绩 ， 就=entonces/then 得2 认真=con_esmero/carefully 听 课 。 | Si quieres mejorar tus notas, tienes que poner atención en clase. | If you want to improve your grades, you have to pay attention in class. |
 
 ## rule classes-schools
 
@@ -225,8 +225,8 @@ As a noun, 分 is a point on a grade. It goes with 得, read dé, or with 考: �
 
 | text | es | en |
 | --- | --- | --- |
-| 每 个 人=gente/people 都 有=tiene/has 自己 的 学习 [方法/水平/难题] 。 | Cada quien tiene su propio método de estudio. | Everyone has their own way of studying. |
-| 这 个 方法 很 好 ： 每 天 只2 记 五 个 词 。 | Este método es muy bueno: memorizar solo cinco palabras al día. | This is a very good method: memorize just five words a day. |
+| 每 个 人=gente/people 都 有=tiene/has 自己=propio/own 的 学习=estudio/study [方法/水平/难题] 。 | Cada quien tiene su propio método de estudio. | Everyone has their own way of studying. |
+| 这 个 方法 很 好=bueno/good ： 每 天 只2 记=memorizar/remember 五 个 词 。 | Este método es muy bueno: memorizar solo cinco palabras al día. | This is a very good method: memorize just five words a day. |
 
 ## rule answer-huida
 
@@ -244,7 +244,7 @@ As a noun, 分 is a point on a grade. It goes with 得, read dé, or with 考: �
 | text | es | en |
 | --- | --- | --- |
 | 校长 问 的=que/that 问题 ， 他 都 [回答/复习/准备] 对 了 。 | Contestó bien todo lo que le preguntó el director. | He answered all the principal’s questions correctly. |
-| 这 个 难题 我 想·了=completado/completed 两 天 ， 还是=aún_así/still 不 会=sé/can 做 。 | Llevo dos días pensando en este problema y sigo sin poder resolverlo. | I’ve been thinking about this hard problem for two days, and I still can’t do it. |
+| 这 个 难题 我 想=pensar/think·了=completado/completed 两 天 ， 还是=aún_así/still 不 会=sé/can 做 。 | Llevo dos días pensando en este problema y sigo sin poder resolverlo. | I’ve been thinking about this hard problem for two days, and I still can’t do it. |
 
 ## dialogue ninety-five
 
@@ -253,11 +253,11 @@ As a noun, 分 is a point on a grade. It goes with 得, read dé, or with 考: �
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| liming | 我 妹妹 明年 就 上 初中 了 ， 可是 她=su/her 数学 …… 我 爸爸 很 着急 。 | Mi hermana entra a la secundaria el próximo año, pero sus matemáticas… Mi papá está muy preocupado. | My sister starts middle school next year, but her math… My dad is very worried. |
+| liming | 我 妹妹 明年 就=ya/already 上=ir_a/attend 初中 了 ， 可是 她=su/her 数学 …… 我 爸爸 很 着急 。 | Mi hermana entra a la secundaria el próximo año, pero sus matemáticas… Mi papá está muy preocupado. | My sister starts middle school next year, but her math… My dad is very worried. |
 | mali | 她 不 喜欢 数学 吗 ？ 考·了=completado/completed 多少 分=puntos/points ？ | ¿No le gustan las matemáticas? ¿Cuánto sacó? | Doesn’t she like math? What grade did she get? |
 | liming | 喜欢 。 九·十·五 分=puntos/points 。 | Sí le gustan. Sacó noventa y cinco. | She does. She got ninety-five. |
-| mali | 九·十·五 分=puntos/points 还=aún_así/still 不 好 ？ ！ | ¡¿Y eso está mal?! | And that’s not good?! |
-| liming | 对=para/for 我 爸爸 来·说=en_su_caso/in_his_case ， 一·百 分=puntos/points 才 是 好 成绩 。 | Para mi papá, solo cien es una buena nota. | For my dad, only a hundred is a good grade. |
+| mali | 九·十·五 分=puntos/points 还=aún_así/still 不 好=bueno/good ？ ！ | ¡¿Y eso está mal?! | And that’s not good?! |
+| liming | 对=para/for 我 爸爸 来=al/to·说=en_su_caso/in_his_case ， 一·百 分=puntos/points 才=solo_así/only_then 是 好=bueno/good 成绩 。 | Para mi papá, solo cien es una buena nota. | For my dad, only a hundred is a good grade. |
 | mali | 那=entonces/then 你 小时候 数学 考 多少 分=puntos/points ？ | ¿Y tú cuánto sacabas de niño en matemáticas? | And what did you use to get in math as a child? |
 | liming | …… 这 个 问题 太 难 ， 我 回答 不 了=poder/able 。 | … Esa pregunta es muy difícil, no puedo contestarla. | … That question is too hard. I can’t answer it. |
 
@@ -270,10 +270,10 @@ As a noun, 分 is a point on a grade. It goes with 得, read dé, or with 考: �
 | --- | --- | --- | --- |
 | wang | 大卫 ， 历史 课 你 听 得=se_puede/able_to 懂 吗 ？ | David, ¿entiendes la clase de historia? | David, can you follow the history class? |
 | dawei | 老师 讲 得 很 清楚 ， 我 都=todo/all 听 得=se_puede/able_to 懂 。 | El profesor explica muy claro, entiendo todo. | The teacher explains things very clearly. I can follow it all. |
-| wang | 太 好 了=énfasis/emphasis ！ 那=entonces/then 你 说 一下=un_momento/briefly ， 今天 讲·了=completado/completed 什么 ？ | ¡Qué bien! A ver, cuéntame, ¿qué explicó hoy? | Great! Then tell me, what did he explain today? |
-| dawei | 讲·了=completado/completed …… 很 久 以前 的 事情 。 | Pues… cosas de hace mucho tiempo. | Well… things from a long time ago. |
+| wang | 太 好 了=énfasis/emphasis ！ 那=entonces/then 你 说=decir/say 一下=un_momento/briefly ， 今天 讲·了=completado/completed 什么 ？ | ¡Qué bien! A ver, cuéntame, ¿qué explicó hoy? | Great! Then tell me, what did he explain today? |
+| dawei | 讲=contar/tell·了=completado/completed …… 很 久 以前 的 事情 。 | Pues… cosas de hace mucho tiempo. | Well… things from a long time ago. |
 | wang | 多=cuánto/how 久 以前 ？ | ¿De hace cuánto? | How long ago? |
-| dawei | 老师=profesora/teacher ， 对=para/for 我 来·说=en_mi_caso/in_my_case ， 昨天 就 是 很 久 以前 ！ | Profesora, para mí, ¡ayer ya es hace mucho tiempo! | Ms. Wang, for me, yesterday is a long time ago! |
+| dawei | 老师=profesora/teacher ， 对=para/for 我 来=al/to·说=en_mi_caso/in_my_case ， 昨天 就 是 很 久 以前 ！ | Profesora, para mí, ¡ayer ya es hace mucho tiempo! | Ms. Wang, for me, yesterday is a long time ago! |
 
 ## text two-questions
 
@@ -282,7 +282,7 @@ As a noun, 分 is a point on a grade. It goes with 得, read dé, or with 考: �
 
 | text | es | en |
 | --- | --- | --- |
-| 我 妈妈 是 小学 老师 ， 她 说=dice/says ： “ 教 自己 的 孩子 最 难 。 ” | Mi mamá es maestra de primaria y dice: «Lo más difícil es enseñar a los hijos propios». | My mom is an elementary school teacher. She says, “Teaching your own children is the hardest.” |
+| 我 妈妈 是 小学 老师 ， 她 说=dice/says ： “ 教 自己=propio/own 的 孩子 最 难 。 ” | Mi mamá es maestra de primaria y dice: «Lo más difícil es enseñar a los hijos propios». | My mom is an elementary school teacher. She says, “Teaching your own children is the hardest.” |
 | 每 天 晚上 ， 爸爸 问 妹妹 ： “ 今天 考·了=completado/completed 多少 分=puntos/points ？ ” 妈妈 问 她 ： “ 今天 开心 吗 ？ ” | Todas las noches mi papá le pregunta a mi hermana: «¿Cuánto sacaste hoy?». Y mi mamá: «¿Estuviste contenta hoy?». | Every evening, my dad asks my sister, “What did you get on your test today?” My mom asks her, “Were you happy today?” |
 | 妹妹 说=dice/says ， 妈妈 的 问题 容易 ， 爸爸 的 问题 难 。 | Mi hermana dice que la pregunta de mamá es fácil y la de papá, difícil. | My sister says Mom’s question is easy and Dad’s is hard. |
 | 现在 爸爸 也 变 了 ： 他 先 问 妹妹 开心 不 开心 ， 然后 才 问 成绩 。 | Ahora mi papá también cambió: primero le pregunta si está contenta y solo después, por sus notas. | Now my dad has changed too. First he asks whether she’s happy, and only then does he ask about her grades. |
@@ -297,4 +297,4 @@ As a noun, 分 is a point on a grade. It goes with 得, read dé, or with 考: �
 | 爸爸 、 妈妈·们 ： 你们 好 ！ 星期·六 上午 九 点 ， 欢迎 来 我们 学校 听 一 节 课 。 | Papás y mamás: Buenos días. El sábado a las nueve de la mañana están invitados a presenciar una clase en nuestra escuela. | Dear moms and dads: Hello! You are welcome to come and sit in on a class at our school on Saturday at nine in the morning. |
 | 初中 跟 小学 不同 ： 课 多 了 ， 题 也 难 了 。 | La secundaria es distinta de la primaria: hay más clases y los ejercicios son más difíciles. | Middle school is different from elementary school: there are more classes, and the exercises are harder. |
 | 如果 孩子 有=hay/there_is 不 明白 的=enlace/link 地方=partes/parts ， 别 着急 ， 也 别 帮 他 做 。 | Si hay algo que su hijo no entiende, no se preocupen, y tampoco se lo hagan ustedes. | If there is something your child doesn’t understand, don’t worry, and don’t do it for them either. |
-| 请 问 他 ： “ 你 觉得 应该 怎么 做 ？ ” 最 好 的=enlace/link 方法 是 让 孩子 自己 想 。 | Pregúntenle: «¿Cómo crees que se hace?». El mejor método es dejar que los niños piensen por sí mismos. | Ask them, “How do you think it should be done?” The best method is to let children think for themselves. |
+| 请 问 他 ： “ 你 觉得 应该 怎么 做 ？ ” 最 好=bueno/good 的=enlace/link 方法 是 让 孩子 自己 想=pensar/think 。 | Pregúntenle: «¿Cómo crees que se hace?». El mejor método es dejar que los niños piensen por sí mismos. | Ask them, “How do you think it should be done?” The best method is to let children think for themselves. |

@@ -94,7 +94,7 @@ First name the person and then, without 的 or 有, the part you are describing:
 | --- | --- | --- |
 | 你=tu/your 女儿 [多/很/都]=qué/how 漂亮=bonita/pretty 啊 ！ | ¡Qué bonita es tu hija! | How pretty your daughter is! |
 | 这些=estos/these 面条儿 好=qué/so 长=largos 啊 ！ | ¡Qué largos son estos fideos! | These noodles are so long! |
-| 外边 好=mucho/really 冷=frío ， 多 穿=ponte/put_on 一点儿 吧 。 | Afuera hace mucho frío, abrígate un poco más. | It is really cold outside. Put on some more clothes. |
+| 外边 好=mucho/really 冷=frío ， 多=más/more 穿=ponte/put_on 一点儿 吧 。 | Afuera hace mucho frío, abrígate un poco más. | It is really cold outside. Put on some more clothes. |
 
 ## rule double-adjectives
 

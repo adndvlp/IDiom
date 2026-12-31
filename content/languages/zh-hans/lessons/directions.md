@@ -56,7 +56,7 @@ To ask the way, say the place and then 怎么走. 走 means walk or take a route
 | --- | --- | --- |
 | 请问=disculpe/excuse_me ， 去 医院 [怎么/什么/为什么] 走=llego/go ？ | Disculpe, ¿cómo llego al hospital? | Excuse me, how do I get to the hospital? |
 | 时间 不 早=temprano/early 了 ， 我 走=me_voy/leaving 了 ， 明天 见 ！ | Ya es tarde, me voy. ¡Hasta mañana! | It is getting late, so I am off. See you tomorrow! |
-| 我们 走·错=mal/wrong 路 了 吧=suposición/guess ？ | Creo que tomamos el camino equivocado. | I think we took the wrong way. |
+| 我们 走=ir/go·错=mal/wrong 路 了 吧=suposición/guess ？ | Creo que tomamos el camino equivocado. | I think we took the wrong way. |
 
 ## rule toward-wang
 
@@ -73,7 +73,7 @@ To ask the way, say the place and then 怎么走. 走 means walk or take a route
 
 | text | es | en |
 | --- | --- | --- |
-| [往/离/在]=hacia/toward 前=delante/ahead 走 ， 你 就 看见 了 。 | Sigue de frente y lo verás enseguida. | Go straight ahead and you will see it right away. |
+| [往/离/在]=hacia/toward 前=delante/ahead 走 ， 你 就=entonces/then 看见 了 。 | Sigue de frente y lo verás enseguida. | Go straight ahead and you will see it right away. |
 | 开车 的=de/of 时候 ， 别 往 外=fuera/outside 看=mires/look 。 | Cuando conduzcas, no mires hacia afuera. | Don’t look out the window when you are driving. |
 | 从 这儿 往 右 走 ， 走 五 分钟=minutos/minutes 。 | Desde aquí ve a la derecha y camina cinco minutos. | From here go right and walk for five minutes. |
 
@@ -164,8 +164,8 @@ To ask the way, say the place and then 怎么走. 走 means walk or take a route
 | dawei | 您 往 前=delante/ahead 走 ， 到·了=completado/completed 医院 再=luego/then 往 右 走 。 | Siga de frente y, al llegar al hospital, doble a la derecha. | Go straight ahead, and when you get to the hospital, turn right. |
 | passerby | 离 这儿 有=es/is 多=qué_tan/how 远 ？ | ¿A qué distancia queda? | How far is it from here? |
 | dawei | 不 太 远 ， 走路 要=se_tardan/takes 二·十 分钟=minutos/minutes 。 | No muy lejos, unos veinte minutos a pie. | Not too far, about twenty minutes on foot. |
-| passerby | 谢谢 ！ 你 汉语 说=habla/speak 得 真 好 ， 路 也 都 认识=conoces/know 。 | ¡Gracias! ¡Qué bien hablas chino!, y además conoces el camino. | Thank you! You speak Chinese really well, and you know the way too. |
-| dawei | 因为 我 经常 走·错=mal/wrong 路 ， 每 次 都=siempre/always 要=tengo_que/have_to 问 ！ | Es que me equivoco de camino muy a menudo, ¡y siempre tengo que preguntar! | That’s because I often go the wrong way, and I have to ask every time! |
+| passerby | 谢谢 ！ 你 汉语 说=habla/speak 得 真 好=bien/well ， 路 也 都 认识=conoces/know 。 | ¡Gracias! ¡Qué bien hablas chino!, y además conoces el camino. | Thank you! You speak Chinese really well, and you know the way too. |
+| dawei | 因为 我 经常 走=ir/go·错=mal/wrong 路 ， 每 次 都=siempre/always 要=tengo_que/have_to 问 ！ | Es que me equivoco de camino muy a menudo, ¡y siempre tengo que preguntar! | That’s because I often go the wrong way, and I have to ask every time! |
 
 ## dialogue anna-lost
 
@@ -174,7 +174,7 @@ To ask the way, say the place and then 怎么走. 走 means walk or take a route
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| anna | 喂 ， 李明 ， 我 走·错=mal/wrong 路 了 。 你 家=casa/home 怎么 走=llego/go ？ | ¿Bueno? Li Ming, me equivoqué de camino. ¿Cómo llego a tu casa? | Hello, Li Ming? I went the wrong way. How do I get to your home? |
+| anna | 喂 ， 李明 ， 我 走=ir/go·错=mal/wrong 路 了 。 你 家=casa/home 怎么 走=llego/go ？ | ¿Bueno? Li Ming, me equivoqué de camino. ¿Cómo llego a tu casa? | Hello, Li Ming? I went the wrong way. How do I get to your home? |
 | liming | 你 现在 在=estás/are 哪儿 ？ | ¿Dónde estás ahora? | Where are you now? |
 | anna | 我 在=estoy/am 一=una/a 家=unidad/unit 书店 前面 ， 左边 有=hay/there_is 一=un/a 个 医院 。 | Estoy delante de una librería y a la izquierda hay un hospital. | I am in front of a bookstore, and there is a hospital on the left. |
 | liming | 好 ， 你 往 右 走 五 分钟=minutos/minutes 。 | Bien, ve cinco minutos hacia la derecha. | OK, go right for five minutes. |
@@ -190,10 +190,10 @@ To ask the way, say the place and then 怎么走. 走 means walk or take a route
 | text | es | en |
 | --- | --- | --- |
 | 李明 ， 星期·六 你 来 跳舞 吧=suposición/guess ？ 我 告诉 你=te/you 怎么 走=llegar/get_here 。 | Li Ming, el sábado vienes a bailar, ¿no? Te digo cómo llegar. | Li Ming, you are coming to dance on Saturday, right? I will tell you how to get here. |
-| 从 学校 往 左 走 ， 五 分钟=minutos/minutes 就 到=llegas_a/reach 电影院 。 | Desde la escuela ve a la izquierda y en cinco minutos llegas al cine. | From the school, go left, and you will reach the movie theater in five minutes. |
+| 从 学校 往 左 走 ， 五 分钟=minutos/minutes 就=ya/already 到=llegas_a/reach 电影院 。 | Desde la escuela ve a la izquierda y en cinco minutos llegas al cine. | From the school, go left, and you will reach the movie theater in five minutes. |
 | 电影院 旁边 有=hay/there_is 一=una/a 家=unidad/unit 小 书店 ， 书店 后面 有=hay/there_is 一=un/a 个 大 房间 。 | Junto al cine hay una librería pequeña, y detrás de la librería hay un salón grande. | Next to the movie theater is a small bookstore, and behind the bookstore there is a big room. |
 | 我们 就 在=en/in 那里 跳舞 ， 离 学校 很 近 。 | Bailamos justo ahí, muy cerca de la escuela. | That is right where we dance, and it is very close to the school. |
-| 别 走·错=mal/wrong 路 ， 也 别 忘=olvides/forget·了=completado/completed 穿 好看=bonita/nice 的=enlace/link 衣服 ！ | ¡No te equivoques de camino ni te olvides de ponerte ropa bonita! | Don’t go the wrong way, and don’t forget to wear something nice! |
+| 别 走=ir/go·错=mal/wrong 路 ， 也 别 忘=olvides/forget·了=completado/completed 穿 好看=bonita/nice 的=enlace/link 衣服 ！ | ¡No te equivoques de camino ni te olvides de ponerte ropa bonita! | Don’t go the wrong way, and don’t forget to wear something nice! |
 
 ## text zhang-map
 

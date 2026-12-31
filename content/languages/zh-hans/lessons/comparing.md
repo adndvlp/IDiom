@@ -92,7 +92,7 @@ The difference comes after the quality: 贵二十块, “twenty yuan more expens
 | text | es | en |
 | --- | --- | --- |
 | 这 件 比 那 件 便宜 二·十 块 。 | Esta prenda cuesta veinte yuanes menos que aquella. | This one is twenty yuan cheaper than that one. |
-| 哥哥 比 我 大 两 岁 。 | Mi hermano mayor me lleva dos años. | My older brother is two years older than I am. |
+| 哥哥 比 我 大=mayor/older 两 岁 。 | Mi hermano mayor me lleva dos años. | My older brother is two years older than I am. |
 | 坐 地铁 比 坐 公交车 快 多 了=énfasis/emphasis 。 | En metro se llega mucho más rápido que en autobús. | The subway is much faster than the bus. |
 | 外国 的=enlace/link 手表 比 中国 的=uno/one 贵 得 多=mucho/much 。 | Los relojes extranjeros son mucho más caros que los chinos. | Foreign watches are much more expensive than Chinese ones. |
 | 今天 比 昨天 热 [一点儿/有点儿/非常]=un_poco/a_little 。 | Hoy hace un poco más de calor que ayer. | Today is a little warmer than yesterday. |
@@ -133,9 +133,9 @@ To say “not as… as”, use 没有, not 不比. 这么 or 那么 can go befor
 | text | es | en |
 | --- | --- | --- |
 | 这么 贵 啊 ？ 我 不 要 了=ya/anymore 。 | ¿Tan caro? Ya no lo quiero. | That expensive? I don’t want it anymore. |
-| 商场 里 有=hay/there_are 那么 多 人 ， 我 不 想 去 。 | Hay tanta gente en el centro comercial que no quiero ir. | There are so many people at the mall that I do not want to go. |
+| 商场 里 有=hay/there_are 那么 多=muchos/many 人 ， 我 不 想 去 。 | Hay tanta gente en el centro comercial que no quiero ir. | There are so many people at the mall that I do not want to go. |
 | 这个 字 [这么/那个/这些]=así/this_way 写 ， 对 吗 ？ | Este carácter se escribe así, ¿verdad? | You write this character this way, right? |
-| 你们 都=todos/all 吃·好=terminado/done 了 ？ 那么=entonces/then 我们 走 吧 。 | ¿Ya terminaron todos de comer? Entonces vámonos. | Have you all finished eating? Then let’s go. |
+| 你们 都=todos/all 吃·好=terminado/done 了 ？ 那么=entonces/then 我们 走=irse/leave 吧 。 | ¿Ya terminaron todos de comer? Entonces vámonos. | Have you all finished eating? Then let’s go. |
 
 ## rule reach-you
 
@@ -152,7 +152,7 @@ To say “not as… as”, use 没有, not 不比. 这么 or 那么 can go befor
 
 | text | es | en |
 | --- | --- | --- |
-| 从 这儿 到 商场 [有/在/是]=hay/it_is 六 站 。 | De aquí al centro comercial hay seis paradas. | It is six stops from here to the mall. |
+| 从 这儿 到=hasta/to 商场 [有/在/是]=hay/it_is 六 站 。 | De aquí al centro comercial hay seis paradas. | It is six stops from here to the mall. |
 | 那个 学校 有=llega_a/as_many_as 三·十·多=y_tantos/plus 个 班 。 | Esa escuela tiene más de treinta grupos. | That school has more than thirty classes. |
 
 ## rule ten-thousand
@@ -206,8 +206,8 @@ Chinese counts in groups of ten thousand. 两万 is twenty thousand and 十万 i
 
 | text | es | en |
 | --- | --- | --- |
-| 我 常 在 [网上/上网/手机]=internet/online 买 衣服 。 | Compro ropa por internet a menudo. | I often buy clothes online. |
-| 每 天 晚上 他 都 上网 看 电影 。 | Todas las noches ve películas en internet. | He goes online to watch movies every night. |
+| 我 常 在=en/on [网上/上网/手机]=internet/online 买 衣服 。 | Compro ropa por internet a menudo. | I often buy clothes online. |
+| 每 天 晚上 他 都 上网 看=ver/watch 电影 。 | Todas las noches ve películas en internet. | He goes online to watch movies every night. |
 
 ## rule who-runs-faster
 
@@ -235,14 +235,14 @@ To compare how things are done, 比 can go before the verb or after 得. Both se
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| dawei | 玛丽 ， 你 看 ， 这 条=prenda/pair 裤子 怎么样 ？ | María, mira, ¿qué tal este pantalón? | María, look. What do you think of these pants? |
+| dawei | 玛丽 ， 你 看=mira/look ， 这 条=prenda/pair 裤子 怎么样 ？ | María, mira, ¿qué tal este pantalón? | María, look. What do you think of these pants? |
 | mali | 颜色 不错 ， 但是 没有=no_llega/not_as 那 条=prenda/pair 绿色 的=uno/one 好看 。 | El color no está mal, pero no es tan bonito como el verde. | The color is not bad, but they are not as nice as the green ones. |
 | dawei | 绿色 的=uno/one ？ 我 没 穿·过 绿色 的=enlace/link 裤子 。 | ¿El verde? Nunca me he puesto un pantalón verde. | The green ones? I have never worn green pants. |
 | mali | 你 穿·上=puesto/on 看看 吧 。 | Pruébatelo. | Try them on. |
-| dawei | 有点儿 小 。 请问 ， 有 没有 大 一点儿=más/a_bit 的=uno/one ？ | Me queda un poco chico. Disculpe, ¿tiene uno más grande? | They are a little small. Excuse me, do you have a bigger pair? |
-| clerk | 有 ， 大 的=uno/one 比 小 的=uno/one 贵 十 块 。 | Sí, el grande cuesta diez yuanes más que el chico. | Yes, the big ones are ten yuan more than the small ones. |
+| dawei | 有点儿 小 。 请问 ， 有=haber/there_is 没有=no_haber/there_is_no 大 一点儿=más/a_bit 的=uno/one ？ | Me queda un poco chico. Disculpe, ¿tiene uno más grande? | They are a little small. Excuse me, do you have a bigger pair? |
+| clerk | 有=haber/there_is ， 大 的=uno/one 比 小 的=uno/one 贵 十 块 。 | Sí, el grande cuesta diez yuanes más que el chico. | Yes, the big ones are ten yuan more than the small ones. |
 | dawei | 大 的=uno/one 比 小 的=uno/one 贵 ？ | ¿El grande es más caro que el chico? | The big ones cost more than the small ones? |
-| mali | 那=entonces/then 你 少 吃 几=unos/a_few 个 包子 ， 买 小 的=uno/one 吧 ！ | Entonces come menos bollos y compra el chico. | Then eat a few fewer buns and buy the small ones! |
+| mali | 那=entonces/then 你 少=menos/less 吃 几=unos/a_few 个 包子 ， 买 小 的=uno/one 吧 ！ | Entonces come menos bollos y compra el chico. | Then eat a few fewer buns and buy the small ones! |
 
 ## dialogue cheap-watch
 
@@ -282,5 +282,5 @@ To compare how things are done, 比 can go before the verb or after 得. Both se
 | 我 比 她 忙 ， 所以 常 在=en/at 网上 买 。 | Yo estoy más ocupada que ella, así que suelo comprar en internet. | I am busier than she is, so I often buy online. |
 | 网上 的 东西 比 商场 的=uno/one 便宜 ， 但是 有时 颜色 不 对 。 | Las cosas de internet son más baratas que las del centro comercial, pero a veces el color no es el correcto. | Things online are cheaper than at the mall, but sometimes the color is wrong. |
 | 有=hubo/there_was 一 次 ， 我 买·了=completado/completed 一=un/a 条=prenda/pair 绿色 的=enlace/link 裤子 ， 朋友·们 都 说=decían/said ： “ 你=tu/your 的 黑色 裤子 真 不错 ！ ” | Una vez compré un pantalón verde y todos mis amigos me decían: «¡Qué bonito tu pantalón negro!». | Once I bought a pair of green pants, and all my friends said, “Your black pants are really nice!” |
-| 姐姐 去 一 次 商场 ， 要=tarda/takes 花 一=una/an 个 下午 。 我 花 五 分钟=minutos/minutes 就 买·好=listo/done 了 。 | Cada vez que mi hermana va al centro comercial se le va una tarde. Yo en cinco minutos termino de comprar. | Each trip to the mall takes my sister a whole afternoon. I am done shopping in five minutes. |
-| 你 说 ， 谁 花 的=que/that 钱 多=más/more ？ | ¿Quién dirías que gasta más? | So who do you think spends more money? |
+| 姐姐 去 一 次 商场 ， 要=tarda/takes 花 一=una/an 个 下午 。 我 花 五 分钟=minutos/minutes 就=ya/already 买·好=listo/done 了 。 | Cada vez que mi hermana va al centro comercial se le va una tarde. Yo en cinco minutos termino de comprar. | Each trip to the mall takes my sister a whole afternoon. I am done shopping in five minutes. |
+| 你 说=decir/say ， 谁 花 的=que/that 钱 多=más/more ？ | ¿Quién dirías que gasta más? | So who do you think spends more money? |

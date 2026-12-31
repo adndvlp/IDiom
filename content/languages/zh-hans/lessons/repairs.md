@@ -60,9 +60,9 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 洗衣机 坏 了 ， 得2 找 人=gente/people [修/擦/搬] 一下 。 | Se descompuso la lavadora, hay que llamar a alguien para que la arregle. | The washing machine is broken. We need to get someone to fix it. |
-| 李 师傅 ， 这 辆 自行车 还=todavía/still 能 修·好 吗 ？ | Maestro Li, ¿todavía tiene arreglo esta bicicleta? | Mr. Li, can this bike still be fixed? |
-| 他 一边 擦 手 一边 说 ： “ 不客气 ， 这 是=es/is 我 的 工作 。 ” | Limpiándose las manos dijo: «No hay de qué, es mi trabajo». | Wiping his hands, he said, “No need to thank me. It’s my job.” |
-| 门口 写·着 ： “ 修理 自行车 ， 十 分钟 就 好 。 ” | En la puerta dice: «Se reparan bicicletas en diez minutos». | The sign by the door says, “Bicycle repairs, ready in ten minutes.” |
+| 李 师傅 ， 这 辆 自行车 还=todavía/still 能 修·好=arreglado/fixed 吗 ？ | Maestro Li, ¿todavía tiene arreglo esta bicicleta? | Mr. Li, can this bike still be fixed? |
+| 他 一边 擦 手 一边 说=decir/say ： “ 不客气 ， 这 是=es/is 我 的 工作=trabajo/work 。 ” | Limpiándose las manos dijo: «No hay de qué, es mi trabajo». | Wiping his hands, he said, “No need to thank me. It’s my job.” |
+| 门口 写·着 ： “ 修理 自行车 ， 十 分钟 就=ya/already 好=listo/done 。 ” | En la puerta dice: «Se reparan bicicletas en diez minutos». | The sign by the door says, “Bicycle repairs, ready in ten minutes.” |
 
 ## rule broken-things
 
@@ -98,9 +98,9 @@ A person 敲s: 敲门. A thing 响s: the phone rings, the door makes a sound. It
 | text | es | en |
 | --- | --- | --- |
 | 进 房间 以前 ， 要=hay_que/have_to 先 [敲/修/擦] 门 。 | Antes de entrar a un cuarto hay que tocar la puerta. | Knock before you enter a room. |
-| 手机 响·了=completado/completed 半天 ， 你 怎么=por_qué/how_come 不 接 ？ | El celular lleva rato sonando, ¿por qué no contestas? | Your phone’s been ringing forever. Why don’t you pick up? |
-| 这个 门 怎么=por_qué/how_come 总是 响 ？ 你 去 看·一·看 。 | ¿Por qué esa puerta hace tanto ruido? Ve a ver. | Why does that door keep making noise? Go take a look. |
-| 电视 的 声音 太 响 了 ， 楼 上=en/on 都 能=puedes/can 听·见 。 | La tele está tan fuerte que se oye hasta en el piso de arriba. | The TV is so loud that they can hear it upstairs. |
+| 手机 响·了=completado/completed 半天 ， 你 怎么=por_qué/how_come 不 接=contestar/answer ？ | El celular lleva rato sonando, ¿por qué no contestas? | Your phone’s been ringing forever. Why don’t you pick up? |
+| 这个 门 怎么=por_qué/how_come 总是 响 ？ 你 去 看=mirar/look_at·一·看 。 | ¿Por qué esa puerta hace tanto ruido? Ve a ver. | Why does that door keep making noise? Go take a look. |
+| 电视 的 声音 太 响=fuerte/loud 了=énfasis/emphasis ， 楼 上=en/on 都=hasta/even 能=puedes/can 听见 。 | La tele está tan fuerte que se oye hasta en el piso de arriba. | The TV is so loud that they can hear it upstairs. |
 
 ## rule wipe-and-pour
 
@@ -117,9 +117,9 @@ A person 敲s: 敲门. A thing 响s: the phone rings, the door makes a sound. It
 
 | text | es | en |
 | --- | --- | --- |
-| 地2 上=en/on 都 是 水 ， 快 [擦/倒/敲] 一下 。 | El piso está lleno de agua, sécalo rápido. | There’s water all over the floor. Wipe it up, quick. |
-| 客人 来 了 ， 你 去 倒 几 杯 茶 吧 。 | Llegaron los invitados; ve a servir unas tazas de té. | Our guests are here. Go and pour some tea. |
-| 春节 的 时候 ， 很 多 人=gente/people 把 门 上=en/on 的 字 倒 着 放 。 | En el Año Nuevo Chino mucha gente pone al revés el carácter de la puerta. | At Chinese New Year, many people hang the character on their door upside down. |
+| 地2=suelo/floor 上=en/on 都=todo/all 是 水 ， 快=rápido/quickly [擦/倒/敲] 一下 。 | El piso está lleno de agua, sécalo rápido. | There’s water all over the floor. Wipe it up, quick. |
+| 客人 来 了 ， 你 去 倒 几=unos/a_few 杯 茶 吧 。 | Llegaron los invitados; ve a servir unas tazas de té. | Our guests are here. Go and pour some tea. |
+| 春节 的 时候 ， 很 多=muchos/many 人=gente/people 把 门 上=en/on 的 字 倒=al_revés/upside_down 着 放 。 | En el Año Nuevo Chino mucha gente pone al revés el carácter de la puerta. | At Chinese New Year, many people hang the character on their door upside down. |
 
 ## rule pull-and-lift
 
@@ -136,7 +136,7 @@ A person 敲s: 敲门. A thing 响s: the phone rings, the door makes a sound. It
 
 | text | es | en |
 | --- | --- | --- |
-| 这 张2 床 我 一=un/a 个 人 搬 不 动=mover/move ， 你 来 帮 我 [抬/擦/敲] 一下 。 | Yo solo no puedo con esta cama; ayúdame a cargarla. | I can’t move this bed by myself. Come help me lift it. |
+| 这 张2 床 我 一=un/a 个 人 搬 不 动=mover/move ， 你 来 帮 我 [抬/擦/敲]=cargar/carry 一下 。 | Yo solo no puedo con esta cama; ayúdame a cargarla. | I can’t move this bed by myself. Come help me lift it. |
 | 别 拉 我 的 手 ， 我 自己 会=sabe/can 走 ！ | ¡No me jales de la mano, yo sé caminar solo! | Don’t pull my hand. I can walk by myself! |
 
 ## rule doing-nong
@@ -172,9 +172,9 @@ With a person after it, it asks a favor: 麻烦你……. It also describes some
 
 | text | es | en |
 | --- | --- | --- |
-| [麻烦/讨论/批评] 您 帮 我 看·一·看 ， 这个 字 怎么 读 ？ | Disculpe la molestia, ¿cómo se lee este carácter? | Sorry to bother you, but could you tell me how to read this character? |
-| 办 护照 一点儿 也 不 麻烦 ， 网上 就 可以 申请 。 | Sacar el pasaporte no es ningún lío: se pide en línea. | Getting a passport is no trouble at all. You can apply online. |
-| 真 对不起 ， 我 给=a/to 你 带·来 这么 多=muchos/many 麻烦 。 | De veras perdón por causarte tantas molestias. | I’m so sorry to cause you so much trouble. |
+| [麻烦/讨论/批评] 您 帮 我 看=mirar/look_at·一·看 ， 这个 字 怎么 读 ？ | Disculpe la molestia, ¿cómo se lee este carácter? | Sorry to bother you, but could you tell me how to read this character? |
+| 办 护照 一点儿=nada/at_all 也 不 麻烦=molesto/troublesome ， 网上 就=entonces/then 可以 申请 。 | Sacar el pasaporte no es ningún lío: se pide en línea. | Getting a passport is no trouble at all. You can apply online. |
+| 真 对不起 ， 我 给=a/to 你 带·来=acá/here 这么 多=muchos/many 麻烦=molestias/trouble 。 | De veras perdón por causarte tantas molestias. | I’m so sorry to cause you so much trouble. |
 
 ## rule suddenly-huran
 
@@ -191,8 +191,8 @@ It goes before the verb or opens the sentence, like 突然. But 突然 can also 
 
 | text | es | en |
 | --- | --- | --- |
-| 我们 正在 看 电视 ， [忽然/其实/平时] 没有 电 了 。 | Estábamos viendo la tele y de pronto se fue la luz. | We were watching TV when suddenly the power went out. |
-| 他 忽然 站 起来 ， 跑·了=completado/completed 出去 。 | De pronto se levantó y salió corriendo. | He suddenly got up and ran out. |
+| 我们 正在 看=ver/watch 电视 ， [忽然/其实/平时] 没有=no_haber/there_is_no 电 了 。 | Estábamos viendo la tele y de pronto se fue la luz. | We were watching TV when suddenly the power went out. |
+| 他 忽然 站2 起来=arriba/up ， 跑·了=completado/completed 出去 。 | De pronto se levantó y salió corriendo. | He suddenly got up and ran out. |
 
 ## rule nearly
 
@@ -209,8 +209,8 @@ It says something came close to happening but didn’t. With bad things, 差点�
 
 | text | es | en |
 | --- | --- | --- |
-| 考试 那 天 我 [差点儿/十分/千万] 忘·了=completado/completed 带 身份证 。 | El día del examen por poco olvido mi identificación. | On the day of the exam, I nearly forgot my ID. |
-| 今天 起·晚 了 ， 差点儿 没 坐·上=alcanzar/catch 高铁 。 | Hoy me levanté tarde y por poco pierdo el tren rápido. | I got up late today and nearly missed my train. |
+| 考试 那 天 我 [差点儿/十分/千万] 忘·了=completado/completed 带=llevar/carry 身份证 。 | El día del examen por poco olvido mi identificación. | On the day of the exam, I nearly forgot my ID. |
+| 今天 起=levantarse/get_up·晚 了 ， 差点儿 没 坐·上=alcanzar/catch 高铁 。 | Hoy me levanté tarde y por poco pierdo el tren rápido. | I got up late today and nearly missed my train. |
 | 那个 冰箱 也 能=puedes/can 用 ， 可是 比 这个 差点儿=no_tan_bueno/not_as_good 。 | Aquel refrigerador también sirve, pero no es tan bueno como este. | That fridge works too, but it’s not quite as good as this one. |
 
 ## rule right-away-ganjin
@@ -228,8 +228,8 @@ It says something is done without losing a moment. It goes before the verb and i
 
 | text | es | en |
 | --- | --- | --- |
-| 要=ir_a/going_to 下雨 了 ， [赶紧/差点儿/按时] 把 衣服 收 进来 ！ | ¡Va a llover, mete rápido la ropa! | It’s about to rain. Quick, bring the laundry in! |
-| 听见 妈妈 开 门 的 声音 ， 他 赶紧 把 电视 关·了=completado/completed 。 | En cuanto oyó que mamá abría la puerta, apagó rápido la tele. | When he heard Mom opening the door, he quickly turned off the TV. |
+| 要=ir_a/going_to 下雨 了 ， [赶紧/差点儿/按时] 把 衣服 收=meter/bring_in 进来 ！ | ¡Va a llover, mete rápido la ropa! | It’s about to rain. Quick, bring the laundry in! |
+| 听见 妈妈 开=abrir/open 门 的 声音 ， 他 赶紧 把 电视 关=apagar/turn_off·了=completado/completed 。 | En cuanto oyó que mamá abría la puerta, apagó rápido la tele. | When he heard Mom opening the door, he quickly turned off the TV. |
 
 ## rule passive-with-jiao-rang
 
@@ -247,7 +247,7 @@ In conversation they do the job of 被, but the doer can’t be left out: 让他
 | text | es | en |
 | --- | --- | --- |
 | 我 的 伞 [叫/把/跟]=por/by 风 刮·坏 了 。 | El viento me rompió el paraguas. | The wind broke my umbrella. |
-| ~ 最后 一=un/a 块 蛋糕 让=por/by 弟弟 吃·了=completado/completed 。 | Mi hermano se comió el último trozo de pastel. | My brother ate the last piece of cake. |
+| ~ 最后=último/last 一=un/a 块=trozo/piece 蛋糕 让=por/by 弟弟 吃·了=completado/completed 。 | Mi hermano se comió el último trozo de pastel. | My brother ate the last piece of cake. |
 
 ## rule no-matter-how
 
@@ -264,8 +264,8 @@ In conversation they do the job of 被, but the doer can’t be left out: 让他
 
 | text | es | en |
 | --- | --- | --- |
-| 这个 瓶子 我 怎么 [也/就/才] 打 不 开 。 | No logro abrir esta botella por más que lo intento. | I can’t get this bottle open no matter how I try. |
-| 他 的 名字 我 怎么 都 想 不 起来 。 | Por más que intento, no recuerdo su nombre. | Try as I might, I can’t remember his name. |
+| 这个 瓶子 我 怎么 [也/就/才] 打=abrir/open 不 开=abierto/open 。 | No logro abrir esta botella por más que lo intento. | I can’t get this bottle open no matter how I try. |
+| 他 的 名字 我 怎么 都 想=recordar/remember 不 起来=a_la_mente/to_mind 。 | Por más que intento, no recuerdo su nombre. | Try as I might, I can’t remember his name. |
 
 ## rule read-the-manual
 
@@ -282,7 +282,7 @@ It comes with devices and medicines. On a sign or a box it is shortened to 说�
 
 | text | es | en |
 | --- | --- | --- |
-| 新 买 的 空调 ， 你 看·过 [说明书/通知/地址] 没有 ？ | ¿Ya leíste el manual del aire acondicionado nuevo? | Have you read the manual for the new air conditioner? |
+| 新 买 的 空调 ， 你 看=leer/read·过 [说明书/通知/地址] 没有=o_no/or_not ？ | ¿Ya leíste el manual del aire acondicionado nuevo? | Have you read the manual for the new air conditioner? |
 | 这 本 说明书 有 五·十 页 ， 可是 没有 中文 。 | Este manual tiene cincuenta páginas, y ninguna en chino. | This manual is fifty pages long, and there’s no Chinese in it. |
 
 ## rule keys-and-buckets
@@ -302,7 +302,7 @@ It comes with devices and medicines. On a sign or a box it is shortened to 说�
 | --- | --- | --- |
 | 我 把 [钥匙/厕所/师傅] 忘·在=en/at 办公室 了 ， 进 不 去 。 | Dejé la llave en la oficina y no puedo entrar. | I left my key at the office, so I can’t get in. |
 | 厕所 坏 了 ， 先 用=con/with 这 桶 水 吧 。 | El baño está descompuesto; por ahora usa esta cubeta de agua. | The toilet’s broken. Use this bucket of water for now. |
-| 开·着 窗 睡觉 ， 小心 感冒 ！ | ¡Si duermes con la ventana abierta, te vas a resfriar! | Sleep with the window open and you’ll catch a cold! |
+| 开=abrir/open·着 窗 睡觉 ， 小心 感冒 ！ | ¡Si duermes con la ventana abierta, te vas a resfriar! | Sleep with the window open and you’ll catch a cold! |
 
 ## dialogue the-fridge-is-hot
 
@@ -311,13 +311,13 @@ It comes with devices and medicines. On a sign or a box it is shortened to 说�
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| dawei | 师傅 ， 麻烦 您 赶紧 来 一下 ， 我 家 的 冰箱 坏 了 ！ | Maestro, disculpe, ¿puede venir rápido? ¡Se me descompuso el refrigerador! | Sorry to bother you, but could you come right away? My fridge is broken! |
-| repairman | 什么 问题 ？ 总是 响 吗 ？ | ¿Qué tiene? ¿Hace ruido? | What’s wrong with it? Is it making noise? |
-| dawei | 不 响 ， 一点儿 声音 都=ni/even 没有 ， 里面 比 外面 还 热 。 我 怎么 弄 都 不 行 。 | No, ni un ruido, y adentro está más caliente que afuera. Le hago de todo y nada. | No, there’s no sound at all, and it’s hotter inside than out. Nothing I do works. |
-| repairman | 你 看 说明书 了 吗 ？ | ¿Leyó el manual? | Did you read the manual? |
+| dawei | 师傅 ， 麻烦 您 赶紧 来 一下 ， 我 家=casa/home 的 冰箱 坏 了 ！ | Maestro, disculpe, ¿puede venir rápido? ¡Se me descompuso el refrigerador! | Sorry to bother you, but could you come right away? My fridge is broken! |
+| repairman | 什么 问题=problema/problem ？ 总是 响 吗 ？ | ¿Qué tiene? ¿Hace ruido? | What’s wrong with it? Is it making noise? |
+| dawei | 不 响 ， 一点儿=nada/at_all 声音 都=ni/even 没有=no_haber/there_is_no ， 里面 比 外面 还=aún_más/even 热 。 我 怎么 弄 都 不行 。 | No, ni un ruido, y adentro está más caliente que afuera. Le hago de todo y nada. | No, there’s no sound at all, and it’s hotter inside than out. Nothing I do works. |
+| repairman | 你 看=leer/read 说明书 了 吗 ？ | ¿Leyó el manual? | Did you read the manual? |
 | dawei | 看 了 ， 一共 八 种 语言 ， 我 都 看 了 。 | Sí, viene en ocho idiomas y los leí todos. | Yes. It’s in eight languages, and I read them all. |
-| repairman | 那=entonces/then 你 看·一·看 冰箱 后面 ： 电 接·上 了 吗 ？ | Entonces mire detrás del refrigerador: ¿está conectado? | Then look behind the fridge. Is it plugged in? |
-| dawei | …… 师傅 ， 忽然 好 了 。 谢谢 您 ！ | …Maestro, de pronto ya funciona. ¡Gracias! | … It’s suddenly working. Thank you! |
+| repairman | 那=entonces/then 你 看=mirar/look_at·一·看=mirar/look_at 冰箱 后面 ： 电 接=conectar/connect·上=bien/shut 了 吗 ？ | Entonces mire detrás del refrigerador: ¿está conectado? | Then look behind the fridge. Is it plugged in? |
+| dawei | …… 师傅 ， 忽然 好=funcionar/working 了 。 谢谢 您 ！ | …Maestro, de pronto ya funciona. ¡Gracias! | … It’s suddenly working. Thank you! |
 
 ## dialogue locked-out
 
@@ -326,10 +326,10 @@ It comes with devices and medicines. On a sign or a box it is shortened to 说�
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| zhang | 小 李 ， 你 怎么=por_qué/how_come 在 敲 自己 家 的 门 ？ | Xiao Li, ¿por qué estás tocando la puerta de tu propia casa? | Xiao Li, why are you knocking on your own door? |
-| liming | 别 说 了 ！ 我 出来 倒=tirar/take_out 垃圾 ， 门 让=por/by 风 关·上 了 ， 钥匙 还=todavía/still 在 里面 。 | ¡Ni me diga! Salí a tirar la basura, el viento cerró la puerta y la llave se quedó adentro. | Don’t ask! I came out to take out the trash, the wind blew the door shut, and the key’s inside. |
-| zhang | 窗户 开·着 吗 ？ 我 帮 你 爬 进去 ！ | ¿Está abierta la ventana? ¡Yo me trepo y te abro! | Is the window open? I’ll climb in for you! |
-| liming | 您 千万 别 爬 ！ 我 住 五 楼 。 | ¡Ni se le ocurra! Vivo en el quinto piso. | Don’t you dare! I live on the fifth floor. |
+| zhang | 小 李 ， 你 怎么=por_qué/how_come 在=estás/are 敲 自己=propio/own 家=casa/home 的 门 ？ | Xiao Li, ¿por qué estás tocando la puerta de tu propia casa? | Xiao Li, why are you knocking on your own door? |
+| liming | 别 说=decir/say 了 ！ 我 出来 倒=tirar/take_out 垃圾 ， 门 让=por/by 风 关·上=bien/shut 了 ， 钥匙 还=todavía/still 在=está/is 里面 。 | ¡Ni me diga! Salí a tirar la basura, el viento cerró la puerta y la llave se quedó adentro. | Don’t ask! I came out to take out the trash, the wind blew the door shut, and the key’s inside. |
+| zhang | 窗户 开=abierto/open·着 吗 ？ 我 帮 你 爬 进去 ！ | ¿Está abierta la ventana? ¡Yo me trepo y te abro! | Is the window open? I’ll climb in for you! |
+| liming | 您 千万 别 爬 ！ 我 住 五 楼=piso/floor 。 | ¡Ni se le ocurra! Vivo en el quinto piso. | Don’t you dare! I live on the fifth floor. |
 | zhang | 那=entonces/then 你 裤子 后面 是=es/is 什么 ？ | ¿Y qué traes atrás en el pantalón? | Then what’s that at the back of your pants? |
 | liming | …… 是=es/is 钥匙 。 张 爷爷 ， 这 件=unidad/unit 事 ， 千万 别 告诉 陈月 。 | …La llave. Abuelo Zhang, por nada del mundo se lo cuente a Chen Yue. | … My key. Grandpa Zhang, please, whatever you do, don’t tell Chen Yue. |
 
@@ -340,11 +340,11 @@ It comes with devices and medicines. On a sign or a box it is shortened to 说�
 
 | text | es | en |
 | --- | --- | --- |
-| 三 楼 的 厕所 坏 了 ， 师傅 正在 修理 ， 请 大家 先 用 二 楼 的 。 | El baño del tercer piso está descompuesto y lo están reparando; por ahora usen el del segundo. | The third-floor restroom is out of order and being repaired. Please use the one on the second floor for now. |
-| 地2 上=en/on 有 水 ， 请 走 慢 一点儿 。 | Hay agua en el piso, caminen despacio. | The floor is wet. Please walk slowly. |
-| 门口 有 一=un/a 个 桶 ， 是 用=con/with 来 接 水 的 ， 不 是 垃圾 桶 ！ | La cubeta de la entrada es para juntar el agua, ¡no es un bote de basura! | The bucket by the door is there to catch water. It is not a trash can! |
-| 今天 早上 ， 我们 在 里面 找·到=lograr/manage 了 三 个 咖啡 杯 。 | Esta mañana encontramos adentro tres vasos de café. | This morning we found three coffee cups in it. |
-| 麻烦 大家 了 ， 师傅 说 下午 三 点 以前 可以 修·好 。 | Disculpen las molestias; el técnico dice que queda antes de las tres. | Sorry for the trouble. The repairman says it’ll be fixed before three. |
+| 三 楼=piso/floor 的 厕所 坏 了 ， 师傅 正在 修理 ， 请 大家 先 用 二 楼=piso/floor 的 。 | El baño del tercer piso está descompuesto y lo están reparando; por ahora usen el del segundo. | The third-floor restroom is out of order and being repaired. Please use the one on the second floor for now. |
+| 地2=suelo/floor 上=en/on 有=haber/there_is 水 ， 请 走 慢 一点儿 。 | Hay agua en el piso, caminen despacio. | The floor is wet. Please walk slowly. |
+| 门口 有=haber/there_is 一=un/a 个 桶 ， 是 用=con/with 来=para/to 接=recoger/catch 水 的 ， 不 是 垃圾 桶 ！ | La cubeta de la entrada es para juntar el agua, ¡no es un bote de basura! | The bucket by the door is there to catch water. It is not a trash can! |
+| 今天 早上 ， 我们 在=en/in 里面 找·到=lograr/manage 了=completado/completed 三 个 咖啡 杯 。 | Esta mañana encontramos adentro tres vasos de café. | This morning we found three coffee cups in it. |
+| 麻烦 大家 了 ， 师傅 说=decir/say 下午 三 点 以前 可以 修·好=arreglado/fixed 。 | Disculpen las molestias; el técnico dice que queda antes de las tres. | Sorry for the trouble. The repairman says it’ll be fixed before three. |
 
 ## text moving-the-sofa
 
@@ -353,10 +353,10 @@ It comes with devices and medicines. On a sign or a box it is shortened to 说�
 
 | text | es | en |
 | --- | --- | --- |
-| 陈月 买·了=completado/completed 一=un/a 个 旧 沙发 ， 让 李明 和 大卫 帮忙 抬 上去 。 | Chen Yue compró un sofá usado y les pidió a Li Ming y a David que lo subieran. | Chen Yue bought a secondhand sofa and asked Li Ming and David to help carry it up. |
-| 电梯 太 小 ， 沙发 怎么 放 也 放 不 进去 ， 他们 只好 走 楼梯 。 | El elevador era chico y el sofá no cupo de ninguna manera, así que se fueron por la escalera. | The elevator was too small. The sofa wouldn’t fit no matter what, so they had to take the stairs. |
-| 大卫 在 前面 拉 ， 李明 在 后面 抬 ， 陈月 在 旁边 笑 。 | David jalaba adelante, Li Ming cargaba atrás y Chen Yue se reía a un lado. | David pulled in front, Li Ming lifted from behind, and Chen Yue stood by laughing. |
-| 到·了=completado/completed 四 楼 ， 沙发 忽然 不 动 了 ， 往 左 不 行 ， 往 右 也 不 行 。 | En el cuarto piso el sofá de pronto se atoró: ni para la izquierda ni para la derecha. | On the fourth floor, the sofa suddenly got stuck. It wouldn’t go left, and it wouldn’t go right. |
-| 这 时候 ， 一=un/a 位 老 奶奶 打开 门 ， 看·了=completado/completed 看 ， 说 ： “ 把 它 倒 过来 。 ” | En eso una abuelita abrió su puerta, los miró y dijo: «Póngalo al revés». | Just then an old lady opened her door, took a look and said, “Turn it upside down.” |
-| 他们 试·了=completado/completed 一下 ， 沙发 马上 就 过去 了 。 | Lo intentaron y el sofá pasó enseguida. | They tried it, and the sofa went right through. |
-| 陈月 高兴 地 说 ： “ 太 好 了 ！ 我 家 在 八 楼 。 ” | Chen Yue dijo contenta: «¡Muy bien! Yo vivo en el octavo». | “Great!” said Chen Yue happily. “I’m on the eighth floor.” |
+| 陈月 买·了=completado/completed 一=un/a 个 旧 沙发 ， 让=pide_que/asks 李明 和 大卫 帮忙 抬=cargar/carry 上去 。 | Chen Yue compró un sofá usado y les pidió a Li Ming y a David que lo subieran. | Chen Yue bought a secondhand sofa and asked Li Ming and David to help carry it up. |
+| 电梯 太 小 ， 沙发 怎么 放=meter/put 也 放=meter/put 不 进去 ， 他们 只好 走 楼梯 。 | El elevador era chico y el sofá no cupo de ninguna manera, así que se fueron por la escalera. | The elevator was too small. The sofa wouldn’t fit no matter what, so they had to take the stairs. |
+| 大卫 在=en/at 前面 拉 ， 李明 在=en/at 后面 抬=cargar/carry ， 陈月 在=en/at 旁边 笑 。 | David jalaba adelante, Li Ming cargaba atrás y Chen Yue se reía a un lado. | David pulled in front, Li Ming lifted from behind, and Chen Yue stood by laughing. |
+| 到·了=completado/completed 四 楼=piso/floor ， 沙发 忽然 不 动 了 ， 往 左 不行 ， 往 右 也 不行 。 | En el cuarto piso el sofá de pronto se atoró: ni para la izquierda ni para la derecha. | On the fourth floor, the sofa suddenly got stuck. It wouldn’t go left, and it wouldn’t go right. |
+| 这 时候 ， 一=un/a 位 老 奶奶 打开 门 ， 看=mirar/look_at·了=completado/completed 看 ， 说=decir/say ： “ 把 它 倒=al_revés/upside_down 过来 。 ” | En eso una abuelita abrió su puerta, los miró y dijo: «Póngalo al revés». | Just then an old lady opened her door, took a look and said, “Turn it upside down.” |
+| 他们 试·了=completado/completed 一下 ， 沙发 马上 就=enseguida/right_away 过去 了 。 | Lo intentaron y el sofá pasó enseguida. | They tried it, and the sofa went right through. |
+| 陈月 高兴 地 说=decir/say ： “ 太 好 了=énfasis/emphasis ！ 我 家=casa/home 在=está/is 八 楼=piso/floor 。 ” | Chen Yue dijo contenta: «¡Muy bien! Yo vivo en el octavo». | “Great!” said Chen Yue happily. “I’m on the eighth floor.” |
