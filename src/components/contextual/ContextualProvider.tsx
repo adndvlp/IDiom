@@ -1,6 +1,7 @@
 import {useEffect, useId, useMemo, useRef, useState} from 'react';
 import type {KeyboardEvent, ReactNode} from 'react';
 import {useHistory} from '@docusaurus/router';
+import {unpackCorpus} from '../../domain/contextual/compact.mts';
 import {matchCorpus, mergeCorpus} from '../../domain/contextual/lookup.mts';
 import type {CorpusMatch} from '../../domain/contextual/lookup.mts';
 import type {ContextDirection, ContextSeed, CorpusEntry} from '../../domain/contextual/types.mts';
@@ -28,8 +29,7 @@ function useCorpus(assets: string, shards: readonly string[], retry: number) {
       if (cached) return cached;
       const response = await fetch(`${assets}contextual/${shard}.json`, {signal});
       if (!response.ok) throw new Error('Corpus unavailable');
-      const entries = await response.json() as CorpusEntry[];
-      if (!Array.isArray(entries)) throw new Error('Invalid corpus');
+      const entries = unpackCorpus(await response.json());
       cache.current.set(shard, entries);
       return entries;
     }

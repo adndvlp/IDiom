@@ -2,6 +2,7 @@ import type {CardKey, Course, LanguageProfile, Lesson, LocalizedText, Relation, 
 import type {CompiledOriginals, LocalizedBundle, PublicRoute} from '../src/domain/content/generate.mts';
 import type {CapabilityManifest, CardLink, LanguageNavigation, LocaleDestination, NavigationIndex, NavigationRoute, SearchDocument} from '../src/domain/navigation/types.mts';
 import type {TranslationRelease} from '../src/domain/translation/policy.mts';
+import {unpackCorpus} from '../src/domain/contextual/compact.mts';
 import {projectReading} from './reading-data.mts';
 import {corpusAsset, corpusPayload} from './contextual-data.mts';
 import type {AgendaItem, PracticeExercise} from '../src/learning/types.mts';
@@ -32,7 +33,7 @@ export function projectCapabilities(navigation: ReturnType<typeof buildNavigatio
     entries: 0,
     fallbacks: 0,
     audio: new Set<string>(),
-    contextual: corpus.some((shard) => (JSON.parse(assets.get(corpusAsset(shard))!) as unknown[]).length > 0),
+    contextual: corpus.some((shard) => unpackCorpus(JSON.parse(assets.get(corpusAsset(shard))!)).length > 0),
     practice: assets.has(`navigation/review/${id}.json`),
     standards: assets.has(`navigation/standards/${id}.json`),
   }]));

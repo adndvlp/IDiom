@@ -41,16 +41,24 @@ Con HSK 4 la página media del curso pasó de 48 KB y la prueba de peso detuvo l
 
 ## Cuánto cabe
 
-Las filas sin medir suponen unos 61 KB por página contando todo, que es lo que ocupa el sitio con HSK 4, y casi dos páginas por palabra entre los dos idiomas de explicación:
+Las filas sin medir suponen lo que ocupa el sitio con HSK 5: unos 63 KB por página contando todo. También suponen el ritmo de páginas de ese nivel, 1,3 por palabra entre los dos idiomas de explicación. HSK 4 tuvo casi dos, así que son estimaciones a la baja si los niveles siguientes enseñan menos palabras por ficha:
 
 | Alcance | Páginas | Peso estimado |
 | --- | ---: | ---: |
 | Hasta HSK 3 | 1 916 | 120 MB, medido antes de aligerar el índice |
 | Hasta HSK 4 | 3 850 | 237 MB, medido |
-| Hasta HSK 6 | 10 400 | 630 MB |
-| Hasta HSK 7–9 | 21 200 | 1,3 GB |
+| Hasta HSK 5 | 5 964 | 375 MB, medido |
+| Hasta HSK 6 | 8 400 | 530 MB |
+| Hasta HSK 7–9 | 15 600 | 1,0 GB |
 
-El curso cabe hasta HSK 6 junto con lo publicado. HSK 7–9 no, ni tampoco varios idiomas completos en el mismo sitio. Antes de llegar ahí hay que medir otra vez y elegir entre estas medidas, por orden de coste: reducir el índice lateral a la unidad abierta, compactar la consulta contextual y repartir los idiomas en varios sitios.
+El curso cabe hasta HSK 6 junto con lo publicado. HSK 7–9 llega al límite de GitHub Pages, y tampoco caben varios idiomas completos en el mismo sitio.
+
+De las medidas que este ADR dejó previstas, la consulta contextual ya se compactó con HSK 5, como explica el [ADR 0008](0008-consulta-contextual-local.md#formato-compacto). Quedan dos que hay que tomar **antes de escribir HSK 6**, porque sus límites se alcanzan antes que el del sitio:
+
+- **Reducir el índice lateral a la unidad abierta.** Nombra las 82 lecciones de HSK 5, y por eso sus fichas pesan 59 KB de media. La media del curso está en 46,5 KB y el límite es 48 KB. Un nivel más como HSK 5 lo pasaría.
+- **Compactar o repartir el índice de búsqueda.** Pesa 4,3 MB por idioma de explicación, 1,4 MB comprimido, y se descarga entero la primera vez que se abre el buscador.
+
+Repartir los idiomas en varios sitios queda para cuando haya un segundo curso completo.
 
 ## Alternativas descartadas
 

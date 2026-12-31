@@ -1,0 +1,114 @@
+# P20 · Curso de HSK 5 en mandarín
+
+**Fecha** 2026-12-25. **Base** `bb318ee0`. **Estado** HSK 5 completo, revisado con IA y cotejado con el temario oficial.
+
+Este informe es la evidencia a la que apunta el `review` de cada lección de HSK 5, según el [ADR 0014](../adrs/0014-revision-con-ia-y-voz-del-dispositivo.md). La revisión la hizo un asistente de IA, no una persona. No acredita una revisión humana, la calidad de una voz ni un nivel oficial.
+
+## Qué cambia
+
+| | HSK 1 | HSK 2 | HSK 3 | HSK 4 | HSK 5 | Curso |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Lecciones | 22 | 16 | 32 | 52 | 82 | 204 |
+| Palabras oficiales | 300 | 200 | 500 | 1 000 | 1 600 | 3 600 |
+| Fichas publicadas | 176 | 208 | 475 | 915 | 975 | 2 749 |
+| Oraciones distintas | 500 | 755 | 1 524 | 2 931 | 3 865 | 9 575 |
+| Ejercicios, sumando español e inglés | 792 | 614 | 1 684 | 3 438 | 4 542 | 11 070 |
+
+Se cuentan como oraciones las expresiones con punto, interrogación o exclamación que usan las fichas publicadas. Siguen siendo cinco las que salen en más de una ficha, todas de tres palabras o menos y ninguna de HSK 5.
+
+Antes de las lecciones se hicieron dos cambios que HSK 4 dejó anotados. La consulta contextual escribe cada palabra y cada ficha una sola vez, como explica el [ADR 0008](../adrs/0008-consulta-contextual-local.md#formato-compacto). Las pruebas de cada navegador se reparten en tres trabajos.
+
+Se comparó el contenido generado con el de `main`. Las 3 548 páginas que había, sumando español e inglés, siguen existiendo. Las 1 774 fichas de HSK 1 a HSK 4 no cambian, ni sus frases, sus traducciones o sus ejercicios.
+
+## Cotejo con el temario oficial
+
+El temario se leyó antes de escribir y las lecciones se planearon con él. Al terminar se volvió a cotejar lo escrito, apartado por apartado:
+
+| Apartado | Resultado | Qué se añadió en el segundo cotejo |
+| --- | --- | --- |
+| 1 600 palabras | Están todas: 1 590 nuevas y 10 que el curso ya enseñaba; la huella de la lista coincide | — |
+| Lectura de cada palabra | Coincide en las 1 600 | — |
+| Categoría de cada palabra | Coincide, con las diferencias de abajo | 130 frases para usos sin ejemplo: 保险 como adjetivo, 堵 para contar muros, 领 como «cuello», 联合 como adjetivo |
+| 431 caracteres nuevos que se leen | Están todos | — |
+| 150 caracteres que se escriben | Están todos, repartidos entre las lecciones | — |
+| Usos nuevos de palabras conocidas | Cada uno tiene una regla o una frase propia | 管 para contar tubos |
+| Gramática | Cada punto tiene una regla y al menos una frase propia | Más ejemplos en seis lecciones |
+| 72 temas y 28 tareas | Todos cubiertos | — |
+
+Hay once palabras cuya categoría en el curso no es la que imprime el temario. Seis son sufijos o piezas que el curso presenta como partícula o nombre, porque el contrato no tiene una categoría de sufijo: 化, 品, 式, 头, 族 y 首次, que el temario marca como número y medida. Las otras cinco llevan la categoría que tienen en la frase que se enseña: 客服 y 门诊 son nombres, 相关 y 足够 son adjetivos, y 应当 es verbo auxiliar.
+
+El temario da varias categorías a 220 palabras. Las que no tenían un ejemplo para alguna de ellas recibieron uno, también cuando ese uso es poco frecuente, como 签字 de nombre o 繁荣 de verbo. La glosa de cada frase dice qué significa la palabra ahí.
+
+El curso añade dos palabras que el temario de HSK 5 no trae. La [referencia HSK](../curriculum/hsk-2025.md#plan-de-hsk-5) dice cuáles son y por qué, y en qué lección está cada uso, cada punto de gramática y cada tarea.
+
+## Revisión del contenido
+
+Las 82 lecciones se leyeron completas dos veces, con el texto, el pinyin, las glosas y las dos traducciones a la vista: cada unidad al escribirla y el nivel entero al final. Se comprobó lo mismo que en [HSK 1](P16-curso-hsk1.md#revisión-del-contenido). Las 130 frases del cotejo se añadieron después de la segunda lectura y se revisaron una por una al escribirlas.
+
+La segunda lectura corrigió traducciones que sonaban a calco, nombres que cambiaban de una lección a otra, como Beijing o los de los panecillos y las empanadillas, y opciones falsas que también podían ser correctas. También se comprobó cada carácter con dos lecturas, como 地, 得, 过 o 着, en todas las frases del nivel.
+
+Se buscaron frases casi iguales entre los cinco niveles. De unas 10 200 frases, se cambiaron 14 de HSK 5 que se parecían demasiado a otra. Quedan nueve parejas. Son fórmulas de la conversación, como 祝您生日快乐, o datos que se repiten a propósito, como los 56 pueblos de China.
+
+## Comprobaciones automáticas
+
+La validación confirma que HSK 5 contiene sus 1 600 palabras y que las huellas coinciden con las registradas en `course.json`. También confirma que ninguna frase usa una palabra sin enseñar, que cada palabra aparece en dos frases o más y que ninguna frase de cuatro palabras o más se repite.
+
+Ejecutadas el 2026-12-25 sobre `062155f6`, en Linux con Node 26.13.1 y las dependencias de `package-lock.json`:
+
+| Comando | Resultado |
+| --- | --- |
+| `npm run content:validate` | Válido, 4 idiomas |
+| `npm run content:generate -- --check` | 5505 archivos verificados |
+| `npm run typecheck` | Sin errores |
+| `npm test` | 131 pruebas, 0 fallos |
+| `npm run verify:static` | 5964 páginas verificadas en cada artefacto; pruebas de artefacto sin fallos |
+| `npm run verify:navigation` | 74 páginas verificadas, 241 archivos |
+| `npm run verify:publication` | Validado, 2749 fichas bilingües; estándar pendiente |
+| `npm run verify:release` | Revisión completa |
+| `npm run verify:dependencies` | 1177 versiones con licencia inventariada |
+
+## Pruebas de interfaz
+
+`npm run test:ui` se ejecuta en GitHub Actions sobre la rama, porque el entorno local no tiene navegadores. Cada vuelta usa Chromium, Firefox y WebKit. El flujo no publica nada fuera de `main`.
+
+| Ejecución | Commit | Resultado |
+| --- | --- | --- |
+| [51724073488](https://github.com/adndvlp/IDiom/actions/runs/51724073488) | `757f8a28` | Todo pasa, antes de las lecciones, con la consulta compacta |
+| [51731829460](https://github.com/adndvlp/IDiom/actions/runs/51731829460) | `633c3e15` | Todo pasa, con 7 unidades |
+| [51766501011](https://github.com/adndvlp/IDiom/actions/runs/51766501011) | `24f9f101` | 780 pasan, 0 fallan, 6 omitidas; 9 unidades |
+| [51770064983](https://github.com/adndvlp/IDiom/actions/runs/51770064983) | `9c626d0c` | 837 pasan, 0 fallan, 6 omitidas; 13 unidades |
+| [51802272869](https://github.com/adndvlp/IDiom/actions/runs/51802272869) | `6bc4702e` | 876 pasan, 0 fallan, 6 omitidas; 16 unidades |
+| [51805555540](https://github.com/adndvlp/IDiom/actions/runs/51805555540) | `febd464a` | 891 pasan, 0 fallan, 6 omitidas; el nivel entero |
+| [51807442762](https://github.com/adndvlp/IDiom/actions/runs/51807442762) | `6086758c` | 891 pasan, 0 fallan, 6 omitidas; primer cotejo cerrado |
+| [51838977117](https://github.com/adndvlp/IDiom/actions/runs/51838977117) | `062155f6` | 891 pasan, 0 fallan, 6 omitidas; contenido final |
+
+Las pruebas abren en 360 px las 2 749 fichas y los 204 índices de lección en español, y comprueban que nada se salga de la pantalla. En inglés no se abre cada ficha a ese ancho. Se comparó el largo de los significados y ninguna palabra inglesa es más larga que la más larga en español, que sí cabe.
+
+Repartidos en tres, ningún trabajo pasa de 18 minutos. El límite de cada uno es de 25.
+
+`npm run measure:static -- --check` solo corre en `main`. Se medirá al publicar.
+
+## Peso
+
+| Medida | Con HSK 4 | Con HSK 5 |
+| --- | ---: | ---: |
+| Sitio completo para `/IDiom/` | 237 MB, 3 850 páginas | 375 MB, 5 964 páginas |
+| Página del curso de mandarín, media sin comprimir | 40 KB | 47 KB |
+| JavaScript de entrada, con gzip | 189 KB | 188 KB |
+| Índice de búsqueda en español | 2,5 MB; 802 KB con gzip | 4,3 MB; 1,4 MB con gzip |
+| Consulta contextual del nivel más grande | 9,0 MB; 1,1 MB con gzip | 2,1 MB; 557 KB con gzip |
+
+Dos medidas quedan cerca de su límite y hay que atenderlas antes de escribir HSK 6:
+
+- La página media está a 1,5 KB del límite de 48 KB. Una ficha de HSK 5 pesa 59 KB de media porque el índice lateral nombra las 82 lecciones del nivel.
+- El índice de búsqueda se descarga entero la primera vez que se abre el buscador, y ya pesa 1,4 MB comprimido.
+
+El [ADR 0018](../adrs/0018-peso-del-sitio.md#cuánto-cabe) dice qué hacer con cada una y cuánto cabe.
+
+## Sin comprobar
+
+- La estructura del examen nuevo. Está en otro documento oficial, que no se ha podido leer.
+- La lectura de una persona nativa o de un docente.
+- El sonido. No se escuchó la voz de ningún dispositivo.
+- El uso en un aula.
+- El sitio publicado con HSK 5. Se revisará al publicar.

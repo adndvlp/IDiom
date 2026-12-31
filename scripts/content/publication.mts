@@ -1,11 +1,11 @@
 import {corpusAsset} from '../../plugins/contextual-data.mts';
 import {buildNavigation} from '../../plugins/navigation-data.mts';
+import {unpackCorpus} from '../../src/domain/contextual/compact.mts';
 import {mergeCorpus} from '../../src/domain/contextual/lookup.mts';
 import {availableCardLocales, cardRoute, expressionIdsFor, isFixture, languageIndex} from '../../src/domain/content/relations.mts';
 import type {LanguageIndex} from '../../src/domain/content/relations.mts';
 import type {CompiledOriginals} from '../../src/domain/content/generate.mts';
 import type {AudioAsset, Card, CardKey, EditorialContent, LanguageBundle} from '../../src/domain/content/types.mts';
-import type {CorpusEntry} from '../../src/domain/contextual/types.mts';
 import type {SearchDocument} from '../../src/domain/navigation/types.mts';
 
 export const pilotId = 'zh-hans';
@@ -67,7 +67,7 @@ function checkProjection(content: EditorialContent, files: ReadonlyMap<string, s
 
     const search = JSON.parse(navigation.assets.get(`navigation/search/${pilotId}.json`) ?? '[]') as SearchDocument[];
     const contextual = mergeCorpus((navigation.global.languages.find(({id}) => id === pilotId)?.corpus ?? [])
-      .map((shard) => JSON.parse(navigation.assets.get(corpusAsset(shard)) ?? '[]') as CorpusEntry[]));
+      .map((shard) => unpackCorpus(JSON.parse(navigation.assets.get(corpusAsset(shard)) ?? 'null'))));
     const routes = new Map(navigation.routes.map((route) => [route.path, route]));
     const searchable = new Map(search.map((entry) => [entry.key, entry.path]));
     const corpus = new Map(contextual.map((entry) => [entry.expression.id, entry]));
