@@ -82,7 +82,7 @@ review:
 | 每 个 孩子 都 有=tiene/has 自己=propio/own 的 [长处/期间/负担] 。 | Cada niño tiene su punto fuerte. | Every child has their own strengths. |
 | 别 只2 看=mirar/look_at 他=su/his 的 短处 。 | No mires solo sus puntos débiles. | Don’t just look at his weak points. |
 | 这 首 歌 是=es/is 他 自己 写 的=énfasis/emphasis ？ 真 有=tiene/has 才2 ！ | ¿Esta canción la compuso él? ¡Qué talento! | He wrote this song himself? So talented! |
-| 爷爷 有=tiene/has 一=un/a 种 特别 的 本领 ： 听 声音 就=entonces/then 知道 车 哪儿 坏 了 。 | Mi abuelo tiene una habilidad especial: por el sonido sabe qué se le descompuso al coche. | My grandfather has a special skill. He can tell what’s wrong with a car just by listening. |
+| 爷爷 有=tiene/has 一=un/a 种 特别=especial/special 的 本领 ： 听 声音 就=entonces/then 知道 车 哪儿 坏 了 。 | Mi abuelo tiene una habilidad especial: por el sonido sabe qué se le descompuso al coche. | My grandfather has a special skill. He can tell what’s wrong with a car just by listening. |
 | 每 个 人 都 有=tiene/has 短处 ， 我=mi/my 的=que/that 是=es/is 早上 起=levantarse/get_up 不 来=poder/able 。 | Todos tenemos un punto débil; el mío es que no me levanto por la mañana. | Everyone has a weak point; mine is getting up in the morning. |
 | 她 很 有=tiene/has 才2 ， 可是 总 觉得 自己 不 够=bastante/enough 好=bueno/good 。 | Tiene mucho talento, pero siempre siente que no es lo bastante buena. | She’s very talented but always feels she isn’t good enough. |
 
@@ -126,7 +126,7 @@ review:
 | 多=más/more 读书 能=puede/can 提升 写作 能力 。 | Leer mucho mejora la redacción. | Reading a lot improves your writing. |
 | 不要 因为 一=un/a 次 失败=fracaso/failure 就=entonces/then 否定 自己 。 | No te descalifiques por un solo fracaso. | Don’t write yourself off over one failure. |
 | 你=tu/your 的 理由 不 充分 。 | Tus motivos no son suficientes. | Your reasons aren’t good enough. |
-| 作业 太 多=muchos/many ， 孩子 的 负担 很 重 。 | Con tanta tarea, los niños llevan una carga pesada. | With so much homework, children carry a heavy load. |
+| 作业 太 多=mucho/much ， 孩子 的 负担 很 重 。 | Con tanta tarea, los niños llevan una carga pesada. | With so much homework, children carry a heavy load. |
 | 换·了=completado/completed 设备 以后 ， 产品 的 质量 提升=mejorar/improve 了 。 | Al cambiar el equipo, mejoró la calidad del producto. | After the equipment was replaced, the quality of the products improved. |
 | 老师 没 否定=rechazar/dismiss 他=su/his 的 答案 ， 只2 是=es/is 问 ：“ 还=todavía/still 有=hay/there_is 别的 办法 吗 ？” | La maestra no rechazó su respuesta; solo preguntó: «¿Hay otra manera?». | The teacher didn’t reject his answer; she just asked, “Is there another way?” |
 | 他 的 学费 由 学校 负担=pagar/cover 。 | La escuela paga su colegiatura. | The school covers his tuition. |

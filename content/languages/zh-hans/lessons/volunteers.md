@@ -84,7 +84,7 @@ A 志愿者 gives time. You 捐 money, clothes or blood, to someone with 给. �
 | 医生 用=tardar/take 了=completado/completed 六 个 小时=horas/hours ， 把 他 [救/捐/递] 了=completado/completed 回来 。 | Los médicos tardaron seis horas en salvarlo. | It took the doctors six hours to save him. |
 | 我们 不 需要 同情 ， 我们 需要 一=un/a 份=unidad/unit 工作=trabajo/work 。 | No necesitamos lástima, necesitamos trabajo. | We don’t need sympathy. We need work. |
 | 陌生 人 的 一=un/a 个 微笑=sonrisa/smile ， 能=puede/can 温暖=dar_calor/warm 你 一=un/a 天=día/day 。 | La sonrisa de un desconocido te puede alegrar el día. | A stranger’s smile can warm your whole day. |
-| 他 同情 那 只 小 狗 ， 就=entonces/then 把 它 带=traer/bring 回 家=casa/home 了 。 | Le dio lástima el perrito y se lo llevó a casa. | He felt sorry for the little dog, so he took it home. |
+| 他 同情 那 只 小 狗 ， 就=entonces/then 把 它 带=traer/bring 回=de_vuelta/back 家=casa/home 了 。 | Le dio lástima el perrito y se lo llevó a casa. | He felt sorry for the little dog, so he took it home. |
 
 ## rule getting-it-done
 
@@ -104,7 +104,7 @@ A 组织 is an organization, and 组织 also means to organize. 收集 gathers s
 | 社区 [组织/同情/等候] 老人 去 山 里=en/in 看 桃 花2 。 | El centro comunitario organizó un paseo para que los mayores vieran los duraznos en flor. | The community center organized a trip for seniors to see the peach blossoms in the hills. |
 | 为了 写 这 本 书 ， 他 收集 了=completado/completed 两·千 个 故事 。 | Para escribir este libro reunió dos mil historias. | He collected two thousand stories to write this book. |
 | 他=su/his 房间 里=en/in 最 整齐 的 东西 是=es/is 没 看=ver/see·过 的 书 。 | Lo más ordenado de su cuarto son los libros que no ha leído. | The neatest things in his room are the books he hasn’t read. |
-| 这个 组织=organización/organization 专门 帮助 看=ver/see 不 见=percibir/perceive 的 人 。 | Esta organización se dedica a ayudar a personas ciegas. | This organization is devoted to helping people who are blind. |
+| 这个 组织=organización/organization 专门=se_dedica_a/specially 帮助 看=ver/see 不 见=percibir/perceive 的 人 。 | Esta organización se dedica a ayudar a personas ciegas. | This organization is devoted to helping people who are blind. |
 
 ## rule asking-and-waiting
 

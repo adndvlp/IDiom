@@ -184,7 +184,7 @@ To get into an account, you 登录, with a 用户名 and a 密码. 输入 is typ
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| manager | 大卫 ， 直播 开始 了 吗 ？ 几 个 人=personas/people 在线 ？ | David, ¿ya empezó la transmisión? ¿Cuántos hay conectados? | David, has the stream started? How many people are online? |
+| manager | 大卫 ， 直播=transmisión/live_stream 开始 了 吗 ？ 几 个 人=personas/people 在线 ？ | David, ¿ya empezó la transmisión? ¿Cuántos hay conectados? | David, has the stream started? How many people are online? |
 | dawei | 三 个 。 一=un/a 个 是=es/is 您 ， 一=un/a 个 是=es/is 李明 ， 还=además/also 有=hay/there_is 一=un/a 个 是=es/is 我 自己=mismo/myself 。 | Tres. Uno es usted, otro es Li Ming y el tercero soy yo. | Three. One’s you, one’s Li Ming, and one’s me. |
 | manager | 没关系 ， 慢 慢 来=hacerlo/do_it 。 你 介绍=hablar_de/tell_about 一下 手 里=en/in 那 本 书 。 | No importa, poco a poco. Presenta el libro que tienes en la mano. | Don’t worry, give it time. Tell us about the book you’re holding. |
 | dawei | 各位 ， 这 本 小说 很 旧 ， 从前 看=ver/see·过 它=su/its 的 人=personas/people 在=en/at 第-一=primera/first 页 写 了=completado/completed 一=un/a 句 ：“ 千万 别 借=prestar/lend 给=a/to 小 王 。 ” | Amigos, esta novela es muy vieja. Quien la tuvo antes escribió en la primera página: «No prestársela a Xiao Wang por nada del mundo». | Everyone, this novel is very old. Whoever had it before wrote on the first page, “Whatever you do, don’t lend this to Xiao Wang.” |

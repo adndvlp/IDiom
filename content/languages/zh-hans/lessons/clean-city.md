@@ -120,7 +120,7 @@ First you 制定 a plan, and then you 实施 it. You 采取措施, “take measu
 
 | text | es | en |
 | --- | --- | --- |
-| 欢迎 广大 [市民/工业/后果] 参观 。 | Todos los ciudadanos son bienvenidos. | All city residents are welcome to visit. |
+| 欢迎=bienvenido/welcome 广大 [市民/工业/后果] 参观 。 | Todos los ciudadanos son bienvenidos. | All city residents are welcome to visit. |
 | 这 个 城市 以前 靠=depender_de/rely_on 工业 ， 现在 靠=depender_de/rely_on 旅游 。 | Esta ciudad vivía de la industria y ahora vive del turismo. | This city used to live off industry. Now it lives off tourism. |
 | 吃=tomar/take 了=completado/completed 药 ， 他=su/his 的 状况 明显=claramente/clearly 好转 。 | Con la medicina mejoró de manera notoria. | He improved noticeably after taking the medicine. |
 | 总体 来=para/to·说=decir/say ， 我 对=a/to 这 次 考试 很 满意 。 | En general estoy contento con este examen. | Overall, I’m happy with this exam. |
@@ -184,7 +184,7 @@ You rule out the excuse and then add that it happens anyway: 又不是小孩子�
 | text | es | en |
 | --- | --- | --- |
 | 张 爷爷 小时候 ， 常常 在=en/at 老家 的 河 里=en/in 游泳 。 那 时候 站2 在=en/in 桥 上=en/on ， 就=entonces/then 能=puede/can 看见 河 里=en/in 的 石头 。 | De niño, el abuelo Zhang nadaba en el río de su pueblo. En aquel tiempo, desde el puente se veían las piedras del fondo. | As a boy, Grandpa Zhang often swam in the river back home. In those days you could see the stones on the bottom from the bridge. |
-| 后来 工业 越来越 发展 ， 十 几=unas/a_few 家=unidad/unit 工厂 把 脏 水 直接=directamente/directly 倒·进 河 里=en/in ， 导致 环境 受到 严重 破坏 。 | Luego creció la industria, y más de diez fábricas echaban el agua sucia directo al río. El daño fue grave. | Then industry grew. A dozen factories dumped dirty water straight into the river, and the environment was badly damaged. |
+| 后来 工业 越来越 发展 ， 十 几=unas/a_few 家=unidad/unit 工厂 把 脏 水 直接=directamente/directly 倒·进=dentro_de/into 河 里=en/in ， 导致 环境 受到 严重 破坏 。 | Luego creció la industria, y más de diez fábricas echaban el agua sucia directo al río. El daño fue grave. | Then industry grew. A dozen factories dumped dirty water straight into the river, and the environment was badly damaged. |
 | 水 变=volverse/become 黑 了 ， 夏天 臭 得 没有=no_hay/there_isn’t 人=gente/people 敢 开=abrir/open 窗 。 | El agua se puso negra, y en verano olía tan mal que nadie abría las ventanas. | The water turned black, and in summer it stank so much nobody dared open a window. |
 | 二·十 年=años/years 前=antes/before ， 市民 们 写 了=completado/completed 一=un/a 封 信 ， 两·千 人=personas/people 签 了=completado/completed 名=nombre/name 。 市 里=en/in 终于 制定 了=completado/completed 计划 ： 控制 污染=contaminación/pollution 范围 ， 阻止 工厂 往 河 里=en/in 倒 脏 水 。 | Hace veinte años, los vecinos escribieron una carta con dos mil firmas. Por fin la ciudad hizo un plan: limitar la contaminación e impedir que las fábricas siguieran descargando. | Twenty years ago, residents wrote a letter with two thousand signatures. The city finally drew up a plan to contain the pollution and stop factories from dumping. |
 | 措施 实施=aplicarse/take_effect 以后 ， 第 五 年 有=hay/there_are 了=completado/completed 草 ， 第 八 年 有=hay/there_are 了=completado/completed 鱼=pez/fish 。 | Con las medidas en marcha, al quinto año volvió la hierba y al octavo, los peces. | Once the measures took effect, the grass came back in the fifth year and the fish in the eighth. |

@@ -101,8 +101,8 @@ You already use 究竟 to press a question. It’s also a noun, the truth of the
 
 | text | es | en |
 | --- | --- | --- |
-| 听·到=lograr/manage 奇怪 的 声音 ， 他 走 出去 ， 想=quiere/wants_to 看 个 究竟 。 | Oyó un ruido extraño y salió a ver qué era. | He heard a strange noise and went out to see what it was. |
-| 她 一定=sin_falta/be_sure_to 要 问 个 究竟 。 | Está decidida a averiguar la verdad. | She’s determined to get to the bottom of it. |
+| 听·到=lograr/manage 奇怪 的 声音 ， 他 走 出去 ， 想=quiere/wants_to 看 个 究竟=qué_pasa/what’s_going_on 。 | Oyó un ruido extraño y salió a ver qué era. | He heard a strange noise and went out to see what it was. |
+| 她 一定=sin_falta/be_sure_to 要 问 个 究竟=qué_pasa/what’s_going_on 。 | Está decidida a averiguar la verdad. | She’s determined to get to the bottom of it. |
 
 ## rule straight-and-after
 
@@ -170,7 +170,7 @@ You already use 究竟 to press a question. It’s also a noun, the truth of the
 | 亲爱 的 妈妈 ， 我 在=en/at 这里 一切 都=todo/all 好 。 | Querida mamá: aquí todo está bien. | Dear Mom, Everything’s fine here. |
 | 此时 ， 外面 下=caer/fall·起=empezar/start 了=completado/completed 大=fuerte/heavy 雪 。 | En ese momento empezó a nevar con fuerza. | At that moment, heavy snow began to fall outside. |
 | 在=en/at 中国 ， 红色 [象征/讲述/追]=simbolizar/symbolize 幸福=felicidad/happiness 。 | En China, el rojo simboliza la felicidad. | In China, red stands for happiness. |
-| 亲爱 的 朋友 们 ， 欢迎 你们 ！ | ¡Queridos amigos, bienvenidos! | Dear friends, welcome! |
+| 亲爱 的 朋友 们 ， 欢迎=bienvenido/welcome 你们 ！ | ¡Queridos amigos, bienvenidos! | Dear friends, welcome! |
 
 ## dialogue two-kinds-of-dragons
 
@@ -194,9 +194,9 @@ You already use 究竟 to press a question. It’s also a noun, the truth of the
 | text | es | en |
 | --- | --- | --- |
 | 很 久 以前 ， 有=hay/there_is 一=un/a 位 叶公 ， 他 特别 喜欢 龙 。 他=su/his 家=casa/home 的 门 上=en/on 、 墙 上=en/on 、 杯子 上=en/on ， 画 的 都 是=es/is 龙 。 | Hace mucho tiempo vivió un señor de apellido Ye a quien le encantaban los dragones. En las puertas, las paredes y las tazas de su casa, todo eran dragones pintados. | Long ago there was a Lord Ye, who adored dragons. On the doors, on the walls, on the cups of his house, he had dragons painted everywhere. |
-| 他 见 人=gente/people 就=entonces/then 说=decir/say ：“ 我=mi/my 一生 最 大 的 愿望 ， 就 是=es/is 见=ver/see·到=lograr/manage 真正 的 龙 ！ ” | A todo el que encontraba le decía: «¡El mayor deseo de mi vida es ver un dragón de verdad!». | He told everyone he met, “My greatest wish in life is to see a real dragon!” |
+| 他 见=encontrar/meet 人=gente/people 就=entonces/then 说=decir/say ：“ 我=mi/my 一生 最 大 的 愿望 ， 就 是=es/is 见=ver/see·到=lograr/manage 真正 的 龙 ！ ” | A todo el que encontraba le decía: «¡El mayor deseo de mi vida es ver un dragón de verdad!». | He told everyone he met, “My greatest wish in life is to see a real dragon!” |
 | 这 个 消息=noticia/news 传=difundirse/spread 到=hasta/to 了=completado/completed 天上 。 龙 听说=enterarse/hear_of_it 后=después/after ， 非常 感动 ， 便=entonces/then 决定 亲自 来 看看 他 。 | La noticia llegó hasta el cielo. El dragón, conmovido, decidió ir a visitarlo en persona. | Word of it reached the sky. The dragon was so touched that it decided to pay him a visit in person. |
-| 那 天=día/day 晚上 ， 叶公 听·到=lograr/manage 窗户 外面 有=hay/there_is 声音 ， 就=entonces/then 走 过去 看 个 究竟 。 | Esa noche, el señor Ye oyó un ruido afuera de la ventana y se acercó a ver qué era. | That night, Lord Ye heard a noise outside the window and went over to see what it was. |
+| 那 天=día/day 晚上 ， 叶公 听·到=lograr/manage 窗户 外面 有=hay/there_is 声音 ， 就=entonces/then 走 过去 看 个 究竟=qué_pasa/what’s_going_on 。 | Esa noche, el señor Ye oyó un ruido afuera de la ventana y se acercó a ver qué era. | That night, Lord Ye heard a noise outside the window and went over to see what it was. |
 | 龙 的 头 从=de/from 窗户 伸 了=completado/completed 进来 ， 尾巴 还=todavía/still 在=está/is 客厅 里=en/in 。 | La cabeza del dragón entró por la ventana; la cola ya iba por la sala. | The dragon’s head came in through the window. Its tail was already in the living room. |
 | 叶公 害怕 得 脸 都=hasta/even 变=volverse/become 了=completado/completed 颜色 ， 连=hasta/even 鞋 也=ni/even 没 穿 ， 便=entonces/then 跑·出去 了 。 | Al señor Ye se le fue el color de la cara y salió corriendo sin ponerse siquiera los zapatos. | Lord Ye went white with fear and ran out without even putting on his shoes. |
 | 原来=resulta_que/it_turns_out ， 他 喜欢 的=que/that 不 是=es/is 龙 ， 是=es/is 画=dibujo/drawing 上=en/on 的 龙 。 | Resulta que lo que le gustaba no eran los dragones, sino los dragones pintados. | It turned out he didn’t love dragons. He loved pictures of dragons. |

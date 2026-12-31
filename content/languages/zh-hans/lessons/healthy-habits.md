@@ -282,7 +282,7 @@ With two words of similar or opposite meaning, it says there’s no limit at all
 | grandma | 你 说=decir/say 得 对=bien/right 。 | Tiene usted razón. | You’re right. |
 | reporter | 那=entonces/then 吃 的=cosas/things 呢 ？ 您 通常 吃 什么 ？ | ¿Y de comer? ¿Qué suele comer? | And food? What do you usually eat? |
 | grandma | 什么=todo/everything 都=todo/anything 吃 ， 吃 得 慢 ， 吃 得 高兴 。 对=por_cierto/by_the_way 了 ， 你们 带 蛋糕 来 了 吗 ？ | De todo, despacio y contenta. Por cierto, ¿trajeron pastel? | Everything, slowly and happily. By the way, did you bring cake? |
-| reporter | 带 了 。 可是 您=lo/you 女儿 说=decir/say ， 您 不 能=puede/can 吃 太 多=muchos/many 甜 的=cosas/things 。 | Sí, pero su hija dice que no debe comer mucho dulce. | We did. But your daughter says you mustn’t have too many sweets. |
+| reporter | 带 了 。 可是 您=lo/you 女儿 说=decir/say ， 您 不 能=puede/can 吃 太 多=mucho/much 甜 的=cosas/things 。 | Sí, pero su hija dice que no debe comer mucho dulce. | We did. But your daughter says you mustn’t have too many sweets. |
 | grandma | 她 才=solo/only 七·十·八 ， 还=todavía/still 小 ， 不 懂 。 | Tiene apenas setenta y ocho. Está chica, no entiende. | She’s only seventy-eight. She’s young. She doesn’t understand. |
 
 ## text true-or-false
@@ -293,7 +293,7 @@ With two words of similar or opposite meaning, it says there’s no limit at all
 | text | es | en |
 | --- | --- | --- |
 | 网上 的 健康=salud/health 文章 又=además/also 多=muchos/many 又=además/also 怪 。 哪些 可靠 ？ 我们 问·了=completado/completed 医生 。 | En internet hay artículos de salud a montones, y bien raros. ¿Cuáles son confiables? Preguntamos a un médico. | There are plenty of health articles online, and some are very odd. Which can you trust? We asked a doctor. |
-| “ 出=sudar/sweat 汗 越 多=muchos/many ， 锻炼 效果 越 好=bueno/good 。 ” 不 对 。 出=sudar/sweat 汗 多=muchos/many 少 跟 天气 有关 ， 强度 适合 自己 才=solo_así/only_then 重要 。 | «Entre más sudas, mejor es el ejercicio.» Falso: el sudor depende del clima; lo que importa es una intensidad adecuada para ti. | “The more you sweat, the better the workout.” False. Sweat depends on the weather. What matters is an intensity that suits you. |
+| “ 出=sudar/sweat 汗 越 多=mucho/much ， 锻炼 效果 越 好=bueno/good 。 ” 不 对 。 出=sudar/sweat 汗 多=mucho/much 少 跟 天气 有关 ， 强度 适合 自己 才=solo_así/only_then 重要 。 | «Entre más sudas, mejor es el ejercicio.» Falso: el sudor depende del clima; lo que importa es una intensidad adecuada para ti. | “The more you sweat, the better the workout.” False. Sweat depends on the weather. What matters is an intensity that suits you. |
 | “ 天=tiempo/weather 冷 的 时候 不用 喝 水 。 ” 不 对 。 冬天 空气 很 干2 ， 更 要=hay_que/have_to 喝 。 | «Con frío no hace falta tomar agua.» Falso: en invierno el aire es muy seco, y con más razón. | “You don’t need to drink water when it’s cold.” False. Winter air is dry, so you need it all the more. |
 | “ 笑 有助于 健康=salud/health 。 ” 对=claro/that’s_right 。 笑 能=puede/can 缓解 压力 ， 而且=además/besides 不 花 钱 。 | «Reír es bueno para la salud.» Cierto: alivia el estrés y además es gratis. | “Laughing is good for you.” True. It relieves stress, and it’s free. |
 | “ 这 篇 文章 不 告诉 十 个 朋友 ， 就=entonces/then 会=futuro/will 生病 。 ” 这 不 是=es/is 医学 ， 这 是=es/is 没=no_tener/not_have 常识=sentido_común/common_sense 。 | «Si no le mandas este artículo a diez amigos, te enfermarás.» Eso no es medicina, es falta de sentido común. | “If you don’t send this to ten friends, you’ll fall ill.” That’s not medicine. That’s a lack of common sense. |

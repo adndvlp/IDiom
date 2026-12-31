@@ -99,7 +99,7 @@ El 玉米 llegó a China desde América hace unos quinientos años; hoy se come 
 | --- | --- | --- |
 | 这些 [玉米/橙子/点心] 是=es/is 早上 刚 从=de/from 地2=campo/field 里=en/in 拿=traer/bring·来=acá/here 的=uno/one ， 特别 新鲜 。 | Estos elotes los cortaron esta mañana, están fresquísimos. | This corn was picked this morning. It’s really fresh. |
 | 夏天 不 想=quiero/want_to 做饭 ， 吃 根 黄瓜 就=entonces/then 行 。 | En verano, cuando no tengo ganas de cocinar, con un pepino me basta. | In summer, when I don’t feel like cooking, a cucumber will do. |
-| 今年 雨 多=muchos/many ， [农民/演员/律师]·们 都 很 着急 。 | Este año llovió mucho y los campesinos están preocupados. | It’s rained a lot this year, and the farmers are worried. |
+| 今年 雨 多=mucho/much ， [农民/演员/律师]·们 都 很 着急 。 | Este año llovió mucho y los campesinos están preocupados. | It’s rained a lot this year, and the farmers are worried. |
 
 ## rule on-the-farm
 
@@ -268,7 +268,7 @@ Before a number and a measure word, 头 means “the first few”: 头三天, �
 
 | text | es | en |
 | --- | --- | --- |
-| 去年 秋天 ， 天=cielo/sky 上=en/on 突然 掉=caer/fall 下来 很 多=muchos/many 冰 ， 把 老 高=Gao/Gao 家=casa/home 的 梨 都=todo/all 打=golpear/hit 坏=roto/broken 了 。 | El otoño pasado cayó una granizada que golpeó todas las peras de la huerta de Lao Gao. | Last fall, a hailstorm hit and damaged all the pears in Lao Gao’s orchard. |
+| 去年 秋天 ， 天=cielo/sky 上=en/on 突然 掉=caer/fall 下来 很 多=mucho/much 冰 ， 把 老 高=Gao/Gao 家=casa/home 的 梨 都=todo/all 打=golpear/hit 坏=roto/broken 了 。 | El otoño pasado cayó una granizada que golpeó todas las peras de la huerta de Lao Gao. | Last fall, a hailstorm hit and damaged all the pears in Lao Gao’s orchard. |
 | 梨 还=todavía/still 能=puede/can 吃 ， 只是=solo_que/just 每 一 颗 上面 都=todo/all 有=hay/there_is 黑色 的 点=manchas/spots 。 超市 说=decir/say ， 这 批=lote/batch 不 合格 。 | Se podían comer, pero todas tenían manchas negras. El supermercado dijo que ese lote no pasaba la revisión. | They were still fine to eat, but every one had black spots. The supermarket said the batch didn’t pass inspection. |
 | 老 高=Gao/Gao 种2·了=completado/completed 三·十 年=años/years 地2 ， 第-一=primera/first 次 不 知道 怎么办 。 | En treinta años de campesino, era la primera vez que Lao Gao no sabía qué hacer. | In thirty years of farming, it was the first time Lao Gao didn’t know what to do. |
 | 女儿 从=de/from 城 里=en/in 回来 ， 拍·了=completado/completed 一=un/a 张2 照片 ， 发·到=hasta/to 网站 上=en/on ： “ 这些 梨 见=ver/see·过 大 冰 ， 所以 更 甜 。 ” | Su hija volvió de la ciudad, tomó una foto y la subió a internet: «Estas peras vivieron una granizada, por eso son más dulces». | His daughter came home from the city, took a photo and posted it online: “These pears have been through a hailstorm. That’s why they’re sweeter.” |
@@ -283,7 +283,7 @@ Before a number and a measure word, 头 means “the first few”: 头三天, �
 | text | es | en |
 | --- | --- | --- |
 | 在=en/at 中国 ， 南方 人 的 主食 主要=sobre_todo/mainly 是=es/is 大米 ， 北方 人 更 爱=gustar/like 吃 面条儿 、 饺子 和 馒头 。 | En China, el alimento base del sur es el arroz; en el norte prefieren los fideos, los ravioles y el pan al vapor. | In China, rice is the main staple in the south, while northerners prefer noodles, dumplings and steamed buns. |
-| 这 跟 各地 的 粮食 有=tiene/has 关系 ： 南方 雨 多=muchos/many ， 适合 种2 大米 ； 北方 干2 ， 适合 种2 别的 。 | Tiene que ver con lo que se cultiva: en el sur llueve mucho y se da el arroz; en el norte, más seco, se dan otros granos. | It comes down to what grows where: the south gets plenty of rain, which suits rice. The north is drier, which suits other grains. |
+| 这 跟 各地 的 粮食 有=tiene/has 关系 ： 南方 雨 多=mucho/much ， 适合 种2 大米 ； 北方 干2 ， 适合 种2 别的 。 | Tiene que ver con lo que se cultiva: en el sur llueve mucho y se da el arroz; en el norte, más seco, se dan otros granos. | It comes down to what grows where: the south gets plenty of rain, which suits rice. The north is drier, which suits other grains. |
 | 我 有=tengo/have 一=un/a 个 上海 朋友 ， 他 吃·了=completado/completed 三 个 馒头 ， 还=todavía/still 觉得 没 吃 饭 。 | Tengo un amigo de Shanghái que se comió tres panes al vapor y seguía sintiendo que no había comido. | I have a friend from Shanghai who ate three steamed buns and still felt he hadn’t had a meal. |
 | 而 我=mi/my 的 北京 房东 觉得 ， 过节 不 吃 饺子 ， 就=entonces/then 不 算=contar_como/count 过节 。 | En cambio, mi casera de Beijing opina que una fiesta sin empanadillas no es fiesta. | My landlady in Beijing, on the other hand, believes that a holiday without dumplings isn’t a holiday. |
 | 现在 米=arroz/rice 和 面条儿 哪儿=dondequiera/anywhere 都=cualquier_parte/anywhere 能=puede/can 买·到=lograr/manage ， 可是 小时候 的 味道 ， 谁 也=ni/ever 忘 不 了2=poder/able 。 | Hoy el arroz y los fideos se consiguen en todas partes, pero nadie olvida los sabores de su infancia. | Nowadays you can buy rice and noodles anywhere, but no one ever forgets the tastes of childhood. |

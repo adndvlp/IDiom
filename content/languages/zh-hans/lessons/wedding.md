@@ -82,7 +82,7 @@ There’s a pair of words for every occasion: 夫妇 in the news, 丈夫 and 妻
 | 这 对=pareja/pair [夫妇/新人/嘉宾] 结婚 六·十 年=años/years 了 。 | Este matrimonio lleva sesenta años casado. | This couple has been married for sixty years. |
 | 老公 ， 家=casa/home 里=en/in 没有=no_haber/there_is_no 盐 了 ， 你 下班 买 一点儿=un_poco/a_bit 。 | Amor, ya no hay sal. Compra un poco al salir del trabajo. | Honey, we’re out of salt. Get some on your way home from work. |
 | 我=mi/my 老婆 做饭 ， 我 洗 碗 。 | Mi mujer cocina y yo lavo los platos. | My wife cooks, and I do the dishes. |
-| 那 对=pareja/pair 老 夫妇 每 天=día/day 晚上 都=siempre/always 手 拉·着 手 散步 。 | Ese matrimonio mayor pasea de la mano todas las noches. | That old couple goes for a walk hand in hand every evening. |
+| 那 对=pareja/pair 老 夫妇 每 天=día/day 晚上 都=siempre/always 手 拉=tomar/hold·着 手 散步 。 | Ese matrimonio mayor pasea de la mano todas las noches. | That old couple goes for a walk hand in hand every evening. |
 | 她=su/her 老公 不 会=sabe/can 做 饭 ， 但是 会=sabe/can 洗 碗 。 | Su esposo no sabe cocinar, pero sí lavar los platos. | Her husband can’t cook, but he can wash the dishes. |
 
 ## rule on-the-invitation

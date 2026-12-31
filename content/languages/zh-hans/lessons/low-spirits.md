@@ -210,7 +210,7 @@ It’s to not give something the attention it deserves: your health, a child, a 
 
 | text | es | en |
 | --- | --- | --- |
-| 工作 再=por_más/however 忙 ， 也=ni/even 不 能=puede/can [忽视/恢复/节省] 健康=salud/health 。 | Por mucho trabajo que haya, no se puede descuidar la salud. | However busy work gets, you can’t neglect your health. |
+| 工作=trabajo/work 再=por_más/however 忙 ， 也=ni/even 不 能=puede/can [忽视/恢复/节省] 健康=salud/health 。 | Por mucho trabajo que haya, no se puede descuidar la salud. | However busy work gets, you can’t neglect your health. |
 | 我们 常常 忽视 离 自己 最 近 的 人 。 | A menudo descuidamos a quienes tenemos más cerca. | We often neglect the people closest to us. |
 
 ## rule once-upon-a-time
@@ -246,7 +246,7 @@ Repeat the verb around 什么 to scold or say “enough!”: 哭什么哭, 笑�
 
 | text | es | en |
 | --- | --- | --- |
-| 笑=reírse/laugh 什么 笑 ？ 你 也 摔=caerse/fall·过 ！ | ¿De qué te ríes? ¡Tú también te has caído! | What are you laughing at? You’ve fallen over too! |
+| 笑=reírse/laugh 什么 笑=reírse/laugh ？ 你 也 摔=caerse/fall·过 ！ | ¿De qué te ríes? ¡Tú también te has caído! | What are you laughing at? You’ve fallen over too! |
 | 急=apurarse/hurry 什么 急=apurarse/hurry ， 电影 八 点 才 开始 。 | ¿Cuál es la prisa? La película empieza hasta las ocho. | What’s the rush? The movie doesn’t start until eight. |
 
 ## dialogue the-worst-day-contest

@@ -61,7 +61,7 @@ review:
 | --- | --- | --- |
 | 这些 旧 照片 [具有/从事/催] 历史 价值 。 | Estas fotos viejas tienen valor histórico. | These old photos have historical value. |
 | 这 家=unidad/unit 企业 [拥有/等待/接收] 两·万 名 员工 。 | Esta empresa tiene veinte mil empleados. | This company has twenty thousand employees. |
-| 您 从事 什么 工作 ？ | ¿A qué se dedica usted? | What do you do for a living? |
+| 您 从事 什么 工作=trabajo/work ？ | ¿A qué se dedica usted? | What do you do for a living? |
 | 她 把 教育=educación/education 当作 自己=propio/own 的 事业 。 | Para ella, la educación es la obra de su vida. | She sees education as her life’s work. |
 | 事业 再=por_más/however 成功=tener_éxito/succeed ， 也=aun_así/still 要=hay_que/have_to 回 家=casa/home 吃 饭 。 | Por muy exitosa que sea tu carrera, hay que volver a casa a comer. | However successful your career is, you still have to go home for dinner. |
 | 这 场 会2 具有 重要 的 意义 。 | Esta reunión tiene una gran importancia. | This meeting is of great significance. |
@@ -191,6 +191,6 @@ review:
 | 内部 通知=aviso/notice ： 上=pasado/last 个 月=mes/month ， 我们=nuestro/our 公司 一共 开=tener/hold·了=completado/completed 两·百 四·十 个 会2 。 根据 调查 ， 有用 的=uno/one 不 超过 四·十 个 。 | Aviso interno: el mes pasado nuestra empresa tuvo doscientas cuarenta juntas. Según una encuesta, no más de cuarenta sirvieron para algo. | Internal notice: Last month, our company held two hundred and forty meetings. According to a survey, no more than forty of them were useful. |
 | 为了 确保 大家 有=tiene/has 时间 工作 ， 公司 制订=elaborar/draw_up 了=completado/completed 新 规定 ： | Para garantizar que todos tengan tiempo de trabajar, la empresa ha elaborado nuevas reglas: | To make sure everyone has time to work, the company has drawn up some new rules: |
 | 一 、 每 个 会2 不 能=puede/can 超过 二·十 分钟=minutos/minutes 。 超出 的 时间 ， 大家 站2·着 开=tener/hold 。 | 1. Ninguna junta durará más de veinte minutos. Si se pasa, el resto se hace de pie. | 1. No meeting may last more than twenty minutes. Any extra time is spent standing up. |
-| 二 、 等待 迟到 的 人=personas/people ， 最 多=muchos/many 三 分钟=minutos/minutes 。 经理 也 一样 。 | 2. A quien llegue tarde se le espera tres minutos como máximo, gerentes incluidos. | 2. Latecomers will be waited for three minutes at most. That includes managers. |
+| 二 、 等待 迟到 的 人=personas/people ， 最 多=mucho/much 三 分钟=minutos/minutes 。 经理 也 一样 。 | 2. A quien llegue tarde se le espera tres minutos como máximo, gerentes incluidos. | 2. Latecomers will be waited for three minutes at most. That includes managers. |
 | 三 、 会2 后=después/after 没有=no/not 确定=definir/decide 谁 做 什么 ， 等于 没 开=tener/hold 。 | 3. Si al terminar no quedó definido quién hace qué, es como si no hubiera habido junta. | 3. If nobody knows who’s doing what by the end, it’s as if the meeting never happened. |
 | 关于 这个 通知=aviso/notice ， 我们 本来 想 开=tener/hold 一=un/a 个 会2 。 后来 没有=no/not 开=tener/hold 。 | Para hablar de este aviso pensábamos hacer una junta. Al final, no la hicimos. | We were going to hold a meeting about this notice. In the end, we didn’t. |

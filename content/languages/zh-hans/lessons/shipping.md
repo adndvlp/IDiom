@@ -139,7 +139,7 @@ At 海关 they check what goes in and out. 手续 are the steps and papers you n
 | --- | --- | --- |
 | 这 瓶 酒 要=hay_que/have_to 在=en/at [海关/邮局/站台] 交=pagar/pay 税 。 | Por esta botella hay que pagar impuestos en la aduana. | You have to pay duty on this bottle at customs. |
 | 住院 [手续/包装/重量] 办·好=listo/done 了 吗 ？ | ¿Ya está listo el trámite de ingreso al hospital? | Have you done the paperwork for the hospital admission? |
-| 他 买 得 太 多=muchos/many ， 交=pagar/pay 的 税 比 机票 还=aún/even 贵 。 | Compró tanto que pagó más de impuestos que de boleto de avión. | He bought so much that the tax cost more than his plane ticket. |
+| 他 买 得 太 多=mucho/much ， 交=pagar/pay 的 税 比 机票 还=aún/even 贵 。 | Compró tanto que pagó más de impuestos que de boleto de avión. | He bought so much that the tax cost more than his plane ticket. |
 
 ## rule wrapping-it-up
 
@@ -175,7 +175,7 @@ It’s to wrap and also the wrapping. It matters a lot with gifts: a nice packag
 | text | es | en |
 | --- | --- | --- |
 | 这 张2 表=tabla/chart 有=hay/there_is 三 个 地方 你 忘·了=completado/completed [填/运/称2] 。 | Se te olvidó llenar tres partes de este formulario. | You’ve missed three parts of this form. |
-| 老师 让=pedir/ask 我们 用=con/with 学·过 的 词 填 空=huecos/blanks 。 | La maestra nos pidió llenar los espacios con palabras que ya vimos. | The teacher had us fill in the blanks with words we’d learned. |
+| 老师 让=pedir/ask 我们 用=con/with 学=aprender/learn·过 的 词 填 空=huecos/blanks 。 | La maestra nos pidió llenar los espacios con palabras que ya vimos. | The teacher had us fill in the blanks with words we’d learned. |
 
 ## rule horses-planes-and-pianos
 

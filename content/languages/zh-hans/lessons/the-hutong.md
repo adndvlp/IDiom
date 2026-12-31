@@ -266,7 +266,7 @@ Repeating a verb with 来 and 去 means doing something over and over, or back a
 | text | es | en |
 | --- | --- | --- |
 | 他 在=en/at 胡同 里=en/in 找·来=por_aquí/here [找/看/来]·去=por_allá/there ， 还是=aun_así/still 没 找·到=lograr/manage 那 家=unidad/unit 饭馆 。 | Buscó y buscó por el callejón, pero no encontró aquel restaurante. | He looked all over the hutong but still couldn’t find that restaurant. |
-| 我 想=pensar/think·来=una_vez/over 想=pensar/think·去=y_otra/and_over ， 觉得 还是=aun_así/still 住·在=en/at 这儿 最 好=bueno/good 。 | Le di muchas vueltas y creo que lo mejor es seguir viviendo aquí. | I’ve thought it over and over, and I think staying here is best. |
+| 我 想=pensar/think·来=una_vez/over 想=pensar/think·去=y_otra/and_over ， 觉得 还是=mejor/better 住·在=en/at 这儿 最 好=bueno/good 。 | Le di muchas vueltas y creo que lo mejor es seguir viviendo aquí. | I’ve thought it over and over, and I think staying here is best. |
 
 ## rule to-follow
 
@@ -283,7 +283,7 @@ Besides “with,” 跟 means to follow: 跟我来, “come with me.” With 着
 
 | text | es | en |
 | --- | --- | --- |
-| 路 不 好=fácil/easy 走 ， 你 [跟/让/向]=seguir/follow 着 我 。 | El camino es malo, sígueme de cerca. | The path is rough. Stay right behind me. |
+| 路 不 好=fácil/easy 走=avanzar/travel ， 你 [跟/让/向]=seguir/follow 着 我 。 | El camino es malo, sígueme de cerca. | The path is rough. Stay right behind me. |
 | 他 走·到=hasta/to 哪儿 ， 那 只 小 狗 就=entonces/then 跟=seguir/follow·到=hasta/to 哪儿 。 | Adonde va él, va el perrito detrás. | Wherever he goes, the little dog follows. |
 
 ## dialogue where-the-car-stops

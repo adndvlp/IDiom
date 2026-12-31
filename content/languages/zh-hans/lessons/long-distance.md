@@ -285,7 +285,7 @@ In conversation, 可 before the verb gives your words weight: it warns, insists 
 | text | es | en |
 | --- | --- | --- |
 | 现在 坐 高铁 四 个 小时 的 路 ， 以前 要=hay_que/have_to 坐 十·五 个 小时 。 | El trayecto que hoy se hace en cuatro horas en alta velocidad antes tomaba quince. | A trip that now takes four hours by high-speed rail used to take fifteen. |
-| 小时候 ， 我 每 年 春节 都=siempre/always 坐 那=esa/that 趟 慢=lento/slow 车 回 老家 。 | De niño lo tomaba cada Año Nuevo para volver al pueblo de mis papás. | As a child, I took that slow train back to our hometown every Spring Festival. |
+| 小时候 ， 我 每 年 春节 都=siempre/always 坐 那=esa/that 趟 慢=lento/slow 车=tren/train 回 老家 。 | De niño lo tomaba cada Año Nuevo para volver al pueblo de mis papás. | As a child, I took that slow train back to our hometown every Spring Festival. |
 | 车厢 里=en/in ， 吃 的=que/who 吃 ， 睡 的=que/who 睡 ， 陌生 人 一会儿=enseguida/soon 就=ya/already 变成·了=completado/completed 熟人 。 | En el vagón unos comían, otros dormían, y al rato los desconocidos ya eran conocidos. | In the car, some ate and some slept, and before long strangers were old friends. |
 | 有=hay/there_is 一=un/a 年 ， 对面=de_enfrente/across 的 奶奶 给·了=completado/completed 我 一=un/a 个 鸡蛋 ， 一路 给=a/to 我 讲=contar/tell 她=su/her 孙子 的 故事 。 | Un año, la señora de enfrente me regaló un huevo cocido y me fue contando todo el camino las historias de su nieto. | One year, the old lady across from me gave me a boiled egg and told me stories about her grandson the whole way. |
 | 到 站=estación/station 时 ， 她 又 给·了=completado/completed 我 三 个 ：“ 你 比 他 瘦 ， 多=más/more 吃 。 ” | Al llegar me dio otros tres: «Estás más flaco que él, come más». | When we arrived, she gave me three more. “You’re thinner than he is. Eat up.” |

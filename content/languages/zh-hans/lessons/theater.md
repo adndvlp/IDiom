@@ -83,7 +83,7 @@ A whole clause can follow 得 to say how far something goes: 激动得说不出�
 | text | es | en |
 | --- | --- | --- |
 | 她 高兴 得 忘 了=completado/completed 自己 在=en/in 哪儿 。 | Estaba tan contenta que se le olvidó dónde estaba. | She was so happy she forgot where she was. |
-| 外面 吵 得 我 一=un/one 个 字 都=ni/even 看 不 进去=concentrarse/take_in 。 | Hay tanto ruido afuera que no logro leer ni una palabra. | It’s so noisy outside that I can’t take in a single word. |
+| 外面 吵 得 我 一=un/one 个 字 都=ni/even 看=leer/read 不 进去=concentrarse/take_in 。 | Hay tanto ruido afuera que no logro leer ni una palabra. | It’s so noisy outside that I can’t take in a single word. |
 | 孩子 困 得 站2·着 就=entonces/then 睡·着2=dormido/asleep 了 。 | El niño tenía tanto sueño que se durmió de pie. | The boy was so sleepy he fell asleep standing up. |
 
 ## rule waves-and-fans
@@ -182,7 +182,7 @@ For reviewing a show: 形容 looks for the right words, 称赞 praises, 展现 l
 | mali | 张 爷爷 ， 舞台 上=en/on 只2 有=hay/there_is 一=un/a 张2 桌子 、 两 把=unidad/unit 椅子 。 别的 呢 ？ | Abuelo Zhang, en el escenario solo hay una mesa y dos sillas. ¿Y lo demás? | Grandpa Zhang, there’s only a table and two chairs on stage. Where’s everything else? |
 | zhang | 别的 在=en/in 你=tu/your 的 想象 里=en/in 。 这 就是=es_justo/is_just 京剧 的 特点 。 你 看=mira/look ， 他 在=está/is 做 什么 ？ | Lo demás está en tu imaginación. Así es la ópera de Beijing. Mira, ¿qué está haciendo ese? | Everything else is in your imagination. That’s Beijing opera for you. Look, what’s he doing? |
 | mali | 他 挥·着 手 ， 从 左边 走 到=hasta/to 右边 ， 又 走 回来 了 。 | Agita la mano, camina de izquierda a derecha y regresa. | He’s waving his arm. He walked from left to right and back again. |
-| zhang | 他 骑·着 马 ， 已经 走·了=completado/completed 一·千 公里 ！ | ¡Va a caballo y ya recorrió mil kilómetros! | He’s on horseback, and he’s already ridden a thousand kilometers! |
+| zhang | 他 骑·着 马 ， 已经 走=recorrer/travel·了=completado/completed 一·千 公里 ！ | ¡Va a caballo y ya recorrió mil kilómetros! | He’s on horseback, and he’s already ridden a thousand kilometers! |
 | mali | 那=entonces/then 鼻子 上=en/on 有=tiene/has 一=un/one 块=trozo/piece 白色 的 那 位 呢 ？ 他 有点儿 丑 。 | ¿Y el de la mancha blanca en la nariz? Es un poco feo. | And the one with the white patch on his nose? He’s a bit ugly. |
 | zhang | 这 种 角色 就=entonces/then 叫 “ 丑 ” 。 其实 ， 演=hacer_de/play 丑 的 往往 是=es/is 最 受=ser/be 欢迎=popular/popular 的 演员 。 | Ese tipo de papel se llama justamente chou, «feo». Y suele hacerlo el actor más querido. | That kind of role is actually called chou, “ugly.” And the actor who plays it is often the audience’s favorite. |
 | mali | 您 不 说=decir/say ， 我 还=todavía/still 以为 他 走=ir/go 错=mal/wrong 地方 了 ！ | ¡Si no me lo dice, creo que se equivocó de lugar! | If you hadn’t told me, I’d have thought he’d wandered onto the wrong stage! |

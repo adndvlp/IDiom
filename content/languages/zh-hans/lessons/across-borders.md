@@ -59,7 +59,7 @@ This is how the news sounds: 前来访问 is 来 in formal dress. 总统 is the 
 | text | es | en |
 | --- | --- | --- |
 | 总统 下=próximo/next 个 月 将 [访问/展开/印刷] 三 个 国家 。 | El presidente visitará tres países el mes próximo. | The president will visit three countries next month. |
-| 欢迎 各位 前来 参观 。 | Sean todos bienvenidos a nuestra exposición. | We welcome you all to our exhibition. |
+| 欢迎=bienvenido/welcome 各位 前来 参观 。 | Sean todos bienvenidos a nuestra exposición. | We welcome you all to our exhibition. |
 | 主席 发表=pronunciar/deliver·了=completado/completed 重要 讲话 。 | El presidente pronunció un importante discurso. | The chair gave an important speech. |
 | 这 是=es/is 一=un/a 场 中外 学生 都 能=puede/can 参加 的 比赛=competencia/competition 。 | Es un concurso abierto a estudiantes chinos y extranjeros. | The competition is open to both Chinese and international students. |
 | 大会 主席 刚 要=ir_a/going_to 讲话 ， 门口 进来 一=un/a 只 猫 。 | El presidente de la asamblea iba a hablar cuando entró un gato por la puerta. | The chair was just about to speak when a cat walked in through the door. |

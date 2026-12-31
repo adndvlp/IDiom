@@ -296,7 +296,7 @@ As a noun, 条 is a strip, and also a slip of paper with a message: 便条, 字�
 | neighbor | 哪=cuál/which 国 人 ？ 多=cuánto/how 大=mayor/old 了 ？ 结婚 了 没有=o_no/or_not ？ | ¿De qué país? ¿Cuántos años tienes? ¿Estás casado? | Where are you from? How old are you? Are you married? |
 | ali | 埃及 人 ， 二·十·六 岁 ， 还=todavía/still 没 。 | Soy de Egipto, tengo veintiséis y todavía no. | I’m from Egypt, I’m twenty-six, and no, not yet. |
 | neighbor | 学 什么 的=énfasis/emphasis ？ 将来=en_el_futuro/in_the_future 好=fácil/easy 找 工作=trabajo/work 吗 ？ | ¿Qué estudias? ¿Se consigue trabajo con eso? | What are you studying? Will you be able to find a job? |
-| ali | 学=aprender/learn 拍=grabar/film 电影 。 工作 …… 不 太 好=fácil/easy 找 。 | Cine. Trabajo… no se consigue fácil. | Filmmaking. Jobs… aren’t so easy to find. |
+| ali | 学=aprender/learn 拍=grabar/film 电影 。 工作=trabajo/job …… 不 太 好=fácil/easy 找 。 | Cine. Trabajo… no se consigue fácil. | Filmmaking. Jobs… aren’t so easy to find. |
 | neighbor | 没事 ！ 我 认识 的 人 多=muchos/many ， 帮 你 打听 打听 。 | ¡No te preocupes! Conozco a mucha gente, yo te averiguo. | Don’t worry! I know a lot of people. I’ll ask around for you. |
 | ali | 谢谢 大妈 ， 您 真 热心 ！ | ¡Gracias, señora! ¡Qué amable! | Thank you, ma’am! You’re so helpful! |
 | neighbor | 什么=nada_de/none_of 谢谢 不 谢谢 的=énfasis/emphasis ！ 对=por_cierto/by_the_way 了 ， 你 一=un/a 个 月 房租 多少 钱 呀=énfasis/emphasis ？ | ¡Qué gracias ni qué nada! Oye, ¿y cuánto pagas de renta al mes? | Don’t mention it! By the way, how much rent do you pay? |

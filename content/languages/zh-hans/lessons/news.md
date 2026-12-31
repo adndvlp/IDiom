@@ -61,7 +61,7 @@ A reporter 采访 someone, interviews them, and then 报道 it, reports it as ne
 | --- | --- | --- |
 | 电视台 想 [采访/承认/代替] 我=mi/my 奶奶 。 | Un canal de televisión quiere entrevistar a mi abuela. | A TV station wants to interview my grandmother. |
 | 很 多=muchos/many 媒体 都 报道 了=completado/completed 这 件=unidad/unit 事 。 | Muchos medios dieron la noticia. | A lot of media outlets covered the story. |
-| 这 篇 报道=reportaje/article 写 得 真 好=bueno/good ， 记者 是=es/is 谁 ？ | Qué bien escrito está este reportaje, ¿quién es el periodista? | This article’s really well written. Who’s the reporter? |
+| 这 篇 报道=reportaje/article 写 得 真 好=bien/well ， 记者 是=es/is 谁 ？ | Qué bien escrito está este reportaje, ¿quién es el periodista? | This article’s really well written. Who’s the reporter? |
 
 ## rule making-it-public
 

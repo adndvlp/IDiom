@@ -170,7 +170,7 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 他 对=a/to 工作=trabajo/work 的 态度 [转变/奋斗/依靠] 了=completado/completed 很 多=muchos/many 。 | Su actitud hacia el trabajo cambió mucho. | His attitude toward work has changed a lot. |
+| 他 对=a/to 工作=trabajo/work 的 态度 [转变/奋斗/依靠] 了=completado/completed 很 多=mucho/much 。 | Su actitud hacia el trabajo cambió mucho. | His attitude toward work has changed a lot. |
 | 正如 老师 所=lo_que/what 说=decir/say ， 错误 也 是=es/is 一=un/a 种 学习 。 | Tal como dice la maestra, equivocarse también es aprender. | Just as our teacher says, making mistakes is a way of learning too. |
 | 从 学生 到=hasta/to 老师 ， 这 种 转变=cambio/change 不 容易 。 | Pasar de alumno a maestro no es un cambio fácil. | Going from student to teacher is not an easy change. |
 
@@ -229,7 +229,7 @@ Another way to compare, very short and with no 比: A + adjective + B + amount. 
 | text | es | en |
 | --- | --- | --- |
 | 一=un/a 家=unidad/unit 网站 做 了=completado/completed 一=un/a 个 调查 ：“ 你 是=énfasis/emphasis 什么 时候 觉得 自己 成熟 了=completado/completed 的=énfasis/emphasis ？ ” 正如 大家 想=pensar/think·到=lograr/manage 的=énfasis/emphasis ， 答案 都=todo/all 不 是=es/is “ 十·八 岁 ” 。 | Un sitio web hizo una encuesta: «¿En qué momento sentiste que ya eras adulto?». Como era de esperar, nadie respondió «a los dieciocho». | A website ran a survey: “When did you feel you’d grown up?” Just as you’d expect, nobody answered, “When I turned eighteen.” |
-| 有=tiene/has 人=gente/people 说=decir/say ：“ 是=es/is 第-一=primera/first 次 自己=solo/by_oneself 去 医院 看病 的 时候 。 没有=no_hay/there_isn’t 人=gente/people 问 我 疼 不 疼 ， 我 就=entonces/then 问 自己 。 ” | Uno contestó: «La primera vez que fui solo al médico. Nadie me preguntó si me dolía, así que me lo pregunté yo». | One person said, “The first time I went to the hospital on my own. No one asked me if it hurt, so I asked myself.” |
-| 有=tiene/has 人=gente/people 说=decir/say ：“ 是=es/is 发现 父母 也 会=futuro/will 错=equivocarse/be_wrong 、 也 会=futuro/will 怕 的 时候 。 ” | Otro: «Cuando descubrí que mis papás también se equivocan y también tienen miedo». | Another: “When I found out my parents could be wrong, and scared, too.” |
+| 有=hay/there_is 人=gente/people 说=decir/say ：“ 是=es/is 第-一=primera/first 次 自己=solo/by_oneself 去 医院 看病 的 时候 。 没有=no_hay/there_isn’t 人=gente/people 问 我 疼 不 疼 ， 我 就=entonces/then 问 自己 。 ” | Uno contestó: «La primera vez que fui solo al médico. Nadie me preguntó si me dolía, así que me lo pregunté yo». | One person said, “The first time I went to the hospital on my own. No one asked me if it hurt, so I asked myself.” |
+| 有=hay/there_is 人=gente/people 说=decir/say ：“ 是=es/is 发现 父母 也 会=futuro/will 错=equivocarse/be_wrong 、 也 会=futuro/will 怕 的 时候 。 ” | Otro: «Cuando descubrí que mis papás también se equivocan y también tienen miedo». | Another: “When I found out my parents could be wrong, and scared, too.” |
 | 还=además/also 有=hay/there_is 人=gente/people 说=decir/say ：“ 小时候 特别 想 要=querer/want 的 玩具 ， 如今 有=tiene/has 钱 买 了 ， 却 只2 是=es/is 摸·了=completado/completed·摸 ， 又 放·回去 了 。 ” | Y otro más: «El juguete con el que soñaba de niño, ahora que tengo dinero para comprarlo, solo lo toqué y lo volví a dejar». | And another: “The toy I dreamed of as a kid: now that I can afford it, I just touched it and put it back.” |
 | 同意 的 人=personas/people 最 多=muchos/many 的 答案 是=es/is ：“ 我 还=todavía/still 在=estoy/am 准备 。 ” 写 这 句 的 人 六·十·二 岁 。 | La respuesta con más votos fue: «Todavía me estoy preparando». La escribió alguien de sesenta y dos años. | The answer with the most likes was “I’m still getting ready.” It was written by someone who’s sixty-two. |

@@ -154,7 +154,7 @@ A negotiation has 双方, two sides, who try to 达成一致. 具体 asks for de
 
 | text | es | en |
 | --- | --- | --- |
-| 各位 商人 朋友 ： 欢迎 参加 本2 市 第-十=décima/tenth 届=edición/edition 国际 商业=comercial/business 大会 。 | Estimados comerciantes: sean bienvenidos al décimo Congreso Internacional de Comercio de nuestra ciudad. | Dear exhibitors, welcome to our city’s Tenth International Business Convention. |
+| 各位 商人 朋友 ： 欢迎=bienvenido/welcome 参加 本2 市 第-十=décima/tenth 届=edición/edition 国际 商业=comercial/business 大会 。 | Estimados comerciantes: sean bienvenidos al décimo Congreso Internacional de Comercio de nuestra ciudad. | Dear exhibitors, welcome to our city’s Tenth International Business Convention. |
 | 今年 有=hay/there_is 三·百 家=unidad/unit 公司 参加 ， 其中 一·百 家=unidad/unit 来自 非洲 和 欧洲 。 | Este año participan trescientas empresas, de las cuales cien vienen de África y Europa. | Three hundred companies are taking part this year, a hundred of them from Africa and Europe. |
 | 每 家=unidad/unit 公司 必须 提前=con_anticipación/ahead_of_time 一=un/a 天=día/day 登记 商品 的 名称 、 数量 和 价格 。 大会 期间=durante/during 价格 如=si/if 有=hay/there_is 变动=cambio/change ， 请 马上 通知 我们 。 | Cada empresa debe registrar con un día de anticipación el nombre, la cantidad y el precio de sus productos. Si durante el congreso cambia algún precio, avísenos de inmediato. | Every company must register the name, quantity and price of its goods one day in advance. If any prices change during the convention, please notify us right away. |
 | 每 天 都=siempre/always 有=hay/there_is 大批 客人 来 参观 ， 请 至少 安排 两 个 人=personas/people 接待 。 | Todos los días vienen muchísimos visitantes; asigne al menos dos personas para atenderlos. | Large numbers of visitors come every day, so please have at least two people on hand to receive them. |

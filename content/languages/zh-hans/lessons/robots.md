@@ -81,7 +81,7 @@ A 机器 is any machine; if it looks a bit like a person or does a person’s jo
 | 是=énfasis/emphasis 谁 [发明/更新/代替] 了=completado/completed 筷子 ？ | ¿Quién inventó los palillos? | Who invented chopsticks? |
 | 这 件 衣服 是=énfasis/emphasis 我 自己 设计 的=énfasis/emphasis 。 | Esta prenda la diseñé yo. | I designed this piece myself. |
 | 医院 正在 研制 一=un/a 种 新 药 。 | El hospital está desarrollando un nuevo medicamento. | The hospital is developing a new medicine. |
-| 公司 每 年 投入 很 多=muchos/many 资金 研发 新 产品 。 | La empresa invierte cada año muchos fondos en desarrollar productos nuevos. | Every year the company puts a lot of money into developing new products. |
+| 公司 每 年 投入 很 多=mucho/much 资金 研发 新 产品 。 | La empresa invierte cada año muchos fondos en desarrollar productos nuevos. | Every year the company puts a lot of money into developing new products. |
 | 这 种 药 从 研制 到=hasta/to 使用 ， 花·了=completado/completed 十 年=años/years 。 | Desde que se empezó a desarrollar esta medicina hasta que se usó pasaron diez años. | It took ten years for this medicine to go from development to use. |
 | 要是 没有=no_hay/there_isn’t 人=gente/people 发明 空调 ， 这 个 夏天 怎么 过2=pasar/spend ？ | Si nadie hubiera inventado el aire acondicionado, ¿cómo pasaríamos este verano? | If nobody had invented air conditioning, how would we get through this summer? |
 | 你 觉得 哪个 发明=invento/invention 对=a/to 生活 影响=influencia/influence 最 大 ？ | ¿Qué invento crees que ha influido más en la vida? | Which invention do you think has had the biggest impact on our lives? |

@@ -256,11 +256,11 @@ It introduces the conclusion you draw from what’s just been said, and it opens
 | text | es | en |
 | --- | --- | --- |
 | 有=hay/there_is 一=un/a 位 女士 说=decir/say ， 她 能=puede/can 喝 出=distinguir/tell 杯子=taza/cup 里=en/in 先 放 的=que/that 是=es/is 茶 还是=o/or 牛奶 。 | Una señora decía que, al probar una taza, sabía si primero le habían puesto el té o la leche. | A lady claimed she could taste whether the tea or the milk had gone into the cup first. |
-| 大家 都 笑 ， 只2 有=hay/there_is 一=un/a 位 研究 人员 很 认真 ： “ 我们 做 个 实验 吧 。 ” | Todos se rieron, menos un investigador: «Hagamos un experimento». | Everyone laughed except one researcher. “Let’s do an experiment,” he said. |
+| 大家 都 笑=reírse/laugh ， 只2 有=hay/there_is 一=un/a 位 研究 人员 很 认真 ： “ 我们 做 个 实验 吧 。 ” | Todos se rieron, menos un investigador: «Hagamos un experimento». | Everyone laughed except one researcher. “Let’s do an experiment,” he said. |
 | 他 准备 了=completado/completed 八 杯=taza/cup 奶茶 ， 四 杯=taza/cup 先 放 茶 ， 四 杯=taza/cup 先 放 牛奶 ， 顺序 完全 弄 乱 。 | Preparó ocho tazas, cuatro con el té primero y cuatro con la leche primero, y las revolvió. | He prepared eight cups, four with the tea first and four with the milk first, and mixed up the order. |
 | 女士 一=un/a 杯=taza/cup 一=un/a 杯=taza/cup 地 尝 ， 他 一=un/a 杯=taza/cup 一=un/a 杯=taza/cup 地 记录 。 | Ella las fue probando una por una y él fue anotando. | She tasted them one by one, and he wrote down each answer. |
 | 听说 ， 八 杯=taza/cup 她 全=todo/all 说=decir/say 对=bien/right 了 。 | Cuentan que acertó las ocho. | The story goes that she got all eight right. |
-| 后来 ， 这 杯=taza/cup 茶 被 写 进·了=completado/completed 统计 学=ciencia/science 的 书 里=en/in 。 | Aquella taza de té acabó en los libros de estadística. | That cup of tea ended up in the statistics textbooks. |
+| 后来 ， 这 杯=taza/cup 茶 被 写 进=dentro_de/into·了=completado/completed 统计 学=ciencia/science 的 书 里=en/in 。 | Aquella taza de té acabó en los libros de estadística. | That cup of tea ended up in the statistics textbooks. |
 | 可见 ， 别人 觉得 好笑 的 问题 ， 也 值得 测试 一下 。 | Se ve que hasta las preguntas que dan risa merecen ponerse a prueba. | It just goes to show that even a question people laugh at is worth testing. |
 
 ## text lab-rules

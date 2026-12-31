@@ -101,7 +101,7 @@ Your dad’s parents are 爷爷 and 奶奶. Your mom’s are 外公 and 外婆 i
 
 | text | es | en |
 | --- | --- | --- |
-| 妈妈 为 这 个 家=familia/family [付出/看望/想念] 了=completado/completed 很 多=muchos/many 。 | Mamá ha dado mucho por esta familia. | Mom has given so much for this family. |
+| 妈妈 为 这 个 家=familia/family [付出/看望/想念] 了=completado/completed 很 多=mucho/much 。 | Mamá ha dado mucho por esta familia. | Mom has given so much for this family. |
 | 我们=nuestra/our 家=casa/home 的 家务 ， 谁 有=tiene/has 空 谁 做 。 | En nuestra casa, los quehaceres los hace quien tenga tiempo. | In our house, whoever’s free does the housework. |
 | 照顾 父母 是=es/is 子女 的 义务 。 | Cuidar a los padres es obligación de los hijos. | It’s children’s duty to look after their parents. |
 | 周末 他 去 村 里=en/in 义务=sin_cobrar/for_free 教 数学 。 | Los fines de semana va a una aldea a enseñar matemáticas sin cobrar. | On weekends he goes to a village to teach math for free. |
@@ -207,7 +207,7 @@ Two nouns and not a word to spare: without A, there’d be no B. It’s the form
 | text | es | en |
 | --- | --- | --- |
 | 我=mi/my 姥姥 会=sabe/can 做 一·百 种 菜=platos/dishes ， 可是 从来=nunca/never 不 写 下来=para_guardarlo/down 。 去年 夏天 ， 我 带·着 本子 去 看望 她 ， 想 把 做法 都=todo/all 记=anotar/note 下来=para_guardarlo/down 。 | Mi abuela sabe hacer cien platillos, pero nunca los ha escrito. El verano pasado fui a verla con un cuaderno para anotarlos todos. | My grandma can make a hundred dishes but has never written any of them down. Last summer, I went to visit her with a notebook to get them all on paper. |
-| “ 盐 放 多少 ？ ” “ 一点儿 。 ” “ 一点儿 是=es/is 多少 ？ ” “ 比 很 多=muchos/many 少=menos/less ， 比 没有=no_hay/there_isn’t 多=más/more 。 ” | «¿Cuánta sal?» «Un poquito.» «¿Y cuánto es un poquito?» «Menos que mucha y más que nada.» | “How much salt?” “A little.” “How much is a little?” “Less than a lot, more than none.” |
+| “ 盐 放 多少 ？ ” “ 一点儿 。 ” “ 一点儿 是=es/is 多少 ？ ” “ 比 很 多=mucho/much 少=menos/less ， 比 没有=no_hay/there_isn’t 多=más/more 。 ” | «¿Cuánta sal?» «Un poquito.» «¿Y cuánto es un poquito?» «Menos que mucha y más que nada.» | “How much salt?” “A little.” “How much is a little?” “Less than a lot, more than none.” |
 | “ 那=entonces/then 煮 多=cuánto/how 长 时间 ？ ” “ 煮 到=hasta/to 你=tu/your 姥爷 进 门 。 ” | «¿Y cuánto tiempo se deja hervir?» «Hasta que tu abuelo entre por la puerta.» | “And how long do you boil it?” “Until your grandpa walks in the door.” |
 | 姥爷 去世 已经 十 年=años/years 了 。 我们 俩 都=los_dos/both 没 说话 ， 只2 有=hay/there_is 锅 里=en/in 的 声音 。 | Mi abuelo murió hace diez años. Las dos nos quedamos calladas; solo se oía la olla. | Grandpa’s been gone ten years. Neither of us spoke. There was only the sound of the pot. |
 | 后来 ， 我 在=en/at 本子 上=en/on 写 ： 盐 ， 够 了=completado/completed 就=entonces/then 行 ； 时间 ， 煮 到=hasta/to 你 想念 的 人 进 门 。 | Después escribí en el cuaderno: «Sal, la que haga falta. Tiempo: hasta que llegue la persona que extrañas». | Later, I wrote in the notebook: “Salt: enough. Time: until the person you miss walks in.” |
@@ -219,7 +219,7 @@ Two nouns and not a word to spare: without A, there’d be no B. It’s the form
 
 | text | es | en |
 | --- | --- | --- |
-| 有=tiene/has 人=gente/people 在=en/at 网上 出=poner/set 了=completado/completed 一 道 数学 题 ： 父母 六·十 岁 ， 住·在=en/at 故乡 ； 儿女 在=en/in 大 城市 工作 ， 每 年 回 家=casa/home 一=un/a 次 ， 住=quedarse/stay 五 天=días/days 。 | Alguien publicó en internet un problema de matemáticas. Los padres tienen sesenta años y viven en el pueblo; los hijos trabajan en la ciudad y van una vez al año, cinco días. | Someone posted a math problem online. The parents are sixty and live back home. The children work in a big city and go home once a year, for five days. |
+| 有=hay/there_is 人=gente/people 在=en/at 网上 出=poner/set 了=completado/completed 一 道 数学 题 ： 父母 六·十 岁 ， 住·在=en/at 故乡 ； 儿女 在=en/in 大 城市 工作 ， 每 年 回 家=casa/home 一=un/a 次 ， 住=quedarse/stay 五 天=días/days 。 | Alguien publicó en internet un problema de matemáticas. Los padres tienen sesenta años y viven en el pueblo; los hijos trabajan en la ciudad y van una vez al año, cinco días. | Someone posted a math problem online. The parents are sixty and live back home. The children work in a big city and go home once a year, for five days. |
 | 如果 父母 能=puede/can 活=vivir/live 到=hasta/to 八·十·五 岁 ， 一共 还=todavía/still 能=puede/can 见=ver/see 多少 天=días/days ？ 答案 是=es/is 一·百·二·十·五 天=días/days 。 | Si los padres llegan a los ochenta y cinco, ¿cuántos días les quedan juntos en total? La respuesta es ciento veinticinco. | If the parents live to eighty-five, how many days do they have left together? The answer is a hundred and twenty-five. |
 | 很 多=muchos/many 人=gente/people 看·了=completado/completed 都 说=decir/say ： 以前 觉得 还=todavía/still 有=hay/there_is 几=unos/a_few 十 年=años/years ， 没 想=pensar/think·到=lograr/manage 只2 剩=quedar/remain 四 个 月=meses/months 。 | Mucha gente, al verlo, dijo lo mismo: «Creía que nos quedaban décadas, y resulta que son cuatro meses». | A lot of people had the same reaction: “I thought we had decades left. I never imagined it was only four months.” |
 | 按照 中国 的 法律 ， 子女 有=tiene/has 义务 照顾 父母 ， 也 应该 常 回 家=casa/home 看望 。 | Según la ley china, los hijos tienen la obligación de cuidar a sus padres y también deben ir a verlos a menudo. | Under Chinese law, children have a duty to care for their parents and should visit them often, too. |

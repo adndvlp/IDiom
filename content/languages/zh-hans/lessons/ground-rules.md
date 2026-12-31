@@ -247,7 +247,7 @@ In conversation, 让 and 叫 can stand in for 被, but you have to say who did i
 
 | text | es | en |
 | --- | --- | --- |
-| 我=mi/my 的 鱼=pez/fish [让/向/对] 猫 给=énfasis/emphasis 吃 了 ！ | ¡El gato se comió mi pescado! | The cat ate my fish! |
+| 我=mi/my 的 鱼=pez/fish [让/向/对]=por/by 猫 给=énfasis/emphasis 吃 了 ！ | ¡El gato se comió mi pescado! | The cat ate my fish! |
 | 杯子 被 他 给=énfasis/emphasis 打=golpear/hit 破=romperse/break 了 ， 他 还=encima/even 说=decir/say 是=es/is 风 。 | Rompió el vaso y encima dice que fue el viento. | He broke the glass, and then he said it was the wind. |
 
 ## dialogue six-rules-for-one-camera

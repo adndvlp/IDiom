@@ -59,7 +59,7 @@ In speech, it’s 衣服. 服装 is clothing as an industry or a costume: 服装
 
 | text | es | en |
 | --- | --- | --- |
-| 外面 零下 五 度 ， 戴·上=puesto/on [围巾/牛仔裤/键盘] 再=luego/then 走 。 | Afuera estamos a cinco bajo cero, ponte la bufanda antes de salir. | It’s minus five outside. Put on a scarf before you go. |
+| 外面 零下 五 度 ， 戴·上=puesto/on [围巾/牛仔裤/键盘] 再=luego/then 走=irse/leave 。 | Afuera estamos a cinco bajo cero, ponte la bufanda antes de salir. | It’s minus five outside. Put on a scarf before you go. |
 | 我 又 丢 了=completado/completed 一=un/a 只=unidad/unit 手套 ， 总是 左 手 的 那 只=unidad/unit 。 | Perdí otra vez un guante, siempre el de la mano izquierda. | I’ve lost a glove again. It’s always the left one. |
 | 他 每 天 都=siempre/always 穿 牛仔裤 上班 。 | Todos los días va a trabajar con pantalón de mezclilla. | He wears jeans to work every day. |
 | 她 在=en/at 一=un/a 家=unidad/unit 服装 公司 工作 。 | Trabaja en una empresa de ropa. | She works for a clothing company. |
@@ -231,7 +231,7 @@ It’s “often” in writing and in stories. In speech, use 常常 or 经常. A
 | landlord | 他 。 他 要=ir_a/going_to 结婚 了 ， 可是 只2 有=hay/there_is 牛仔裤 。 | Para él. Se va a casar y no tiene más que pantalones de mezclilla. | He is. He’s getting married, and all he owns is jeans. |
 | clerk | 太 好=bien/great 了=énfasis/emphasis ！ 这 套=juego/set 紫 的 今年 特别 红=popular/popular ， 您 试·一·试 ？ | ¡Qué bien! Este traje morado está de moda este año, ¿se lo prueba? | How wonderful! This purple suit’s a big hit this year. Would you like to try it? |
 | liming | 我 穿·上=puesto/on 以后 ， 像=como/like 不 像=como/like 一=un/a 个 大 葡萄 ？ | ¿No parezco una uva gigante? | Don’t I look like a giant grape? |
-| landlord | 像=como/like 。 快=rápido/quickly 脱·下来 。 那=esa/that 套=juego/set 黑 的=uno/one ， 简单 ， 也 合=quedar_bien/fit 身 。 口袋 上=en/on 再 别2 一 朵 红 花2 …… | Sí. Quítatelo ya. Aquel negro es sencillo y te queda. Y con una flor roja prendida en el bolsillo… | You do. Take it off. That black one’s simple, and it fits. And with a red flower pinned to the pocket… |
+| landlord | 像=como/like 。 快=rápido/quickly 脱·下来 。 那=esa/that 套=juego/set 黑 的=uno/one ， 简单 ， 也 合=quedar_bien/fit 身 。 口袋 上=en/on 再=además/also 别2 一 朵 红 花2 …… | Sí. Quítatelo ya. Aquel negro es sencillo y te queda. Y con una flor roja prendida en el bolsillo… | You do. Take it off. That black one’s simple, and it fits. And with a red flower pinned to the pocket… |
 | liming | 阿姨 ， 您 怎么=por_qué/how_come 哭 了 ？ | Señora, ¿por qué llora? | Are you crying? |
 | landlord | 谁 哭 了 ！ 是=es/is 灯 太 亮 。 …… 小 张 ， 这 套=juego/set 打=hacer/make 几 折 ？ | ¡Quién llora! Es la luz, que está muy fuerte. …Oiga, ¿este traje tiene descuento? | Who’s crying? It’s these bright lights. …Young man, is there a discount on this suit? |
 
@@ -259,4 +259,4 @@ It’s “often” in writing and in stories. In speech, use 常常 or 经常. A
 | 在=en/at 中国 ， 红 是=es/is 高兴 的 颜色 ： 过2=celebrar/celebrate 春节 、 结婚 、 送=regalar/give 礼物 ， 都 离=separarse/part 不 开=separado/apart 红 。 | En China el rojo es el color de la alegría: ni el Año Nuevo, ni las bodas, ni los regalos se entienden sin él. | In China, red is the color of joy. New Year, weddings, gifts: none of them would be complete without it. |
 | 送=regalar/give 礼物 时 ， 别 用=con/with 黑色 或者 白色 的 纸 包装=envolver/wrap ： 这 两 种 颜色 让=hacer_que/make 人=gente/people 想=pensar/think·到=lograr/manage 难过 的 事 。 | No envuelvas un regalo en papel negro ni blanco: esos colores hacen pensar en cosas tristes. | Don’t wrap a gift in black or white paper: those colors make people think of sad things. |
 | 还=además/also 有=hay/there_is ， 千万 别 送=regalar/give 男人 绿色 的 帽子 。 男人 戴 这 种 帽子 ， 表示=significar/mean 他=su/his 妻子 爱·上=quedar_prendado/fall_for 了=completado/completed 别人 。 | Y nunca le regales a un hombre un sombrero verde: el que lo lleva, dicen, tiene una esposa enamorada de otro. | And never give a man a green hat. If a man wears one, it means his wife has fallen for someone else. |
-| 我 是=énfasis/emphasis 怎么 知道 的=énfasis/emphasis ？ 去年 我 送=regalar/give·了=completado/completed 老板 一=un/a 个 。 他 沉默·了=completado/completed 很 久 ， 说=decir/say ：“ 谢谢 ， 颜色 真 …… 特别 。 ” | ¿Cómo lo sé? El año pasado le regalé uno a mi jefe. Se quedó callado un buen rato y dijo: «Gracias, qué color tan… especial». | How do I know? Last year I gave one to my boss. He was silent for a long time, then said, “Thank you. What an… unusual color.” |
+| 我 是=énfasis/emphasis 怎么 知道 的=énfasis/emphasis ？ 去年 我 送=regalar/give·了=completado/completed 老板 一=un/a 个 。 他 沉默·了=completado/completed 很 久 ， 说=decir/say ：“ 谢谢 ， 颜色 真 …… 特别=especial/special 。 ” | ¿Cómo lo sé? El año pasado le regalé uno a mi jefe. Se quedó callado un buen rato y dijo: «Gracias, qué color tan… especial». | How do I know? Last year I gave one to my boss. He was silent for a long time, then said, “Thank you. What an… unusual color.” |

@@ -253,10 +253,10 @@ On its own, 超 is to overtake, 超车, or to go over an amount: 超重. In casu
 | --- | --- | --- |
 | 刘 师傅 开 出租车 三·十 年=años/years 了 ， 从来=nunca/never 不 看=mirar/look_at 手机 地图 。 | El señor Liu lleva treinta años manejando un taxi y jamás ha visto un mapa en el celular. | Mr. Liu has been driving a taxi for thirty years, and he’s never looked at a phone map. |
 | 哪=cuál/which 条 路 几=qué/what 点 堵车 ， 哪=cuál/which 个 路口 可以 绕 ， 都=todo/all 在=en/in 他=su/his 心里 。 | Qué calle se atora a qué hora y por dónde se puede dar la vuelta: todo lo trae en la cabeza. | Which street gets jammed at what time, which corner lets you go around: it’s all in his head. |
-| 有=hay/there_is 一=un/a 次 ， 一=un/a 位 乘客 不 相信 他 ， 一定=sin_falta/be_sure_to 要=necesitar/need 按=según/by 手机 地图 走 。 | Una vez, un pasajero no le creyó y se empeñó en seguir el mapa del celular. | Once, a passenger didn’t believe him and insisted on following the phone’s map. |
+| 有=hay/there_is 一=un/a 次 ， 一=un/a 位 乘客 不 相信 他 ， 一定=sin_falta/be_sure_to 要=se_empeña_en/insists_on 按=según/by 手机 地图 走=ir/go 。 | Una vez, un pasajero no le creyó y se empeñó en seguir el mapa del celular. | Once, a passenger didn’t believe him and insisted on following the phone’s map. |
 | 刘 师傅 没 说=decir/say 什么 ， 朝 左 转=doblar/turn ， 朝 右 转=doblar/turn ， 绕·了=completado/completed 半 个 小时 。 | El señor Liu no dijo nada: vuelta a la izquierda, vuelta a la derecha, media hora de rodeos. | Mr. Liu said nothing. Left turn, right turn, half an hour of detours. |
 | 最后 ， 手机 说=decir/say ：“ 您 已经 到达 目的地 。 ” 前面 是=es/is 一=un/a 条 河 。 | Al final el celular dijo: «Ha llegado a su destino». Enfrente había un río. | Finally the phone said, “You have arrived at your destination.” In front of them was a river. |
-| 刘 师傅 这 才 说=decir/say ：“ 您 要=querer/want 过2=cruzar/cross 河 ， 还是=aun_así/still 跟=seguir/follow·着 我 走 ？ ” | Hasta entonces habló el señor Liu: «¿Cruza el río o ya me hace caso?». | Only then did Mr. Liu speak. “Do you want to cross the river, or shall we go my way?” |
+| 刘 师傅 这 才 说=decir/say ：“ 您 要=querer/want 过2=cruzar/cross 河 ， 还是=o/or 跟=seguir/follow·着 我 走=ir/go ？ ” | Hasta entonces habló el señor Liu: «¿Cruza el río o ya me hace caso?». | Only then did Mr. Liu speak. “Do you want to cross the river, or shall we go my way?” |
 
 ## text electric-or-gas
 

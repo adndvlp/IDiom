@@ -134,7 +134,7 @@ It’s the opposite of 香. 臭豆腐 “stinks but tastes great”: 闻着臭�
 | text | es | en |
 | --- | --- | --- |
 | 你=tu/your 的 袜子 太 [臭/香/吵] 了=énfasis/emphasis ， 快=rápido/quickly 去 洗 ！ | Tus calcetines apestan, ¡lávalos ya! | Your socks stink. Go and wash them! |
-| 臭 豆腐 闻·着 臭 ， 吃·着 香 。 | El tofu apestoso huele mal, pero sabe rico. | Stinky tofu smells awful but tastes great. |
+| 臭 豆腐 闻·着 臭 ， 吃·着 香=sabroso/tasty 。 | El tofu apestoso huele mal, pero sabe rico. | Stinky tofu smells awful but tastes great. |
 
 ## rule along-the-river
 
@@ -279,7 +279,7 @@ In China you pay for nearly everything with one: you scan the seller’s, 扫二
 | clerk | 好=bien/OK ， 十·六 块 。 二维码 在=en/in 这儿 。 | Son dieciséis yuanes. Aquí está el código. | That’s sixteen yuan. Here’s the QR code. |
 | ali | 这 是=énfasis/emphasis 用=con/with 什么 做 的=énfasis/emphasis ？ 袜子 吗 ？ | ¿De qué está hecho esto? ¿De calcetines? | What’s this made of? Socks? |
 | dawei | 你 尝 一=un/a 口=bocado/bite 。 不 好吃 ， 我 请=invitar/invite 你 吃 一=un/a 个 月 的 雪糕 。 | Prueba un bocado. Si no te gusta, te invito paletas un mes entero. | Take one bite. If you don’t like it, I’ll buy you ice cream for a month. |
-| ali | …… 哎 ？ 奇怪 ， 吃 起来=al/when 真 的 挺 香 。 | …¿Eh? Qué raro, de sabor está bastante rico. | …Huh? That’s weird. It actually tastes pretty good. |
+| ali | …… 哎 ？ 奇怪 ， 吃 起来=al/when 真 的 挺 香=sabroso/tasty 。 | …¿Eh? Qué raro, de sabor está bastante rico. | …Huh? That’s weird. It actually tastes pretty good. |
 | dawei | 老板 ， 再=más/more 来=traer/bring 三 份=unidad/portion ！ 他 以前 说=decir/say 他 只2 吃 包子 。 | ¡Jefe, otras tres! Y eso que él decía que solo comía bollos. | Three more, please! He used to say he only ate buns. |
 | ali | 别 告诉 房东 阿姨 。 | No le vayas a decir a la casera. | Don’t tell the landlady. |
 

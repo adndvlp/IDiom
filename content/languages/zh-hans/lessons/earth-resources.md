@@ -174,7 +174,7 @@ At the end of a word, 化 means something is turning that way: 城市化, urbani
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| ali | 我 在=estoy/am 准备 地理 报告 。 你们 猜 ， 哪儿 的 黄金 最 多=muchos/many ？ | Estoy preparando una exposición de geografía. Adivinen dónde hay más oro. | I’m working on a geography presentation. Guess where there’s the most gold. |
+| ali | 我 在=estoy/am 准备 地理 报告 。 你们 猜 ， 哪儿 的 黄金 最 多=mucho/much ？ | Estoy preparando una exposición de geografía. Adivinen dónde hay más oro. | I’m working on a geography presentation. Guess where there’s the most gold. |
 | dawei | 地下 ？ | ¿Bajo tierra? | Underground? |
 | ali | 在=en/in 家=casa/home 里=en/in ！ 一 吨 旧 手机 里=en/in 大约 有=hay/there_is 三·百 克 黄金 。 | ¡En las casas! En una tonelada de celulares viejos hay unos trescientos gramos de oro. | At home! A ton of old phones holds about three hundred grams of gold. |
 | landlord | 李明 ， 你 不 是=es/is 有=tienes/have 一=un/a 箱子 旧 手机 吗 ？ | Li Ming, ¿no tienes tú una caja de celulares viejos? | Li Ming, don’t you have a box full of old phones? |
@@ -191,7 +191,7 @@ At the end of a word, 化 means something is turning that way: 城市化, urbani
 | text | es | en |
 | --- | --- | --- |
 | 同学 们 ， 今天 我 想 用=con/with 一=un/a 个 桶 和 一=un/a 个 小 勺子 介绍=hablar_de/tell_about 地球 上=en/on 的 水 资源 。 | Compañeros, hoy voy a hablarles del agua de la Tierra con una cubeta y una cucharita. | Classmates, today I’d like to talk about the Earth’s water using a bucket and a little spoon. |
-| 如果 把 地球 上=en/on 的 水 都=todo/all 放·进 这 个 一·百 公斤 的 大 桶 ， 其中 九·十·七 公斤 是=es/is 咸 的=énfasis/emphasis ， 不 能=puede/can 喝 。 | Si toda el agua de la Tierra cupiera en esta cubeta de cien kilos, noventa y siete serían de agua salada, que no se puede beber. | If all the water on Earth fit in this hundred-kilo bucket, ninety-seven kilos would be salty and undrinkable. |
+| 如果 把 地球 上=en/on 的 水 都=todo/all 放·进=dentro_de/into 这 个 一·百 公斤 的 大 桶 ， 其中 九·十·七 公斤 是=es/is 咸 的=énfasis/emphasis ， 不 能=puede/can 喝 。 | Si toda el agua de la Tierra cupiera en esta cubeta de cien kilos, noventa y siete serían de agua salada, que no se puede beber. | If all the water on Earth fit in this hundred-kilo bucket, ninety-seven kilos would be salty and undrinkable. |
 | 剩·下=restante/left 的 几=unos/a_few 公斤 ， 主要=sobre_todo/mainly 是=es/is 冰 及 很 深 的 地下 水 。 | De los pocos kilos que quedan, la mayor parte es hielo y agua subterránea muy profunda. | Of the few kilos left, most is ice and very deep groundwater. |
 | 我们 真正 能 利用 的=énfasis/emphasis ， 只2 有=hay/there_is 这 一=un/a 小 勺子 。 八·十 亿 人=personas/people 、 所有 动物 和 树木 ， 都 靠=depender_de/rely_on 它 生活=vivir/live 。 | Lo que de verdad podemos aprovechar es esta cucharita. De ella viven ocho mil millones de personas, todos los animales y todos los árboles. | What we can really use is this little spoonful. Eight billion people, every animal and every tree depend on it. |
 | 而且=además/besides ， 水 的 分布=distribución/distribution 也=tampoco/either 不 一样 ： 有的 地区 雨水 充足 ， 有的 地区 一=un/one 年 只2 下=caer/fall 几=unas/a_few 次=veces/times 雨 。 | Además está mal repartida: hay regiones con lluvia de sobra y otras donde llueve unas cuantas veces al año. | And it isn’t spread evenly. Some regions get plenty of rain, and others see it only a few times a year. |

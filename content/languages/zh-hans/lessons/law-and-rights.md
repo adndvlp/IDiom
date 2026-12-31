@@ -178,7 +178,7 @@ Besides “all,” 所有 is “to own; ownership.” You’ll see it on paperwo
 | police | 您 看 那边 。 它 每 个 星期 来 我们=nuestro/our 派出所 三 次=veces/times ， 我们 都 叫=llamar/call 它 “ 队长 ” 。 | Mire allá. Viene a la comisaría tres veces por semana. Aquí le decimos «Capitán». | Look over there. He comes to our station three times a week. We call him “Captain.” |
 | landlord | 什么 ？ ！ 它 已经 有=tiene/has 三 个 家=casa/home 了 ， 这 是=es/is 第-四=cuarto/fourth 个 ！ 这 合法 吗 ？ | ¡¿Qué?! ¡Ya tenía tres casas y esta es la cuarta! ¿Eso es legal? | What?! He already has three homes, and this makes four! Is that even legal? |
 | police | 猫 有=tiene/has 猫 的 自由 。 不过 ， 要 领=llevar/take 它 回去 ， 请 本人=en_persona/in_person 签字 。 | Un gato tiene su libertad. Eso sí, para llevárselo, firme aquí, por favor. | A cat has its freedom. But if you’d like to take him home, please sign here. |
-| landlord | 我 签 ， 还是=aun_así/still 它 签 ？ | ¿Firmo yo o firma él? | Do I sign, or does he? |
+| landlord | 我 签 ， 还是=o/or 它 签 ？ | ¿Firmo yo o firma él? | Do I sign, or does he? |
 
 ## text the-photo-in-the-window
 

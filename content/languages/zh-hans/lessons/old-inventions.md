@@ -100,7 +100,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 公司 [采用/小于/印刷]·了=completado/completed 她=su/her 的 设计=diseño/design 。 | La empresa adoptó su diseño. | The company went with her design. |
-| 学·过 的 词 ， 要=hay_que/have_to 学=aprender/learn·会 运用 。 | Las palabras que aprendes hay que saber usarlas. | You need to learn to use the words you’ve studied. |
+| 学=aprender/learn·过 的 词 ， 要=hay_que/have_to 学=aprender/learn·会 运用 。 | Las palabras que aprendes hay que saber usarlas. | You need to learn to use the words you’ve studied. |
 | 写·完 以后 ， 请 改正 错误 。 | Cuando termine de escribir, corrija los errores. | When you’ve finished writing, please correct your mistakes. |
 | 医生 建议 他 做 一=un/a 次 全面 检查=revisión/checkup 。 | El médico le recomendó un chequeo completo. | The doctor advised him to have a full checkup. |
 | 这 种 药 使用 得 很 [广泛/缓慢/全新] 。 | Este medicamento es de uso muy extendido. | This medicine is very widely used. |
@@ -165,7 +165,7 @@ Said liàng, 量 is how much there is: 工作量, 用水量. 大于 and 小于 a
 | zhang | 这样 的 产品 ， 早=hace_mucho/long_ago 就=ya/already 有=hay/there_is 了 。 不用 充电 ， 不用 更新=actualizar/update ， 孩子 、 老人 都 会=sabe/can 用 。 | Eso ya existe desde hace mucho. No se carga ni se actualiza, y lo saben usar desde los niños hasta los viejos. | There’s already a product like that, and it’s been around for ages. No charging, no updates, and kids and old folks alike can use it. |
 | liming | 这么 完美 ？ 哪=cuál/which 家=unidad/unit 公司 的 ？ 占 多=cuánto/how 大 空间 ？ | ¿Tan perfecto? ¿De qué empresa es? ¿Cuánto espacio ocupa? | That perfect? Which company makes it? How much space does it take up? |
 | zhang | 一=un/a 双 筷子 的 空间 。 | El de un par de palillos. | As much as a pair of chopsticks. |
-| liming | 比 筷子 还=todavía/still 小 ？ 到底=en_realidad/exactly 是=es/is 什么 ？ | ¿Más chico que unos palillos? Pero ¿qué es? | Smaller than chopsticks? What on earth is it? |
+| liming | 比 筷子 还=aún/even 小 ？ 到底=en_realidad/exactly 是=es/is 什么 ？ | ¿Más chico que unos palillos? Pero ¿qué es? | Smaller than chopsticks? What on earth is it? |
 | zhang | 就 是=es/is 筷子 ！ 两·千 多=y_pico/plus 年=años/years 了 ， 谁 也=ni/even 没 想=pensar/think·出=lograr/manage 更 好=bueno/good 的 设计=diseño/design 。 | ¡Pues los palillos! Llevan más de dos mil años y a nadie se le ha ocurrido un diseño mejor. | It is chopsticks! It’s been over two thousand years, and nobody’s come up with a better design. |
 | liming | 您 说=decir/say 得 对=bien/right 。 可是 ， 筷子 接=contestar/answer 不 了2=poder/able 电话=llamada/call 。 | Tiene razón. Pero con unos palillos no se contesta el teléfono. | You’re right. But you can’t answer a phone call with chopsticks. |
 | zhang | 所以 吃 饭 才=solo_así/only_then 安静 啊 。 | Por eso se come tan tranquilo. | That’s why meals are so peaceful. |
@@ -192,7 +192,7 @@ Said liàng, 量 is how much there is: 工作量, 用水量. 大于 and 小于 a
 | text | es | en |
 | --- | --- | --- |
 | 今天 ， 我们 用 纸 用 得 非常 广泛 ： 写 字 、 画 画=dibujo/drawing 、 包=envolver/wrap 东西 、 做 灯 。 可是 ， 它=su/its 的 旅行=viaje/trip 走=ir/go 得 很 缓慢 。 | Hoy usamos papel para todo: escribir, pintar, envolver, hacer lámparas. Pero su viaje por el mundo fue muy lento. | Today we use paper for everything: writing, painting, wrapping, making lamps. But it traveled the world very slowly. |
-| 早期 ， 中国 人 在=en/at 竹子 上=en/on 写 字 ， 一=un/a 本 书 比 一=un/a 袋 米=arroz/rice 还=todavía/still 重 。 自从 有·了=completado/completed 便宜 的 纸 ， 书 就=entonces/then 变=volverse/become·轻 了 ， 读书 的 人=personas/people 也 多=más/more 了 。 | Al principio, en China se escribía sobre bambú, y un libro pesaba más que un saco de arroz. Con el papel barato, los libros se volvieron ligeros y hubo más lectores. | At first, people in China wrote on bamboo, and a book weighed more than a sack of rice. Once there was cheap paper, books grew light, and more people read them. |
+| 早期 ， 中国 人 在=en/at 竹子 上=en/on 写 字 ， 一=un/a 本 书 比 一=un/a 袋 米=arroz/rice 还=aún/even 重 。 自从 有·了=completado/completed 便宜 的 纸 ， 书 就=entonces/then 变=volverse/become·轻 了 ， 读书 的 人=personas/people 也 多=más/more 了 。 | Al principio, en China se escribía sobre bambú, y un libro pesaba más que un saco de arroz. Con el papel barato, los libros se volvieron ligeros y hubo más lectores. | At first, people in China wrote on bamboo, and a book weighed more than a sack of rice. Once there was cheap paper, books grew light, and more people read them. |
 | 这 个 方法 从 东 到=hasta/to 西 ， 一=una/a 个 城市 一=una/a 个 城市 地 传递 ， 走=ir/go·了=completado/completed 差不多=más_o_menos/about 一·千 年=años/years ， 才 到 欧洲 。 | El método fue pasando de este a oeste, de ciudad en ciudad, y tardó casi mil años en llegar a Europa. | The method was passed on from east to west, city by city. It took almost a thousand years to reach Europe. |
 | 现在 ， 一=un/a 条 消息 一=un/a 秒 就=ya/already 能=puede/can 传=difundirse/spread 到=hasta/to 世界 另 一=un/one 边 。 | Hoy, un mensaje llega al otro lado del mundo en un segundo. | Today, a message reaches the other side of the world in a second. |
 | 但是 ， 看 完 就=enseguida/right_away 忘 的 消息=noticia/news ， 和 走=ir/go·了=completado/completed 一·千 年=años/years 的 一=una/a 张2 纸 ， 哪=cuál/which 个 更 快 ， 哪=cuál/which 个 更 远 呢=duda/wondering ？ | Pero entre un mensaje que se olvida al leerlo y una hoja de papel que caminó mil años, ¿cuál es más rápido?, ¿y cuál llega más lejos? | But between a message you forget as soon as you’ve read it and a sheet of paper that walked for a thousand years, which one is faster? And which one goes farther? |

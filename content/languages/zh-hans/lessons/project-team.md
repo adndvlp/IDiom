@@ -132,8 +132,8 @@ A 顾客 walks into a shop and buys; a 客户 is a client a company deals with. 
 
 | text | es | en |
 | --- | --- | --- |
-| 她 今天 要=tiene_que/has_to 见 三 个 重要 的 客户 。 | Hoy va a ver a tres clientes importantes. | She’s meeting three important clients today. |
-| 上=anterior/last 个 [季度/团队/主任] ， 公司 的 业务 增加 了=completado/completed 很 多=muchos/many 。 | El trimestre pasado la empresa tuvo bastante más trabajo. | The company’s business grew quite a bit last quarter. |
+| 她 今天 要=tiene_que/has_to 见=ver_a/meet 三 个 重要 的 客户 。 | Hoy va a ver a tres clientes importantes. | She’s meeting three important clients today. |
+| 上=anterior/last 个 [季度/团队/主任] ， 公司 的 业务 增加 了=completado/completed 很 多=mucho/much 。 | El trimestre pasado la empresa tuvo bastante más trabajo. | The company’s business grew quite a bit last quarter. |
 
 ## rule at-the-meeting
 

@@ -61,7 +61,7 @@ You write with a 毛笔, which is 书法, and you paint with it too, which is �
 | 奶奶 每 天 早上 练 一=un/a 个 小时=horas/hours [书法/国画/道理] ， 写·完 才 吃 早饭 。 | Mi abuela practica caligrafía una hora cada mañana y no desayuna hasta terminar. | Grandma practices calligraphy for an hour every morning and won’t eat breakfast until she’s done. |
 | 这 支 毛笔 跟 了=completado/completed 他 三·十 年=años/years 。 | Este pincel lo ha acompañado treinta años. | This brush has been with him for thirty years. |
 | 墙 上=en/on 挂·着 一=un/a 幅 国画 。 | En la pared cuelga una pintura tradicional china. | There’s a traditional Chinese painting hanging on the wall. |
-| 握 笔 的 时候 ， 手 不要 太 紧张=apretado/tense 。 | Al sostener el pincel, no pongas la mano tan tensa. | Don’t tense your hand when you hold the brush. |
+| 握 笔=pincel/brush 的 时候 ， 手 不要 太 紧张=apretado/tense 。 | Al sostener el pincel, no pongas la mano tan tensa. | Don’t tense your hand when you hold the brush. |
 
 ## rule counting-brushes
 
@@ -210,7 +210,7 @@ Parts 构成 a whole. What can’t be seen 体现 in what can: your character, i
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| zhang | 笔 要=hay_que/have_to 握=sujetar/hold·好=bien/well ， 手 不要 动 。 好=bien/OK ， 写 “ 一 ” 。 | Sujeta bien el pincel, sin mover la mano. Eso, escribe «uno». | Hold the brush properly, and keep your hand still. Good. Write “one.” |
+| zhang | 笔=pincel/brush 要=hay_que/have_to 握=sujetar/hold·好=bien/well ， 手 不要 动 。 好=bien/OK ， 写 “ 一 ” 。 | Sujeta bien el pincel, sin mover la mano. Eso, escribe «uno». | Hold the brush properly, and keep your hand still. Good. Write “one.” |
 | ali | 张 爷爷 ， 我 已经 连续=sin_parar/in_a_row 写 了=completado/completed 三 个 星期 “ 一 ” 了 ！ | ¡Abuelo Zhang, llevo tres semanas seguidas escribiendo «uno»! | Grandpa Zhang, I’ve been writing “one” for three weeks straight! |
 | zhang | “ 一 ” 写·好=listo/done 了 ， “ 二 ” 和 “ 三 ” 也 就=entonces/then 会=sabe/can 了 。 | Cuando te salga bien el «uno», ya sabrás el «dos» y el «tres». | Once you’ve got “one” down, you’ll know “two” and “three” as well. |
 | ali | 那=entonces/then “ 一·万 ” 呢 ？ 写 一·万 下=vez/time ？ | ¿Y «diez mil»? ¿Diez mil trazos? | What about “ten thousand”? Do I draw ten thousand lines? |
@@ -228,7 +228,7 @@ Parts 构成 a whole. What can’t be seen 体现 in what can: your character, i
 | 很 久 以前 ， 有=hay/there_is 一=un/a 位 画家 特别 会=sabe/can 画 竹子 。 很 多=muchos/many 人=gente/people 从 很 远 的 地方 来 看=ver/watch 他 画=cuadro/painting 。 | Hace mucho tiempo, hubo un pintor que pintaba el bambú como nadie. La gente venía de muy lejos para verlo pintar. | Long ago, there was a painter who was especially good at bamboo. People came from far away to watch him work. |
 | 他=su/his 家=casa/home 周围 都=todo/all 是=es/is 竹子 。 春天 看=ver/watch ， 冬天 看 ； 太阳 大 的 时候 看=ver/watch ， 下雨 的 时候 也 看=ver/watch 。 | Su casa estaba rodeada de bambúes. Los miraba en primavera y en invierno, bajo el sol y bajo la lluvia. | His house was surrounded by bamboo. He looked at it in spring and in winter, in bright sun and in the rain. |
 | 渐渐·地 ， 叶子 在=en/at 风 里=en/in 是=es/is 什么 样子 ， 在=en/at 雪 里=en/in 是=es/is 什么 样子 ， 他 都 记=memorizar/remember·在=en/at 了=completado/completed 心里 。 | Poco a poco se le fue quedando grabado cómo eran las hojas con el viento y cómo eran con la nieve. | Little by little, he came to know by heart what the leaves looked like in the wind and in the snow. |
-| 有=tiene/has 人=gente/people 问 他 ：“ 画 竹子 有=hay/there_is 什么 秘密 ？ ” 他 说=decir/say ：“ 拿=tomar/take 起=hacia_arriba/up 笔 以前 ， 我=mi/my 心里 已经 有=hay/there_is 一=un/a 棵 竹子 了 。 ” | Alguien le preguntó: «¿Cuál es el secreto para pintar bambú?». Él respondió: «Antes de tomar el pincel, ya tengo un bambú en la cabeza». | Someone asked him, “What’s the secret to painting bamboo?” He said, “Before I pick up the brush, there’s already a bamboo in my mind.” |
+| 有=hay/there_is 人=gente/people 问 他 ：“ 画 竹子 有=hay/there_is 什么 秘密 ？ ” 他 说=decir/say ：“ 拿=tomar/take 起=hacia_arriba/up 笔=pincel/brush 以前 ， 我=mi/my 心里 已经 有=hay/there_is 一=un/a 棵 竹子 了 。 ” | Alguien le preguntó: «¿Cuál es el secreto para pintar bambú?». Él respondió: «Antes de tomar el pincel, ya tengo un bambú en la cabeza». | Someone asked him, “What’s the secret to painting bamboo?” He said, “Before I pick up the brush, there’s already a bamboo in my mind.” |
 | 现在 ， 做 事 以前 就=entonces/then 已经 想=pensar/think·好=listo/done 了=completado/completed 的 人 ， 大家 还=todavía/still 说=decir/say 他 “ 心里 有=tiene/has 竹子 ” 。 | Todavía hoy, de quien lo tiene todo pensado antes de empezar se dice que ya lleva el bambú dentro. | Even now, when someone has everything thought out before they begin, people say they have “bamboo in mind.” |
 
 ## text closed-today
@@ -239,7 +239,7 @@ Parts 构成 a whole. What can’t be seen 体现 in what can: your character, i
 | text | es | en |
 | --- | --- | --- |
 | 胡同 里=en/in 有=hay/there_is 一=un/a 家=unidad/unit 小 饭馆 。 老板 请=invitar/invite 一=un/a 位 书法 老师 写 了=completado/completed 四 个 字 ：“ 今日 休息 ” 。 | En un callejón hay un restaurante pequeño. El dueño le pidió a un maestro de caligrafía que le escribiera cuatro caracteres: «Hoy descansamos». | There’s a small restaurant in an old lane. The owner asked a calligraphy teacher to write a sign for him: “Closed today.” |
-| 字 写 得 真 好=bueno/good ， 又=además/also 有力=con_fuerza/powerful ， 又=además/also 有=tiene/has 精神=energía/energy 。 老板 舍不得 收=guardar/put_away 起来=aparte/away ， 就=entonces/then 一直 挂·在=en/at 门 上=en/on 。 | La letra era preciosa, con fuerza y con vida. Al dueño le daba pena guardarla, así que la dejó colgada en la puerta. | The writing was beautiful, strong and full of life. The owner couldn’t bear to put it away, so it stayed up on the door. |
+| 字 写 得 真 好=bien/well ， 又=además/also 有力=con_fuerza/powerful ， 又=además/also 有=tiene/has 精神=energía/energy 。 老板 舍不得 收=guardar/put_away 起来=aparte/away ， 就=entonces/then 一直 挂·在=en/at 门 上=en/on 。 | La letra era preciosa, con fuerza y con vida. Al dueño le daba pena guardarla, así que la dejó colgada en la puerta. | The writing was beautiful, strong and full of life. The owner couldn’t bear to put it away, so it stayed up on the door. |
 | 客人 来·了=completado/completed ， 站2 在=en/in 门口 看·了=completado/completed 半天=buen_rato/a_long_while ， 说=decir/say 一=un/a 声 “ 好=bueno/good 字 ” ， 就=entonces/then 走=irse/leave·了=completado/completed 。 连续=sin_parar/in_a_row 五 天=días/days ， 一=una/one 个 客人 也=ni/even 没 进来 。 | Los clientes llegaban, la miraban un buen rato, decían «¡qué letra!» y se iban. En cinco días seguidos no entró ni uno. | Customers came, stood looking at it for a while, said “Nice writing!” and left. For five days in a row, not one came in. |
 | 第 六 天=día/day ， 老板 又 去 找 老师 ：“ 请 您 再=más/more 写 四 个 字 ： 正在 营业 。 ” | Al sexto día, el dueño volvió a ver al maestro: «Por favor, escríbame otra: “Abierto”». | On the sixth day, the owner went back to the teacher. “Please write me another one: ‘Open.’” |
 | 现在 ， 店 里=en/in 每 天 都=siempre/always 有=hay/there_is 很 多=muchos/many 客人 。 吃·完 饭 ， 他们 常 问 ：“ 老板 ， 以前 那=esa/that 张2 卖 不 卖 ？ ” | Ahora el restaurante se llena todos los días. Al terminar de comer, muchos preguntan: «Oiga, ¿y la otra no la vende?» | Now the restaurant’s full every day. When they’ve finished eating, people often ask, “Say, is the old sign for sale?” |

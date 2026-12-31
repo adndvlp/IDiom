@@ -158,7 +158,7 @@ A 机构 is any organization: a hospital, an institute, a public office. If it h
 | --- | --- | --- |
 | 这 家=unidad/unit 公司 的 总部 在=en/in 北京 。 | La sede central de esta empresa está en Beijing. | This company’s headquarters are in Beijing. |
 | 您=su/your 的 申请=solicitud/application 已经 [批准/代表/担任] 了 。 | Su solicitud ya está autorizada. | Your application has been approved. |
-| 那 是=es/is 一=un/a 家=unidad/unit 专门 照顾 老人 的 机构 。 | Es una institución dedicada al cuidado de personas mayores. | It’s an institution that specializes in caring for older people. |
+| 那 是=es/is 一=un/a 家=unidad/unit 专门=dedicado_a/specially 照顾 老人 的 机构 。 | Es una institución dedicada al cuidado de personas mayores. | It’s an institution that specializes in caring for older people. |
 
 ## rule prizes-and-totals
 
@@ -194,7 +194,7 @@ A 机构 is any organization: a hospital, an institute, a public office. If it h
 | zhang | 要=hay_que/have_to 培训 吗 ？ | ¿Hay que hacer una capacitación? | Do I need training? |
 | meina | 千万 别 培训 ！ 您 每 天 来 用 两 个 小时=horas/hours 我们=nuestro/our 的 手机 ， 哪儿 不 懂 就=entonces/then 说 。 | ¡Ni se le ocurra! Usted venga dos horas al día, use nuestro teléfono y díganos qué no entiende. | Whatever you do, don’t get trained! Just come in and use our phone two hours a day, and tell us what you don’t get. |
 | zhang | 工资 呢 ？ | ¿Y el sueldo? | What about pay? |
-| liming | 资金 不 多=muchos/many …… 每 天 一=un/a 杯=taza/cup 好=bueno/good 茶 ， 行 吗 ？ | No tenemos muchos fondos… ¿Una taza de buen té al día? | Funds are tight… How about a cup of good tea a day? |
+| liming | 资金 不 多=mucho/much …… 每 天 一=un/a 杯=taza/cup 好=bueno/good 茶 ， 行 吗 ？ | No tenemos muchos fondos… ¿Una taza de buen té al día? | Funds are tight… How about a cup of good tea a day? |
 | zhang | 行 。 可是 星期 三 下午 我 要=hay_que/have_to 去 公园 ， 请假 谁 批准 ？ | De acuerdo. Pero los miércoles por la tarde voy al parque. ¿Quién me autoriza el permiso? | Deal. But I go to the park on Wednesday afternoons. Who approves time off? |
 | liming | 房东 。 她 是=es/is 我们=nuestro/our 的 总部 。 | La casera. Ella es la sede central. | The landlady. She’s our headquarters. |
 

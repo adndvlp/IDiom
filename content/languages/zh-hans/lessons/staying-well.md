@@ -78,7 +78,7 @@ In speech, it’s just 药. 药物 is medication, for what it does in the body; 
 | text | es | en |
 | --- | --- | --- |
 | [药品/手指/肌肉] 要=hay_que/have_to 放·在=en/at 孩子 拿=tomar/take 不 到=lograr/manage 的 地方=lugares/places 。 | Los medicamentos deben guardarse fuera del alcance de los niños. | Keep medicines out of children’s reach. |
-| 这 种 药物 不 能=puede/can 和 酒 一起 用 。 | Este medicamento no debe tomarse con alcohol. | This medication mustn’t be taken with alcohol. |
+| 这 种 药物 不 能=puede/can 和=con/with 酒 一起 用 。 | Este medicamento no debe tomarse con alcohol. | This medication mustn’t be taken with alcohol. |
 | 中药 有点儿 苦 ， 喝 完 可以 吃 块=trozo/piece 糖=dulce/candy 。 | La medicina china es algo amarga, después puedes comerte un dulce. | Chinese medicine is a bit bitter. You can have a candy afterwards. |
 | 奶奶 说=decir/say ， 中药 越 苦 越 有用 。 | Mi abuela dice que la medicina china, cuanto más amarga, más sirve. | Grandma says that the more bitter the Chinese medicine, the better it works. |
 
@@ -228,7 +228,7 @@ Two verbs in a row, with no conjunction, can hide a reason: 生病没来. Or say
 | text | es | en |
 | --- | --- | --- |
 | 小 高=Gao/Gao 得3=contraer/catch 流感 没 来 上班 。 | Xiao Gao no vino a trabajar porque tiene gripe. | Xiao Gao isn’t in today. She’s down with the flu. |
-| 奶奶 拉·着 我=mi/my 的 手 不 放=soltar/let_go 。 | La abuela me agarró la mano y no me soltaba. | Grandma took my hand and wouldn’t let go. |
+| 奶奶 拉=tomar/hold·着 我=mi/my 的 手 不 放=soltar/let_go 。 | La abuela me agarró la mano y no me soltaba. | Grandma took my hand and wouldn’t let go. |
 | 我 有=tengo/have 办法 解决 这个 问题=problema/problem 。 | Tengo cómo resolver este problema. | I have a way to solve this problem. |
 
 ## dialogue the-doctor-knows
@@ -267,8 +267,8 @@ Two verbs in a row, with no conjunction, can hide a reason: 生病没来. Or say
 
 | text | es | en |
 | --- | --- | --- |
-| 我 是=soy/am 你=tu/your 的 大脑 。 我 不 重 ， 才=solo/only 一 公斤 多=y_pico/plus ， 可是 我 吃 得 很 多=muchos/many 。 | Soy tu cerebro. No peso mucho, apenas un kilo y pico, pero como bastante. | I’m your brain. I don’t weigh much, just over a kilo, but I eat a lot. |
+| 我 是=soy/am 你=tu/your 的 大脑 。 我 不 重 ， 才=solo/only 一 公斤 多=y_pico/plus ， 可是 我 吃 得 很 多=mucho/much 。 | Soy tu cerebro. No peso mucho, apenas un kilo y pico, pero como bastante. | I’m your brain. I don’t weigh much, just over a kilo, but I eat a lot. |
 | 你 休息 ， 我 不 休息 。 你 睡·着2=dormido/asleep 了 ， 我 还=todavía/still 在=estoy/am 整理 你 白天 学 的 新 词 。 | Tú descansas y yo no. Te duermes y yo sigo ordenando las palabras nuevas que aprendiste en el día. | You rest, but I don’t. When you fall asleep, I’m still sorting the new words you learned that day. |
 | 所以 ， 考试 以前 别 一 夜 不 睡=acostarse/go_to_sleep 。 你 不 睡=acostarse/go_to_sleep ， 我 怎么 整理 ？ | Así que no pases la noche en vela antes de un examen. Si no duermes, ¿cómo ordeno? | So don’t stay up all night before an exam. If you don’t sleep, how can I sort anything? |
-| 我 跟 肌肉 一样 ， 用 得 越 多=muchos/many ， 越 不 会=futuro/will 变=volverse/become 弱 。 学=aprender/learn 一 门=unidad/unit 外语 就 是=es/is 很 好=bueno/good 的 运动 。 | Soy como los músculos: cuanto más me usas, menos me debilito. Aprender un idioma es un ejercicio excelente. | I’m like a muscle: the more you use me, the less I weaken. Learning a language is excellent exercise. |
+| 我 跟 肌肉 一样 ， 用 得 越 多=mucho/much ， 越 不 会=futuro/will 变=volverse/become 弱 。 学=aprender/learn 一 门=unidad/unit 外语 就 是=es/is 很 好=bueno/good 的 运动 。 | Soy como los músculos: cuanto más me usas, menos me debilito. Aprender un idioma es un ejercicio excelente. | I’m like a muscle: the more you use me, the less I weaken. Learning a language is excellent exercise. |
 | 这 篇 短 文章 你 看=leer/read 懂 了 吧=suposición/guess ？ 是=énfasis/emphasis 我 看 的=énfasis/emphasis 。 不客气 。 | ¿Entendiste este texto? Lo leí yo. De nada. | Did you understand this piece? That was me reading. You’re welcome. |

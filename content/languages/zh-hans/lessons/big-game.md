@@ -193,7 +193,7 @@ What follows 得 isn’t only an adjective. It can be a whole action that shows 
 | who | text | es | en |
 | --- | --- | --- | --- |
 | landlord | 还=todavía/still 有=hay/there_are 两 分钟=minutos/minutes ， 比分 一 比=a/to 一 ！ 我 不 敢 看 了=ya/anymore ！ | ¡Faltan dos minutos y van uno a uno! ¡No quiero ni ver! | Two minutes left, and it’s one all! I can’t watch! |
-| liming | 七 号 拿=conseguir/get·到=lograr/manage 球 了 ， 他 往 前=adelante/forward 跑 …… | El siete tiene la pelota, corre hacia adelante… | Number seven’s got the ball. He’s running… |
+| liming | 七 号=número/number 拿=conseguir/get·到=lograr/manage 球 了 ， 他 往 前=adelante/forward 跑 …… | El siete tiene la pelota, corre hacia adelante… | Number seven’s got the ball. He’s running… |
 | dawei | 等·一下 ， 对面=de_enfrente/across 的 邻居 怎么=por_qué/how_come 开始 鼓掌 了 ？ 球 还=todavía/still 没 踢=jugar/play 呢=énfasis/emphasis ！ | Un momento, ¿por qué aplauden ya los de enfrente? ¡Si todavía no tira! | Hang on, why are the people across the street clapping already? He hasn’t even kicked it! |
 | mali | 他们=su/their 的 网络 比 我们=nuestra/our 的 快 五 秒 。 他们 知道 ， 我们 不 知道 。 | Su internet va cinco segundos adelante del nuestro. Ellos ya saben y nosotros no. | Their internet’s five seconds ahead of ours. They know, and we don’t. |
 | liming | …… 进 了 ！ 居然 真 的 进 了 ！ | ¡… gol! ¡De verdad fue gol! | …It’s in! It actually went in! |

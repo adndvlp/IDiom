@@ -59,7 +59,7 @@ The steps of science: 观察 is to watch closely, 分析 to separate out the cau
 | text | es | en |
 | --- | --- | --- |
 | 他 每 天 [观察/包含/加深] 这些 鸟 ， 还=además/also 给=a/to 它们 起=poner/give·了=completado/completed 名字 。 | Observa a esos pájaros todos los días, y hasta les puso nombre. | He watches those birds every day, and he’s even named them. |
-| 调查 表明 ， 晚饭 吃 太 多=muchos/many 的 人=personas/people 睡 得 不 好 。 | La encuesta muestra que quien cena mucho duerme mal. | The survey shows that people who eat a big dinner sleep badly. |
+| 调查 表明 ， 晚饭 吃 太 多=mucho/much 的 人=personas/people 睡 得 不 好 。 | La encuesta muestra que quien cena mucho duerme mal. | The survey shows that people who eat a big dinner sleep badly. |
 | 我们 先 分析 一下=un_momento/briefly 原因 ， 再=luego/then 想=pensar/think 办法 。 | Primero analicemos las causas y luego busquemos la solución. | Let’s analyze the causes first and then work out what to do. |
 | 一起 旅行=viaje/trip 加深 了=completado/completed 他们=su/their 的 友谊 。 | Viajar juntos hizo más profunda su amistad. | Traveling together deepened their friendship. |
 | 他 越 解释 ， 越 加深=aumentar/deepen·了=completado/completed 大家 的 误会=malentendido/misunderstanding 。 | Cuanto más explicaba, más crecía el malentendido. | The more he explained, the deeper the misunderstanding grew. |
@@ -164,7 +164,7 @@ These three build an explanation: 假如 imagines a case, 因而 draws the conse
 | dawei | 不=o_no/or_not ！ 五·十 次=veces/times 里=en/in 有=hay/there_is 三·十·六 次=veces/times 是=es/is 这样 。 我 分析 过=completado/completed 了 ， 这 跟 糖 无关 ， 跟 桌子 的 高度 有关 。 | ¡No! Fueron treinta y seis de cincuenta. Ya lo analicé: el azúcar no tiene nada que ver, es la altura de la mesa. | No! It happened thirty-six times out of fifty. I’ve analyzed it. It has nothing to do with the sugar. It’s the height of the table. |
 | anna | 桌子 的 高度 ？ | ¿La altura de la mesa? | The height of the table? |
 | dawei | 面包 边=a_la_vez/while 掉 边=a_la_vez/while 转 。 桌子 不 高 ， 它 刚 转·到=hasta/to 一半 ， 就=entonces/then 到 地2=suelo/ground 上=en/on 了 。 假如 桌子 有=tiene/has 三 米 高 ， 就=entonces/then 没有=no_hay/there_isn’t 这个 问题=problema/problem 了=ya/anymore 。 | El pan gira mientras cae. Como la mesa es baja, apenas va a media vuelta cuando ya llegó al piso. Si la mesa midiera tres metros, no habría problema. | The bread turns as it falls. The table’s low, so it’s only halfway around when it hits the floor. If the table were three meters tall, there’d be no problem. |
-| anna | 总之 ， 你 浪费 了=completado/completed 很 多=muchos/many 面包 。 | En resumen, desperdiciaste un montón de pan. | So in short, you wasted a lot of bread. |
+| anna | 总之 ， 你 浪费 了=completado/completed 很 多=mucho/much 面包 。 | En resumen, desperdiciaste un montón de pan. | So in short, you wasted a lot of bread. |
 | dawei | 没有=no/not 浪费 。 你 看=mira/look ， 猫 也 在=está/is 参加 研究 。 | Nada de eso. Mira, el gato también participa en la investigación. | Not at all. Look, the cat’s taking part in the research too. |
 
 ## text why-is-the-sky-blue

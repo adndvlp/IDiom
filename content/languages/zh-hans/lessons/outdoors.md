@@ -103,7 +103,7 @@ review:
 | 医生 建议 孩子 每 天 至少 有=tiene/has 两 个 小时=horas/hours 的 [户外/河流/汗水] 活动 。 | Los médicos recomiendan que los niños pasen al menos dos horas al día al aire libre. | Doctors recommend that children get at least two hours of outdoor activity a day. |
 | 这 个 城市 有=tiene/has 一·百 多=y_pico/plus 个 湖 。 | Esta ciudad tiene más de cien lagos. | This city has more than a hundred lakes. |
 | 这 个 地区 的 河流 冬天 都=siempre/always 会=futuro/will 冻 上=en/on 。 | En esta región, todos los ríos se congelan en invierno. | In this region, all the rivers freeze over in winter. |
-| 小 船 划·到=hasta/to 湖 中间 就=entonces/then 不 走 了=ya/anymore 。 | El bote llegó remando hasta el centro del lago y de ahí no pasó. | The little boat was rowed to the middle of the lake, and there it stopped. |
+| 小 船 划·到=hasta/to 湖 中间 就=entonces/then 不 走=avanzar/move 了=ya/anymore 。 | El bote llegó remando hasta el centro del lago y de ahí no pasó. | The little boat was rowed to the middle of the lake, and there it stopped. |
 
 ## rule walking-there
 

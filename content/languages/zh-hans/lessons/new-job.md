@@ -122,7 +122,7 @@ People ask whether a job has a 前途, a future, and what 待遇 it offers: pay,
 | 在=en/at 职场 上=en/on ， 第-一=primera/first 印象 很 重要 。 | En el mundo laboral, la primera impresión cuenta mucho. | In the workplace, first impressions matter a lot. |
 | 接=recibir/take [名片/前途/商务] 的 时候 ， 要=hay_que/have_to 用 两 只=unidad/unit 手 。 | Las tarjetas de presentación se reciben con las dos manos. | Take a business card with both hands. |
 | 我 下=próximo/next 个 月 要=ir_a/going_to 去 上海 参加=asistir/attend 一=un/a 个 商务 会议 。 | El mes que viene voy a Shanghái a una reunión de negocios. | I’m going to Shanghai next month for a business meeting. |
-| 她 写·了=completado/completed 一=un/a 本=volumen/copy 书 ， 专门 介绍=hablar_de/tell_about 职场 经验 。 | Escribió un libro dedicado a experiencias del mundo laboral. | She wrote a book all about workplace experience. |
+| 她 写·了=completado/completed 一=un/a 本=volumen/copy 书 ， 专门=dedicado_a/specially 介绍=hablar_de/tell_about 职场 经验 。 | Escribió un libro dedicado a experiencias del mundo laboral. | She wrote a book all about workplace experience. |
 | 商务 车厢 更 安静 ， 当然 也 更 贵 。 | El vagón ejecutivo es más silencioso y, claro, más caro. | The business-class car is quieter and, of course, more expensive. |
 
 ## rule asking-an-expert
@@ -207,7 +207,7 @@ As a noun, 关 is a gate at a border, and so a test you have to get through: 第
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| coworker | 你 是=eres/are 来 实习 的 玛丽 吧=suposición/guess ？ 欢迎 ！ 这 是=es/is 我=mi/my 的 名片 。 | Eres María, la de las prácticas, ¿verdad? ¡Bienvenida! Mi tarjeta. | You’re María, the intern, right? Welcome! Here’s my card. |
+| coworker | 你 是=eres/are 来 实习 的 玛丽 吧=suposición/guess ？ 欢迎=bienvenido/welcome ！ 这 是=es/is 我=mi/my 的 名片 。 | Eres María, la de las prácticas, ¿verdad? ¡Bienvenida! Mi tarjeta. | You’re María, the intern, right? Welcome! Here’s my card. |
 | mali | 谢谢 ！ 对不起 ， 我 还=todavía/still 没有 名片 。 | ¡Gracias! Perdón, yo todavía no tengo tarjeta. | Thanks! Sorry, I don’t have a card yet. |
 | coworker | 没关系 ， 实习 的 第-一=primer/first 关=prueba/hurdle 不 是=es/is 名片 ， 是=es/is 打印机 。 它 只2 听 主任 的 。 | No importa: en estas prácticas, la primera prueba no son las tarjetas, es la impresora. Solo le hace caso al director. | No problem. The first hurdle here isn’t the cards, it’s the printer. It only listens to the director. |
 | mali | 那=entonces/then 第 二 关=prueba/hurdle 呢 ？ | ¿Y la segunda? | And the second? |
@@ -224,7 +224,7 @@ As a noun, 关 is a gate at a border, and so a test you have to get through: 第
 
 | text | es | en |
 | --- | --- | --- |
-| 下午 两 点 ， 我 跟=y/and 经理 去 见 一=un/a 位 墨西哥 客户 。 大家 握手 ， 互相 给 名片 ， 一切 都=todo/all 很 顺利 。 | A las dos de la tarde acompañé al gerente a ver a un cliente mexicano. Apretones de mano, intercambio de tarjetas, todo sin tropiezos. | At two in the afternoon, I went with the manager to meet a Mexican client. Handshakes, business cards, all very smooth. |
+| 下午 两 点 ， 我 跟=y/and 经理 去 见=ver_a/meet 一=un/a 位 墨西哥 客户 。 大家 握手 ， 互相 给 名片 ， 一切 都=todo/all 很 顺利 。 | A las dos de la tarde acompañé al gerente a ver a un cliente mexicano. Apretones de mano, intercambio de tarjetas, todo sin tropiezos. | At two in the afternoon, I went with the manager to meet a Mexican client. Handshakes, business cards, all very smooth. |
 | 突然 ， 经理 说=decir/say ：“ 我 来=para/to 讲=contar/tell 一=un/a 个 笑话 。 ” | De pronto, el gerente dijo: «Voy a contar un chiste». | Suddenly, the manager said, “Let me tell you a joke.” |
 | 他 讲=contar/tell 了=completado/completed 两 分钟=minutos/minutes 。 笑话 里=en/in 有=hay/there_is 两 个 词 ， 发音 一样 ， 意思 不 一样 。 换 一=un/a 种 语言 ， 没=no_tener/not_have 办法=manera/way 表达 。 | Habló dos minutos. El chiste jugaba con dos palabras que suenan igual y significan cosas distintas. En otro idioma no hay manera de decirlo. | He talked for two minutes. The joke turned on two words that sound the same but mean different things. There’s no way to say it in another language. |
 | 客户 看=mirar/look_at·着 我 。 我 看=parecer/look 起来=al/when 很 平静 ， 心里 急=apurarse/hurry 得 想 哭 。 | El cliente me miraba. Yo parecía tranquila, pero por dentro tenía ganas de llorar. | The client was looking at me. I looked calm, but inside I was close to tears. |

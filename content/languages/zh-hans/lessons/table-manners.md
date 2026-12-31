@@ -240,10 +240,10 @@ It’s a slightly more written 或者. Repeated, it lists what usually happens: 
 | who | text | es | en |
 | --- | --- | --- | --- |
 | wang | 大卫 ， 你 用=con/with 叉子 吃 面2=fideos/noodles ？ | David, ¿comes fideos con tenedor? | David, are you eating noodles with a fork? |
-| dawei | 我=mi/my 的 筷子 坏 了 ， 一次性 的=énfasis/emphasis 。 您 会=futuro/will 笑=reírse/laugh 我 吗 ？ | Se me rompieron los palillos, eran desechables. ¿Se va a reír de mí? | My chopsticks broke. They were disposable. Are you going to laugh at me? |
+| dawei | 我=mi/my 的 筷子 坏=roto/broken 了 ， 一次性 的=énfasis/emphasis 。 您 会=futuro/will 笑=reírse/laugh 我 吗 ？ | Se me rompieron los palillos, eran desechables. ¿Se va a reír de mí? | My chopsticks broke. They were disposable. Are you going to laugh at me? |
 | wang | 笑=reírse/laugh 什么=por_qué/what_for ！ 能=puede/can 吃·到=lograr/manage 嘴巴 里=en/in 就=entonces/then 行 。 | ¡Qué me voy a reír! Con que llegue a la boca, basta. | Why would I? As long as it reaches your mouth. |
 | dawei | 可是 我 听说 ， 吃 面2=fideos/noodles 有=hay/there_is 很 多=muchos/many 讲究=reglas/rules ， 中间 不 能=puede/can 咬 ， 对 吗 ？ | Pero me dijeron que comer fideos tiene sus reglas, que no se deben cortar con los dientes, ¿no? | But I’ve heard there are lots of rules about noodles. You mustn’t bite them through, right? |
-| wang | 那 是=es/is 生日 的 面2=fideos/noodles 。 面2=fideos/noodles 越 长 ， 人=familia/family 活=vivir/live 得 越 长 。 | Eso es con los fideos de cumpleaños: mientras más largos, más larga la vida. | That’s for birthday noodles. The longer the noodle, the longer the life. |
+| wang | 那 是=es/is 生日 的 面2=fideos/noodles 。 面2=fideos/noodles 越 长 ， 人=persona/person 活=vivir/live 得 越 长 。 | Eso es con los fideos de cumpleaños: mientras más largos, más larga la vida. | That’s for birthday noodles. The longer the noodle, the longer the life. |
 | dawei | 今天 就 是=es/is 我=mi/my 的 生日 ！ | ¡Es que hoy es mi cumpleaños! | But today is my birthday! |
 | wang | 怎么=por_qué/how_come 不 早=antes/sooner 说=decir/say ！ 叉子 给 我 ， 筷子 拿·着 ， 别 咬 ！ | ¡Me hubieras dicho! Dame ese tenedor, toma los palillos ¡y no muerdas! | Why didn’t you say so? Give me that fork, take these chopsticks, and don’t bite! |
 
@@ -256,7 +256,7 @@ It’s a slightly more written 或者. Repeated, it lists what usually happens: 
 | --- | --- | --- |
 | 第-一=primera/first 次 去 中国 朋友 家=casa/home 吃 饭 ， 要=hay_que/have_to 注意 什么 ？ | ¿Qué hay que cuidar la primera vez que comes en casa de un amigo chino? | What should you keep in mind the first time you eat at a Chinese friend’s home? |
 | 老人 没 坐=sentarse/sit ， 你 先 别 坐=sentarse/sit ； 老人 没 吃 ， 你 也=tampoco/either 先 别 吃 。 | No te sientes antes que los mayores ni empieces a comer antes que ellos. | Don’t sit down before the older people do, and don’t start eating before them either. |
-| 筷子 不 能=puede/can 站2 在=en/in 米饭 里=en/in ， 因为 那 是=es/is 给=para/for 死 去 的 人=personas/people 用 的=énfasis/emphasis 。 | No dejes los palillos parados en el arroz: así se les ofrece a los difuntos. | Don’t leave your chopsticks standing up in your rice. That’s how food is offered to the dead. |
+| 筷子 不 能=puede/can 站2 在=en/in 米饭 里=en/in ， 因为 那 是=es/is 给=para/for 死 去=se_fue/gone 的 人=personas/people 用 的=énfasis/emphasis 。 | No dejes los palillos parados en el arroz: así se les ofrece a los difuntos. | Don’t leave your chopsticks standing up in your rice. That’s how food is offered to the dead. |
 | 有=hay/there_is 人=gente/people 给=para/for 你 倒 茶 ， 你 可以 说=decir/say 谢谢 ， 或是 用=con/with 手 在=en/in 桌子 上=en/on 轻=suave/gentle 轻=suave/gentle 敲=golpear/tap 两 下=vez/time 。 | Si alguien te sirve té, puedes dar las gracias o tocar la mesa dos veces con los dedos. | When someone pours you tea, you can say thank you, or tap the table lightly twice with your fingers. |
 | 盘子 里=en/in 的 菜=platos/dishes 最好 剩=quedar/remain 一点儿=un_poco/a_bit ： 都=todo/all 吃 完 了 ， 朋友 会=futuro/will 想=pensar/think ， 是=es/is 不 是=es/is 做 得 不 够 ？ | Conviene dejar un poco en el plato: si te lo acabas todo, tu amigo pensará que no alcanzó. | It’s best to leave a little on the plate. If you finish everything, your friend may think there wasn’t enough. |
 | 这些 风俗 ， 南方 和 北方 有=tiene/has 差别 ， 老人 和 年轻 人=gente/people 也 有=tienen/have 差别 。 | Estas costumbres cambian entre el sur y el norte, y también entre los mayores y los jóvenes. | These customs differ between south and north, and between older and younger people too. |
@@ -269,7 +269,7 @@ It’s a slightly more written 或者. Repeated, it lists what usually happens: 
 
 | text | es | en |
 | --- | --- | --- |
-| 房东 门 上=en/on 的 “ 福 ” 字 坏 了 ， 阿里 想=quiere/wants_to 帮 她 贴 一=un/a 张2 新 的=uno/one 。 | El 福 de la puerta de la casera se rompió y Ali quiere ayudarle a poner uno nuevo. | The 福 on the landlady’s door has torn, and Ali wants to help her put up a new one. |
+| 房东 门 上=en/on 的 “ 福 ” 字 坏=roto/torn 了 ， 阿里 想=quiere/wants_to 帮 她 贴 一=un/a 张2 新 的=uno/one 。 | El 福 de la puerta de la casera se rompió y Ali quiere ayudarle a poner uno nuevo. | The 福 on the landlady’s door has torn, and Ali wants to help her put up a new one. |
 | 他 熟练 地 剪·好=listo/done 四 张2 纸 ， 贴·在=en/at 门 上=en/on ， 可是 贴 倒=al_revés/upside_down 了 。 | Recorta con soltura cuatro tiras de cinta y lo pega en la puerta, pero de cabeza. | He deftly cuts four bits of tape and sticks it to the door, but upside down. |
 | 大卫 看见 了 ， 赶快 说=decir/say ： “ 快=rápido/quickly 拿=tomar/take 下来 ！ 她 要=ir_a/going_to 生气 了 ！ ” | David lo ve y le dice: «¡Quítalo, rápido! ¡Se va a enojar!». | David sees it and says, “Quick, take it down! She’ll be furious!” |
 | 没 想=pensar/think·到=lograr/manage 房东 笑=reírse/laugh 了 ： “ 福 倒=al_revés/upside_down 了 ， 就 是=es/is 福 到 了 。 这 是=es/is 我们=nuestro/our 的 传统=tradición/tradition ！ ” | Pero la casera se ríe: «El 福 está de cabeza, o sea que la suerte ya llegó. ¡Es nuestra tradición!». | But the landlady laughs. “福 is upside down, so good luck has arrived. That’s our tradition!” |

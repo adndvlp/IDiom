@@ -156,7 +156,7 @@ It’s for shoes, screws and grips: 鞋太紧. It’s also for time and money wh
 | --- | --- | --- |
 | 这 双 鞋 有点儿 [紧/滑/弯] ， 我 想=quiero/want_to 换 大 一 号=número/number 的=uno/one 。 | Estos zapatos me aprietan un poco, quiero un número más grande. | These shoes are a bit tight. I’d like the next size up. |
 | 时间 很 紧 ， 路 上=en/on 再=luego/then 吃 吧 。 | Vamos muy justos de tiempo, comemos en el camino. | We’re short on time. Let’s eat on the way. |
-| 前面 的 路 不 好=fácil/easy 走 ， 请 把 安全带 紧=ajustar/tighten 一·紧=ajustar/tighten 。 | El camino que sigue tiene baches, por favor ajústense el cinturón. | The road ahead is bumpy, so please tighten your seat belts. |
+| 前面 的 路 不 好=fácil/easy 走=avanzar/travel ， 请 把 安全带 紧=ajustar/tighten 一·紧=ajustar/tighten 。 | El camino que sigue tiene baches, por favor ajústense el cinturón. | The road ahead is bumpy, so please tighten your seat belts. |
 
 ## rule swaying
 

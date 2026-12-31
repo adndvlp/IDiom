@@ -64,7 +64,7 @@ review:
 | 昨天 晚上 ， 我 看=ver/watch·了=completado/completed 一=un/a 部=unidad/unit 关于 海 底 世界 的 纪录片 。 | Anoche vi un documental sobre el mundo submarino. | Last night I watched a documentary about life on the ocean floor. |
 | 这 是=es/is 一=un/a 部=unidad/unit 经典 老 电影 。 | Es un clásico del cine. | It’s a classic old movie. |
 | 她 毕业 后=después/after 从事 影视 工作=trabajo/work 。 | Después de graduarse se dedicó al cine y la televisión. | After graduating, she went to work in film and TV. |
-| 这 家=unidad/unit 影视 公司 去年 只2 拍=grabar/film·了=completado/completed 一=un/a 部=unidad/unit 电影 ， 却 赚·了=completado/completed 很 多=muchos/many 钱 。 | Esta productora hizo una sola película el año pasado, pero ganó muchísimo. | This film and TV company made only one film last year but earned a lot of money. |
+| 这 家=unidad/unit 影视 公司 去年 只2 拍=grabar/film·了=completado/completed 一=un/a 部=unidad/unit 电影 ， 却 赚·了=completado/completed 很 多=mucho/much 钱 。 | Esta productora hizo una sola película el año pasado, pero ganó muchísimo. | This film and TV company made only one film last year but earned a lot of money. |
 
 ## rule in-front-and-behind
 
@@ -127,7 +127,7 @@ You already know 连……都. Before a verb with a quantity, 连 means “in a 
 
 | text | es | en |
 | --- | --- | --- |
-| 这 本 小说 我 连=seguidas/in_a_row 看·了=completado/completed 三 遍 。 | Leí esta novela tres veces seguidas. | I read this novel three times in a row. |
+| 这 本 小说 我 连=seguidas/in_a_row 看=leer/read·了=completado/completed 三 遍 。 | Leí esta novela tres veces seguidas. | I read this novel three times in a row. |
 | 两 个 房间 连=unir/join 在=en/at 一起 。 | Las dos habitaciones están comunicadas. | The two rooms are joined together. |
 | 他 失败 过 无数 次=veces/times ， 但是 从来=nunca/never 没 放弃 。 | Fracasó incontables veces, pero nunca se rindió. | He failed countless times, but he never gave up. |
 

@@ -78,9 +78,9 @@ On labels: 含糖, 含有牛奶. The amount is the 含量, which is 高 or 低. 
 | text | es | en |
 | --- | --- | --- |
 | 这 种 饼干 [含有/保证/养成] 牛奶 和 鸡蛋 。 | Estas galletas contienen leche y huevo. | These cookies contain milk and eggs. |
-| 不 含 糖 的 汽水 也=tampoco/either 不 能=puede/can 喝 太 多=muchos/many 。 | Ni del refresco sin azúcar conviene tomar demasiado. | Even sugar-free soda isn’t something to drink too much of. |
+| 不 含 糖 的 汽水 也=tampoco/either 不 能=puede/can 喝 太 多=mucho/much 。 | Ni del refresco sin azúcar conviene tomar demasiado. | Even sugar-free soda isn’t something to drink too much of. |
 | 橙子 里=en/in 哪=cuál/which 种 营养 的 含量 最 高 ？ | ¿Qué nutriente es el más abundante en la naranja? | Which nutrient do oranges have the most of? |
-| 黄瓜 含 的 水分 特别 多=muchos/many 。 | El pepino contiene muchísima agua. | Cucumbers contain a great deal of water. |
+| 黄瓜 含 的 水分 特别 多=mucho/much 。 | El pepino contiene muchísima agua. | Cucumbers contain a great deal of water. |
 
 ## rule on-the-label
 
@@ -98,8 +98,8 @@ The back of a package lists the ingredients, 成分表, and the calories, 热量
 | text | es | en |
 | --- | --- | --- |
 | 买 零食 前 ， 她 总是 先 看=leer/read [成分/水分/口味] 表=lista/list 。 | Antes de comprar una botana, siempre lee la lista de ingredientes. | Before buying a snack, she always checks the ingredients. |
-| 运动=hacer_ejercicio/exercise 的 时候 ， 身体 需要 更 多=muchos/many 的 热量 。 | Cuando haces ejercicio, el cuerpo necesita más calorías. | When you exercise, your body needs more calories. |
-| 西瓜 [水分/营养/种类] 多=muchos/many ， 夏天 吃 最 舒服=bien/well 。 | La sandía tiene mucha agua, no hay nada mejor en verano. | Watermelon is full of water, so it’s the best thing to eat in summer. |
+| 运动=hacer_ejercicio/exercise 的 时候 ， 身体 需要 更 多=mucho/much 的 热量 。 | Cuando haces ejercicio, el cuerpo necesita más calorías. | When you exercise, your body needs more calories. |
+| 西瓜 [水分/营养/种类] 多=mucho/much ， 夏天 吃 最 舒服=bien/well 。 | La sandía tiene mucha agua, no hay nada mejor en verano. | Watermelon is full of water, so it’s the best thing to eat in summer. |
 
 ## rule past-its-date
 
@@ -134,7 +134,7 @@ You can have 胃病 or 胃疼. 消化 also works for news and ideas: 太多了�
 
 | text | es | en |
 | --- | --- | --- |
-| 晚上 吃 得 太 多=muchos/many ， [胃/腿/皮肤] 会=futuro/will 不 舒服=bien/well 。 | Si cenas demasiado, te va a caer pesado. | If you eat too much at night, your stomach will feel bad. |
+| 晚上 吃 得 太 多=mucho/much ， [胃/腿/皮肤] 会=futuro/will 不 舒服=bien/well 。 | Si cenas demasiado, te va a caer pesado. | If you eat too much at night, your stomach will feel bad. |
 | 吃 完 饭 走·一·走 ， 容易 消化 。 | Caminar un poco después de comer ayuda a la digestión. | A little walk after a meal helps digestion. |
 | 我 对=a/to 海鲜 [过敏/减肥/过期] ， 一=en_cuanto/as_soon_as 吃 就=entonces/then 难受 。 | Soy alérgico a los mariscos: en cuanto como, me siento mal. | I’m allergic to seafood. As soon as I eat it, I feel sick. |
 | 吃 得 太 快 ， 胃 来不及 消化 。 | Si comes muy rápido, al estómago no le da tiempo de digerir. | If you eat too fast, your stomach has no time to digest. |
@@ -227,7 +227,7 @@ V得 and V不得 say whether something can or shouldn’t be done: 这种花吃�
 | ali | 过期 一点儿 没关系 吧=suposición/guess ？ 闻·着 也=tampoco/either 不 臭 。 | Un poquito caducado no importa, ¿o sí? Ni siquiera huele mal. | It’s only a little past its date. Does it matter? It doesn’t even smell. |
 | liming | 吃 不·得=poder/able ！ 你 想=quieres/want_to 去 医院 住=quedarse/stay 两 个 月=meses/months 吗 ？ | ¡Eso no se come! ¿Quieres irte dos meses al hospital? | Don’t eat that! Do you want to live in the hospital for two months? |
 | mali | 那=entonces/then 这 瓶 豆浆 呢 ？ | ¿Y esta leche de soya? | What about this soy milk? |
-| liming | 成分 表=lista/list 上=en/on 最 多=muchos/many 的=cosas/things 是=son/are 水 和 糖 …… 这=esto/this 也=hasta/even 算=contar_como/count 豆浆 ？ | Lo que más lleva es agua y azúcar… ¿y a esto le dicen leche de soya? | It’s mostly water and sugar… and they call this soy milk? |
+| liming | 成分 表=lista/list 上=en/on 最 多=mucho/much 的=cosas/things 是=son/are 水 和 糖 …… 这=esto/this 也=hasta/even 算=contar_como/count 豆浆 ？ | Lo que más lleva es agua y azúcar… ¿y a esto le dicen leche de soya? | It’s mostly water and sugar… and they call this soy milk? |
 | ali | 我 明白 了 。 所以 房东 阿姨 说=decir/say ， 自己 做 的 最 有=tiene/has 营养 。 | Ya entendí. Por eso la casera dice que lo más nutritivo es lo que hace uno mismo. | Now I get it. That’s why the landlady says the most nutritious food is what you make yourself. |
 | liming | 她 还=además/also 说=decir/say ， 早上 四 点 起床 对=para/for 身体=salud/health 有益 呢=énfasis/emphasis 。 | También dice que levantarse a las cuatro de la mañana es muy sano. | She also says getting up at four in the morning is good for you. |
 
@@ -239,7 +239,7 @@ V得 and V不得 say whether something can or shouldn’t be done: 这种花吃�
 | text | es | en |
 | --- | --- | --- |
 | 问 ： 不 吃 早饭 ， 可以 减肥 吗 ？ | Pregunta: ¿se baja de peso sin desayunar? | Question: Can you lose weight by skipping breakfast? |
-| 答 ： 不 吃 早饭 ， 上午 没有=no_hay/there_isn’t 力气 ， 中午 又 会=futuro/will 吃 太 多=muchos/many ， 胃 也=tampoco/either 不 舒服=bien/well 。 | Respuesta: sin desayuno, uno pasa la mañana sin fuerzas, come de más al mediodía y se lastima el estómago. | Answer: If you skip breakfast, you’ll have no energy all morning, eat too much at lunch and upset your stomach. |
+| 答 ： 不 吃 早饭 ， 上午 没有=no_hay/there_isn’t 力气 ， 中午 又 会=futuro/will 吃 太 多=mucho/much ， 胃 也=tampoco/either 不 舒服=bien/well 。 | Respuesta: sin desayuno, uno pasa la mañana sin fuerzas, come de más al mediodía y se lastima el estómago. | Answer: If you skip breakfast, you’ll have no energy all morning, eat too much at lunch and upset your stomach. |
 | 问 ： 果汁 跟 水果 一样 有=tiene/has 营养 吗 ？ | Pregunta: ¿el jugo es tan nutritivo como la fruta? | Question: Is juice as nutritious as fruit? |
 | 答 ： 不 一样 。 一=un/a 杯 果汁 里=en/in 糖 的 含量 很 高 ， 适当 喝 一点儿 就=entonces/then 好 。 | Respuesta: no. Un vaso de jugo tiene mucha azúcar; con un poco basta. | Answer: No. A glass of juice is high in sugar, so a little is plenty. |
 | 问 ： 哪=cuál/which 种 食物 最 有益 健康=salud/health ？ | Pregunta: ¿qué alimento es el más sano? | Question: Which food is best for your health? |
@@ -253,7 +253,7 @@ V得 and V不得 say whether something can or shouldn’t be done: 这种花吃�
 | text | es | en |
 | --- | --- | --- |
 | 学校 旁边 有=hay/there_is 一=un/a 家=unidad/unit 小 面包 店 ， 每 个 袋子 上=en/on 都 写·着 ： | Junto a la escuela hay una panadería pequeña, y en todas sus bolsas dice: | There’s a little bakery by the school, and every one of its bags says: |
-| “ 成分 ： 牛奶 、 鸡蛋 、 一点儿=un_poco/a_bit 糖 、 很 多=muchos/many 时间 。 | «Ingredientes: leche, huevo, un poco de azúcar, mucho tiempo. | “Ingredients: milk, eggs, a little sugar, a lot of time. |
+| “ 成分 ： 牛奶 、 鸡蛋 、 一点儿=un_poco/a_bit 糖 、 很 多=mucho/much 时间 。 | «Ingredientes: leche, huevo, un poco de azúcar, mucho tiempo. | “Ingredients: milk, eggs, a little sugar, a lot of time. |
 | 保质期 ： 今天 。 | Caducidad: hoy. | Best before: today. |
 | 过敏 的 人 请 注意 ： 含有 早上 五 点 的 快乐 。 | Aviso para alérgicos: contiene alegría de las cinco de la mañana. | Allergy warning: contains five o’clock in the morning happiness. |
 | 热量 ： 别 问 ， 吃 就=entonces/then 对=bien/right 了 。 ” | Calorías: no pregunte, usted coma». | Calories: don’t ask. Just eat it.” |

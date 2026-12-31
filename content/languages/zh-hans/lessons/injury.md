@@ -276,7 +276,7 @@ After a verb, 过来 means getting back to normal: 醒过来, 恢复过来, 明�
 | 第-一=primera/first 次 来 我们=nuestro/our 医院 ？ 看·一·看=leer/read 这 几=unas/a_few 条 。 | ¿Es su primera vez en nuestro hospital? Lea estos puntos. | First time at our hospital? Read these points. |
 | 一 、 可以 用=con/with 手机 挂号 。 来 的 时候 ， 别 忘·了=completado/completed 带 身份证 。 | 1. Puede sacar turno con el celular. Al venir, no olvide su identificación. | 1. You can register on your phone. Remember to bring your ID. |
 | 二 、 小 病 请 看=consultar/see 门诊 。 急诊 不 按=según/by 时间 排队 ， 先 抢救 病情 最 严重 的 人=personas/people 。 | 2. Para males menores, vaya a consulta externa. En urgencias no cuenta quién llegó antes: primero se atiende a los más graves. | 2. For minor illnesses, please use the outpatient clinic. The ER doesn’t go by arrival time: the most serious cases come first. |
-| 三 、 看 病人 的 时间 是=es/is 下午 三 点 到=hasta/to 七 点 。 病房 不 大 ， 一=un/a 次 最 多=más/more 进 两 个 人=personas/people 。 | 3. Las visitas son de tres a siete de la tarde. Los cuartos son chicos: máximo dos personas a la vez. | 3. Visiting hours are 3 to 7 p.m. The wards are small, so two visitors at a time at most. |
+| 三 、 看=visitar/visit 病人 的 时间 是=es/is 下午 三 点 到=hasta/to 七 点 。 病房 不 大 ， 一=un/a 次 最 多=más/more 进 两 个 人=personas/people 。 | 3. Las visitas son de tres a siete de la tarde. Los cuartos son chicos: máximo dos personas a la vez. | 3. Visiting hours are 3 to 7 p.m. The wards are small, so two visitors at a time at most. |
 | 四 、 送=regalar/give 病人 花2 不如=mejor/better_to 送=regalar/give 水果 ： 花2 可能 让=hacer_que/make 别的 病人 不 舒服=bien/well 。 | 4. Mejor que flores, traiga fruta: las flores pueden caerles mal a otros enfermos. | 4. Bring fruit rather than flowers: flowers can bother other patients. |
 
 ## text three-beds

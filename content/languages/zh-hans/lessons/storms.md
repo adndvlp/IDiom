@@ -61,7 +61,7 @@ The 天气预报 tells you tomorrow’s weather. 预测 is working out what’s 
 | 天气 [预报/损失/措施] 说=decir/say 明天 晴 ， 所以 我 带 了=completado/completed 伞 。 | El pronóstico dice que mañana estará despejado, así que me llevo el paraguas. | The forecast says it’ll be sunny tomorrow, so I’m taking an umbrella. |
 | 谁 也=ni/even 预测 不 了2=poder/able 这 场 比赛 的 比分 。 | Nadie puede predecir el marcador de este partido. | No one can predict the score of this game. |
 | 这 个 周末 北方 升温 ， 南方 有=hay/there_are 降水 。 | Este fin de semana sube la temperatura en el norte y habrá lluvias en el sur. | This weekend it’ll warm up in the north, with rain in the south. |
-| 预报 说=decir/say 今天 降水 不 多=muchos/many ， 可是 街 上=en/on 已经 能=puede/can 划 船 了 。 | El pronóstico decía que llovería poco, pero en la calle ya se puede remar. | The forecast said there wouldn’t be much rain, but you could already row a boat down the street. |
+| 预报 说=decir/say 今天 降水 不 多=mucho/much ， 可是 街 上=en/on 已经 能=puede/can 划 船 了 。 | El pronóstico decía que llovería poco, pero en la calle ya se puede remar. | The forecast said there wouldn’t be much rain, but you could already row a boat down the street. |
 | 三 月 一=en_cuanto/as_soon_as 升温 ， 花2 就=entonces/then 都=ya/already 开=florecer/bloom 了 。 | En marzo, en cuanto sube la temperatura, se abren todas las flores. | In March, as soon as it warms up, all the flowers come out. |
 | 电视 上=en/on 预报=pronosticar/forecast 今天 夜间 有=hay/there_is 雪 。 | En la tele pronosticaron nieve para esta noche. | The TV’s forecasting snow for tonight. |
 

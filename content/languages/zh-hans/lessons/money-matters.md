@@ -158,7 +158,7 @@ For your phone, you pay 话费. 充值 is to put money on an account or a card: 
 | --- | --- | --- |
 | 我=mi/my 的 饭 卡 没=no_tener/not_have 钱 了 ， 得2 去 [充值/充电/签名] 。 | Mi tarjeta del comedor ya no tiene saldo, tengo que recargarla. | My meal card is out of money. I need to top it up. |
 | 你 这 个 月 的 话费 怎么=por_qué/how_come 这么 高 ？ | ¿Por qué salió tan alto tu teléfono este mes? | Why is your phone bill so high this month? |
-| 我 帮 奶奶 充值 话费 ， 她 一定=sin_falta/be_sure_to 要=tienes_que/have_to 还2 我=me/me 现金 。 | Le puse saldo al teléfono de mi abuela y ella insistió en devolvérmelo en efectivo. | I topped up Grandma’s phone, and she insisted on paying me back in cash. |
+| 我 帮 奶奶 充值 话费 ， 她 一定=sin_falta/be_sure_to 要=se_empeña_en/insists_on 还2 我=me/me 现金 。 | Le puse saldo al teléfono de mi abuela y ella insistió en devolvérmelo en efectivo. | I topped up Grandma’s phone, and she insisted on paying me back in cash. |
 
 ## rule setting-up-an-account
 

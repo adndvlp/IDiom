@@ -151,7 +151,7 @@ Either the water or the thing holding it can leak: 漏水, 屋子漏了. A word 
 
 | text | es | en |
 | --- | --- | --- |
-| 搬·进 新 楼 以后 ， 大家 的 居住 条件 [改善/维修/更换] 了=completado/completed 很 多=muchos/many 。 | Al mudarse al edificio nuevo, las condiciones de vida de todos mejoraron mucho. | After moving into the new building, everyone’s living conditions improved a lot. |
+| 搬·进 新 楼 以后 ， 大家 的 居住 条件 [改善/维修/更换] 了=completado/completed 很 多=mucho/much 。 | Al mudarse al edificio nuevo, las condiciones de vida de todos mejoraron mucho. | After moving into the new building, everyone’s living conditions improved a lot. |
 | 这个 小区 的 健身 设施 都 是=son/are 免费 的=énfasis/emphasis 。 | Los aparatos de ejercicio de este conjunto son gratis. | All the exercise equipment in this complex is free to use. |
 
 ## rule gray-and-dusty
@@ -291,7 +291,7 @@ Three words you know, with new jobs: 正 is “straight,” the opposite of 斜;
 | 第 二 ， 别 急=apurarse/hurry·着 拆=derribar/tear_down 。 老 木头 擦 干净 ， 常常 比 新 的=uno/one 好看 。 | Segundo, no se apure a derribar. La madera vieja, ya limpia, suele verse mejor que la nueva. | Second, don’t rush to tear things out. Old wood, once cleaned, often looks better than new. |
 | 第 三 ， 不 知道 选 什么 颜色 ， 就=entonces/then 选 灰色 或者 白色 。 | Tercero, si no sabe qué color elegir, elija gris o blanco. | Third, if you don’t know what color to choose, go with gray or white. |
 | 第 四 ， 手工 做 的 小 装饰=adorno/decoration 比 贵 的 家具 更 有=tiene/has 感情 。 | Cuarto, un adorno hecho a mano tiene más sentimiento que un mueble caro. | Fourth, a small handmade decoration means more than expensive furniture. |
-| 最后 ， 改善 生活 不 一定=necesariamente/necessarily 要=hay_que/have_to 花 很 多=muchos/many 钱 ， 有时 换 一=un/a 个 灯 就=ya/already 够 了 。 | Por último, para vivir mejor no siempre hay que gastar mucho: a veces basta con cambiar una lámpara. | Finally, improving your life doesn’t have to cost a lot. Sometimes a new lamp is enough. |
+| 最后 ， 改善 生活 不 一定=necesariamente/necessarily 要=hay_que/have_to 花 很 多=mucho/much 钱 ， 有时 换 一=un/a 个 灯 就=ya/already 够 了 。 | Por último, para vivir mejor no siempre hay que gastar mucho: a veces basta con cambiar una lámpara. | Finally, improving your life doesn’t have to cost a lot. Sometimes a new lamp is enough. |
 
 ## text behind-the-wall
 

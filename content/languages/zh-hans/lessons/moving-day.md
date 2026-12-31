@@ -222,7 +222,7 @@ It has two uses: something short-term, 临时工作, and something that comes up
 | who | text | es | en |
 | --- | --- | --- | --- |
 | ali | 您 好=hola/hello ！ 我 叫 阿里 ， 从=de/from 埃及 来 ， 是=soy/am 新 来 的 邻居 。 | ¡Buenos días! Me llamo Ali, soy de Egipto. Soy el vecino nuevo. | Hello! I’m Ali, from Egypt. I’m the new neighbor. |
-| landlord | 欢迎 欢迎 ！ 吃 早餐 了 吗 ？ 天=cielo/sky 啊 ， 怎么=por_qué/how_come 这么=tan/so 多=muchos/many 包裹 ？ | ¡Bienvenido, bienvenido! ¿Ya desayunaste? ¡Ay, cuántos paquetes! | Welcome, welcome! Have you had breakfast? My goodness, why so many packages? |
+| landlord | 欢迎=bienvenido/welcome 欢迎=bienvenido/welcome ！ 吃 早餐 了 吗 ？ 天=cielo/sky 啊 ， 怎么=por_qué/how_come 这么=tan/so 多=muchos/many 包裹 ？ | ¡Bienvenido, bienvenido! ¿Ya desayunaste? ¡Ay, cuántos paquetes! | Welcome, welcome! Have you had breakfast? My goodness, why so many packages? |
 | ali | 不 多=muchos/many ， 才=solo/only 二·十·三 个 。 | No son muchos, solo veintitrés. | It’s not that many. Only twenty-three. |
 | landlord | 你=tu/your 的 卧室 只2 有=hay/there_is 一=un/a 个 柜子 啊 ！ 里头 都=todo/all 是=es/is 什么 ？ | ¡Pero si en tu recámara solo hay un armario! ¿Qué traes ahí adentro? | But there’s only one cabinet in your bedroom! What’s in all of them? |
 | ali | 相机 。 我 在=en/at 大学 学=aprender/learn 拍=grabar/film 电影 。 | Cámaras. Estudio cine en la universidad. | Cameras. I’m studying filmmaking at university. |

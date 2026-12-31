@@ -57,7 +57,7 @@ These are the words that open a gala. You’ll also hear 欢迎光临 when you w
 
 | text | es | en |
 | --- | --- | --- |
-| 欢迎 光临 ！ 几=qué/what 位 ？ | ¡Bienvenidos! ¿Cuántos son? | Welcome! How many of you are there? |
+| 欢迎=bienvenido/welcome 光临 ！ 几=qué/what 位 ？ | ¡Bienvenidos! ¿Cuántos son? | Welcome! How many of you are there? |
 | 演出=función/show [即将/先后/极其] 开始 ， 请 关=apagar/turn_off·上=cerrar/shut 手机 。 | La función está por comenzar. Apaguen sus teléfonos, por favor. | The show is about to begin. Please turn off your phones. |
 | 这 是=es/is 她 首次 导演=dirigir/direct 影片 。 | Es la primera película que dirige. | This is the first film she’s directed. |
 | 今天 是=es/is 我们 结婚 二·十 周年 。 | Hoy cumplimos veinte años de casados. | Today is our twentieth wedding anniversary. |
@@ -144,7 +144,7 @@ These are the words that open a gala. You’ll also hear 欢迎光临 when you w
 | --- | --- | --- |
 | 市 政府 大力 发展 公共 交通=transporte/transportation 。 | El gobierno municipal impulsa con fuerza el transporte público. | The city government is putting its full weight behind public transportation. |
 | 别 只2 说=decir/say ， 要=hay_que/have_to 行动 ！ | ¡Menos palabras y más acción! | Don’t just talk. Do something! |
-| 欢迎 大家 收看 今天 的 节目=programa/program 。 | Bienvenidos al programa de hoy. | Welcome to today’s show. |
+| 欢迎=bienvenido/welcome 大家 收看 今天 的 节目=programa/program 。 | Bienvenidos al programa de hoy. | Welcome to today’s show. |
 | 请 不要 [插/挥/翻] 队=fila/line 。 | No se meta en la fila, por favor. | Please don’t cut in line. |
 | 有=hay/there_is 人=gente/people 靠=depender_de/rely_on 运气 ， 有=hay/there_is 人=gente/people 靠=depender_de/rely_on 努力=esfuerzo/effort 。 | Unos confían en la suerte y otros en el esfuerzo. | Some people count on luck, and some on hard work. |
 | 感谢 各位 的 大力 帮助=ayuda/help ！ | ¡Gracias a todos por su enorme ayuda! | Thank you all for your tremendous help! |
@@ -173,7 +173,7 @@ These are the words that open a gala. You’ll also hear 欢迎光临 when you w
 
 | text | es | en |
 | --- | --- | --- |
-| 各位 老师 、 同学 、 邻居 们 ， 晚上 好=buenas/good ！ 欢迎 光临 ！ 我 是=soy/am 主持 今天 晚会 的 安娜 。 | Profesores, compañeros, vecinos: ¡buenas noches y bienvenidos! Soy Anna y conduzco la gala de hoy. | Teachers, classmates, neighbors: good evening and welcome! I’m Anna, your host for tonight. |
+| 各位 老师 、 同学 、 邻居 们 ， 晚上 好=buenas/good ！ 欢迎=bienvenido/welcome 光临 ！ 我 是=soy/am 主持 今天 晚会 的 安娜 。 | Profesores, compañeros, vecinos: ¡buenas noches y bienvenidos! Soy Anna y conduzco la gala de hoy. | Teachers, classmates, neighbors: good evening and welcome! I’m Anna, your host for tonight. |
 | 您 即将 看=ver/watch·到=lograr/manage 的 影片 ， 叫 《 院子 里=en/in 的 一=un/a 年 》 。 导演 阿里 从 九 月 拍=grabar/film 到=hasta/to 六 月 ， 先后=sucesivamente/successively 拍=grabar/film·了=completado/completed 三·百 多=y_pico/plus 个 小时=horas/hours 。 | La película que están a punto de ver se llama «Un año en el patio». Su director, Ali, filmó de septiembre a junio más de trescientas horas. | The film you’re about to see is called “A Year in the Courtyard.” Its director, Ali, filmed from September to June, more than three hundred hours in all. |
 | 影片 里=en/in 没有=no_hay/there_isn’t 知名 演员 ， 也=tampoco/either 没有=no_hay/there_isn’t 重大 事件 。 有的 是=es/is 包子 、 毛笔 字 、 一=un/a 场=unidad/unit 婚礼 ， 和 几=unas/a_few 次=veces/times 吵 得 不得了=muchísimo/extremely 的 会2 。 | No hay actores famosos ni grandes acontecimientos. Hay bollos, caligrafía, una boda y varias reuniones de lo más ruidosas. | There are no famous actors in it, and no major events. What there is: buns, brush writing, a wedding, and several very noisy meetings. |
 | 阿里 说=decir/say ， 开始 的 时候 ， 他 以为 自己 在=está/is 拍=grabar/film 一=un/a 座 老 房子 。 后来 才 明白 ， 他 拍=grabar/film 的=que/that 是=es/is 一=un/a 个 家=familia/family 怎么 形成 。 | Ali cuenta que al principio creía estar filmando una casa vieja. Después entendió que filmaba cómo se forma una familia. | Ali says that at first, he thought he was filming an old house. Only later did he realize he was filming how a family forms. |

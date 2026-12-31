@@ -77,7 +77,7 @@ China has two New Years: 元旦, January first, and 春节. 国庆 starts on Oct
 
 | text | es | en |
 | --- | --- | --- |
-| [元旦/除夕/生肖] 只2 放 一=un/a 天=día/day 假 。 | El primero de enero solo da un día libre. | You only get one day off for New Year’s Day. |
+| [元旦/除夕/生肖] 只2 放=dar/give 一=un/a 天=día/day 假 。 | El primero de enero solo da un día libre. | You only get one day off for New Year’s Day. |
 | 国庆 的 时候 ， 去 哪儿 都=cualquier_parte/anywhere 是=es/is 人=personas/people 。 | En la fiesta nacional hay gente en todas partes. | Over the National Day holiday, it’s crowded everywhere. |
 | 新 日历 挂·在=en/at 厨房 里=en/in 。 | El calendario nuevo está colgado en la cocina. | The new calendar’s hanging in the kitchen. |
 | 年初 我 换 了=completado/completed 工作=trabajo/work 。 | A principios de año cambié de trabajo. | I changed jobs at the start of the year. |

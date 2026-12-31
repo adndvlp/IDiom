@@ -163,7 +163,7 @@ A 相似 lo une 跟 o 与: 跟……相似. 排列 pide un criterio: 按人口�
 | chen | 情况 有点儿 相似 。 十 个 中国 人 里=en/in ， 有=hay/there_is 九 个 住·在=en/at 东部 和 南方 。 西部 很 大 ， 人口 却 很 少 。 | La situación se parece un poco. De cada diez chinos, nueve viven en el este y el sur. El oeste es enorme, pero tiene muy poca gente. | It’s somewhat similar. Nine out of ten Chinese people live in the east and south. The west is huge, but it has very few people. |
 | ali | 那=entonces/then 我 可以 说=decir/say ， 北京 在=en/in 中国 的 中心 吗 ？ | ¿Entonces puedo decir que Beijing está en el centro de China? | So can I say Beijing is in the center of China? |
 | chen | 不 能=puede/can 。 地图 的 中心 在=en/in 西 边 ， 离 北京 有=tiene/has 一·千 多=y_pico/plus 公里 。 | No. El centro del mapa queda al oeste, a más de mil kilómetros de Beijing. | You can’t. The center of the map lies to the west, more than a thousand kilometers from Beijing. |
-| ali | 谢谢 ！ 我 记=anotar/note·下=anotar/down 了 。 最后=último/last 一=un/a 句 是=es/is ：“ 欢迎 大家 来 埃及 ， 包括 猫 。 ” | ¡Gracias! Lo anoto. Y mi última frase es: «Todos son bienvenidos en Egipto, incluidos los gatos». | Thanks! I’ve written that down. And my last line is, “Everyone’s welcome in Egypt, including cats.” |
+| ali | 谢谢 ！ 我 记=anotar/note·下=anotar/down 了 。 最后=último/last 一=un/a 句 是=es/is ：“ 欢迎=bienvenido/welcome 大家 来 埃及 ， 包括 猫 。 ” | ¡Gracias! Lo anoto. Y mi última frase es: «Todos son bienvenidos en Egipto, incluidos los gatos». | Thanks! I’ve written that down. And my last line is, “Everyone’s welcome in Egypt, including cats.” |
 | chen | 为什么 说=decir/say 猫 ？ | ¿Por qué los gatos? | Why cats? |
 | ali | 它 每 天 来 听 我 练习 ， 其余 的 人 都 跑 了 。 | Porque el nuestro viene todos los días a oírme ensayar. Los demás ya huyeron. | Ours comes to hear me practice every day. Everyone else has run away. |
 
