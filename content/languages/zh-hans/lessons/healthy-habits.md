@@ -78,7 +78,7 @@ As an adverb, 早晚 is “sooner or later”; as a noun, it’s mornings and ev
 
 | text | es | en |
 | --- | --- | --- |
-| 老是 不 睡觉 ， 身体 [早晚/随时/从前] 会=futuro/will 出 问题 。 | Si nunca duermes, tarde o temprano el cuerpo te lo va a cobrar. | If you never sleep, your body will pay for it sooner or later. |
+| 老是 不 睡觉 ， 身体 [早晚/随时/从前] 会=futuro/will 出=tener/have 问题 。 | Si nunca duermes, tarde o temprano el cuerpo te lo va a cobrar. | If you never sleep, your body will pay for it sooner or later. |
 | 有=hay/there_is 问题 可以 随时 给=a/to 我 打电话 。 | Si hay algún problema, puedes llamarme a cualquier hora. | You can call me any time if there’s a problem. |
 | 这 几 天=días/days 早晚 有点儿 凉 。 | Estos días refresca por la mañana y por la noche. | Mornings and evenings have been a bit chilly lately. |
 | 医院 的 急诊 随时 都 有=hay/there_is 医生 。 | En urgencias del hospital hay médicos a cualquier hora. | There are doctors in the emergency room at any time. |
@@ -98,7 +98,7 @@ Two opposites together make one idea: 大小, size; 轻重, weight, and also how
 
 | text | es | en |
 | --- | --- | --- |
-| 事情 要=hay_que/have_to 分 [轻重/早晚/体力] ， 先 做 重要 的=cosas/things 。 | Hay que distinguir lo grave de lo leve: primero lo importante. | You have to tell what matters from what doesn’t. Do the important things first. |
+| 事情 要=hay_que/have_to 分=dividir/divide [轻重/早晚/体力] ， 先 做 重要 的=cosas/things 。 | Hay que distinguir lo grave de lo leve: primero lo importante. | You have to tell what matters from what doesn’t. Do the important things first. |
 | 两 个 箱子 轻重 一样 ， 你 随便 拿 。 | Las dos cajas pesan lo mismo, agarra la que quieras. | Both boxes weigh the same. Take either one. |
 
 ## rule can-you-trust-it
@@ -134,9 +134,9 @@ You can lengthen or shorten a time, a distance or a cable: 延长两天, 缩短�
 
 | text | es | en |
 | --- | --- | --- |
-| 考试 以前 ， 图书馆 开 门 的 时间 [延长/吸收/躲] 到=hasta/to 晚上 十·二 点 。 | Antes de los exámenes, la biblioteca alarga su horario hasta las doce de la noche. | Before exams, the library stays open until midnight. |
+| 考试 以前 ， 图书馆 开=abrir/open 门 的 时间 [延长/吸收/躲] 到=hasta/to 晚上 十·二 点 。 | Antes de los exámenes, la biblioteca alarga su horario hasta las doce de la noche. | Before exams, the library stays open until midnight. |
 | 有=hay/there_is 了 高铁 ， 路 上=en/on 的 时间 缩短 了 三 个 小时=horas/hours 。 | Con el tren bala, el viaje se acortó tres horas. | With the high-speed train, the trip is three hours shorter. |
-| 工作 时间 延长 ， 睡觉 时间 缩短 ， 谁 都 受 不=o_no/or_not 了2 。 | Si se alarga el trabajo y se acorta el sueño, no hay quien aguante. | Longer work hours and shorter sleep: nobody can take that. |
+| 工作 时间 延长 ， 睡觉 时间 缩短 ， 谁 都 受不了 。 | Si se alarga el trabajo y se acorta el sueño, no hay quien aguante. | Longer work hours and shorter sleep: nobody can take that. |
 
 ## rule keep-it-or-avoid-it
 
@@ -293,7 +293,7 @@ With two words of similar or opposite meaning, it says there’s no limit at all
 | text | es | en |
 | --- | --- | --- |
 | 网上 的 健康 文章 又 多=muchos/many 又 怪 。 哪些 可靠 ？ 我们 问·了=completado/completed 医生 。 | En internet hay artículos de salud a montones, y bien raros. ¿Cuáles son confiables? Preguntamos a un médico. | There are plenty of health articles online, and some are very odd. Which can you trust? We asked a doctor. |
-| “ 出 汗 越 多=muchos/many ， 锻炼 效果 越 好=para_poder/so_that 。 ” 不 对 。 出 汗 多=muchos/many 少 跟 天气 有关 ， 强度 适合 自己 才=solo_así/only_then 重要 。 | «Entre más sudas, mejor es el ejercicio.» Falso: el sudor depende del clima; lo que importa es una intensidad adecuada para ti. | “The more you sweat, the better the workout.” False. Sweat depends on the weather. What matters is an intensity that suits you. |
+| “ 出=sudar/sweat 汗 越 多=muchos/many ， 锻炼 效果 越 好 。 ” 不 对 。 出=sudar/sweat 汗 多=muchos/many 少 跟 天气 有关 ， 强度 适合 自己 才=solo_así/only_then 重要 。 | «Entre más sudas, mejor es el ejercicio.» Falso: el sudor depende del clima; lo que importa es una intensidad adecuada para ti. | “The more you sweat, the better the workout.” False. Sweat depends on the weather. What matters is an intensity that suits you. |
 | “ 天=tiempo/weather 冷 的 时候 不用 喝 水 。 ” 不 对 。 冬天 空气 很 干2 ， 更 要=hay_que/have_to 喝 。 | «Con frío no hace falta tomar agua.» Falso: en invierno el aire es muy seco, y con más razón. | “You don’t need to drink water when it’s cold.” False. Winter air is dry, so you need it all the more. |
 | “ 笑 有助于 健康 。 ” 对 。 笑 能=puede/can 缓解 压力 ， 而且 不 花 钱 。 | «Reír es bueno para la salud.» Cierto: alivia el estrés y además es gratis. | “Laughing is good for you.” True. It relieves stress, and it’s free. |
 | “ 这 篇 文章 不 告诉 十 个 朋友 ， 就=entonces/then 会=futuro/will 生病 。 ” 这 不 是=es/is 医学 ， 这 是=es/is 没=no_tener/not_have 常识 。 | «Si no le mandas este artículo a diez amigos, te enfermarás.» Eso no es medicina, es falta de sentido común. | “If you don’t send this to ten friends, you’ll fall ill.” That’s not medicine. That’s a lack of common sense. |
@@ -308,6 +308,6 @@ With two words of similar or opposite meaning, it says there’s no limit at all
 | 我 公司 在=en/in 十·二 层 。 有=hay/there_is 一=un/a 天=día/day 电梯 坏 了 ， 大家 只好 走 上去 ， 一边 走 一边 抱怨 。 | Mi oficina está en el piso doce. Un día se descompuso el elevador y todos subimos a pie, quejándonos. | My office is on the twelfth floor. One day the elevator broke, and we all had to walk up, complaining all the way. |
 | 走·到=hasta/to 六 层 ， 没=no_tener/not_have 人=gente/people 抱怨 了 ， 因为 都 没=no_tener/not_have 力气 说话 。 | En el piso seis ya nadie se quejaba: no quedaban fuerzas para hablar. | By the sixth floor, no one was complaining. We had no strength left to talk. |
 | 走·着 走·着 ， 我 认识 了 九 层 的 小 林 。 我们 在=en/at 同一 个 楼 里=en/in 工作 了 三 年=años/years ， 从来 没 见·过 。 | Subiendo y subiendo conocí a Xiao Lin, del piso nueve. Llevábamos tres años en el mismo edificio y nunca nos habíamos visto. | On the way up, I met Xiao Lin from the ninth floor. We’d worked in the same building for three years and had never met. |
-| 电梯 修 好 以后 ， 我们 还 走 楼梯 。 一旦 习惯 了 ， 十·二 层 也=tampoco/either 不 算 高 。 | Arreglaron el elevador y seguimos usando las escaleras. Una vez que te acostumbras, doce pisos no son tanto. | Even after they fixed the elevator, we kept taking the stairs. Once you’re used to it, twelve floors isn’t so high. |
+| 电梯 修 好 以后 ， 我们 还 走 楼梯 。 一旦 习惯 了 ， 十·二 层 也=tampoco/either 不 算=contar_como/count 高 。 | Arreglaron el elevador y seguimos usando las escaleras. Una vez que te acostumbras, doce pisos no son tanto. | Even after they fixed the elevator, we kept taking the stairs. Once you’re used to it, twelve floors isn’t so high. |
 | 现在 每 天 早上 八 点 半 ， 有=hay/there_is 二·十 多=y_pico/plus 个 人=personas/people 一起 走 。 大家 说 这 个 小组 应该 有=tiene/has 个 名字 。 | Ahora, a las ocho y media, subimos juntos más de veinte. Dicen que el grupo debería tener nombre. | Now more than twenty of us walk up together at half past eight every morning. People say the group should have a name. |
 | 小 林 建议 叫 “ 电梯 坏 了 ” 。 大家 都 同意 。 | Xiao Lin propuso «Se descompuso el elevador». Todos de acuerdo. | Xiao Lin suggested “The Elevator’s Broken.” Everyone agreed. |

@@ -59,9 +59,9 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 那 场 戏 演·了=completado/completed 三 个 小时=horas/hours ， 没有=no_hay/there_isn’t 一=un/a 个 人=personas/people 离开 。 | La obra duró tres horas y no se fue nadie. | The play ran for three hours, and not one person left. |
+| 那 场=escena/scene 戏 演·了=completado/completed 三 个 小时=horas/hours ， 没有=no_hay/there_isn’t 一=un/a 个 人=personas/people 离开 。 | La obra duró tres horas y no se fue nadie. | The play ran for three hours, and not one person left. |
 | 她 第-一 次 上=subir/get_on 台=escenario/stage 的 时候 才=solo/only 六 岁 。 | La primera vez que subió a un escenario tenía apenas seis años. | She was only six the first time she went on stage. |
-| 这 个 [剧场/角色/形式] 可以 坐 八·百 个 人=personas/people 。 | En este teatro caben ochocientas personas. | This theater seats eight hundred. |
+| 这 个 [剧场/角色/形式] 可以 坐=sentarse/sit 八·百 个 人=personas/people 。 | En este teatro caben ochocientas personas. | This theater seats eight hundred. |
 | 舞台 上=en/on 只2 有=hay/there_is 一=un/a 把 椅子 。 | En el escenario solo hay una silla. | There’s only a chair on the stage. |
 | 中国 戏剧 的 历史 很 长 。 | El teatro chino tiene una larga historia. | Chinese drama has a long history. |
 | 戏剧 里=en/in ， 一=un/a 把 椅子 可以 是=es/is 一=un/a 座 山 。 | En el teatro, una silla puede ser una montaña. | In drama, a chair can be a mountain. |
@@ -83,7 +83,7 @@ A whole clause can follow 得 to say how far something goes: 激动得说不出�
 | text | es | en |
 | --- | --- | --- |
 | 她 高兴 得 忘 了 自己 在=en/in 哪儿 。 | Estaba tan contenta que se le olvidó dónde estaba. | She was so happy she forgot where she was. |
-| 外面 吵 得 我 一=un/one 个 字 都 看 不 进·去 。 | Hay tanto ruido afuera que no logro leer ni una palabra. | It’s so noisy outside that I can’t take in a single word. |
+| 外面 吵 得 我 一=un/one 个 字 都 看 不 进去 。 | Hay tanto ruido afuera que no logro leer ni una palabra. | It’s so noisy outside that I can’t take in a single word. |
 | 孩子 困 得 站2·着 就 睡·着2=dormido/asleep 了 。 | El niño tenía tanto sueño que se durmió de pie. | The boy was so sleepy he fell asleep standing up. |
 
 ## rule waves-and-fans
@@ -101,10 +101,10 @@ A whole clause can follow 得 to say how far something goes: 激动得说不出�
 
 | text | es | en |
 | --- | --- | --- |
-| 火车 开 了 ， 她 还=todavía/still 在=está/is 向 我=mí/me 挥 手 。 | El tren arrancó y ella seguía diciéndome adiós con la mano. | The train pulled out, and she was still waving to me. |
+| 火车 开=salir/leave 了 ， 她 还=todavía/still 在=está/is 向 我=mí/me 挥 手 。 | El tren arrancó y ella seguía diciéndome adiós con la mano. | The train pulled out, and she was still waving to me. |
 | 爷爷 一边 [扇/挥/录] 扇子 一边 讲 故事 。 | El abuelo cuenta historias mientras se abanica. | Grandpa tells stories while he fans himself. |
-| 刚才 下·了=completado/completed 一=un/a [阵/遍/首] 大 雨 。 | Hace un momento cayó un aguacero. | There was a heavy shower a moment ago. |
-| 台=escenario/stage 下=abajo/down 响·起 一=un/a 阵 掌声 。 | Se oyó una ovación entre el público. | A burst of applause rose from the audience. |
+| 刚才 下=caer/fall·了=completado/completed 一=un/a [阵/遍/首] 大 雨 。 | Hace un momento cayó un aguacero. | There was a heavy shower a moment ago. |
+| 台=escenario/stage 下=abajo/down 响·起=empezar/start 一=un/a 阵 掌声 。 | Se oyó una ovación entre el público. | A burst of applause rose from the audience. |
 | 空调 坏 了 ， 大家 都 在=está/is 找 扇子 扇 风 。 | Se descompuso el aire acondicionado y todos buscan un abanico. | The air conditioning broke, and everyone is looking for a fan. |
 
 ## rule saying-what-you-saw
@@ -194,12 +194,12 @@ For reviewing a show: 形容 looks for the right words, 称赞 praises, 展现 l
 
 | text | es | en |
 | --- | --- | --- |
-| 昨天 晚上 ， 一=un/a 部 知名 的 戏 在=en/at 我们 市 演出 。 第 三 场 ， 舞台 上=en/on 只2 剩·下=abajo/down 一=un/a 位 老人 。 | Anoche se presentó en nuestra ciudad una obra muy conocida. En la tercera escena queda en el escenario un anciano solo. | A well-known play came to our city last night. In the third scene, an old man is left alone on stage. |
-| 灯光 暗 了 。 他 慢 慢 地 说 ：“ 十 年=años/years 了 ， 从来 没有=no_hay/there_isn’t 人=gente/people 给=a/to 我=mí/me 打 电话 …… ” | Bajan las luces. Dice despacio: «Diez años… y nunca me llama nadie». | The lights go down. Slowly, he says, “Ten years. And nobody ever calls me.” |
-| 就 在=en/at 这 时候 ， 台=escenario/stage 下=abajo/down 响·起 了 手机 声 。 | Justo entonces suena un celular entre el público. | Just then, a phone rings in the audience. |
-| 全 场 静 极 了 。 大家 都 想=pensar/think ， 这 下=vez/time 完 了 ， 戏 被 打断 了 。 | Silencio total. Todos pensaron: se acabó, arruinaron la función. | Dead silence. Everyone thought the same thing: that’s it, the play’s ruined. |
-| 老人 却 抬·起 头 ， 惊喜 地 问 ：“ 是=soy/am 找 我=mi/my 的 吗 ？ ” | Pero el anciano alza la cabeza y pregunta ilusionado: «¿Es para mí?». | But the old man looks up, delighted, and asks, “Is it for me?” |
-| 观众 笑 得 眼泪 都 出·来 了 ， 掌声 响·了=completado/completed 整整 一=un/a 分钟=minutos/minutes 。 | El público lloró de risa y aplaudió un minuto entero. | The audience laughed until they cried and clapped for a full minute. |
+| 昨天 晚上 ， 一=un/a 部=unidad/unit 知名 的 戏 在=en/at 我们 市 演出 。 第 三 场=escena/scene ， 舞台 上=en/on 只2 剩·下=abajo/down 一=un/a 位 老人 。 | Anoche se presentó en nuestra ciudad una obra muy conocida. En la tercera escena queda en el escenario un anciano solo. | A well-known play came to our city last night. In the third scene, an old man is left alone on stage. |
+| 灯光 暗 了 。 他 慢 慢 地 说 ：“ 十 年=años/years 了 ， 从来 没有=no_hay/there_isn’t 人=gente/people 给=a/to 我=mí/me 打=hacer/make 电话 …… ” | Bajan las luces. Dice despacio: «Diez años… y nunca me llama nadie». | The lights go down. Slowly, he says, “Ten years. And nobody ever calls me.” |
+| 就 在=en/at 这 时候 ， 台=escenario/stage 下=abajo/down 响·起=empezar/start 了 手机 声=sonido/sound 。 | Justo entonces suena un celular entre el público. | Just then, a phone rings in the audience. |
+| 全 场=sala/house 静 极 了 。 大家 都 想=pensar/think ， 这 下=vez/time 完 了 ， 戏 被 打断 了 。 | Silencio total. Todos pensaron: se acabó, arruinaron la función. | Dead silence. Everyone thought the same thing: that’s it, the play’s ruined. |
+| 老人 却 抬·起=hacia_arriba/up 头 ， 惊喜 地 问 ：“ 是=soy/am 找 我=mi/my 的 吗 ？ ” | Pero el anciano alza la cabeza y pregunta ilusionado: «¿Es para mí?». | But the old man looks up, delighted, and asks, “Is it for me?” |
+| 观众 笑 得 眼泪 都 出来 了 ， 掌声 响·了=completado/completed 整整 一=un/a 分钟=minutos/minutes 。 | El público lloró de risa y aplaudió un minuto entero. | The audience laughed until they cried and clapped for a full minute. |
 | 演出 后=después/after ， 记者 问 他 ， 能=puede/can 不=o_no/or_not 能=puede/can 每 天 都 这样 演 。 他 说 ：“ 可以 ， 但是 我 不 能=puedo/can 每 天 都 找·到=lograr/manage 那么 好 的 演员 。” | Después, una periodista le preguntó si podría hacerlo así todos los días. «Sí —dijo—, pero no todos los días consigo un actor tan bueno como ese celular». | Afterward, a reporter asked whether he could play it that way every night. “Sure,” he said, “but I can’t always find a co-star as good as that phone.” |
 
 ## text the-woman-under-the-stage
@@ -209,9 +209,9 @@ For reviewing a show: 形容 looks for the right words, 称赞 praises, 展现 l
 
 | text | es | en |
 | --- | --- | --- |
-| 观众 从来 没 见·过 周 阿姨 ， 可是 没有=no_hay/there_isn’t 她 ， 就 没有=no_hay/there_isn’t 完整 的 戏 。 | El público nunca ha visto a la señora Zhou, pero sin ella ninguna obra estaría completa. | Audiences have never seen Ms. Zhou. But without her, no play would be complete. |
-| 四·十 年=años/years 了 ， 她 一直 坐 在=en/at 舞台 下面 ， 手 里=en/in 拿·着 一=un/a 本 书 。 演员 要是 忘 了 该 说 什么 ， 她 就 轻 轻 地 告诉 他 。 | Lleva cuarenta años sentada debajo del escenario con un libro en la mano. Si un actor olvida lo que sigue, ella se lo dice en voz baja. | For forty years she’s sat beneath the stage with a book in her hands. If an actor forgets what comes next, she whispers it to him. |
+| 观众 从来 没 见·过 周=Zhou/Zhou 阿姨 ， 可是 没有=no_hay/there_isn’t 她 ， 就 没有=no_hay/there_isn’t 完整 的 戏 。 | El público nunca ha visto a la señora Zhou, pero sin ella ninguna obra estaría completa. | Audiences have never seen Ms. Zhou. But without her, no play would be complete. |
+| 四·十 年=años/years 了 ， 她 一直 坐=sentarse/sit 在=en/at 舞台 下面 ， 手 里=en/in 拿·着 一=un/a 本 书 。 演员 要是 忘 了 该 说 什么 ， 她 就 轻 轻 地 告诉 他 。 | Lleva cuarenta años sentada debajo del escenario con un libro en la mano. Si un actor olvida lo que sigue, ella se lo dice en voz baja. | For forty years she’s sat beneath the stage with a book in her hands. If an actor forgets what comes next, she whispers it to him. |
 | 上=pasado/last 个 月 ， 她 要=ir_a/going_to 退休 了 。 最后 一=un/a 天=día/day ， 戏 演 到=hasta/to 最后 一=un/a 句 ， 主要 演员 突然 停 了 下来 。 | El mes pasado le llegó la jubilación. En su último día, al llegar a la última frase de la obra, el actor principal se detuvo de pronto. | Last month, it was time for her to retire. On her last day, when the play reached its very last line, the lead actor suddenly stopped. |
-| 周 阿姨 轻 轻 地 说·了=completado/completed 一=una/a 遍 。 他 没 动 。 她 又 说·了=completado/completed 一=una/a 遍 ， 他 还是 摇 头 。 | La señora Zhou le dijo la frase en voz baja. Él no se movió. Se la repitió, y él negó con la cabeza. | Ms. Zhou whispered it to him. He didn’t move. She whispered it again. He just shook his head. |
-| 最后 ， 她 着急 得 大 声 说·了=completado/completed 出来 ：“ 谢谢 你 陪·了=completado/completed 我=me/me 这么 多=muchos/many 年=años/years ！ ” | Al final, de tan angustiada, lo dijo en voz alta: «¡Gracias por acompañarme todos estos años!». | In the end she was so anxious that she said it out loud: “Thank you for staying with me all these years!” |
-| 全 场 都 听·见 了 。 演员 笑·着 走 过去 ， 把 她 请 上=subir/get_on·了=completado/completed 舞台 。 | La oyó todo el teatro. El actor, sonriendo, fue por ella y la subió al escenario. | The whole theater heard. Smiling, the actor went over and brought her up onto the stage. |
+| 周=Zhou/Zhou 阿姨 轻 轻 地 说·了=completado/completed 一=una/a 遍 。 他 没 动 。 她 又 说·了=completado/completed 一=una/a 遍 ， 他 还是=aun_así/still 摇 头 。 | La señora Zhou le dijo la frase en voz baja. Él no se movió. Se la repitió, y él negó con la cabeza. | Ms. Zhou whispered it to him. He didn’t move. She whispered it again. He just shook his head. |
+| 最后 ， 她 着急 得 大 声=voz/voice 说·了=completado/completed 出来 ：“ 谢谢 你 陪·了=completado/completed 我=me/me 这么 多=muchos/many 年=años/years ！ ” | Al final, de tan angustiada, lo dijo en voz alta: «¡Gracias por acompañarme todos estos años!». | In the end she was so anxious that she said it out loud: “Thank you for staying with me all these years!” |
+| 全 场=sala/house 都 听见 了 。 演员 笑·着 走 过去 ， 把 她 请 上=subir/get_on·了=completado/completed 舞台 。 | La oyó todo el teatro. El actor, sonriendo, fue por ella y la subió al escenario. | The whole theater heard. Smiling, the actor went over and brought her up onto the stage. |

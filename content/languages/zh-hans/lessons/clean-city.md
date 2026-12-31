@@ -81,7 +81,7 @@ First you 制定 a plan, and then you 实施 it. You 采取措施, “take measu
 | --- | --- | --- |
 | 如果 不 马上 [采取/导致/破坏] 措施 ， 后果 会=futuro/will 很 严重 。 | Si no se toman medidas de inmediato, las consecuencias serán graves. | If steps aren’t taken right away, the consequences will be serious. |
 | 新 规定 从 六 月=mes/month 一 号 开始 实施 。 | La nueva norma entra en vigor el 1 de junio. | The new rule takes effect June 1. |
-| 全 班 一·起 制定 了 学习 计划 。 | Todo el grupo elaboró junto su plan de estudio. | The whole class drew up a study plan together. |
+| 全 班 一起 制定 了 学习 计划 。 | Todo el grupo elaboró junto su plan de estudio. | The whole class drew up a study plan together. |
 | 医生 提倡 少 吃 盐 ， 多 走路 。 | Los médicos recomiendan menos sal y más caminar. | Doctors encourage people to eat less salt and walk more. |
 | 地铁 计划 推进 得 很 快 ， 明年 就 能=puede/can 开通 新 线路 。 | El plan del metro avanza rápido y el año que viene se abre una línea nueva. | The subway plan is moving along quickly, and a new line opens next year. |
 
@@ -121,7 +121,7 @@ First you 制定 a plan, and then you 实施 it. You 采取措施, “take measu
 | text | es | en |
 | --- | --- | --- |
 | 欢迎 广大 [市民/工业/后果] 参观 。 | Todos los ciudadanos son bienvenidos. | All city residents are welcome to visit. |
-| 这 个 城市 以前 靠 工业 ， 现在 靠 旅游 。 | Esta ciudad vivía de la industria y ahora vive del turismo. | This city used to live off industry. Now it lives off tourism. |
+| 这 个 城市 以前 靠=depender_de/rely_on 工业 ， 现在 靠=depender_de/rely_on 旅游 。 | Esta ciudad vivía de la industria y ahora vive del turismo. | This city used to live off industry. Now it lives off tourism. |
 | 吃 了 药 ， 他=su/his 的 状况 明显 好转 。 | Con la medicina mejoró de manera notoria. | He improved noticeably after taking the medicine. |
 | 总体 来=para/to·说 ， 我 对=a/to 这 次 考试 很 满意 。 | En general estoy contento con este examen. | Overall, I’m happy with this exam. |
 
@@ -158,7 +158,7 @@ You rule out the excuse and then add that it happens anyway: 又不是小孩子�
 
 | text | es | en |
 | --- | --- | --- |
-| 你 又 不 是=es/is 孩子 了 ， [还/就/才] 要 妈妈 叫 你 起床 ！ | Ya no eres un niño, ¡y todavía te tiene que despertar tu mamá! | You’re not a child anymore, and your mom still has to wake you up! |
+| 你 又 不 是=es/is 孩子 了 ， [还/就/才] 要 妈妈 叫=despertar/wake 你 起床 ！ | Ya no eres un niño, ¡y todavía te tiene que despertar tu mamá! | You’re not a child anymore, and your mom still has to wake you up! |
 | 这 不 是=es/is 他 第-一 次 来 ， 可是 他 还是=aun_así/still 迷路 了 。 | No era la primera vez que venía, y aun así se perdió. | It wasn’t his first time here, and he still got lost. |
 
 ## dialogue eight-hundred-meters
@@ -168,10 +168,10 @@ You rule out the excuse and then add that it happens anyway: 又不是小孩子�
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| mali | 你们 看·到=lograr/manage 通知 了 吗 ？ 市 里=en/in 提倡 每 个 星期 有=hay/there_is 一=un/a 天=día/day 不 开 车 。 | ¿Vieron el aviso? La ciudad propone un día a la semana sin coche. | Did you see the notice? The city’s encouraging people to go car-free one day a week. |
+| mali | 你们 看·到=lograr/manage 通知 了 吗 ？ 市 里=en/in 提倡 每 个 星期 有=hay/there_is 一=un/a 天=día/day 不 开车 。 | ¿Vieron el aviso? La ciudad propone un día a la semana sin coche. | Did you see the notice? The city’s encouraging people to go car-free one day a week. |
 | landlord | 我 七 天=días/days 都 不 开 。 李明 ， 你 呢 ？ | Yo ningún día lo uso. ¿Y tú, Li Ming? | I’m car-free all seven. What about you, Li Ming? |
-| liming | 我 …… 上班 要=tengo_que/have_to 开 车 。 | Yo… lo necesito para ir a trabajar. | I… need mine to get to work. |
-| landlord | 公司 离 这里 八·百 米 ！ 又 不 是=es/is 八 公里 ， 还 开 车 ！ | ¡La empresa está a ochocientos metros! Ni que fueran ocho kilómetros, ¡y vas en coche! | Your office is eight hundred meters away! It’s not eight kilometers, and you still drive! |
+| liming | 我 …… 上班 要=tengo_que/have_to 开车 。 | Yo… lo necesito para ir a trabajar. | I… need mine to get to work. |
+| landlord | 公司 离 这里 八·百 米 ！ 又 不 是=es/is 八 公里 ， 还 开车 ！ | ¡La empresa está a ochocientos metros! Ni que fueran ocho kilómetros, ¡y vas en coche! | Your office is eight hundred meters away! It’s not eight kilometers, and you still drive! |
 | liming | 我 每 天 要=tengo_que/have_to 带 很 多=muchos/many 东西 …… | Es que llevo muchas cosas… | But I have a lot to carry every day… |
 | landlord | 你 带 的 是=es/is 我=mi/my 的 包子 。 | Lo que llevas son mis bollos. | What you carry is my buns. |
 | mali | 要不 你 试 一=un/a 个 星期 ， 步行 上班 ， 看·看 感觉 怎么样 。 | ¿Y si pruebas una semana ir a pie, a ver qué tal? | How about you try walking for a week and see how it feels? |
@@ -183,12 +183,12 @@ You rule out the excuse and then add that it happens anyway: 又不是小孩子�
 
 | text | es | en |
 | --- | --- | --- |
-| 张 爷爷 小 时候 ， 常常 在=en/at 老家 的 河 里=en/in 游泳 。 那 时候 站2 在=en/in 桥 上=en/on ， 就 能=puede/can 看·见 河 里=en/in 的 石头 。 | De niño, el abuelo Zhang nadaba en el río de su pueblo. En aquel tiempo, desde el puente se veían las piedras del fondo. | As a boy, Grandpa Zhang often swam in the river back home. In those days you could see the stones on the bottom from the bridge. |
-| 后来 工业 越来越 发展 ， 十 几=unas/a_few 家=unidad/unit 工厂 把 脏 水 直接 倒·进 河 里=en/in ， 导致 环境 受·到=lograr/manage 严重 破坏 。 | Luego creció la industria, y más de diez fábricas echaban el agua sucia directo al río. El daño fue grave. | Then industry grew. A dozen factories dumped dirty water straight into the river, and the environment was badly damaged. |
-| 水 变 黑 了 ， 夏天 臭 得 没有=no_hay/there_isn’t 人=gente/people 敢 开 窗 。 | El agua se puso negra, y en verano olía tan mal que nadie abría las ventanas. | The water turned black, and in summer it stank so much nobody dared open a window. |
-| 二·十 年=años/years 前=antes/before ， 市民 们 写 了 一=un/a 封 信 ， 两·千 人=personas/people 签 了 名 。 市 里=en/in 终于 制定 了 计划 ： 控制 污染 范围 ， 阻止 工厂 往 河 里=en/in 倒 脏 水 。 | Hace veinte años, los vecinos escribieron una carta con dos mil firmas. Por fin la ciudad hizo un plan: limitar la contaminación e impedir que las fábricas siguieran descargando. | Twenty years ago, residents wrote a letter with two thousand signatures. The city finally drew up a plan to contain the pollution and stop factories from dumping. |
+| 张 爷爷 小时候 ， 常常 在=en/at 老家 的 河 里=en/in 游泳 。 那 时候 站2 在=en/in 桥 上=en/on ， 就 能=puede/can 看见 河 里=en/in 的 石头 。 | De niño, el abuelo Zhang nadaba en el río de su pueblo. En aquel tiempo, desde el puente se veían las piedras del fondo. | As a boy, Grandpa Zhang often swam in the river back home. In those days you could see the stones on the bottom from the bridge. |
+| 后来 工业 越来越 发展 ， 十 几=unas/a_few 家=unidad/unit 工厂 把 脏 水 直接 倒·进 河 里=en/in ， 导致 环境 受到 严重 破坏 。 | Luego creció la industria, y más de diez fábricas echaban el agua sucia directo al río. El daño fue grave. | Then industry grew. A dozen factories dumped dirty water straight into the river, and the environment was badly damaged. |
+| 水 变 黑 了 ， 夏天 臭 得 没有=no_hay/there_isn’t 人=gente/people 敢 开=abrir/open 窗 。 | El agua se puso negra, y en verano olía tan mal que nadie abría las ventanas. | The water turned black, and in summer it stank so much nobody dared open a window. |
+| 二·十 年=años/years 前=antes/before ， 市民 们 写 了 一=un/a 封 信 ， 两·千 人=personas/people 签 了 名=nombre/name 。 市 里=en/in 终于 制定 了 计划 ： 控制 污染 范围 ， 阻止 工厂 往 河 里=en/in 倒 脏 水 。 | Hace veinte años, los vecinos escribieron una carta con dos mil firmas. Por fin la ciudad hizo un plan: limitar la contaminación e impedir que las fábricas siguieran descargando. | Twenty years ago, residents wrote a letter with two thousand signatures. The city finally drew up a plan to contain the pollution and stop factories from dumping. |
 | 措施 实施 以后 ， 第 五 年 有=hay/there_are 了 草 ， 第 八 年 有=hay/there_are 了 鱼 。 | Con las medidas en marcha, al quinto año volvió la hierba y al octavo, los peces. | Once the measures took effect, the grass came back in the fifth year and the fish in the eighth. |
-| 去年 夏天 ， 七·十·八 岁 的 张 爷爷 又 站·在=en/at 桥 上=en/on 往 下=abajo/down 看 。 他 说 ：“ 石头 还=todavía/still 在 ， 我 也 还=todavía/still 在 。 ” | El verano pasado, el abuelo Zhang, con setenta y ocho años, volvió a asomarse desde el puente. Dijo: «Las piedras siguen ahí. Y yo también». | Last summer, at seventy-eight, Grandpa Zhang stood on the bridge and looked down again. “The stones are still here,” he said, “and so am I.” |
+| 去年 夏天 ， 七·十·八 岁 的 张 爷爷 又 站=ponerse_de_pie/stand·在=en/at 桥 上=en/on 往 下=abajo/down 看 。 他 说 ：“ 石头 还=todavía/still 在=está/is ， 我 也 还=todavía/still 在=está/is 。 ” | El verano pasado, el abuelo Zhang, con setenta y ocho años, volvió a asomarse desde el puente. Dijo: «Las piedras siguen ahí. Y yo también». | Last summer, at seventy-eight, Grandpa Zhang stood on the bridge and looked down again. “The stones are still here,” he said, “and so am I.” |
 
 ## text air-report
 
@@ -197,8 +197,8 @@ You rule out the excuse and then add that it happens anyway: 又不是小孩子�
 
 | text | es | en |
 | --- | --- | --- |
-| 各 位 市民 ： 下面 介绍 一下=un_momento/briefly 今年 我 市 空气 质量 的 现状 。 | Ciudadanos: les presentamos la situación actual de la calidad del aire en nuestra ciudad. | Dear residents, here is an overview of our city’s air quality this year. |
+| 各位 市民 ： 下面 介绍 一下=un_momento/briefly 今年 我 市 空气 质量 的 现状 。 | Ciudadanos: les presentamos la situación actual de la calidad del aire en nuestra ciudad. | Dear residents, here is an overview of our city’s air quality this year. |
 | 总体 来=para/to·说 ， 状况 明显 比 去年 好 ： 蓝 天=cielo/sky 多=más/more 了 四·十·一 天=días/days ， 四 级 污染 只2 有=hay/there_is 三 天=días/days 。 | En general, la mejoría es clara: hubo cuarenta y un días más de cielo azul y solo tres con contaminación de nivel cuatro. | Overall, things are clearly better than last year, with forty-one more blue-sky days and only three days of level-four pollution. |
 | 但是 ， 冬天 的 污染 仍然 严重 。 主要 原因 有=hay/there_is 两 个 ： 汽车 太 多=muchos/many ， 风 太 小 。 | Sin embargo, la contaminación invernal sigue siendo grave, por dos causas principales: demasiados coches y poco viento. | Winter pollution is still serious, however, for two main reasons: too many cars and too little wind. |
-| 风 我们 控制 不 了2 ， 汽车 可以 。 从 十 月=mes/month 起 ， 我 市 将 采取 新 措施 ， 推进 公共 交通 的 发展 。 | El viento no lo podemos controlar, los coches sí. A partir de octubre tomaremos nuevas medidas para impulsar el transporte público. | We can’t control the wind, but we can control the cars. Starting in October, the city will take new steps to expand public transit. |
+| 风 我们 控制 不 了2 ， 汽车 可以 。 从 十 月=mes/month 起=a_partir_de/from ， 我 市 将 采取 新 措施 ， 推进 公共 交通 的 发展 。 | El viento no lo podemos controlar, los coches sí. A partir de octubre tomaremos nuevas medidas para impulsar el transporte público. | We can’t control the wind, but we can control the cars. Starting in October, the city will take new steps to expand public transit. |
 | 我们 也 提倡 大家 短 距离 步行 或者 骑 车 。 蓝 天=cielo/sky 是=es/is 大家 的 ， 需要 每 个 人=personas/people 参与 。 | También recomendamos ir a pie o en bicicleta en trayectos cortos. El cielo azul es de todos y necesita de cada uno. | We also encourage walking or cycling for short trips. Blue skies belong to all of us, and it takes everyone to keep them. |

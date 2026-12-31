@@ -79,7 +79,7 @@ El 盒饭 es la comida de los trenes, las obras y las oficinas: arroz y dos o tr
 | text | es | en |
 | --- | --- | --- |
 | 火车 上=en/on 的 [盒饭/主食/特产] 二·十·五 块 一=un/a 份 。 | La comida en caja del tren cuesta veinticinco yuanes. | The boxed meals on the train are twenty-five yuan each. |
-| 为了 环保 ， 我们 店 不 用 一次性 筷子 。 | Por el medio ambiente, aquí no usamos palillos desechables. | To protect the environment, we don’t use disposable chopsticks. |
+| 为了 环保 ， 我们 店 不用 一次性 筷子 。 | Por el medio ambiente, aquí no usamos palillos desechables. | To protect the environment, we don’t use disposable chopsticks. |
 
 ## rule every-place-has-its-customs
 
@@ -98,7 +98,7 @@ A 风俗 belongs to a place; a 习惯 can be yours alone. 讲究 is to care abou
 | --- | --- | --- |
 | 每 个 地方 都 有=tiene/has 自己=propio/own 的 [风俗/嘴巴/牙齿] 。 | Cada lugar tiene sus costumbres. | Every place has its own customs. |
 | 他 对=a/to 吃 很 讲究 ， 茶 太 热 、 太 凉 都 不 喝 。 | Es muy exigente con la comida: el té, ni muy caliente ni muy frío. | He’s very particular about food and drink. He won’t touch tea that’s too hot or too cold. |
-| 客人 坐 哪儿 ， 谁 先 吃 ， 在=en/at 中国 都 有=tiene/has 讲究 。 | Dónde se sienta el invitado y quién empieza a comer: en China todo eso tiene su porqué. | Where a guest sits, who eats first: in China, there’s an art to all of it. |
+| 客人 坐=sentarse/sit 哪儿 ， 谁 先 吃 ， 在=en/at 中国 都 有=tiene/has 讲究 。 | Dónde se sienta el invitado y quién empieza a comer: en China todo eso tiene su porqué. | Where a guest sits, who eats first: in China, there’s an art to all of it. |
 
 ## rule dough-and-water
 
@@ -134,8 +134,8 @@ A 风俗 belongs to a place; a 习惯 can be yours alone. 讲究 is to care abou
 
 | text | es | en |
 | --- | --- | --- |
-| 包子 很 热 ， 先 [咬/剪/贴] 一 小 口 。 | El bollo está muy caliente, dale primero una mordidita. | The bun’s very hot. Take a tiny bite first. |
-| 弟弟 被 邻居 家=casa/home 的 狗 咬 了 一=un/a 口 。 | Al hermanito lo mordió el perro del vecino. | My little brother got bitten by the neighbors’ dog. |
+| 包子 很 热 ， 先 [咬/剪/贴] 一 小 口=bocado/bite 。 | El bollo está muy caliente, dale primero una mordidita. | The bun’s very hot. Take a tiny bite first. |
+| 弟弟 被 邻居 家=casa/home 的 狗 咬 了 一=un/a 口=bocado/bite 。 | Al hermanito lo mordió el perro del vecino. | My little brother got bitten by the neighbors’ dog. |
 | 每 天 刷 两 次=veces/times 牙 ， 牙齿 才=solo_así/only_then 会=futuro/will 健康 。 | Para tener dientes sanos hay que cepillarlos dos veces al día. | You need to brush twice a day to keep your teeth healthy. |
 | 嘴巴 里=en/in 有=hay/there_is 东西 的 时候 ， 别 说话 。 | No hables con la boca llena. | Don’t talk with your mouth full. |
 
@@ -174,7 +174,7 @@ A 风俗 belongs to a place; a 习惯 can be yours alone. 讲究 is to care abou
 | text | es | en |
 | --- | --- | --- |
 | 请 在=en/at 保质期 内 [食用/使用/适应] 。 | Consúmase antes de la fecha de caducidad. | Please eat before the best-before date. |
-| 喝 茶 不 能=puede/can 急 ， 要=hay_que/have_to 慢 慢 品 。 | El té no se toma con prisa, hay que saborearlo poco a poco. | You can’t rush tea. You have to savor it slowly. |
+| 喝 茶 不 能=puede/can 急=apurarse/hurry ， 要=hay_que/have_to 慢 慢 品 。 | El té no se toma con prisa, hay que saborearlo poco a poco. | You can’t rush tea. You have to savor it slowly. |
 | 先 加 开水 ， 等 两 分钟=minutos/minutes ， 再=luego/then 品 。 | Primero ponle agua hirviendo, espera dos minutos y luego saboréalo. | First add boiling water, wait two minutes, then taste it slowly. |
 | 牙齿 不 好 的 老人 ， 食用 前=antes/before 请 切 一点儿 。 | Para personas mayores con mala dentadura: corte en trozos pequeños antes de consumir. | For older people with weak teeth: please cut into small pieces before eating. |
 
@@ -255,9 +255,9 @@ It’s a slightly more written 或者. Repeated, it lists what usually happens: 
 | text | es | en |
 | --- | --- | --- |
 | 第-一 次 去 中国 朋友 家=casa/home 吃 饭 ， 要=hay_que/have_to 注意 什么 ？ | ¿Qué hay que cuidar la primera vez que comes en casa de un amigo chino? | What should you keep in mind the first time you eat at a Chinese friend’s home? |
-| 老人 没 坐 ， 你 先 别 坐 ； 老人 没 吃 ， 你 也 先 别 吃 。 | No te sientes antes que los mayores ni empieces a comer antes que ellos. | Don’t sit down before the older people do, and don’t start eating before them either. |
-| 筷子 不 能=puede/can 站2 在 米饭 里=en/in ， 因为 那 是=es/is 给=para/for 死 去 的 人=personas/people 用 的=énfasis/emphasis 。 | No dejes los palillos parados en el arroz: así se les ofrece a los difuntos. | Don’t leave your chopsticks standing up in your rice. That’s how food is offered to the dead. |
-| 有=hay/there_is 人=gente/people 给=para/for 你 倒 茶 ， 你 可以 说 谢谢 ， 或是 用 手 在 桌子 上=en/on 轻 轻 敲 两 下=vez/time 。 | Si alguien te sirve té, puedes dar las gracias o tocar la mesa dos veces con los dedos. | When someone pours you tea, you can say thank you, or tap the table lightly twice with your fingers. |
+| 老人 没 坐=sentarse/sit ， 你 先 别 坐=sentarse/sit ； 老人 没 吃 ， 你 也 先 别 吃 。 | No te sientes antes que los mayores ni empieces a comer antes que ellos. | Don’t sit down before the older people do, and don’t start eating before them either. |
+| 筷子 不 能=puede/can 站2 在=en/in 米饭 里=en/in ， 因为 那 是=es/is 给=para/for 死 去 的 人=personas/people 用 的=énfasis/emphasis 。 | No dejes los palillos parados en el arroz: así se les ofrece a los difuntos. | Don’t leave your chopsticks standing up in your rice. That’s how food is offered to the dead. |
+| 有=hay/there_is 人=gente/people 给=para/for 你 倒 茶 ， 你 可以 说 谢谢 ， 或是 用 手 在=en/in 桌子 上=en/on 轻 轻 敲 两 下=vez/time 。 | Si alguien te sirve té, puedes dar las gracias o tocar la mesa dos veces con los dedos. | When someone pours you tea, you can say thank you, or tap the table lightly twice with your fingers. |
 | 盘子 里=en/in 的 菜 最好 剩 一点儿=un_poco/a_bit ： 都 吃 完 了 ， 朋友 会=futuro/will 想=pensar/think ， 是=es/is 不 是=es/is 做 得 不 够 ？ | Conviene dejar un poco en el plato: si te lo acabas todo, tu amigo pensará que no alcanzó. | It’s best to leave a little on the plate. If you finish everything, your friend may think there wasn’t enough. |
 | 这些 风俗 ， 南方 和 北方 有=tiene/has 差别 ， 老人 和 年轻 人=gente/people 也 有=tiene/has 差别 。 | Estas costumbres cambian entre el sur y el norte, y también entre los mayores y los jóvenes. | These customs differ between south and north, and between older and younger people too. |
 | 如果 不 知道 怎么 做 ， 就 看看 别人 。 笑·着 学 ， 没有=no_hay/there_isn’t 人=gente/people 会=futuro/will 生气 。 | Si no sabes qué hacer, fíjate en los demás. Si aprendes con una sonrisa, nadie se molesta. | If you’re not sure what to do, watch the others. Learn with a smile, and no one will mind. |
@@ -270,8 +270,8 @@ It’s a slightly more written 或者. Repeated, it lists what usually happens: 
 | text | es | en |
 | --- | --- | --- |
 | 房东 门 上=en/on 的 “ 福 ” 字 坏 了 ， 阿里 想=quiere/wants_to 帮 她 贴 一=un/a 张2 新 的 。 | El 福 de la puerta de la casera se rompió y Ali quiere ayudarle a poner uno nuevo. | The 福 on the landlady’s door has torn, and Ali wants to help her put up a new one. |
-| 他 熟练 地 剪·好=listo/done 四 张2 纸 ， 贴·在=en/at 门 上=en/on ， 可是 贴 倒 了 。 | Recorta con soltura cuatro tiras de cinta y lo pega en la puerta, pero de cabeza. | He deftly cuts four bits of tape and sticks it to the door, but upside down. |
+| 他 熟练 地 剪·好=listo/done 四 张2 纸 ， 贴·在=en/at 门 上=en/on ， 可是 贴 倒=al_revés/upside_down 了 。 | Recorta con soltura cuatro tiras de cinta y lo pega en la puerta, pero de cabeza. | He deftly cuts four bits of tape and sticks it to the door, but upside down. |
 | 大卫 看见 了 ， 赶快 说 ： “ 快=rápido/quickly 拿 下来 ！ 她 要=ir_a/going_to 生气 了 ！ ” | David lo ve y le dice: «¡Quítalo, rápido! ¡Se va a enojar!». | David sees it and says, “Quick, take it down! She’ll be furious!” |
-| 没 想=pensar/think·到=lograr/manage 房东 笑 了 ： “ 福 倒 了 ， 就 是=es/is 福 到 了 。 这 是=es/is 我们=nuestro/our 的 传统 ！ ” | Pero la casera se ríe: «El 福 está de cabeza, o sea que la suerte ya llegó. ¡Es nuestra tradición!». | But the landlady laughs. “福 is upside down, so good luck has arrived. That’s our tradition!” |
-| “ 倒 ” 和 “ 到 ” 读 起来=al/when 一样 ， 所以 很 多=muchos/many 人=gente/people 会=futuro/will 把 “ 福 ” 字 倒·着 贴 。 | 倒 y 到 suenan igual, por eso mucha gente pega el 福 al revés a propósito. | 倒 and 到 sound the same, so many people put up 福 upside down on purpose. |
-| 阿里 非常 高兴 ： 第-一 次 ， 他 做 错 了 事 ， 还 得3·到=lograr/manage 了 表扬 。 | Ali está feliz: es la primera vez que se equivoca y además lo felicitan. | Ali is overjoyed. For the first time, he’s made a mistake and been praised for it. |
+| 没 想=pensar/think·到=lograr/manage 房东 笑 了 ： “ 福 倒=al_revés/upside_down 了 ， 就 是=es/is 福 到 了 。 这 是=es/is 我们=nuestro/our 的 传统 ！ ” | Pero la casera se ríe: «El 福 está de cabeza, o sea que la suerte ya llegó. ¡Es nuestra tradición!». | But the landlady laughs. “福 is upside down, so good luck has arrived. That’s our tradition!” |
+| “ 倒=al_revés/upside_down ” 和 “ 到 ” 读 起来=al/when 一样 ， 所以 很 多=muchos/many 人=gente/people 会=futuro/will 把 “ 福 ” 字 倒=al_revés/upside_down·着 贴 。 | 倒 y 到 suenan igual, por eso mucha gente pega el 福 al revés a propósito. | 倒 and 到 sound the same, so many people put up 福 upside down on purpose. |
+| 阿里 非常 高兴 ： 第-一 次 ， 他 做 错 了 事 ， 还 得到 了 表扬 。 | Ali está feliz: es la primera vez que se equivoca y además lo felicitan. | Ali is overjoyed. For the first time, he’s made a mistake and been praised for it. |

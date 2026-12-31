@@ -117,7 +117,7 @@ It’s for chemicals and for people: 化学反应, 他没有反应. It’s also 
 | --- | --- | --- |
 | 听·到=lograr/manage 这个 消息 ， 他=su/his 的 第-一 [反应/程序/用法] 是=es/is 不 相信 。 | Al oír la noticia, su primera reacción fue no creerla. | When he heard the news, his first reaction was not to believe it. |
 | 这 两 种 东西 放·在=en/at 一起 ， 会=futuro/will 发生 什么 反应 ？ | ¿Qué reacción se produce si juntas estas dos sustancias? | What reaction do you get if you put these two things together? |
-| 他 反应=reaccionar/react 很 快=rápido/quickly ， 球 一=en_cuanto/as_soon_as 来 就 接·住 了 。 | Reacciona rápido: en cuanto llega la pelota, la atrapa. | He reacts fast. The second the ball comes, he catches it. |
+| 他 反应=reaccionar/react 很 快=rápido/quickly ， 球 一=en_cuanto/as_soon_as 来 就 接=atrapar/catch·住=retener/keep 了 。 | Reacciona rápido: en cuanto llega la pelota, la atrapa. | He reacts fast. The second the ball comes, he catches it. |
 
 ## rule write-it-down
 
@@ -136,7 +136,7 @@ It’s for chemicals and for people: 化学反应, 他没有反应. It’s also 
 | --- | --- | --- |
 | 每 十 分钟 [记录/操作/重复] 一=un/a 次 温度 。 | Anota la temperatura cada diez minutos. | Record the temperature every ten minutes. |
 | 没有=no_hay/there_isn’t 数据 ， 谁 也=ni/even 不 会=futuro/will 相信 你=tu/your 的 观点 。 | Sin datos nadie va a creer lo que sostienes. | Without data, no one will believe your argument. |
-| 我 统计 了 一下 ： 这个 月 我们 开 了 四·十 次=veces/times 会2 。 | Saqué la cuenta: este mes tuvimos cuarenta juntas. | I worked it out: we’ve had forty meetings this month. |
+| 我 统计 了 一下 ： 这个 月 我们 开=tener/hold 了 四·十 次=veces/times 会2 。 | Saqué la cuenta: este mes tuvimos cuarenta juntas. | I worked it out: we’ve had forty meetings this month. |
 
 ## rule doing-the-math
 
@@ -192,7 +192,7 @@ It’s for chemicals and for people: 化学反应, 他没有反应. It’s also 
 | text | es | en |
 | --- | --- | --- |
 | 数据 太 少 ， 研究 人员 的 态度 很 [谨慎/随手/模糊] 。 | Como hay pocos datos, los investigadores se muestran prudentes. | There’s too little data, so the researchers are being cautious. |
-| 只2 做·了=completado/completed 一=un/a 次 实验 ， 现在 得3 出 结论 还 太 早 。 | Solo se hizo un experimento, es muy pronto para sacar conclusiones. | We’ve only done one experiment. It’s too soon to draw any conclusions. |
+| 只2 做·了=completado/completed 一=un/a 次 实验 ， 现在 得3 出=llegar_a/reach 结论 还 太 早 。 | Solo se hizo un experimento, es muy pronto para sacar conclusiones. | We’ve only done one experiment. It’s too soon to draw any conclusions. |
 | 病人 的 情况 已经 稳定 了 ， 请 放心 。 | El paciente ya está estable, no se preocupe. | The patient is stable now. Please don’t worry. |
 | 先 稳定=estabilizar/stabilize 一下 温度 ， 再=luego/then 继续 。 | Primero estabiliza la temperatura y luego sigue. | Stabilize the temperature first, then go on. |
 
@@ -245,7 +245,7 @@ It introduces the conclusion you draw from what’s just been said, and it opens
 | ali | 那=entonces/then 温度 稳定 吗 ？ | ¿Y la temperatura está estable? | Is the temperature stable? |
 | researcher | 温度 …… 高 了 四 度 ！ 从 几 点 开始 的=énfasis/emphasis ？ | La temperatura… ¡subió cuatro grados! ¿Desde qué hora? | The temperature… it’s up four degrees! Since when? |
 | ali | 两 点 。 我 …… 我 是=soy/am 两 点 来 的 。 | Desde las dos. Yo… yo llegué a las dos. | Two o’clock. I… I got here at two. |
-| researcher | 你=tu/your 的 灯 ！ 阿里 ， 快=rápido/quickly 把 灯 关 了 ！ | ¡Tu lámpara! ¡Ali, apágala ya! | Your light! Ali, turn it off, quick! |
+| researcher | 你=tu/your 的 灯 ！ 阿里 ， 快=rápido/quickly 把 灯 关=apagar/turn_off 了 ！ | ¡Tu lámpara! ¡Ali, apágala ya! | Your light! Ali, turn it off, quick! |
 | ali | 对不起 ！ …… 不过 您 刚才 的 反应 ， 我 都 拍·下来 了 。 | ¡Perdón!… Eso sí, su reacción la tengo toda grabada. | Sorry! …But I did get your reaction on camera. |
 
 ## text the-tea-experiment
@@ -255,7 +255,7 @@ It introduces the conclusion you draw from what’s just been said, and it opens
 
 | text | es | en |
 | --- | --- | --- |
-| 有=hay/there_is 一=un/a 位 女士 说 ， 她 能=puede/can 喝 出 杯子 里=en/in 先 放 的 是=es/is 茶 还是 牛奶 。 | Una señora decía que, al probar una taza, sabía si primero le habían puesto el té o la leche. | A lady claimed she could taste whether the tea or the milk had gone into the cup first. |
+| 有=hay/there_is 一=un/a 位 女士 说 ， 她 能=puede/can 喝 出=distinguir/tell 杯子 里=en/in 先 放 的 是=es/is 茶 还是 牛奶 。 | Una señora decía que, al probar una taza, sabía si primero le habían puesto el té o la leche. | A lady claimed she could taste whether the tea or the milk had gone into the cup first. |
 | 大家 都 笑 ， 只2 有=hay/there_is 一=un/a 位 研究 人员 很 认真 ： “ 我们 做 个 实验 吧 。 ” | Todos se rieron, menos un investigador: «Hagamos un experimento». | Everyone laughed except one researcher. “Let’s do an experiment,” he said. |
 | 他 准备 了 八 杯 奶茶 ， 四 杯 先 放 茶 ， 四 杯 先 放 牛奶 ， 顺序 完全 弄 乱 。 | Preparó ocho tazas, cuatro con el té primero y cuatro con la leche primero, y las revolvió. | He prepared eight cups, four with the tea first and four with the milk first, and mixed up the order. |
 | 女士 一=un/a 杯 一=un/a 杯 地 尝 ， 他 一=un/a 杯 一=un/a 杯 地 记录 。 | Ella las fue probando una por una y él fue anotando. | She tasted them one by one, and he wrote down each answer. |
@@ -271,8 +271,8 @@ It introduces the conclusion you draw from what’s just been said, and it opens
 | text | es | en |
 | --- | --- | --- |
 | 进入 实验室 以前 ， 请 先 读 完 这些 规则 。 | Antes de entrar al laboratorio, lea estas reglas completas. | Please read all of these rules before entering the lab. |
-| 一 、 老师 不 在 的 时候 ， 不要 自己 做 化学 实验 。 | 1. No haga experimentos de química si no está el profesor. | 1. Don’t do chemistry experiments when the teacher isn’t there. |
-| 二 、 数据 要=hay_que/have_to 当时 记录 ， 不要 回 家=casa/home 再=luego/then 想 。 | 2. Los datos se anotan en el momento, no de memoria en su casa. | 2. Write down data on the spot, not from memory at home. |
+| 一 、 老师 不 在=está/be_there 的 时候 ， 不要 自己 做 化学 实验 。 | 1. No haga experimentos de química si no está el profesor. | 1. Don’t do chemistry experiments when the teacher isn’t there. |
+| 二 、 数据 要=hay_que/have_to 当时 记录 ， 不要 回 家=casa/home 再=luego/then 想=pensar/think 。 | 2. Los datos se anotan en el momento, no de memoria en su casa. | 2. Write down data on the spot, not from memory at home. |
 | 三 、 结果 跟 理论 不同 时 ， 先 检查 程序 ， 再=luego/then 检查 理论 。 | 3. Si el resultado no coincide con la teoría, revise primero el procedimiento y después la teoría. | 3. If your result doesn’t match the theory, check your procedure first, then the theory. |
 | 四 、 冰箱 里=en/in 的 东西 不 能=puede/can 吃 。 上=pasado/last 个 月 有=hay/there_is 人=gente/people 试·过 ， 他 现在 很 谨慎 。 | 4. Lo que hay en el refri no se come. El mes pasado alguien lo intentó; ahora es muy prudente. | 4. Do not eat what’s in the fridge. Someone tried last month. He’s very cautious now. |
-| 五 、 实验 失败 没 关系 。 没有=no_hay/there_isn’t 记录 ， 才=solo_así/only_then 是=es/is 真正 的 失败 。 | 5. Que un experimento fracase no importa. El verdadero fracaso es no anotarlo. | 5. It’s fine if an experiment fails. The real failure is not writing it down. |
+| 五 、 实验 失败 没关系 。 没有=no_hay/there_isn’t 记录 ， 才=solo_así/only_then 是=es/is 真正 的 失败 。 | 5. Que un experimento fracase no importa. El verdadero fracaso es no anotarlo. | 5. It’s fine if an experiment fails. The real failure is not writing it down. |

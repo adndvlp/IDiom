@@ -143,7 +143,7 @@ In reports, 较 works like 比: 较去年上升. The point of comparison comes a
 | text | es | en |
 | --- | --- | --- |
 | 志愿者 在=está/is [宣传/上升/制造] 垃圾 分类 。 | Los voluntarios promueven la separación de basura. | Volunteers are promoting trash sorting. |
-| 一=un/a 家=unidad/unit 好 学校 能=puede/can 带动 整 个 地区 发展 。 | Una buena escuela puede impulsar el desarrollo de toda una zona. | One good school can lift a whole area. |
+| 一=un/a 家=unidad/unit 好 学校 能=puede/can 带动 整个 地区 发展 。 | Una buena escuela puede impulsar el desarrollo de toda una zona. | One good school can lift a whole area. |
 | 我们 近期 会=futuro/will 举办 一=un/a 次 小型 音乐 会2 。 | Pronto organizaremos un pequeño concierto. | We’ll be holding a small concert soon. |
 | 经理 派 他们 去 农村 做 市场 调研 。 | El gerente los mandó al campo a hacer un estudio de mercado. | The manager sent them to the countryside to do market research. |
 
@@ -181,8 +181,8 @@ In reports, 较 works like 比: 较去年上升. The point of comparison comes a
 
 | text | es | en |
 | --- | --- | --- |
-| 街 两 边 各 有=hay/there_is 一=un/a 家=unidad/unit 早餐 店 。 左 边 的 包子 三 块 一=un/a 个 ， 右 边 的 也 三 块 。 | A cada lado de la calle hay un local de desayunos. En el de la izquierda, el bollo cuesta tres yuanes; en el de la derecha, también. | There’s a breakfast place on each side of the street. On the left, a bun costs three yuan. On the right, it’s three yuan too. |
-| 有=hay/there_is 一=un/one 天=día/day ， 左 边 的 老板 在=en/in 门口 大 声 宣传 ：“ 今天 两 块 ！ ” 右 边 的 老板 听·见=percibir/perceive 了 ， 马上 喊 ：“ 我 也 两 块 ， 还=además/also 送 茶 ！ ” | Un día, el dueño de la izquierda se puso a anunciar en la puerta: «¡Hoy a dos yuanes!». El de la derecha lo oyó y gritó: «¡Yo también a dos, y además regalo el té!». | One day, the owner on the left stood at his door shouting, “Two yuan today!” The owner on the right heard him and shouted back, “Two yuan here too, and the tea’s free!” |
-| 他们 吵 得 越 厉害 ， 来 买 的 人=personas/people 就 越 多 。 每 天 不 到 八 点 ， 两 边 的 包子 就 都 卖·完 了 。 | Mientras más peleaban, más gente venía. Antes de las ocho ya no quedaba un bollo en ninguno de los dos lados. | The harder they fought, the more people came. By eight each morning, both sides were sold out. |
-| 我 担心 地 问 左 边 的 老板 ：“ 长期 这样 ， 你们 不 会=futuro/will 都 亏 钱 吗 ？ ” | Preocupado, le pregunté al de la izquierda: «Si siguen así mucho tiempo, ¿no van a perder dinero los dos?». | I was worried, so I asked the owner on the left, “If you keep this up for long, won’t you both lose money?” |
-| 他 小 声 说 ：“ 放心 吧=suposición/guess ， 对面 的 老板 是=es/is 我=mi/my 的 哥哥 。 我们=nuestro/our 的 利益 是=es/is 一致 的 。 ” | Él me dijo en voz baja: «No se preocupe. El dueño de enfrente es mi hermano mayor. Tenemos los mismos intereses». | He lowered his voice. “Don’t worry. The owner across the street is my brother. Our interests are exactly the same.” |
+| 街 两 边 各 有=hay/there_is 一=un/a 家=unidad/unit 早餐 店 。 左边 的 包子 三 块 一=un/a 个 ， 右边 的 也 三 块 。 | A cada lado de la calle hay un local de desayunos. En el de la izquierda, el bollo cuesta tres yuanes; en el de la derecha, también. | There’s a breakfast place on each side of the street. On the left, a bun costs three yuan. On the right, it’s three yuan too. |
+| 有=hay/there_is 一=un/one 天=día/day ， 左边 的 老板 在=en/in 门口 大 声=voz/voice 宣传 ：“ 今天 两 块 ！ ” 右边 的 老板 听见 了 ， 马上 喊 ：“ 我 也 两 块 ， 还=además/also 送 茶 ！ ” | Un día, el dueño de la izquierda se puso a anunciar en la puerta: «¡Hoy a dos yuanes!». El de la derecha lo oyó y gritó: «¡Yo también a dos, y además regalo el té!». | One day, the owner on the left stood at his door shouting, “Two yuan today!” The owner on the right heard him and shouted back, “Two yuan here too, and the tea’s free!” |
+| 他们 吵 得 越 厉害=fuerte/hard ， 来 买 的 人=personas/people 就 越 多 。 每 天 不 到 八 点 ， 两 边 的 包子 就 都 卖·完 了 。 | Mientras más peleaban, más gente venía. Antes de las ocho ya no quedaba un bollo en ninguno de los dos lados. | The harder they fought, the more people came. By eight each morning, both sides were sold out. |
+| 我 担心 地 问 左边 的 老板 ：“ 长期 这样 ， 你们 不 会=futuro/will 都 亏 钱 吗 ？ ” | Preocupado, le pregunté al de la izquierda: «Si siguen así mucho tiempo, ¿no van a perder dinero los dos?». | I was worried, so I asked the owner on the left, “If you keep this up for long, won’t you both lose money?” |
+| 他 小 声=voz/voice 说 ：“ 放心 吧=suposición/guess ， 对面 的 老板 是=es/is 我=mi/my 的 哥哥 。 我们=nuestro/our 的 利益 是=es/is 一致 的 。 ” | Él me dijo en voz baja: «No se preocupe. El dueño de enfrente es mi hermano mayor. Tenemos los mismos intereses». | He lowered his voice. “Don’t worry. The owner across the street is my brother. Our interests are exactly the same.” |

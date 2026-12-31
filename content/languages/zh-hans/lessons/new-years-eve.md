@@ -58,7 +58,7 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| [除夕/国庆/今日] 晚上 ， 全 家人 一·起 包 饺子 。 | En la víspera del Año Nuevo, toda la familia hace empanadillas. | On New Year’s Eve, the whole family makes dumplings together. |
+| [除夕/国庆/今日] 晚上 ， 全 家人 一起 包=envolver/wrap 饺子 。 | En la víspera del Año Nuevo, toda la familia hace empanadillas. | On New Year’s Eve, the whole family makes dumplings together. |
 | 年夜饭 一定 要=hay_que/have_to 有=tiene/has 鱼 。 | En la cena de Año Nuevo no puede faltar el pescado. | There has to be fish at New Year’s Eve dinner. |
 | 我 都 三·十 岁 了 ， 奶奶 还 给=a/to 我 压岁钱 。 | Ya tengo treinta años y mi abuela me sigue dando dinero de Año Nuevo. | I’m thirty, and Grandma still gives me New Year money. |
 
@@ -99,7 +99,7 @@ China has two New Years: 元旦, January first, and 春节. 国庆 starts on Oct
 | --- | --- | --- |
 | 大家 都 在=está/is 准备 [迎接/交换/围] 新年 。 | Todos se preparan para recibir el Año Nuevo. | Everyone’s getting ready to welcome the New Year. |
 | 客人 一=en_cuanto/as_soon_as 到 ， 奶奶 就 笑·着 迎 上去 。 | En cuanto llegan los invitados, mi abuela sale sonriendo a su encuentro. | The moment guests arrive, Grandma goes to meet them with a smile. |
-| 国庆 前=antes/before ， 街 上=en/on 放·了=completado/completed 很 多=muchos/many 花2 ， 迎接 各·地2=lugar/place 来 的 客人 。 | Antes del Día Nacional ponen muchas flores en las calles para recibir a los visitantes de todas partes. | Before National Day, the streets are filled with flowers to welcome visitors from all over. |
+| 国庆 前=antes/before ， 街 上=en/on 放·了=completado/completed 很 多=muchos/many 花2 ， 迎接 各地 来 的 客人 。 | Antes del Día Nacional ponen muchas flores en las calles para recibir a los visitantes de todas partes. | Before National Day, the streets are filled with flowers to welcome visitors from all over. |
 
 ## rule wishing-someone-well
 
@@ -116,9 +116,9 @@ To someone traveling or starting a year, you wish 平安, that nothing bad happe
 
 | text | es | en |
 | --- | --- | --- |
-| 祝 您 一·路 平安 ！ | ¡Que tenga un viaje sin contratiempos! | Have a safe journey! |
+| 祝 您 一路 平安 ！ | ¡Que tenga un viaje sin contratiempos! | Have a safe journey! |
 | 希望 新 的 一=un/a 年 带 来 [好运/日历/证据] 。 | Ojalá el nuevo año traiga buena suerte. | May the new year bring good luck. |
-| 院子 里=en/in 充满 了 孩子 的 笑 声 。 | El patio se llenó de risas de niños. | The courtyard was filled with children’s laughter. |
+| 院子 里=en/in 充满 了 孩子 的 笑 声=sonido/sound 。 | El patio se llenó de risas de niños. | The courtyard was filled with children’s laughter. |
 
 ## rule around-the-table
 
@@ -201,12 +201,12 @@ It measures from a point in time until now: 春节以来, 自2020年以来. 自 
 
 | text | es | en |
 | --- | --- | --- |
-| 除夕 晚上 ， 外面 下=caer/fall·着 雪 ， 房东 的 厨房 里=en/in 充满 了 笑 声 。 | Víspera de Año Nuevo. Afuera nieva y la cocina de la casera está llena de risas. | New Year’s Eve. It was snowing outside, and the landlady’s kitchen was filled with laughter. |
-| 大家 围·着 桌子 坐·好=listo/done 了 ， 玛丽 发现 多 了 一=un/a 双 筷子 。“ 还 有=hay/there_is 谁 要=ir_a/going_to 来 吗 ？ ” | Todos se sentaron alrededor de la mesa y María vio que sobraba un par de palillos. «¿Falta alguien?» | Everyone was seated around the table when María noticed an extra pair of chopsticks. “Is someone else coming?” |
+| 除夕 晚上 ， 外面 下=caer/fall·着 雪 ， 房东 的 厨房 里=en/in 充满 了 笑 声=sonido/sound 。 | Víspera de Año Nuevo. Afuera nieva y la cocina de la casera está llena de risas. | New Year’s Eve. It was snowing outside, and the landlady’s kitchen was filled with laughter. |
+| 大家 围·着 桌子 坐=sentarse/sit·好=listo/done 了 ， 玛丽 发现 多 了 一=un/a 双 筷子 。“ 还 有=hay/there_is 谁 要=ir_a/going_to 来 吗 ？ ” | Todos se sentaron alrededor de la mesa y María vio que sobraba un par de palillos. «¿Falta alguien?» | Everyone was seated around the table when María noticed an extra pair of chopsticks. “Is someone else coming?” |
 | “ 年夜饭 要=hay_que/have_to 多 放=meter/put_in 一=un/a 双 ， 给=para/for 回 不 来 的 人=personas/people 。 ” 房东 说 。“ 今年 ， 这 双 是=es/is 安娜 的 。 ” | «En la cena de Año Nuevo se pone uno más, para quien no pudo volver», dijo la casera. «Este año es el de Anna.» | “You always lay one more, for the person who couldn’t make it back,” said the landlady. “This year it’s Anna’s.” |
 | 安娜 在=en/in 巴黎 工作 ， 去年 九 月=mes/month 以来 ， 她 只2 能=puede/can 在=en/at 视频 里=en/in 看 这 个 院子 。 | Anna trabaja en París. Desde septiembre solo ha visto el patio por video. | Anna works in Paris. Since September, she’d only seen the courtyard on video. |
-| 这 时候 ， 猫 突然 往 门口 跑 。 门 一=en_cuanto/as_soon_as 开 ， 外面 站2·着 一=un/a 个 人=personas/people ， 头 上=en/on 都 是=es/is 雪 。“ 飞机 晚点 了 ， ” 安娜 说 ，“ 饺子 还 有=hay/there_is 吗 ？ ” | En eso, el gato salió corriendo hacia la puerta. Al abrir, había alguien afuera con la cabeza cubierta de nieve. «Se retrasó el avión», dijo Anna. «¿Quedan empanadillas?» | Just then, the cat ran for the door. It opened on someone with snow all over their hair. “My flight was late,” said Anna. “Any dumplings left?” |
-| 房东 没 说话 ， 迎 上去 ， 把 自己=propio/own 的 围巾 给=para/for 她 围·上=puesto/on ：“ 快 坐·下=abajo/down 。 饺子 凉 了 我 可 不 管 。 ” | La casera no dijo nada. Fue a su encuentro, le puso su propia bufanda y: «Siéntate ya. Si se enfrían las empanadillas, no respondo». | The landlady didn’t say a word. She went to meet her, wrapped her own scarf around Anna’s neck, and said, “Sit down, quick. If the dumplings get cold, don’t blame me.” |
+| 这 时候 ， 猫 突然 往 门口 跑 。 门 一=en_cuanto/as_soon_as 开=abrir/open ， 外面 站2·着 一=un/a 个 人=personas/people ， 头 上=en/on 都 是=es/is 雪 。“ 飞机 晚点 了 ， ” 安娜 说 ，“ 饺子 还 有=hay/there_is 吗 ？ ” | En eso, el gato salió corriendo hacia la puerta. Al abrir, había alguien afuera con la cabeza cubierta de nieve. «Se retrasó el avión», dijo Anna. «¿Quedan empanadillas?» | Just then, the cat ran for the door. It opened on someone with snow all over their hair. “My flight was late,” said Anna. “Any dumplings left?” |
+| 房东 没 说话 ， 迎 上去 ， 把 自己=propio/own 的 围巾 给=para/for 她 围·上=puesto/on ：“ 快 坐=sentarse/sit·下=abajo/down 。 饺子 凉 了 我 可 不 管=importarle/care 。 ” | La casera no dijo nada. Fue a su encuentro, le puso su propia bufanda y: «Siéntate ya. Si se enfrían las empanadillas, no respondo». | The landlady didn’t say a word. She went to meet her, wrapped her own scarf around Anna’s neck, and said, “Sit down, quick. If the dumplings get cold, don’t blame me.” |
 
 ## text wishes-on-the-first-page
 
@@ -218,5 +218,5 @@ It measures from a point in time until now: 春节以来, 自2020年以来. 自 
 | 每 年 元旦 ， 我 都 在=en/at 新 日历 的 第-一 页 写 几=unos/a_few 个 愿望 。 到 了 年底 ， 再=luego/then 看·看 实现 了 几=qué/what 个 。 | Cada primero de enero escribo unos deseos en la primera página del calendario nuevo. A fin de año miro cuántos se cumplieron. | Every New Year’s Day, I write a few wishes on the first page of my new calendar. At the end of the year, I see how many came true. |
 | 去年 的 第-一 个 愿望 是=es/is 每 天 跑步 。 一 月=mes/month 跑·了=completado/completed 九 天=días/days ， 二 月=mes/month 跑·了=completado/completed 两 天=días/days 。 | El primer deseo del año pasado era correr todos los días. En enero corrí nueve días; en febrero, dos. | Last year’s first wish was to run every day. In January I ran nine days. In February, two. |
 | 第 二 个 是=es/is 少 看 手机 。 我 每 天 用 手机 记 看·了=completado/completed 几=qué/what 个 小时=horas/hours ， 结果 看 得 更 多 了 。 | El segundo, mirar menos el celular. Cada día anotaba en el celular cuántas horas lo miraba, así que acabé mirándolo más. | The second was to look at my phone less. Every day I used my phone to note how many hours I’d spent on it, so I ended up on it more. |
-| 第 三 个 是=es/is 每 个 星期天 给=a/to 奶奶 打 电话 。 年初 以来 ， 五·十·二 个 星期天 ， 一=una/one 次 也=ni/even 没 忘 。 | El tercero, llamar a mi abuela todos los domingos. Desde principios de año, cincuenta y dos domingos: no fallé ni uno. | The third was to call Grandma every Sunday. All year long, fifty-two Sundays, and I didn’t miss one. |
-| 奶奶 说 ：“ 别的 没 实现 也=tampoco/either 没 关系 。 明年 的 日历 也 有=tiene/has 第-一 页 。 ” | Mi abuela dice: «Si lo demás no se cumplió, no importa. El calendario del año que viene también tiene primera página». | Grandma says, “It doesn’t matter if the rest didn’t come true. Next year’s calendar has a first page too.” |
+| 第 三 个 是=es/is 每 个 星期天 给=a/to 奶奶 打=hacer/make 电话 。 年初 以来 ， 五·十·二 个 星期天 ， 一=una/one 次 也=ni/even 没 忘 。 | El tercero, llamar a mi abuela todos los domingos. Desde principios de año, cincuenta y dos domingos: no fallé ni uno. | The third was to call Grandma every Sunday. All year long, fifty-two Sundays, and I didn’t miss one. |
+| 奶奶 说 ：“ 别的 没 实现 也=tampoco/either 没关系 。 明年 的 日历 也 有=tiene/has 第-一 页 。 ” | Mi abuela dice: «Si lo demás no se cumplió, no importa. El calendario del año que viene también tiene primera página». | Grandma says, “It doesn’t matter if the rest didn’t come true. Next year’s calendar has a first page too.” |

@@ -61,7 +61,7 @@ Children go to 幼儿园 at three and to elementary school at six. 玩具 covers
 | --- | --- | --- |
 | 我 女儿 明年 就 上=ir_a/go_to [幼儿园/玩具/气球] 了 。 | Mi hija entra al kínder el año que viene. | My daughter starts kindergarten next year. |
 | 地2=suelo/floor 上=en/on 都 是=es/is 玩具 ， 走路 要=hay_que/have_to 小心 。 | El piso está lleno de juguetes, fíjate dónde pisas. | There are toys all over the floor, so watch your step. |
-| 气球 飞·走 了 ， 孩子 哭 了 。 | Se le voló el globo y el niño se puso a llorar. | The balloon flew away, and the child cried. |
+| 气球 飞·走=lejos/away 了 ， 孩子 哭 了 。 | Se le voló el globo y el niño se puso a llorar. | The balloon flew away, and the child cried. |
 | 这 只 兔子 喜欢 吃 苹果 。 | A este conejo le gustan las manzanas. | This rabbit likes apples. |
 
 ## rule a-new-tone-a-new-job
@@ -99,9 +99,9 @@ People mostly say 调皮 with a smile. 闹 is to make noise or act up, and 别�
 | text | es | en |
 | --- | --- | --- |
 | 这 孩子 太 [调皮/专心/独立] 了 ， 把 盐 放·进 了 我=mi/my 的 咖啡 。 | ¡Qué niño tan travieso! Me puso sal en el café. | What a little rascal! He put salt in my coffee. |
-| 别 闹 了 ， 爸爸 在=está/is 开 会2 呢=ahora/now 。 | Ya basta, que papá está en una reunión. | Quiet down. Dad’s in a meeting. |
+| 别 闹 了 ， 爸爸 在=está/is 开会 呢=ahora/now 。 | Ya basta, que papá está en una reunión. | Quiet down. Dad’s in a meeting. |
 | 哎呀 ， 我 真 傻 ， 门 是=es/is 往 外 推 的 ！ | ¡Ay, qué tonto soy! ¡La puerta se empuja hacia afuera! | Oh, silly me! The door opens outward! |
-| 我=mi/my 小时候 特别 调皮 ， 爷爷 却 叫 我=me/me “ 宝贝 ”。 | De niño yo era travieso, pero mi abuelo me decía «tesoro». | I was a real handful as a child, but Grandpa called me his “treasure.” |
+| 我=mi/my 小时候 特别 调皮 ， 爷爷 却 叫=llamar/call 我=me/me “ 宝贝 ”。 | De niño yo era travieso, pero mi abuelo me decía «tesoro». | I was a real handful as a child, but Grandpa called me his “treasure.” |
 
 ## rule with-your-hands
 
@@ -137,7 +137,7 @@ People mostly say 调皮 with a smile. 闹 is to make noise or act up, and 别�
 
 | text | es | en |
 | --- | --- | --- |
-| 她 [独自/独立/单一] 坐·在=en/at 公园 里=en/in 看 书 。 | Leía sentada sola en el parque. | She sat alone in the park, reading. |
+| 她 [独自/独立/单一] 坐=sentarse/sit·在=en/at 公园 里=en/in 看 书 。 | Leía sentada sola en el parque. | She sat alone in the park, reading. |
 | 上=ir_a/go_to 大学 以后 ， 他 变 得 很 独立 。 | En la universidad se volvió muy independiente. | He became very independent after he started college. |
 | 孩子 的 成长 需要 时间 ， 也 需要 陪伴 。 | Los niños necesitan tiempo para crecer, y también compañía. | Children need time to grow, and company too. |
 | 看·着 孩子 成长 ， 父母 也 在=está/is 学习 。 | Los padres también aprenden viendo crecer a sus hijos. | As they watch their children grow, parents are learning too. |
@@ -160,7 +160,7 @@ People mostly say 调皮 with a smile. 闹 is to make noise or act up, and 别�
 | 做 作业 要=hay_que/have_to [专心/放心/关心] ， 不要 看 电视 。 | Haz la tarea concentrado y sin ver la tele. | Focus on your homework. No TV. |
 | 爱护 眼睛 ， 少 看 手机 。 | Cuida tus ojos: menos celular. | Take care of your eyes. Spend less time on your phone. |
 | 这 辆 旧 自行车 是=es/is 爷爷 的 宝贝 。 | Esa bici vieja es el tesoro de mi abuelo. | That old bike is Grandpa’s treasure. |
-| 爱护 花2 草 ， 从 你 我 做·起 。 | Cuidar las plantas empieza por ti y por mí. | Taking care of the plants starts with you and me. |
+| 爱护 花2 草 ， 从 你 我 做·起=empezar/start 。 | Cuidar las plantas empieza por ti y por mí. | Taking care of the plants starts with you and me. |
 | 两 个 孩子 的 烧=fiebre/fever 都 退=bajar/go_down 了 ， 大家 才=solo_así/only_then 放心 。 | A los dos niños les bajó la fiebre, y solo entonces se tranquilizaron todos. | Both kids’ fevers went down, and only then could everyone relax. |
 
 ## rule even-if-it-rains
@@ -197,7 +197,7 @@ It takes things to the extreme: “even if the worst happens, it makes no differ
 | text | es | en |
 | --- | --- | --- |
 | 她 把 书包 [一/也/就] 放 ， 就 去 玩 了 。 | Soltó la mochila y se fue a jugar. | She dropped her backpack and off she went to play. |
-| 他 把 门 一=en_cuanto/as_soon_as 关 ， 两 天=días/days 没 出 来 。 | Cerró la puerta y no salió en dos días. | He shut the door and didn’t come out for two days. |
+| 他 把 门 一=en_cuanto/as_soon_as 关 ， 两 天=días/days 没 出来 。 | Cerró la puerta y no salió en dos días. | He shut the door and didn’t come out for two days. |
 
 ## dialogue which-one-is-dabao
 
@@ -206,7 +206,7 @@ It takes things to the extreme: “even if the worst happens, it makes no differ
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| neighbor | 美娜 ， 大·宝 和 小·宝 今天 就 请 你们 看2 一下 。 我 两 个 小时=horas/hours 以后 回·来 。 | Mina, hoy te encargo a Dabao y a Xiaobao. Vuelvo en dos horas. | Mina, please watch Dabao and Xiaobao for me today. I’ll be back in two hours. |
+| neighbor | 美娜 ， 大·宝 和 小·宝 今天 就 请 你们 看2 一下 。 我 两 个 小时=horas/hours 以后 回来 。 | Mina, hoy te encargo a Dabao y a Xiaobao. Vuelvo en dos horas. | Mina, please watch Dabao and Xiaobao for me today. I’ll be back in two hours. |
 | dawei | 没=no_tener/not_have 问题 ！ …… 等 一下 ， 你们 俩 长2 得 一样 ， 谁 是=es/is 大·宝 ？ | ¡Sin problema!… Un momento, si son idénticos. ¿Quién es Dabao? | No problem!… Hang on, you two look exactly the same. Which one’s Dabao? |
 | twins | 我 ！ | ¡Yo! | Me! |
 | dawei | 哪 个 “ 我 ” ？ | ¿Cuál «yo»? | Which “me”? |
@@ -224,10 +224,10 @@ It takes things to the extreme: “even if the worst happens, it makes no differ
 | --- | --- | --- |
 | 三 点 ： 妈妈 把 门 一=en_cuanto/as_soon_as 关 ， 两 个 孩子 就 笑 了 。 我们 也 笑 了 。 我们 太 傻 了 。 | Tres en punto. Su mamá cerró la puerta y los dos niños sonrieron. Nosotros también. Qué ingenuos. | Three o’clock. Their mom shut the door, and the two kids smiled. We smiled too. How naive we were. |
 | 三 点 十 分 ： 小·宝 用 牛奶 喂2 猫 ， 大·宝 用 牛奶 给=para/for 沙发 洗澡 。 | Tres y diez. Xiaobao le dio leche al gato; Dabao bañó el sofá con leche. | Three ten. Xiaobao gave the cat some milk. Dabao gave the sofa a milk bath. |
-| 三 点 半 ： 气球 破 了 。 一=un/a 个 哭 了 ， 另 一=un/a 个 看·见 他 哭 ， 也 哭 了 。 | Tres y media. Se reventó el globo. Uno lloró; el otro, al verlo llorar, también. | Three thirty. The balloon popped. One started crying, and the other saw him and cried too. |
+| 三 点 半 ： 气球 破 了 。 一=un/a 个 哭 了 ， 另 一=un/a 个 看见 他 哭 ， 也 哭 了 。 | Tres y media. Se reventó el globo. Uno lloró; el otro, al verlo llorar, también. | Three thirty. The balloon popped. One started crying, and the other saw him and cried too. |
 | 四 点 ： 突然 很 安静 。 孩子 安静 的 时候 ， 千万 别 放心 。 我们 跑·进 厨房 ， 墙 上=en/on 多=más/more 了 一=un/a 只 蓝 兔子 。 | Cuatro. De pronto, silencio. Cuando los niños están callados, nunca hay que confiarse. Corrimos a la cocina: en la pared había un conejo azul nuevo. | Four o’clock. Suddenly, silence. When kids are quiet, never relax. We ran to the kitchen, and there was a new blue rabbit on the wall. |
-| 四 点 半 ： 大卫 当 老虎 ， 他们 抓 老虎 。 半 个 小时=horas/hours 以后 ， 老虎 躺·在=en/at 地2 上=en/on 睡·着2=dormido/asleep 了 ， 哪怕 有=hay/there_is 人=gente/people 摸 他=su/his 的 脸 也=tampoco/either 不 动 。 | Cuatro y media. David hizo de tigre y ellos cazaban al tigre. Media hora después, el tigre dormía en el suelo y no se movía ni cuando le tocaban la cara. | Four thirty. David was the tiger, and they hunted the tiger. Half an hour later, the tiger was asleep on the floor and didn’t stir even when they touched his face. |
-| 五 点 ： 妈妈 回·来 了 。 两 个 孩子 专心 地 看·着 书 。“ 你们 看 ， ” 她 笑·着 说 ，“ 我=mi/my 的 孩子 一点儿 也=ni/even 不 闹 吧=suposición/guess ？ ” | Cinco. Volvió su mamá. Los dos niños miraban un libro muy concentrados. «¿Ya ven?», dijo sonriendo. «¿A que mis hijos no dan nada de lata?» | Five o’clock. Their mom came back. The two kids were absorbed in a book. “See?” she said with a smile. “My kids are no trouble at all, are they?” |
+| 四 点 半 ： 大卫 当=ser/be 老虎 ， 他们 抓 老虎 。 半 个 小时=horas/hours 以后 ， 老虎 躺·在=en/at 地2 上=en/on 睡·着2=dormido/asleep 了 ， 哪怕 有=hay/there_is 人=gente/people 摸 他=su/his 的 脸 也=tampoco/either 不 动 。 | Cuatro y media. David hizo de tigre y ellos cazaban al tigre. Media hora después, el tigre dormía en el suelo y no se movía ni cuando le tocaban la cara. | Four thirty. David was the tiger, and they hunted the tiger. Half an hour later, the tiger was asleep on the floor and didn’t stir even when they touched his face. |
+| 五 点 ： 妈妈 回来 了 。 两 个 孩子 专心 地 看·着 书 。“ 你们 看 ， ” 她 笑·着 说 ，“ 我=mi/my 的 孩子 一点儿 也=ni/even 不 闹 吧=suposición/guess ？ ” | Cinco. Volvió su mamá. Los dos niños miraban un libro muy concentrados. «¿Ya ven?», dijo sonriendo. «¿A que mis hijos no dan nada de lata?» | Five o’clock. Their mom came back. The two kids were absorbed in a book. “See?” she said with a smile. “My kids are no trouble at all, are they?” |
 
 ## text first-day-of-kindergarten
 
@@ -237,7 +237,7 @@ It takes things to the extreme: “even if the worst happens, it makes no differ
 | text | es | en |
 | --- | --- | --- |
 | 今天 是=es/is 我=mi/my 女儿 上=ir_a/go_to 幼儿园 的 第-一 天=día/day 。 她 三 岁 ， 我 三·十·五 岁 。 昨天 晚上 ， 我们 俩 都 没 睡·好=listo/done 。 | Hoy es el primer día de kínder de mi hija. Ella tiene tres años y yo, treinta y cinco. Anoche ninguno de los dos durmió bien. | Today’s my daughter’s first day of kindergarten. She’s three, and I’m thirty-five. Neither of us slept well last night. |
-| 到 了 门口 ， 有的 孩子 抓·着 妈妈 的 衣服 哭 ， 有的 坐·在=en/at 地2 上=en/on 哭 。 我 想=pensar/think ： 她 也 会=futuro/will 哭 吧=suposición/guess ？ | En la entrada, unos niños lloraban agarrados de la ropa de su mamá y otros, sentados en el suelo. Pensé: «Ella también va a llorar, ¿no?». | At the gate, some kids were clinging to their moms’ clothes and crying. Others sat on the ground and cried. I thought, “She’s going to cry too, isn’t she?” |
+| 到 了 门口 ， 有的 孩子 抓·着 妈妈 的 衣服 哭 ， 有的 坐=sentarse/sit·在=en/at 地2 上=en/on 哭 。 我 想=pensar/think ： 她 也 会=futuro/will 哭 吧=suposición/guess ？ | En la entrada, unos niños lloraban agarrados de la ropa de su mamá y otros, sentados en el suelo. Pensé: «Ella también va a llorar, ¿no?». | At the gate, some kids were clinging to their moms’ clothes and crying. Others sat on the ground and cried. I thought, “She’s going to cry too, isn’t she?” |
 | 她 看·了·看 里面 的 玩具 ， 又 看·了·看 我 ， 说 ：“ 爸爸 ， 你 下午 来 接 我 。 别 哭 。 ” | Miró los juguetes de adentro, me miró a mí y dijo: «Papá, ven por mí en la tarde. No llores». | She looked at the toys inside, looked at me, and said, “Daddy, come get me this afternoon. Don’t cry.” |
-| 老师 告诉 我 ， 每 年 九 月=mes/month ， 独自 站2 在 门口 不 走 的 爸爸 比 妈妈 多=más/more 。 | La maestra me contó que cada septiembre son más los papás que se quedan solos parados en la puerta que las mamás. | The teacher told me that every September, more dads than moms end up standing alone at the gate, not leaving. |
+| 老师 告诉 我 ， 每 年 九 月=mes/month ， 独自 站2 在=en/in 门口 不 走 的 爸爸 比 妈妈 多=más/more 。 | La maestra me contó que cada septiembre son más los papás que se quedan solos parados en la puerta que las mamás. | The teacher told me that every September, more dads than moms end up standing alone at the gate, not leaving. |
 | 大家 都 说 孩子 要=hay_que/have_to 学·会=sabe/can 独立 。 没 人=gente/people 告诉 我 ， 要=hay_que/have_to 学 的 是=es/is 我 。 | Todos dicen que los niños tienen que aprender a ser independientes. Nadie me avisó que quien tenía que aprender era yo. | Everyone says kids have to learn to be independent. No one told me I was the one who’d have to learn. |

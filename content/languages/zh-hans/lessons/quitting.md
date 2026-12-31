@@ -79,7 +79,7 @@ Four ways to stop going to work. 辞职 is your own decision; 失业 happens to 
 
 | text | es | en |
 | --- | --- | --- |
-| 她 [犹豫/坚强/维持] 了 半天 ， 还是 没 买 。 | Se lo pensó un buen rato y al final no lo compró. | She hesitated for ages and in the end didn’t buy it. |
+| 她 [犹豫/坚强/维持] 了 半天 ， 还是=aun_así/still 没 买 。 | Se lo pensó un buen rato y al final no lo compró. | She hesitated for ages and in the end didn’t buy it. |
 | 他 终于 下=tomar/make 决心 ， 明天 就 辞职 。 | Por fin se decidió: mañana renuncia. | He’s finally made up his mind: he’ll quit tomorrow. |
 | 他 决心=decidirse/resolve 不 再 迟到 了 。 | Decidió no volver a llegar tarde. | He’s resolved never to be late again. |
 
@@ -118,7 +118,7 @@ Four ways to stop going to work. 辞职 is your own decision; 失业 happens to 
 | text | es | en |
 | --- | --- | --- |
 | 她 每 个 月=mes/month [挣/亏/批] 的 钱 比 我 多 。 | Ella gana cada mes más que yo. | She earns more than I do every month. |
-| 这 笔 生意 亏 了 两 万 块 。 | En este negocio se perdieron veinte mil yuanes. | That deal lost twenty thousand yuan. |
+| 这 笔=unidad/unit 生意 亏 了 两 万 块 。 | En este negocio se perdieron veinte mil yuanes. | That deal lost twenty thousand yuan. |
 
 ## rule hard-to-let-go
 
@@ -176,8 +176,8 @@ Four office words. A boss 批 a request: approves and signs it. 转告 is passin
 
 | text | es | en |
 | --- | --- | --- |
-| 不 用 着急 ， [反正/的确/亲自] 已经 迟到 了 。 | No hay prisa, de todos modos ya vamos tarde. | No need to rush. We’re late anyway. |
-| 你们 去 吧 ， 反正 我 在=en/at 家=casa/home 也=tampoco/either 没=no_tener/not_have 事 。 | Vayan ustedes, yo me quedo; total, no tengo nada que hacer. | You go ahead. I’ll mind things here; I’ve nothing on anyway. |
+| 不用 着急 ， [反正/的确/亲自] 已经 迟到 了 。 | No hay prisa, de todos modos ya vamos tarde. | No need to rush. We’re late anyway. |
+| 你们 去 吧 ， 反正 我 在=en/at 家=casa/home 也=tampoco/either 没事 。 | Vayan ustedes, yo me quedo; total, no tengo nada que hacer. | You go ahead. I’ll mind things here; I’ve nothing on anyway. |
 
 ## rule not-in-the-least
 
@@ -226,7 +226,7 @@ It confirms what someone said or thought: yes, that’s so. Mind the reading: he
 | liming | 经理 ， 这 是=es/is 我=mi/my 的 辞职 信 。 | Jefe, esta es mi carta de renuncia. | Sir, this is my letter of resignation. |
 | boss | 只2 有=hay/there_is 三 句 ？ 你 下=tomar/make 决心 了 吗 ？ | ¿Solo tres frases? ¿Estás decidido? | Only three sentences? Have you really made up your mind? |
 | liming | 我 犹豫 了 三 个 月=meses/months ， 上=pasado/last 个 星期 ， 半夜 三 点 ， 终于 想=pensar/think 明白 了 。 | Lo dudé tres meses. La semana pasada, a las tres de la madrugada, por fin lo vi claro. | I went back and forth for three months. Last week, at three in the morning, it finally became clear. |
-| boss | 是=es/is 因为 工资 ， 还是 因为 咖啡 和 我=mi/my 的 电脑 ？ | ¿Es por el sueldo, o por lo del café y mi computadora? | Is it the pay, or the coffee and my computer? |
+| boss | 是=es/is 因为 工资 ， 还是=aun_así/still 因为 咖啡 和 我=mi/my 的 电脑 ？ | ¿Es por el sueldo, o por lo del café y mi computadora? | Is it the pay, or the coffee and my computer? |
 | liming | 都 不 是=es/is 。 我 想 自己 做 一=un/a 种 手机 ， 给=a/to 老人 用 。 | Ninguna de las dos. Quiero hacer un teléfono para personas mayores. | Neither. I want to make a phone for older people. |
 | boss | 做 手机 ？ 会=futuro/will 亏 钱 的 。 | ¿Teléfonos? Vas a perder dinero. | Phones? You’ll lose money. |
 | liming | 的确 有=hay/there_is 可能 。 反正 我 现在 也=tampoco/either 没有=no_tener/not_have 多少 钱 。 | Es verdad, puede ser. Total, tampoco es que ahora tenga mucho. | True, I might. I don’t have much now anyway. |
@@ -256,8 +256,8 @@ It confirms what someone said or thought: yes, that’s so. Mind the reading: he
 
 | text | es | en |
 | --- | --- | --- |
-| 每 周 一 早上 ， 都 有=hay/there_is 很 多=muchos/many 人=gente/people 想 辞职 。 先 别 急 ， 问·问 自己 。 | Todos los lunes por la mañana hay mucha gente que quiere renunciar. Calma: antes, hazte unas preguntas. | Every Monday morning, lots of people want to quit. Not so fast. Ask yourself a few things first. |
-| 第-一 ， 我 是=es/is 不 喜欢 这 份 工作 ， 还是 只2 是=es/is 没 睡 好=bien/well ？ | Primera: ¿no me gusta este trabajo, o solo dormí mal? | One: do I dislike this job, or did I just sleep badly? |
+| 每 周 一 早上 ， 都 有=hay/there_is 很 多=muchos/many 人=gente/people 想 辞职 。 先 别 急=apurarse/hurry ， 问·问 自己 。 | Todos los lunes por la mañana hay mucha gente que quiere renunciar. Calma: antes, hazte unas preguntas. | Every Monday morning, lots of people want to quit. Not so fast. Ask yourself a few things first. |
+| 第-一 ， 我 是=es/is 不 喜欢 这 份=unidad/unit 工作 ， 还是=aun_así/still 只2 是=es/is 没 睡 好=bien/well ？ | Primera: ¿no me gusta este trabajo, o solo dormí mal? | One: do I dislike this job, or did I just sleep badly? |
 | 第 二 ， 没有=no_tener/not_have 工资 的 压力 ， 我 能=puedo/can 承受 几 个 月=meses/months ？ | Segunda: ¿cuántos meses aguanto la presión de no tener sueldo? | Two: how many months can I bear the pressure of having no pay? |
 | 第 三 ， 要是 工资 多 一 倍 ， 我 还 想 走 吗 ？ 要是 不 想=quieres/want_to ， 你 应该 找 经理 谈·谈 。 | Tercera: si me pagaran el doble, ¿seguiría queriendo irme? Si no, con quien hay que hablar es con el gerente. | Three: if my pay were doubled, would I still want to leave? If not, it’s your manager you should be talking to. |
 | 第 四 ， 离开 以后 ， 我 要=ir_a/going_to 去 哪儿 ？ | Cuarta: ¿y después, a dónde voy? | Four: once I leave, where am I going? |

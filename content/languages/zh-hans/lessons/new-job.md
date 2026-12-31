@@ -120,7 +120,7 @@ People ask whether a job has a 前途, a future, and what 待遇 it offers: pay,
 | text | es | en |
 | --- | --- | --- |
 | 在=en/at 职场 上=en/on ， 第-一 印象 很 重要 。 | En el mundo laboral, la primera impresión cuenta mucho. | In the workplace, first impressions matter a lot. |
-| 接 [名片/前途/商务] 的 时候 ， 要=hay_que/have_to 用 两 只 手 。 | Las tarjetas de presentación se reciben con las dos manos. | Take a business card with both hands. |
+| 接=recibir/take [名片/前途/商务] 的 时候 ， 要=hay_que/have_to 用 两 只 手 。 | Las tarjetas de presentación se reciben con las dos manos. | Take a business card with both hands. |
 | 我 下=próximo/next 个 月 要=ir_a/going_to 去 上海 参加 一=un/a 个 商务 会议 。 | El mes que viene voy a Shanghái a una reunión de negocios. | I’m going to Shanghai next month for a business meeting. |
 | 她 写·了=completado/completed 一=un/a 本=volumen/copy 书 ， 专门 介绍 职场 经验 。 | Escribió un libro dedicado a experiencias del mundo laboral. | She wrote a book all about workplace experience. |
 | 商务 车厢 更 安静 ， 当然 也 更 贵 。 | El vagón ejecutivo es más silencioso y, claro, más caro. | The business-class car is quieter and, of course, more expensive. |
@@ -141,7 +141,7 @@ People ask whether a job has a 前途, a future, and what 待遇 it offers: pay,
 | text | es | en |
 | --- | --- | --- |
 | 买 房子 以前 ， 最好 先 [咨询/聘请/实习] 一下 律师 。 | Antes de comprar una casa, conviene consultar a un abogado. | Before you buy a house, it’s best to consult a lawyer. |
-| 请 去 一=una/one 楼 的 咨询 处 问·问 。 | Pregunte en el módulo de información del primer piso. | Please ask at the information desk on the first floor. |
+| 请 去 一=una/one 楼=piso/floor 的 咨询 处 问·问 。 | Pregunte en el módulo de información del primer piso. | Please ask at the information desk on the first floor. |
 
 ## rule facing-out
 
@@ -162,7 +162,7 @@ Three words for notices and formal letters. 面向 says who something is for, or
 | 报名 到=hasta/to 五 月=mes/month 十 号 止 。 | Las inscripciones cierran el diez de mayo. | Registration closes May tenth. |
 | 员工 应当 按时 上班 。 | Los empleados deben llegar a su hora. | Employees should arrive at work on time. |
 | 借 的 书 应当 按时 还2 。 | Los libros prestados deben devolverse a tiempo. | Borrowed books should be returned on time. |
-| 从 早上 六 点 起 ， 到=hasta/to 晚上 十 点 止 ， 食堂 都 有=hay/there_is 热 饭 。 | De las seis de la mañana a las diez de la noche hay comida caliente en el comedor. | From six in the morning until ten at night, the cafeteria has hot food. |
+| 从 早上 六 点 起=a_partir_de/from ， 到=hasta/to 晚上 十 点 止 ， 食堂 都 有=hay/there_is 热 饭 。 | De las seis de la mañana a las diez de la noche hay comida caliente en el comedor. | From six in the morning until ten at night, the cafeteria has hot food. |
 
 ## rule after-all
 
@@ -209,7 +209,7 @@ As a noun, 关 is a gate at a border, and so a test you have to get through: 第
 | --- | --- | --- | --- |
 | coworker | 你 是=es/is 来 实习 的 玛丽 吧 ？ 欢迎 ！ 这 是=es/is 我=mi/my 的 名片 。 | Eres María, la de las prácticas, ¿verdad? ¡Bienvenida! Mi tarjeta. | You’re María, the intern, right? Welcome! Here’s my card. |
 | mali | 谢谢 ！ 对不起 ， 我 还=todavía/still 没有 名片 。 | ¡Gracias! Perdón, yo todavía no tengo tarjeta. | Thanks! Sorry, I don’t have a card yet. |
-| coworker | 没 关系 ， 实习 的 第-一 关=prueba/hurdle 不 是=es/is 名片 ， 是=es/is 打印机 。 它 只2 听 主任 的 。 | No importa: en estas prácticas, la primera prueba no son las tarjetas, es la impresora. Solo le hace caso al director. | No problem. The first hurdle here isn’t the cards, it’s the printer. It only listens to the director. |
+| coworker | 没关系 ， 实习 的 第-一 关=prueba/hurdle 不 是=es/is 名片 ， 是=es/is 打印机 。 它 只2 听 主任 的 。 | No importa: en estas prácticas, la primera prueba no son las tarjetas, es la impresora. Solo le hace caso al director. | No problem. The first hurdle here isn’t the cards, it’s the printer. It only listens to the director. |
 | mali | 那=entonces/then 第 二 关=prueba/hurdle 呢 ？ | ¿Y la segunda? | And the second? |
 | coworker | 下午 你 要=tienes_que/have_to 给=para/for 经理 翻译 。 他 特别 喜欢 讲 笑话 。 | En la tarde tienes que traducir para el gerente. Le encanta contar chistes. | This afternoon you’re interpreting for the manager. He loves telling jokes. |
 | mali | 笑话 最 难 翻译 了 ！ | ¡Pero si no hay nada más difícil de traducir que un chiste! | But jokes are the hardest thing to translate! |
@@ -227,7 +227,7 @@ As a noun, 关 is a gate at a border, and so a test you have to get through: 第
 | 下午 两 点 ， 我 跟 经理 去 见 一=un/a 位 墨西哥 客户 。 大家 握手 ， 互相 给 名片 ， 一切 都 很 顺利 。 | A las dos de la tarde acompañé al gerente a ver a un cliente mexicano. Apretones de mano, intercambio de tarjetas, todo sin tropiezos. | At two in the afternoon, I went with the manager to meet a Mexican client. Handshakes, business cards, all very smooth. |
 | 突然 ， 经理 说 ：“ 我 来=para/to 讲 一=un/a 个 笑话 。 ” | De pronto, el gerente dijo: «Voy a contar un chiste». | Suddenly, the manager said, “Let me tell you a joke.” |
 | 他 讲 了 两 分钟=minutos/minutes 。 笑话 里=en/in 有=hay/there_is 两 个 词 ， 发音 一样 ， 意思 不 一样 。 换 一=un/a 种 语言 ， 没=no_tener/not_have 办法 表达 。 | Habló dos minutos. El chiste jugaba con dos palabras que suenan igual y significan cosas distintas. En otro idioma no hay manera de decirlo. | He talked for two minutes. The joke turned on two words that sound the same but mean different things. There’s no way to say it in another language. |
-| 客户 看·着 我 。 我 看 起来=al/when 很 平静 ， 心里 急 得 想 哭 。 | El cliente me miraba. Yo parecía tranquila, pero por dentro tenía ganas de llorar. | The client was looking at me. I looked calm, but inside I was close to tears. |
+| 客户 看·着 我 。 我 看 起来=al/when 很 平静 ， 心里 急=apurarse/hurry 得 想 哭 。 | El cliente me miraba. Yo parecía tranquila, pero por dentro tenía ganas de llorar. | The client was looking at me. I looked calm, but inside I was close to tears. |
 | 我 说 ：“ 经理 讲·了=completado/completed 一=un/a 个 很 好 的 笑话 ， 可是 没=no_tener/not_have 办法 翻译 。 请 您 笑·一·笑 。 ” | Le dije: «El gerente acaba de contar un chiste muy bueno, pero no se puede traducir. Ríase, por favor». | I said, “The manager has just told a very good joke, but it can’t be translated. Please laugh.” |
 | 客户 笑 得 站2 不 起来=arriba/up 。 | El cliente se rio tanto que no podía levantarse. | The client laughed so hard he couldn’t stand up. |
 | 回 公司 的 路上 ， 经理 说 ：“ 你 翻译 得 真 好 ！ 这 个 笑话 我 讲·了=completado/completed 十 年=años/years ， 第-一 次 有=hay/there_is 人=gente/people 笑 。 ” | De regreso, el gerente me dijo: «¡Qué bien traduces! Llevo diez años contando ese chiste y es la primera vez que alguien se ríe». | On the way back, the manager said, “You’re such a good interpreter! I’ve been telling that joke for ten years, and that’s the first time anyone’s laughed.” |
@@ -239,8 +239,8 @@ As a noun, 关 is a gate at a border, and so a test you have to get through: 第
 
 | text | es | en |
 | --- | --- | --- |
-| 各 位 同学 ： 五 月=mes/month 二·十 号 ， 学校 体育馆 有=hay/there_is 一=un/a 个 就业 活动 。 各行各业 的 八·十 家=unidad/unit 公司 都 会=futuro/will 来 。 | Estudiantes: el veinte de mayo habrá una feria de empleo en el gimnasio de la escuela. Vendrán ochenta empresas de todos los sectores. | Students: on May twentieth, there’s a job fair in the school gym. Eighty companies from every kind of industry will be here. |
+| 各位 同学 ： 五 月=mes/month 二·十 号 ， 学校 体育馆 有=hay/there_is 一=un/a 个 就业 活动 。 各行各业 的 八·十 家=unidad/unit 公司 都 会=futuro/will 来 。 | Estudiantes: el veinte de mayo habrá una feria de empleo en el gimnasio de la escuela. Vendrán ochenta empresas de todos los sectores. | Students: on May twentieth, there’s a job fair in the school gym. Eighty companies from every kind of industry will be here. |
 | 活动 面向 今年 毕业 的 学生 。 想 参加 的 同学 请 在=en/at 五 月=mes/month 十 号 以前 报名 。 | Está dirigida a quienes se gradúan este año. Quienes quieran asistir, inscríbanse antes del diez de mayo. | It’s for students graduating this year. If you’d like to come, please sign up before May tenth. |
-| 请 准备 五 份 简历 。 去年 有=hay/there_is 一=un/a 位 同学 只2 带·了=completado/completed 一=un/a 份 ， 去 复印 店 复印 ， 结果 在=en/at 复印 店 找·到=lograr/manage 了 工作 。 | Traigan cinco copias de su currículum. El año pasado un compañero trajo una sola, fue a sacar copias y acabó encontrando trabajo en el local de copias. | Bring five copies of your résumé. Last year one student brought just one, went to make copies, and ended up with a job at the copy shop. |
+| 请 准备 五 份=unidad/unit 简历 。 去年 有=hay/there_is 一=un/a 位 同学 只2 带·了=completado/completed 一=un/a 份=unidad/unit ， 去 复印 店 复印 ， 结果 在=en/at 复印 店 找·到=lograr/manage 了 工作 。 | Traigan cinco copias de su currículum. El año pasado un compañero trajo una sola, fue a sacar copias y acabó encontrando trabajo en el local de copias. | Bring five copies of your résumé. Last year one student brought just one, went to make copies, and ended up with a job at the copy shop. |
 | 关于 行业 前途 和 工资 待遇 ， 可以 去 门口 的 咨询 处 ， 那里 有=hay/there_is 三 位 老师 。 | Para dudas sobre el futuro de cada sector, sueldos y prestaciones, hay tres profesores en el módulo de la entrada. | For questions about prospects in each field, pay and benefits, go to the information desk by the door, where three teachers will be on hand. |
-| 第-一 份 工作 不 一定 是=es/is 最后 一=un/a 份 。 别 太 紧张 。 | El primer trabajo no tiene por qué ser el último. No se pongan muy nerviosos. | Your first job doesn’t have to be your last. Try not to be too nervous. |
+| 第-一 份=unidad/unit 工作 不 一定 是=es/is 最后 一=un/a 份=unidad/unit 。 别 太 紧张 。 | El primer trabajo no tiene por qué ser el último. No se pongan muy nerviosos. | Your first job doesn’t have to be your last. Try not to be too nervous. |

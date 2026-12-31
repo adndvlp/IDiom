@@ -177,8 +177,8 @@ It’s to rush headlong somewhere: 冲进教室. It’s also to pour water with 
 
 | text | es | en |
 | --- | --- | --- |
-| 门 一=en_cuanto/as_soon_as 开 ， 人 人 都 往 里=en/in [冲/涨/配] 。 | En cuanto abrieron, todos se lanzaron adentro. | The moment the doors opened, everyone rushed in. |
-| 我 给=para/for 你 冲 一=un/a 杯 咖啡 吧 。 | Te preparo un café. | Let me make you a cup of coffee. |
+| 门 一=en_cuanto/as_soon_as 开=abrir/open ， 人 人 都 往 里=en/in [冲/涨/配] 。 | En cuanto abrieron, todos se lanzaron adentro. | The moment the doors opened, everyone rushed in. |
+| 我 给=para/for 你 冲=preparar/make 一=un/a 杯 咖啡 吧 。 | Te preparo un café. | Let me make you a cup of coffee. |
 
 ## rule all-for-nothing
 
@@ -214,7 +214,7 @@ You go round and round and always end up in the same place: 说来说去，都�
 | text | es | en |
 | --- | --- | --- |
 | 说 来 说 去 ， 都 是=es/is 钱 的 问题 。 | Por más vueltas que le demos, es cuestión de dinero. | However you put it, it comes down to money. |
-| 选 来 选 去 ， 还是 第-一 件=unidad/unit 最 好看 。 | De tanto escoger, al final el primero era el más bonito. | After all that choosing, the first one was still the nicest. |
+| 选 来 选 去 ， 还是=aun_así/still 第-一 件=unidad/unit 最 好看 。 | De tanto escoger, al final el primero era el más bonito. | After all that choosing, the first one was still the nicest. |
 | 吃 来 吃 去 ， 就 是=es/is 那 几=unos/a_few 个 菜 。 | Comamos lo que comamos, siempre son los mismos platos. | Whatever we eat, it’s always the same few dishes. |
 
 ## dialogue the-wedding-budget
@@ -228,10 +228,10 @@ You go round and round and always end up in the same place: 说来说去，都�
 | liming | 怎么=por_qué/how_come 什么 都 涨价 ？ 去年 我 朋友 结婚 才=solo/only 花·了=completado/completed 两 万 。 | ¿Por qué sube todo? El año pasado un amigo se casó con veinte mil. | Why is everything going up? My friend got married last year for twenty thousand. |
 | chen | 我们 看·看 哪些 是=es/is 必需 的 。 客人 必需 ， 吃 的 必需 …… | Veamos qué es indispensable. Los invitados, sí; la comida, sí… | Let’s see what’s essential. Guests, yes. Food, yes… |
 | liming | 你 必需 。 | Tú eres indispensable. | You’re essential. |
-| chen | …… 这 个 理由 不错 ， 可是 不 能=puede/can 省2 钱 。 想=pensar/think 来 想=pensar/think 去 ， 还是 酒店 太 贵 。 | …Bonito argumento, pero no ahorra dinero. Por más que lo pienso, lo caro es el hotel. | …Nice reasoning, but it doesn’t save money. Whichever way I look at it, the hotel’s too expensive. |
+| chen | …… 这 个 理由 不错 ， 可是 不 能=puede/can 省2 钱 。 想=pensar/think 来 想=pensar/think 去 ， 还是=aun_así/still 酒店 太 贵 。 | …Bonito argumento, pero no ahorra dinero. Por más que lo pienso, lo caro es el hotel. | …Nice reasoning, but it doesn’t save money. Whichever way I look at it, the hotel’s too expensive. |
 | liming | 那=entonces/then 就=entonces/then 不 去 酒店 。 我们 有=tiene/has 一=un/a 个 院子 ， 一=un/a 棵 树 ， 还=además/also 有=hay/there_is 全 北京 最 好 的 包子 。 | Pues sin hotel. Tenemos un patio, un árbol y los mejores bollos de todo Beijing. | Then no hotel. We’ve got a courtyard, a tree, and the best buns in all of Beijing. |
 | chen | 你 问·过 房东 吗 ？ | ¿Ya le preguntaste a la casera? | Have you asked the landlady? |
-| liming | 没有=no/no 。 可是 她 已经 在=está/is 算 要=hay_que/have_to 包 多少 个 了 。 | No. Pero ya está calculando cuántos hay que hacer. | No. But she’s already working out how many to make. |
+| liming | 没有=no/no 。 可是 她 已经 在=está/is 算 要=hay_que/have_to 包=envolver/wrap 多少 个 了 。 | No. Pero ya está calculando cuántos hay que hacer. | No. But she’s already working out how many to make. |
 
 ## text three-generations
 
@@ -240,7 +240,7 @@ You go round and round and always end up in the same place: 说来说去，都�
 
 | text | es | en |
 | --- | --- | --- |
-| 收·到=lograr/manage 一 笔 钱 ， 先 做 什么 ？ 我 问·了=completado/completed 家=casa/home 里=en/in 三 个 人=personas/people 。 | ¿Qué es lo primero que haces al recibir dinero? Les pregunté a tres personas de mi familia. | When you get some money, what do you do first? I asked three people in my family. |
+| 收到 一 笔=suma/sum 钱 ， 先 做 什么 ？ 我 问·了=completado/completed 家=casa/home 里=en/in 三 个 人=personas/people 。 | ¿Qué es lo primero que haces al recibir dinero? Les pregunté a tres personas de mi familia. | When you get some money, what do you do first? I asked three people in my family. |
 | 奶奶 说 ：“ 存 起来=aparte/away 。 从前 东西 少 ， 急需 用 钱 的 时候 ， 没=no_tener/not_have 人=gente/people 能=puede/can 借 你 。 ” | Mi abuela: «Guardarlo. Antes había poco, y cuando te urgía dinero, no había quien te prestara». | Grandma: “Save it. There wasn’t much in the old days, and when you urgently needed money, there was no one to lend it to you.” |
 | 妈妈 说 ：“ 一半 存·着 ， 一半 花 。 比例 合理 ， 生活 才=solo_así/only_then 平衡 。 ” | Mi mamá: «La mitad se ahorra y la mitad se gasta. Con una proporción razonable, la vida está en equilibrio». | Mom: “Save half, spend half. Get the proportions right and life stays in balance.” |
 | 姐姐 说 ：“ 先 买 一=un/a 张2 机票 。 物价 每 年 都 涨 ， 可是 年轻 只2 有=hay/there_is 一=un/a 次 。 ” | Mi hermana: «Comprar un boleto de avión. Los precios suben cada año, pero joven solo se es una vez». | My sister: “Buy a plane ticket. Prices go up every year, but you’re only young once.” |
@@ -253,9 +253,9 @@ You go round and round and always end up in the same place: 说来说去，都�
 
 | text | es | en |
 | --- | --- | --- |
-| 上=pasado/last 个 月 ， 我 决定 把 每 一 笔 花费 都 记·下来 。 | El mes pasado decidí anotar cada gasto. | Last month I decided to write down everything I spent. |
+| 上=pasado/last 个 月 ， 我 决定 把 每 一 笔=unidad/unit 花费 都 记·下来 。 | El mes pasado decidí anotar cada gasto. | Last month I decided to write down everything I spent. |
 | 第-一 天=día/day ： 咖啡 ， 二·十·五 块 。 理由 ： 下雨 了 。 | Día uno: café, veinticinco yuanes. Motivo: llovía. | Day one: coffee, twenty-five yuan. Reason: it was raining. |
 | 第 二 天=día/day ： 咖啡 ， 二·十·五 块 。 理由 ： 不 下雨 了 。 | Día dos: café, veinticinco yuanes. Motivo: dejó de llover. | Day two: coffee, twenty-five yuan. Reason: it had stopped raining. |
-| 第 十 天=día/day ： 电影 票 ， 六·十 块 。 冲 进 去 的 时候 ， 电影 已经 完 了 ， 空2=en_vano/for_nothing 花·了=completado/completed 六·十 块 。 | Día diez: cine, sesenta yuanes. Llegué corriendo y ya había terminado: sesenta yuanes tirados. | Day ten: movie ticket, sixty yuan. I rushed in, and the movie was over. Sixty yuan for nothing. |
+| 第 十 天=día/day ： 电影 票 ， 六·十 块 。 冲 进去 的 时候 ， 电影 已经 完 了 ， 空2=en_vano/for_nothing 花·了=completado/completed 六·十 块 。 | Día diez: cine, sesenta yuanes. Llegué corriendo y ya había terminado: sesenta yuanes tirados. | Day ten: movie ticket, sixty yuan. I rushed in, and the movie was over. Sixty yuan for nothing. |
 | 一=un/a 个 月 以后 我 算·了=completado/completed 一下 ： 咖啡 总共 七·百 五·十 块 ， 比 吃 饭 花 得 还 多=más/more 。 | Al mes hice cuentas: setecientos cincuenta yuanes de café, más de lo que gasté en comida. | After a month, I added it up: seven hundred and fifty yuan on coffee, more than I’d spent on food. |
 | 所以 我 做·了=completado/completed 一=un/a 个 合理 的 决定 ： 不 再 记 了 。 | Así que tomé una decisión razonable: dejar de anotar. | So I made a reasonable decision: I stopped writing it down. |

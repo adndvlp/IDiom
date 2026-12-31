@@ -81,7 +81,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 客人 们 上午 [游览/缺少/晒] 了 故宫 。 | En la mañana los invitados recorrieron la Ciudad Prohibida. | The guests toured the Forbidden City in the morning. |
-| 中秋节 晚上 ， 我们 在=en/at 院子 里=en/in 一边 吃 月饼 一边 赏 月 。 | En la Fiesta del Medio Otoño miramos la luna en el patio mientras comíamos pasteles de luna. | On the evening of the Mid-Autumn Festival, we gazed at the moon in the courtyard, eating mooncakes. |
+| 中秋节 晚上 ， 我们 在=en/at 院子 里=en/in 一边 吃 月饼 一边 赏 月=luna/moon 。 | En la Fiesta del Medio Otoño miramos la luna en el patio mientras comíamos pasteles de luna. | On the evening of the Mid-Autumn Festival, we gazed at the moon in the courtyard, eating mooncakes. |
 | 每 年 春天 ， 都 有=hay/there_is 海外 游客 来 赏 花2 。 | Cada primavera vienen turistas del extranjero a admirar las flores. | Every spring, visitors from overseas come to admire the flowers. |
 
 ## rule at-a-glance
@@ -154,7 +154,7 @@ It’s for shoes, screws and grips: 鞋太紧. It’s also for time and money wh
 
 | text | es | en |
 | --- | --- | --- |
-| 这 双 鞋 有点儿 [紧/滑/弯] ， 我 想=quiero/want_to 换 大 一 号 的 。 | Estos zapatos me aprietan un poco, quiero un número más grande. | These shoes are a bit tight. I’d like the next size up. |
+| 这 双 鞋 有点儿 [紧/滑/弯] ， 我 想=quiero/want_to 换 大 一 号=número/number 的 。 | Estos zapatos me aprietan un poco, quiero un número más grande. | These shoes are a bit tight. I’d like the next size up. |
 | 时间 很 紧 ， 路 上=en/on 再=luego/then 吃 吧 。 | Vamos muy justos de tiempo, comemos en el camino. | We’re short on time. Let’s eat on the way. |
 | 前面 的 路 不 好=fácil/easy 走 ， 请 把 安全带 紧=ajustar/tighten 一·紧=ajustar/tighten 。 | El camino que sigue tiene baches, por favor ajústense el cinturón. | The road ahead is bumpy, so please tighten your seat belts. |
 
@@ -276,11 +276,11 @@ The sun 晒 people, and people 晒 clothes and quilts. 晒太阳 is to sit in th
 | who | text | es | en |
 | --- | --- | --- | --- |
 | grandma | 陈月 ， 飞机 怎么=por_qué/how_come 在=está/is 摇 ？ | Chen Yue, ¿por qué se mueve el avión? | Chen Yue, why is the plane shaking? |
-| chen | 没=no_tener/not_have 事 ， 奶奶 ， 外面 风 大 ， 一会儿 就 好 。 | No pasa nada, abuela, hay viento afuera. Ahorita se calma. | It’s fine, Grandma. It’s windy outside. It’ll stop in a minute. |
+| chen | 没事 ， 奶奶 ， 外面 风 大 ， 一会儿 就 好 。 | No pasa nada, abuela, hay viento afuera. Ahorita se calma. | It’s fine, Grandma. It’s windy outside. It’ll stop in a minute. |
 | grandma | 我 这 个 安全带 够 不 够 紧 ？ 你 再 帮 我 拉 一下 。 | ¿Mi cinturón está bien apretado? Jálalo otra vez. | Is my seat belt tight enough? Give it another pull. |
 | chen | 再 拉 ， 您 就 吃 不 下=caber/fit 午饭 了 。 您 看·一·眼 窗户 外面 ， 那些 云 真 漂亮 ！ | Si lo aprieto más, no le va a caber la comida. Mire por la ventana, ¡qué nubes tan bonitas! | Any tighter and you won’t have room for lunch. Look out the window. The clouds are beautiful! |
 | grandma | 真 干净 ， 像 刚 晒·过 的 被子 。 空中 也 有=hay/there_is 人=gente/people 打扫 吗 ？ | Qué limpias, como edredones recién asoleados. ¿Aquí arriba también hay quien barra? | So clean, like quilts fresh from the sun. Does somebody sweep up here, too? |
-| captain | 各 位 乘客 ， 飞机 预计 二·十 分钟=minutos/minutes 后=después/after 降落 ， 请 不要 离开 座位 。 | Señores pasajeros, el avión aterrizará en unos veinte minutos; por favor no dejen sus asientos. | Ladies and gentlemen, we expect to land in twenty minutes. Please stay in your seats. |
+| captain | 各位 乘客 ， 飞机 预计 二·十 分钟=minutos/minutes 后=después/after 降落 ， 请 不要 离开 座位 。 | Señores pasajeros, el avión aterrizará en unos veinte minutos; por favor no dejen sus asientos. | Ladies and gentlemen, we expect to land in twenty minutes. Please stay in your seats. |
 | grandma | 这么 快=rápido/quickly ？ 票 那么 贵 ， 能=puede/can 不 能=puede/can 请 飞行员 再 绕 一下 ？ | ¿Tan pronto? Con lo que costó el boleto, ¿no podría el piloto dar otra vuelta? | Already? The tickets cost so much. Couldn’t the pilot go around one more time? |
 
 ## text the-girl-who-counted-planes
@@ -307,5 +307,5 @@ The sun 晒 people, and people 晒 clothes and quilts. 晒太阳 is to sit in th
 | 难得 来 一=un/a 次 北京 ， 谁 都 想=quiere/wants_to 游览 长城 。 怎么 去 ？ 办法 有=hay/there_is 三 个 。 | No todos los días se viene a Beijing, y todos quieren ver la Gran Muralla. ¿Cómo? Hay tres maneras. | You don’t come to Beijing every day, and everyone wants to see the Great Wall. There are three ways. |
 | 走 上去 ： 最 省2 钱 ， 不 省2 力气 。 夏天 太阳 很 晒 ， 别 忘·了=completado/completed 帽子 和 水 。 | A pie: ahorra dinero, no fuerzas. En verano el sol pega fuerte; no olvide sombrero y agua. | On foot: it saves money, not effort. The sun is fierce in summer, so bring a hat and water. |
 | 坐 小 飞机 从 空中 看 ： 最 省2 力气 ， 不 省2 钱 。 十 分钟=minutos/minutes ， 一=un/a 个 月 的 工资 就 没有=no_hay/there_isn’t 了 。 | En avioneta: ahorra fuerzas, no dinero. En diez minutos se va el sueldo de un mes. | By small plane: it saves effort, not money. Ten minutes, and there goes a month’s pay. |
-| 在=en/at 家=casa/home 看 别人 的 照片 ： 又 省2 钱 又 省2 力气 ， 就 是=es/is 什么 都 记 不 住 。 | En casa, viendo fotos ajenas: ahorra dinero y fuerzas, pero no se le queda nada. | At home, looking at other people’s photos: it saves money and effort, but nothing sticks. |
+| 在=en/at 家=casa/home 看 别人 的 照片 ： 又 省2 钱 又 省2 力气 ， 就 是=es/is 什么 都 记 不 住=retener/keep 。 | En casa, viendo fotos ajenas: ahorra dinero y fuerzas, pero no se le queda nada. | At home, looking at other people’s photos: it saves money and effort, but nothing sticks. |
 | 我们=nuestro/our 的 建议 是=es/is ： 尽快 买 一=un/a 双 好 鞋 。 | Nuestro consejo: cómprese cuanto antes unos buenos zapatos. | Our advice: buy a good pair of shoes as soon as possible. |

@@ -60,7 +60,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 晚上 睡觉 要=hay_que/have_to 关·好=listo/done 窗户 ， 别 [着凉/预约/迷路] 了 。 | Cierra bien la ventana al dormir, no te vayas a enfriar. | Close the window when you go to sleep, or you’ll catch a chill. |
-| 我们 班 有=hay/there_is 一半 人=gente/people 得2 了 流感 。 | A media clase le dio gripe. | Half our class has come down with the flu. |
+| 我们 班 有=hay/there_is 一半 人=gente/people 得3=contraer/catch 了 流感 。 | A media clase le dio gripe. | Half our class has come down with the flu. |
 
 ## rule two-names-for-medicine
 
@@ -100,7 +100,7 @@ First the doctor 诊断, says what’s wrong; then comes 治疗, the treatment. 
 | 医生 的 [诊断/包装/手续] 是=es/is 流感 ， 让=pedir/ask 他 在=en/at 家=casa/home 休息 。 | El diagnóstico fue gripe; el médico lo mandó a descansar a su casa. | The doctor’s diagnosis was flu, and he was told to rest at home. |
 | 这 种 病 早 发现 、 早 治疗 ， 效果 很 好 。 | Si esta enfermedad se detecta y se trata a tiempo, los resultados son muy buenos. | Caught and treated early, this illness responds very well. |
 | 是=fue/was 一=un/a 位 老 中医 治 好=bien/well 了 我=mi/my 的 腰 疼 。 | Un viejo médico tradicional me curó el dolor de espalda. | It was an old Chinese medicine doctor who cured my back pain. |
-| 定期 检查 ， 能=puede/can 早 一点儿 诊断·出 问题 。 | Con chequeos periódicos se puede diagnosticar antes un problema. | Regular checkups can catch a problem earlier. |
+| 定期 检查 ， 能=puede/can 早 一点儿 诊断·出=tener/have 问题 。 | Con chequeos periódicos se puede diagnosticar antes un problema. | Regular checkups can catch a problem earlier. |
 
 ## rule big-words-for-health
 
@@ -119,7 +119,7 @@ First the doctor 诊断, says what’s wrong; then comes 治疗, the treatment. 
 | --- | --- | --- |
 | 山区 的 [医疗/包装/汽油] 条件 比 以前 好 多=más/more 了 。 | La atención médica en la sierra es mucho mejor que antes. | Medical care in the mountains is much better than it used to be. |
 | 她 大学 学 的 是=es/is 医学 。 | En la universidad estudió medicina. | She studied medicine at university. |
-| 这 种 疾病 在 老人 里=en/in 比较 常见 。 | Esta enfermedad es bastante común entre los mayores. | This disease is fairly common among older people. |
+| 这 种 疾病 在=en/in 老人 里=en/in 比较 常见 。 | Esta enfermedad es bastante común entre los mayores. | This disease is fairly common among older people. |
 
 ## rule better-safe
 
@@ -227,7 +227,7 @@ Two verbs in a row, with no conjunction, can hide a reason: 生病没来. Or say
 
 | text | es | en |
 | --- | --- | --- |
-| 小 高 得2 流感 没 来 上班 。 | Xiao Gao no vino a trabajar porque tiene gripe. | Xiao Gao isn’t in today. She’s down with the flu. |
+| 小 高 得3=contraer/catch 流感 没 来 上班 。 | Xiao Gao no vino a trabajar porque tiene gripe. | Xiao Gao isn’t in today. She’s down with the flu. |
 | 奶奶 拉·着 我=mi/my 的 手 不 放=soltar/let_go 。 | La abuela me agarró la mano y no me soltaba. | Grandma took my hand and wouldn’t let go. |
 | 我 有=hay/there_is 办法 解决 这个 问题 。 | Tengo cómo resolver este problema. | I have a way to solve this problem. |
 
@@ -239,10 +239,10 @@ Two verbs in a row, with no conjunction, can hide a reason: 生病没来. Or say
 | who | text | es | en |
 | --- | --- | --- | --- |
 | chen | 大夫 ， 您 好 ， 我 预约 了 上午 十 点 。 | Buenos días, doctora. Tengo cita a las diez. | Good morning, Doctor. I have an appointment at ten. |
-| doctor | 请 坐 ， 把 手 放·在=en/at 这儿 。 …… 你 昨天 晚上 两 点 才 睡 。 | Siéntese y ponga la mano aquí. …Anoche se durmió a las dos. | Have a seat and put your hand here. …You didn’t get to sleep until two last night. |
+| doctor | 请 坐=sentarse/sit ， 把 手 放·在=en/at 这儿 。 …… 你 昨天 晚上 两 点 才 睡 。 | Siéntese y ponga la mano aquí. …Anoche se durmió a las dos. | Have a seat and put your hand here. …You didn’t get to sleep until two last night. |
 | chen | 哎 ， 这 也 能=puede/can 看·出来 ？ | Ay, ¿eso también se nota? | Oh! You can tell that, too? |
 | doctor | 你 早上 喝·了=completado/completed 冰 咖啡 ， 没 吃 早饭 ， 还 在=en/at 外面 着·了=completado/completed 凉 。 | Hoy tomó café helado, no desayunó y encima se enfrió en la calle. | This morning you had an iced coffee, no breakfast, and you caught a chill outside. |
-| chen | 中医 真 厉害 ！ 只2 看 手 就 什么 都 知道 了 。 | ¡Qué impresionante es la medicina china! Con solo ver la mano lo sabe todo. | Chinese medicine is amazing! You can tell everything just from my hand. |
+| chen | 中医 真 厉害=muy_bueno/impressive ！ 只2 看 手 就 什么 都 知道 了 。 | ¡Qué impresionante es la medicina china! Con solo ver la mano lo sabe todo. | Chinese medicine is amazing! You can tell everything just from my hand. |
 | doctor | 跟 手 没=no_tener/not_have 关系 。 你 刚才 在=en/at 门口 给=a/to 朋友 打电话 ， 声音 挺 大 。 | La mano no tuvo nada que ver. Hace rato, en la puerta, hablaba por teléfono con una amiga, y bien fuerte. | It’s got nothing to do with your hand. You were on the phone with a friend outside my door just now, and you weren’t quiet. |
 | chen | …… 那=entonces/then 我 需要 吃 什么 药 ？ | …Entonces, ¿qué medicina tomo? | …So what medicine do I need? |
 | doctor | 不用 吃 药 。 多 喝 热 水 ， 早 睡 ， 少 喝 冰 的=cosas/things 。 | Ninguna. Agua caliente, dormir temprano y menos cosas heladas. | None. Drink hot water, go to bed early and cut down on iced drinks. |
@@ -270,5 +270,5 @@ Two verbs in a row, with no conjunction, can hide a reason: 生病没来. Or say
 | 我 是=soy/am 你=tu/your 的 大脑 。 我 不 重 ， 才=solo/only 一 公斤 多=y_pico/plus ， 可是 我 吃 得 很 多=muchos/many 。 | Soy tu cerebro. No peso mucho, apenas un kilo y pico, pero como bastante. | I’m your brain. I don’t weigh much, just over a kilo, but I eat a lot. |
 | 你 休息 ， 我 不 休息 。 你 睡·着2=dormido/asleep 了 ， 我 还=todavía/still 在=estoy/am 整理 你 白天 学 的 新 词 。 | Tú descansas y yo no. Te duermes y yo sigo ordenando las palabras nuevas que aprendiste en el día. | You rest, but I don’t. When you fall asleep, I’m still sorting the new words you learned that day. |
 | 所以 ， 考试 以前 别 一 夜 不 睡 。 你 不 睡 ， 我 怎么 整理 ？ | Así que no pases la noche en vela antes de un examen. Si no duermes, ¿cómo ordeno? | So don’t stay up all night before an exam. If you don’t sleep, how can I sort anything? |
-| 我 跟 肌肉 一样 ， 用=con/with 得 越 多=muchos/many ， 越 不 会=futuro/will 变 弱 。 学 一 门 外语 就 是=es/is 很 好 的 运动 。 | Soy como los músculos: cuanto más me usas, menos me debilito. Aprender un idioma es un ejercicio excelente. | I’m like a muscle: the more you use me, the less I weaken. Learning a language is excellent exercise. |
-| 这 篇 短 文章 你 看 懂 了 吧 ？ 是=énfasis/emphasis 我 看 的=énfasis/emphasis 。 不 客气 。 | ¿Entendiste este texto? Lo leí yo. De nada. | Did you understand this piece? That was me reading. You’re welcome. |
+| 我 跟 肌肉 一样 ， 用=con/with 得 越 多=muchos/many ， 越 不 会=futuro/will 变 弱 。 学 一 门=unidad/unit 外语 就 是=es/is 很 好 的 运动 。 | Soy como los músculos: cuanto más me usas, menos me debilito. Aprender un idioma es un ejercicio excelente. | I’m like a muscle: the more you use me, the less I weaken. Learning a language is excellent exercise. |
+| 这 篇 短 文章 你 看 懂 了 吧 ？ 是=énfasis/emphasis 我 看 的=énfasis/emphasis 。 不客气 。 | ¿Entendiste este texto? Lo leí yo. De nada. | Did you understand this piece? That was me reading. You’re welcome. |

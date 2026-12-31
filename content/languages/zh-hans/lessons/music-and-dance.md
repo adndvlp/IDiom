@@ -59,7 +59,7 @@ review:
 | 这 首 歌 的 [歌词/舞蹈/灯光] 我 一=una/a 句 也=ni/even 听 不 懂 。 | No entiendo ni una frase de la letra de esta canción. | I can’t make out a single line of this song’s lyrics. |
 | 会2 上=en/on 不 能=puede/can 录音 。 | No se puede grabar en la reunión. | No recording is allowed in the meeting. |
 | 下面 这 首 歌曲 送 给=para/for 所有 的 妈妈 。 | La siguiente canción va dedicada a todas las mamás. | This next song goes out to all the mothers. |
-| 帮 我=me/me 录 一=un/a 段 视频 吧 。 | Grábame un video. | Take a video of me, would you? |
+| 帮 我=me/me 录 一=un/a 段=fragmento/clip 视频 吧 。 | Grábame un video. | Take a video of me, would you? |
 | 他=su/his 的 录音 我 听·了=completado/completed 很 多=muchos/many 遍 。 | He escuchado su grabación muchas veces. | I’ve listened to his recording many times. |
 
 ## rule how-they-dance
@@ -80,7 +80,7 @@ review:
 | 她=su/her 的 动作 很 [优美/免费/吃惊] ， 像 水 一样 。 | Sus movimientos son armoniosos, como el agua. | Her movements are graceful, like water. |
 | 两 位 演员 的 舞蹈 风格 完全 不同 。 | Los dos artistas tienen estilos de danza muy distintos. | The two performers have completely different dance styles. |
 | 世界 上=en/on 没有=no_hay/there_isn’t 完美 的 人=personas/people 。 | En este mundo nadie es perfecto. | Nobody in this world is perfect. |
-| 她 从 小 学 舞蹈 ， 每 天 练 三 个 小时=horas/hours 。 | Estudia danza desde niña y practica tres horas al día. | She’s studied dance since she was little and practices three hours a day. |
+| 她 从小 学 舞蹈 ， 每 天 练 三 个 小时=horas/hours 。 | Estudia danza desde niña y practica tres horas al día. | She’s studied dance since she was little and practices three hours a day. |
 | 她=su/her 的 声音 优美 ， 连 读 菜单 都 好听 。 | Tiene una voz tan bonita que hasta leyendo el menú suena bien. | Her voice is so lovely that even the menu sounds good when she reads it. |
 
 ## rule one-of-a-kind
@@ -143,7 +143,7 @@ Round things roll: 滚. Said to a person, 滚！ is “get lost!” It’s very 
 | --- | --- | --- |
 | 球 [滚/录/抽] 到=hasta/to 车 下面 去 了 。 | La pelota rodó hasta debajo del coche. | The ball rolled under the car. |
 | 几=unas/a_few 块=trozo/piece 石头 从 山 上=en/on 滚·了·下来 。 | Cayeron rodando varias piedras de la montaña. | A few rocks came rolling down the mountain. |
-| 他 打=tocar/play 鼓 打 得 真 好 。 | Toca el tambor muy bien. | He’s really good on the drums. |
+| 他 打=tocar/play 鼓 打=tocar/play 得 真 好 。 | Toca el tambor muy bien. | He’s really good on the drums. |
 | 孩子 鼓=inflar/puff_out 着 嘴 不 说话 ， 好像 生气 了 。 | El niño infla los cachetes y no habla, parece enojado. | The kid’s puffing out his cheeks and not saying a word. He seems angry. |
 | 你=tu/your 的 书包 真 鼓=abultada/bulging ， 里面 放=meter/put_in 了 什么 ？ | Qué abultada está tu mochila, ¿qué le metiste? | Your backpack’s really bulging. What’s in it? |
 
@@ -156,7 +156,7 @@ Round things roll: 滚. Said to a person, 滚！ is “get lost!” It’s very 
 | --- | --- | --- | --- |
 | grandma | 姑娘 ， 别 在=en/in 旁边 看 了 ， 来 跟 我们 一起 跳 吧 ！ | Muchacha, no te quedes ahí mirando. ¡Ven a bailar con nosotras! | Don’t just stand there watching, dear. Come and dance with us! |
 | anna | 可是 我 没 学·过 舞蹈 。 | Es que nunca estudié danza. | But I’ve never studied dance. |
-| grandma | 不 用 学 ， 会=sé/can 走路 就 会=sé/can 跳 。 这 首 歌曲 很 慢 。 | No hace falta. Si sabes caminar, sabes bailar. Y esta canción es lenta. | You don’t need to. If you can walk, you can dance. And this one’s slow. |
+| grandma | 不用 学 ， 会=sé/can 走路 就 会=sé/can 跳 。 这 首 歌曲 很 慢 。 | No hace falta. Si sabes caminar, sabes bailar. Y esta canción es lenta. | You don’t need to. If you can walk, you can dance. And this one’s slow. |
 | anna | 慢 ？ 奶奶 ， 您 今年 多·大 年龄 了 ？ 我 腿 都 跟 不 上=lograr/manage 了 ！ | ¿Lenta? Señora, ¿cuántos años tiene? ¡Mis piernas ya no la siguen! | Slow? How old are you, ma’am? My legs can’t keep up! |
 | grandma | 七·十·六 。 累 了 吧=suposición/guess ？ 先 休息 ， 真正 快 的 还=todavía/still 没 开始 呢=énfasis/emphasis 。 | Setenta y seis. ¿Te cansaste? Descansa, que la rápida de verdad todavía no empieza. | Seventy-six. Tired? Have a rest. The really fast one hasn’t started yet. |
 | anna | 您=su/your 的 风格 太 独特 了 ！ 我 能=puedo/can 录 下来 给=para/for 我=mi/my 妈妈 看 吗 ？ | ¡Su estilo es único! ¿Puedo grabarla para que la vea mi mamá? | You have such a unique style! Can I record it for my mom? |
@@ -170,9 +170,9 @@ Round things roll: 滚. Said to a person, 滚！ is “get lost!” It’s very 
 | text | es | en |
 | --- | --- | --- |
 | 以前 ， 我们 广场 的 晚上 是=es/is 这样 的 ： 左边 ， 四·十 位 奶奶 放 老 歌 跳舞 ； 右边 ， 一=un/a 群 小伙子 打=tocar/play 鼓 。 | Antes, las noches en nuestra plaza eran así: a la izquierda, cuarenta abuelas bailaban canciones viejas; a la derecha, un grupo de muchachos tocaba el tambor. | Evenings in our square used to go like this. On the left, forty grandmas danced to old songs. On the right, a bunch of young guys played the drums. |
-| 奶奶 们 把 音量 调 大 ， 小伙子 们 就 打 得 更 响 。 楼 上=arriba/up 的 人=personas/people 谁 也=ni/even 睡 不 着2=dormido/asleep 。 | Las abuelas subían el volumen y los muchachos tocaban más fuerte. En los edificios no dormía nadie. | The grandmas would turn up the volume, and the guys would drum louder. Nobody in the buildings could sleep. |
-| 有=hay/there_is 一=un/a 天=día/day 停 电 ， 奶奶 们 的 音乐 没 了 。 大家 都 看·着 对 面 的 小伙子 。 | Un día se fue la luz y las abuelas se quedaron sin música. Todas miraron a los muchachos de enfrente. | One day the power went out, and the grandmas lost their music. They all looked across at the young men. |
-| 一=un/a 个 小伙子 想=pensar/think·了=completado/completed 想=pensar/think ， 轻 轻 地 打·起 了 鼓 。 奶奶 们 笑 了 ， 跟·着 鼓 声 跳·了=completado/completed 起来=empezar/start 。 | Uno de ellos lo pensó y empezó a tocar suavecito. Las abuelas sonrieron y se pusieron a bailar al ritmo del tambor. | One of them thought for a second and started to drum, softly. The grandmas smiled and began dancing to the beat. |
+| 奶奶 们 把 音量 调 大 ， 小伙子 们 就 打=tocar/play 得 更 响=fuerte/loud 。 楼 上=arriba/up 的 人=personas/people 谁 也=ni/even 睡 不 着2=dormido/asleep 。 | Las abuelas subían el volumen y los muchachos tocaban más fuerte. En los edificios no dormía nadie. | The grandmas would turn up the volume, and the guys would drum louder. Nobody in the buildings could sleep. |
+| 有=hay/there_is 一=un/a 天=día/day 停 电 ， 奶奶 们 的 音乐 没 了 。 大家 都 看·着 对面 的 小伙子 。 | Un día se fue la luz y las abuelas se quedaron sin música. Todas miraron a los muchachos de enfrente. | One day the power went out, and the grandmas lost their music. They all looked across at the young men. |
+| 一=un/a 个 小伙子 想=pensar/think·了=completado/completed 想=pensar/think ， 轻 轻 地 打=tocar/play·起=empezar/start 了 鼓 。 奶奶 们 笑 了 ， 跟·着 鼓 声=sonido/sound 跳·了=completado/completed 起来=empezar/start 。 | Uno de ellos lo pensó y empezó a tocar suavecito. Las abuelas sonrieron y se pusieron a bailar al ritmo del tambor. | One of them thought for a second and started to drum, softly. The grandmas smiled and began dancing to the beat. |
 | 现在 ， 他们 每 个 星期·六 一起 表演 ： 老 歌 加上 新 鼓 ， 风格 特别 独特 。 | Ahora actúan juntos todos los sábados: canciones viejas con tambores nuevos, un estilo muy particular. | Now they perform together every Saturday. Old songs, new drums, and a style all their own. |
 | 而且 九 点 准时 结束 ， 因为 奶奶 们 说 ， 孩子 们 应该 早 睡 。 | Y terminan a las nueve en punto, porque, según las abuelas, los chicos deben acostarse temprano. | And they finish at nine sharp, because, as the grandmas say, kids should get to bed early. |
 
@@ -184,8 +184,8 @@ Round things roll: 滚. Said to a person, 滚！ is “get lost!” It’s very 
 | text | es | en |
 | --- | --- | --- |
 | 老 李 开·着 一=un/a 辆 旧 车 ， 去·过 两·百 多=y_pico/plus 个 村 。 他 不 卖 东西 ， 只2 录 歌 。 | Lao Li ha recorrido más de doscientos pueblos en un coche viejo. No vende nada, solo graba canciones. | Lao Li has been to more than two hundred villages in an old car. He doesn’t sell anything. He just records songs. |
-| “ 有=hay/there_is 的 歌曲 ， 全 世界 只2 有=hay/there_is 一=un/a 个 人=personas/people 会=sabe/can 唱 ，” 他 说 ，“ 我 得2 比 时间 跑 得 快 。 ” | «Hay canciones que ya solo sabe cantar una persona en el mundo —dice—. Tengo que correr más que el tiempo». | “With some songs, there’s only one person left in the world who can sing them,” he says. “I have to outrun time.” |
+| “ 有的 歌曲 ， 全 世界 只2 有=hay/there_is 一=un/a 个 人=personas/people 会=sabe/can 唱 ，” 他 说 ，“ 我 得2 比 时间 跑 得 快 。 ” | «Hay canciones que ya solo sabe cantar una persona en el mundo —dice—. Tengo que correr más que el tiempo». | “With some songs, there’s only one person left in the world who can sing them,” he says. “I have to outrun time.” |
 | 去年 冬天 ， 他 见·到=lograr/manage 了 九·十·三 岁 的 林 奶奶 。 她 说 自己 早 就 忘 了 ， 不 会=sabe/can 唱 了 。 | El invierno pasado conoció a la abuela Lin, de noventa y tres años. Ella le dijo que las había olvidado hacía mucho. | Last winter he met Grandma Lin, who was ninety-three. She told him she’d forgotten them all long ago. |
-| 老 李 没有=no/not 着急 。 他 先 帮 她 做 饭 ， 然后 打·起 了 小 鼓 。 | Lao Li no se apuró. Primero la ayudó a preparar la comida y luego se puso a tocar un tambor pequeño. | Lao Li didn’t rush her. First he helped her cook. Then he started playing a little drum. |
-| 听·到=lograr/manage 鼓 声 ， 老人 放·下=abajo/down 筷子 ， 唱·了=completado/completed 整整 一=un/a 个 下午 ， 一=una/a 句 歌词 都 没=no_tener/not_have 错 。 | Al oírlo, la anciana dejó los palillos y cantó la tarde entera sin equivocarse en una sola frase. | When she heard it, the old woman put down her chopsticks and sang all afternoon. She didn’t get a single line wrong. |
+| 老 李 没有=no/not 着急 。 他 先 帮 她 做 饭 ， 然后 打=tocar/play·起=empezar/start 了 小 鼓 。 | Lao Li no se apuró. Primero la ayudó a preparar la comida y luego se puso a tocar un tambor pequeño. | Lao Li didn’t rush her. First he helped her cook. Then he started playing a little drum. |
+| 听·到=lograr/manage 鼓 声=sonido/sound ， 老人 放·下=abajo/down 筷子 ， 唱·了=completado/completed 整整 一=un/a 个 下午 ， 一=una/a 句 歌词 都 没=no_tener/not_have 错 。 | Al oírlo, la anciana dejó los palillos y cantó la tarde entera sin equivocarse en una sola frase. | When she heard it, the old woman put down her chopsticks and sang all afternoon. She didn’t get a single line wrong. |
 | 她=su/her 的 声音 不 完美 ， 可是 听·过 的 人=personas/people 都 说 忘 不 了2 。 | Su voz no es perfecta, pero quienes la oyen dicen que no se olvida. | Her voice isn’t perfect. But people who’ve heard it say you never forget it. |

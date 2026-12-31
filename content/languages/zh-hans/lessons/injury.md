@@ -60,7 +60,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 他 从 楼梯 上=en/on [摔/伸/扶] 了 下来 。 | Se cayó por las escaleras. | He fell down the stairs. |
-| 手机 摔 坏 了 ， 里面 的 照片 还 在=está/is 吗 ？ | Se me cayó el celular y se rompió. ¿Seguirán ahí las fotos? | I dropped my phone and broke it. Are the photos still there? |
+| 手机 摔=romper_al_caer/drop 坏 了 ， 里面 的 照片 还 在=está/is 吗 ？ | Se me cayó el celular y se rompió. ¿Seguirán ahí las fotos? | I dropped my phone and broke it. Are the photos still there? |
 | 风 太 大 ， 树 都 [断/拆/绕] 了 两 棵 。 | El viento fue tan fuerte que partió dos árboles. | The wind was so strong that it snapped two trees. |
 | 吃·了=completado/completed 药 ， 疼痛 会=futuro/will 轻 一些 。 | Con la medicina, el dolor va a ser más leve. | The pain will ease once you’ve taken the medicine. |
 | 医生 问 ， 疼痛 是=es/is 从 什么 时候 开始 的 。 | El médico pregunta desde cuándo tiene el dolor. | The doctor is asking when the pain started. |
@@ -81,7 +81,7 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 坐·了=completado/completed 一=un/a 天 ， 我 [腰/雾/库] 疼 。 | Después de todo el día sentado me duele la espalda. | After sitting all day, my back hurts. |
+| 坐=sentarse/sit·了=completado/completed 一=un/a 天 ， 我 [腰/雾/库] 疼 。 | Después de todo el día sentado me duele la espalda. | After sitting all day, my back hurts. |
 | 请 把 手 伸 出来 ， 五 个 手指 都 动 一下 。 | Extienda la mano y mueva los cinco dedos. | Hold out your hand and move all five fingers. |
 
 ## rule which-door
@@ -194,7 +194,7 @@ It goes before the verb: someone acted in a hurry, pressed by something. 连忙 
 | text | es | en |
 | --- | --- | --- |
 | 听·到=lograr/manage 孩子 哭 ， 她 [急忙/尽快/早已] 跑·了=completado/completed 过去 。 | Al oír llorar al niño, corrió hacia él. | Hearing the child cry, she rushed over. |
-| 他 看·了=completado/completed 一 眼 手表 ， 急忙 穿·上=puesto/on 鞋 出 门 。 | Miró el reloj, se puso los zapatos a toda prisa y salió. | He glanced at his watch, hurried into his shoes and left. |
+| 他 看·了=completado/completed 一 眼 手表 ， 急忙 穿·上=puesto/on 鞋 出门 。 | Miró el reloj, se puso los zapatos a toda prisa y salió. | He glanced at his watch, hurried into his shoes and left. |
 
 ## rule as-though
 
@@ -229,7 +229,7 @@ With two opposite verbs, it says you can do neither one: 坐也坐不得，站�
 
 | text | es | en |
 | --- | --- | --- |
-| 腰 受 伤 以后 ， 他 坐 也=ni/even 坐 不·得=poder/able ， 站2 也=ni/even 站2 不·得=poder/able 。 | Desde que se lastimó la espalda, no puede estar ni sentado ni de pie. | Since he hurt his back, he can neither sit nor stand. |
+| 腰 受伤 以后 ， 他 坐=sentarse/sit 也=ni/even 坐=sentarse/sit 不·得=poder/able ， 站2 也=ni/even 站2 不·得=poder/able 。 | Desde que se lastimó la espalda, no puede estar ni sentado ni de pie. | Since he hurt his back, he can neither sit nor stand. |
 | 这 只 猫 ， 我 抱 也=ni/even 抱 不·得=poder/able ， 碰 也=ni/even 碰 不·得=poder/able 。 | A esta gata no la puedo ni cargar ni tocar. | I can neither pick this cat up nor touch her. |
 
 ## rule coming-back-to-normal
@@ -258,13 +258,13 @@ After a verb, 过来 means getting back to normal: 醒过来, 恢复过来, 明�
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| doctor | 坐·吧 。 怎么 受 的 伤 ？ | Siéntese. ¿Cómo se lastimó? | Have a seat. How did you get hurt? |
+| doctor | 坐=sentarse/sit·吧 。 怎么 受 的 伤 ？ | Siéntese. ¿Cómo se lastimó? | Have a seat. How did you get hurt? |
 | dawei | 我 在=estoy/am 学 一=un/a 只 老虎 从 山 上=en/on 跳 下来 。 | Estaba imitando a un tigre que baja del monte de un salto. | I was being a tiger, leaping down from a mountain. |
 | doctor | …… 从 哪 座 山 ？ | …¿De qué monte? | …Which mountain? |
 | chen | 从 书店 的 桌子 上=en/on 。 大夫 ， 他 在=está/is 学 功夫 。 | De la mesa de la librería. Está aprendiendo kung-fu, doctora. | From the table in the bookstore. He’s learning kung fu, Doctor. |
 | doctor | 把 左 手 伸 出来 。 这儿 疼 吗 ？ 照片 上=en/on 看 ， 一 根 手指 断 了 ， 不过 不要紧 ， 不用 做 手术 。 | Extienda la mano izquierda. ¿Aquí duele? En la radiografía se ve un dedo roto, pero no es grave: no hay que operar. | Hold out your left hand. Does this hurt? The X-ray shows a broken finger, but it’s not serious. No surgery needed. |
 | dawei | 多=cuánto/how 久 能=puede/can 恢复 ？ 下=próximo/next 个 月 我 要=ir_a/going_to 参加 比赛 。 | ¿Cuánto tarda en sanar? El mes que entra tengo una competencia. | How long will it take to heal? I’m competing next month. |
-| doctor | 六 个 星期 。 这 段 时间 ， 老虎 必须 睡觉 。 | Seis semanas. Durante ese tiempo, el tigre tiene que dormir. | Six weeks. Until then, the tiger has to sleep. |
+| doctor | 六 个 星期 。 这 段=periodo/period 时间 ， 老虎 必须 睡觉 。 | Seis semanas. Durante ese tiempo, el tigre tiene que dormir. | Six weeks. Until then, the tiger has to sleep. |
 
 ## text before-you-come
 
@@ -275,9 +275,9 @@ After a verb, 过来 means getting back to normal: 醒过来, 恢复过来, 明�
 | --- | --- | --- |
 | 第-一 次 来 我们 医院 ？ 看·一·看 这 几=unas/a_few 条 。 | ¿Es su primera vez en nuestro hospital? Lea estos puntos. | First time at our hospital? Read these points. |
 | 一 、 可以 用=con/with 手机 挂号 。 来 的 时候 ， 别 忘·了=completado/completed 带 身份证 。 | 1. Puede sacar turno con el celular. Al venir, no olvide su identificación. | 1. You can register on your phone. Remember to bring your ID. |
-| 二 、 小 病 请 看 门诊 。 急诊 不 按 时间 排队 ， 先 抢救 病情 最 严重 的 人=personas/people 。 | 2. Para males menores, vaya a consulta externa. En urgencias no cuenta quién llegó antes: primero se atiende a los más graves. | 2. For minor illnesses, please use the outpatient clinic. The ER doesn’t go by arrival time: the most serious cases come first. |
+| 二 、 小 病 请 看 门诊 。 急诊 不 按=según/by 时间 排队 ， 先 抢救 病情 最 严重 的 人=personas/people 。 | 2. Para males menores, vaya a consulta externa. En urgencias no cuenta quién llegó antes: primero se atiende a los más graves. | 2. For minor illnesses, please use the outpatient clinic. The ER doesn’t go by arrival time: the most serious cases come first. |
 | 三 、 看 病人 的 时间 是=es/is 下午 三 点 到=hasta/to 七 点 。 病房 不 大 ， 一=un/a 次 最 多 进 两 个 人=personas/people 。 | 3. Las visitas son de tres a siete de la tarde. Los cuartos son chicos: máximo dos personas a la vez. | 3. Visiting hours are 3 to 7 p.m. The wards are small, so two visitors at a time at most. |
-| 四 、 送 病人 花2 不如 送 水果 ： 花2 可能 让=hacer_que/make 别 的 病人 不 舒服 。 | 4. Mejor que flores, traiga fruta: las flores pueden caerles mal a otros enfermos. | 4. Bring fruit rather than flowers: flowers can bother other patients. |
+| 四 、 送 病人 花2 不如 送 水果 ： 花2 可能 让=hacer_que/make 别的 病人 不 舒服 。 | 4. Mejor que flores, traiga fruta: las flores pueden caerles mal a otros enfermos. | 4. Bring fruit rather than flowers: flowers can bother other patients. |
 
 ## text three-beds
 
@@ -287,8 +287,8 @@ After a verb, 过来 means getting back to normal: 醒过来, 恢复过来, 明�
 | text | es | en |
 | --- | --- | --- |
 | 我=mi/my 的 病房 里=en/in 有=hay/there_is 三 张2 床 ， 三 个 腰 疼 的 人=personas/people 。 | En mi cuarto del hospital hay tres camas y tres personas con dolor de espalda. | In my ward there are three beds and three people with bad backs. |
-| 张 先生 看·见 猫 在=en/in 树 上=en/on 不 敢 下来 ， 就 爬 上去 抱 它 。 猫 跳 下来 了 ， 他 摔 下来 了 。 | El señor Zhang vio a una gata que no se atrevía a bajar de un árbol y subió por ella. La gata bajó de un salto; él se cayó. | Mr. Zhang saw a cat stuck in a tree and climbed up to get her. The cat jumped down. He fell down. |
-| 李 先生 住·在=en/at 对面 ， 他 在=en/at 阳台 上=en/on 看·着 ， 笑 得 太 厉害 ， 也 摔 了 。 | El señor Li vive enfrente. Lo vio todo desde el balcón, se rio tanto que también se cayó. | Mr. Li lives across the way. He was watching from his balcony and laughed so hard that he fell over, too. |
-| “ 那=entonces/then 你 呢 ？ ” 他们 问 我 。 我 说 ， 我 急忙 跑 下=bajo/under 楼 去 扶 张 先生 ， 没 看·见 地2=suelo/floor 上=en/on 的 猫 。 | «¿Y tú?», me preguntaron. Les dije que bajé corriendo a levantar al señor Zhang y no vi a la gata en el suelo. | “What about you?” they asked me. I told them I’d rushed down to help Mr. Zhang up and hadn’t seen the cat on the ground. |
+| 张 先生 看见 猫 在=en/in 树 上=en/on 不 敢 下来 ， 就 爬 上去 抱 它 。 猫 跳 下来 了 ， 他 摔 下来 了 。 | El señor Zhang vio a una gata que no se atrevía a bajar de un árbol y subió por ella. La gata bajó de un salto; él se cayó. | Mr. Zhang saw a cat stuck in a tree and climbed up to get her. The cat jumped down. He fell down. |
+| 李 先生 住·在=en/at 对面 ， 他 在=en/at 阳台 上=en/on 看·着 ， 笑 得 太 厉害=fuerte/hard ， 也 摔 了 。 | El señor Li vive enfrente. Lo vio todo desde el balcón, se rio tanto que también se cayó. | Mr. Li lives across the way. He was watching from his balcony and laughed so hard that he fell over, too. |
+| “ 那=entonces/then 你 呢 ？ ” 他们 问 我 。 我 说 ， 我 急忙 跑 下=bajo/under 楼 去 扶 张 先生 ， 没 看见 地2=suelo/floor 上=en/on 的 猫 。 | «¿Y tú?», me preguntaron. Les dije que bajé corriendo a levantar al señor Zhang y no vi a la gata en el suelo. | “What about you?” they asked me. I told them I’d rushed down to help Mr. Zhang up and hadn’t seen the cat on the ground. |
 | 现在 我们 三 个 人=personas/people 躺 也=ni/even 躺 不·得=poder/able ， 笑 也=ni/even 笑 不·得=poder/able 。 | Ahora ninguno de los tres puede ni acostarse ni reírse. | Now none of us can lie down or laugh. |
 | 猫 每 天 下午 来 ， 在=en/at 窗户 外面 晒 太阳 ， 仿佛 这 件=unidad/unit 事 跟 它 没=no_tener/not_have 关系 。 | La gata viene todas las tardes a tomar el sol junto a la ventana, como si nada tuviera que ver con ella. | The cat comes every afternoon to sun herself outside the window, as if none of this had anything to do with her. |

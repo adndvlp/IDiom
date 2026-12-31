@@ -61,7 +61,7 @@ Rooms are named for what you do in them: you sleep in the 卧室 and read in the
 
 | text | es | en |
 | --- | --- | --- |
-| 我=mi/my 的=enlace/link [卧室/阳台/书房] 很 小 ， 除了 床 ， 什么 都 放 不 下=caber/fit 。 | Mi recámara es muy chica: fuera de la cama, no cabe nada. | My bedroom is tiny. Nothing fits in it except the bed. |
+| 我=mi/my 的=enlace/link [卧室/阳台/书房] 很 小 ， 除了=además_de/besides 床 ， 什么 都 放 不 下=caber/fit 。 | Mi recámara es muy chica: fuera de la cama, no cabe nada. | My bedroom is tiny. Nothing fits in it except the bed. |
 | 爸爸 说 他 在=en/at 书房 看 书 ， 其实 是=es/is 在=en/at 睡觉 。 | Mi papá dice que está leyendo en el estudio, pero en realidad está durmiendo. | Dad says he’s reading in the study, but he’s actually asleep. |
 | 今天 太阳 好 ， 把 衣服 挂·在=en/at [阳台/书房/厕所] 上=en/on 吧 。 | Hoy hay buen sol, cuelga la ropa en el balcón. | It’s nice and sunny today. Hang the clothes out on the balcony. |
 
@@ -99,7 +99,7 @@ Count sheets with 张 and quilts with 床: 一张床单, 一床被子. To make t
 
 | text | es | en |
 | --- | --- | --- |
-| 冬天 的 时候 ， 我 要=necesitar/need 两 床 [被子/床单/拖鞋] 才=solo_así/only_then 不 冷 。 | En invierno necesito dos cobijas para no pasar frío. | In winter, I need two quilts to stay warm. |
+| 冬天 的 时候 ， 我 要=necesitar/need 两 床=unidad/unit [被子/床单/拖鞋] 才=solo_así/only_then 不 冷 。 | En invierno necesito dos cobijas para no pasar frío. | In winter, I need two quilts to stay warm. |
 | 床单 上=en/on 有=hay/there_is 咖啡 ， 快=rápido/quickly 拿·去 洗·洗 。 | La sábana tiene café, llévala a lavar pronto. | There’s coffee on the sheet. Go and wash it, quick. |
 
 ## rule flat-and-raised
@@ -118,7 +118,7 @@ Count sheets with 张 and quilts with 床: 一张床单, 一床被子. To make t
 | text | es | en |
 | --- | --- | --- |
 | 小心 ， 前面 有=hay/there_is 三 个 [台阶/柜子/包裹] ， 别 踢·到=lograr/manage 脚 。 | Cuidado, adelante hay tres escalones, no te vayas a golpear el pie. | Careful, there are three steps ahead. Don’t stub your toe. |
-| 奶奶 每 天 早上 在=en/at 窗台 上=en/on 放 一点儿 米 ， 等 鸟 来 吃 。 | Mi abuela pone cada mañana un poco de arroz en la repisa de la ventana y espera a que lleguen los pajaritos. | Every morning, Grandma puts a little rice on the windowsill and waits for the birds. |
+| 奶奶 每 天 早上 在=en/at 窗台 上=en/on 放 一点儿 米=arroz/rice ， 等 鸟 来 吃 。 | Mi abuela pone cada mañana un poco de arroz en la repisa de la ventana y espera a que lleguen los pajaritos. | Every morning, Grandma puts a little rice on the windowsill and waits for the birds. |
 
 ## rule shoes-by-the-door
 
@@ -173,10 +173,10 @@ These are words from ads. Addresses go from big to small: 5号楼, 3单元, 402�
 
 | text | es | en |
 | --- | --- | --- |
-| 我 家=casa/home 在=en/in 五 号 楼 三 [单元/阳台/台阶] ， 别 走·错 了 。 | Vivo en el edificio cinco, entrada tres. No te vayas a equivocar. | I’m in building five, entrance three. Don’t go to the wrong one. |
-| 这 种 沙发 又 大 又 舒适 ， 一=en_cuanto/as_soon_as 坐·下=abajo/down 就 不 想=quiero/want_to 起来 。 | Este tipo de sofá es grande y cómodo: te sientas y ya no te quieres parar. | This kind of sofa is big and comfortable. Once you sit down, you don’t want to get up. |
-| 这些 老 房屋 不 [具备/完成/提醒] 装 电梯 的=énfasis/emphasis 条件 。 | Estas casas viejas no reúnen las condiciones para poner elevador. | These old houses don’t meet the requirements for an elevator. |
-| 做 饭 的 条件 都 具备 了 ， 只2 差 一=un/a 个 会=sabe/can 做 饭 的=que/who 人 。 | Para cocinar está todo dado; solo falta alguien que sepa cocinar. | Everything you need to cook is here; all that’s missing is someone who can cook. |
+| 我 家=casa/home 在=en/in 五 号=número/number 楼 三 [单元/阳台/台阶] ， 别 走·错 了 。 | Vivo en el edificio cinco, entrada tres. No te vayas a equivocar. | I’m in building five, entrance three. Don’t go to the wrong one. |
+| 这 种 沙发 又 大 又 舒适 ， 一=en_cuanto/as_soon_as 坐=sentarse/sit·下=abajo/down 就 不 想=quiero/want_to 起来 。 | Este tipo de sofá es grande y cómodo: te sientas y ya no te quieres parar. | This kind of sofa is big and comfortable. Once you sit down, you don’t want to get up. |
+| 这些 老 房屋 不 [具备/完成/提醒] 装=instalar/install 电梯 的=énfasis/emphasis 条件 。 | Estas casas viejas no reúnen las condiciones para poner elevador. | These old houses don’t meet the requirements for an elevator. |
+| 做 饭 的 条件 都 具备 了 ， 只2 差=faltar/lack 一=un/a 个 会=sabe/can 做 饭 的=que/who 人 。 | Para cocinar está todo dado; solo falta alguien que sepa cocinar. | Everything you need to cook is here; all that’s missing is someone who can cook. |
 
 ## rule rushing-over
 
@@ -194,7 +194,7 @@ It describes a quick reaction that already happened. You can’t use it to tell 
 | text | es | en |
 | --- | --- | --- |
 | 看见 老人 上=subir/get_on 车 ， 他 [连忙/永远/从来] 站2·了=completado/completed 起来=arriba/up 。 | Al ver subir a un señor mayor, se paró enseguida. | When he saw an old man get on, he jumped to his feet. |
-| 听见 有=hay/there_is 人=gente/people 敲 门 ， 她 连忙 把 沙发 上=en/on 的 袜子 收·好=listo/done 。 | Al oír que tocaban, escondió a toda prisa los calcetines del sofá. | When she heard a knock, she hurriedly put away the socks on the sofa. |
+| 听见 有=hay/there_is 人=gente/people 敲 门 ， 她 连忙 把 沙发 上=en/on 的 袜子 收=guardar/put_away·好=listo/done 。 | Al oír que tocaban, escondió a toda prisa los calcetines del sofá. | When she heard a knock, she hurriedly put away the socks on the sofa. |
 
 ## rule for-a-while
 
@@ -211,7 +211,7 @@ It has two uses: something short-term, 临时工作, and something that comes up
 
 | text | es | en |
 | --- | --- | --- |
-| 对不起 ， 我 [临时/平时/至少] 有=tiene/has 事 ， 不 能=puedo/can 去 了 。 | Perdón, me surgió algo de último momento y ya no puedo ir. | Sorry, something came up and I can’t make it. |
+| 对不起 ， 我 [临时/平时/至少]=de_improviso/unexpectedly 有=tiene/has 事 ， 不 能=puedo/can 去 了 。 | Perdón, me surgió algo de último momento y ya no puedo ir. | Sorry, something came up and I can’t make it. |
 | 新 房子 还=todavía/still 没 收拾 好=listo/done ， 他 只好 临时 住·在=en/at 朋友 家=casa/home 。 | Como todavía no acomodaba su casa nueva, tuvo que quedarse un tiempo con un amigo. | His new place wasn’t ready yet, so he had to stay with a friend for a while. |
 
 ## dialogue twenty-three-packages
@@ -252,7 +252,7 @@ It has two uses: something short-term, 临时工作, and something that comes up
 
 | text | es | en |
 | --- | --- | --- |
-| 房屋 出租 ： 学院 路 十 号 ， 二 单元 五·层 ， 两 间 卧室 ， 一=un/a 间 书房 。 | Se renta departamento: calle Xueyuan 10, entrada 2, quinto piso. Dos recámaras y un estudio. | For rent: 10 Xueyuan Road, entrance 2, fifth floor. Two bedrooms and a study. |
+| 房屋 出租 ： 学院 路=calle/street 十 号=número/number ， 二 单元 五·层 ， 两 间 卧室 ， 一=un/a 间 书房 。 | Se renta departamento: calle Xueyuan 10, entrada 2, quinto piso. Dos recámaras y un estudio. | For rent: 10 Xueyuan Road, entrance 2, fifth floor. Two bedrooms and a study. |
 | 房间 安静 舒适 ， 床 、 柜子 、 书架 、 台灯 都 有=hay/there_is ， 客人 带·上=puesto/on 被子 就 能=puede/can 住 。 | Cuartos tranquilos y cómodos, con camas, armarios, libreros y lámparas: basta traer cobijas. | Quiet, comfortable rooms with beds, cabinets, bookshelves and lamps. Just bring your own quilts. |
 | 从 阳台 上=en/on 可以 看见 公园 里=en/in 的 小 河 。 | Desde el balcón se ve el riachuelo del parque. | From the balcony, you can see the little river in the park. |
 | 这 座 楼 没有=no_hay/there_isn’t 电梯 ， 不过 只2 要=hay_que/have_to 走 八·十·六 个 台阶 ， 对=a/to 身体 很 好 。 | El edificio no tiene elevador, pero son solo ochenta y seis escalones, muy buenos para la salud. | There’s no elevator, but it’s only eighty-six steps, and they’re great for your health. |

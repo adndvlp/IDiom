@@ -59,7 +59,7 @@ In China the 邮局 is green. 邮寄 is the formal word for 寄. On a 信封 the
 
 | text | es | en |
 | --- | --- | --- |
-| 请 问 ， 这 封 信 要=hay_que/have_to 贴 几=qué/what 张2 [邮票/信封/照片] ？ | Disculpe, ¿cuántos timbres lleva esta carta? | Excuse me, how many stamps does this letter need? |
+| 请问 ， 这 封 信 要=hay_que/have_to 贴 几=qué/what 张2 [邮票/信封/照片] ？ | Disculpe, ¿cuántos timbres lleva esta carta? | Excuse me, how many stamps does this letter need? |
 | 我 在=en/at 旧 书 里=en/in 发现·了=completado/completed 一=un/a 个 没 打开 的 信封 。 | En un libro viejo encontré un sobre sin abrir. | I found an unopened envelope in an old book. |
 | 邮局 五 点 半 就 不 办公 了 。 | Correos deja de atender a las cinco y media. | The post office closes to the public at half past five. |
 | 邮寄 茶叶 也 要=hay_que/have_to 办 手续 吗 ？ | ¿Para mandar té por correo también hay que hacer trámites? | Do you need paperwork to mail tea, too? |
@@ -100,8 +100,8 @@ In China the 邮局 is green. 邮寄 is the formal word for 寄. On a 信封 the
 | --- | --- | --- |
 | 铁路 运输 比 飞机 便宜 ， 但是 慢 。 | El transporte por tren es más barato que el aéreo, pero más lento. | Shipping by rail is cheaper than by air, but slower. |
 | 这些 水果 是=énfasis/emphasis 昨天 晚上 从 南方 [运/称2/填] 来 的=énfasis/emphasis 。 | Esta fruta la trajeron anoche del sur. | This fruit was shipped up from the south last night. |
-| 买 满 一·百 块 ， 不 收 运费 。 | En compras de más de cien yuanes, el envío es gratis. | Free shipping on orders over a hundred yuan. |
-| 船 上=en/on 装·满 了 货物 。 | El barco va lleno de mercancía. | The ship is loaded with goods. |
+| 买 满 一·百 块 ， 不 收=cobrar/charge 运费 。 | En compras de más de cien yuanes, el envío es gratis. | Free shipping on orders over a hundred yuan. |
+| 船 上=en/on 装=cargar/load·满 了 货物 。 | El barco va lleno de mercancía. | The ship is loaded with goods. |
 
 ## rule keeping-things-safe
 
@@ -194,7 +194,7 @@ It’s to wrap and also the wrapping. It matters a lot with gifts: a nice packag
 | --- | --- | --- |
 | 草地 上=en/on 有=hay/there_is 几=unos/a_few [匹/架/封] 马 在=está/is 跑 。 | En el prado corren varios caballos. | A few horses are running across the grassland. |
 | 天=cielo/sky 上=en/on 飞·过2 一 [架/匹/棵] 飞机 。 | Por el cielo pasó un avión. | A plane flew across the sky. |
-| 河 上=en/on 要 架=tender/build 一=un/a 座 新 桥 。 | Van a tender un puente nuevo sobre el río. | They’re going to build a new bridge across the river. |
+| 河 上=en/on 要=ir_a/going_to 架=tender/build 一=un/a 座 新 桥 。 | Van a tender un puente nuevo sobre el río. | They’re going to build a new bridge across the river. |
 | 你 要=querer/want 找 的 书 在=en/at 架=estante/shelf 上=en/on 。 | El libro que buscas está en el estante. | The book you’re looking for is on the shelf. |
 
 ## rule putting-one-thing-on-another
@@ -242,7 +242,7 @@ With 把, the verb can take a second object, usually what gets added or the resu
 | 书店 要=ir_a/going_to 举行 活动 ， 刘 经理 让=pedir/ask 大卫 订 “ 一·百 本=volumen/copy 旧 书 ” 。 | La librería prepara un evento y el gerente Liu le pide a David cien libros usados. | The bookstore is planning an event, and Mr. Liu asks David to order a hundred used books. |
 | 大卫 在=en/at 网上 填·好=listo/done 了 表 ， 过2·了=completado/completed 三 天=días/days ， 门口 来 了 一=un/a 辆 大 车 。 | David llena el formulario en internet y a los tres días llega un camión a la puerta. | David fills in the form online, and three days later, a truck pulls up outside. |
 | 司机 说 ：“ 您=su/your 的 货物 到 了 ， 一 吨 旧 书 。 放·在=en/at 哪儿 ？ ” | El chofer dice: «Llegó su mercancía: una tonelada de libros usados. ¿Dónde la pongo?». | “Your goods are here,” says the driver. “One ton of used books. Where do you want them?” |
-| 大卫 打开 手机 一=en_cuanto/as_soon_as 看 ， 重量 那 里 ， 他 填 的 不 是=es/is “ 本 ” ， 是=es/is “ 吨 ” 。 | David revisa el celular: donde decía «ejemplares», él puso «toneladas». | David checks his phone. Where it should have said “copies,” he’d put “tons.” |
+| 大卫 打开 手机 一=en_cuanto/as_soon_as 看 ， 重量 那里 ， 他 填 的 不 是=es/is “ 本 ” ， 是=es/is “ 吨 ” 。 | David revisa el celular: donde decía «ejemplares», él puso «toneladas». | David checks his phone. Where it should have said “copies,” he’d put “tons.” |
 | 两 个 字 一点儿 也=ni/even 不 像 ， 他 自己 也=tampoco/either 不 明白 怎么 会=futuro/will 这样 。 | Los dos caracteres no se parecen en nada, ni él entiende cómo pasó. | The two characters look nothing alike, and even he can’t work out how it happened. |
 | 书 库 放 不 下=caber/fit ， 他们 只好 把 书 放·在=en/at 门 外 ， 写·上=en/on “ 一=un/a 块 钱 一=un/a 本=volumen/copy ” 。 | No cabían en la bodega, así que los sacaron a la calle con un letrero: «A un yuan». | They didn’t fit in the storeroom, so they put them outside with a sign: “One yuan each.” |
 | 两 天=días/days 就 卖 完 了 。 刘 经理 说 ：“ 下=próximo/next 次 ， 订 两 吨 。 ” | Se vendieron en dos días. El gerente Liu dijo: «La próxima vez, dos toneladas». | They sold out in two days. “Next time,” said Mr. Liu, “order two tons.” |
@@ -254,10 +254,10 @@ With 把, the verb can take a second object, usually what gets added or the resu
 
 | text | es | en |
 | --- | --- | --- |
-| 修 房子 时 ， 工人 在 墙 里=en/in 发现·了=completado/completed 一=un/a 封 信 。 | Unos albañiles encontraron una carta dentro de una pared. | While doing repairs, workers found a letter inside a wall. |
-| 信封 上=en/on 有=hay/there_is 一=un/a 张2 八 分 钱 的 邮票 ， 地址 写 得 很 清楚 ， 可是 从来 没 寄 出去 。 | El sobre tenía un timbre de ocho centavos y la dirección muy clara, pero nunca se envió. | The envelope had an eight-fen stamp and a clearly written address, but it had never been sent. |
-| 工人 们 把 信 送·到=hasta/to 了 邮局 。 邮局 的 人=personas/people 说 ， 八 分 钱 不 够 了 ， 但是 可以 试·一·试 。 | La llevaron al correo. Ahí dijeron que con ocho centavos ya no alcanzaba, pero que podían intentarlo. | They took it to the post office, where they were told that eight fen was no longer enough, but it was worth a try. |
+| 修 房子 时 ， 工人 在=en/in 墙 里=en/in 发现·了=completado/completed 一=un/a 封 信 。 | Unos albañiles encontraron una carta dentro de una pared. | While doing repairs, workers found a letter inside a wall. |
+| 信封 上=en/on 有=hay/there_is 一=un/a 张2 八 分=centavos/cents 钱 的 邮票 ， 地址 写 得 很 清楚 ， 可是 从来 没 寄 出去 。 | El sobre tenía un timbre de ocho centavos y la dirección muy clara, pero nunca se envió. | The envelope had an eight-fen stamp and a clearly written address, but it had never been sent. |
+| 工人 们 把 信 送=llevar/take·到=hasta/to 了 邮局 。 邮局 的 人=personas/people 说 ， 八 分=centavos/cents 钱 不 够 了 ， 但是 可以 试·一·试 。 | La llevaron al correo. Ahí dijeron que con ocho centavos ya no alcanzaba, pero que podían intentarlo. | They took it to the post office, where they were told that eight fen was no longer enough, but it was worth a try. |
 | 地址 上=en/on 的 楼 早 就 拆 了 ， 他们 问·了=completado/completed 很 多=muchos/many 人=gente/people ， 找·了=completado/completed 两 个 月=meses/months 。 | El edificio de la dirección ya no existía; preguntaron a mucha gente y buscaron dos meses. | The building at that address had long since been torn down. They asked around and searched for two months. |
-| 最后 收·到=lograr/manage 信 的 ， 是=es/is 一=un/a 位 七·十 岁 的 奶奶 。 她 看·了=completado/completed 很 久 ， 笑 了 。 | Al final la recibió una señora de setenta años. La leyó un buen rato y sonrió. | In the end, the letter reached a seventy-year-old woman. She looked at it for a long time, and then she smiled. |
+| 最后 收到 信 的 ， 是=es/is 一=un/a 位 七·十 岁 的 奶奶 。 她 看·了=completado/completed 很 久 ， 笑 了 。 | Al final la recibió una señora de setenta años. La leyó un buen rato y sonrió. | In the end, the letter reached a seventy-year-old woman. She looked at it for a long time, and then she smiled. |
 | “ 我 丈夫 写 的 。 他 说 他 要=ir_a/going_to 来 跟 我 见面 ， 不 知道 我 愿意 不 愿意 。 ” | «Es de mi esposo. Dice que quiere venir a verme y que no sabe si yo querré». | “It’s from my husband. He says he’s coming to meet me, and he doesn’t know if I’ll want to.” |
 | “ 那=entonces/then 您 怎么 回答 ？ ” “ 我 已经 回答 他 三·十·八 年=años/years 了 。 ” | «¿Y qué le contesta?» «Llevo treinta y ocho años contestándole». | “So what’s your answer?” “I’ve been answering him for thirty-eight years.” |

@@ -79,8 +79,8 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 刚 到 一=un/a 个 [陌生/善良/亲切] 的 城市 ， 她 每 天 都 给=a/to 妈妈 打 电话 。 | Recién llegada a una ciudad desconocida, le hablaba a su mamá todos los días. | When she first got to a strange city, she called her mom every day. |
-| 这 条 胡同 里=en/in 都 是=son/are [熟人/太太/演员] ， 出门 买 个 菜 ， 半 天 都 回 不 来 。 | En este callejón todos se conocen: sales por verduras y no vuelves en horas. | Everyone knows everyone in this hutong. You go out for vegetables and don’t get back for ages. |
+| 刚 到 一=un/a 个 [陌生/善良/亲切] 的 城市 ， 她 每 天 都 给=a/to 妈妈 打=hacer/make 电话 。 | Recién llegada a una ciudad desconocida, le hablaba a su mamá todos los días. | When she first got to a strange city, she called her mom every day. |
+| 这 条 胡同 里=en/in 都 是=son/are [熟人/太太/演员] ， 出门 买 个 菜=verduras/vegetables ， 半天 都 回 不 来 。 | En este callejón todos se conocen: sales por verduras y no vuelves en horas. | Everyone knows everyone in this hutong. You go out for vegetables and don’t get back for ages. |
 
 ## rule finding-out
 
@@ -154,8 +154,8 @@ These are friendly names for older people in the neighborhood. When in doubt, �
 
 | text | es | en |
 | --- | --- | --- |
-| 每 天 晚上 ， [大妈/太太/小伙子]·们 都 在=en/at 楼 前面 跳·舞 。 | Todas las noches las señoras bailan frente al edificio. | Every evening, the ladies dance in front of the building. |
-| 那 位 大爷 八·十 岁 了 ， 还=todavía/still 骑 自行车 买 菜 。 | Ese señor tiene ochenta años y todavía va en bici por las verduras. | That old man is eighty and still rides his bike to buy groceries. |
+| 每 天 晚上 ， [大妈/太太/小伙子]·们 都 在=en/at 楼 前面 跳舞 。 | Todas las noches las señoras bailan frente al edificio. | Every evening, the ladies dance in front of the building. |
+| 那 位 大爷 八·十 岁 了 ， 还=todavía/still 骑 自行车 买 菜=verduras/vegetables 。 | Ese señor tiene ochenta años y todavía va en bici por las verduras. | That old man is eighty and still rides his bike to buy groceries. |
 
 ## rule smile-and-shake
 
@@ -210,7 +210,7 @@ It’s 遇见 in everyday talk: by chance, out and about. With people, 碰见 an
 | --- | --- | --- |
 | [哎/嗯/吧] ， 你=tu/your 的 钥匙 掉 了 ！ | ¡Oye, se te cayeron las llaves! | Hey, you dropped your keys! |
 | 呀 ， 外面 下=caer/fall 雪 了 ！ | ¡Ay, está nevando! | Oh, it’s snowing! |
-| 原来 是=es/is 你 呀 ！ 快 请 进 ！ | ¡Ah, eres tú! ¡Pasa, pasa! | Oh, it’s you! Come in, come in! |
+| 原来=resulta_que/it_turns_out 是=es/is 你 呀=énfasis/emphasis ！ 快 请 进 ！ | ¡Ah, eres tú! ¡Pasa, pasa! | Oh, it’s you! Come in, come in! |
 
 ## rule to-be-called
 
@@ -264,7 +264,7 @@ It brushes off what someone just said: 什么谢不谢的, “don’t thank me, 
 | text | es | en |
 | --- | --- | --- |
 | [什么/怎么/多么] 钱 不 钱 的 ， 你 喜欢 就 拿·去 ！ | ¡Qué dinero ni qué nada! Si te gusta, llévatelo. | Never mind the money. If you like it, take it! |
-| 什么 经理 不 经理 的 ， 叫 我 小 王 就 行 。 | Nada de «gerente»: dime Xiao Wang y ya. | Forget the “manager” stuff. Just call me Xiao Wang. |
+| 什么 经理 不 经理 的 ， 叫=llamar/call 我 小 王 就 行 。 | Nada de «gerente»: dime Xiao Wang y ya. | Forget the “manager” stuff. Just call me Xiao Wang. |
 
 ## rule notes-on-paper
 
@@ -281,7 +281,7 @@ As a noun, 条 is a strip, and also a slip of paper with a message: 便条, 字�
 
 | text | es | en |
 | --- | --- | --- |
-| 妈妈 在=en/at 冰箱 上=en/on 留·了=completado/completed 一=un/a 张2 [条/课/封] ： “ 饭 在=en/in 里面 ， 自己 热=calentar/heat 。 ” | Mamá dejó un papelito en el refri: «La comida está adentro, caliéntala tú». | Mom left a note on the fridge: “Food’s inside. Heat it up yourself.” |
+| 妈妈 在=en/at 冰箱 上=en/on 留=dejar/leave·了=completado/completed 一=un/a 张2 [条/课/封] ： “ 饭 在=en/in 里面 ， 自己 热=calentar/heat 。 ” | Mamá dejó un papelito en el refri: «La comida está adentro, caliéntala tú». | Mom left a note on the fridge: “Food’s inside. Heat it up yourself.” |
 | 生病 不 能=puede/can 上课 ， 要=hay_que/have_to 写 请假 条=nota/note 。 | Si estás enfermo y no puedes ir a clase, hay que entregar un justificante. | If you’re sick and can’t come to class, you need to write an absence note. |
 
 ## dialogue everyone-has-questions
@@ -291,15 +291,15 @@ As a noun, 条 is a strip, and also a slip of paper with a message: 便条, 字�
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| neighbor | 哎 ， 小伙子 ， 你 是=eres/are 新 来 的 吧=suposición/guess ？ 您 贵姓 呀 ？ | ¡Oye, muchacho! ¿Tú eres el nuevo, verdad? ¿Tu apellido? | Hey, young man! You’re new here, aren’t you? What’s your name? |
-| ali | 大妈 好 ， 叫 我 阿里 就 行 。 | Buenos días, señora. Dígame Ali. | Good morning, ma’am. Just call me Ali. |
+| neighbor | 哎 ， 小伙子 ， 你 是=eres/are 新 来 的 吧=suposición/guess ？ 您 贵姓 呀=énfasis/emphasis ？ | ¡Oye, muchacho! ¿Tú eres el nuevo, verdad? ¿Tu apellido? | Hey, young man! You’re new here, aren’t you? What’s your name? |
+| ali | 大妈 好 ， 叫=llamar/call 我 阿里 就 行 。 | Buenos días, señora. Dígame Ali. | Good morning, ma’am. Just call me Ali. |
 | neighbor | 哪 国 人 ？ 多=cuánto/how 大 了 ？ 结婚 了 没有=o_no/or_not ？ | ¿De qué país? ¿Cuántos años tienes? ¿Estás casado? | Where are you from? How old are you? Are you married? |
 | ali | 埃及 人 ， 二·十·六 岁 ， 还=todavía/still 没 。 | Soy de Egipto, tengo veintiséis y todavía no. | I’m from Egypt, I’m twenty-six, and no, not yet. |
 | neighbor | 学 什么 的 ？ 将来 好=fácil/easy 找 工作 吗 ？ | ¿Qué estudias? ¿Se consigue trabajo con eso? | What are you studying? Will you be able to find a job? |
 | ali | 学 拍 电影 。 工作 …… 不 太 好=fácil/easy 找 。 | Cine. Trabajo… no se consigue fácil. | Filmmaking. Jobs… aren’t so easy to find. |
-| neighbor | 没=no_tener/not_have 事 ！ 我 认识 的 人 多=muchos/many ， 帮 你 打听 打听 。 | ¡No te preocupes! Conozco a mucha gente, yo te averiguo. | Don’t worry! I know a lot of people. I’ll ask around for you. |
+| neighbor | 没事 ！ 我 认识 的 人 多=muchos/many ， 帮 你 打听 打听 。 | ¡No te preocupes! Conozco a mucha gente, yo te averiguo. | Don’t worry! I know a lot of people. I’ll ask around for you. |
 | ali | 谢谢 大妈 ， 您 真 热心 ！ | ¡Gracias, señora! ¡Qué amable! | Thank you, ma’am! You’re so helpful! |
-| neighbor | 什么 谢谢 不 谢谢 的 ！ 对 了 ， 你 一=un/a 个 月 房租 多少 钱 呀 ？ | ¡Qué gracias ni qué nada! Oye, ¿y cuánto pagas de renta al mes? | Don’t mention it! By the way, how much rent do you pay? |
+| neighbor | 什么 谢谢 不 谢谢 的 ！ 对 了 ， 你 一=un/a 个 月 房租 多少 钱 呀=énfasis/emphasis ？ | ¡Qué gracias ni qué nada! Oye, ¿y cuánto pagas de renta al mes? | Don’t mention it! By the way, how much rent do you pay? |
 
 ## text a-note-on-the-door
 
@@ -311,7 +311,7 @@ As a noun, 条 is a strip, and also a slip of paper with a message: 便条, 字�
 | 阿里 ： 你 好 ！ 我 是=soy/am 住·在=en/at 你 对面 的 李 太太 。 | Ali: ¡Hola! Soy la señora Li, la de enfrente. | Hi, Ali! I’m Mrs. Li, from across the way. |
 | 你=tu/your 的 两 个 包裹 在=en/in 我 家=casa/home ， 晚上 七 点 以后 来 取 就 行 。 | Tengo dos paquetes tuyos en mi casa. Puedes pasar por ellos después de las siete. | I have two packages of yours at my place. You can pick them up any time after seven. |
 | 我=mi/my 女儿 说 你 会=sabe/can 拍 电影 ， 她 想=quiere/wants_to 当 演员 。 | Mi hija dice que haces películas. Ella quiere ser actriz. | My daughter says you make movies. She wants to be an actress. |
-| 她 今年 六 岁 ， 哭 和 笑 都 很 厉害 。 | Tiene seis años, y llora y ríe muy bien. | She’s six, and she’s very good at crying and laughing. |
+| 她 今年 六 岁 ， 哭 和 笑 都 很 厉害=muy_bueno/impressive 。 | Tiene seis años, y llora y ríe muy bien. | She’s six, and she’s very good at crying and laughing. |
 | 什么 钱 不 钱 的 ， 你 请 她 吃 一=un/a 个 冰激凌 就 好 。 | De dinero ni hablemos: con un helado se conforma. | Don’t worry about paying her. An ice cream will do. |
 
 ## text the-night-of-the-power-cut
@@ -321,10 +321,10 @@ As a noun, 条 is a strip, and also a slip of paper with a message: 便条, 字�
 
 | text | es | en |
 | --- | --- | --- |
-| 王 先生 和 周 小姐 是=son/are 邻居 ， 住 对=enfrente/opposite 门 ， 可是 四 年=años/years 来 从来 没 说·过 “ 你 好 ” 。 | El señor Wang y la señorita Zhou son vecinos, puerta con puerta, pero en cuatro años nunca se habían dicho ni «hola». | Mr. Wang and Miss Zhou are neighbors, right across the hall, but in four years they’d never even said hello. |
+| 王 先生 和 周=Zhou/Zhou 小姐 是=son/are 邻居 ， 住 对=enfrente/opposite 门 ， 可是 四 年=años/years 来 从来 没 说·过 “ 你 好 ” 。 | El señor Wang y la señorita Zhou son vecinos, puerta con puerta, pero en cuatro años nunca se habían dicho ni «hola». | Mr. Wang and Miss Zhou are neighbors, right across the hall, but in four years they’d never even said hello. |
 | 在=en/at 电梯 里=en/in 碰见 ， 彼此 也 只2 是=es/is 看 手机 。 | Si se encontraban en el elevador, cada quien miraba su celular. | When they ran into each other in the elevator, they both just looked at their phones. |
 | 有=hay/there_is 一=un/a 天 晚上 ， 整 座 楼 突然 没=no_tener/not_have 电 了 。 | Una noche se fue la luz en todo el edificio. | One night, the power went out in the whole building. |
-| 王 先生 开·门 一=en_cuanto/as_soon_as 看 ， 对面 的 门 也 开·着 ， 门口 站2·着 一=un/a 个 陌生 又 熟悉 的 人 。 | El señor Wang abrió la puerta y vio abierta también la de enfrente: en la entrada estaba alguien desconocido y familiar a la vez. | Mr. Wang opened his door and saw the one across from him was open too. In the doorway stood someone who was both a stranger and a familiar face. |
+| 王 先生 开=abrir/open·门 一=en_cuanto/as_soon_as 看 ， 对面 的 门 也 开=abrir/open·着 ， 门口 站2·着 一=un/a 个 陌生 又 熟悉 的 人 。 | El señor Wang abrió la puerta y vio abierta también la de enfrente: en la entrada estaba alguien desconocido y familiar a la vez. | Mr. Wang opened his door and saw the one across from him was open too. In the doorway stood someone who was both a stranger and a familiar face. |
 | “ 您 家=casa/home 也=tampoco/either 没有=no_tener/not_have 灯 ？ ” “ 没有=no_tener/not_have 。 不过 我 有=tengo/have 一=un/a 个 生日 蛋糕 ， 上面 有=hay/there_is 三·十 根 …… 会=sabe/can 亮 的 东西 。 ” | «¿Usted tampoco tiene luz?» «No. Pero tengo un pastel de cumpleaños con treinta… cositas que alumbran». | “No lights at your place either?” “No. But I have a birthday cake with thirty… little things that light up.” |
 | 那 天 晚上 ， 十 二 层 的 邻居 都 来 了 ， 大家 吃·着 蛋糕 ， 第-一 次 认识 了 彼此 。 | Esa noche llegaron todos los vecinos del piso doce y, comiendo pastel, se conocieron por primera vez. | That night, all the neighbors on the twelfth floor came over. Eating cake, they got to know each other for the first time. |
 | 电 来 的 时候 ， 似乎 没 人=gente/people 高兴 。 | Cuando volvió la luz, pareció que a nadie le daba gusto. | When the power came back, no one seemed happy about it. |

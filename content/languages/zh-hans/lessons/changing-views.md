@@ -60,12 +60,12 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 我 喜欢 八·十 [年代/形势/行为] 的 音乐 。 | Me gusta la música de los ochenta. | I like music from the eighties. |
-| 现代 人=gente/people 的 生活 离 不 开 手机 。 | La gente de hoy no puede vivir sin el celular. | People today can’t live without their phones. |
+| 现代 人=gente/people 的 生活 离 不 开=separado/apart 手机 。 | La gente de hoy no puede vivir sin el celular. | People today can’t live without their phones. |
 | 近年来 ， 来 中国 学习 的 人=personas/people 越来越 多 。 | En los últimos años viene cada vez más gente a estudiar a China. | In recent years, more and more people have come to China to study. |
 | 当前 最 重要 的 是=es/is 保护 环境 。 | Lo más importante en este momento es proteger el medio ambiente. | What matters most right now is protecting the environment. |
 | 年轻 一代 更 愿意 自己 做 决定 。 | La generación joven prefiere decidir por sí misma. | The younger generation would rather make their own decisions. |
 | 每 一代 父母 都 觉得 下=próximo/next 一代 太 舒服 。 | Cada generación de padres cree que la siguiente vive demasiado cómoda. | Every generation of parents thinks the next one has it too easy. |
-| 考试 当前=encima/upon_us ， 他 还=todavía/still 在 玩 游戏 。 | Con el examen encima, él sigue jugando. | The exam’s upon us, and he’s still playing games. |
+| 考试 当前=encima/upon_us ， 他 还=todavía/still 在=está/is 玩 游戏 。 | Con el examen encima, él sigue jugando. | The exam’s upon us, and he’s still playing games. |
 
 ## rule how-we-see-it
 
@@ -132,7 +132,7 @@ review:
 | 这 道 题 相当 难 ， 全 班 只2 有=hay/there_is 两 个 人=personas/people 做·对 。 | Este ejercicio es bastante difícil: solo dos de la clase lo hicieron bien. | This problem’s quite hard. Only two people in the class got it right. |
 | 梦 里=en/in 我 会=sé/can 飞 ， 现实 里=en/in 我 连 游泳 都 不 会=sé/can 。 | En sueños sé volar; en la realidad no sé ni nadar. | In my dreams I can fly; in reality I can’t even swim. |
 | 一=un/a 个 月=mes/month 学 会 汉语 ， 这个 想法 不 太 现实=realista/realistic 。 | Aprender chino en un mes no es una idea muy realista. | Learning Chinese in a month isn’t a very realistic idea. |
-| 两2 个 队 水平 相当=parejos/evenly_matched ， 很 难 说=decir/say 谁 会=futuro/will 赢 。 | Los dos equipos están parejos, es difícil decir quién va a ganar. | The two teams are evenly matched. It’s hard to say who’ll win. |
+| 两 个 队 水平 相当=parejos/evenly_matched ， 很 难 说=decir/say 谁 会=futuro/will 赢 。 | Los dos equipos están parejos, es difícil decir quién va a ganar. | The two teams are evenly matched. It’s hard to say who’ll win. |
 
 ## rule on-the-sports-page
 
@@ -149,9 +149,9 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 她 得·了=completado/completed 女子 跳高 第-一 名 。 | Quedó en primer lugar en salto de altura femenil. | She came first in the women’s high jump. |
+| 她 得3·了=completado/completed 女子 跳高 第-一 名=puesto/place 。 | Quedó en primer lugar en salto de altura femenil. | She came first in the women’s high jump. |
 | 一=un/a 名 男子 在=en/in 河 边 救·了=completado/completed 两 个 孩子 。 | Un hombre rescató a dos niños a la orilla del río. | A man rescued two children by the river. |
-| 我们 学校 的 女子 足球 队 比 男子 队 厉害 。 | El equipo femenino de futbol de mi escuela es mejor que el masculino. | Our school’s women’s soccer team is better than the men’s. |
+| 我们 学校 的 女子 足球 队 比 男子 队 厉害=muy_bueno/impressive 。 | El equipo femenino de futbol de mi escuela es mejor que el masculino. | Our school’s women’s soccer team is better than the men’s. |
 
 ## rule whatever-people-say
 
@@ -194,9 +194,9 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 在=en/in 中国 ， 结婚 时 最 想 买 的 三 种 东西 叫 “ 三 大 件=unidad/unit ” 。 看 “ 三 大 件=unidad/unit ” ， 就 能=puede/can 看·出 一=un/a 个 年代 。 | En China se llama «las tres grandes» a las tres cosas que toda pareja quería comprar al casarse. Con ellas se reconoce cada época. | In China, the three things every couple most wanted to buy when they married are called the “three big ones.” You can tell a decade by them. |
-| 七·十 年代 是=es/is 手表 、 自行车 和 做 衣服 的 机器 。 有=tiene/has 了 自行车 ， 就=entonces/then 意味着 可以 带·着 女 朋友 去 看 电影 。 | En los setenta eran un reloj, una bicicleta y una máquina de coser. Tener bicicleta significaba poder llevar a la novia al cine. | In the seventies it was a watch, a bicycle and a sewing machine. Having a bicycle meant you could take your girlfriend to the movies. |
-| 改革 开放 以后 ， 八·十 年代 的 “ 三 大 件=unidad/unit ” 变成 了 电视 、 冰箱 和 洗衣机 。 当时 电视 还=todavía/still 没 普及 ， 谁 家=casa/home 买 了 电视 ， 晚上 就 会=futuro/will 坐·满 邻居 。 | Tras la reforma y apertura, en los ochenta pasaron a ser la televisión, el refrigerador y la lavadora. Como la televisión aún no llegaba a todos, la casa que compraba una se llenaba de vecinos por la noche. | After reform and opening up, the eighties’ three were a television, a fridge and a washing machine. TVs still weren’t common, so any home that bought one filled up with neighbors at night. |
+| 在=en/in 中国 ， 结婚 时 最 想 买 的 三 种 东西 叫 “ 三 大 件=unidad/unit ” 。 看 “ 三 大 件=unidad/unit ” ， 就 能=puede/can 看·出=distinguir/tell 一=un/a 个 年代 。 | En China se llama «las tres grandes» a las tres cosas que toda pareja quería comprar al casarse. Con ellas se reconoce cada época. | In China, the three things every couple most wanted to buy when they married are called the “three big ones.” You can tell a decade by them. |
+| 七·十 年代 是=es/is 手表 、 自行车 和 做 衣服 的 机器 。 有=tiene/has 了 自行车 ， 就=entonces/then 意味着 可以 带·着 女朋友 去 看 电影 。 | En los setenta eran un reloj, una bicicleta y una máquina de coser. Tener bicicleta significaba poder llevar a la novia al cine. | In the seventies it was a watch, a bicycle and a sewing machine. Having a bicycle meant you could take your girlfriend to the movies. |
+| 改革 开放 以后 ， 八·十 年代 的 “ 三 大 件=unidad/unit ” 变成 了 电视 、 冰箱 和 洗衣机 。 当时 电视 还=todavía/still 没 普及 ， 谁 家=casa/home 买 了 电视 ， 晚上 就 会=futuro/will 坐=sentarse/sit·满 邻居 。 | Tras la reforma y apertura, en los ochenta pasaron a ser la televisión, el refrigerador y la lavadora. Como la televisión aún no llegaba a todos, la casa que compraba una se llenaba de vecinos por la noche. | After reform and opening up, the eighties’ three were a television, a fridge and a washing machine. TVs still weren’t common, so any home that bought one filled up with neighbors at night. |
 | 现在 呢 ？ 有=hay/there_is 人=gente/people 说 是=es/is 房子 、 车 和 工作 。 近年来 ， 也 有=hay/there_is 年轻 人=gente/people 说 ：“ 时间 、 健康 和 自由 。 ” 不管 怎样 说 ， 都 比 冰箱 难 买 。 | ¿Y ahora? Hay quien dice que casa, coche y trabajo. En los últimos años, algunos jóvenes responden: «Tiempo, salud y libertad». Sea como sea, son más difíciles de comprar que un refrigerador. | And now? Some say a home, a car and a job. In recent years, some young people have been answering, “Time, health and freedom.” Whatever anyone says, they’re all harder to buy than a fridge. |
 
 ## text grandmas-plastic-bags
@@ -206,7 +206,7 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 我=mi/my 的 奶奶 有=tiene/has 一=un/a 个 大 袋子 ， 里面 全 是=es/is 小 袋子 。 买 东西 拿·回·来 的 塑料 袋子 ， 她 一=un/a 个 也=ni/even 不 扔 。 | Mi abuela tiene una bolsa grande llena de bolsas pequeñas. No tira ni una sola de las que le dan en las tiendas. | My grandma has a big bag full of little bags. She never throws away a single plastic bag from the store. |
-| 我 以前 把 这 看作 老 观念 ：“ 奶奶 ， 当前 谁 还=todavía/still 留 这些 ？ ” 我 自己 去 超市 ， 总是 带 环保 袋子 。 | Yo lo veía como una idea anticuada: «Abuela, ¿quién guarda eso hoy en día?». Yo, para ir al súper, siempre llevo mi bolsa ecológica. | I used to see it as old-fashioned. “Grandma, who still keeps those these days?” When I go to the supermarket, I always take my eco-friendly bag. |
+| 我=mi/my 的 奶奶 有=tiene/has 一=un/a 个 大 袋子 ， 里面 全 是=es/is 小 袋子 。 买 东西 拿·回来 的 塑料 袋子 ， 她 一=un/a 个 也=ni/even 不 扔 。 | Mi abuela tiene una bolsa grande llena de bolsas pequeñas. No tira ni una sola de las que le dan en las tiendas. | My grandma has a big bag full of little bags. She never throws away a single plastic bag from the store. |
+| 我 以前 把 这 看作 老 观念 ：“ 奶奶 ， 当前 谁 还=todavía/still 留=conservar/keep 这些 ？ ” 我 自己 去 超市 ， 总是 带 环保 袋子 。 | Yo lo veía como una idea anticuada: «Abuela, ¿quién guarda eso hoy en día?». Yo, para ir al súper, siempre llevo mi bolsa ecológica. | I used to see it as old-fashioned. “Grandma, who still keeps those these days?” When I go to the supermarket, I always take my eco-friendly bag. |
 | 有=hay/there_is 一=un/one 天=día/day ， 我 忽然 明白 了 。 表面 上=en/on ， 我们 是=es/is 不同 年代 的 人=personas/people ； 其实 ， 我们=nuestro/our 的 行为 相当 相似 。 | Un día lo entendí de golpe. En apariencia somos de épocas distintas; en realidad, nos portamos de manera bastante parecida. | Then one day it hit me. On the surface, we’re from different eras. But really, we behave in quite similar ways. |
 | 她 说 “ 别 浪费 ” ， 我 说 “ 环保 ” 。 现在 我=mi/my 家=casa/home 也 有=tiene/has 一=un/a 个 大 袋子 ， 里面 全 是=es/is …… 环保 袋子 。 | Ella dice «no desperdicies» y yo digo «ecológico». Ahora en mi casa también hay una bolsa grande, llena de… bolsas ecológicas. | She says “Don’t waste things,” and I say “eco-friendly.” Now there’s a big bag at my place too, full of… eco-friendly bags. |

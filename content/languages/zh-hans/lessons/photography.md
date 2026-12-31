@@ -60,7 +60,7 @@ review:
 | 他 大学 学 的 是=es/is 物理 ， 毕业 以后 却 当 了 [摄影/光线/相册] 老师 。 | Estudió Física, pero al graduarse se hizo profesor de fotografía. | He studied physics, but after graduating he became a photography teacher. |
 | 换 一=un/a 个 角度 ， 这 座 普通 的 桥 就 不 普通 了 。 | Con otro ángulo, este puente común deja de ser común. | From another angle, this ordinary bridge isn’t ordinary anymore. |
 | 这里 光线 太 暗 ， 拍 不 清楚 。 | Aquí hay muy poca luz y las fotos no salen bien. | The light’s too dim here. The pictures won’t come out clear. |
-| 这 部 电影 拍摄 了 三 年=años/years ， 只2 用 了 一=un/a 个 演员 。 | El rodaje de esta película duró tres años, con un solo actor. | This film took three years to shoot, with just one actor. |
+| 这 部=unidad/unit 电影 拍摄 了 三 年=años/years ， 只2 用 了 一=un/a 个 演员 。 | El rodaje de esta película duró tres años, con un solo actor. | This film took three years to shoot, with just one actor. |
 | 画面 里=en/in 只2 有=hay/there_is 雪 和 一=un/a 棵 树 ， 却 让=hacer_que/make 人=gente/people 看·了=completado/completed 还 想 看 。 | En la imagen solo hay nieve y un árbol, pero uno no se cansa de mirarla. | There’s only snow and a tree in the picture, but you can’t stop looking at it. |
 | 拍摄 那 天=día/day 突然 下雨 ， 画面 反而 更 美 。 | El día del rodaje se puso a llover y la imagen quedó aún más bonita. | It suddenly rained on the day of the shoot, and the picture turned out even more beautiful. |
 
@@ -82,7 +82,7 @@ A work is 展出 at a 展览, and the public 欣赏 it. 展示 is to show someth
 | 美术 学院 的 毕业 展览 免费 参观 。 | La exposición de fin de carrera de Bellas Artes es gratuita. | The art school’s graduation exhibition is free. |
 | 三·百 件=unidad/unit 作品 正在 三 层 [展出/欣赏/摄影] 。 | En el tercer piso se exhiben trescientas obras. | Three hundred works are on display on the third floor. |
 | 请 用 五 分钟=minutos/minutes 向 大家 展示 你们=su/your 的 研究 结论 。 | Tienen cinco minutos para presentar las conclusiones de su investigación. | You have five minutes to present your findings to everyone. |
-| 下雨 天=día/day ， 他 喜欢 坐·在=en/at 窗 边 欣赏 街 上=en/on 的 行人 。 | Los días de lluvia le gusta sentarse junto a la ventana a ver pasar a la gente. | On rainy days, he likes to sit by the window and watch the people go by. |
+| 下雨 天=día/day ， 他 喜欢 坐=sentarse/sit·在=en/at 窗 边 欣赏 街 上=en/on 的 行人 。 | Los días de lluvia le gusta sentarse junto a la ventana a ver pasar a la gente. | On rainy days, he likes to sit by the window and watch the people go by. |
 | 学校 门口 展示·着 孩子 们 的 图画 。 | A la entrada de la escuela están expuestos los dibujos de los niños. | The children’s drawings are on display at the school entrance. |
 
 ## rule colors-and-mystery
@@ -142,7 +142,7 @@ A work is 展出 at a 展览, and the public 欣赏 it. 展示 is to show someth
 | text | es | en |
 | --- | --- | --- |
 | 春节 前 ， 大家 都 在=estoy/am 手机 上=en/on 抢 火车 票 。 | Antes del Año Nuevo todos se pelean por los boletos de tren en el celular. | Before Chinese New Year, everyone’s on their phones scrambling for train tickets. |
-| 吃·完 饭 ， 两 个 叔叔 抢·着 付 钱 ， 差点儿 把 桌子 推·倒2 。 | Al terminar de comer, mis dos tíos se disputaron la cuenta y casi tiran la mesa. | After the meal, my two uncles fought over the bill and nearly knocked over the table. |
+| 吃·完 饭 ， 两 个 叔叔 抢=pelear_por/fight_over·着 付 钱 ， 差点儿 把 桌子 推·倒2 。 | Al terminar de comer, mis dos tíos se disputaron la cuenta y casi tiran la mesa. | After the meal, my two uncles fought over the bill and nearly knocked over the table. |
 
 ## rule the-order-of-things
 
@@ -170,7 +170,7 @@ When several details pile up before the verb, the usual order is when, where, ho
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| ali | 大卫 ， 站·在=en/at 门 旁边 ， 抬头 看 天空 。 对 ， 就 是=es/is 这 个 姿势 ！ | David, ponte junto a la puerta y mira al cielo. ¡Así, justo así! | David, stand by the gate and look up at the sky. Yes, that’s the pose! |
+| ali | 大卫 ， 站=ponerse_de_pie/stand·在=en/at 门 旁边 ， 抬头 看 天空 。 对 ， 就 是=es/is 这 个 姿势 ！ | David, ponte junto a la puerta y mira al cielo. ¡Así, justo así! | David, stand by the gate and look up at the sky. Yes, that’s the pose! |
 | dawei | 现在 是=es/is 早上 五 点 半 。 我 为什么 要=hay_que/have_to 看 天空 ？ | Son las cinco y media de la mañana. ¿Por qué tengo que mirar al cielo? | It’s five-thirty in the morning. Why am I looking at the sky? |
 | ali | 早上 六 点 的 光线 最 漂亮 。 我 要 拍 你 等 太阳 的 样子 。 | La luz de las seis es la más bonita. Quiero retratarte esperando el sol. | Six o’clock light is the most beautiful. I want to shoot you waiting for the sun. |
 | dawei | 我 还 要=necesitar/need 等 多=cuánto/how 久 ？ 胳膊 都=ya/already 酸 了 。 | ¿Y cuánto más hay que esperar? Ya me duelen los brazos. | How much longer? My arms are sore. |
@@ -190,7 +190,7 @@ When several details pile up before the verb, the usual order is when, where, ho
 | 画面 是=es/is 斜 的 ： 一半 是=es/is 天空 ， 一半 是=es/is 一=un/a 团 灰色 的 东西 ， 很 神秘 。 | La imagen está torcida: la mitad es cielo y la otra mitad, una bola gris, muy misteriosa. | The picture’s tilted. Half of it is sky, and the other half is a gray blur, very mysterious. |
 | 有=hay/there_is 人=gente/people 说 ， 这 个 角度 表达 了 时间 ； 有=hay/there_is 人=gente/people 说 ， 灰色 代表 城市 人 的 心情 。 | Unos decían que ese ángulo expresaba el tiempo; otros, que el gris era el ánimo de la gente de ciudad. | Some said the angle expressed time. Others said the gray stood for the mood of city people. |
 | 一=un/a 位 美术 老师 欣赏 了 半天 ， 问 ：“ 这 张2 是=énfasis/emphasis 谁 拍 的=énfasis/emphasis ？ ” | Una profesora de arte la contempló un buen rato y preguntó: «¿Y esta quién la tomó?». | An art teacher admired it for a long time and asked, “Who took this one?” |
-| “ 院子 里=en/in 的 猫 。 ” 阿里 说 ，“ 那 天 我 没 关 相机 ， 它 从 上面 走 了 过去 。 ” | «El gato del patio —dijo Ali—. Ese día dejé la cámara encendida y él le pasó por encima». | “The courtyard cat,” said Ali. “I’d left the camera on that day, and he walked across it.” |
+| “ 院子 里=en/in 的 猫 。 ” 阿里 说 ，“ 那 天 我 没 关=apagar/turn_off 相机 ， 它 从 上面 走 了 过去 。 ” | «El gato del patio —dijo Ali—. Ese día dejé la cámara encendida y él le pasó por encima». | “The courtyard cat,” said Ali. “I’d left the camera on that day, and he walked across it.” |
 
 ## text put-the-phone-down
 
@@ -199,9 +199,9 @@ When several details pile up before the verb, the usual order is when, where, ho
 
 | text | es | en |
 | --- | --- | --- |
-| 旅行 时 怎么 拍·出 好 照片 ？ 一=un/a 位 有=tiene/has 三·十 年=años/years 经验 的 摄影 老师 给 了 几=unas/a_few 点 建议 。 | ¿Cómo traerse buenas fotos de un viaje? Un profesor de fotografía con treinta años de experiencia da estos consejos. | How do you take good photos on a trip? A photography teacher with thirty years of experience has a few tips. |
-| 第-一 ， 早 起 。 早上 六 点 到=hasta/to 八 点 ， 光线 最 软 ， 游客 也 最 少 。 | Uno: madruga. De seis a ocho la luz es más suave y hay menos turistas. | First, get up early. From six to eight, the light is softest and the tourists are fewest. |
-| 第 二 ， 别 站·在=en/at 大家 都 站2 的 位置 。 走 近 一点儿=más/a_bit ， 低 一点儿=más/a_bit ， 找·到=lograr/manage 自己 的 角度 。 | Dos: no te pongas donde se ponen todos. Acércate, agáchate, busca tu propio ángulo. | Second, don’t stand where everybody stands. Get closer, get lower, and find your own angle. |
+| 旅行 时 怎么 拍·出=lograr/manage 好 照片 ？ 一=un/a 位 有=tiene/has 三·十 年=años/years 经验 的 摄影 老师 给 了 几=unas/a_few 点 建议 。 | ¿Cómo traerse buenas fotos de un viaje? Un profesor de fotografía con treinta años de experiencia da estos consejos. | How do you take good photos on a trip? A photography teacher with thirty years of experience has a few tips. |
+| 第-一 ， 早 起=levantarse/get_up 。 早上 六 点 到=hasta/to 八 点 ， 光线 最 软 ， 游客 也 最 少 。 | Uno: madruga. De seis a ocho la luz es más suave y hay menos turistas. | First, get up early. From six to eight, the light is softest and the tourists are fewest. |
+| 第 二 ， 别 站=ponerse_de_pie/stand·在=en/at 大家 都 站2 的 位置 。 走 近 一点儿=más/a_bit ， 低 一点儿=más/a_bit ， 找·到=lograr/manage 自己 的 角度 。 | Dos: no te pongas donde se ponen todos. Acércate, agáchate, busca tu propio ángulo. | Second, don’t stand where everybody stands. Get closer, get lower, and find your own angle. |
 | 第 三 ， 要=hay_que/have_to 有 耐心 。 好 的 画面 不 是=es/is 抢 来 的 ， 是=es/is 等 来 的 。 | Tres: ten paciencia. Las buenas imágenes no se arrebatan, se esperan. | Third, be patient. You don’t grab a good picture. You wait for it. |
 | 最后 一=un/a 条 最 重要 ： 拍·完 以后 ， 把 手机 放·下=abajo/down ， 用 眼睛 再 欣赏 五 分钟=minutos/minutes 。 | El último es el más importante: cuando termines, guarda el celular y disfruta cinco minutos más con los ojos. | The last one matters most. When you’re done, put the phone away and enjoy the view for five more minutes with your own eyes. |
-| 有=tiene/has 些 风景 ， 相册 里=en/in 放 不 下=caber/fit 。 | Hay paisajes que no caben en un álbum. | Some views won’t fit in an album. |
+| 有些 风景 ， 相册 里=en/in 放 不 下=caber/fit 。 | Hay paisajes que no caben en un álbum. | Some views won’t fit in an album. |

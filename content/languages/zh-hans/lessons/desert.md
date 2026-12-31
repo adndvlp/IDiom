@@ -80,7 +80,7 @@ A 沙漠 is made of 沙子. 石头 is counted with 块 and 洞 with 个: a hole 
 | text | es | en |
 | --- | --- | --- |
 | 在=en/in 海 上=en/on 过2 了 四·十 天=días/days ， 他们 终于 看·到=lograr/manage 了 [陆地/沙漠/洞] 。 | Tras cuarenta días en el mar, por fin vieron tierra. | After forty days at sea, they finally saw land. |
-| 农民 离 不 开 土地 。 | El campesino no puede vivir sin su tierra. | A farmer can’t live without the land. |
+| 农民 离 不 开=separado/apart 土地 。 | El campesino no puede vivir sin su tierra. | A farmer can’t live without the land. |
 | 这 种 药品 用途 很 广 。 | Este medicamento tiene muchos usos. | This medicine has a wide range of uses. |
 | 感谢 广大 读者 的 支持 ！ | ¡Gracias a todos nuestros lectores por su apoyo! | Thank you to all our readers for your support! |
 | 地球 上=en/on 的 海洋 比 陆地 大 得 多=más/more 。 | En la Tierra hay mucho más mar que tierra firme. | There is far more ocean than land on Earth. |
@@ -175,7 +175,7 @@ Read chǔ, it’s a verb: to get along with someone, as in 他很好处, or to b
 | dawei | 张 爷爷 ， 这里 真 的 是=es/is 沙漠 吗 ？ 怎么=por_qué/how_come 到处 都 是=es/is 树 ？ | Abuelo Zhang, ¿de verdad esto es un desierto? ¿Por qué hay árboles por todas partes? | Grandpa Zhang, is this really a desert? Why are there trees everywhere? |
 | zhang | 五·十 多=y_pico/plus 年=años/years 前=antes/before ， 这里 只2 有=hay/there_is 沙子 和 石头 。 我 在=en/at 这儿 种2 了 三 年=años/years 树 。 | Hace más de cincuenta años solo había arena y piedras. Yo planté árboles aquí tres años. | More than fifty years ago there was nothing but sand and rocks. I planted trees here for three years. |
 | ali | 您 种2 的 是=es/is 哪 一=un/a 棵 ？ 我 想 拍 下来 。 | ¿Cuáles plantó usted? Quiero filmarlo. | Which one did you plant? I want to film it. |
-| zhang | 种2 了 几=unos/a_few 千 棵 …… 有=hay/there_is 一=un/a 棵 我 记 得 最 清楚 。 看 ， 大 石头 旁边 那 棵 ， 最 高 的 ！ | Planté miles… pero hay uno que recuerdo muy bien. Miren, el que está junto a la piedra grande, ¡el más alto! | I planted thousands… but there’s one I remember best. Look, the one by the big rock, the tallest! |
+| zhang | 种2 了 几=unos/a_few 千 棵 …… 有=hay/there_is 一=un/a 棵 我 记得 最 清楚 。 看 ， 大 石头 旁边 那 棵 ， 最 高 的 ！ | Planté miles… pero hay uno que recuerdo muy bien. Miren, el que está junto a la piedra grande, ¡el más alto! | I planted thousands… but there’s one I remember best. Look, the one by the big rock, the tallest! |
 | ali | 可是 牌子 上=en/on 写·着 ，“ 二·零·一·五 年 种植 ” 。 | Pero el letrero dice «plantado en 2015». | But the sign says “Planted in 2015.” |
 | zhang | …… 那=entonces/then 就 是=es/is 它 右边 那 棵 。 | … Entonces es el de su derecha. | …Then it’s the one to the right of it. |
 | dawei | 右边 那 棵 很 矮 啊 。 | Pero ese está muy bajito. | But that one’s really short. |
@@ -188,12 +188,12 @@ Read chǔ, it’s a verb: to get along with someone, as in 他很好处, or to b
 
 | text | es | en |
 | --- | --- | --- |
-| 张 爷爷 去 沙漠 那 年 才=solo/only 二·十·四 岁 。 他=su/his 的 包 里=en/in 只2 有=hay/there_is 两 件 衣服 和 一=un/a 支 毛笔 。 | El abuelo Zhang tenía apenas veinticuatro años cuando se fue al desierto. En la bolsa llevaba dos mudas de ropa y un pincel. | Grandpa Zhang was only twenty-four when he went to the desert. In his bag were two changes of clothes and a brush. |
+| 张 爷爷 去 沙漠 那 年 才=solo/only 二·十·四 岁 。 他=su/his 的 包=bolsa/bag 里=en/in 只2 有=hay/there_is 两 件 衣服 和 一=un/a 支 毛笔 。 | El abuelo Zhang tenía apenas veinticuatro años cuando se fue al desierto. En la bolsa llevaba dos mudas de ropa y un pincel. | Grandpa Zhang was only twenty-four when he went to the desert. In his bag were two changes of clothes and a brush. |
 | 生活 很 艰苦 。 水 要=hay_que/have_to 从 十 公里 外 运 来 ， 先 给=para/for 树 浇 ， 再=luego/then 给=para/for 人=gente/people 喝 。 | La vida era dura. El agua se traía desde diez kilómetros: primero para regar los árboles y luego para beber. | Life was hard. Water had to be brought from ten kilometers away, first for the trees and then for the people. |
-| 白天 他们 种2 树 ， 夜晚 大 风 一=en_cuanto/as_soon_as 来 ， 早上 起 床 一=en_cuanto/as_soon_as 看 ， 树 都 不见 了 ， 只2 剩·下=abajo/down 一=una/one 个 一=una/one 个 的 洞 。 | De día plantaban; de noche llegaba el viento, y al levantarse ya no había árboles, solo una fila de hoyos. | They planted by day. The wind came at night, and by morning the trees were gone, with only holes left behind. |
+| 白天 他们 种2 树 ， 夜晚 大 风 一=en_cuanto/as_soon_as 来 ， 早上 起床 一=en_cuanto/as_soon_as 看 ， 树 都 不见 了 ， 只2 剩·下=abajo/down 一=una/one 个 一=una/one 个 的 洞 。 | De día plantaban; de noche llegaba el viento, y al levantarse ya no había árboles, solo una fila de hoyos. | They planted by day. The wind came at night, and by morning the trees were gone, with only holes left behind. |
 | 第-一 年 ， 他们 种2 了 三·千 棵 ， 活 下来 的 不 到 三·百 棵 。 | El primer año plantaron tres mil y sobrevivieron menos de trescientos. | The first year they planted three thousand, and fewer than three hundred survived. |
 | 有=hay/there_is 人=gente/people 哭·着 说 要 回 家=casa/home 。 张 爷爷 说 ：“ 别 看 死 了 多少 ， 看 活 了 多少 。 ” | Hubo quien lloró y dijo que se volvía a casa. El abuelo Zhang contestó: «No cuentes los que se murieron, cuenta los que viven». | Someone cried and said they were going home. Grandpa Zhang said, “Don’t count how many died. Count how many lived.” |
-| 如今 ， 那 三·百 棵 树 周围 ， 逐渐 长2 出 了 一=un/a 片 森林 。 | Hoy, alrededor de aquellos trescientos árboles ha ido creciendo un bosque. | Today, a forest has gradually grown up around those three hundred trees. |
+| 如今 ， 那 三·百 棵 树 周围 ， 逐渐 长2 出=hacia_fuera/out 了 一=un/a 片=unidad/unit 森林 。 | Hoy, alrededor de aquellos trescientos árboles ha ido creciendo un bosque. | Today, a forest has gradually grown up around those three hundred trees. |
 
 ## text three-hundred-sixty-nine
 
@@ -203,7 +203,7 @@ Read chǔ, it’s a verb: to get along with someone, as in 他很好处, or to b
 | text | es | en |
 | --- | --- | --- |
 | 塞罕坝 在=está/is 北方 ， 离 北京 几=unos/a_few 百 公里 。 一·九·六·二 年 ， 那里 没有=no_hay/there_isn’t 树 ， 只2 有=hay/there_is 风 和 沙子 。 | Saihanba está a unos cientos de kilómetros al norte de Beijing. En 1962 no había árboles, solo viento y arena. | Saihanba is a few hundred kilometers north of Beijing. In 1962, there were no trees there, just wind and sand. |
-| 那 一=un/a 年 ， 三·百·六·十·九 位 青年 来·到=hasta/to 这里 种2 树 。 冬天 气温 会=futuro/will 降 到=hasta/to 零 下=bajo/under 四·十 度 ， 他们 就 住·在=en/at 草 做 的 房子 里=en/in 。 | Ese año llegaron 369 jóvenes a plantar árboles. En invierno la temperatura bajaba a cuarenta bajo cero, y ellos vivían en casas de paja. | That year, 369 young people came to plant trees. In winter it dropped to forty below, and they lived in huts made of grass. |
+| 那 一=un/a 年 ， 三·百·六·十·九 位 青年 来·到=hasta/to 这里 种2 树 。 冬天 气温 会=futuro/will 降 到=hasta/to 零下 四·十 度 ， 他们 就 住·在=en/at 草 做 的 房子 里=en/in 。 | Ese año llegaron 369 jóvenes a plantar árboles. En invierno la temperatura bajaba a cuarenta bajo cero, y ellos vivían en casas de paja. | That year, 369 young people came to plant trees. In winter it dropped to forty below, and they lived in huts made of grass. |
 | 头=primeros/first 两 年=años/years ， 一·百 棵 树 里=en/in 只2 能=puede/can 活 不 到 八 棵 。 他们 没 走 ， 而 是=es/is 重新 研究 种子 和 土地 。 | Los dos primeros años, de cada cien árboles sobrevivían menos de ocho. No se fueron: volvieron a estudiar desde cero la semilla y la tierra. | In the first two years, fewer than eight in a hundred trees survived. They didn’t leave. They went back and studied the seeds and the soil from scratch. |
-| 几=unos/a_few 十 年=años/years 过去 ， 这里 变成 了 一=un/a 片 森林 。 有=hay/there_is 人=gente/people 算 过 ： 让=hacer_que/make 这些 树 一=un/one 米 一=un/one 棵 地 排 队 ， 能=puede/can 沿·着 地球 走 十·二 周 。 | Con las décadas, aquello se convirtió en un bosque. Alguien hizo la cuenta: con un árbol por metro, la fila le daría doce vueltas a la Tierra. | Over the decades, it became a forest. Someone did the math: lined up a meter apart, the trees would circle the Earth twelve times. |
+| 几=unos/a_few 十 年=años/years 过去=pasar/pass ， 这里 变成 了 一=un/a 片=unidad/unit 森林 。 有=hay/there_is 人=gente/people 算 过 ： 让=hacer_que/make 这些 树 一=un/one 米 一=un/one 棵 地 排队 ， 能=puede/can 沿·着 地球 走 十·二 周=vueltas/laps 。 | Con las décadas, aquello se convirtió en un bosque. Alguien hizo la cuenta: con un árbol por metro, la fila le daría doce vueltas a la Tierra. | Over the decades, it became a forest. Someone did the math: lined up a meter apart, the trees would circle the Earth twelve times. |
 | 二·零·一·七 年 ， 塞罕坝 的 种2 树 人 得3 了 一=un/a 个 世界 环境 大 奖 。 此前 ， 很 多=muchos/many 人=gente/people 从来 没 听说 过 这 个 名字 。 | En 2017, quienes plantaron Saihanba recibieron un gran premio ambiental internacional. Hasta entonces, mucha gente nunca había oído ese nombre. | In 2017, the people who planted Saihanba received a major international environmental award. Until then, many had never heard of the place. |

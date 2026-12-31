@@ -77,7 +77,7 @@ You set a 闹钟 with 定, and when it goes off, it 响. 规律 is the pattern i
 
 | text | es | en |
 | --- | --- | --- |
-| 我 定 了 三 个 [闹钟/信封/伤] ， 还是 起 晚 了 。 | Puse tres despertadores y aun así me levanté tarde. | I set three alarms and still got up late. |
+| 我 定=poner/set 了 三 个 [闹钟/信封/伤] ， 还是=aun_así/still 起=levantarse/get_up 晚 了 。 | Puse tres despertadores y aun así me levanté tarde. | I set three alarms and still got up late. |
 | 爷爷 的 生活 很 规律 ， 每 天 五 点 半 起床 。 | El abuelo lleva una vida muy regular: se levanta a las cinco y media. | Grandpa keeps regular hours. He’s up at half past five every day. |
 
 ## rule more-often-than-not
@@ -96,7 +96,7 @@ You set a 闹钟 with 定, and when it goes off, it 响. 规律 is the pattern i
 | text | es | en |
 | --- | --- | --- |
 | 我 [通常/老是/仿佛] 十·一 点 睡 ， 周末 晚 一点儿=más/a_bit 。 | Normalmente me duermo a las once, los fines de semana un poco más tarde. | I usually go to bed at eleven, a bit later on weekends. |
-| 邻居 的 狗 老是 半夜 叫 。 | El perro de al lado siempre ladra en la madrugada. | The dog next door is forever barking in the middle of the night. |
+| 邻居 的 狗 老是 半夜 叫=ladrar/bark 。 | El perro de al lado siempre ladra en la madrugada. | The dog next door is forever barking in the middle of the night. |
 | 通常=habitual/usual 的 情况 下=en/under ， 三 天=días/days 就 能=puede/can 收到 。 | Lo habitual es recibirlo en tres días. | Under usual circumstances, it arrives within three days. |
 
 ## rule breathing
@@ -116,7 +116,7 @@ You 呼吸 fresh air, and a deep breath is 深呼吸. 状态 is how someone or s
 | --- | --- | --- |
 | 别 紧张 ， 先 做 三 次=veces/times 深 [呼吸/睡眠/急诊] 。 | Tranquilo, primero respira hondo tres veces. | Don’t be nervous. Take three deep breaths first. |
 | 没 睡 好 ， 今天 工作 状态 很 差 。 | Dormí mal y hoy no rindo en el trabajo. | I didn’t sleep well, so I’m not at my best at work today. |
-| 你 现在 的 状态 不 适合 开·车 ， 我 来=hacerlo/do 吧=suposición/guess 。 | Así como estás no puedes manejar; déjame a mí. | You’re in no state to drive right now; let me do it. |
+| 你 现在 的 状态 不 适合 开车 ， 我 来=hacerlo/do 吧=suposición/guess 。 | Así como estás no puedes manejar; déjame a mí. | You’re in no state to drive right now; let me do it. |
 
 ## rule sighing
 
@@ -172,7 +172,7 @@ As a noun, it’s awareness: 安全意识. With 到, it’s to realize something
 
 | text | es | en |
 | --- | --- | --- |
-| 躺·下 以后 我 才 [意识/通常/恢复] 到=lograr/manage ， 灯 还 开·着 。 | Ya acostado me di cuenta de que la luz seguía prendida. | Only after I lay down did I realize the light was still on. |
+| 躺·下=abajo/down 以后 我 才 [意识/通常/恢复] 到=lograr/manage ， 灯 还 开=encender/turn_on·着 。 | Ya acostado me di cuenta de que la luz seguía prendida. | Only after I lay down did I realize the light was still on. |
 | 他 摔·了=completado/completed 一下 ， 几=unos/a_few 分钟=minutos/minutes 没有=no_tener/not_have 意识 。 | Se cayó y estuvo unos minutos inconsciente. | He fell and was unconscious for a few minutes. |
 
 ## rule soft-hard-dark
@@ -192,7 +192,7 @@ As a noun, it’s awareness: 安全意识. With 到, it’s to realize something
 | --- | --- | --- |
 | 床 太 [硬/暗/糟] ， 我 睡 得 腰 疼 。 | La cama es tan dura que amanecí con la espalda adolorida. | The bed’s so hard that I woke up with a backache. |
 | 刚 做 好=listo/done 的 面包 又 香 又 软 。 | El pan recién hecho huele rico y está suavecito. | Fresh bread smells wonderful and it’s so soft. |
-| 房间 里=en/in 太 暗 了 ， 开 一下 灯 。 | El cuarto está muy oscuro, prende la luz. | It’s too dark in here. Turn on the light. |
+| 房间 里=en/in 太 暗 了 ， 开=encender/turn_on 一下 灯 。 | El cuarto está muy oscuro, prende la luz. | It’s too dark in here. Turn on the light. |
 | 他 不 想 说 ， 你 就 别 硬=a_la_fuerza/by_force 问 了 。 | No quiere hablar, así que no lo obligues. | He doesn’t want to talk about it, so stop pushing him. |
 
 ## rule hiding
@@ -210,7 +210,7 @@ It’s to hide, or to get out of the way of something: 躲雨, “shelter from t
 
 | text | es | en |
 | --- | --- | --- |
-| 猫 [躲/伸/填]·在=en/at 沙发 下面 ， 怎么 叫 都 不 出来 。 | La gata se escondió debajo del sillón y por más que la llamo, no sale. | The cat’s hiding under the sofa and won’t come out, however much I call her. |
+| 猫 [躲/伸/填]·在=en/at 沙发 下面 ， 怎么 叫=llamar/call 都 不 出来 。 | La gata se escondió debajo del sillón y por más que la llamo, no sale. | The cat’s hiding under the sofa and won’t come out, however much I call her. |
 | 我们 在=en/at 书店 里=en/in 躲·了=completado/completed 一会儿 雨 。 | Nos refugiamos de la lluvia un rato en la librería. | We sheltered from the rain in the bookstore for a while. |
 
 ## rule and-before-i-knew-it
@@ -246,7 +246,7 @@ With adjectives, 下来 says something goes from more to less: 安静下来, 暗
 
 | text | es | en |
 | --- | --- | --- |
-| 灯 一=en_cuanto/as_soon_as 关 ， 房间 里=en/in 马上 安静 了 [下来/出来/过去] 。 | En cuanto se apagó la luz, el cuarto quedó en silencio. | As soon as the light went off, the room fell quiet. |
+| 灯 一=en_cuanto/as_soon_as 关=apagar/turn_off ， 房间 里=en/in 马上 安静 了 [下来/出来/过去] 。 | En cuanto se apagó la luz, el cuarto quedó en silencio. | As soon as the light went off, the room fell quiet. |
 | 天 慢 慢 暗 了 下来 ， 路 上=en/on 的 灯 都 亮 了 。 | Fue oscureciendo y se encendieron las luces de la calle. | It slowly got dark, and the streetlights came on. |
 
 ## dialogue three-am-in-the-courtyard
@@ -275,7 +275,7 @@ With adjectives, 下来 says something goes from more to less: 安静下来, 暗
 | 晚上 十·一 点 ， 你 躺·在=en/at 床 上=en/on ， 想=quieres/want_to 再 看 五 分钟=minutos/minutes 手机 。 看·着 看·着 ， 一 点 了 。 | Son las once, estás en la cama y quieres ver el celular cinco minutos más. Viendo y viendo, ya es la una. | It’s eleven, you’re in bed, and you want five more minutes on your phone. Before you know it, it’s one o’clock. |
 | 手机 的 光 告诉 大脑 ： 现在 是=es/is 白天 。 所以 眼睛 累 了 ， 大脑 却 更 精神 了 。 | La luz del celular le dice al cerebro que es de día. Por eso los ojos se cansan y el cerebro se despierta. | The light from your phone tells your brain it’s daytime. So your eyes get tired, but your brain wakes up. |
 | 还=además/also 有=hay/there_is 人=gente/people 周末 睡·到=hasta/to 中午 ， 结果 周 日 晚上 又 失眠 。 睡眠 最 喜欢 规律 。 | Otros duermen hasta mediodía el fin de semana y el domingo no pueden dormir. Al sueño le gusta la regularidad. | Others sleep until noon on weekends, then can’t sleep on Sunday night. What sleep likes best is routine. |
-| 怎么办 呢=énfasis/emphasis ？ 下午 不 喝 咖啡 ， 每 天 同样 的 时间 起床 ， 睡觉 以前 把 手机 放·在=en/at 别 的 房间 里=en/in 。 | ¿Qué hacer? Nada de café en la tarde, levantarse siempre a la misma hora y dejar el celular en otro cuarto antes de dormir. | What can you do? No coffee in the afternoon, get up at the same time every day, and leave your phone in another room at bedtime. |
+| 怎么办 呢=énfasis/emphasis ？ 下午 不 喝 咖啡 ， 每 天 同样 的 时间 起床 ， 睡觉 以前 把 手机 放·在=en/at 别的 房间 里=en/in 。 | ¿Qué hacer? Nada de café en la tarde, levantarse siempre a la misma hora y dejar el celular en otro cuarto antes de dormir. | What can you do? No coffee in the afternoon, get up at the same time every day, and leave your phone in another room at bedtime. |
 | “ 可是 我=mi/my 的 闹钟 在=en/in 手机 里=en/in ！ ” 很 多=muchos/many 人=gente/people 这样 说 。 我们 早 就 想=pensar/think·到=lograr/manage 了 ： 真 的 闹钟 ， 二·十 块 钱 一=un/a 个 。 | «¡Pero mi despertador está en el celular!», dicen muchos. Ya lo habíamos pensado: un despertador de verdad cuesta veinte yuanes. | “But my alarm’s on my phone!” many people say. We’ve thought of that: a real alarm clock costs twenty yuan. |
 
 ## text the-soft-bed
@@ -286,7 +286,7 @@ With adjectives, 下来 says something goes from more to less: 安静下来, 暗
 | text | es | en |
 | --- | --- | --- |
 | 从前 有=hay/there_is 一=un/a 个 有=tiene/has 钱 的 人=personas/people ， 老是 睡 不 着2=dormido/asleep 。 他 觉得 是=es/is 床 太 硬 ， 就 买·了=completado/completed 一=un/a 张2 最 软 的 。 | Había una vez un rico que nunca podía dormir. Creyó que su cama era muy dura y compró la más blanda. | Once upon a time, there was a rich man who could never sleep. He decided his bed was too hard and bought the softest one there was. |
-| 床 软 了 ， 他 又 觉得 房间 太 亮 ； 房间 暗 了 ， 他 又 听·见 自己 的 呼吸 太 响 。 | Ya con la cama blanda, le pareció que el cuarto tenía mucha luz; ya a oscuras, que su propia respiración sonaba muy fuerte. | With a soft bed, he found the room too bright. With the room dark, he found his own breathing too loud. |
-| 有=hay/there_is 一=un/a 天=día/day 半夜 ， 他 走 出去 ， 看·见 一=un/a 个 工人 躺·在=en/at 地2=suelo/floor 上=en/on ， 睡 得 特别 香 。 | Una madrugada salió y vio a un trabajador tirado en el suelo, profundamente dormido. | One night he went outside and saw a workman lying on the ground, fast asleep. |
-| 他 把 工人 叫 醒 ， 问 他 用=con/with 的 是=es/is 什么 方法 。 | Lo despertó para preguntarle cuál era su método. | He woke the man up to ask what his method was. |
+| 床 软 了 ， 他 又 觉得 房间 太 亮 ； 房间 暗 了 ， 他 又 听见 自己 的 呼吸 太 响=fuerte/loud 。 | Ya con la cama blanda, le pareció que el cuarto tenía mucha luz; ya a oscuras, que su propia respiración sonaba muy fuerte. | With a soft bed, he found the room too bright. With the room dark, he found his own breathing too loud. |
+| 有=hay/there_is 一=un/a 天=día/day 半夜 ， 他 走 出去 ， 看见 一=un/a 个 工人 躺·在=en/at 地2=suelo/floor 上=en/on ， 睡 得 特别 香 。 | Una madrugada salió y vio a un trabajador tirado en el suelo, profundamente dormido. | One night he went outside and saw a workman lying on the ground, fast asleep. |
+| 他 把 工人 叫=despertar/wake 醒 ， 问 他 用=con/with 的 是=es/is 什么 方法 。 | Lo despertó para preguntarle cuál era su método. | He woke the man up to ask what his method was. |
 | 工人 说 ：“ 我 白天 搬 了 十 个 小时=horas/hours 的 木头 。 您 要=tengo_que/have_to 试·一·试 吗 ？ 明天 早上 五 点 开始 。 ” | «En el día cargué madera diez horas. ¿Quiere probar? Empezamos mañana a las cinco.» | “I spent ten hours hauling timber today,” said the man. “Want to try it? We start at five tomorrow morning.” |

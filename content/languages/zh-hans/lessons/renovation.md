@@ -77,7 +77,7 @@ The material goes first: 木头桌子, 玻璃杯. To say what something is made 
 
 | text | es | en |
 | --- | --- | --- |
-| 这 张2 桌子 是=énfasis/emphasis 老 [木头/玻璃/毛巾] 做 的=énfasis/emphasis ， 重 得 四 个 人=personas/people 才=solo_así/only_then 搬 得=poder/able 动 。 | Esta mesa es de madera vieja y pesa tanto que hacen falta cuatro para moverla. | This table is made of old wood. It’s so heavy it takes four people to move it. |
+| 这 张2 桌子 是=énfasis/emphasis 老 [木头/玻璃/毛巾] 做 的=énfasis/emphasis ， 重 得 四 个 人=personas/people 才=solo_así/only_then 搬 得=poder/able 动=poder_mover/budge 。 | Esta mesa es de madera vieja y pesa tanto que hacen falta cuatro para moverla. | This table is made of old wood. It’s so heavy it takes four people to move it. |
 | 谁 把 窗户 上=en/on 的 玻璃 踢 破 了 ？ | ¿Quién rompió el vidrio de la ventana de una patada? | Who kicked a ball through the window? |
 
 ## rule fix-and-install
@@ -116,7 +116,7 @@ Count a ruler with 把, like anything you grip: 一把尺子. 手工 describes w
 | --- | --- | --- |
 | 没有=no_tener/not_have [工具/响声/台阶] ， 再 好 的 师傅 也 修 不 了2 。 | Sin herramientas ni el mejor técnico puede repararlo. | Without tools, even the best repairman can’t fix it. |
 | 别 猜 ， 拿 尺子 量 一·量 。 | No adivines, mídelo con la regla. | Don’t guess. Measure it with a ruler. |
-| 这 家=unidad/unit 店 的 饺子 都 是=énfasis/emphasis [手工/机场/玻璃] 包 的=énfasis/emphasis 。 | Las empanadillas de este lugar están hechas a mano. | All the dumplings here are made by hand. |
+| 这 家=unidad/unit 店 的 饺子 都 是=énfasis/emphasis [手工/机场/玻璃] 包=envolver/wrap 的=énfasis/emphasis 。 | Las empanadillas de este lugar están hechas a mano. | All the dumplings here are made by hand. |
 
 ## rule when-it-leaks
 
@@ -134,7 +134,7 @@ Either the water or the thing holding it can leak: 漏水, 屋子漏了. A word 
 | text | es | en |
 | --- | --- | --- |
 | 厨房 又 [漏/拆/锁] 水 了 ， 快=rápido/quickly 拿 桶 来 ！ | Otra vez hay una fuga en la cocina, ¡trae la cubeta! | The kitchen’s leaking again. Bring a bucket, quick! |
-| 你 这 句 里 漏 了 一=un/a 个 “ 不 ” 字 ， 意思 就=entonces/then 完全 相反 了 。 | En esta frase te faltó un «no» y quedó diciendo lo contrario. | You left out the word “not” in this sentence, and now it means the opposite. |
+| 你 这 句 里 漏=omitir/leave_out 了 一=un/a 个 “ 不 ” 字 ， 意思 就=entonces/then 完全 相反 了 。 | En esta frase te faltó un «no» y quedó diciendo lo contrario. | You left out the word “not” in this sentence, and now it means the opposite. |
 
 ## rule better-conditions
 
@@ -189,7 +189,7 @@ In the third tone, it’s when something standing falls over: 树倒了. In the 
 | text | es | en |
 | --- | --- | --- |
 | 昨天 夜 里=en/in 的 风 把 一=un/a 棵 大 树 刮 [倒2/斜/拆] 了 。 | El viento de anoche tiró un árbol grande. | Last night’s wind blew down a big tree. |
-| 小心 ， 这 面 墙 快要 倒2 了 ！ | ¡Cuidado, este muro está por caerse! | Watch out! This wall is about to fall! |
+| 小心 ， 这 面=unidad/unit 墙 快要 倒2 了 ！ | ¡Cuidado, este muro está por caerse! | Watch out! This wall is about to fall! |
 
 ## rule taking-apart
 
@@ -243,9 +243,9 @@ Three words you know, with new jobs: 正 is “straight,” the opposite of 斜;
 
 | text | es | en |
 | --- | --- | --- |
-| 左边 再 高 一点儿=más/a_bit …… 好 ， 现在 [正/倒/弯] 了 。 | Sube un poco más la izquierda… Eso, ya quedó derecho. | Up a little more on the left… Good, now it’s straight. |
-| 门口 有=hay/there_is 一 面 大 镜子 ， 出门 前 可以 照 一·照 。 | En la entrada hay un espejo grande para mirarse antes de salir. | There’s a big mirror by the door, so you can take a look before you go out. |
-| 这 间 卧室 面 向 大=gran/big 海 ， 早上 能=puedo/can 看见 太阳 从 水 里=en/in 出来 。 | Esta recámara da al mar: en la mañana se ve salir el sol del agua. | This bedroom faces the ocean. In the morning, you can see the sun come up out of the water. |
+| 左边 再 高 一点儿=más/a_bit …… 好 ， 现在 [正/倒/弯]=derecho/straight 了 。 | Sube un poco más la izquierda… Eso, ya quedó derecho. | Up a little more on the left… Good, now it’s straight. |
+| 门口 有=hay/there_is 一 面=unidad/unit 大 镜子 ， 出门 前 可以 照=mirarse/look 一·照=mirarse/look 。 | En la entrada hay un espejo grande para mirarse antes de salir. | There’s a big mirror by the door, so you can take a look before you go out. |
+| 这 间 卧室 面=dar_a/face 向 大=gran/big 海 ， 早上 能=puedo/can 看见 太阳 从 水 里=en/in 出来 。 | Esta recámara da al mar: en la mañana se ve salir el sol del agua. | This bedroom faces the ocean. In the morning, you can see the sun come up out of the water. |
 | 一 管=tubo/tube 牙膏 ， 我 能=puedo/can 用 半 年 。 | A mí un tubo de pasta de dientes me dura medio año. | One tube of toothpaste lasts me half a year. |
 
 ## dialogue rain-in-the-soup
@@ -262,7 +262,7 @@ Three words you know, with new jobs: 正 is “straight,” the opposite of 斜;
 | liming | 第-一 步 ， 更换 坏 的 木头 ； 第 二 步 ， 安装 新 的 玻璃 …… | Primer paso: cambiar la madera dañada. Segundo paso: poner vidrios nuevos… | Step one, replace the rotten wood. Step two, install new glass… |
 | landlord | 你 会=sabes/can 用 哪 种 工具 ？ | ¿Y tú qué herramientas sabes usar? | And which tools can you use? |
 | liming | …… 尺子 。 | …La regla. | …A ruler. |
-| landlord | 那=entonces/then 你 去 量 窗户 吧 。 我 给=a/to 王 师傅 打 电话 。 | Entonces ve a medir las ventanas. Yo le hablo al maestro Wang. | Then go and measure the windows. I’ll call Mr. Wang. |
+| landlord | 那=entonces/then 你 去 量 窗户 吧 。 我 给=a/to 王 师傅 打=hacer/make 电话 。 | Entonces ve a medir las ventanas. Yo le hablo al maestro Wang. | Then go and measure the windows. I’ll call Mr. Wang. |
 
 ## dialogue one-meter-is-one-meter
 
@@ -277,7 +277,7 @@ Three words you know, with new jobs: 正 is “straight,” the opposite of 斜;
 | liming | 一 米 二 。 玻璃 的 厚度 我 也 量 了 ， 半 厘米 。 我 量·了=completado/completed 六 遍 ， 做·了=completado/completed 一=un/a 张2 表 。 | Uno veinte. También medí el grosor del vidrio: medio centímetro. Lo medí seis veces e hice una tabla. | One meter twenty. I measured the thickness of the glass too: half a centimeter. I measured it six times and made a chart. |
 | repairman | 六 遍 都 一样 吗 ？ | ¿Y las seis veces te dio lo mismo? | Did you get the same number all six times? |
 | liming | 不 一样 …… 这 间 屋子 好像 是=es/is 斜 的 。 | No… Creo que el cuarto está chueco. | No… I think the room is crooked. |
-| repairman | 一 百 年=años/years 的 老 房子 了 ， 哪儿 有=hay/there_is 正 的 ？ 我 按 斜 的 给=para/for 你 做 。 | Es una casa de cien años, ¿qué va a tener derecho? Yo te la hago chueca, a la medida. | It’s a hundred-year-old house. Nothing’s straight. I’ll make you a crooked one to fit. |
+| repairman | 一 百 年=años/years 的 老 房子 了 ， 哪儿 有=hay/there_is 正=derecho/straight 的 ？ 我 按 斜 的 给=para/for 你 做 。 | Es una casa de cien años, ¿qué va a tener derecho? Yo te la hago chueca, a la medida. | It’s a hundred-year-old house. Nothing’s straight. I’ll make you a crooked one to fit. |
 
 ## text before-and-after
 
@@ -288,7 +288,7 @@ Three words you know, with new jobs: 正 is “straight,” the opposite of 斜;
 | --- | --- | --- |
 | 很 多=muchos/many 人=gente/people 觉得 ， 装修 就 是=es/is 花 钱 买 新 东西 。 其实 ， 老 住房 也 可以 又 舒适 又 有=tiene/has 特点 。 | Mucha gente cree que remodelar es gastar en cosas nuevas. En realidad, una vivienda vieja también puede ser cómoda y tener personalidad. | Many people think renovating means spending money on new things. In fact, an old home can be comfortable and full of character too. |
 | 第-一 ， 先 看 哪些 设施 必须 更换 ， 比如 破 的 窗户 和 漏 水 的 地方 。 | Primero, vea qué hay que cambiar por fuerza, como las ventanas rotas y las fugas. | First, check what must be replaced, such as broken windows and leaks. |
-| 第 二 ， 别 急·着 拆 。 老 木头 擦 干净 ， 常常 比 新 的 好看 。 | Segundo, no se apure a derribar. La madera vieja, ya limpia, suele verse mejor que la nueva. | Second, don’t rush to tear things out. Old wood, once cleaned, often looks better than new. |
+| 第 二 ， 别 急=apurarse/hurry·着 拆 。 老 木头 擦 干净 ， 常常 比 新 的 好看 。 | Segundo, no se apure a derribar. La madera vieja, ya limpia, suele verse mejor que la nueva. | Second, don’t rush to tear things out. Old wood, once cleaned, often looks better than new. |
 | 第 三 ， 不 知道 选 什么 颜色 ， 就 选 灰色 或者 白色 。 | Tercero, si no sabe qué color elegir, elija gris o blanco. | Third, if you don’t know what color to choose, go with gray or white. |
 | 第 四 ， 手工 做 的 小 装饰 比 贵 的 家具 更 有=tiene/has 感情 。 | Cuarto, un adorno hecho a mano tiene más sentimiento que un mueble caro. | Fourth, a small handmade decoration means more than expensive furniture. |
 | 最后 ， 改善 生活 不 一定 要=hay_que/have_to 花 很 多=muchos/many 钱 ， 有时 换 一=un/a 个 灯 就 够 了 。 | Por último, para vivir mejor no siempre hay que gastar mucho: a veces basta con cambiar una lámpara. | Finally, improving your life doesn’t have to cost a lot. Sometimes a new lamp is enough. |
@@ -304,6 +304,6 @@ Three words you know, with new jobs: 正 is “straight,” the opposite of 斜;
 | 拆·到=hasta/to 一半 ， 我们 在=en/at 墙 里=en/in 发现 了 一=un/a 个 木头 盒子 ， 上面 都 是=es/is 灰 。 | A medio derribar encontramos en el muro una caja de madera llena de polvo. | Halfway through, we found a wooden box inside the wall, covered in dust. |
 | 盒子 里=en/in 有=hay/there_is 一=un/a 张2 画=dibujo/drawing ， 画 的 是=es/is 一=un/a 辆 红色 的 自行车 。 | Adentro había un dibujo: una bicicleta roja. | Inside was a drawing of a red bicycle. |
 | 画=dibujo/drawing 后面 写·着 ： “ 长2 大 以后 ， 我 要 有=tiene/has 自己 的 自行车 。 ” | Atrás decía: «Cuando sea grande, voy a tener mi propia bicicleta». | On the back it said, “When I grow up, I’m going to have my own bicycle.” |
-| “ 谁 画 的=énfasis/emphasis 呀 ？ ” 我 问 。 房东 阿姨 半 天 没 说话 。 | «¿Quién lo dibujó?», pregunté. La casera se quedó callada un buen rato. | “Who drew it?” I asked. The landlady didn’t say anything for a long time. |
+| “ 谁 画 的=énfasis/emphasis 呀=énfasis/emphasis ？ ” 我 问 。 房东 阿姨 半天 没 说话 。 | «¿Quién lo dibujó?», pregunté. La casera se quedó callada un buen rato. | “Who drew it?” I asked. The landlady didn’t say anything for a long time. |
 | 她 在=en/at 这个 院子 里=en/in 长2 大 ， 后来 在=en/at 自行车 厂 工作 了 二·十·八 年=años/years 。 | Ella creció en este patio y después trabajó veintiocho años en una fábrica de bicicletas. | She grew up in this courtyard, and later she worked in a bicycle factory for twenty-eight years. |
-| 那 天 我 忘·了=completado/completed 关 相机 。 她 看见 了 ， 可是 没 说 “ 禁止 拍 ” 。 | Ese día se me olvidó apagar la cámara. Ella se dio cuenta, pero no dijo «prohibido filmar». | That day I forgot to turn my camera off. She noticed, but she didn’t say “no filming.” |
+| 那 天 我 忘·了=completado/completed 关=apagar/turn_off 相机 。 她 看见 了 ， 可是 没 说 “ 禁止 拍 ” 。 | Ese día se me olvidó apagar la cámara. Ella se dio cuenta, pero no dijo «prohibido filmar». | That day I forgot to turn my camera off. She noticed, but she didn’t say “no filming.” |

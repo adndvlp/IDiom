@@ -114,8 +114,8 @@ A 主任 runs a department, and it doubles as a form of address: 张主任. An �
 | text | es | en |
 | --- | --- | --- |
 | 这 家=unidad/unit 公司 有=tiene/has 两 千 多=y_pico/plus 名 员工 。 | Esta empresa tiene más de dos mil empleados. | This company has over two thousand employees. |
-| 请 先 给=a/to 主任 的 [秘书/客户/职工] 打 电话 。 | Primero llame a la asistente del director, por favor. | Please call the director’s assistant first. |
-| 职工 食堂 十·二 点 开 门 。 | El comedor del personal abre a las doce. | The staff cafeteria opens at noon. |
+| 请 先 给=a/to 主任 的 [秘书/客户/职工] 打=hacer/make 电话 。 | Primero llame a la asistente del director, por favor. | Please call the director’s assistant first. |
+| 职工 食堂 十·二 点 开=abrir/open 门 。 | El comedor del personal abre a las doce. | The staff cafeteria opens at noon. |
 
 ## rule clients-and-business
 
@@ -133,7 +133,7 @@ A 顾客 walks into a shop and buys; a 客户 is a client a company deals with. 
 | text | es | en |
 | --- | --- | --- |
 | 她 今天 要=tiene_que/has_to 见 三 个 重要 的 客户 。 | Hoy va a ver a tres clientes importantes. | She’s meeting three important clients today. |
-| 上 个 [季度/团队/主任] ， 公司 的 业务 增加 了 很 多=muchos/many 。 | El trimestre pasado la empresa tuvo bastante más trabajo. | The company’s business grew quite a bit last quarter. |
+| 上=anterior/last 个 [季度/团队/主任] ， 公司 的 业务 增加 了 很 多=muchos/many 。 | El trimestre pasado la empresa tuvo bastante más trabajo. | The company’s business grew quite a bit last quarter. |
 
 ## rule at-the-meeting
 
@@ -153,7 +153,7 @@ A 顾客 walks into a shop and buys; a 客户 is a client a company deals with. 
 | 学校 下=próximo/next 星期 [召开/发言/配合] 家长 会2 。 | La escuela celebra la junta de padres la semana que viene. | The school is holding a parents’ meeting next week. |
 | 谁 想 第-一 个 发言 ？ | ¿Quién quiere hablar primero? | Who’d like to speak first? |
 | 主任 又 强调 了 一=una/one 次 ： 不要 迟到 。 | El director lo recalcó otra vez: no lleguen tarde. | The director stressed it once more: don’t be late. |
-| 他 的 发言=discurso/speech 只 有=tiene/has 两2 分钟 ， 可是 大家 都 记·住 了 。 | Su intervención duró apenas dos minutos, pero nadie la olvidó. | His speech was only two minutes long, but everyone remembered it. |
+| 他 的 发言=discurso/speech 只2 有=tiene/has 两 分钟 ， 可是 大家 都 记·住=retener/keep 了 。 | Su intervención duró apenas dos minutos, pero nadie la olvidó. | His speech was only two minutes long, but everyone remembered it. |
 
 ## rule in-person
 
@@ -198,7 +198,7 @@ Literally, “to go one step further.” It goes before two-syllable verbs to sa
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| mali | 林 教授 说 ， 这 个 项目 要=necesitar/need 五 个 人=personas/people 一·起 做 。 我 先 说·说 我=mi/my 的 方案 。 | El profesor Lin dijo que este proyecto se hace entre cinco. Les cuento mi propuesta. | Professor Lin says this project has to be done by five people. Let me tell you my proposal. |
+| mali | 林 教授 说 ， 这 个 项目 要=necesitar/need 五 个 人=personas/people 一起 做 。 我 先 说·说 我=mi/my 的 方案 。 | El profesor Lin dijo que este proyecto se hace entre cinco. Les cuento mi propuesta. | Professor Lin says this project has to be done by five people. Let me tell you my proposal. |
 | ali | 你 写 ， 我 拍 ， 小 雨 翻译 ， 大卫 发言 。 行 吗 ？ | Tú escribes, yo filmo, Xiaoyu traduce y David expone. ¿Les parece? | You write, I film, Xiaoyu translates, David presents. OK? |
 | mali | 等·一下 ， 这 才=solo/only 四 个 人=personas/people 。 第 五 个 是=es/is 谁 ？ | Un momento, somos cuatro. ¿Quién es el quinto? | Wait, that’s only four. Who’s the fifth? |
 | ali | 群 里=en/in 有=hay/there_is 一=un/a 个 叫 “ 静 ” 的=que/who 。 他 从来 不 说话 ， 只2 发 微笑 。 | En el grupo hay alguien que se llama «Silencio». Nunca dice nada, solo manda caritas sonrientes. | There’s someone in the chat called “Quiet.” Never says a word, just sends smiley faces. |
@@ -216,7 +216,7 @@ Literally, “to go one step further.” It goes before two-syllable verbs to sa
 | 为了 提高 效率 ， 公司 上午 召开 了 一=un/a 次 会议 ， 题目 是=es/is “ 怎么 少 开会 ” 。 | Para mejorar la eficiencia, la empresa celebró esta mañana una reunión. Tema: cómo tener menos reuniones. | To improve efficiency, the company held a meeting this morning. The topic: how to have fewer meetings. |
 | 主任 先 发言 。 他 强调 ， 高效 的 团队 只2 说 重点 。 他 说·了=completado/completed 四·十 分钟=minutos/minutes 。 | El director habló primero. Recalcó que un equipo eficiente va al grano. Habló cuarenta minutos. | The director spoke first. He stressed that an efficient team sticks to the point. He spoke for forty minutes. |
 | 业务 部门 的 方案 是=es/is ： 大家 站2·着 开会 ， 谁 累 了 谁 就=entonces/then 不 说 了 。 | El área comercial propuso reunirse de pie: el que se canse, se calla. | The business department’s proposal was to hold meetings standing up: whoever gets tired stops talking. |
-| 一=un/a 位 老 职工 问 ：“ 这 些 事 ， 写 一=un/a 封 邮件 不 行 吗 ？ ” | Un empleado veterano preguntó: «¿Y esto no cabía en un correo?». | One longtime staff member asked, “Couldn’t this have been an email?” |
+| 一=un/a 位 老 职工 问 ：“ 这些 事 ， 写 一=un/a 封 邮件 不 行 吗 ？ ” | Un empleado veterano preguntó: «¿Y esto no cabía en un correo?». | One longtime staff member asked, “Couldn’t this have been an email?” |
 | 大家 沉默 了 几=unos/a_few 秒 。 主任 说 ， 这 个 问题 很 重要 ， 下=próximo/next 个 季度 再=luego/then 进一步 讨论 。 | Hubo unos segundos de silencio. El director dijo que era una cuestión importante y que se estudiaría a fondo el próximo trimestre. | There was silence for a few seconds. The director said it was an important question, to be discussed further next quarter. |
 | 下午 ， 秘书 给=a/to 员工 们 发·了=completado/completed 一=un/a 封 邮件 ， 只2 有=hay/there_is 三 句 。 | Por la tarde, la asistente mandó a los empleados un correo con todo. Tenía tres frases. | That afternoon, the assistant emailed the employees a summary. It was three sentences long. |
 
@@ -229,7 +229,7 @@ Literally, “to go one step further.” It goes before two-syllable verbs to sa
 | --- | --- | --- |
 | 林 教授 ： 您 好 ！ 我 向 您 介绍 一下 我们 项目 的 情况 。 | Profesor Lin: le cuento cómo va nuestro proyecto. | Dear Professor Lin, here’s an update on our project. |
 | 方案 已经 写·完 ， 视频 也 拍·好=listo/done 了 。 第-一 个 星期 ， 我们 有=hay/there_is 一=un/a 个 同学 一直 没 说话 。 | La propuesta está escrita y el video, grabado. La primera semana, un compañero no dijo ni una palabra. | The proposal is written and the video is shot. For the first week, one classmate didn’t say a single word. |
-| 第 二 个 星期 ， 我们 发现 ， 每 天 早上 ， 前 一=un/a 天 的 翻译 都 有=hay/there_is 人=gente/people 改·好=listo/done 了 。 | La segunda semana descubrimos que, cada mañana, alguien ya había corregido la traducción del día anterior. | In the second week, we discovered that every morning, someone had already corrected the previous day’s translation. |
-| 改 的 时间 都 是=es/is 半夜 三 点 。 每 次 都 只2 留下 一=un/a 个 微笑 。 | Siempre a las tres de la madrugada. Y siempre dejaba solo una carita sonriente. | Always at three in the morning. And each time, all that was left was a smiley face. |
+| 第 二 个 星期 ， 我们 发现 ， 每 天 早上 ， 前=anterior/previous 一=un/a 天 的 翻译 都 有=hay/there_is 人=gente/people 改=modificar/revise·好=listo/done 了 。 | La segunda semana descubrimos que, cada mañana, alguien ya había corregido la traducción del día anterior. | In the second week, we discovered that every morning, someone had already corrected the previous day’s translation. |
+| 改=modificar/revise 的 时间 都 是=es/is 半夜 三 点 。 每 次 都 只2 留下 一=un/a 个 微笑 。 | Siempre a las tres de la madrugada. Y siempre dejaba solo una carita sonriente. | Always at three in the morning. And each time, all that was left was a smiley face. |
 | 上=pasado/last 个 周末 ， 我们 终于 见·到=lograr/manage 了 他 。 他 很 害羞 ， 可是 工作 效率 比 我们 四 个 人=personas/people 都 高 。 | El fin de semana pasado por fin lo conocimos. Es muy tímido, pero rinde más que nosotros cuatro juntos. | Last weekend we finally met him. He’s very shy, but he gets more done than the four of us. |
-| 有=hay/there_is 的 人=personas/people 善于 发言 ， 有=hay/there_is 的 人=personas/people 善于 做 事 。 一=un/a 个 好 团队 都 需要 。 | Hay a quien se le da bien hablar y a quien se le da bien hacer. Un buen equipo necesita a los dos. | Some people are good at talking, and some are good at doing. A good team needs both. |
+| 有的 人=personas/people 善于 发言 ， 有的 人=personas/people 善于 做 事 。 一=un/a 个 好 团队 都 需要 。 | Hay a quien se le da bien hablar y a quien se le da bien hacer. Un buen equipo necesita a los dos. | Some people are good at talking, and some are good at doing. A good team needs both. |

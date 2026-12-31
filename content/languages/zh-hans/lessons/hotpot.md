@@ -76,7 +76,7 @@ First you 切, cut, and then you cook: 煮, in water; 炸, in lots of oil; 炒, 
 
 | text | es | en |
 | --- | --- | --- |
-| 鸡蛋 [煮/炒/炸] 三 分钟 就 行 ， 水 开 以后 再=luego/then 放 。 | El huevo se hierve tres minutos y listo; échalo cuando hierva el agua. | Boil the egg for just three minutes. Put it in once the water’s boiling. |
+| 鸡蛋 [煮/炒/炸] 三 分钟 就 行 ， 水 开=hervir/boil 以后 再=luego/then 放 。 | El huevo se hierve tres minutos y listo; échalo cuando hierva el agua. | Boil the egg for just three minutes. Put it in once the water’s boiling. |
 | 昨天 剩·下=abajo/down 的 米饭 ， 今天 可以 做 炒 饭 。 | Con el arroz que sobró ayer hoy se puede hacer arroz frito. | We can make fried rice today with yesterday’s leftover rice. |
 | 医生 让=pedir/ask 他 少 吃 [炸/煮/切] 的 东西 。 | El médico le dijo que comiera menos cosas fritas. | The doctor told him to eat less deep-fried food. |
 | 肉 要=hay_que/have_to 切 得 小 一点儿=un_poco/a_bit ， 一=en_cuanto/as_soon_as 煮 就 熟 。 | Hay que cortar la carne en trozos chicos: así se cuece enseguida. | Cut the meat into small pieces, and it’ll cook in no time. |
@@ -96,8 +96,8 @@ First you 切, cut, and then you cook: 煮, in water; 炸, in lots of oil; 炒, 
 
 | text | es | en |
 | --- | --- | --- |
-| 孩子 不 爱 吃 [蔬菜/巧克力/饼干] ， 妈妈 就 把 菜 包·在=en/at 饺子 里=en/in 。 | Como al niño no le gustan las verduras, su mamá las mete en las empanadillas. | The kid doesn’t like vegetables, so his mom hides them in the dumplings. |
-| 土豆 做 法 真 多=muchos/many ， 炒 、 炸 、 煮 都 好吃 。 | La papa se hace de muchas maneras: salteada, frita o hervida, siempre es rica. | There are so many ways to cook potatoes. Stir-fried, deep-fried or boiled, they’re always good. |
+| 孩子 不 爱 吃 [蔬菜/巧克力/饼干] ， 妈妈 就 把 菜 包=envolver/wrap·在=en/at 饺子 里=en/in 。 | Como al niño no le gustan las verduras, su mamá las mete en las empanadillas. | The kid doesn’t like vegetables, so his mom hides them in the dumplings. |
+| 土豆 做法 真 多=muchos/many ， 炒 、 炸 、 煮 都 好吃 。 | La papa se hace de muchas maneras: salteada, frita o hervida, siempre es rica. | There are so many ways to cook potatoes. Stir-fried, deep-fried or boiled, they’re always good. |
 | 她 做 得 最 好 的 菜 是=es/is 番茄 牛肉 汤 。 | El platillo que mejor le sale es la sopa de res con jitomate. | The dish she makes best is tomato beef soup. |
 | 我 买·了=completado/completed 两 块=trozo/piece 豆腐 ， 晚上 做 汤 。 | Compré dos trozos de tofu para la sopa de la noche. | I bought two pieces of tofu for soup tonight. |
 
@@ -240,7 +240,7 @@ After 得 you can also put a set phrase: 吃得满头大汗, “eat until you’
 | waiter | 您 好 ， 几=qué/what 位 ？ 锅 要 辣 的 还是=o/or 不 辣 的 ？ | Buenas noches, ¿cuántos son? ¿La olla la quieren picante o sin picante? | Good evening. How many of you are there? Would you like the broth spicy or mild? |
 | dawei | 我 要 最 辣 的 ！ | ¡Yo la quiero lo más picante posible! | I want the spiciest you’ve got! |
 | ali | 我 一点儿=un_poco/a_bit 辣 都=ni/even 不 能=puedo/can 吃 。 | Yo no aguanto nada de picante. | I can’t eat spicy food at all. |
-| waiter | 那=entonces/then 来 一=un/a 个 一半 一半 的 吧 ： 这 边 浓 汤 辣 锅 ， 那 边 番茄 锅 。 | Entonces les conviene mitad y mitad: de este lado, caldo fuerte y picante; del otro, de jitomate. | Then how about half and half? Rich spicy broth on this side, tomato on that side. |
+| waiter | 那=entonces/then 来 一=un/a 个 一半 一半 的 吧 ： 这边 浓 汤 辣 锅 ， 那边 番茄 锅 。 | Entonces les conviene mitad y mitad: de este lado, caldo fuerte y picante; del otro, de jitomate. | Then how about half and half? Rich spicy broth on this side, tomato on that side. |
 | ali | 太 好 了 。 再 要 一=un/a 盘 羊 肉 、 一=un/a 盘 土豆 和 两 块=trozo/piece 豆腐 。 | Perfecto. También un plato de cordero, uno de papa y dos trozos de tofu. | Perfect. We’ll also have a plate of lamb, a plate of potatoes and two pieces of tofu. |
 | dawei | 海鲜 呢 ？ 蔬菜 呢 ？ 要 吃 就 吃·好=listo/done ！ 这个 、 这个 ， 再 加 这个 ！ | ¿Y mariscos? ¿Y verduras? ¡Si vamos a comer, comamos bien! Esto, esto… ¡y esto! | What about seafood? And vegetables? If we’re going to eat, let’s eat! This, this… and this! |
 | waiter | 两 位 ， 我 觉得 够 了 。 咱们 店 的 盆 比 他=su/his 的 头 大 。 | Señores, yo creo que con eso basta. Nuestros platones son más grandes que la cabeza de él. | Gentlemen, I think that’s enough. Our bowls are bigger than his head. |
@@ -252,11 +252,11 @@ After 得 you can also put a set phrase: 吃得满头大汗, “eat until you’
 
 | text | es | en |
 | --- | --- | --- |
-| 中国 人 爱 吃 火锅 ， 不过 各 地2=lugar/place 的 口味 很 不 一样 。 | A los chinos les encanta el hotpot, pero en cada lugar tiene un sabor muy distinto. | Chinese people love hotpot, but the flavor varies a lot from place to place. |
+| 中国 人 爱 吃 火锅 ， 不过 各地 的 口味 很 不 一样 。 | A los chinos les encanta el hotpot, pero en cada lugar tiene un sabor muy distinto. | Chinese people love hotpot, but the flavor varies a lot from place to place. |
 | 成都 的 火锅 又 香 又 辣 ， 汤 是=es/is 红色 的 ， 越 煮 味道 越 浓 。 | El de Chengdu es aromático y picante; el caldo es rojo y, mientras más hierve, más fuerte sabe. | Chengdu hotpot is fragrant and spicy. The broth is red, and the longer it boils, the stronger it gets. |
 | 老 北京 的 火锅 汤 很 淡 ， 几乎 只2 是=es/is 水 ， 吃 的 是=es/is 羊 肉 的 鲜 味 。 | El del viejo Beijing lleva un caldo muy suave, casi agua sola: lo que se disfruta es el sabor del cordero. | Old Beijing hotpot has a very light broth, not much more than water. It’s all about the taste of the lamb. |
 | 南方 海 边 的 城市 ， 锅 里=en/in 放 的 常常 是=es/is 刚 从 船 上=en/on 拿 下来 的 海鲜 。 | En las ciudades costeras del sur, lo que se echa a la olla suelen ser mariscos recién bajados del barco. | In the southern cities by the sea, what goes in the pot is often seafood straight off the boat. |
-| 不管 是=es/is 哪 一=un/a 种 ， 最 重要 的 都 不 是=es/is 菜 ， 而 是=es/is 坐·在=en/at 旁边 的 人 。 | Sea el que sea, lo más importante no es la comida, sino quién se sienta a tu lado. | Whichever kind you choose, the most important thing isn’t the food. It’s who’s sitting next to you. |
+| 不管 是=es/is 哪 一=un/a 种 ， 最 重要 的 都 不 是=es/is 菜 ， 而 是=es/is 坐=sentarse/sit·在=en/at 旁边 的 人 。 | Sea el que sea, lo más importante no es la comida, sino quién se sienta a tu lado. | Whichever kind you choose, the most important thing isn’t the food. It’s who’s sitting next to you. |
 
 ## text hotpot-for-one
 
@@ -268,6 +268,6 @@ After 得 you can also put a set phrase: 吃得满头大汗, “eat until you’
 | 在=en/at 中国 ， 很 多=muchos/many 人=gente/people 觉得 ， 一=un/a 个 人=personas/people 去 吃 火锅 有点儿 奇怪 。 | En China, a mucha gente le parece un poco raro ir sola a comer hotpot. | In China, many people think it’s a bit strange to go out for hotpot alone. |
 | 去年 冬天 ， 一=un/a 位 年轻 的 护士 下=terminar/finish 了 夜 班=turno/shift ， 走·进 一=un/a 家=unidad/unit 二·十·四 小时 的 火锅 店 。 | El invierno pasado, una enfermera joven salió del turno de noche y entró a un restaurante de hotpot abierto las veinticuatro horas. | Last winter, a young nurse finished her night shift and walked into a hotpot restaurant that was open 24 hours. |
 | 她 点2·了=completado/completed 一=un/a 盘 蔬菜 、 一=un/a 盘 肉 ， 低·着 头 看 手机 。 | Pidió un plato de verduras y uno de carne, y se puso a ver el celular con la cabeza baja. | She ordered a plate of vegetables and a plate of meat, then sat with her head down, looking at her phone. |
-| 过2·了=completado/completed 一会儿 ， 她 抬·起 头 ， 发现 对面 坐·着 一=un/a 只 大熊猫 ， 当然 ， 是=es/is 假2 的 。 | Al rato levantó la cabeza y vio que enfrente estaba sentado un panda. De peluche, claro. | After a while, she looked up and saw a panda sitting across from her. Not a real one, of course. |
+| 过2·了=completado/completed 一会儿 ， 她 抬·起=hacia_arriba/up 头 ， 发现 对面 坐=sentarse/sit·着 一=un/a 只 大熊猫 ， 当然 ， 是=es/is 假2 的 。 | Al rato levantó la cabeza y vio que enfrente estaba sentado un panda. De peluche, claro. | After a while, she looked up and saw a panda sitting across from her. Not a real one, of course. |
 | 它 前面 有=hay/there_is 一=un/a 个 碗 、 一=un/a 双 筷子 ， 还 有=hay/there_is 一=un/a 张2 卡 ： “ 我 也 是=soy/am 一=un/a 个 人=personas/people ， 一起 吃 吧 。 ” | Tenía enfrente un plato, unos palillos y una tarjeta: «Yo también vengo solo. ¿Comemos juntos?». | In front of it were a bowl, a pair of chopsticks and a card: “I’m on my own too. Let’s eat together.” |
 | 她 笑 了 ， 给=a/to 它 切·了=completado/completed 一=un/a 块=trozo/piece 豆腐 。 后来 她 常 来 ， 每 次 都 说 ： “ 两 位 。 ” | Ella se rio y le partió un trozo de tofu. Desde entonces va seguido, y siempre dice: «Somos dos». | She laughed and cut it a piece of tofu. She comes often now, and she always says, “Table for two.” |

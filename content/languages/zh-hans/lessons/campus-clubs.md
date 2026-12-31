@@ -58,8 +58,8 @@ In China nearly all college students live on campus, four or more to a room. 丰
 
 | text | es | en |
 | --- | --- | --- |
-| [宿舍/实验室/书架] 晚上 十·一 点 关 灯 。 | En la residencia se apaga la luz a las once de la noche. | Lights go out in the dorm at eleven. |
-| 大学 生活 丰富多彩 ， 除了 学习 ， 还=además/also 有=hay/there_is 很 多=muchos/many 活动 。 | La vida universitaria es muy variada: además de estudiar, hay muchas actividades. | College life is rich and varied. Besides studying, there’s plenty going on. |
+| [宿舍/实验室/书架] 晚上 十·一 点 关=apagar/turn_off 灯 。 | En la residencia se apaga la luz a las once de la noche. | Lights go out in the dorm at eleven. |
+| 大学 生活 丰富多彩 ， 除了=además_de/besides 学习 ， 还=además/also 有=hay/there_is 很 多=muchos/many 活动 。 | La vida universitaria es muy variada: además de estudiar, hay muchas actividades. | College life is rich and varied. Besides studying, there’s plenty going on. |
 | 我们 宿舍 有=tiene/has 四 个 人=personas/people ， 口味 完全 不 一样 。 | En nuestro cuarto somos cuatro, con gustos totalmente distintos. | There are four of us in our dorm room, with completely different tastes. |
 
 ## rule all-together-now
@@ -80,7 +80,7 @@ In China nearly all college students live on campus, four or more to a room. 丰
 | 明天 早上 七 点 ， 大家 在=en/at 学校 门口 [集合/发起/提交] 。 | Mañana nos juntamos a las siete en la entrada de la escuela. | Tomorrow we’re all meeting at the school gate at seven. |
 | 他 性格 安静 ， 不 太 喜欢 集体 活动 。 | Es callado y no le gustan mucho las actividades de grupo. | He’s quiet and doesn’t much like group activities. |
 | 这 次 活动 是=énfasis/emphasis 几=unos/a_few 个 学生 [发起/及格/熬夜] 的=énfasis/emphasis 。 | Esta actividad la organizaron unos estudiantes. | This event was started by a few students. |
-| 学校 的 集体 活动 丰富多彩 ， 最 受 欢迎 的 是=es/is 包 饺子 。 | Las actividades grupales de la escuela son muy variadas; la más popular es hacer dumplings. | The school’s group activities are rich and varied; the most popular one is making dumplings. |
+| 学校 的 集体 活动 丰富多彩 ， 最 受 欢迎 的 是=es/is 包=envolver/wrap 饺子 。 | Las actividades grupales de la escuela son muy variadas; la más popular es hacer dumplings. | The school’s group activities are rich and varied; the most popular one is making dumplings. |
 
 ## rule what-you-can-do
 
@@ -209,7 +209,7 @@ Besides waiting, 等 is a class or grade: 一等奖, first prize. 组 counts set
 
 | text | es | en |
 | --- | --- | --- |
-| 她=su/her 的 照片 得3 了 二 [等/组/届] 奖 。 | Su foto ganó el segundo premio. | Her photo won second prize. |
+| 她=su/her 的 照片 得3 了 二 [等/组/届]=clase/class 奖 。 | Su foto ganó el segundo premio. | Her photo won second prize. |
 | 我们 三 个 人=personas/people 组 了 一=un/a 个 队 ， 名字 叫 “ 差不多 ” 。 | Entre los tres formamos un equipo que se llama «Más o Menos». | The three of us formed a team called “More or Less.” |
 | 这 组 照片 拍 的 是=es/is 宿舍 里=en/in 的 猫 。 | Esta serie de fotos es del gato de la residencia. | This set of photos is of the cat in the dorm. |
 
@@ -241,9 +241,9 @@ It paints a scene where everyone’s doing something different: 唱的唱，跳�
 | ali | 玛丽 ， 你 报名 参加 哪个 小组 了 ？ | María, ¿a qué club te inscribiste? | María, which club did you sign up for? |
 | mali | “ 胆小 的 人=personas/people 学 演讲 ” 小组 。 我 跟 很 多=muchos/many 人=gente/people 说话 就 紧张 。 | Al de «Oratoria para miedosos». Me pongo nerviosa cuando hablo ante mucha gente. | “Public Speaking for the Timid.” I get nervous talking to lots of people. |
 | ali | 第-一 次 活动 怎么样 ？ | ¿Y qué tal la primera reunión? | How was the first meeting? |
-| mali | 很 安静 。 我们 十·二 个 人=personas/people 坐·了=completado/completed 一=un/a 个 小时 ， 没有=no_hay/there_isn’t 人=gente/people 敢 先 说 。 | Muy callada. Estuvimos una hora sentados, los doce, y nadie se atrevió a hablar primero. | Very quiet. The twelve of us sat there for an hour, and no one dared speak first. |
+| mali | 很 安静 。 我们 十·二 个 人=personas/people 坐=sentarse/sit·了=completado/completed 一=un/a 个 小时 ， 没有=no_hay/there_isn’t 人=gente/people 敢 先 说 。 | Muy callada. Estuvimos una hora sentados, los doce, y nadie se atrevió a hablar primero. | Very quiet. The twelve of us sat there for an hour, and no one dared speak first. |
 | ali | 老师 呢 ？ | ¿Y el maestro? | What about the teacher? |
-| mali | 没有=no_hay/there_isn’t 老师 。 发起 这个 小组 的 同学 在 门 外面 ， 不 敢 进来 。 | No hay maestro. El que tuvo la idea del club estaba afuera y no se atrevía a entrar. | There isn’t one. The student who started the club was outside the door, too scared to come in. |
+| mali | 没有=no_hay/there_isn’t 老师 。 发起 这个 小组 的 同学 在=en/in 门 外面 ， 不 敢 进来 。 | No hay maestro. El que tuvo la idea del club estaba afuera y no se atrevía a entrar. | There isn’t one. The student who started the club was outside the door, too scared to come in. |
 | ali | 那=entonces/then 你们 下=próximo/next 次 还 集合 吗 ？ | ¿Y se van a volver a juntar? | So are you meeting again? |
 | mali | 当然 ！ 最后 我 大胆 地 说·了=completado/completed 一=un/a 句 “ 下=próximo/next 周 见 ” ， 大家 都 说 我 很 有=tiene/has 勇气 。 | ¡Claro! Al final me atreví a decir «nos vemos la próxima semana» y todos dijeron que soy muy valiente. | Of course! At the end, I boldly said, “See you next week,” and everyone told me how brave I was. |
 
@@ -267,9 +267,9 @@ It paints a scene where everyone’s doing something different: 唱的唱，跳�
 
 | text | es | en |
 | --- | --- | --- |
-| 我 念 大学 时 ， 有=hay/there_is 一=un/a 次 物理 考试 得3·了=completado/completed 五·十·九 分 ， 差 一 分 及格 。 | En la universidad saqué una vez 59 en física: me faltó un punto para pasar. | In college, I once got 59 on a physics exam, one point short of a pass. |
-| 我 去 找 教授 ：“ 您 能=puede/can 不 能=puede/can 再 看看 我=mi/my 的 试卷 ？ 只2 差 一 分 ！ ” | Fui a ver al profesor: «¿Podría revisar otra vez mi examen? ¡Me falta un solo punto!». | I went to see my professor. “Could you look at my paper again? I’m only one point short!” |
-| 教授 看·了=completado/completed 半天 ， 说 ：“ 你 想=quieres/want_to 借 一 分 ？ 可以 ， 但是 下=próximo/next 次 要=hay_que/have_to 还2 我 十 分 。 ” | Lo miró un buen rato y dijo: «¿Quieres que te preste un punto? Está bien, pero la próxima vez me devuelves diez». | He studied it for a long time and said, “You want to borrow a point? Fine, but next time you’ll pay me back ten.” |
-| 我 答应 了 。 为了 还2 那 十 分 ， 我 学·会 了 提问 ， 学·会 了 自己 做 实验 。 | Acepté. Por pagar esos diez puntos aprendí a preguntar y a hacer experimentos yo solo. | I agreed. To pay back those ten points, I learned to ask questions and to do experiments on my own. |
-| 期末 考试 ， 我 得3·了=completado/completed 九·十·一 分 。 教授 在 试卷 上=en/on 写·了=completado/completed 三 个 字 ：“ 还2 多=más/more 了 。 ” | En el final saqué 91. El profesor escribió en mi examen: «Pagaste de más». | On the final, I got 91. On my paper the professor had written, “You’ve overpaid.” |
-| 现在 我 自己 也 是=soy/am 物理 老师 。 我 手 里=en/in ， 也 有=hay/there_is 几=unos/a_few 个 学生 借 走 的 “ 一 分 ” 。 | Ahora yo también doy física, y también tengo alumnos que me deben «un punto». | Now I teach physics too, and I have a few students of my own who’ve borrowed “one point.” |
+| 我 念 大学 时 ， 有=hay/there_is 一=un/a 次 物理 考试 得3·了=completado/completed 五·十·九 分=puntos/points ， 差=faltar/lack 一 分=puntos/points 及格 。 | En la universidad saqué una vez 59 en física: me faltó un punto para pasar. | In college, I once got 59 on a physics exam, one point short of a pass. |
+| 我 去 找 教授 ：“ 您 能=puede/can 不 能=puede/can 再 看看 我=mi/my 的 试卷 ？ 只2 差=faltar/lack 一 分=puntos/points ！ ” | Fui a ver al profesor: «¿Podría revisar otra vez mi examen? ¡Me falta un solo punto!». | I went to see my professor. “Could you look at my paper again? I’m only one point short!” |
+| 教授 看·了=completado/completed 半天 ， 说 ：“ 你 想=quieres/want_to 借 一 分=puntos/points ？ 可以 ， 但是 下=próximo/next 次 要=hay_que/have_to 还2 我 十 分=puntos/points 。 ” | Lo miró un buen rato y dijo: «¿Quieres que te preste un punto? Está bien, pero la próxima vez me devuelves diez». | He studied it for a long time and said, “You want to borrow a point? Fine, but next time you’ll pay me back ten.” |
+| 我 答应 了 。 为了 还2 那 十 分=puntos/points ， 我 学·会 了 提问 ， 学·会 了 自己 做 实验 。 | Acepté. Por pagar esos diez puntos aprendí a preguntar y a hacer experimentos yo solo. | I agreed. To pay back those ten points, I learned to ask questions and to do experiments on my own. |
+| 期末 考试 ， 我 得3·了=completado/completed 九·十·一 分=puntos/points 。 教授 在=en/in 试卷 上=en/on 写·了=completado/completed 三 个 字 ：“ 还2 多=más/more 了 。 ” | En el final saqué 91. El profesor escribió en mi examen: «Pagaste de más». | On the final, I got 91. On my paper the professor had written, “You’ve overpaid.” |
+| 现在 我 自己 也 是=soy/am 物理 老师 。 我 手 里=en/in ， 也 有=hay/there_is 几=unos/a_few 个 学生 借 走=lejos/away 的 “ 一 分=puntos/points ” 。 | Ahora yo también doy física, y también tengo alumnos que me deben «un punto». | Now I teach physics too, and I have a few students of my own who’ve borrowed “one point.” |

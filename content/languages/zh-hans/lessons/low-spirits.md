@@ -80,7 +80,7 @@ review:
 | --- | --- | --- |
 | 爷爷 很 [乐观/消极/痛苦] ， 住院 的 时候 还 给=a/to 护士 讲 笑话 。 | El abuelo es muy optimista: hasta internado les cuenta chistes a las enfermeras. | Grandpa is an optimist. Even in the hospital, he tells the nurses jokes. |
 | 失败 一=un/a 次 就 放弃 ， 太 消极 了 。 | Rendirse al primer fracaso es demasiado negativo. | Giving up after one failure is too negative. |
-| 同样 下雨 ， 消极 的 人=personas/people 看·见 云 ， 乐观 的 人=personas/people 看·见 花2 。 | Llueve igual para todos: el pesimista ve nubes y el optimista ve flores. | It’s the same rain: the pessimist sees clouds and the optimist sees flowers. |
+| 同样 下雨 ， 消极 的 人=personas/people 看见 云 ， 乐观 的 人=personas/people 看见 花2 。 | Llueve igual para todos: el pesimista ve nubes y el optimista ve flores. | It’s the same rain: the pessimist sees clouds and the optimist sees flowers. |
 
 ## rule calm-and-balance
 
@@ -117,8 +117,8 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 她 哭 了 ， 我 不 知道 怎么 [安慰/诊断/绕] 她 。 | Se puso a llorar y yo no sabía cómo consolarla. | She was crying, and I didn’t know how to comfort her. |
-| 猫 走 过来 ， 坐·在=en/at 我 旁边 ， 像 在=está/is 安慰 我 。 | La gata se me acercó y se sentó a mi lado, como consolándome. | The cat came over and sat beside me, as if to comfort me. |
-| 听说 你 没=no_tener/not_have 事 ， 我=mi/my 心里 就 安慰=aliviado/relieved 多=más/more 了 。 | Me enteré de que estás bien y ya me siento más tranquilo. | I heard you’re okay, and that’s a real comfort to me. |
+| 猫 走 过来 ， 坐=sentarse/sit·在=en/at 我 旁边 ， 像 在=está/is 安慰 我 。 | La gata se me acercó y se sentó a mi lado, como consolándome. | The cat came over and sat beside me, as if to comfort me. |
+| 听说 你 没事 ， 我=mi/my 心里 就 安慰=aliviado/relieved 多=más/more 了 。 | Me enteré de que estás bien y ya me siento más tranquilo. | I heard you’re okay, and that’s a real comfort to me. |
 
 ## rule not-saying-it
 
@@ -138,7 +138,7 @@ review:
 | 他 [忍/扶/伸] 着 疼 ， 走·到=hasta/to 了 医院 。 | Aguantándose el dolor, llegó a pie al hospital. | He walked to the hospital, bearing the pain. |
 | 听·完 他 唱 的 歌 ， 大家 沉默·了=completado/completed 几=unos/a_few 秒 。 | Cuando terminó de cantar, todos se quedaron callados unos segundos. | When he finished singing, everyone was silent for a few seconds. |
 | 地铁 里=en/in ， 人 人 都 低头 看 手机 。 | En el metro todos van con la cabeza agachada mirando el celular. | On the subway, everyone has their head down over their phone. |
-| 我 忍 不 住 笑 了 出来 。 | No me aguanté la risa. | I couldn’t help laughing out loud. |
+| 我 忍 不 住=retener/keep 笑 了 出来 。 | No me aguanté la risa. | I couldn’t help laughing out loud. |
 
 ## rule grumbling
 
@@ -247,7 +247,7 @@ Repeat the verb around 什么 to scold or say “enough!”: 哭什么哭, 笑�
 | text | es | en |
 | --- | --- | --- |
 | 笑 什么 笑 ？ 你 也 摔·过 ！ | ¿De qué te ríes? ¡Tú también te has caído! | What are you laughing at? You’ve fallen over too! |
-| 急 什么 急 ， 电影 八 点 才 开始 。 | ¿Cuál es la prisa? La película empieza hasta las ocho. | What’s the rush? The movie doesn’t start until eight. |
+| 急=apurarse/hurry 什么 急=apurarse/hurry ， 电影 八 点 才 开始 。 | ¿Cuál es la prisa? La película empieza hasta las ocho. | What’s the rush? The movie doesn’t start until eight. |
 
 ## dialogue the-worst-day-contest
 
@@ -257,9 +257,9 @@ Repeat the verb around 什么 to scold or say “enough!”: 哭什么哭, 笑�
 | who | text | es | en |
 | --- | --- | --- | --- |
 | liming | 今天 太 痛苦 了 ！ 我 把 一=un/a 杯 咖啡 都 倒·在=en/at 了 老板 的 电脑 上=en/on 。 | ¡Qué día tan horrible! Le tiré un café entero a la computadora del jefe. | What a miserable day! I spilled a whole cup of coffee on my boss’s computer. |
-| dawei | 那=entonces/then 不 算 什么 。 我 断·了=completado/completed 一 根 手指 ， 吃 饭 时 连 碗 都 拿 不 住 。 | Eso no es nada. Yo tengo un dedo roto y al comer no puedo ni sostener el tazón. | That’s nothing. I’ve got a broken finger, and I can’t even hold my bowl at dinner. |
+| dawei | 那=entonces/then 不 算=contar_como/count 什么 。 我 断·了=completado/completed 一 根 手指 ， 吃 饭 时 连 碗 都 拿 不 住=retener/keep 。 | Eso no es nada. Yo tengo un dedo roto y al comer no puedo ni sostener el tazón. | That’s nothing. I’ve got a broken finger, and I can’t even hold my bowl at dinner. |
 | liming | 老板 没 生气 ， 他 沉默·了=completado/completed 五 分钟=minutos/minutes 。 你 知道 五 分钟=minutos/minutes 有=tiene/has 多=cuánto/how 长 吗 ？ | El jefe no se enojó: se quedó callado cinco minutos. ¿Sabes cuánto duran cinco minutos? | My boss didn’t get angry. He was silent for five minutes. Do you know how long five minutes is? |
-| dawei | 今天 我 忍·着 疼 洗·了=completado/completed 一 百 个 杯子 ， 最后 摔·了=completado/completed 一=un/a 个 ， 是=es/is 经理 最 喜欢 的 那 个 。 | Hoy lavé cien tazas aguantándome el dolor, y al final rompí una: la favorita del gerente. | Today I washed a hundred cups through the pain, and dropped the last one. It was the manager’s favorite. |
+| dawei | 今天 我 忍·着 疼 洗·了=completado/completed 一 百 个 杯子 ， 最后 摔=romper_al_caer/drop·了=completado/completed 一=un/a 个 ， 是=es/is 经理 最 喜欢 的 那 个 。 | Hoy lavé cien tazas aguantándome el dolor, y al final rompí una: la favorita del gerente. | Today I washed a hundred cups through the pain, and dropped the last one. It was the manager’s favorite. |
 | liming | 你 赢 了 。 | Ganaste. | You win. |
 | zhang | 抱怨 什么 抱怨 ！ 从前 我们 冬天 没有=no_tener/not_have 热 水 ， 夏天 没有=no_tener/not_have 空调 …… | ¡Ya basta de quejas! Antes no teníamos agua caliente en invierno ni aire acondicionado en verano… | Enough complaining! In my day, we had no hot water in winter and no air conditioning in summer… |
 | liming | 爷爷 ， 您 现在 就 在=está/is 抱怨 。 | Abuelo, usted también se está quejando. | Grandpa, you’re complaining right now. |
@@ -275,7 +275,7 @@ Repeat the verb around 什么 to scold or say “enough!”: 哭什么哭, 笑�
 | 小 雨 ， 你 好 。 我 换·了=completado/completed 工作 ， 搬·到=hasta/to 了 新 的 城市 ， 一=un/a 个 朋友 也=ni/even 没有=no_tener/not_have 。 | Hola, Xiaoyu. Cambié de trabajo, me mudé a otra ciudad y no tengo ni un amigo. | Dear Xiaoyu: I’ve changed jobs and moved to a new city, and I don’t have a single friend. |
 | 每 天 下班 回·到=hasta/to 家=casa/home ， 我 没有=no_tener/not_have 精力 做 任何 事 ， 情绪 也 越来越 差 。 我 是=soy/am 不 是=es/is 太 弱 了 ？ | Al volver del trabajo no me quedan fuerzas para nada y cada vez me siento peor. ¿Seré demasiado débil? | When I get home from work, I have no energy for anything, and I feel worse and worse. Am I just too weak? |
 | 你 好 ！ 你 不 弱 ， 你 累 了 。 换 工作 、 搬家 、 离开 朋友 ， 三 件=unidad/unit 大 事 ， 你 一=un/a 个 月 就 做 完 了 。 | ¡Hola! No eres débil, estás cansado. Cambiar de trabajo, mudarte y dejar a tus amigos: tres cosas enormes, y las hiciste en un mes. | Hello! You’re not weak. You’re tired. A new job, a new home, leaving your friends: three huge things, and you did them all in a month. |
-| 先 从 小 事 开始 ： 每 天 出去 走 二·十 分钟=minutos/minutes ， 一=un/a 个 星期 给=a/to 老 朋友 打 一=un/a 次 电话 。 | Empieza por lo pequeño: sal a caminar veinte minutos al día y llama a un viejo amigo una vez por semana. | Start small: go out for a twenty-minute walk every day, and call an old friend once a week. |
+| 先 从 小 事 开始 ： 每 天 出去 走 二·十 分钟=minutos/minutes ， 一=un/a 个 星期 给=a/to 老 朋友 打=hacer/make 一=un/a 次 电话 。 | Empieza por lo pequeño: sal a caminar veinte minutos al día y llama a un viejo amigo una vez por semana. | Start small: go out for a twenty-minute walk every day, and call an old friend once a week. |
 | 要是 情绪 一直 不 好 ， 别 一=un/a 个 人=personas/people 忍·着 ， 去 看 心理 医生 。 看 心理 医生 跟 看 感冒 一样 正常 。 | Si sigues mal, no te lo aguantes solo: ve con un psicólogo. Es tan normal como ir al médico por un catarro. | If your mood doesn’t lift, don’t bear it alone. See a therapist. It’s as normal as seeing a doctor for a cold. |
 | 还=además/also 有=hay/there_is ， 你 不 是=es/is 一=un/a 个 朋友 也=ni/even 没有=no_tener/not_have ： 你 刚 给=a/to 我 写·了=completado/completed 信 。 | Y otra cosa: no es verdad que no tengas ni un amigo. Acabas de escribirme a mí. | One more thing: it’s not true that you don’t have a single friend. You’ve just written to me. |
 
@@ -286,7 +286,7 @@ Repeat the verb around 什么 to scold or say “enough!”: 哭什么哭, 笑�
 
 | text | es | en |
 | --- | --- | --- |
-| 我们 公司 想=pensar/think·出 了 一=un/a 个 新 办法 ： 周 三 禁止 抱怨 ， 谁 抱怨 ， 谁 交 一=un/a 块 钱 。 | En la empresa se nos ocurrió algo nuevo: los miércoles está prohibido quejarse, y quien se queje paga un yuan. | Our company came up with something new: no complaining on Wednesdays, and anyone who does pays one yuan. |
+| 我们 公司 想=pensar/think·出=lograr/manage 了 一=un/a 个 新 办法 ： 周 三 禁止 抱怨 ， 谁 抱怨 ， 谁 交 一=un/a 块 钱 。 | En la empresa se nos ocurrió algo nuevo: los miércoles está prohibido quejarse, y quien se queje paga un yuan. | Our company came up with something new: no complaining on Wednesdays, and anyone who does pays one yuan. |
 | 第-一 个 周 三 ， 到=hasta/to 中午 ， 盒子 里=en/in 就 有=hay/there_is 了 五·十·七 块 。 | El primer miércoles, a mediodía, ya había cincuenta y siete yuanes en la caja. | By noon on the first Wednesday, there were fifty-seven yuan in the box. |
 | 有=hay/there_is 人=gente/people 抱怨 电梯 慢 ， 有=hay/there_is 人=gente/people 抱怨 天气 怪 ， 有=había/there_was 人=gente/people 抱怨 不 能 抱怨 。 | Uno se quejó del elevador lento, otro del clima raro y otro de que no dejaran quejarse. | Someone complained about the slow elevator, someone about the odd weather, and someone about not being allowed to complain. |
 | 下午 ， 经理 低头 看·了=completado/completed 看 盒子 ， 说 ：“ 里面 有=hay/there_is 二·十 块 是=es/is 我=mi/my 的 。 ” | En la tarde, el gerente bajó la cabeza, miró la caja y dijo: «Veinte de esos son míos». | In the afternoon, the manager looked down into the box and said, “Twenty of those are mine.” |

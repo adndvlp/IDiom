@@ -82,7 +82,7 @@ Con 占 se dice qué parte ocupa algo en el total: 占一半. 将近 deja la cif
 | --- | --- | --- |
 | 你 去·过 中国 哪些 省份 ？ | ¿Qué provincias de China conoces? | Which provinces of China have you been to? |
 | 西安 是=es/is 省会 ， 不 是=es/is 首都 。 | Xi’an es capital de provincia, no del país. | Xi’an is a provincial capital, not the national one. |
-| 这个 [区域/人口/中期] 不 能=puede/can 停 车 。 | En esta zona no se puede estacionar. | You can’t park in this area. |
+| 这个 [区域/人口/中期] 不 能=puede/can 停车 。 | En esta zona no se puede estacionar. | You can’t park in this area. |
 | 市 中心 的 房租 最 贵 。 | Las rentas más caras son las del centro. | Rents are highest downtown. |
 
 ## rule all-together
@@ -123,7 +123,7 @@ A 相似 lo une 跟 o 与: 跟……相似. 排列 pide un criterio: 按人口�
 | text | es | en |
 | --- | --- | --- |
 | 这 两 个 汉字 很 [相似/众多/中心] ， 容易 写·错 。 | Estos dos caracteres se parecen mucho y es fácil confundirlos. | These two characters are so similar that it’s easy to mix them up. |
-| ~ 名单 按 年龄 大小 排列 。 | La lista está ordenada por edad. | The list is arranged by age. |
+| ~ 名单 按=según/by 年龄 大小 排列 。 | La lista está ordenada por edad. | The list is arranged by age. |
 | 这 座 桥 是=es/is 上=pasado/last 个 世纪 中期 的 。 | Este puente es de mediados del siglo pasado. | This bridge dates from the middle of the last century. |
 | 项目 已经 到·了=completado/completed 中期 ， 钱 却 快=casi/almost 用·完 了 。 | El proyecto va a la mitad y el dinero ya casi se acaba. | The project is only halfway through, but the money is almost gone. |
 
@@ -175,9 +175,9 @@ A 相似 lo une 跟 o 与: 跟……相似. 排列 pide un criterio: 按人口�
 | text | es | en |
 | --- | --- | --- |
 | 中国 人口 超过 十·四 亿 ， 分布 却 很 不 平均 。 | China pasa de los mil cuatrocientos millones de habitantes, pero repartidos de forma muy desigual. | China has over 1.4 billion people, but they’re spread very unevenly. |
-| 按 人口 排列 ， 广东 是=es/is 全 国 第-一 大 省份 ， 人口 比 日本 还=aún/even 多 。 | Por población, Guangdong es la mayor provincia del país: tiene más habitantes que Japón. | By population, Guangdong is the largest province. It has more people than Japan. |
+| 按=según/by 人口 排列 ， 广东 是=es/is 全 国 第-一 大 省份 ， 人口 比 日本 还=aún/even 多 。 | Por población, Guangdong es la mayor provincia del país: tiene más habitantes que Japón. | By population, Guangdong is the largest province. It has more people than Japan. |
 | 中国 有=hay/there_is 五·十·六 个 民族 。 每 十 个 人=personas/people 里=en/in 就 有=hay/there_is 九 个 是=es/is 汉族 ， 其余 五·十·五 个 民族 叫 少数民族 ， 将近 一·亿 三·千 万 人=personas/people 。 | En China hay cincuenta y seis pueblos. Nueve de cada diez personas son han; a los otros cincuenta y cinco pueblos se les llama minorías étnicas y suman casi ciento treinta millones de personas. | China has fifty-six ethnic groups. Nine in ten people are Han. The other fifty-five groups are called ethnic minorities, and they number nearly 130 million. |
-| 中国 菜 的 味道 也 按 区域 分 ： 南方 甜 ， 北方 咸 ， 西部 辣 。 当然 ， 这 只是 整体 印象 。 在=en/in 每 个 省会 的 夜市 ， 你 都 能=puedes/can 吃·到=lograr/manage 其余 省份 的 味道 。 | Los sabores también se reparten por zonas: el sur, dulce; el norte, salado; el oeste, picante. Claro que es solo una impresión general: en el mercado nocturno de cualquier capital de provincia encuentras los sabores de todas las demás. | Flavors go by region too: sweet in the south, salty in the north, spicy in the west. That’s only the overall picture, of course. At the night market in any provincial capital, you can taste all the other provinces. |
+| 中国 菜 的 味道 也 按=según/by 区域 分=dividir/divide ： 南方 甜 ， 北方 咸 ， 西部 辣 。 当然 ， 这 只是 整体 印象 。 在=en/in 每 个 省会 的 夜市 ， 你 都 能=puedes/can 吃·到=lograr/manage 其余 省份 的 味道 。 | Los sabores también se reparten por zonas: el sur, dulce; el norte, salado; el oeste, picante. Claro que es solo una impresión general: en el mercado nocturno de cualquier capital de provincia encuentras los sabores de todas las demás. | Flavors go by region too: sweet in the south, salty in the north, spicy in the west. That’s only the overall picture, of course. At the night market in any provincial capital, you can taste all the other provinces. |
 
 ## text one-country-one-clock
 
@@ -188,5 +188,5 @@ A 相似 lo une 跟 o 与: 跟……相似. 排列 pide un criterio: 按人口�
 | --- | --- | --- |
 | 从 东 到=hasta/to 西 ， 中国 有=tiene/has 五·千 多=y_pico/plus 公里 。 太阳 要=necesitar/need 走 四 个 小时=horas/hours ， 才=solo_así/only_then 能=puede/can 从 最 东 走·到=hasta/to 最 西 。 | De este a oeste, China mide más de cinco mil kilómetros. El sol tarda cuatro horas en ir de un extremo al otro. | From east to west, China stretches over five thousand kilometers. It takes the sun four hours to get from one end to the other. |
 | 可是 全 国 统一 使用 北京 时间 ， 手表 上=en/on 没有=no_hay/there_isn’t 时差 。 | Sin embargo, todo el país usa la hora de Beijing: en los relojes no hay diferencia de horario. | Yet the whole country runs on Beijing time. On people’s watches, there’s no time difference. |
-| 所以 ， 冬天 早上 九 点 ， 东部 的 上班 族 已经 开·完 会2 了 ， 西部 有些 城市 的 天=cielo/sky 还=todavía/still 没 亮 。 | Por eso, a las nueve de la mañana en invierno, los oficinistas del este ya salieron de su primera junta, y en algunas ciudades del oeste todavía no amanece. | And so at nine on a winter morning, office workers in the east have already finished a meeting, while in some western cities it’s still dark. |
+| 所以 ， 冬天 早上 九 点 ， 东部 的 上班 族 已经 开=tener/hold·完 会2 了 ， 西部 有些 城市 的 天=cielo/sky 还=todavía/still 没 亮 。 | Por eso, a las nueve de la mañana en invierno, los oficinistas del este ya salieron de su primera junta, y en algunas ciudades del oeste todavía no amanece. | And so at nine on a winter morning, office workers in the east have already finished a meeting, while in some western cities it’s still dark. |
 | 那里 的 学生 十 点 才 上课 ， 下午 两 点 吃 午饭 。 夏天 晚上 十 点 ， 太阳 还=todavía/still 在=está/is 看·着 他们 踢 球 。 | Allá los alumnos entran a clase a las diez y comen a las dos de la tarde. En verano, a las diez de la noche, el sol todavía los mira jugar a la pelota. | Students there don’t start class until ten, and they eat lunch at two in the afternoon. On summer nights at ten, the sun’s still watching them play ball. |

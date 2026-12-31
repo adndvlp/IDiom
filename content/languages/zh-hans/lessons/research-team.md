@@ -103,7 +103,7 @@ review:
 | 你=tu/your 的 汉语 进步 很 大 ！ | ¡Tu chino ha mejorado mucho! | Your Chinese has improved a lot! |
 | 运动 能=puede/can 促进 睡眠 。 | El ejercicio favorece el sueño. | Exercise helps you sleep. |
 | 技术 推动 社会 发展 。 | La tecnología impulsa el desarrollo de la sociedad. | Technology drives social development. |
-| 消息 [迅速/紧密/敏感] 传·开 了 。 | La noticia corrió rápido. | The news spread fast. |
+| 消息 [迅速/紧密/敏感] 传·开=por_todas_partes/around 了 。 | La noticia corrió rápido. | The news spread fast. |
 | 交流 能=puede/can 促进 友谊 。 | El intercambio fomenta la amistad. | Exchange helps friendship grow. |
 | 她 爷爷 的 思想 很 进步=progresista/progressive 。 | Su abuelo tiene ideas muy progresistas. | Her grandpa’s ideas are very progressive. |
 
@@ -122,7 +122,7 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 每 一=un/a 个 [环节/成果/专家] 都 不 能=puede/can 出 错 。 | No se puede fallar en ninguna etapa. | Nothing can go wrong at any stage. |
+| 每 一=un/a 个 [环节/成果/专家] 都 不 能=puede/can 出=cometer/make 错 。 | No se puede fallar en ninguna etapa. | Nothing can go wrong at any stage. |
 | 客人 陆续 到 了 。 | Los invitados fueron llegando. | The guests arrived one after another. |
 | 计划 需要 调整 一下=un_momento/briefly 。 | Hay que ajustar un poco el plan. | The plan needs a few adjustments. |
 | 我 想 补充 两 句 。 | Quisiera agregar un par de cosas. | I’d like to add a couple of things. |
@@ -159,11 +159,11 @@ review:
 | who | text | es | en |
 | --- | --- | --- | --- |
 | reporter | 恭喜 你们 ！ 听说 这 项 成果 很 快 就 能=puede/can 用·到=hasta/to 农业 上=en/on 。 | ¡Felicidades! Dicen que este logro se podrá aplicar muy pronto en el campo. | Congratulations! I hear farmers will be able to use your results very soon. |
-| researcher | 谢谢 。 苹果 树 生 了 病 ， 人 用 眼睛 很 难 看·出·来 。 等 看·出·来 了 ， 已经 太 晚 了 。 | Gracias. Cuando un manzano se enferma, a simple vista casi no se nota, y cuando se nota ya es tarde. | Thank you. When an apple tree gets sick, it’s very hard to see. By the time you can, it’s too late. |
+| researcher | 谢谢 。 苹果 树 生 了 病 ， 人 用 眼睛 很 难 看·出来=distinguir/tell 。 等 看·出来=distinguir/tell 了 ， 已经 太 晚 了 。 | Gracias. Cuando un manzano se enferma, a simple vista casi no se nota, y cuando se nota ya es tarde. | Thank you. When an apple tree gets sick, it’s very hard to see. By the time you can, it’s too late. |
 | reporter | 那=entonces/then 你们 用 什么 机器 检查 呢 ？ | ¿Y qué máquina usan para revisarlos? | So what machine do you use to check them? |
-| researcher | 不 用 机器 。 我们 团队 由 六 个 人=personas/people 和 一=un/a 只 狗 组成 。 | Ninguna. Nuestro equipo está formado por seis personas y un perro. | No machine. Our team is made up of six people and a dog. |
+| researcher | 不用 机器 。 我们 团队 由 六 个 人=personas/people 和 一=un/a 只 狗 组成 。 | Ninguna. Nuestro equipo está formado por seis personas y un perro. | No machine. Our team is made up of six people and a dog. |
 | reporter | 狗 ？ | ¿Un perro? | A dog? |
-| researcher | 它=su/its 的 鼻子 比 任何 机器 都 敏感 ， 两 个 星期 就 能=puede/can 闻·出 哪 棵 树 有=tiene/has 问题 。 每 一=un/a 个 环节 都 离 不 开 它 。 | Su olfato es más sensible que cualquier máquina: en dos semanas ya huele cuál árbol está mal. Sin él no funcionaría ninguna etapa. | Its nose is more sensitive than any machine. Within two weeks it can smell which tree has a problem. We couldn’t do a single stage without it. |
+| researcher | 它=su/its 的 鼻子 比 任何 机器 都 敏感 ， 两 个 星期 就 能=puede/can 闻·出=distinguir/tell 哪 棵 树 有=tiene/has 问题 。 每 一=un/a 个 环节 都 离 不 开=separado/apart 它 。 | Su olfato es más sensible que cualquier máquina: en dos semanas ya huele cuál árbol está mal. Sin él no funcionaría ninguna etapa. | Its nose is more sensitive than any machine. Within two weeks it can smell which tree has a problem. We couldn’t do a single stage without it. |
 | reporter | 它=su/its 的 工资 是=es/is 多少 ？ | ¿Y cuánto gana? | And what does it earn? |
 | researcher | 闻·对 一=un/a 棵 ， 玩 三 分钟=minutos/minutes 球 。 我们 想 调整 ， 可是 它 不 同意 。 | Por cada árbol que acierta, tres minutos de pelota. Quisimos ajustarlo, pero no aceptó. | Three minutes of ball for every tree it gets right. We tried to adjust that, but it wouldn’t agree. |
 | reporter | 最后 ， 还=todavía/still 有=hay/there_is 什么 要 补充 的 吗 ？ | Para terminar, ¿algo que quiera agregar? | Finally, is there anything you’d like to add? |
@@ -179,9 +179,9 @@ review:
 | 一·九·六·九 年 ， 三·十·八 岁 的 屠呦呦 接受 了 一=un/a 个 任务 ： 为 一=un/a 种 十分 危险 的 病 找·到=lograr/manage 新 药 。 | En 1969, a los treinta y ocho años, Tu Youyou aceptó un encargo: encontrar un medicamento nuevo para una enfermedad muy peligrosa. | In 1969, Tu Youyou, then thirty-eight, took on a task: finding a new drug for a very dangerous disease. |
 | 她 先 从 老 的 医学 书 里=en/in 找 办法 ， 三 个 月=meses/months 收集 了 两·千 多=y_pico/plus 种 药 。 随后 ， 团队 陆续 试 了 一·百 多=y_pico/plus 种 植物 ， 效果 都 不 理想 。 | Primero buscó en viejos libros de medicina y en tres meses reunió más de dos mil recetas. Luego el equipo probó, una tras otra, más de cien plantas, sin buenos resultados. | She started with old medical books, and in three months she gathered over two thousand remedies. The team then tried more than a hundred plants, one after another, with disappointing results. |
 | 有=hay/there_is 一=un/one 天=día/day ， 她 又 打开 一=un/a 本 很 老 的 书 。 书 里=en/in 说 ， 这 种 草 要=hay_que/have_to 放·在=en/at 水 里=en/in ， 不要 煮 。 她 忽然 明白 了 ： 温度 太 高 ， 药 就=entonces/then 没=no_tener/not_have 用 了 ！ | Un día volvió a abrir un libro muy antiguo. Decía que esa hierba se ponía en agua, sin hervirla. De pronto entendió: ¡con demasiado calor, la medicina perdía su efecto! | One day she opened a very old book again. It said this herb should be placed in water, not boiled. Suddenly she understood: too much heat, and the medicine stopped working! |
-| 她 调整 了 实验 方法 ， 把 温度 降·低 。 一·九·七·一 年 十 月 四 号 ， 第-一·百·九·十·一 次 实验 成功 了 。 | Ajustó el método y bajó la temperatura. El 4 de octubre de 1971, el experimento número 191 funcionó. | She adjusted the method and lowered the temperature. On October 4, 1971, experiment number 191 worked. |
-| 这 种 药 对=a/to 人体 安全 吗 ？ 屠呦呦 和 两 个 同事 决定 自己 先 吃 。 一=un/a 个 星期 以后 ， 他们 都 没=no_tener/not_have 事 。 | ¿Era segura para el cuerpo? Tu Youyou y dos colegas decidieron tomarla ellos primero. Una semana después, los tres estaban bien. | Was the drug safe for the human body? Tu Youyou and two colleagues decided to take it first themselves. A week later, all three were fine. |
-| 从 那 时候 起 ， 这 项 成果 救 了 几=unos/a_few 百 万 人=personas/people 的 生命 。 一=un/a 本 老 书 、 一=un/a 种 草 、 一·百·九·十·一 次=veces/times 实验 ： 人类 的 进步 ， 有时 就是 这样 来 的=énfasis/emphasis 。 | Desde entonces ha salvado millones de vidas. Un libro viejo, una hierba y 191 experimentos: a veces el progreso de la humanidad llega así. | Since then, it has saved millions of lives. An old book, a herb and 191 experiments: sometimes that’s how human progress happens. |
+| 她 调整 了 实验 方法 ， 把 温度 降低 。 一·九·七·一 年 十 月 四 号 ， 第-一·百·九·十·一 次 实验 成功 了 。 | Ajustó el método y bajó la temperatura. El 4 de octubre de 1971, el experimento número 191 funcionó. | She adjusted the method and lowered the temperature. On October 4, 1971, experiment number 191 worked. |
+| 这 种 药 对=a/to 人体 安全 吗 ？ 屠呦呦 和 两 个 同事 决定 自己 先 吃 。 一=un/a 个 星期 以后 ， 他们 都 没事 。 | ¿Era segura para el cuerpo? Tu Youyou y dos colegas decidieron tomarla ellos primero. Una semana después, los tres estaban bien. | Was the drug safe for the human body? Tu Youyou and two colleagues decided to take it first themselves. A week later, all three were fine. |
+| 从 那 时候 起=a_partir_de/from ， 这 项 成果 救 了 几=unos/a_few 百 万 人=personas/people 的 生命 。 一=un/a 本 老 书 、 一=un/a 种 草 、 一·百·九·十·一 次=veces/times 实验 ： 人类 的 进步 ， 有时 就是 这样 来 的=énfasis/emphasis 。 | Desde entonces ha salvado millones de vidas. Un libro viejo, una hierba y 191 experimentos: a veces el progreso de la humanidad llega así. | Since then, it has saved millions of lives. An old book, a herb and 191 experiments: sometimes that’s how human progress happens. |
 
 ## text research-news
 

@@ -97,7 +97,7 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 做 记者 能=puede/can 接触 各 种 人=personas/people 。 | Siendo periodista se conoce a gente de todo tipo. | As a reporter, you come into contact with all kinds of people. |
+| 做 记者 能=puede/can 接触 各种 人=personas/people 。 | Siendo periodista se conoce a gente de todo tipo. | As a reporter, you come into contact with all kinds of people. |
 | 我 跟 他 [交往/点赞/搜索] 了 十 年=años/years ， 他 从来 没 骗·过 我 。 | Lo trato desde hace diez años y nunca me ha engañado. | I’ve known him for ten years, and he’s never once lied to me. |
 | 人际 关系 太 复杂 的 地方=lugares/places ， 我 不 想=quiero/want_to 去 。 | Donde el trato entre la gente es demasiado complicado, no quiero ir. | I don’t want to go anywhere with complicated relationships between people. |
 | 爸爸 和 妈妈 交往·了=completado/completed 五 年=años/years 才 结婚 。 | Mis papás salieron cinco años antes de casarse. | My parents dated for five years before they got married. |
@@ -119,8 +119,8 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 第-一 次 见面 ， 别 问 [私人/人际/全体] 问题 。 | En un primer encuentro no se hacen preguntas personales. | Don’t ask personal questions the first time you meet someone. |
-| 请 尊重 他人 ， 不要 大 声 打 电话 。 | Respete a los demás: no hable por teléfono en voz alta. | Please respect others. No loud phone calls. |
-| 这 是=es/is 自己 家=casa/home ， 随意 坐 。 | Estás en tu casa, siéntate donde quieras. | Make yourself at home. Sit anywhere you like. |
+| 请 尊重 他人 ， 不要 大 声=voz/voice 打=hacer/make 电话 。 | Respete a los demás: no hable por teléfono en voz alta. | Please respect others. No loud phone calls. |
+| 这 是=es/is 自己 家=casa/home ， 随意 坐=sentarse/sit 。 | Estás en tu casa, siéntate donde quieras. | Make yourself at home. Sit anywhere you like. |
 
 ## rule crossing-the-line
 
@@ -209,7 +209,7 @@ It’s the written form of 离: it measures how far there is to go, in space or 
 | meina | 您 别 生气 ， 也=tampoco/either 别 回复 。 越 骂 ， 看 的 人=personas/people 越 多 。 | No se enoje ni conteste. Cuanto más se pelea, más gente mira. | Don’t get upset, and don’t reply. The more you argue, the more people watch. |
 | landlord | 我 已经 回复 了 。 我 说 ：“ 您 来 ， 我 给=para/for 您 做 小 的 。 ” | Ya contesté. Le puse: «Venga y le hago unos chicos». | I already did. I said, “Come by, and I’ll make you small ones.” |
 | meina | 他 来 了 吗 ？ | ¿Y vino? | Did he come? |
-| landlord | 来 了 ， 吃·了=completado/completed 八 个 小 的 。 现在 他 不但 没=no_tener/not_have 意见 ， 反而 每 天 都 来 。 评价 也 改 了 ：“ 包子 太 小 。 ” | Vino y se comió ocho chicos. Ahora no solo no se queja, sino que viene todos los días. Y cambió la reseña: «Los bollos son demasiado chicos». | He came and ate eight small ones. Now he’s stopped complaining, and he comes every day. He changed the review too: “The buns are too small.” |
+| landlord | 来 了 ， 吃·了=completado/completed 八 个 小 的 。 现在 他 不但 没=no_tener/not_have 意见 ， 反而 每 天 都 来 。 评价 也 改=modificar/revise 了 ：“ 包子 太 小 。 ” | Vino y se comió ocho chicos. Ahora no solo no se queja, sino que viene todos los días. Y cambió la reseña: «Los bollos son demasiado chicos». | He came and ate eight small ones. Now he’s stopped complaining, and he comes every day. He changed the review too: “The buns are too small.” |
 
 ## text a-thousand-friends
 
@@ -218,7 +218,7 @@ It’s the written form of 离: it measures how far there is to go, in space or 
 
 | text | es | en |
 | --- | --- | --- |
-| 我 在=en/at 网络 上=en/on 有=tiene/has 一 千 个 朋友 。 生日 那 天=día/day ， 三·百 人=personas/people 给=a/to 我 点赞 ， 没有=no_hay/there_isn’t 一=un/a 个 人=personas/people 打 电话 。 | Tengo mil amigos en las redes. El día de mi cumpleaños, trescientos me dieron «me gusta» y no llamó ni uno. | I have a thousand friends online. On my birthday, three hundred of them liked my post, and not one called. |
+| 我 在=en/at 网络 上=en/on 有=tiene/has 一 千 个 朋友 。 生日 那 天=día/day ， 三·百 人=personas/people 给=a/to 我 点赞 ， 没有=no_hay/there_isn’t 一=un/a 个 人=personas/people 打=hacer/make 电话 。 | Tengo mil amigos en las redes. El día de mi cumpleaños, trescientos me dieron «me gusta» y no llamó ni uno. | I have a thousand friends online. On my birthday, three hundred of them liked my post, and not one called. |
 | 晚上 ， 楼 上=arriba/up 的 邻居 来 敲 门 ：“ 我 家=casa/home 的 网络 坏 了 ， 能=puede/can 用 一下 你=tu/your 的 吗 ？ ” | Por la noche tocó a la puerta la vecina de arriba: «Se me fue la red. ¿Puedo usar la tuya?». | That evening, my upstairs neighbor knocked: “My internet’s down. Could I use yours?” |
 | 我 说 ， 没=no_tener/not_have 问题 ， 反正 今天 我 一=un/a 个 人=personas/people 过2 生日 。 | Le dije que claro, que de todos modos estaba pasando mi cumpleaños solo. | I said sure, I was spending my birthday alone anyway. |
 | 她 马上 回去 ， 拿 来 半 个 西瓜 ， 还=además/also 带 来 两 个 孩子 。 | Se fue corriendo y volvió con media sandía y sus dos hijos. | She went straight back up and returned with half a watermelon and two kids. |
@@ -232,8 +232,8 @@ It’s the written form of 离: it measures how far there is to go, in space or 
 
 | text | es | en |
 | --- | --- | --- |
-| 网络 让=hacer_que/make 人=gente/people 和 人=personas/people 更 容易 接触 ， 可是 有=hay/there_is 些 人=personas/people 忘 了 ： 屏幕 那 边 也 是=es/is 人=personas/people 。 | Internet facilita el contacto entre la gente, pero a algunos se les olvida que del otro lado de la pantalla también hay personas. | The internet makes it easier for people to connect, but some forget that there are people on the other side of the screen too. |
-| 第-一 ， 评 事 ， 不 评 人=personas/people 。 “ 我 不 同意 你=tu/your 的 看法 ” 和 “ 你 真 笨 ” 不 是=es/is 一=un/a 回 事 。 | Uno: opina de las cosas, no de las personas. «No estoy de acuerdo contigo» y «qué tonto eres» no son lo mismo. | One: comment on things, not people. “I disagree with you” and “you’re so stupid” aren’t the same. |
+| 网络 让=hacer_que/make 人=gente/people 和 人=personas/people 更 容易 接触 ， 可是 有些 人=personas/people 忘 了 ： 屏幕 那边 也 是=es/is 人=personas/people 。 | Internet facilita el contacto entre la gente, pero a algunos se les olvida que del otro lado de la pantalla también hay personas. | The internet makes it easier for people to connect, but some forget that there are people on the other side of the screen too. |
+| 第-一 ， 评 事 ， 不 评 人=personas/people 。 “ 我 不 同意 你=tu/your 的 看法 ” 和 “ 你 真 笨 ” 不 是=es/is 一=un/a 回=asunto/matter 事 。 | Uno: opina de las cosas, no de las personas. «No estoy de acuerdo contigo» y «qué tonto eres» no son lo mismo. | One: comment on things, not people. “I disagree with you” and “you’re so stupid” aren’t the same. |
 | 第 二 ， 不要 随意 分享 他人 的 照片 。 你 觉得 好玩儿 ， 他 可能 觉得 很 过分 。 | Dos: no compartas fotos ajenas sin más. A ti te hará gracia; al otro, quizá ninguna. | Two: don’t casually share other people’s photos. You may find it funny. They may find it way out of line. |
 | 第 三 ， 私人 的 事 ， 不要 在=en/at 留言 里=en/in 问 。 | Tres: lo privado no se pregunta en los comentarios. | Three: don’t ask about private matters in the comments. |
 | 最后 ， 生气 的 时候 ， 先 喝 一=un/a 杯 水 ， 再=luego/then 决定 按 不 按 “ 发送 ” 。 | Por último: si estás enojado, tómate un vaso de agua antes de decidir si tocas «enviar». | Finally, when you’re angry, drink a glass of water before you decide whether to press “send.” |

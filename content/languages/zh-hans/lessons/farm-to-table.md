@@ -77,7 +77,7 @@ You cut a 橙子 but peel a 橘子 by hand. A 桃 wishes older people a long lif
 
 | text | es | en |
 | --- | --- | --- |
-| 这个 [橙子/鸭子/大米] 看·着 不 大 ， 切·开 以后 都 是=es/is 水 。 | Esta naranja no se ve grande, pero al cortarla sale puro jugo. | This orange doesn’t look big, but when you cut it open, it’s full of juice. |
+| 这个 [橙子/鸭子/大米] 看·着 不 大 ， 切·开=separado/apart 以后 都 是=es/is 水 。 | Esta naranja no se ve grande, pero al cortarla sale puro jugo. | This orange doesn’t look big, but when you cut it open, it’s full of juice. |
 | 爷爷 过2 生日 ， 蛋糕 上=en/on 放·着 一=un/a 个 大 桃 。 | En el cumpleaños del abuelo, el pastel llevaba encima un gran durazno. | There was a big peach on top of Grandpa’s birthday cake. |
 | 咳嗽 的 时候 ， 奶奶 给=para/for 我 煮 梨 水 喝 。 | Cuando tengo tos, mi abuela me prepara agua de pera. | When I have a cough, Grandma makes me hot pear water. |
 | 橘子 不用 切 ， 用 手 打开 就 能=puede/can 吃 。 | Las mandarinas no se cortan: las abres con la mano y a comer. | You don’t need to cut a tangerine. Just open it with your hands and eat. |
@@ -116,7 +116,7 @@ Big farm animals take 头: 一头猪, 一头牛. Small ones take 只: 一只鸭�
 
 | text | es | en |
 | --- | --- | --- |
-| 我 爷爷 家=casa/home 养·了=completado/completed 两 [头/颗/根] 牛 和 很 多=muchos/many 鸭子 。 | En casa de mi abuelo crían dos vacas y muchos patos. | My grandpa keeps two cows and a lot of ducks. |
+| 我 爷爷 家=casa/home 养·了=completado/completed 两 [头/颗/根]=unidad/head 牛 和 很 多=muchos/many 鸭子 。 | En casa de mi abuelo crían dos vacas y muchos patos. | My grandpa keeps two cows and a lot of ducks. |
 | 那 头=cabeza/head 猪 比 我 还 重 ！ | ¡Ese cerdo pesa más que yo! | That pig weighs more than I do! |
 
 ## rule rice-and-staples
@@ -210,7 +210,7 @@ It counts small round things: 一颗糖, 一颗牙, 一颗星星, and also a hea
 
 | text | es | en |
 | --- | --- | --- |
-| 奶奶 每 次 见·到=lograr/manage 我 ， 都 要=se_empeña_en/insists_on 拿 出 一=un/a 盒 [点心/粮食/工具] 。 | Cada vez que me ve, mi abuela saca una caja de pastelitos. | Every time my grandma sees me, she brings out a box of pastries. |
+| 奶奶 每 次 见·到=lograr/manage 我 ， 都 要=se_empeña_en/insists_on 拿 出=hacia_fuera/out 一=un/a 盒 [点心/粮食/工具] 。 | Cada vez que me ve, mi abuela saca una caja de pastelitos. | Every time my grandma sees me, she brings out a box of pastries. |
 | 坐 火车 的 时候 ， 我 喜欢 吃 豆腐 干2=seco/dried 。 | En el tren me gusta comer tofu seco. | I like eating dried tofu on the train. |
 
 ## rule the-first-few
@@ -241,8 +241,8 @@ Before a number and a measure word, 头 means “the first few”: 头三天, �
 | ali | 阿姨 ， 您 几=qué/what 点 起床 做 包子 ？ | Señora, ¿a qué hora se levanta a hacer los bollos? | Ma’am, what time do you get up to make the buns? |
 | landlord | 四 点 。 你 问 这个 干 什么 ？ | A las cuatro. ¿Y tú para qué preguntas? | Four. Why do you ask? |
 | ali | 我 想=quiero/want_to 帮 您 。 | Quiero ayudarle. | I want to help you. |
-| landlord | 帮 我 ？ 你 会=sabes/can 切 菜 吗 ？ | ¿Ayudarme? ¿Sabes picar verdura? | Help me? Can you chop vegetables? |
-| ali | 不 会=sé/can 。 但是 我 会=sé/can 拍 切 菜 。 | No. Pero sé filmar cómo se pica. | No. But I can film chopping vegetables. |
+| landlord | 帮 我 ？ 你 会=sabes/can 切 菜=verduras/vegetables 吗 ？ | ¿Ayudarme? ¿Sabes picar verdura? | Help me? Can you chop vegetables? |
+| ali | 不 会=sé/can 。 但是 我 会=sé/can 拍 切 菜=verduras/vegetables 。 | No. Pero sé filmar cómo se pica. | No. But I can film chopping vegetables. |
 | landlord | 我 就 知道 ！ …… 好 吧 ， 你 只2 能=puedes/can 拍 包子 和 手 。 | ¡Ya lo sabía! …Está bien. Pero solo puedes filmar los bollos y las manos. | I knew it! …Fine. But you can only film the buns and the hands. |
 | ali | 谢谢 阿姨 ！ 那=entonces/then 脸 呢 ？ | ¡Gracias, señora! ¿Y la cara? | Thank you, ma’am! What about your face? |
 | landlord | 脸 不 卖 ！ 猪 肉 的 、 蔬菜 的 ， 给=a/to 你 各 拿 两 个 ， 吃 完 再=luego/then 拍 。 | ¡La cara no se vende! Toma, dos de cerdo y dos de verdura. Primero come y luego filmas. | My face isn’t for sale! Here, two pork and two vegetable. Eat first, then film. |
@@ -259,7 +259,7 @@ Before a number and a measure word, 头 means “the first few”: 头三天, �
 | mali | 我 能=puedo/can 挑 吗 ？ | ¿Puedo escoger? | Can I pick them out myself? |
 | farmer | 挑 吧 。 不过 告诉 你 ， 长2 得 难看 的 更 甜 。 | Escoge. Pero te digo una cosa: las feas son las más dulces. | Go ahead. But I’ll tell you something: the ugly ones are sweeter. |
 | mali | 真 的 吗 ？ 那=entonces/then 我 要 这 颗 ， 它 最 难看 。 | ¿De veras? Entonces quiero esta, que es la más fea. | Really? Then I’ll take this one. It’s the ugliest. |
-| farmer | 姑娘 ， 那=entonces/then 不 是=es/is 梨 ， 那 是=es/is 土豆 。 | Muchacha, eso no es una pera. Es una papa. | Miss, that’s not a pear. That’s a potato. |
+| farmer | 姑娘 ， 那 不 是=es/is 梨 ， 那 是=es/is 土豆 。 | Muchacha, eso no es una pera. Es una papa. | Miss, that’s not a pear. That’s a potato. |
 
 ## text the-ugly-pears
 
@@ -283,7 +283,7 @@ Before a number and a measure word, 头 means “the first few”: 头三天, �
 | text | es | en |
 | --- | --- | --- |
 | 在=en/at 中国 ， 南方 人 的 主食 主要 是=es/is 大米 ， 北方 人 更 爱 吃 面条儿 、 饺子 和 馒头 。 | En China, el alimento base del sur es el arroz; en el norte prefieren los fideos, los ravioles y el pan al vapor. | In China, rice is the main staple in the south, while northerners prefer noodles, dumplings and steamed buns. |
-| 这 跟 各 地2=lugar/place 的 粮食 有=tiene/has 关系 ： 南方 雨 多=muchos/many ， 适合 种2 大米 ； 北方 干2 ， 适合 种2 别的 。 | Tiene que ver con lo que se cultiva: en el sur llueve mucho y se da el arroz; en el norte, más seco, se dan otros granos. | It comes down to what grows where: the south gets plenty of rain, which suits rice. The north is drier, which suits other grains. |
+| 这 跟 各地 的 粮食 有=tiene/has 关系 ： 南方 雨 多=muchos/many ， 适合 种2 大米 ； 北方 干2 ， 适合 种2 别的 。 | Tiene que ver con lo que se cultiva: en el sur llueve mucho y se da el arroz; en el norte, más seco, se dan otros granos. | It comes down to what grows where: the south gets plenty of rain, which suits rice. The north is drier, which suits other grains. |
 | 我 有=tengo/have 一=un/a 个 上海 朋友 ， 他 吃·了=completado/completed 三 个 馒头 ， 还=todavía/still 觉得 没 吃 饭 。 | Tengo un amigo de Shanghái que se comió tres panes al vapor y seguía sintiendo que no había comido. | I have a friend from Shanghai who ate three steamed buns and still felt he hadn’t had a meal. |
-| 而 我=mi/my 的 北京 房东 觉得 ， 过节 不 吃 饺子 ， 就 不 算 过节 。 | En cambio, mi casera de Beijing opina que una fiesta sin empanadillas no es fiesta. | My landlady in Beijing, on the other hand, believes that a holiday without dumplings isn’t a holiday. |
-| 现在 米 和 面条儿 哪儿=dondequiera/anywhere 都 能=puede/can 买·到=lograr/manage ， 可是 小时候 的 味道 ， 谁 也=ni/ever 忘 不 了2 。 | Hoy el arroz y los fideos se consiguen en todas partes, pero nadie olvida los sabores de su infancia. | Nowadays you can buy rice and noodles anywhere, but no one ever forgets the tastes of childhood. |
+| 而 我=mi/my 的 北京 房东 觉得 ， 过节 不 吃 饺子 ， 就 不 算=contar_como/count 过节 。 | En cambio, mi casera de Beijing opina que una fiesta sin empanadillas no es fiesta. | My landlady in Beijing, on the other hand, believes that a holiday without dumplings isn’t a holiday. |
+| 现在 米=arroz/rice 和 面条儿 哪儿=dondequiera/anywhere 都 能=puede/can 买·到=lograr/manage ， 可是 小时候 的 味道 ， 谁 也=ni/ever 忘 不 了2 。 | Hoy el arroz y los fideos se consiguen en todas partes, pero nadie olvida los sabores de su infancia. | Nowadays you can buy rice and noodles anywhere, but no one ever forgets the tastes of childhood. |

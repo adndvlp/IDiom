@@ -59,7 +59,7 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 医生 说 ， 要 想 身体 好 ， 先 要=hay_que/have_to 改变 [饮食/身材/成分] 习惯 。 | El médico dice que, para estar bien, primero hay que cambiar los hábitos de alimentación. | The doctor says that if you want to be healthy, you first need to change your eating habits. |
+| 医生 说 ， 要=si/if 想 身体 好 ， 先 要=hay_que/have_to 改变 [饮食/身材/成分] 习惯 。 | El médico dice que, para estar bien, primero hay que cambiar los hábitos de alimentación. | The doctor says that if you want to be healthy, you first need to change your eating habits. |
 | 水果 和 蔬菜 都 很 有=tiene/has 营养 ， 每 天 都 应该 吃 一些 。 | La fruta y la verdura son muy nutritivas, hay que comer algo todos los días. | Fruit and vegetables are very nutritious. You should eat some every day. |
 
 ## rule what-it-contains
@@ -193,7 +193,7 @@ Both go with 对: 对身体有害, 对身体有益. There’s also a set phrase:
 | text | es | en |
 | --- | --- | --- |
 | 吸 烟 对=a/to 身体 [有害/有益/合格] 。 | Fumar es dañino para la salud. | Smoking is harmful to your health. |
-| 多=más/more 读 书 ， 读 好 书 ， 一生 有益 。 | Leer mucho y leer buenos libros aprovecha toda la vida. | Reading a lot, and reading good books, will benefit you for life. |
+| 多=más/more 读书 ， 读 好 书 ， 一生 有益 。 | Leer mucho y leer buenos libros aprovecha toda la vida. | Reading a lot, and reading good books, will benefit you for life. |
 | 睡 得 过于 少 ， 时间 长 了 对=a/to 身体 有害 。 | Dormir demasiado poco, a la larga, es dañino para el cuerpo. | Sleeping too little is harmful to your body in the long run. |
 
 ## rule can-it-be-eaten
@@ -212,7 +212,7 @@ V得 and V不得 say whether something can or shouldn’t be done: 这种花吃�
 | text | es | en |
 | --- | --- | --- |
 | [过期/有益/适当] 的 东西 吃 不·得=poder/able 。 | No hay que comer cosas caducadas. | You mustn’t eat anything that’s expired. |
-| 学 语言 急 不·得=poder/able ， 要=hay_que/have_to 一=un/a 天 一=un/a 天 地 积累 。 | Aprender un idioma no se puede apurar: hay que ir sumando día con día. | You can’t rush learning a language. You have to build it up day by day. |
+| 学 语言 急=apurarse/hurry 不·得=poder/able ， 要=hay_que/have_to 一=un/a 天 一=un/a 天 地 积累 。 | Aprender un idioma no se puede apurar: hay que ir sumando día con día. | You can’t rush learning a language. You have to build it up day by day. |
 | 这 种 花2 吃 得=poder/able ， 做 汤 特别 香 。 | Esta flor se come; en sopa sabe riquísima. | You can eat this flower. It’s delicious in soup. |
 
 ## dialogue the-yogurt-in-the-fridge
@@ -224,10 +224,10 @@ V得 and V不得 say whether something can or shouldn’t be done: 这种花吃�
 | --- | --- | --- | --- |
 | liming | 冰箱 里=en/in 这 瓶 酸奶 是=es/is 谁 的=énfasis/emphasis ？ 保质期 只2 有=hay/there_is 二·十·一 天=días/days ， 它 已经 住·了=completado/completed 两 个 月=meses/months 了 。 | ¿De quién es este yogur del refri? Dura veintiún días y lleva dos meses viviendo aquí. | Whose yogurt is this in the fridge? It keeps for twenty-one days, and it’s been living here for two months. |
 | mali | …… 是=es/is 我=mi/my 的 。 我 忘 了 。 | …Es mío. Se me olvidó. | …It’s mine. I forgot about it. |
-| ali | 过期 一点儿 没 关系 吧 ？ 闻·着 也=tampoco/either 不 臭 。 | Un poquito caducado no importa, ¿o sí? Ni siquiera huele mal. | It’s only a little past its date. Does it matter? It doesn’t even smell. |
+| ali | 过期 一点儿 没关系 吧 ？ 闻·着 也=tampoco/either 不 臭 。 | Un poquito caducado no importa, ¿o sí? Ni siquiera huele mal. | It’s only a little past its date. Does it matter? It doesn’t even smell. |
 | liming | 吃 不·得=poder/able ！ 你 想=quieres/want_to 去 医院 住 两 个 月=meses/months 吗 ？ | ¡Eso no se come! ¿Quieres irte dos meses al hospital? | Don’t eat that! Do you want to live in the hospital for two months? |
 | mali | 那=entonces/then 这 瓶 豆浆 呢 ？ | ¿Y esta leche de soya? | What about this soy milk? |
-| liming | 成分 表 上=en/on 最 多=muchos/many 的 是=son/are 水 和 糖 …… 这=esto/this 也 算 豆浆 ？ | Lo que más lleva es agua y azúcar… ¿y a esto le dicen leche de soya? | It’s mostly water and sugar… and they call this soy milk? |
+| liming | 成分 表 上=en/on 最 多=muchos/many 的 是=son/are 水 和 糖 …… 这=esto/this 也 算=contar_como/count 豆浆 ？ | Lo que más lleva es agua y azúcar… ¿y a esto le dicen leche de soya? | It’s mostly water and sugar… and they call this soy milk? |
 | ali | 我 明白 了 。 所以 房东 阿姨 说 ， 自己 做 的 最 有=tiene/has 营养 。 | Ya entendí. Por eso la casera dice que lo más nutritivo es lo que hace uno mismo. | Now I get it. That’s why the landlady says the most nutritious food is what you make yourself. |
 | liming | 她 还 说 ， 早上 四 点 起床 对=a/to 身体 有益 呢=énfasis/emphasis 。 | También dice que levantarse a las cuatro de la mañana es muy sano. | She also says getting up at four in the morning is good for you. |
 

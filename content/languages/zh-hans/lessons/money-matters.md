@@ -59,7 +59,7 @@ The 账户 is the account, and the 账号 is its number; your login for email or
 
 | text | es | en |
 | --- | --- | --- |
-| 我 想=quiero/want_to 开 一=un/a 个 银行 [账户/口袋/折扣] ， 需要 带 什么 ？ | Quiero abrir una cuenta de banco, ¿qué necesito traer? | I’d like to open a bank account. What do I need to bring? |
+| 我 想=quiero/want_to 开=abrir/open 一=un/a 个 银行 [账户/口袋/折扣] ， 需要 带 什么 ？ | Quiero abrir una cuenta de banco, ¿qué necesito traer? | I’d like to open a bank account. What do I need to bring? |
 | 我 忘·了=completado/completed 游戏 的 账号 ， 也 忘·了=completado/completed 密码 。 | Se me olvidó el usuario del juego y también la contraseña. | I’ve forgotten my username for the game, and the password, too. |
 | 他 把 一半 存款 借·给=a/to 了 弟弟 。 | Le prestó la mitad de sus ahorros a su hermano menor. | He lent half his savings to his younger brother. |
 | 我 去 银行 存款=depositar/make_a_deposit ， 你 在=en/at 外面 等 我 。 | Voy al banco a depositar, espérame afuera. | I’m going into the bank to make a deposit. Wait for me outside. |
@@ -81,7 +81,7 @@ The 账户 is the account, and the 账号 is its number; your login for email or
 | --- | --- | --- |
 | 我 想=quiero/want_to 用=con/with 这些 钱 换 一些 [人民币/存款/签名] 。 | Quiero cambiar este dinero por yuanes. | I’d like to change this money for some renminbi. |
 | 今天 的 汇率 比 上=pasado/last 个 星期 好 一点儿=más/a_bit 。 | El tipo de cambio de hoy está un poco mejor que el de la semana pasada. | Today’s exchange rate is a bit better than last week’s. |
-| 这些 钱 能=puede/can 换 多=cuánto/how 少 人民币 ， 要=hay_que/have_to 看=leer/read 今天 的 汇率 。 | Cuántos yuanes te dan por este dinero depende del tipo de cambio de hoy. | How much RMB you get for this money depends on today’s exchange rate. |
+| 这些 钱 能=puede/can 换 多少 人民币 ， 要=hay_que/have_to 看=leer/read 今天 的 汇率 。 | Cuántos yuanes te dan por este dinero depende del tipo de cambio de hoy. | How much RMB you get for this money depends on today’s exchange rate. |
 
 ## rule put-your-name-here
 
@@ -175,7 +175,7 @@ The steps for nearly everything online: you 注册, sign up; 确认, confirm; th
 
 | text | es | en |
 | --- | --- | --- |
-| [注册/骗/欠] 以后 ， 你 会=futuro/will 收·到=lograr/manage 一=un/a 封 邮件 。 | Después de registrarte te llegará un correo. | After you sign up, you’ll get an email. |
+| [注册/骗/欠] 以后 ， 你 会=futuro/will 收到 一=un/a 封 邮件 。 | Después de registrarte te llegará un correo. | After you sign up, you’ll get an email. |
 | 我=mi/my 的 签证 下=próximo/next 个 月 到期 。 | Mi visa vence el mes que entra. | My visa expires next month. |
 | 请 再 确认 一下 地址 对 不 对 。 | Confirme otra vez si la dirección está bien. | Please check once more that the address is right. |
 | 去 机场 的 地铁 明年 开通 。 | El metro al aeropuerto entra en servicio el año que viene. | The subway to the airport opens next year. |
@@ -234,8 +234,8 @@ Besides “pen,” 笔 counts sums of money and deals: 一笔钱, 一笔存款. 
 
 | text | es | en |
 | --- | --- | --- |
-| 爷爷 给=a/to 我 留下 了 一 [笔/匹/吨] 钱 ， 让 我 上=ir_a/go_to 大学 。 | El abuelo me dejó una suma de dinero para ir a la universidad. | Grandpa left me a sum of money to go to university. |
-| 这 笔 钱 是=énfasis/emphasis 从 哪儿 来 的=énfasis/emphasis ？ | ¿De dónde salió este dinero? | Where did this money come from? |
+| 爷爷 给=a/to 我 留下 了 一 [笔/匹/吨]=suma/sum 钱 ， 让 我 上=ir_a/go_to 大学 。 | El abuelo me dejó una suma de dinero para ir a la universidad. | Grandpa left me a sum of money to go to university. |
+| 这 笔=suma/sum 钱 是=énfasis/emphasis 从 哪儿 来 的=énfasis/emphasis ？ | ¿De dónde salió este dinero? | Where did this money come from? |
 
 ## dialogue the-wrong-number
 
@@ -244,14 +244,14 @@ Besides “pen,” 笔 counts sums of money and deals: 一笔钱, 一笔存款. 
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| caller | 您 好 ， 我 是=soy/am 银行 的 。 您=su/your 的 账户 出 问题 了 ， 请 马上 确认 一下 密码 。 | Buenas tardes, le hablo del banco. Su cuenta tiene un problema: confírmeme su clave de inmediato. | Hello, I’m calling from the bank. There’s a problem with your account. Please confirm your password right away. |
+| caller | 您 好 ， 我 是=soy/am 银行 的 。 您=su/your 的 账户 出=tener/have 问题 了 ， 请 马上 确认 一下 密码 。 | Buenas tardes, le hablo del banco. Su cuenta tiene un problema: confírmeme su clave de inmediato. | Hello, I’m calling from the bank. There’s a problem with your account. Please confirm your password right away. |
 | landlord | 哪 家=unidad/unit 银行 ？ 我 只2 有=tiene/has 一=un/a 个 口袋 。 | ¿De qué banco? Yo lo único que tengo es un bolsillo. | Which bank? All I’ve got is a pocket. |
 | caller | …… 阿姨 ， 您=su/your 的 存款 很 危险 ！ 别 告诉 家人 ， 也=tampoco/either 别 去 银行 ， 我 来 帮 您 。 | …Señora, ¡sus ahorros corren peligro! No le diga a su familia ni vaya al banco, yo la ayudo. | …Ma’am, your savings are in danger! Don’t tell your family, and don’t go to the bank. I’ll help you. |
 | landlord | 等 一下 。 你=tu/your 的 声音 怎么=por_qué/how_come 这么 熟悉 ？ 你 是=eres/are 小 马 ！ | Espérate. ¿Por qué se me hace tan conocida tu voz? ¡Tú eres Xiao Ma! | Hang on. Why does your voice sound so familiar? You’re Xiao Ma! |
 | caller | 我 不 是=soy/am …… 我 是=soy/am 银行 …… | No soy… Soy del banco… | No, I’m not… I’m from the bank… |
 | landlord | 你 前年 在=en/at 我 这儿 住 ， 还 欠 我 两 个 月=meses/months 房租 ！ 你=tu/your 的 账号 是=es/is 多少 ？ 喂 ？ 喂 ？ | ¡Viviste aquí hace dos años y todavía me debes dos meses de renta! ¿Cuál es tu número de cuenta? ¿Bueno? ¿Bueno? | You lived here two years ago, and you still owe me two months’ rent! What’s your account number? Hello? Hello? |
 | liming | 谁 打=llamar/call 来 的 ？ | ¿Quién era? | Who was that? |
-| landlord | 一=un/a 个 骗 人=personas/people 的 。 真 气 人=personas/people ， 这 次 又 没 要·到=lograr/manage 房租 ！ | Un estafador. ¡Qué coraje, otra vez me quedé sin cobrarle la renta! | A con artist. It’s so annoying. I still didn’t get my rent! |
+| landlord | 一=un/a 个 骗 人=personas/people 的 。 真 气=enojar/annoy 人=personas/people ， 这 次 又 没 要·到=lograr/manage 房租 ！ | Un estafador. ¡Qué coraje, otra vez me quedé sin cobrarle la renta! | A con artist. It’s so annoying. I still didn’t get my rent! |
 
 ## text three-things-a-bank-never-says
 
@@ -261,7 +261,7 @@ Besides “pen,” 笔 counts sums of money and deals: 一笔钱, 一笔存款. 
 | text | es | en |
 | --- | --- | --- |
 | 有=hay/there_is 人=gente/people 打电话 说 自己 是=es/is 银行 、 警察 或者 快递 公司 的 ， 怎么 知道 是=es/is 不 是=es/is 骗 人=personas/people 的 ？ | Si alguien llama y dice ser del banco, de la policía o de una paquetería, ¿cómo saber si es un engaño? | If someone calls and says they’re from the bank, the police or a delivery company, how can you tell if it’s a scam? |
-| 记·住 ， 真 的 银行 从来 不 问 密码 ， 也 从来 不 说 “ 别 告诉 家人 ” 。 | Recuerde: un banco de verdad nunca pide la clave ni dice «no le cuente a su familia». | Remember: a real bank never asks for your password, and never says “don’t tell your family.” |
+| 记·住=retener/keep ， 真 的 银行 从来 不 问 密码 ， 也 从来 不 说 “ 别 告诉 家人 ” 。 | Recuerde: un banco de verdad nunca pide la clave ni dice «no le cuente a su familia». | Remember: a real bank never asks for your password, and never says “don’t tell your family.” |
 | 要是 对方 让=pedir/ask 您 “ 马上 ” 做 决定 ， 您 就 马上 做 一=un/a 件=unidad/unit 事 ： 挂·上=cerrar/off 电话 。 | Si le exigen decidir «de inmediato», haga de inmediato una sola cosa: cuelgue. | If they push you to decide “right away,” do one thing right away: hang up. |
 | 然后 ， 自己 找·到=lograr/manage 银行 的 电话 打=llamar/call 过去 ， 问 清楚 。 不 放心 ， 就=entonces/then 报警 。 | Luego busque usted mismo el teléfono del banco, llame y pregunte. Si no queda tranquilo, avise a la policía. | Then find the bank’s number yourself, call and ask. If you’re still worried, call the police. |
 

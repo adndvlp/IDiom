@@ -97,7 +97,7 @@ A 特产 is grown or made in a place, and you take it home as a gift. 特色 is 
 | text | es | en |
 | --- | --- | --- |
 | [老板/经理/演员] ， 你们 店 有=tiene/has 什么 特色 菜 ？ | Oiga, ¿cuál es la especialidad de la casa? | Excuse me, what’s your specialty here? |
-| 从 云南 回来 ， 他 给=para/for 每 个 人=personas/people 带·了=completado/completed 一=un/a 份 特产 。 | Volvió de Yunnan con un producto típico para cada quien. | He came back from Yunnan with a local treat for everyone. |
+| 从 云南 回来 ， 他 给=para/for 每 个 人=personas/people 带·了=completado/completed 一=un/a 份=unidad/unit 特产 。 | Volvió de Yunnan con un producto típico para cada quien. | He came back from Yunnan with a local treat for everyone. |
 | 这里 的 特产 是=es/is 一=un/a 种 用 大米 做 的 甜品 。 | El producto típico de aquí es un dulce hecho de arroz. | The local specialty here is a dessert made from rice. |
 
 ## rule fork-and-straw
@@ -153,7 +153,7 @@ It’s the opposite of 香. 臭豆腐 “stinks but tastes great”: 闻着臭�
 | --- | --- | --- |
 | [沿/从/把] 着 这 条 河 走 十 分钟 ， 就 能=puede/can 看见 夜市 。 | Camina diez minutos a lo largo de este río y verás el mercado nocturno. | Walk along this river for ten minutes, and you’ll see the night market. |
 | 沿 路 都 是=es/is 卖 小吃 的 ， 走 两 步 就 想=quiero/want_to 停 下来 。 | A lo largo de la calle todo son puestos de comida: das dos pasos y ya quieres pararte. | There are snack stalls all along the street. You take two steps and want to stop. |
-| 别 坐 在=en/at 床 沿=orilla/edge 上=en/on ， 会=futuro/will 掉 下来 。 | No te sientes en la orilla de la cama, te vas a caer. | Don’t sit on the edge of the bed. You’ll fall off. |
+| 别 坐=sentarse/sit 在=en/at 床 沿=orilla/edge 上=en/on ， 会=futuro/will 掉 下来 。 | No te sientes en la orilla de la cama, te vas a caer. | Don’t sit on the edge of the bed. You’ll fall off. |
 | 那 条 路 沿=bordear/run_along 河 ， 晚上 很 安静 。 | Esa calle bordea el río y de noche es tranquila. | That road runs along the river, and it’s quiet at night. |
 
 ## rule in-the-crowd
@@ -172,9 +172,9 @@ It’s the opposite of 香. 臭豆腐 “stinks but tastes great”: 闻着臭�
 | text | es | en |
 | --- | --- | --- |
 | 门口 站2·着 一 [群/根/颗] 学生 ， 正在 等 老师 。 | En la entrada hay un grupo de estudiantes esperando al maestro. | There’s a group of students at the door, waiting for their teacher. |
-| 他 在=en/at 人群 里=en/in 找·了=completado/completed 半 天 ， 也=tampoco/either 没 看见 女儿 。 | Buscó un buen rato entre la multitud, pero no vio a su hija. | He searched the crowd for ages but couldn’t see his daughter. |
+| 他 在=en/at 人群 里=en/in 找·了=completado/completed 半天 ， 也=tampoco/either 没 看见 女儿 。 | Buscó un buen rato entre la multitud, pero no vio a su hija. | He searched the crowd for ages but couldn’t see his daughter. |
 | 早上 八 点 的 地铁 最 [挤/淡/臭] 。 | El metro va más lleno que nunca a las ocho de la mañana. | The subway is most crowded at eight in the morning. |
-| 牙膏 快=casi/almost 用 完 了 ， 我 挤=exprimir/squeeze 了 半 天=día/day 才 挤=exprimir/squeeze 出 一点儿 。 | Ya casi no hay pasta de dientes: la exprimí un buen rato y apenas salió un poquito. | The toothpaste’s almost gone. I squeezed for ages and only got a tiny bit out. |
+| 牙膏 快=casi/almost 用 完 了 ， 我 挤=exprimir/squeeze 了 半天 才 挤=exprimir/squeeze 出=hacia_fuera/out 一点儿 。 | Ya casi no hay pasta de dientes: la exprimí un buen rato y apenas salió un poquito. | The toothpaste’s almost gone. I squeezed for ages and only got a tiny bit out. |
 
 ## rule while-you-re-at-it
 
@@ -191,7 +191,7 @@ It’s doing something effortlessly, in passing: 随手关门. It can also be ca
 
 | text | es | en |
 | --- | --- | --- |
-| 离开 房间 时 ， 请 [随手/多么/至今] 关 灯 。 | Al salir de la habitación, apague la luz. | Please turn off the lights when you leave the room. |
+| 离开 房间 时 ， 请 [随手/多么/至今] 关=apagar/turn_off 灯 。 | Al salir de la habitación, apague la luz. | Please turn off the lights when you leave the room. |
 | 我 随手 把 钥匙 放·在=en/at 桌子 上=en/on ， 现在 找 不 到=lograr/manage 了 。 | Dejé las llaves en la mesa sin fijarme y ahora no las encuentro. | I left my keys on the table without thinking, and now I can’t find them. |
 
 ## rule burning-and-boiling
@@ -209,9 +209,9 @@ It’s doing something effortlessly, in passing: 随手关门. It can also be ca
 
 | text | es | en |
 | --- | --- | --- |
-| 水 [烧/煮/炒] 开 了 ， 可以 喝 茶 了 。 | Ya hirvió el agua, podemos tomar té. | The water’s boiled. We can have tea now. |
+| 水 [烧/煮/炒] 开=hervir/boil 了 ， 可以 喝 茶 了 。 | Ya hirvió el agua, podemos tomar té. | The water’s boiled. We can have tea now. |
 | 他 把 她 写 的 信 都 烧 了 。 | Quemó todas las cartas que ella le había escrito. | He burned all the letters she’d written. |
-| 客人 六 点 到 ， 先 把 啤酒 冰 上=puesto/on 。 | Los invitados llegan a las seis; ve poniendo a enfriar la cerveza. | The guests are coming at six. Put the beer on ice. |
+| 客人 六 点 到 ， 先 把 啤酒 冰=enfriar/chill 上=puesto/on 。 | Los invitados llegan a las seis; ve poniendo a enfriar la cerveza. | The guests are coming at six. Put the beer on ice. |
 
 ## rule especially-so
 
@@ -265,7 +265,7 @@ In China you pay for nearly everything with one: you scan the seller’s, 扫二
 | text | es | en |
 | --- | --- | --- |
 | 扫 一下 桌子 上=en/on 的 [二维码/吸管/叉子] ， 就 能=puede/can 点2 菜 。 | Escanea el código QR de la mesa para pedir. | Scan the QR code on the table to order. |
-| 手机 没=no_tener/not_have 电 了 ， 二维码 打=abrir/open 不 开 。 | Se me acabó la pila y no puedo abrir el código QR. | My phone’s dead, so I can’t open the QR code. |
+| 手机 没=no_tener/not_have 电 了 ， 二维码 打=abrir/open 不 开=abrir/open 。 | Se me acabó la pila y no puedo abrir el código QR. | My phone’s dead, so I can’t open the QR code. |
 
 ## dialogue the-stinky-tofu-test
 
@@ -278,7 +278,7 @@ In China you pay for nearly everything with one: you scan the seller’s, 扫二
 | dawei | 这 就 是=es/is 臭 豆腐 ！ 老板 ， 来 两 份 ！ | ¡Es el famoso tofu apestoso! Oiga, ¡dos porciones! | That’s the famous stinky tofu! Two servings, please! |
 | clerk | 好 ， 十·六 块 。 二维码 在=en/in 这儿 。 | Son dieciséis yuanes. Aquí está el código. | That’s sixteen yuan. Here’s the QR code. |
 | ali | 这 是=énfasis/emphasis 用=con/with 什么 做 的=énfasis/emphasis ？ 袜子 吗 ？ | ¿De qué está hecho esto? ¿De calcetines? | What’s this made of? Socks? |
-| dawei | 你 尝 一=un/a 口 。 不 好吃 ， 我 请 你 吃 一=un/a 个 月 的 雪糕 。 | Prueba un bocado. Si no te gusta, te invito paletas un mes entero. | Take one bite. If you don’t like it, I’ll buy you ice cream for a month. |
+| dawei | 你 尝 一=un/a 口=bocado/bite 。 不 好吃 ， 我 请 你 吃 一=un/a 个 月 的 雪糕 。 | Prueba un bocado. Si no te gusta, te invito paletas un mes entero. | Take one bite. If you don’t like it, I’ll buy you ice cream for a month. |
 | ali | …… 哎 ？ 奇怪 ， 吃 起来=al/when 真 的 挺 香 。 | …¿Eh? Qué raro, de sabor está bastante rico. | …Huh? That’s weird. It actually tastes pretty good. |
 | dawei | 老板 ， 再 来 三 份 ！ 他 以前 说 他 只2 吃 包子 。 | ¡Jefe, otras tres! Y eso que él decía que solo comía bollos. | Three more, please! He used to say he only ate buns. |
 | ali | 别 告诉 房东 阿姨 。 | No le vayas a decir a la casera. | Don’t tell the landlady. |
@@ -291,10 +291,10 @@ In China you pay for nearly everything with one: you scan the seller’s, 扫二
 | text | es | en |
 | --- | --- | --- |
 | 第-一 次 去 夜市 ？ 我们 给=para/for 您 准备 了 五 个 建议 。 | ¿Primera vez en un mercado nocturno? Le tenemos cinco consejos. | First time at a night market? We have five tips for you. |
-| 第-一 ， 傍晚 就 去 ， 八 点 以后 人群 挤 得 走 不 动 。 | Uno: vaya al atardecer; después de las ocho hay tanta gente que no se puede ni caminar. | One: go at dusk. After eight, it’s so packed you can hardly move. |
+| 第-一 ， 傍晚 就 去 ， 八 点 以后 人群 挤 得 走 不 动=poder_mover/budge 。 | Uno: vaya al atardecer; después de las ocho hay tanta gente que no se puede ni caminar. | One: go at dusk. After eight, it’s so packed you can hardly move. |
 | 第 二 ， 先 沿·着 街 走 一=un/a 遍 ， 看看 有=hay/there_is 什么 特色 ， 再=luego/then 决定 吃 什么 。 | Dos: primero recorra toda la calle para ver qué especialidades hay, y luego decida. | Two: walk the whole street first to see what the specialties are, then decide what to eat. |
-| 第 三 ， 每 种 只2 买 一=un/a 份 ， 跟 朋友 分·着 吃 。 | Tres: compre una sola porción de cada cosa y compártala con sus amigos. | Three: buy just one serving of each thing and share it with friends. |
-| 第 四 ， 哪 家=unidad/unit 排队 的 人 多=muchos/many ， 哪 家=unidad/unit 一般 就 好吃 。 | Cuatro: donde hay más fila, casi siempre se come mejor. | Four: the stall with the longest line is usually the best. |
+| 第 三 ， 每 种 只2 买 一=un/a 份 ， 跟 朋友 分=dividir/divide·着 吃 。 | Tres: compre una sola porción de cada cosa y compártala con sus amigos. | Three: buy just one serving of each thing and share it with friends. |
+| 第 四 ， 哪 家=unidad/unit 排队 的 人 多=muchos/many ， 哪 家=unidad/unit 一般=regular/average 就 好吃 。 | Cuatro: donde hay más fila, casi siempre se come mejor. | Four: the stall with the longest line is usually the best. |
 | 第 五 ， 叉子 、 吸管 和 纸 袋 别 随手 扔 。 | Cinco: no tire por ahí los tenedores, los popotes ni las bolsas de papel. | Five: don’t just drop your forks, straws and paper bags. |
 
 ## text the-lamp-at-the-corner
@@ -307,7 +307,7 @@ In China you pay for nearly everything with one: you scan the seller’s, 扫二
 | 学校 门口 的 夜市 里=en/in ， 有=hay/there_is 一 对=pareja/pair 卖 烧烤 的 夫妻 ， 一=en_cuanto/as_soon_as 卖 就 是=es/is 十·五 年=años/years 。 | En el mercado nocturno de la escuela hay una pareja que vende brochetas desde hace quince años. | At the night market by the school, there’s a couple who’ve been selling barbecue for fifteen years. |
 | 他们=su/their 的 灯 比 别人 的 亮 ， 晚上 下课 的 学生 沿·着 小 路 走 ， 都 能=puede/can 看见 。 | Su lámpara alumbra más que las otras: los estudiantes que salen de noche la ven desde el camino. | Their lamp is brighter than the others, so students walking home along the path after evening classes can always see it. |
 | 去年 冬天 ， 老板 生病 住院 ， 那 天 晚上 ， 灯 没 亮 。 | El invierno pasado el dueño se enfermó y lo hospitalizaron, y la lámpara no se encendió. | Last winter, the owner fell ill and went into the hospital, and the lamp stayed dark. |
-| 第 二 天 ， 门 上=en/on 有=hay/there_is 人=gente/people 留·了=completado/completed 一=un/a 张2 条=nota/note ： “ 叔叔 ， 我们 等 您 回来 。 ” | Al día siguiente alguien dejó un papelito en la puerta: «Señor, lo esperamos de vuelta». | The next day, someone left a note on the door: “We’re waiting for you to come back.” |
+| 第 二 天 ， 门 上=en/on 有=hay/there_is 人=gente/people 留=dejar/leave·了=completado/completed 一=un/a 张2 条=nota/note ： “ 叔叔 ， 我们 等 您 回来 。 ” | Al día siguiente alguien dejó un papelito en la puerta: «Señor, lo esperamos de vuelta». | The next day, someone left a note on the door: “We’re waiting for you to come back.” |
 | 后来 条=notas/notes 越来越 多=muchos/many ， 像 一 群 小 鸟 似的 。 | Luego hubo más y más papelitos, como una bandada de pajaritos. | More and more notes appeared, like a flock of little birds. |
 | 一=un/a 个 月 以后 ， 灯 又 亮 了 ， 那 天 来 的 学生 格外 多=muchos/many 。 | Un mes después la lámpara volvió a encenderse, y ese día llegaron más estudiantes que nunca. | A month later, the lamp came back on, and more students came that day than ever. |
 | 老板 一边 烤 肉 一边 笑 ： “ 今天 不用 扫 二维码 ， 我 请客 ！ ” | El dueño asaba la carne y se reía: «Hoy no hay que escanear nada, ¡yo invito!». | The owner laughed as he grilled. “No need to scan the QR code today. It’s on me!” |

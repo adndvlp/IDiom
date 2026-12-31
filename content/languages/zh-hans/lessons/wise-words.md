@@ -78,8 +78,8 @@ Written Chinese favors 如: 如有 is 要是有; 如何 is 怎么 or 怎么样; 
 | text | es | en |
 | --- | --- | --- |
 | 你 说 得 有=tiene/has [道理/以来/好运] ， 我 听 你=tu/your 的 。 | Tienes razón, te haré caso. | You have a point. I’ll do as you say. |
-| 他 或许 不 知道 今天 开 会2 。 | Quizá no sabe que hoy hay reunión. | Maybe he doesn’t know there’s a meeting today. |
-| 律师 拿 出 了 有力 的 证据 。 | El abogado presentó pruebas contundentes. | The lawyer produced strong evidence. |
+| 他 或许 不 知道 今天 开会 。 | Quizá no sabe que hoy hay reunión. | Maybe he doesn’t know there’s a meeting today. |
+| 律师 拿 出=hacia_fuera/out 了 有力 的 证据 。 | El abogado presentó pruebas contundentes. | The lawyer produced strong evidence. |
 
 ## rule just-in-case
 
@@ -115,10 +115,10 @@ One in ten thousand: something that almost certainly won’t happen, and it’s 
 
 | text | es | en |
 | --- | --- | --- |
-| 高铁 [以/便/其] 每 小时=horas/hours 三·百 公里 的 速度 向 北京 开 去 。 | El tren de alta velocidad va hacia Beijing a trescientos kilómetros por hora. | The high-speed train heads for Beijing at three hundred kilometers an hour. |
+| 高铁 [以/便/其] 每 小时=horas/hours 三·百 公里 的 速度 向 北京 开=ir/head 去 。 | El tren de alta velocidad va hacia Beijing a trescientos kilómetros por hora. | The high-speed train heads for Beijing at three hundred kilometers an hour. |
 | 她=su/her 的 歌 一直 为3 大家 所=pasiva/passive 喜爱 。 | Sus canciones siempre han sido muy queridas por todos. | Her songs have always been loved by everyone. |
 | 老人 说·完 便 走·了=completado/completed 。 | El anciano terminó de hablar y se fue. | The old man finished speaking and left. |
-| 这 个 道理 早 就 为3 大家 所=passive 接受 。 | Esa idea la aceptan todos desde hace mucho. | That idea was accepted by everyone long ago. |
+| 这 个 道理 早 就 为3 大家 所=pasiva/passive 接受 。 | Esa idea la aceptan todos desde hace mucho. | That idea was accepted by everyone long ago. |
 
 ## rule its-and-a-certain
 
@@ -155,8 +155,8 @@ Toneless 头 makes nouns: 石头, 木头, 里头. With an adjective, it’s what
 | text | es | en |
 | --- | --- | --- |
 | 大卫 直播 尝 到=lograr/manage 了 甜·头2 ， 现在 每 天 都 做 。 | David le tomó el gusto a transmitir en vivo y ahora lo hace todos los días. | David got a taste for livestreaming, and now he does it every day. |
-| 不 听 医生 的 ， 你 [早晚/其实/亲自] 会=futuro/will 吃 苦·头2 。 | Si no le haces caso al médico, tarde o temprano lo vas a pagar. | Ignore the doctor and you’ll pay for it sooner or later. |
-| 这 部 电影 没=no_tener/not_have 什么 看·头2 。 | Esa película no vale gran cosa. | That movie’s not really worth watching. |
+| 不 听 医生 的 ， 你 [早晚/其实/亲自] 会=futuro/will 吃 苦=sufrimiento/hardship·头2 。 | Si no le haces caso al médico, tarde o temprano lo vas a pagar. | Ignore the doctor and you’ll pay for it sooner or later. |
+| 这 部=unidad/unit 电影 没=no_tener/not_have 什么 看·头2 。 | Esa película no vale gran cosa. | That movie’s not really worth watching. |
 
 ## rule daring-and-liking
 
@@ -185,10 +185,10 @@ Toneless 头 makes nouns: 石头, 木头, 里头. With an adjective, it’s what
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| dawei | 张 爷爷 ， 比赛 还 有=hay/there_is 三 周 ， 我 第 三 段 还=todavía/still 不 会=sé/can 。 | Abuelo Zhang, faltan tres semanas para la competencia y todavía no me sale la tercera parte. | Grandpa Zhang, the competition’s in three weeks, and I still can’t do the third part. |
+| dawei | 张 爷爷 ， 比赛 还 有=hay/there_is 三 周 ， 我 第 三 段=parte/part 还=todavía/still 不 会=sé/can 。 | Abuelo Zhang, faltan tres semanas para la competencia y todavía no me sale la tercera parte. | Grandpa Zhang, the competition’s in three weeks, and I still can’t do the third part. |
 | zhang | 车 到 山 前=delante/in_front 必 有=hay/there_is 路 。 | Al llegar al pie del monte, siempre aparece el camino. | When the cart reaches the mountain, there’ll be a way through. |
 | dawei | 万一 没有=no_hay/there_isn’t 路 呢 ？ | ¿Y si no hay camino? | What if there isn’t? |
-| zhang | 那=entonces/then 就 下=bajar/get_off 车 ， 走 过2 去 。 | Entonces te bajas y vas a pie. | Then you get out and walk. |
+| zhang | 那=entonces/then 就 下=bajar/get_off 车 ， 走 过去 。 | Entonces te bajas y vas a pie. | Then you get out and walk. |
 | dawei | 可是 别人 都 学 得 比 我 快=rápido/quickly ！ | ¡Pero los demás aprenden más rápido que yo! | But everyone else learns faster than I do! |
 | zhang | 笨 鸟 先 飞 。 你 早上 五 点 来 。 | El pájaro torpe sale a volar antes. Ven a las cinco de la mañana. | The clumsy bird flies first. Be here at five in the morning. |
 | dawei | 五 点 ？ 那=entonces/then 我 或许 …… 或许 没有 那么 笨 。 | ¿A las cinco? Entonces quizá… quizá no soy tan torpe. | Five? Then maybe… maybe I’m not that clumsy. |
@@ -205,7 +205,7 @@ Toneless 头 makes nouns: 石头, 木头, 里头. With an adjective, it’s what
 | 孔子 说 ：“ 你 还 有=tiene/has 父母 和 哥哥 ， 如何 能 不 先 跟 他们 商量 ？ ” | «Tienes padres y un hermano mayor», dijo Confucio. «¿Cómo vas a hacerlo sin consultarlos antes?» | “You have your parents and an older brother,” said Confucius. “How can you do that without talking to them first?” |
 | 后来 ， 另 一=un/a 个 学生 问 了 同样 的 问题 。 孔子 却 说 ：“ 当然 ， 马上 就 去 做 ！ ” | Más tarde, otro alumno le hizo la misma pregunta. Pero Confucio le dijo: «¡Claro, hazlo enseguida!» | Later, another student asked the same question. But Confucius said, “Of course! Do it right away!” |
 | 旁边 的 人=personas/people 听·了=completado/completed ， 觉得 很 奇怪 ， 便 问 他 为什么 如此 回答 。 | A los que estaban al lado les extrañó, y le preguntaron por qué respondía así. | The people beside him found this odd and asked why he’d answered that way. |
-| “ 第-一 个 敢于 做 事 ， 可是 太 急 ， 所以 我 拉 他 一下 。 第 二 个 胆小 ， 所以 我 推 他 一下 。 ” | «El primero se atreve a todo, pero se precipita, así que lo freno. El segundo es miedoso, así que lo empujo.» | “The first one isn’t afraid to act, but he rushes into things, so I hold him back. The second one’s timid, so I give him a push.” |
+| “ 第-一 个 敢于 做 事 ， 可是 太 急=apurarse/hurry ， 所以 我 拉 他 一下 。 第 二 个 胆小 ， 所以 我 推 他 一下 。 ” | «El primero se atreve a todo, pero se precipita, así que lo freno. El segundo es miedoso, así que lo empujo.» | “The first one isn’t afraid to act, but he rushes into things, so I hold him back. The second one’s timid, so I give him a push.” |
 | 孔子 还=además/also 说·过 ， 三 个 人=personas/people 一起 走 ， 其中 必 有=hay/there_is 一=un/a 个 可以 当 他=su/his 的 老师 。 | Confucio también dijo que, si tres personas caminan juntas, seguro que una de ellas puede ser su maestro. | Confucius also said that when three people walk together, one of them is sure to be someone he can learn from. |
 
 ## text mister-just-in-case
@@ -218,6 +218,6 @@ Toneless 头 makes nouns: 石头, 木头, 里头. With an adjective, it’s what
 | 某 公司 有=hay/there_is 一=un/a 位 万 先生 。 他 出差 两 天=días/days ， 要=hay_que/have_to 带 三 个 箱子 。 | En cierta empresa hay un señor Wan. Para dos días de viaje de trabajo lleva tres maletas. | At a certain company, there’s a Mr. Wan. For a two-day business trip, he takes three suitcases. |
 | 同事 问 他 为什么 。 他 说 ：“ 万一 下雨 呢 ？ 万一 天气 变 冷 呢 ？ 万一 客户 请 我 去 游泳 呢 ？ ” | Un colega le preguntó por qué. «¿Y si llueve? ¿Y si hace frío? ¿Y si el cliente me invita a nadar?» | A coworker asked him why. “What if it rains? What if it turns cold? What if the client invites me swimming?” |
 | 于是 ， 伞 、 毛衣 、 游泳 用 的 衣服 ， 还=además/also 有=hay/there_is 五 种 药 ， 都 进 了 箱子 。 每 次 出门 都 如同 搬家 。 | Así que el paraguas, el suéter, el traje de baño y cinco medicinas van a dar a la maleta. Cada salida parece una mudanza. | So into the suitcases go an umbrella, a sweater, swim trunks and five kinds of medicine. Every trip is like moving house. |
-| 今天 他 第-一 个 到 火车 站 。 工作 人员 说 ：“ 先生 ， 请 拿 出 您=su/your 的 身份证 。 ” | Hoy llegó el primero a la estación. «Señor, su identificación, por favor», le dijo la empleada. | Today he was the first one at the station. “Sir, your ID, please,” said the attendant. |
-| 万 先生 打开 三 个 箱子 ， 从 上=arriba/up 找 到=hasta/to 下=abajo/down ， 最后 给=a/to 妻子 打 了 个 电话 。 身份证 在=está/is 桌子 上=en/on 。 | El señor Wan abrió las tres maletas, buscó de arriba abajo y acabó llamando a su esposa. La identificación estaba en la mesa. | Mr. Wan opened all three suitcases, searched from top to bottom, and in the end called his wife. His ID was on the table. |
+| 今天 他 第-一 个 到 火车 站 。 工作 人员 说 ：“ 先生 ， 请 拿 出=hacia_fuera/out 您=su/your 的 身份证 。 ” | Hoy llegó el primero a la estación. «Señor, su identificación, por favor», le dijo la empleada. | Today he was the first one at the station. “Sir, your ID, please,” said the attendant. |
+| 万 先生 打开 三 个 箱子 ， 从 上=arriba/up 找 到=hasta/to 下=abajo/down ， 最后 给=a/to 妻子 打=hacer/make 了 个 电话 。 身份证 在=está/is 桌子 上=en/on 。 | El señor Wan abrió las tres maletas, buscó de arriba abajo y acabó llamando a su esposa. La identificación estaba en la mesa. | Mr. Wan opened all three suitcases, searched from top to bottom, and in the end called his wife. His ID was on the table. |
 | 妻子 问 ：“ 你 怎么=por_qué/how_come 没 带 呢 ？ ” 他 说 ：“ 我 怕 丢·了=completado/completed …… 万一 丢·了=completado/completed 呢 ？ ” | «¿Por qué no la llevaste?», preguntó ella. «Me daba miedo perderla… ¿y si la perdía?» | “Why didn’t you bring it?” she asked. “I was afraid I’d lose it. What if I had?” |

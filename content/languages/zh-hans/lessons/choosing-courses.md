@@ -213,7 +213,7 @@ It’s the highest level of schooling you’ve completed: 大学学历, 本科�
 
 | text | es | en |
 | --- | --- | --- |
-| 这 份 工作 要求 本科 以上 [学历/学年/讲座] 。 | Para este trabajo piden licenciatura o más. | This job requires a bachelor’s degree or higher. |
+| 这 份=unidad/unit 工作 要求 本科 以上 [学历/学年/讲座] 。 | Para este trabajo piden licenciatura o más. | This job requires a bachelor’s degree or higher. |
 | 学历 高 ， 不 一定 能力 就 强 。 | Tener muchos estudios no siempre significa ser más capaz. | A better degree doesn’t always mean better skills. |
 
 ## rule and-also
@@ -261,11 +261,11 @@ In signs and notices, 本 points to whoever is speaking or to what’s current: 
 | --- | --- | --- | --- |
 | professor | 玛丽 ， 你 一共 选 了 …… 九 个 课程 ？ | María, ¿te inscribiste a… nueve materias? | María, you’ve signed up for… nine courses? |
 | mali | 对 ， 林 教授 。 每 个 都 很 有意思 ， 我 一=un/a 个 也=ni/even 不 想=quiero/want_to 放弃 。 | Sí, profesor Lin. Todas son muy interesantes, no quiero dejar ninguna. | Yes, Professor Lin. They’re all so interesting. I don’t want to give up a single one. |
-| professor | 一=un/a 个 学年 四·十 个 学分 就 够 了 ， 你=tu/your 的 课 加 起来=en_total/up=en_total/up 有=tiene/has 六·十 多=y_pico/plus 个 。 | Con cuarenta créditos al año basta, y tus materias suman más de sesenta. | Forty credits a year is enough, and yours add up to more than sixty. |
+| professor | 一=un/a 个 学年 四·十 个 学分 就 够 了 ， 你=tu/your 的 课 加 起来=en_total/up 有=tiene/has 六·十 多=y_pico/plus 个 。 | Con cuarenta créditos al año basta, y tus materias suman más de sesenta. | Forty credits a year is enough, and yours add up to more than sixty. |
 | mali | 学分 多=muchos/many 不 是=es/is 好 事 吗 ？ | ¿Y no es bueno tener muchos créditos? | Isn’t it good to have lots of credits? |
 | professor | 你 看 ， 周 二 上午 ， 你 同时 要=tienes_que/have_to 上=tener/have 三 个 课 。 | Mira: el martes en la mañana tienes tres clases al mismo tiempo. | Look, on Tuesday morning you have three classes at the same time. |
-| mali | …… 啊2 。 我 还=todavía/still 以为 自己 能=puedo/can 赶·上=lograr/manage 呢=énfasis/emphasis 。 | …Ah. Creí que alcanzaba a llegar. | …Oh. I thought I could make it to all of them. |
-| professor | 做 学者 不 用 着急 。 我 建议 你 先 选 五 个 ， 再=luego/then 去 听 几=unos/a_few 个 讲座 。 | Para ser investigadora no hay prisa. Te sugiero que elijas cinco y vayas a algunas conferencias. | There’s no rush to become a scholar. I suggest you pick five, then go along to some lectures. |
+| mali | …… 啊2 。 我 还=todavía/still 以为 自己 能=puedo/can 赶上 呢=énfasis/emphasis 。 | …Ah. Creí que alcanzaba a llegar. | …Oh. I thought I could make it to all of them. |
+| professor | 做 学者 不用 着急 。 我 建议 你 先 选 五 个 ， 再=luego/then 去 听 几=unos/a_few 个 讲座 。 | Para ser investigadora no hay prisa. Te sugiero que elijas cinco y vayas a algunas conferencias. | There’s no rush to become a scholar. I suggest you pick five, then go along to some lectures. |
 | mali | 好 。 那=entonces/then …… 六 个 行 吗 ？ | Está bien. Entonces… ¿pueden ser seis? | All right. Then… how about six? |
 
 ## text letter-of-admission
@@ -291,9 +291,9 @@ In signs and notices, 本 points to whoever is speaking or to what’s current: 
 | text | es | en |
 | --- | --- | --- |
 | 报到 那 天 ， 历史 系 来 了 一=un/a 位 七·十·一 岁 的 老人 。 | El día de las inscripciones llegó al departamento de Historia un señor de setenta y un años. | On registration day, a seventy-one-year-old man turned up at the history department. |
-| 办公室 的 老师 问 ： “ 您 是=es/is 来 送 孙子 的 吧 ？ ” | La maestra de la oficina le preguntó: «Viene a dejar a su nieto, ¿verdad?». | The teacher in the office asked, “You’re dropping off your grandson, aren’t you?” |
-| “ 不 ， 我 是=soy/am 来 报到 的 。 ” 他 拿 出 了 自己 的 录取 通知 。 | «No, vengo a inscribirme», dijo, y sacó su carta de admisión. | “No, I’m here to check in,” he said, and took out his own letter of admission. |
+| 办公室 的 老师 问 ： “ 您 是=es/is 来 送=llevar/take 孙子 的 吧 ？ ” | La maestra de la oficina le preguntó: «Viene a dejar a su nieto, ¿verdad?». | The teacher in the office asked, “You’re dropping off your grandson, aren’t you?” |
+| “ 不 ， 我 是=soy/am 来 报到 的 。 ” 他 拿 出=hacia_fuera/out 了 自己 的 录取 通知 。 | «No, vengo a inscribirme», dijo, y sacó su carta de admisión. | “No, I’m here to check in,” he said, and took out his own letter of admission. |
 | 他 年轻 时 考·上=lograr/manage 了 大学 ， 可是 家=casa/home 里=en/in 没=no_tener/not_have 钱 ， 只好 去 工作 。 | De joven lo aceptaron en la universidad, pero en su casa no había dinero y tuvo que ponerse a trabajar. | When he was young, he’d got into college, but his family had no money, so he had to go to work. |
 | 现在 他 上午 听 课 ， 下午 看 教材 ， 晚上 给=a/to 妻子 讲 历史 。 | Ahora va a clases en la mañana, estudia en la tarde y en la noche le cuenta historia a su esposa. | Now he goes to class in the morning, reads his textbooks in the afternoon and teaches his wife history in the evening. |
 | 有=hay/there_is 记者 问 他 ， 这个 年龄 ， 还 有=hay/there_is 必要 学 吗 ？ | Un periodista le preguntó si a su edad todavía hacía falta estudiar. | A reporter asked him whether there was any need to study at his age. |
-| 他 笑 了 ： “ 学历 可能 没有=no_hay/there_isn’t 用 ， 学习 有=hay/there_is 用 。 ” | Él se rio: «El título quizá no me sirva. Estudiar, sí». | He laughed. “The degree may be no use. The learning is.” |
+| 他 笑 了 ： “ 学历 可能 没有=no_hay/there_isn’t 用 ， 学习 有用 。 ” | Él se rio: «El título quizá no me sirva. Estudiar, sí». | He laughed. “The degree may be no use. The learning is.” |

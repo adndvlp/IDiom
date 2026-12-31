@@ -80,7 +80,7 @@ El 拼音 escribe los sonidos del chino con 字母 latinas y marcas de tono. Se 
 | text | es | en |
 | --- | --- | --- |
 | 汉字 没有=no_hay/there_isn’t [字母/读音/意义] ， 但是 拼音 有=tiene/has 。 | Los caracteres chinos no tienen letras, pero el pinyin sí. | Chinese characters don’t have letters, but pinyin does. |
-| 不 认识 的 字 ， 我 会=futuro/will 在 上面 写 拼音 。 | Cuando no conozco un carácter, le escribo el pinyin arriba. | When I don’t know a character, I write the pinyin above it. |
+| 不 认识 的 字 ， 我 会=futuro/will 在=en/in 上面 写 拼音 。 | Cuando no conozco un carácter, le escribo el pinyin arriba. | When I don’t know a character, I write the pinyin above it. |
 | “ 爸爸 ” 的 拼音 有=tiene/has 四 个 字母 ， 其实 是=es/is 两 个 字母 重复 两 次=veces/times 。 | El pinyin de «papá» tiene cuatro letras; en realidad son dos letras repetidas. | The pinyin for “dad” has four letters; really it’s two letters repeated. |
 
 ## rule reading-out-loud
@@ -172,7 +172,7 @@ A 比喻 explains one thing by means of another. You build one with 像……一
 | text | es | en |
 | --- | --- | --- |
 | 作家 用=con/with 了 一=un/a 个 [比喻/拼音/学分] ： 城市 像 一=un/a 个 不 睡觉 的 孩子 。 | El escritor usó una metáfora: la ciudad es como un niño que no se duerme. | The writer used a metaphor: the city is like a child who won’t sleep. |
-| “ 打 ” 字 的 用法 特别 多=muchos/many ： 打 球 、 打 电话 、 打车 …… | El verbo 打 tiene muchísimos usos: jugar a la pelota, llamar por teléfono, tomar un taxi… | 打 has so many uses: play ball, make a call, take a taxi… |
+| “ 打 ” 字 的 用法 特别 多=muchos/many ： 打 球 、 打=hacer/make 电话 、 打车 …… | El verbo 打 tiene muchísimos usos: jugar a la pelota, llamar por teléfono, tomar un taxi… | 打 has so many uses: play ball, make a call, take a taxi… |
 | 很 多=muchos/many 作家 用=con/with 河 来=para/to 比喻=comparar/compare 时间 。 | Muchos escritores comparan el tiempo con un río. | Many writers compare time to a river. |
 
 ## rule over-and-over
@@ -229,7 +229,7 @@ In 数一数, 数 means to count and is read shǔ; in 数字, it’s shù. 同�
 
 | text | es | en |
 | --- | --- | --- |
-| 老师 [数2/念/搬]·了=completado/completed 三 遍 ， 还是 少 一=un/a 个 学生 。 | La maestra contó tres veces y seguía faltando un alumno. | The teacher counted three times, and there was still one student missing. |
+| 老师 [数2/念/搬]·了=completado/completed 三 遍 ， 还是=aun_así/still 少 一=un/a 个 学生 。 | La maestra contó tres veces y seguía faltando un alumno. | The teacher counted three times, and there was still one student missing. |
 | 我们 俩 是=somos/are 同一 天 出生 的 。 | Los dos nacimos el mismo día. | We were both born on the same day. |
 
 ## dialogue five-ways-to-say-ok
@@ -267,7 +267,7 @@ In 数一数, 数 means to count and is read shǔ; in 数字, it’s shù. 同�
 
 | text | es | en |
 | --- | --- | --- |
-| “ 加油 ” 这个 词 ， 我 反复 想=pensar/think·了=completado/completed 很 久 ， 还是 不 知道 怎么 翻译 。 | Llevo mucho tiempo dándole vueltas a 加油 y sigo sin saber cómo traducirlo. | I’ve turned 加油 over in my mind for ages, and I still don’t know how to translate it. |
+| “ 加油 ” 这个 词 ， 我 反复 想=pensar/think·了=completado/completed 很 久 ， 还是=aun_así/still 不 知道 怎么 翻译 。 | Llevo mucho tiempo dándole vueltas a 加油 y sigo sin saber cómo traducirlo. | I’ve turned 加油 over in my mind for ages, and I still don’t know how to translate it. |
 | 它 原来 的 意思 很 简单 ： 车 没=no_tener/not_have 油 了 ， 去 加油站 加 油 。 | Su sentido original es muy sencillo: al coche se le acabó la gasolina y hay que echarle más. | Its original meaning is simple: the car’s out of gas, so you go to a gas station and fill up. |
 | 可是 比赛 的 时候 ， 考试 以前 ， 朋友 生病 了 ， 大家 都 说 “ 加油 ” 。 | Pero en un partido, antes de un examen o cuando un amigo se enferma, todos dicen 加油. | But at a game, before an exam, or when a friend is ill, everyone says 加油. |
 | 我 喜欢 这个 比喻 ： 你 不 是=es/is 不 行 ， 只是 没=no_tener/not_have 油 了 。 | Me gusta la metáfora: no es que no puedas, es que te quedaste sin gasolina. | I like the metaphor: it’s not that you can’t do it. You’re just out of gas. |

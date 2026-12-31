@@ -80,7 +80,7 @@ A reporter 采访 someone, interviews them, and then 报道 it, reports it as ne
 | --- | --- | --- |
 | 考试 成绩 明天 [公布/传播/占线] 。 | Las notas del examen se publican mañana. | The exam results come out tomorrow. |
 | 学校 在=en/at 网站 上=en/on 发布 了 一=un/a 个 通知 。 | La escuela publicó un aviso en su sitio. | The school posted a notice on its website. |
-| 这 份 报告 我 写·了=completado/completed 一=un/a 个 月 。 | Tardé un mes en escribir este informe. | It took me a month to write this report. |
+| 这 份=unidad/unit 报告 我 写·了=completado/completed 一=un/a 个 月 。 | Tardé un mes en escribir este informe. | It took me a month to write this report. |
 | 有=hay/there_is 问题 要=hay_que/have_to 马上 向 经理 报告=informar/report 。 | Si hay algún problema, hay que informar de inmediato al gerente. | If there’s a problem, report it to the manager right away. |
 
 ## rule how-news-travels
@@ -119,7 +119,7 @@ A reporter 采访 someone, interviews them, and then 报道 it, reports it as ne
 | text | es | en |
 | --- | --- | --- |
 | 这 是=es/is 一=un/a 个 真实 的 故事 。 | Es una historia real. | This is a true story. |
-| [事实/背景/媒体] 跟 你 想 的 不 一样 。 | Los hechos no son como tú crees. | The facts aren’t what you think. |
+| [事实/背景/媒体] 跟 你 想=pensar/think 的 不 一样 。 | Los hechos no son como tú crees. | The facts aren’t what you think. |
 | 了解 这 个 事件 的 背景 以后 ， 我 才 明白 他们 为什么 生气 。 | Solo cuando conocí el contexto del suceso entendí por qué estaban enojados. | It was only after learning the background to the incident that I understood why they were angry. |
 
 ## rule prove-it
@@ -176,7 +176,7 @@ Literally, “line occupied”: you call and the other person is already talking
 
 | text | es | en |
 | --- | --- | --- |
-| 我 给=a/to 她 打·了=completado/completed 十 次=veces/times 电话 ， 一直 [占线/传播/直播] 。 | La llamé diez veces y siempre estaba ocupado. | I called her ten times, and the line was always busy. |
+| 我 给=a/to 她 打=hacer/make·了=completado/completed 十 次=veces/times 电话 ， 一直 [占线/传播/直播] 。 | La llamé diez veces y siempre estaba ocupado. | I called her ten times, and the line was always busy. |
 
 ## dialogue the-tiger-in-sneakers
 
@@ -217,6 +217,6 @@ Literally, “line occupied”: you call and the other person is already talking
 | --- | --- | --- |
 | 两 千 多=y_pico/plus 年=años/years 前 ， 有=hay/there_is 一=un/a 个 人=personas/people 要=ir_a/going_to 离开 自己 的 国家 。 走 以前 ， 他 问 王=rey/king ：“ 要是 有=hay/there_is 人=gente/people 说 街 上=en/on 有=hay/there_is 老虎 ， 您 相信 吗 ？ ” | Hace más de dos mil años, un hombre estaba por irse de su país. Antes de partir le preguntó al rey: «Si alguien le dice que hay un tigre en la calle, ¿usted lo cree?». | Over two thousand years ago, a man was about to leave his country. Before he left, he asked the king, “If someone told you there was a tiger in the street, would you believe it?” |
 | “ 不 相信 。 ” “ 要是 两 个 人=personas/people 说 呢 ？ ” “ 我 会=futuro/will 怀疑 。 ” “ 要是 三 个 人=personas/people 都 说 呢 ？ ” “ 那=entonces/then 我 就 相信 了 。 ” | «No.» «¿Y si se lo dicen dos?» «Tendría mis dudas.» «¿Y si se lo dicen tres?» «Entonces lo creería.» | “No.” “What if two people did?” “I’d start to wonder.” “And if three people said so?” “Then I’d believe it.” |
-| 他 说 ：“ 街 上=en/on 没有 老虎 ， 这 是=es/is 事实 。 可是 三 个 人=personas/people 一·起 说 ， 老虎 就 有=hay/there_is 了 。 ” | El hombre dijo: «Que en la calle no hay ningún tigre es un hecho. Pero basta que lo digan tres, y ya hay tigre». | The man said, “There’s no tiger in the street. That’s a fact. But let three people say so, and there’s your tiger.” |
+| 他 说 ：“ 街 上=en/on 没有 老虎 ， 这 是=es/is 事实 。 可是 三 个 人=personas/people 一起 说 ， 老虎 就 有=hay/there_is 了 。 ” | El hombre dijo: «Que en la calle no hay ningún tigre es un hecho. Pero basta que lo digan tres, y ya hay tigre». | The man said, “There’s no tiger in the street. That’s a fact. But let three people say so, and there’s your tiger.” |
 | 这 个 故事 后来 变成 了 一=un/a 个 成语 。 | La historia acabó convertida en un dicho. | The story later became a saying. |
 | 现在 不 是=es/is 三 个 人=personas/people ， 是=es/is 三 万 人=personas/people 。 传 以前 ， 先 想 一·想=pensar/think ： 谁 看见 了 ？ 有=tiene/has 什么 根据=fundamento/basis ？ | Hoy ya no son tres personas, son treinta mil. Antes de pasar algo, piensa: ¿quién lo vio? ¿En qué se basa? | Today it isn’t three people, it’s thirty thousand. Before you pass something on, think: who saw it? What’s it based on? |

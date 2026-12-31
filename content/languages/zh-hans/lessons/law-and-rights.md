@@ -60,7 +60,7 @@ review:
 | --- | --- | --- |
 | 顾客 有=tiene/has 权 知道 商品 的 成分 。 | El cliente tiene derecho a saber de qué está hecho el producto. | Customers have the right to know what’s in a product. |
 | 保护 自己=propio/own 的 [权利/法院/自由] ， 先 要=hay_que/have_to 了解 法律 。 | Para defender tus derechos primero hay que conocer la ley. | To protect your rights, you first have to know the law. |
-| 没有=sin/without 合同 ， 这样 收 钱 不 合法 。 | Cobrar así, sin contrato, no es legal. | Charging money like this without a contract isn’t legal. |
+| 没有=sin/without 合同 ， 这样 收=cobrar/charge 钱 不 合法 。 | Cobrar así, sin contrato, no es legal. | Charging money like this without a contract isn’t legal. |
 | 这 件=unidad/unit 事 最后 由 法院 决定 。 | Al final, este asunto lo decide un tribunal. | In the end, it’s up to the court to decide. |
 
 ## rule lost-and-looking
@@ -171,14 +171,14 @@ Besides “all,” 所有 is “to own; ownership.” You’ll see it on paperwo
 | who | text | es | en |
 | --- | --- | --- | --- |
 | landlord | 您 好 ， 我 要 报警 ！ 我=mi/my 家=casa/home 的 猫 丢 了 两 天=días/days 了 ！ | ¡Buenas, vengo a hacer una denuncia! ¡Mi gato lleva dos días perdido! | Hello, I need to file a report! My cat’s been missing for two days! |
-| police | 别 急 ， 我们 先 填 表 。 丢失 时间 ？ | Tranquila, primero llenemos el formulario. ¿Cuándo se perdió? | Don’t worry. Let’s fill out the form first. When did it go missing? |
+| police | 别 急=apurarse/hurry ， 我们 先 填 表 。 丢失 时间 ？ | Tranquila, primero llenemos el formulario. ¿Cuándo se perdió? | Don’t worry. Let’s fill out the form first. When did it go missing? |
 | landlord | 前天 晚上 。 灰色 的 ， 很 胖 ， 样子 特别 严肃 。 | Antier en la noche. Es gris, muy gordo y con cara de pocos amigos. | The night before last. He’s gray, he’s very fat, and he looks extremely serious. |
 | police | 严肃 ？ 它 是=eres/are 不 是=es/is 喜欢 睡·在=en/at 电脑 上=en/on ？ | ¿Cara seria? ¿Y le gusta dormirse encima de la computadora? | Serious? Does he like sleeping on the computer? |
 | landlord | 对 对 ！ 您 怎么 知道 ？ | ¡Sí, sí! ¿Cómo lo sabe? | Yes, yes! How did you know? |
-| police | 您 看 那边 。 它 每 个 星期 来 我们 派出所 三 次=veces/times ， 我们 都 叫 它 “ 队长 ” 。 | Mire allá. Viene a la comisaría tres veces por semana. Aquí le decimos «Capitán». | Look over there. He comes to our station three times a week. We call him “Captain.” |
+| police | 您 看 那边 。 它 每 个 星期 来 我们 派出所 三 次=veces/times ， 我们 都 叫=llamar/call 它 “ 队长 ” 。 | Mire allá. Viene a la comisaría tres veces por semana. Aquí le decimos «Capitán». | Look over there. He comes to our station three times a week. We call him “Captain.” |
 | landlord | 什么 ？ ！ 它 已经 有=tiene/has 三 个 家=casa/home 了 ， 这 是=es/is 第-四 个 ！ 这 合法 吗 ？ | ¡¿Qué?! ¡Ya tenía tres casas y esta es la cuarta! ¿Eso es legal? | What?! He already has three homes, and this makes four! Is that even legal? |
-| police | 猫 有=tiene/has 猫 的 自由 。 不过 ， 要 领 它 回·去 ， 请 本人 签字 。 | Un gato tiene su libertad. Eso sí, para llevárselo, firme aquí, por favor. | A cat has its freedom. But if you’d like to take him home, please sign here. |
-| landlord | 我 签 ， 还是 它 签 ？ | ¿Firmo yo o firma él? | Do I sign, or does he? |
+| police | 猫 有=tiene/has 猫 的 自由 。 不过 ， 要 领 它 回去 ， 请 本人 签字 。 | Un gato tiene su libertad. Eso sí, para llevárselo, firme aquí, por favor. | A cat has its freedom. But if you’d like to take him home, please sign here. |
+| landlord | 我 签 ， 还是=aun_así/still 它 签 ？ | ¿Firmo yo o firma él? | Do I sign, or does he? |
 
 ## text the-photo-in-the-window
 
@@ -187,10 +187,10 @@ Besides “all,” 所有 is “to own; ownership.” You’ll see it on paperwo
 
 | text | es | en |
 | --- | --- | --- |
-| 张 爷爷 经过 一=un/a 家=unidad/unit 毛笔 店 ， 看·见 门口 有=hay/there_is 一=un/a 张2 很 大 的 照片 。 照片 上=en/on 那个 写 字 的 老人 ， 就是 他 本人 。 | El abuelo Zhang pasó frente a una tienda de pinceles y vio en la entrada una foto enorme. El anciano que aparecía escribiendo era él mismo. | Grandpa Zhang was passing a brush shop when he saw a huge photo at the entrance. The old man in it, writing characters, was him. |
-| 事先 ， 没有=no_hay/there_isn’t 人=gente/people 询问 过 他 。 陈月 很 生气 ：“ 用=con/with 别人 的 照片 做 广告 ， 必须 得·到=lograr/manage 本人 同意 。 您 有=tiene/has 权 去 法院 ！ ” | Nadie se lo había preguntado antes. Chen Yue se enojó: «Para usar la foto de alguien en un anuncio hace falta su permiso. ¡Tiene derecho a ir a los tribunales!». | Nobody had asked him beforehand. Chen Yue was furious. “They can’t use someone’s photo in an ad without permission. You have the right to take them to court!” |
-| 第-二 天=días/days ， 张 爷爷 走·进 店 里=en/in 。 老板 一=en_cuanto/as_soon_as 看·见 他 ， 脸 都=ya/already 白=blanco/white 了 ， 马上 道歉 ， 还=además/also 说 愿意 赔 钱 。 | Al día siguiente, el abuelo Zhang entró en la tienda. El dueño se puso pálido al verlo; se disculpó enseguida y ofreció una compensación. | The next day, Grandpa Zhang walked into the shop. The owner turned pale at the sight of him, apologized at once and offered to pay. |
-| 张 爷爷 严肃 地 说 ：“ 钱 ， 我 不 要 。 可是 ， 照片 里=en/in 那个 字 写 得 太 差 了 ， 我 不 能=puedo/can 让 大家 看·见 。 请 您 换 一=un/a 张2 。 ” | Muy serio, el abuelo Zhang le dijo: «Dinero no quiero. Pero el carácter de la foto me salió muy mal y no puedo permitir que la gente lo vea. Cámbiela por otra». | Grandpa Zhang said gravely, “I don’t want money. But the character I’m writing in that photo is terrible, and I can’t let people see it. Please put up another one.” |
+| 张 爷爷 经过 一=un/a 家=unidad/unit 毛笔 店 ， 看见 门口 有=hay/there_is 一=un/a 张2 很 大 的 照片 。 照片 上=en/on 那个 写 字 的 老人 ， 就是 他 本人 。 | El abuelo Zhang pasó frente a una tienda de pinceles y vio en la entrada una foto enorme. El anciano que aparecía escribiendo era él mismo. | Grandpa Zhang was passing a brush shop when he saw a huge photo at the entrance. The old man in it, writing characters, was him. |
+| 事先 ， 没有=no_hay/there_isn’t 人=gente/people 询问 过 他 。 陈月 很 生气 ：“ 用=con/with 别人 的 照片 做 广告 ， 必须 得到 本人 同意 。 您 有=tiene/has 权 去 法院 ！ ” | Nadie se lo había preguntado antes. Chen Yue se enojó: «Para usar la foto de alguien en un anuncio hace falta su permiso. ¡Tiene derecho a ir a los tribunales!». | Nobody had asked him beforehand. Chen Yue was furious. “They can’t use someone’s photo in an ad without permission. You have the right to take them to court!” |
+| 第-二 天=días/days ， 张 爷爷 走·进 店 里=en/in 。 老板 一=en_cuanto/as_soon_as 看见 他 ， 脸 都=ya/already 白=blanco/white 了 ， 马上 道歉 ， 还=además/also 说 愿意 赔 钱 。 | Al día siguiente, el abuelo Zhang entró en la tienda. El dueño se puso pálido al verlo; se disculpó enseguida y ofreció una compensación. | The next day, Grandpa Zhang walked into the shop. The owner turned pale at the sight of him, apologized at once and offered to pay. |
+| 张 爷爷 严肃 地 说 ：“ 钱 ， 我 不 要 。 可是 ， 照片 里=en/in 那个 字 写 得 太 差 了 ， 我 不 能=puedo/can 让 大家 看见 。 请 您 换 一=un/a 张2 。 ” | Muy serio, el abuelo Zhang le dijo: «Dinero no quiero. Pero el carácter de la foto me salió muy mal y no puedo permitir que la gente lo vea. Cámbiela por otra». | Grandpa Zhang said gravely, “I don’t want money. But the character I’m writing in that photo is terrible, and I can’t let people see it. Please put up another one.” |
 
 ## text before-you-rent
 

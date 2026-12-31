@@ -60,8 +60,8 @@ Los 胡同 son los callejones del Beijing viejo, entre casas con patio. Se cuent
 
 | text | es | en |
 | --- | --- | --- |
-| 这 条 [胡同/院子/居民] 里=en/in 住·着 三·十 多=y_pico/plus 家 人=familia/family 。 | En este callejón viven más de treinta familias. | More than thirty families live in this hutong. |
-| 一=un/a 只 猫 在=en/at 墙 上=en/on 走·来 走·去 ， 谁 叫 它 都 不 下来 。 | Un gato va y viene por el muro, y no baja por más que lo llamen. | A cat is walking back and forth on the wall, and it won’t come down no matter who calls it. |
+| 这 条 [胡同/院子/居民] 里=en/in 住·着 三·十 多=y_pico/plus 家=unidad/unit 人=familia/family 。 | En este callejón viven más de treinta familias. | More than thirty families live in this hutong. |
+| 一=un/a 只 猫 在=en/at 墙 上=en/on 走·来 走·去 ， 谁 叫=llamar/call 它 都 不 下来 。 | Un gato va y viene por el muro, y no baja por más que lo llamen. | A cat is walking back and forth on the wall, and it won’t come down no matter who calls it. |
 
 ## rule wide-and-narrow
 
@@ -98,7 +98,7 @@ The measurement can go before or after: 三米宽 or 宽三米, just like 高 an
 
 | text | es | en |
 | --- | --- | --- |
-| 从 这儿 一直 走 ， 转 个 [弯/墙/根] 就 到 了 。 | Sigue derecho, das una vuelta y ya llegaste. | Go straight, turn the corner, and you’re there. |
+| 从 这儿 一直=derecho/straight 走 ， 转 个 [弯/墙/根] 就 到 了 。 | Sigue derecho, das una vuelta y ya llegaste. | Go straight, turn the corner, and you’re there. |
 | 月亮 弯·弯 的 ， 像 一=un/a 只 小 船 。 | La luna está curvada, parece un barquito. | The moon is curved like a little boat. |
 | 你 看·看 ， 这 张2 照片 挂 [斜/窄/宽] 了 没有=o_no/or_not ？ | A ver, ¿no quedó chueca esta foto? | Take a look. Is this photo hanging crooked? |
 | 那 棵 树 往 右 斜=inclinarse/lean 了 一点儿 。 | Ese árbol se inclinó un poco a la derecha. | That tree’s leaning a little to the right. |
@@ -119,7 +119,7 @@ Give your height in 米 and 厘米: 一米七五, leaving out “centimeters,”
 | text | es | en |
 | --- | --- | --- |
 | 才=solo/only 半 年 ， 孩子 又 长2 高 了 五 [厘米/公里/公斤] 。 | En solo medio año el niño creció otros cinco centímetros. | In just half a year, the kid has grown another five centimeters. |
-| 下·了=completado/completed 一 夜 雪 ， 院子 里=en/in 的=enlace/link 雪 有=tiene/has 十 厘米 厚 。 | Nevó toda la noche: en el patio hay diez centímetros de nieve. | It snowed all night, and there are ten centimeters of snow in the courtyard. |
+| 下=caer/fall·了=completado/completed 一 夜 雪 ， 院子 里=en/in 的=enlace/link 雪 有=tiene/has 十 厘米 厚 。 | Nevó toda la noche: en el patio hay diez centímetros de nieve. | It snowed all night, and there are ten centimeters of snow in the courtyard. |
 
 ## rule all-around
 
@@ -137,7 +137,7 @@ It’s on every side; 周围 is the area nearby. In the middle of the woods, 四
 | text | es | en |
 | --- | --- | --- |
 | 院子 [四周/居民/至今] 都 是=es/is 房子 ， 中间 有=hay/there_is 一=un/a 棵 大 树 。 | Alrededor del patio hay cuartos por los cuatro lados, y en medio, un gran árbol. | There are rooms on all four sides of the courtyard and a big tree in the middle. |
-| 灯 一=en_cuanto/as_soon_as 关 ， 四周 什么 都 看 不 见 。 | En cuanto apagaron la luz, no se veía nada por ningún lado. | As soon as the lights went off, you couldn’t see a thing anywhere. |
+| 灯 一=en_cuanto/as_soon_as 关=apagar/turn_off ， 四周 什么 都 看 不 见 。 | En cuanto apagaron la luz, no se veía nada por ningún lado. | As soon as the lights went off, you couldn’t see a thing anywhere. |
 
 ## rule where-things-are
 
@@ -173,8 +173,8 @@ It’s on every side; 周围 is the area nearby. In the middle of the woods, 四
 | text | es | en |
 | --- | --- | --- |
 | 这个 小区 [居住/位于/整理] 着 两 千 多=y_pico/plus 人=gente/people 。 | En este conjunto viven más de dos mil personas. | More than two thousand people live in this complex. |
-| ~ 附近 的=enlace/link 居民 都 来 这个 市场 买 菜 。 | Los vecinos de la zona vienen a este mercado a hacer las compras. | People from the neighborhood all buy their groceries at this market. |
-| 菜 便宜 一点儿=un_poco/a_bit ， 老百姓 就 高兴 。 | En cuanto baja un poco el precio de las verduras, la gente está contenta. | When vegetable prices go down a little, ordinary people are happy. |
+| ~ 附近 的=enlace/link 居民 都 来 这个 市场 买 菜=verduras/vegetables 。 | Los vecinos de la zona vienen a este mercado a hacer las compras. | People from the neighborhood all buy their groceries at this market. |
+| 菜=verduras/vegetables 便宜 一点儿=un_poco/a_bit ， 老百姓 就 高兴 。 | En cuanto baja un poco el precio de las verduras, la gente está contenta. | When vegetable prices go down a little, ordinary people are happy. |
 
 ## rule square-meters
 
@@ -230,7 +230,7 @@ It counts things that are long and thin: 一根筷子, 一根头发, 一根香�
 | --- | --- | --- |
 | 不好意思 ， 我 少 了 一 [根/张2/辆] 筷子 。 | Disculpe, me falta un palillo. | Excuse me, I’m missing a chopstick. |
 | 他 在=en/at 汤 里=en/in 发现 一 根 头发 ， 马上 叫=pedir/tell 人=gente/people 换 了 一=un/a 碗 。 | Encontró un pelo en la sopa y pidió enseguida que se la cambiaran. | He found a hair in his soup and had it changed right away. |
-| 这 棵 树 的=enlace/link 根 很 深 ， 多=cuánto/how 大 的 风 都 不 怕 。 | Las raíces de este árbol son hondas: no le teme a ningún viento. | This tree has deep roots. No wind can scare it. |
+| 这 棵 树 的=enlace/link 根=raíz/root 很 深 ， 多=cuánto/how 大 的 风 都 不 怕 。 | Las raíces de este árbol son hondas: no le teme a ningún viento. | This tree has deep roots. No wind can scare it. |
 
 ## rule there-it-has
 
@@ -266,7 +266,7 @@ Repeating a verb with 来 and 去 means doing something over and over, or back a
 | text | es | en |
 | --- | --- | --- |
 | 他 在=en/at 胡同 里=en/in 找·来 [找/看/来]·去 ， 还是=aun_así/still 没 找·到=lograr/manage 那 家=unidad/unit 饭馆 。 | Buscó y buscó por el callejón, pero no encontró aquel restaurante. | He looked all over the hutong but still couldn’t find that restaurant. |
-| 我 想=pensar/think·来 想=pensar/think·去 ， 觉得 还是 住·在=en/at 这儿 最 好 。 | Le di muchas vueltas y creo que lo mejor es seguir viviendo aquí. | I’ve thought it over and over, and I think staying here is best. |
+| 我 想=pensar/think·来 想=pensar/think·去 ， 觉得 还是=aun_así/still 住·在=en/at 这儿 最 好 。 | Le di muchas vueltas y creo que lo mejor es seguir viviendo aquí. | I’ve thought it over and over, and I think staying here is best. |
 
 ## rule to-follow
 
@@ -310,10 +310,10 @@ Besides “with,” 跟 means to follow: 跟我来, “come with me.” With 着
 | --- | --- | --- |
 | 北京 的=enlace/link 胡同 有=tiene/has 七=siete/seven 百 多=y_pico/plus 年=años/years 的=enlace/link 历史 ， 大=mayor/greater 部分 位于 故宫 的=enlace/link 四周 。 | Los callejones de Beijing tienen más de setecientos años de historia, y la mayoría están alrededor de la Ciudad Prohibida. | Beijing’s hutongs go back more than seven hundred years, and most of them lie around the Forbidden City. |
 | 这些 古老 的=enlace/link 胡同 ， 有的 很 宽 ， 有的 很 窄 ， 有的 弯·弯 的 ， 有的 是=es/is 斜 的 。 | De estos callejones antiguos, unos son anchos y otros angostos; unos dan vueltas y otros van en diagonal. | Some of these ancient hutongs are wide and some are narrow. Some wind around, and some run at an angle. |
-| 最 窄 的 叫 钱·市 胡同 ， 有=hay/there_is 一=un/a 段 的=enlace/link 宽度 只2 有=tiene/has 四·十 厘米 ， 两 个 人=personas/people 见·面 ， 一=un/a 个 得2 往 后=atrás/back 走 。 | El más angosto se llama Qianshi, «mercado del dinero»: hay un tramo de solo cuarenta centímetros de ancho. Si dos personas se topan, una tiene que echarse para atrás. | The narrowest is called Qianshi, “money market.” One stretch is only forty centimeters wide. When two people meet, one of them has to back up. |
-| 听说 以前 这里 有=había/there_was 很 多=muchos/many 换 钱 的=enlace/link 店 ， 路 这么 窄 ， 坏 人=gente/people 拿·了=completado/completed 钱 也 跑 不 快=rápido/quickly 。 | Cuentan que ahí había muchas casas de cambio y que, con un paso tan angosto, un ladrón con el dinero no podía correr muy rápido. | They say it used to be full of money changers, and with an alley this narrow, a thief with a bag of money couldn’t run very fast. |
+| 最 窄 的 叫 钱·市 胡同 ， 有=hay/there_is 一=un/a 段=tramo/stretch 的=enlace/link 宽度 只2 有=tiene/has 四·十 厘米 ， 两 个 人=personas/people 见面 ， 一=un/a 个 得2 往 后=atrás/back 走 。 | El más angosto se llama Qianshi, «mercado del dinero»: hay un tramo de solo cuarenta centímetros de ancho. Si dos personas se topan, una tiene que echarse para atrás. | The narrowest is called Qianshi, “money market.” One stretch is only forty centimeters wide. When two people meet, one of them has to back up. |
+| 听说 以前 这里 有=había/there_was 很 多=muchos/many 换 钱 的=enlace/link 店 ， 路 这么 窄 ， 坏=malo/bad 人=gente/people 拿·了=completado/completed 钱 也 跑 不 快=rápido/quickly 。 | Cuentan que ahí había muchas casas de cambio y que, con un paso tan angosto, un ladrón con el dinero no podía correr muy rápido. | They say it used to be full of money changers, and with an alley this narrow, a thief with a bag of money couldn’t run very fast. |
 | 这 条 胡同 至今 还=todavía/still 在=existir/exist ， 不过 那些 店 早 就 没有 了 。 | El callejón sigue ahí hasta hoy, pero esas tiendas desaparecieron hace mucho. | The hutong is still there to this day, but the shops are long gone. |
-| 想=quieres/want_to 去 看看 的话 ， 别 背 太 大 的 包 。 | Si quieres ir a verlo, no lleves una mochila muy grande. | If you want to go and see it, don’t bring a big backpack. |
+| 想=quieres/want_to 去 看看 的话 ， 别 背 太 大 的 包=bolsa/bag 。 | Si quieres ir a verlo, no lleves una mochila muy grande. | If you want to go and see it, don’t bring a big backpack. |
 
 ## text one-day-in-the-hutong
 
@@ -324,7 +324,7 @@ Besides “with,” 跟 means to follow: 跟我来, “come with me.” With 着
 | --- | --- | --- |
 | 早上 六 点 ， 胡同 里=en/in 四周 都 很 安静 ， 只2 有=hay/there_is 一=un/a 位 居民 在=en/at 扫 地2=suelo/floor 。 | A las seis de la mañana todo está en silencio en el callejón; solo hay un vecino barriendo. | At six in the morning, the hutong is quiet all around. Only one neighbor is out, sweeping. |
 | 七 点 ， 卖 早餐 的 来 了 ， 半 条 胡同 都 是=es/is 包子 的=enlace/link 香 味 。 | A las siete llega el que vende el desayuno, y medio callejón huele a bollos. | At seven, the breakfast seller arrives, and half the hutong smells of buns. |
-| 中午 ， 老人·们 坐·在=en/at 墙 下面 打 牌 ， 旁边 的 人 比 他们 还 着急 。 | A mediodía los señores juegan a las cartas al pie del muro, y los mirones se angustian más que ellos. | At noon, the old men play cards by the wall, and the people watching are more worked up than the players. |
+| 中午 ， 老人·们 坐=sentarse/sit·在=en/at 墙 下面 打 牌 ， 旁边 的 人 比 他们 还 着急 。 | A mediodía los señores juegan a las cartas al pie del muro, y los mirones se angustian más que ellos. | At noon, the old men play cards by the wall, and the people watching are more worked up than the players. |
 | 下午 ， 孩子·们 放学 了 ， 从 胡同 这 头=extremo/end 跑·到=hasta/to 那 头=extremo/end 。 | En la tarde los niños salen de la escuela y corren de una punta del callejón a la otra. | In the afternoon, school gets out, and the kids run from one end of the hutong to the other. |
 | 晚上 ， 各 家=unidad/unit 的 窗户 都 亮 了 ， 有=hay/there_is 人=gente/people 在=en/at 喊 ： “ 回 家=casa/home 吃 饭 ！ ” | En la noche se iluminan las ventanas de todas las casas y alguien grita: «¡A cenar!». | In the evening, the windows light up one by one, and someone shouts, “Dinner’s ready!” |
 | 有=hay/there_is 人=gente/people 说 ， 老百姓 的 日子 没=no_tener/not_have 什么 好=fácil/easy 拍 的 。 我 觉得 正好 相反 。 | Hay quien dice que la vida de la gente común no vale la pena filmarse. Yo creo justo lo contrario. | Some people say there’s nothing worth filming in ordinary people’s lives. I think it’s just the opposite. |

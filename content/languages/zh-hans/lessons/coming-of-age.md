@@ -59,11 +59,11 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 在=en/at 中国 ， 十·八 岁 就 算 [成年/成熟/亲人] 了 。 | En China se es mayor de edad a los dieciocho. | In China, you come of age at eighteen. |
+| 在=en/at 中国 ， 十·八 岁 就 算=contar_como/count [成年/成熟/亲人] 了 。 | En China se es mayor de edad a los dieciocho. | In China, you come of age at eighteen. |
 | 成人 票 八·十 块 ， 儿童 票 四·十 块 。 | Boleto de adulto, ochenta yuanes; de niño, cuarenta. | Adult tickets are eighty yuan, and children’s are forty. |
 | 他 才=solo/only 十·六 岁 ， 想法 已经 很 成熟 。 | Tiene apenas dieciséis años y ya piensa con mucha madurez. | He’s only sixteen, but his thinking’s already very mature. |
 | 成年 人=gente/people 也 会=futuro/will 害怕 ， 只2 是=es/is 不 说 。 | Los adultos también tienen miedo, solo que no lo dicen. | Grown-ups get scared too; they just don’t say so. |
-| 这 部 电影 只2 适合 成人 看 。 | Esta película es solo para adultos. | This movie is only suitable for adults. |
+| 这 部=unidad/unit 电影 只2 适合 成人 看 。 | Esta película es solo para adultos. | This movie is only suitable for adults. |
 | 秋天 ， 院子 里=en/in 的 苹果 都 成熟=madurar/ripen 了 。 | En otoño maduraron todas las manzanas del patio. | In the fall, all the apples in the yard ripened. |
 | 两 个 女儿 都 已经 长2 大 成人=ser_adulto/be_grown_up 。 | Sus dos hijas ya son adultas. | Both of their daughters are all grown up. |
 
@@ -105,12 +105,12 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 工作 以后 ， 我 不 想 再 [依靠/追求/看望] 父母 。 | Ahora que trabajo, ya no quiero depender de mis padres. | Now that I have a job, I don’t want to rely on my parents anymore. |
-| 他 看·见 老人 上=subir/get_on 车 ， 就 主动 站2 起来=arriba/up ， 把 座位 让=ceder/give_way 给=a/to 他 。 | Vio subir a un anciano y, sin que nadie se lo pidiera, se levantó y le cedió el asiento. | He saw an old man get on, and without being asked, he stood up and gave him his seat. |
+| 他 看见 老人 上=subir/get_on 车 ， 就 主动 站2 起来=arriba/up ， 把 座位 让=ceder/give_way 给=a/to 他 。 | Vio subir a un anciano y, sin que nadie se lo pidiera, se levantó y le cedió el asiento. | He saw an old man get on, and without being asked, he stood up and gave him his seat. |
 | 请 大家 自觉 排队 。 | Por favor, formen la fila en orden. | Please line up. |
 | 解决 问题 要=hay_que/have_to 先 看 自身 的 条件 。 | Para resolver un problema hay que ver primero con qué cuenta uno. | To solve a problem, start by looking at what you have to work with. |
 | 孩子 自觉 写 作业 的 那 一=una/one 天=día/day ， 妈妈 还=además/also 以为 他 病 了 。 | El día que el niño hizo la tarea por iniciativa propia, su mamá pensó que estaba enfermo. | The day the child did his homework without being told, his mother thought he was ill. |
 | 他 主动 承认·了=completado/completed 自身 的 错误 。 | Reconoció por propia iniciativa sus errores. | He owned up to his own mistakes without being asked. |
-| 对 他 来 说 ， 女儿 是=es/is 唯一 的 依靠=apoyo/support 。 | Para él, su hija es su único apoyo. | His daughter is the only person he can lean on. |
+| 对=para/for 他 来 说 ， 女儿 是=es/is 唯一 的 依靠=apoyo/support 。 | Para él, su hija es su único apoyo. | His daughter is the only person he can lean on. |
 | 她 自觉=creer/feel 唱 得 不错 ， 就 报名 了 。 | Creyó que cantaba bien y se inscribió. | She felt she sang pretty well, so she signed up. |
 
 ## rule going-after-it
@@ -129,7 +129,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 他 [追求/转变/处于] 了 她 两 年=años/years ， 她 才=solo_así/only_then 同意 跟 他 吃·饭 。 | La cortejó dos años hasta que ella aceptó ir a comer con él. | He courted her for two years before she agreed to have dinner with him. |
-| 为·了=completado/completed 这 个 目标 ， 他们 奋斗 了 十 年=años/years 。 | Lucharon diez años por esa meta. | They worked toward that goal for ten years. |
+| 为了 这 个 目标 ， 他们 奋斗 了 十 年=años/years 。 | Lucharon diez años por esa meta. | They worked toward that goal for ten years. |
 | 聪明 不如 勤奋 。 | Más vale ser aplicado que listo. | Hard work beats brains. |
 | 每 个 人=personas/people 对=a/to 幸福 都 有=tiene/has 不同 的 追求 。 | Cada quien busca la felicidad a su manera. | Everyone has a different idea of the happiness they’re after. |
 | 勤奋 的 人=gente/people 不 一定 成功 ， 但 不 奋斗 一定 不 会=futuro/will 成功 。 | El trabajador no siempre triunfa, pero sin luchar seguro que no se triunfa. | Hard workers don’t always succeed, but without striving you certainly won’t. |
@@ -202,7 +202,7 @@ Another way to compare, very short and with no 比: A + adjective + B + amount. 
 | chen | 李明 ， 你 最初 觉得 我 这 个 人=personas/people 怎么样 ？ | Li Ming, ¿qué impresión te di al principio? | Li Ming, what did you think of me at first? |
 | liming | 很 成熟 ， 什么 都 自己 做 ， 从来 不 依靠 别人 。 | Muy madura. Lo hacías todo tú sola, sin apoyarte en nadie. | Very mature. You did everything yourself and never relied on anyone. |
 | chen | 那=entonces/then 如今 呢 ？ | ¿Y ahora? | And now? |
-| liming | 如今 我 发现 ， 你 连 瓶子 都 打=abrir/open 不 开 。 | Ahora descubrí que no puedes ni abrir una botella. | Now I’ve found out you can’t even open a bottle. |
+| liming | 如今 我 发现 ， 你 连 瓶子 都 打=abrir/open 不 开=abrir/open 。 | Ahora descubrí que no puedes ni abrir una botella. | Now I’ve found out you can’t even open a bottle. |
 | chen | 那 是=es/is 我 给=para/for 你 机会 ， 让=hacer_que/make 你 觉得 自己 有用 ！ | ¡Eso es para darte la oportunidad de sentirte útil! | That’s me giving you a chance to feel useful! |
 | liming | 果然 成熟 …… | Madura de verdad… | Mature indeed… |
 | chen | 你 大 我 两 岁 ， 应该 比 我 更 成熟 。 那=entonces/then 你 手 里=en/in 的 玩具 车 是=es/is 谁 的 ？ | Tú me llevas dos años, deberías ser más maduro que yo. A ver, ¿de quién es el cochecito que tienes en la mano? | You’re two years older than me, so you should be more mature. So whose toy car is that in your hand? |
@@ -219,7 +219,7 @@ Another way to compare, very short and with no 比: A + adjective + B + amount. 
 | “ 你 好 ， 未来 的 我 ！ 你 一定 已经 成功 了 。 你 有=tiene/has 一=un/a 个 大 房子 ， 会=sabe/can 说 五 种 语言 ， 还=además/also 有=hay/there_is ， 你 从来 不 喝 咖啡 。 ” | «¡Hola, yo del futuro! Seguro que ya triunfaste. Tienes una casa enorme, hablas cinco idiomas y, además, no tomas café.» | “Hello, future me! I’m sure you’ve made it by now. You have a big house, you speak five languages, and you never drink coffee.” |
 | 我 看·了·看 自己 租 的 小 房间 ， 又 看·了·看 桌子 上=en/on 的 第 三 杯 咖啡 。 | Miré mi cuartito rentado y luego mi tercer café del día, en la mesa. | I looked around my little rented room, then at my third coffee of the day on the table. |
 | 可是 信 的 最后 写·着 ：“ 要是 你 没 做·到=lograr/manage ， 也 没关系 。 别 忘·了=completado/completed ， 你 是=es/is 一=un/a 个 对=a/to 什么 都 好奇 的 人 。 ” | Pero al final de la carta decía: «Si no lo lograste, no pasa nada. No olvides que eres alguien a quien todo le da curiosidad». | But the letter ended, “If you haven’t managed it, that’s OK. Don’t forget you’re someone who’s curious about everything.” |
-| 我 笑 了 ， 拿 起 笔 给=a/to 三·十·八 岁 的 我 写 信 。 第-一 句 是=es/is ：“ 你 现在 每 天 喝 几=qué/what 杯 ？ ” | Sonreí, tomé la pluma y me puse a escribirle a mi yo de treinta y ocho. La primera línea fue: «¿Cuántos tomas ahora al día?». | I smiled, picked up a pen, and started a letter to me at thirty-eight. The first line was: “How many do you drink a day now?” |
+| 我 笑 了 ， 拿 起=hacia_arriba/up 笔 给=a/to 三·十·八 岁 的 我 写 信 。 第-一 句 是=es/is ：“ 你 现在 每 天 喝 几=qué/what 杯 ？ ” | Sonreí, tomé la pluma y me puse a escribirle a mi yo de treinta y ocho. La primera línea fue: «¿Cuántos tomas ahora al día?». | I smiled, picked up a pen, and started a letter to me at thirty-eight. The first line was: “How many do you drink a day now?” |
 
 ## text when-did-you-grow-up
 
@@ -229,7 +229,7 @@ Another way to compare, very short and with no 比: A + adjective + B + amount. 
 | text | es | en |
 | --- | --- | --- |
 | 一=un/a 家=unidad/unit 网站 做 了 一=un/a 个 调查 ：“ 你 是=énfasis/emphasis 什么 时候 觉得 自己 成熟 了 的=énfasis/emphasis ？ ” 正如 大家 想=pensar/think·到=lograr/manage 的=énfasis/emphasis ， 答案 都 不 是=es/is “ 十·八 岁 ” 。 | Un sitio web hizo una encuesta: «¿En qué momento sentiste que ya eras adulto?». Como era de esperar, nadie respondió «a los dieciocho». | A website ran a survey: “When did you feel you’d grown up?” Just as you’d expect, nobody answered, “When I turned eighteen.” |
-| 有=tiene/has 人=gente/people 说 ：“ 是=es/is 第-一 次 自己 去 医院 看病 的 时候 。 没 有=hay/there_is 人=gente/people 问 我 疼 不 疼 ， 我 就 问 自己 。 ” | Uno contestó: «La primera vez que fui solo al médico. Nadie me preguntó si me dolía, así que me lo pregunté yo». | One person said, “The first time I went to the hospital on my own. No one asked me if it hurt, so I asked myself.” |
+| 有=tiene/has 人=gente/people 说 ：“ 是=es/is 第-一 次 自己 去 医院 看病 的 时候 。 没有=no_hay/there_isn’t 人=gente/people 问 我 疼 不 疼 ， 我 就 问 自己 。 ” | Uno contestó: «La primera vez que fui solo al médico. Nadie me preguntó si me dolía, así que me lo pregunté yo». | One person said, “The first time I went to the hospital on my own. No one asked me if it hurt, so I asked myself.” |
 | 有=tiene/has 人=gente/people 说 ：“ 是=es/is 发现 父母 也 会=futuro/will 错 、 也 会=futuro/will 怕 的 时候 。 ” | Otro: «Cuando descubrí que mis papás también se equivocan y también tienen miedo». | Another: “When I found out my parents could be wrong, and scared, too.” |
-| 还=además/also 有=hay/there_is 人=gente/people 说 ：“ 小 时候 特别 想 要 的 玩具 ， 如今 有=tiene/has 钱 买 了 ， 却 只2 是=es/is 摸·了·摸 ， 又 放·回去 了 。 ” | Y otro más: «El juguete con el que soñaba de niño, ahora que tengo dinero para comprarlo, solo lo toqué y lo volví a dejar». | And another: “The toy I dreamed of as a kid: now that I can afford it, I just touched it and put it back.” |
+| 还=además/also 有=hay/there_is 人=gente/people 说 ：“ 小时候 特别 想 要 的 玩具 ， 如今 有=tiene/has 钱 买 了 ， 却 只2 是=es/is 摸·了·摸 ， 又 放·回去 了 。 ” | Y otro más: «El juguete con el que soñaba de niño, ahora que tengo dinero para comprarlo, solo lo toqué y lo volví a dejar». | And another: “The toy I dreamed of as a kid: now that I can afford it, I just touched it and put it back.” |
 | 同意 的 人=personas/people 最 多=muchos/many 的 答案 是=es/is ：“ 我 还 在=estoy/am 准备 。 ” 写 这 句 的 人 六·十·二 岁 。 | La respuesta con más votos fue: «Todavía me estoy preparando». La escribió alguien de sesenta y dos años. | The answer with the most likes was “I’m still getting ready.” It was written by someone who’s sixty-two. |

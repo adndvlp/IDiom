@@ -106,7 +106,7 @@ review:
 | 晚饭 后=después/after ， 奶奶 们 在=en/in [广场/初期/大事] 上=en/on 跳舞 。 | Después de cenar, las abuelas bailan en la plaza. | After dinner, the grandmas dance in the square. |
 | 这 项 工程 今年 年底 完成 。 | La obra estará lista a fin de año. | The project will be finished by the end of the year. |
 | 这 座 建筑 原来 是=es/is 火车·站 ， 现在 是=es/is 图书馆 。 | Este edificio era la estación de tren; ahora es la biblioteca. | This building used to be the train station; now it’s the library. |
-| 公寓 不 大 ， 可是 阳台 能=puede/can 看·见 海 。 | El departamento no es grande, pero desde el balcón se ve el mar. | The apartment isn’t big, but you can see the sea from the balcony. |
+| 公寓 不 大 ， 可是 阳台 能=puede/can 看见 海 。 | El departamento no es grande, pero desde el balcón se ve el mar. | The apartment isn’t big, but you can see the sea from the balcony. |
 | 这 座 桥 建筑=construir/build 了 三 年=años/years 才 完成 。 | Tardaron tres años en construir este puente. | This bridge took three years to build. |
 
 ## rule plans-that-move
@@ -125,7 +125,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 如果 时间 有=tiene/has [变动/连接/建筑] ， 我 会=futuro/will 告诉 你 。 | Si cambia el horario, te aviso. | If there’s any change in the time, I’ll let you know. |
-| 他 每 天 坐 固定 的 座位 。 | Se sienta todos los días en el mismo lugar. | He sits in the same seat every day. |
+| 他 每 天 坐=sentarse/sit 固定 的 座位 。 | Se sienta todos los días en el mismo lugar. | He sits in the same seat every day. |
 | 这 条 路 连接 机场 和 市 中心 。 | Esta vía une el aeropuerto con el centro. | This road links the airport with downtown. |
 | 学校 设立 了 一=un/a 个 心理 健康 办公室 。 | La escuela creó una oficina de salud mental. | The school has set up a mental health office. |
 | 创业 初期 ， 他们 每 天 只2 睡 五 个 小时=horas/hours 。 | Al principio del negocio dormían solo cinco horas al día. | In the early days of the business, they slept just five hours a night. |
@@ -156,8 +156,8 @@ review:
 | --- | --- | --- |
 | 去年 ， 市 里=en/in 计划 修建 一=un/a 条 大 路 ， 连接 火车 站 和 新 广场 。 | El año pasado, la ciudad planeó construir una avenida que uniera la estación de tren con la plaza nueva. | Last year, the city planned a wide road linking the train station with the new square. |
 | 工程 刚 开始 ， 就 遇到 了 问题 ： 路 中间 有=hay/there_is 一=un/a 棵 高大 的 老 树 ， 已经 活·了=completado/completed 三·百 年=años/years 。 | La obra apenas comenzaba cuando surgió un problema: en medio del trazo había un árbol muy alto, de trescientos años. | Work had barely begun when a problem came up: a tall old tree was standing right in the way. It was three hundred years old. |
-| 有=hay/there_is 人=gente/people 说 ， 城市 建设 是=es/is 大事 ， 一=un/a 棵 树 算 什么 ？ 附近 的 居民 却 不 同意 ：“ 我=mi/my 的 爷爷 在=en/in 这 棵 树 下=bajo/under 学·会 了 走路 。 ” | Unos decían: «El desarrollo de la ciudad es cosa seria, ¿qué importa un árbol?». Los vecinos no estaban de acuerdo: «Debajo de este árbol aprendió a caminar mi abuelo». | Some said, “Developing the city is a serious matter. What’s one tree?” The locals disagreed. “My grandfather learned to walk under this tree.” |
-| 讨论 了 两 个 月=meses/months ， 工程师 改 了 设计 ： 路 到 了 树 前面 ， 往 左 弯 一下=un_momento/briefly ， 再=luego/then 继续 往 前=adelante/forward 。 | Tras dos meses de discusiones, los ingenieros cambiaron el diseño: al llegar al árbol, la calle hace una curva a la izquierda y luego sigue derecho. | After two months of discussion, the engineers changed the design: when the road reaches the tree, it curves to the left and then carries on. |
+| 有=hay/there_is 人=gente/people 说 ， 城市 建设 是=es/is 大事 ， 一=un/a 棵 树 算=contar_como/count 什么 ？ 附近 的 居民 却 不 同意 ：“ 我=mi/my 的 爷爷 在=en/in 这 棵 树 下=bajo/under 学·会 了 走路 。 ” | Unos decían: «El desarrollo de la ciudad es cosa seria, ¿qué importa un árbol?». Los vecinos no estaban de acuerdo: «Debajo de este árbol aprendió a caminar mi abuelo». | Some said, “Developing the city is a serious matter. What’s one tree?” The locals disagreed. “My grandfather learned to walk under this tree.” |
+| 讨论 了 两 个 月=meses/months ， 工程师 改=modificar/revise 了 设计 ： 路 到 了 树 前面 ， 往 左 弯 一下=un_momento/briefly ， 再=luego/then 继续 往 前=adelante/forward 。 | Tras dos meses de discusiones, los ingenieros cambiaron el diseño: al llegar al árbol, la calle hace una curva a la izquierda y luego sigue derecho. | After two months of discussion, the engineers changed the design: when the road reaches the tree, it curves to the left and then carries on. |
 | 现在 ， 每 辆 车 到 了 这里 都 要=hay_que/have_to 慢 下来 。 一·百 年=años/years 以后 ， 大厦 可能 都 旧 了 ， 这 棵 树 还=todavía/still 会=futuro/will 站2·在=en/at 路 中间 。 | Ahora todos los coches bajan la velocidad en ese punto. Dentro de cien años quizá las torres ya estén viejas, y el árbol seguirá ahí, en medio de la calle. | Now every car has to slow down here. In a hundred years, the towers may well be old, and the tree will still be standing in the middle of the road. |
 
 ## text the-longest-bridge

@@ -105,7 +105,7 @@ These are the words for discussing a work. 主题 is what it’s really about, �
 | --- | --- | --- |
 | 孩子 只2 能=puede/can 在=en/in 水 浅 的 地方 游泳 。 | Los niños solo pueden nadar donde el agua es poco profunda. | Children can only swim where the water is shallow. |
 | 那 次 旅行 给=a/to 我=mí/me 留下 了 [深刻/浅/生动] 的 印象 。 | Aquel viaje me dejó una impresión profunda. | That trip left a deep impression on me. |
-| 我 想象 不 出 没有=no_hay/there_isn’t 手机 的 生活 。 | No me imagino la vida sin celular. | I can’t imagine life without a phone. |
+| 我 想象 不 出=lograr/manage 没有=no_hay/there_isn’t 手机 的 生活 。 | No me imagino la vida sin celular. | I can’t imagine life without a phone. |
 | 墙 的 颜色 再=más/more 浅 一点儿 更 好看 。 | La pared quedaría mejor en un tono más claro. | The wall would look better a bit lighter. |
 | 他=su/his 的 问题 简单 ， 却 很 深刻 。 | Su pregunta es sencilla, pero muy profunda. | His question is simple but profound. |
 
@@ -124,7 +124,7 @@ These are the words for discussing a work. 主题 is what it’s really about, �
 
 | text | es | en |
 | --- | --- | --- |
-| 她 从 书架 上=en/on 抽 出 一=un/a 本 旧 书 。 | Sacó un libro viejo del librero. | She pulled an old book off the shelf. |
+| 她 从 书架 上=en/on 抽 出=hacia_fuera/out 一=un/a 本 旧 书 。 | Sacó un libro viejo del librero. | She pulled an old book off the shelf. |
 | 请 把 书 [翻/抽/保存] 到=hasta/to 第-十 页 。 | Abran el libro en la página diez. | Please turn to page ten. |
 | 再 忙 也 要=hay_que/have_to 抽 时间 陪 孩子 。 | Por muy ocupado que estés, hay que hacer un hueco para los hijos. | However busy you are, you have to make time for your kids. |
 | 这 句 经典 出自 哪 本 书 ？ | ¿De qué libro es esta frase clásica? | Which book is this classic line from? |
@@ -159,7 +159,7 @@ These are the words for discussing a work. 主题 is what it’s really about, �
 | mali | 你们 看 学校 新 出版 的 文学 杂志 了=énfasis/emphasis 吗 ？ 翻 到=hasta/to 第-九 页 ！ | ¿Ya vieron la nueva revista literaria de la universidad? ¡Vayan a la página nueve! | Have you seen the university’s new literary magazine? Turn to page nine! |
 | dawei | 一=un/a 首 诗 ， 只2 有=tiene/has 二·十 个 字 。“ 白天 你们 说 ， 半夜 我 才 听 。 别 问 我 是=soy/am 谁 ， 我=mi/my 的 名字 静 。” | Un poema de solo veinte caracteres: «De día hablan ustedes; de madrugada escucho yo. No pregunten quién soy: me llamo Silencio». | A poem, just twenty characters long: “By day, you all talk. Past midnight, I listen. Don’t ask me who I am. My name is Quiet.” |
 | ali | 等 一下=un_momento/briefly …… 静 ？ 半夜 ？ 这 不 是=es/is 我们 群 里=en/in 的 那 位 吗 ？ | Un momento… ¿Silencio? ¿De madrugada? ¿No es el de nuestro grupo? | Wait a minute. Quiet? Past midnight? Isn’t that the one from our group chat? |
-| mali | 就是 他 ！ 他 帮 我们 改·了=completado/completed 一=un/one 个 学期 的 翻译 ， 从来 没 说·过 自己 会=sé/can 创作 。 | ¡Es él! Nos corrigió las traducciones todo el semestre y nunca dijo que escribía. | It’s him! He corrected our translations all semester and never once said he was a writer. |
+| mali | 就是 他 ！ 他 帮 我们 改=modificar/revise·了=completado/completed 一=un/one 个 学期 的 翻译 ， 从来 没 说·过 自己 会=sé/can 创作 。 | ¡Es él! Nos corrigió las traducciones todo el semestre y nunca dijo que escribía. | It’s him! He corrected our translations all semester and never once said he was a writer. |
 | dawei | 那=entonces/then 我们 应该 祝贺 他 。 怎么 说 比较 好 ？ | Pues hay que felicitarlo. ¿Cómo se lo decimos? | We should congratulate him, then. What should we say? |
 | ali | 我 知道 。 发 一=un/a 个 微笑 。 | Ya sé: le mandamos una carita. | I know. Let’s send him a smiley face. |
 
@@ -188,8 +188,8 @@ These are the words for discussing a work. 主题 is what it’s really about, �
 | text | es | en |
 | --- | --- | --- |
 | 一·千 两·百 多=y_pico/plus 年=años/years 前 ， 一=un/a 个 秋天 的 晚上 ， 诗人 李白 住 在=en/in 离 家=casa/home 很 远 的 地方 。 | Hace más de mil doscientos años, una noche de otoño, el poeta Li Bai dormía muy lejos de su casa. | One autumn night more than twelve hundred years ago, the poet Li Bai was staying somewhere far from home. |
-| 他 半夜 醒 了 ， 看·见 床 前=delante/in_front 一=una/a 片 白=blanco/white ， 还=todavía/still 以为 是=es/is 冰 。 | Se despertó a media noche, vio algo blanco junto a la cama y creyó que era hielo. | He woke in the middle of the night, saw something white by his bed, and took it for ice. |
-| 他 抬头 一=en_cuanto/as_soon_as 看 ， 原来 是=es/is 月亮 的 光 。 低头 的 时候 ， 他 想=pensar/think·起 了 故乡 。 | Levantó la cabeza: era la luz de la luna. Al bajarla, se acordó de su tierra. | He looked up, and it was the light of the moon. As he lowered his head, he thought of home. |
+| 他 半夜 醒 了 ， 看见 床 前=delante/in_front 一=una/a 片=unidad/unit 白=blanco/white ， 还=todavía/still 以为 是=es/is 冰 。 | Se despertó a media noche, vio algo blanco junto a la cama y creyó que era hielo. | He woke in the middle of the night, saw something white by his bed, and took it for ice. |
+| 他 抬头 一=en_cuanto/as_soon_as 看 ， 原来=resulta_que/it_turns_out 是=es/is 月亮 的 光 。 低头 的 时候 ， 他 想=pensar/think·起=a_la_memoria/to_mind 了 故乡 。 | Levantó la cabeza: era la luz de la luna. Al bajarla, se acordó de su tierra. | He looked up, and it was the light of the moon. As he lowered his head, he thought of home. |
 | 这 件=unidad/unit 小 事 ， 他 用=con/with 二·十 个 字 写·了·下来 。 诗 里=en/in 的 字 很 浅 ， 情感 却 很 深 。 | Escribió ese pequeño momento en veinte caracteres. Las palabras son sencillas; el sentimiento, muy hondo. | He set down that small moment in twenty characters. The words are simple. The feeling runs deep. |
 | 今天 ， 几乎 每 个 中国 孩子 上学 以前 就 会=sabe/can 背2=recitar/recite 这 首 诗 。 | Hoy, casi todos los niños chinos se la saben antes de entrar a la escuela. | Today, almost every child in China can recite this poem before starting school. |
 | 可是 很 多=muchos/many 人=gente/people 说 ， 他们 是=es/is 第-一 次 离开 家=casa/home 以后 ， 才 真正 读·懂 的=énfasis/emphasis 。 | Pero muchos dicen que no la entendieron de verdad hasta la primera vez que se fueron de casa. | But many people say they didn’t truly understand it until the first time they left home. |
@@ -202,7 +202,7 @@ These are the words for discussing a work. 主题 is what it’s really about, �
 | text | es | en |
 | --- | --- | --- |
 | 市 图书馆 的 “ 二·十 字 诗 ” 比赛 昨天 结束 。 主题 是=es/is “ 夜 ” 。 | Ayer terminó el concurso de poemas de veinte caracteres de la biblioteca municipal. El tema era «la noche». | The city library’s twenty-character poetry contest ended yesterday. The theme was “night.” |
-| 两 个 月=meses/months 里=en/in ， 我们 收·到=lograr/manage 了 三·千 多=y_pico/plus 首 诗 。 年龄 最 大 的 作者 九·十·一 岁 。 | En dos meses recibimos más de tres mil poemas. El autor de más edad tiene noventa y un años. | In two months, we received over three thousand poems. The oldest author is ninety-one. |
-| 第-一 名 才=solo/only 八 岁 ， 她=su/her 的 诗 连 二·十 个 字 都 不 到 ：“ 月亮 下班 了 ， 妈妈 还=todavía/still 没有=no/not 。” | El primer lugar tiene apenas ocho años, y su poema ni siquiera llega a veinte caracteres: «La luna ya salió del trabajo. Mi mamá, todavía no». | First place went to an eight-year-old, and her poem doesn’t even reach twenty characters: “The moon’s off work. Mom isn’t.” |
-| 念·完 以后 ， 整 个 房间 都 安静 了 。 有=hay/there_is 几=unas/a_few 位 妈妈 开始 找 纸巾 。 | Cuando terminó de leerlo, la sala entera quedó en silencio. Varias madres empezaron a buscar pañuelos. | When she finished reading it, the whole room went quiet. Several mothers started looking for tissues. |
-| 这些 诗 将 在 秋天 出版 ， 也 会=futuro/will 永远 保存 在=en/in 图书馆 里=en/in 。 | Los poemas se publicarán en otoño y se conservarán para siempre en la biblioteca. | The poems will be published this fall and kept in the library for good. |
+| 两 个 月=meses/months 里=en/in ， 我们 收到 了 三·千 多=y_pico/plus 首 诗 。 年龄 最 大 的 作者 九·十·一 岁 。 | En dos meses recibimos más de tres mil poemas. El autor de más edad tiene noventa y un años. | In two months, we received over three thousand poems. The oldest author is ninety-one. |
+| 第-一 名=puesto/place 才=solo/only 八 岁 ， 她=su/her 的 诗 连 二·十 个 字 都 不 到 ：“ 月亮 下班 了 ， 妈妈 还=todavía/still 没有=no/not 。” | El primer lugar tiene apenas ocho años, y su poema ni siquiera llega a veinte caracteres: «La luna ya salió del trabajo. Mi mamá, todavía no». | First place went to an eight-year-old, and her poem doesn’t even reach twenty characters: “The moon’s off work. Mom isn’t.” |
+| 念·完 以后 ， 整个 房间 都 安静 了 。 有=hay/there_is 几=unas/a_few 位 妈妈 开始 找 纸巾 。 | Cuando terminó de leerlo, la sala entera quedó en silencio. Varias madres empezaron a buscar pañuelos. | When she finished reading it, the whole room went quiet. Several mothers started looking for tissues. |
+| 这些 诗 将 在=en/in 秋天 出版 ， 也 会=futuro/will 永远 保存 在=en/in 图书馆 里=en/in 。 | Los poemas se publicarán en otoño y se conservarán para siempre en la biblioteca. | The poems will be published this fall and kept in the library for good. |

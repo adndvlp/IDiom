@@ -98,7 +98,7 @@ Los 折扣 se cuentan al revés que en español: 八折 es pagar el ochenta por 
 | --- | --- | --- |
 | 我们 只2 用 [优质/二手/消极] 大米 。 | Solo usamos arroz de primera calidad. | We only use top-quality rice. |
 | 这 家=unidad/unit 酒店 很 高档 ， 可是 早饭 只2 有=hay/there_is 面包 。 | Este hotel es de lujo, pero de desayuno solo hay pan. | This hotel is high-end, but there’s only bread for breakfast. |
-| 品质 好=para_poder/so_that 的 东西 可以 用 很 多=muchos/many 年=años/years 。 | Las cosas de buena calidad duran muchos años. | Good-quality things last for years. |
+| 品质 好=bueno/good 的 东西 可以 用 很 多=muchos/many 年=años/years 。 | Las cosas de buena calidad duran muchos años. | Good-quality things last for years. |
 | 越 高档 的 餐厅 ， 盘子 越 大 ， 菜 越 少 。 | Cuanto más elegante el restaurante, más grande el plato y menos comida. | The fancier the restaurant, the bigger the plate and the smaller the portion. |
 
 ## rule taking-it-back
@@ -117,7 +117,7 @@ Los 折扣 se cuentan al revés que en español: 八折 es pagar el ochenta por 
 | text | es | en |
 | --- | --- | --- |
 | 这 条=prenda/pair 裤子 太 长 了 ， 可以 [退/躲/填] 吗 ？ | Este pantalón me queda muy largo, ¿lo puedo devolver? | These pants are too long. Can I return them? |
-| 请 大家 往 后=atrás/back 退 一点儿=un_poco/a_bit 。 | Por favor, háganse un poco para atrás. | Step back a little, everyone, please. |
+| 请 大家 往 后=atrás/back 退=retroceder/step_back 一点儿=un_poco/a_bit 。 | Por favor, háganse un poco para atrás. | Step back a little, everyone, please. |
 | 活动 取消 了 ， 费用 三 天=días/days 内 退还 。 | Se canceló el evento; el pago se reembolsará en tres días. | The event has been canceled. Your money will be refunded within three days. |
 | 杯子 是=es/is 坏 的 ， 商家 马上 退还·了=completado/completed 钱 。 | La taza venía rota y la tienda devolvió el dinero enseguida. | The cup was broken, and the seller refunded the money right away. |
 
@@ -212,7 +212,7 @@ As an adjective, it’s “single”: 单人床, a single bed. As a noun, it’s
 
 | text | es | en |
 | --- | --- | --- |
-| 我 想=quiero/want_to 订 一=un/a 个 [单/硬/二手] 人=personas/people 间 ， 住 两 晚 。 | Quiero reservar un cuarto individual por dos noches. | I’d like to book a single room for two nights. |
+| 我 想=quiero/want_to 订 一=un/a 个 [单/硬/二手] 人=personas/people 间 ， 住 两 晚=noches/nights 。 | Quiero reservar un cuarto individual por dos noches. | I’d like to book a single room for two nights. |
 | 今天 才=solo/only 上午 十 点 ， 我们 已经 卖·了=completado/completed 一·百 单 。 | Apenas son las diez y ya vendimos cien pedidos. | It’s only ten in the morning, and we’ve already sold a hundred orders. |
 | 别 单=solo/only 说=dije/said 我 ， 你 也 迟到 了 。 | No me regañes solo a mí, tú también llegaste tarde. | Don’t just blame me. You were late too. |
 
@@ -231,8 +231,8 @@ You know 不过 as “but.” Before a verb or an amount, it’s “no more than
 
 | text | es | en |
 | --- | --- | --- |
-| 别 生气 ， 他 [不过/不论/不然] 是=énfasis/emphasis 随便 说·说 。 | No te enojes, lo dijo por decir. | Don’t be angry. He was just talking. |
-| 从 这儿 到=hasta/to 车站 不过 五 分钟=minutos/minutes 。 | De aquí a la estación no son más de cinco minutos. | It’s no more than five minutes from here to the station. |
+| 别 生气 ， 他 [不过/不论/不然]=solo/just 是=énfasis/emphasis 随便 说·说 。 | No te enojes, lo dijo por decir. | Don’t be angry. He was just talking. |
+| 从 这儿 到=hasta/to 车站 不过=solo/just 五 分钟=minutos/minutes 。 | De aquí a la estación no son más de cinco minutos. | It’s no more than five minutes from here to the station. |
 
 ## dialogue a-hundred-rolls
 
@@ -256,9 +256,9 @@ You know 不过 as “but.” Before a verb or an amount, it’s “no more than
 
 | text | es | en |
 | --- | --- | --- |
-| 买 东西 以前 ， 我 喜欢 看·看 别 的 顾客 怎么 说 。 | Antes de comprar me gusta ver qué dicen los demás clientes. | Before I buy anything, I like to see what other customers say. |
+| 买 东西 以前 ， 我 喜欢 看·看 别的 顾客 怎么 说 。 | Antes de comprar me gusta ver qué dicen los demás clientes. | Before I buy anything, I like to see what other customers say. |
 | 一=un/a 件 毛衣 的 下面 有=había/there_was 人=gente/people 写 ：“ 颜色 跟 图片 上=en/on 不 一样 ， 可是 我 妈妈 很 喜欢 。 毛衣 现在 是=es/is 她=su/her 的 了 。 ” | Debajo de un suéter alguien escribió: «El color no es como en la foto, pero a mi mamá le encantó. Ahora el suéter es de ella». | Under a sweater, someone wrote: “The color isn’t the same as in the picture, but my mom loves it. It’s hers now.” |
-| 一=un/a 把 椅子 的 下面 ：“ 我 还=todavía/still 没 坐·过 。 猫 不 让=ceder/give_way 。 猫 给=a/to 五 分 。 ” | Debajo de una silla: «Todavía no me he sentado. La gata no me deja. La gata le da cinco puntos». | Under a chair: “I haven’t sat in it yet. The cat won’t let me. The cat gives it five stars.” |
+| 一=un/a 把 椅子 的 下面 ：“ 我 还=todavía/still 没 坐·过 。 猫 不 让=ceder/give_way 。 猫 给=a/to 五 分=puntos/points 。 ” | Debajo de una silla: «Todavía no me he sentado. La gata no me deja. La gata le da cinco puntos». | Under a chair: “I haven’t sat in it yet. The cat won’t let me. The cat gives it five stars.” |
 | 一=un/a 个 镜子 的 下面 ：“ 镜子 没=no_tener/not_have 问题 ， 问题 是=es/is 我 。 不 退 了 。 ” | Debajo de un espejo: «El espejo está bien, el problema soy yo. No lo devuelvo». | Under a mirror: “Nothing wrong with the mirror. The problem is me. I’m keeping it.” |
 | 商家 都 会=futuro/will 回复 。 镜子 的 商家 写 ：“ 您 没=no_tener/not_have 问题 ， 灯 有=tiene/has 问题 。 我们 也 卖 灯 。 ” | Los vendedores siempre contestan. El del espejo escribió: «Usted no tiene ningún problema, es su lámpara. También vendemos lámparas». | The sellers always reply. The mirror seller wrote: “There’s nothing wrong with you. It’s your lamp. We also sell lamps.” |
 

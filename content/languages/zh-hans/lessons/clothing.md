@@ -81,7 +81,7 @@ The colors you know with 色 can go it alone: 黑, 红, 白, 绿. On their own t
 | --- | --- | --- |
 | 天=cielo/sky [黑/红/紫] 了 ， 快=rápido/quickly 回 家=casa/home 吧 。 | Ya oscureció, vuélvete a casa. | It’s dark. Hurry home. |
 | 他 一=en_cuanto/as_soon_as 紧张 脸 就 红 。 | En cuanto se pone nervioso se pone rojo. | His face turns red whenever he’s nervous. |
-| 这 首 歌 去年 很 红 ， 现在 没=no_tener/not_have 人=gente/people 听 了 。 | El año pasado esta canción estaba de moda; ahora nadie la oye. | This song was a big hit last year. Now no one listens to it. |
+| 这 首 歌 去年 很 红=popular/popular ， 现在 没=no_tener/not_have 人=gente/people 听 了 。 | El año pasado esta canción estaba de moda; ahora nadie la oye. | This song was a big hit last year. Now no one listens to it. |
 | 奶奶 最 喜欢 那 条=prenda/pair 紫 裙子 。 | La falda morada es la favorita de mi abuela. | That purple skirt is Grandma’s favorite. |
 
 ## rule full-of-color
@@ -178,7 +178,7 @@ They’re written like words you already know. 系 (jì) is to tie or fasten: �
 
 | text | es | en |
 | --- | --- | --- |
-| 你=tu/your 的 鞋 带=cinta/lace 开·了=completado/completed ， 快=rápido/quickly [系2/别2/配] 上=puesto/on 。 | Traes desabrochada la agujeta, amárratela. | Your shoelace is undone. Tie it up. |
+| 你=tu/your 的 鞋 带=cinta/lace 开=soltarse/come_undone·了=completado/completed ， 快=rápido/quickly [系2/别2/配] 上=puesto/on 。 | Traes desabrochada la agujeta, amárratela. | Your shoelace is undone. Tie it up. |
 | 上=subir/get_on 车 以后 请 系2·好=listo/done 安全带 。 | Al subir al coche, abróchese el cinturón. | Fasten your seat belt when you get in. |
 | 她 在=en/at 大衣 上=en/on 别2·了=completado/completed 一 朵 小 花2 。 | Se prendió una florecita en el abrigo. | She pinned a little flower on her coat. |
 
@@ -200,7 +200,7 @@ They’re written like words you already know. 系 (jì) is to tie or fasten: �
 | 黑 衣服 [显得/打扮/别2] 人=personas/people 更 瘦 。 | La ropa negra hace ver más delgado. | Black clothes make you look slimmer. |
 | 今天 你 打扮 得 这么 漂亮 ， 要=ir_a/going_to 去 哪儿 ？ | Qué arreglada vienes hoy, ¿a dónde vas? | You’re all dressed up today. Where are you off to? |
 | 短 头发 让=hacer_que/make 她 显得 更 年轻 。 | El pelo corto la hace ver más joven. | Short hair makes her look younger. |
-| 爷爷 去 买 菜 也 要=tienes_que/have_to 打扮 一下=un_momento/briefly 。 | Mi abuelo se arregla hasta para ir al mercado. | Grandpa dresses up even to go buy vegetables. |
+| 爷爷 去 买 菜=verduras/vegetables 也 要=tienes_que/have_to 打扮 一下=un_momento/briefly 。 | Mi abuelo se arregla hasta para ir al mercado. | Grandpa dresses up even to go buy vegetables. |
 
 ## rule time-and-again
 
@@ -217,7 +217,7 @@ It’s “often” in writing and in stories. In speech, use 常常 or 经常. A
 
 | text | es | en |
 | --- | --- | --- |
-| 毕业 十 年=años/years 了 ， 我 还 [时常/从前/一旦] 想=pensar/think·起 老师 的 那 句 “ 下=próximo/next 一=un/a 位 ” 。 | Hace diez años que me gradué y todavía me acuerdo a menudo de aquel «el que sigue» de la maestra. | It’s ten years since I graduated, and I still often think of the teacher’s “Next, please.” |
+| 毕业 十 年=años/years 了 ， 我 还 [时常/从前/一旦] 想=pensar/think·起=a_la_memoria/to_mind 老师 的 那 句 “ 下=próximo/next 一=un/a 位 ” 。 | Hace diez años que me gradué y todavía me acuerdo a menudo de aquel «el que sigue» de la maestra. | It’s ten years since I graduated, and I still often think of the teacher’s “Next, please.” |
 | 这 几 年=años/years ， 他 时常 往返 北京 和 上海 。 | En estos años ha ido y venido a menudo entre Beijing y Shanghái. | These past few years, he’s often traveled back and forth between Beijing and Shanghai. |
 
 ## dialogue the-suit
@@ -229,7 +229,7 @@ It’s “often” in writing and in stories. In speech, use 常常 or 经常. A
 | --- | --- | --- | --- |
 | clerk | 您 好 ， 是=énfasis/emphasis 哪 位 先生 要 买 衣服 ？ | Buenas tardes, ¿para quién es la ropa? | Hello. Which of you gentlemen is buying? |
 | landlord | 他 。 他 要=ir_a/going_to 结婚 了 ， 可是 只2 有=hay/there_is 牛仔裤 。 | Para él. Se va a casar y no tiene más que pantalones de mezclilla. | He is. He’s getting married, and all he owns is jeans. |
-| clerk | 太 好 了 ！ 这 套 紫 的 今年 特别 红 ， 您 试·一·试 ？ | ¡Qué bien! Este traje morado está de moda este año, ¿se lo prueba? | How wonderful! This purple suit’s a big hit this year. Would you like to try it? |
+| clerk | 太 好 了 ！ 这 套 紫 的 今年 特别 红=popular/popular ， 您 试·一·试 ？ | ¡Qué bien! Este traje morado está de moda este año, ¿se lo prueba? | How wonderful! This purple suit’s a big hit this year. Would you like to try it? |
 | liming | 我 穿·上=puesto/on 以后 ， 像 不 像 一=un/a 个 大 葡萄 ？ | ¿No parezco una uva gigante? | Don’t I look like a giant grape? |
 | landlord | 像 。 快=rápido/quickly 脱·下来 。 那 套 黑 的 ， 简单 ， 也 合 身 。 口袋 上=en/on 再 别2 一 朵 红 花2 …… | Sí. Quítatelo ya. Aquel negro es sencillo y te queda. Y con una flor roja prendida en el bolsillo… | You do. Take it off. That black one’s simple, and it fits. And with a red flower pinned to the pocket… |
 | liming | 阿姨 ， 您 怎么=por_qué/how_come 哭 了 ？ | Señora, ¿por qué llora? | Are you crying? |
@@ -245,7 +245,7 @@ It’s “often” in writing and in stories. In speech, use 常常 or 经常. A
 | 经理 发·来 一=un/a 封 邮件 ： 从 这 个 月 开始 ， 每 个 周 五 大家 可以 随便 穿 。 | El gerente mandó un correo: desde este mes, los viernes cada quien viene vestido como quiera. | The manager sent an email: starting this month, everyone can wear what they like on Fridays. |
 | 第-一 个 周 五 ， 二·十·六 个 同事 都 穿·着 牛仔裤 和 黑 毛衣 。 我们 看·着 彼此 ， 都 笑 了 。 | El primer viernes, los veintiséis llegamos con pantalón de mezclilla y suéter negro. Nos miramos y nos echamos a reír. | On the first Friday, all twenty-six of us showed up in jeans and a black sweater. We looked at each other and laughed. |
 | 只2 有=hay/there_is 经理 不 一样 。 他 系2·着 一=un/a 条=prenda/pair 彩色 的 围巾 ， 戴·着 紫 帽子 。 | El único distinto era el gerente: traía una bufanda de colores y un gorro morado. | Only the manager was different. He had on a multicolored scarf and a purple hat. |
-| 原来 ， 他 年轻 时 想=quiere/wants_to 当 服装 店 的 老板 ， 可是 没 敢 告诉 别人 。 | Resulta que de joven soñaba con tener una tienda de ropa, pero nunca se atrevió a contarlo. | It turned out that when he was young, he’d wanted to own a clothing store, but he’d never dared tell anyone. |
+| 原来=resulta_que/it_turns_out ， 他 年轻 时 想=quiere/wants_to 当 服装 店 的 老板 ， 可是 没 敢 告诉 别人 。 | Resulta que de joven soñaba con tener una tienda de ropa, pero nunca se atrevió a contarlo. | It turned out that when he was young, he’d wanted to own a clothing store, but he’d never dared tell anyone. |
 | 下=próximo/next 个 周 五 ， 办公室 里=en/in 的 色彩 就 多=muchos/many 了 起来 。 | Al viernes siguiente, la oficina empezó a llenarse de colores. | The next Friday, the office started filling up with color. |
 
 ## text a-green-hat
@@ -256,7 +256,7 @@ It’s “often” in writing and in stories. In speech, use 常常 or 经常. A
 | text | es | en |
 | --- | --- | --- |
 | 颜色 会=sabe/can 说话 ， 可是 在=en/at 不同 的 国家 ， 它们 说 的=cosas/things 不 一样 。 | Los colores hablan, pero en cada país dicen algo distinto. | Colors speak, but they say different things in different countries. |
-| 在=en/at 中国 ， 红 是=es/is 高兴 的 颜色 ： 过2 春节 、 结婚 、 送 礼物 ， 都 离 不 开 红 。 | En China el rojo es el color de la alegría: ni el Año Nuevo, ni las bodas, ni los regalos se entienden sin él. | In China, red is the color of joy. New Year, weddings, gifts: none of them would be complete without it. |
+| 在=en/at 中国 ， 红 是=es/is 高兴 的 颜色 ： 过2 春节 、 结婚 、 送 礼物 ， 都 离 不 开=separado/apart 红 。 | En China el rojo es el color de la alegría: ni el Año Nuevo, ni las bodas, ni los regalos se entienden sin él. | In China, red is the color of joy. New Year, weddings, gifts: none of them would be complete without it. |
 | 送 礼物 时 ， 别 用=con/with 黑色 或者 白色 的 纸 包装 ： 这 两 种 颜色 让=hacer_que/make 人=gente/people 想=pensar/think·到=lograr/manage 难过 的 事 。 | No envuelvas un regalo en papel negro ni blanco: esos colores hacen pensar en cosas tristes. | Don’t wrap a gift in black or white paper: those colors make people think of sad things. |
-| 还=además/also 有=hay/there_is ， 千万 别 送 男人 绿色 的 帽子 。 男人 戴 这 种 帽子 ， 表示 他 妻子 爱·上=quedar_prendado/fall_for 了 别人 。 | Y nunca le regales a un hombre un sombrero verde: el que lo lleva, dicen, tiene una esposa enamorada de otro. | And never give a man a green hat. If a man wears one, it means his wife has fallen for someone else. |
+| 还=además/also 有=hay/there_is ， 千万 别 送 男人 绿色 的 帽子 。 男人 戴 这 种 帽子 ， 表示=significar/mean 他 妻子 爱·上=quedar_prendado/fall_for 了 别人 。 | Y nunca le regales a un hombre un sombrero verde: el que lo lleva, dicen, tiene una esposa enamorada de otro. | And never give a man a green hat. If a man wears one, it means his wife has fallen for someone else. |
 | 我 是=énfasis/emphasis 怎么 知道 的=énfasis/emphasis ？ 去年 我 送·了=completado/completed 老板 一=un/a 个 。 他 沉默·了=completado/completed 很 久 ， 说 ：“ 谢谢 ， 颜色 真 …… 特别 。 ” | ¿Cómo lo sé? El año pasado le regalé uno a mi jefe. Se quedó callado un buen rato y dijo: «Gracias, qué color tan… especial». | How do I know? Last year I gave one to my boss. He was silent for a long time, then said, “Thank you. What an… unusual color.” |

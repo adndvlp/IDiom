@@ -59,7 +59,7 @@ A 论文 can be anything from a term paper to a thesis: 毕业论文. The 题目
 | text | es | en |
 | --- | --- | --- |
 | 她=su/her 的 毕业 [论文/讲座/学年] 写 的 是=es/is 老舍 的 小说 。 | Su tesis trata de las novelas de Lao She. | Her thesis is on Lao She’s novels. |
-| 这 次 考试 有=hay/there_is 五·十 个 题目 ， 我 只2 做 了 三·十 个 。 | El examen tenía cincuenta preguntas y solo contesté treinta. | There were fifty questions on the exam, and I only did thirty. |
+| 这 次 考试 有=hay/there_is 五·十 个 题目=preguntas/questions ， 我 只2 做 了 三·十 个 。 | El examen tenía cincuenta preguntas y solo contesté treinta. | There were fifty questions on the exam, and I only did thirty. |
 | 新闻 的 标题 越 短 ， 看 的 人=personas/people 越 多=más/more 。 | Mientras más corto es el título de una noticia, más gente la lee. | The shorter a headline is, the more people read it. |
 
 ## rule before-you-write
@@ -240,7 +240,7 @@ It opens the second clause and gives the result of the first, with the same subj
 | text | es | en |
 | --- | --- | --- |
 | 我=mi/my 的 电脑 里=en/in 有=hay/there_is 一=un/a 个 文件 ， 叫 “ 论文 ” 。 | En mi computadora hay un archivo que se llama «Tesis». | On my computer, there’s a file called “Thesis.” |
-| 它 旁边 是=es/is “ 论文 改 ” 、 “ 论文 再=luego/then 改 ” 、 “ 论文 最后 一=un/a 次 改 ” 。 | Junto a él están «Tesis corregida», «Tesis corregida otra vez» y «Tesis última corrección». | Next to it are “Thesis revised,” “Thesis revised again” and “Thesis last revision.” |
+| 它 旁边 是=es/is “ 论文 改=modificar/revise ” 、 “ 论文 再=luego/then 改=modificar/revise ” 、 “ 论文 最后 一=un/a 次 改=modificar/revise ” 。 | Junto a él están «Tesis corregida», «Tesis corregida otra vez» y «Tesis última corrección». | Next to it are “Thesis revised,” “Thesis revised again” and “Thesis last revision.” |
 | 再=luego/then 往 下=abajo/down 看 ， 是=es/is “ 论文 这 次 真 的 是=es/is 最后 一=un/a 次 ” 。 | Más abajo: «Tesis esta vez sí es la última». | Further down: “Thesis this really is the last time.” |
 | 昨天 晚上 十·一 点 五·十 分 ， 我 把 论文 提交 了 。 | Anoche, a las once cincuenta, la entregué. | Last night, at 11:50, I submitted it. |
 | 今天 早上 ， 教授 给=a/to 我 发 来 一=un/a 封 邮件 ， 只2 有=hay/there_is 一=un/a 句 ： | Hoy en la mañana me llegó un correo del profesor, de una sola frase: | This morning I got an email from my professor. It was just one sentence: |
@@ -254,8 +254,8 @@ It opens the second clause and gives the result of the first, with the same subj
 | text | es | en |
 | --- | --- | --- |
 | 很 多=muchos/many 同学 写 完 论文 就 马上 提交 。 其实 ， 修改 比 写 更 重要 。 | Muchos terminan de escribir y entregan enseguida. En realidad, corregir importa más que escribir. | Many students finish writing and hand it in right away. In fact, revising matters more than writing. |
-| 第-一 遍 只2 看 结构 ： 每 一 部分 是否 都 在=está/is 回答 你=tu/your 的 题目 ？ | La primera vez fíjate solo en la estructura: ¿cada parte responde a tu tema? | The first time through, look only at the structure: does every part address your topic? |
+| 第-一 遍 只2 看 结构 ： 每 一 部分 是否 都 在=está/is 回答 你=tu/your 的 题目=pregunta/question ？ | La primera vez fíjate solo en la estructura: ¿cada parte responde a tu tema? | The first time through, look only at the structure: does every part address your topic? |
 | 第 二 遍 看 逻辑 ： 你=tu/your 的 例子 能=puede/can 不 能=puede/can 支持 你=tu/your 的 观点 ？ | La segunda, en la lógica: ¿tus ejemplos sostienen lo que dices? | The second time, look at the logic: do your examples support your argument? |
 | 第 三 遍 看 语言 ： 能=puede/can 用=con/with 十 个 字 说 清楚 的 ， 就 别 用=con/with 二·十 个 。 | La tercera, en el lenguaje: lo que se puede decir con diez palabras no lo digas con veinte. | The third time, look at the language: if ten words will do, don’t use twenty. |
 | 最后 ， 把 整 篇 论文 读 给=para/for 朋友 听 。 他 听 不 懂 的 地方 ， 就 是=es/is 你 应该 完善 的 地方 。 | Por último, léeselo a un amigo en voz alta. Donde él no entienda, ahí te falta trabajo. | Finally, read the whole thing aloud to a friend. Wherever they get lost, that’s the part you should work on. |
-| 我=mi/my 的 第-一 篇 论文 ， 就 是=es/is 这样 从 三·百 页 改·到=hasta/to 了 一·百 页 。 | Así fue como mi primera tesis pasó de trescientas páginas a cien. | That’s how my own first thesis went from three hundred pages to one hundred. |
+| 我=mi/my 的 第-一 篇 论文 ， 就 是=es/is 这样 从 三·百 页 改=modificar/revise·到=hasta/to 了 一·百 页 。 | Así fue como mi primera tesis pasó de trescientas páginas a cien. | That’s how my own first thesis went from three hundred pages to one hundred. |

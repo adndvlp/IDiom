@@ -62,12 +62,12 @@ review:
 | --- | --- | --- |
 | 在=en/at 古代 ， 一=un/a 封 信 要=hay_que/have_to 走 几=unos/a_few 个 月=meses/months 。 | En la antigüedad, una carta tardaba meses en llegar. | In ancient times, a letter took months to arrive. |
 | 我们 生活 在=en/at 网络 [时代/政府/依据] 。 | Vivimos en la era de internet. | We live in the internet age. |
-| 那 是=es/is 他 一=un/a 生 中 最 困难 的 [时期/政府/当中] 。 | Fue el periodo más difícil de su vida. | That was the hardest period of his life. |
+| 那 是=es/is 他 一生 中 最 困难 的 [时期/政府/当中] 。 | Fue el periodo más difícil de su vida. | That was the hardest period of his life. |
 | 下=próximo/next 个 月 初 ， 我 要=ir_a/going_to 搬家 。 | Me mudo a principios del mes que viene. | I’m moving at the start of next month. |
 | 近代 以来 ， 城市 变化 很 大 。 | Desde la época moderna, las ciudades han cambiado mucho. | Cities have changed a great deal since the start of modern times. |
 | 古代 没有=no_hay/there_isn’t 冰箱 ， 夏天 却 有=hay/there_is 人=gente/people 卖 冰 。 | En la antigüedad no había refrigeradores, pero en verano alguien vendía hielo. | There were no refrigerators in ancient times, yet people sold ice in summer. |
 | 每 个 时代 都 有=tiene/has 自己=propio/own 的 流行 歌曲 。 | Cada época tiene sus propias canciones de moda. | Every era has its own hit songs. |
-| 年 初 的 计划 ， 年 底 才 开始 。 | Los planes de principios de año empiezan a fin de año. | The plans made at the start of the year only get going at the end. |
+| 年初 的 计划 ， 年底 才 开始 。 | Los planes de principios de año empiezan a fin de año. | The plans made at the start of the year only get going at the end. |
 | 她 研究 近代 历史 ， 也 收集 老 照片 。 | Investiga la historia moderna y también colecciona fotos antiguas. | She researches modern history and also collects old photographs. |
 | 我 初=recién/first 到 北京 的 时候 ， 一=un/a 个 朋友 也=ni/even 没有=tener/have 。 | Recién llegada a Beijing, no tenía ni un amigo. | When I first came to Beijing, I didn’t have a single friend. |
 
@@ -133,7 +133,7 @@ In writing and on signs, a verb plus 有 tells you what’s there and how it was
 | 依据 法律 ， 房东 应该 退 押金 。 | Según la ley, el casero debe devolver el depósito. | By law, the landlord has to return the deposit. |
 | 他们 当中 只2 有=hay/there_is 一=un/a 个 人=personas/people 会=sabe/can 开车 。 | Entre ellos solo hay uno que sabe manejar. | Only one of them can drive. |
 | [当年/当中/此后] ， 这里 还是 一=un/a 个 小 村 。 | En aquellos años, esto todavía era una aldea. | Back then, this was still a small village. |
-| 他 二·十 岁 离开 故乡 ， 此后 再=más/again 也=ni/even 没有=no/not 回·去·过 。 | Se fue de su tierra a los veinte años y desde entonces nunca volvió. | He left home at twenty and never went back after that. |
+| 他 二·十 岁 离开 故乡 ， 此后 再=más/again 也=ni/even 没有=no/not 回去·过 。 | Se fue de su tierra a los veinte años y desde entonces nunca volvió. | He left home at twenty and never went back after that. |
 | 这些 礼物 当中 ， 我 最 喜欢 奶奶 做 的 鞋 。 | De todos estos regalos, el que más me gusta son los zapatos que hizo la abuela. | Of all these gifts, I like the shoes Grandma made the most. |
 
 ## rule running-a-country
@@ -165,11 +165,11 @@ In writing and on signs, a verb plus 有 tells you what’s there and how it was
 | dawei | 陈月 ， 你 在=en/in 博物馆 工作 ， 一定 每 天 都 要=hay_que/have_to 回答 很 多=muchos/many 历史 问题 吧=suposición/guess ？ | Chen Yue, tú trabajas en el museo: seguro contestas preguntas de historia todo el día. | Chen Yue, you work at the museum. You must answer history questions all day long. |
 | chen | 参观 的 人=personas/people 问 得 最 多=muchos/many 的 问题 是=es/is ：“ 厕所 在=está/is 哪儿 ？ ” | La pregunta que más me hacen es: «¿Dónde está el baño?». | The question I get most is, “Where’s the restroom?” |
 | dawei | 那=entonces/then 第 二 多=más/more 的 呢 ？ | ¿Y la segunda? | And the second most? |
-| chen | “ 这 个 值 多=cuánto/how 少 钱 ？ ” 其实 ， 有=hay/there_is 的 东西 根本 不 能=puede/can 用=con/with 钱 算 。 比如 这 只 碗 ， 属于 秦朝 。 | «¿Cuánto vale esto?». En realidad, hay cosas que no se miden en dinero. Por ejemplo, este tazón, de la dinastía Qin. | “How much is this worth?” Really, you can’t put a price on some things. This bowl, for example, dates from the Qin dynasty. |
+| chen | “ 这 个 值 多少 钱 ？ ” 其实 ， 有的 东西 根本 不 能=puede/can 用=con/with 钱 算 。 比如 这 只 碗 ， 属于 秦朝 。 | «¿Cuánto vale esto?». En realidad, hay cosas que no se miden en dinero. Por ejemplo, este tazón, de la dinastía Qin. | “How much is this worth?” Really, you can’t put a price on some things. This bowl, for example, dates from the Qin dynasty. |
 | dawei | 它 看 起来=al/when 很 普通 。 我=mi/my 奶奶 家=casa/home 也 有=hay/there_is 一=un/a 只 。 | Se ve de lo más común. En casa de mi abuela hay uno igual. | It looks pretty ordinary. My grandma has one just like it. |
 | chen | 普通 才=solo_así/only_then 珍贵 ！ 两·千 多=y_pico/plus 年=años/years 前 ， 有=hay/there_is 人=gente/people 每 天 用=con/with 它 吃 饭 。 你 看 ， 这里 还=todavía/still 画·有 一=un/a 条 小 鱼 。 | ¡Por eso vale tanto! Hace más de dos mil años alguien comía en él todos los días. Mira, aquí tiene pintado un pececito. | That’s what makes it precious! Over two thousand years ago, somebody ate from it every day. Look, there’s a little fish painted here. |
 | dawei | 真 有意思 ！ 对 了 ， 我 还=todavía/still 有=tengo/have 一=un/a 个 问题 …… | ¡Qué interesante! Por cierto, tengo otra pregunta… | Fascinating! By the way, I have one more question… |
-| chen | 一=un/one 楼 ， 左边 。 | Planta baja, a la izquierda. | Ground floor, on the left. |
+| chen | 一=un/one 楼=piso/floor ， 左边 。 | Planta baja, a la izquierda. | Ground floor, on the left. |
 
 ## text one-country-one-script
 
@@ -198,4 +198,4 @@ In writing and on signs, a verb plus 有 tells you what’s there and how it was
 | 然后 ， 他们 请 哥哥 快 一点儿 寄 钱 和 夏天 的 衣服 来 ， 而且 钱 不 能=puede/can 太 少 。 | Después le piden al hermano mayor que mande pronto dinero y ropa de verano. Y que no sea poco dinero. | Then they ask their older brother to send money and summer clothes soon. And not too little money. |
 | 最后 ， 弟弟 连=seguidas/in_a_row 写·了=completado/completed 三 个 “ 急 ” 字 。 | Al final, el menor escribió tres veces seguidas la misma palabra: «urgente». | At the end, the younger one wrote the same word three times in a row: “urgent.” |
 | 他们 后来 回·到=hasta/to 家=casa/home 了=énfasis/emphasis 吗 ？ 历史 上=en/on 没有=no_hay/there_isn’t 记载 。 | ¿Volvieron a casa? No hay registro de ello. | Did they ever make it home? There’s no record. |
-| 今天 ， 参观 的 人=personas/people 常常 在=en/in 这 两 块=trozo/piece 木头 前=delante/in_front 站2 很 久 ， 然后 拿·出 手机 ， 给=a/to 妈妈 打 电话 。 | Hoy, muchos visitantes se quedan un buen rato frente a esas dos tablillas. Luego sacan el celular y llaman a su mamá. | Today, visitors often stand in front of those two pieces of wood for a long time. Then they take out their phones and call their mothers. |
+| 今天 ， 参观 的 人=personas/people 常常 在=en/in 这 两 块=trozo/piece 木头 前=delante/in_front 站2 很 久 ， 然后 拿·出=hacia_fuera/out 手机 ， 给=a/to 妈妈 打=hacer/make 电话 。 | Hoy, muchos visitantes se quedan un buen rato frente a esas dos tablillas. Luego sacan el celular y llaman a su mamá. | Today, visitors often stand in front of those two pieces of wood for a long time. Then they take out their phones and call their mothers. |

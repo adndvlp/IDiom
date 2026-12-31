@@ -61,10 +61,10 @@ review:
 | --- | --- | --- |
 | 中国 的 大 沙漠 主要 [分布/存在/开展] 在=en/in 西北 地区 。 | Los grandes desiertos de China están sobre todo en el noroeste. | China’s large deserts are found mainly in the northwest. |
 | 他=su/his 的 地理 是=énfasis/emphasis 爷爷 教 的 ： 一=un/a 张2 地图 ， 一=un/a 支 笔 。 | La geografía se la enseñó su abuelo, con un mapa y un lápiz. | His grandfather taught him geography, with a map and a pen. |
-| 停车 场 在=está/is 地下 二 层 。 | El estacionamiento está en el segundo sótano. | The parking lot is on the second basement level. |
+| 停车场 在=está/is 地下 二 层 。 | El estacionamiento está en el segundo sótano. | The parking lot is on the second basement level. |
 | 这 个 湖 最 大 的 深度 是=es/is 三·百 多=y_pico/plus 米 。 | La profundidad máxima de este lago pasa de los trescientos metros. | This lake is over three hundred meters at its deepest. |
 | 这 篇 文章 很 长 ， 可是 没=no_tener/not_have 什么 深度 。 | El artículo es largo, pero no tiene mucha profundidad. | The article is long, but it doesn’t have much depth. |
-| 深度=profundo/deep 睡眠 的=que/who 时候 ， 叫 也 叫 不 醒 。 | En el sueño profundo no despiertas aunque te llamen. | In deep sleep, you won’t wake up even if someone calls you. |
+| 深度=profundo/deep 睡眠 的=que/who 时候 ， 叫=despertar/wake 也 叫=despertar/wake 不 醒 。 | En el sueño profundo no despiertas aunque te llamen. | In deep sleep, you won’t wake up even if someone calls you. |
 
 ## rule resources-and-sources
 
@@ -81,11 +81,11 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 他 [利用/缺乏/面临] 坐 地铁 的 时间 学·会 了 一=un/a 门 外语 。 | Aprovechó los trayectos en metro para aprender otro idioma. | He used his subway rides to learn a new language. |
+| 他 [利用/缺乏/面临] 坐 地铁 的 时间 学·会 了 一=un/a 门=unidad/unit 外语 。 | Aprovechó los trayectos en metro para aprender otro idioma. | He used his subway rides to learn a new language. |
 | 水 是=es/is 最 重要 的 资源 。 | El agua es el recurso más importante. | Water is the most important resource. |
 | 请 写 清楚 照片 的 来源 。 | Indica con claridad de dónde salió la foto. | Please state clearly where the photo came from. |
 | 这 间 房子 光线 充足 ， 冬天 也 暖和 。 | Esta casa tiene muy buena luz y es cálida hasta en invierno. | This place gets plenty of light and stays warm even in winter. |
-| 直播 是=es/is 他们 家=unidad/unit 主要 的 收入 来源 。 | Las transmisiones en vivo son su principal fuente de ingresos. | Livestreaming is their family’s main source of income. |
+| 直播 是=es/is 他们 家=familia/family 主要 的 收入 来源 。 | Las transmisiones en vivo son su principal fuente de ingresos. | Livestreaming is their family’s main source of income. |
 
 ## rule what-we-lack
 
@@ -147,7 +147,7 @@ review:
 | 学校 将 [开展/燃烧/面临] 节约 用 水 活动 。 | La escuela pondrá en marcha una campaña de ahorro de agua. | The school will launch a water-saving campaign. |
 | 你 喜欢 什么 类型 的 音乐 ？ | ¿Qué tipo de música te gusta? | What type of music do you like? |
 | 没有=sin/without 空气 ， 火 就 不 能=puede/can 燃烧 。 | Sin aire, el fuego no puede arder. | Without air, fire can’t burn. |
-| 各 种 类型 的 学校 都 开展·了=completado/completed 这 项 活动 。 | Escuelas de todo tipo pusieron en marcha esta actividad. | Schools of every type have run this activity. |
+| 各种 类型 的 学校 都 开展·了=completado/completed 这 项 活动 。 | Escuelas de todo tipo pusieron en marcha esta actividad. | Schools of every type have run this activity. |
 
 ## rule the-ending-hua
 
@@ -178,7 +178,7 @@ At the end of a word, 化 means something is turning that way: 城市化, urbani
 | dawei | 地下 ？ | ¿Bajo tierra? | Underground? |
 | ali | 在=en/in 家=casa/home 里=en/in ！ 一 吨 旧 手机 里=en/in 大约 有=hay/there_is 三·百 克 黄金 。 | ¡En las casas! En una tonelada de celulares viejos hay unos trescientos gramos de oro. | At home! A ton of old phones holds about three hundred grams of gold. |
 | landlord | 李明 ， 你 不 是=es/is 有=tiene/has 一=un/a 箱子 旧 手机 吗 ？ | Li Ming, ¿no tienes tú una caja de celulares viejos? | Li Ming, don’t you have a box full of old phones? |
-| liming | 只2 有=hay/there_is 十·二 部 。 | Son solo doce. | There are only twelve. |
+| liming | 只2 有=hay/there_is 十·二 部=unidad/unit 。 | Son solo doce. | There are only twelve. |
 | landlord | 够 做 什么 ？ | ¿Para qué alcanza eso? | What could you make with that? |
 | ali | 我 算·一·算 …… 不 到 半 克 。 做 一=un/a 颗 牙 都 不 够 。 | Déjeme calcular… No llega a medio gramo. No alcanza ni para un diente. | Let me work it out… Less than half a gram. Not even enough for a tooth. |
 | landlord | 那=entonces/then 还是=mejor/better 卖 包子 吧=suposición/guess 。 | Entonces mejor sigo con los bollos. | Then I’ll stick to selling buns. |
@@ -193,7 +193,7 @@ At the end of a word, 化 means something is turning that way: 城市化, urbani
 | 同学 们 ， 今天 我 想 用 一=un/a 个 桶 和 一=un/a 个 小 勺子 介绍 地球 上=en/on 的 水 资源 。 | Compañeros, hoy voy a hablarles del agua de la Tierra con una cubeta y una cucharita. | Classmates, today I’d like to talk about the Earth’s water using a bucket and a little spoon. |
 | 如果 把 地球 上=en/on 的 水 都 放·进 这 个 一·百 公斤 的 大 桶 ， 其中 九·十·七 公斤 是=es/is 咸 的 ， 不 能=puede/can 喝 。 | Si toda el agua de la Tierra cupiera en esta cubeta de cien kilos, noventa y siete serían de agua salada, que no se puede beber. | If all the water on Earth fit in this hundred-kilo bucket, ninety-seven kilos would be salty and undrinkable. |
 | 剩·下=abajo/down 的 几=unos/a_few 公斤 ， 主要 是=es/is 冰 及 很 深 的 地下 水 。 | De los pocos kilos que quedan, la mayor parte es hielo y agua subterránea muy profunda. | Of the few kilos left, most is ice and very deep groundwater. |
-| 我们 真正 能 利用 的 ， 只2 有=hay/there_is 这 一=un/a 小 勺子 。 八·十 亿 人=personas/people 、 所有 动物 和 树木 ， 都 靠 它 生活 。 | Lo que de verdad podemos aprovechar es esta cucharita. De ella viven ocho mil millones de personas, todos los animales y todos los árboles. | What we can really use is this little spoonful. Eight billion people, every animal and every tree depend on it. |
+| 我们 真正 能 利用 的 ， 只2 有=hay/there_is 这 一=un/a 小 勺子 。 八·十 亿 人=personas/people 、 所有 动物 和 树木 ， 都 靠=depender_de/rely_on 它 生活 。 | Lo que de verdad podemos aprovechar es esta cucharita. De ella viven ocho mil millones de personas, todos los animales y todos los árboles. | What we can really use is this little spoonful. Eight billion people, every animal and every tree depend on it. |
 | 而且 ， 水 的 分布 也=tampoco/either 不 一样 ： 有的 地区 雨水 充足 ， 有的 地区 一=un/one 年 只2 下=caer/fall 几=unas/a_few 次=veces/times 雨 。 | Además está mal repartida: hay regiones con lluvia de sobra y otras donde llueve unas cuantas veces al año. | And it isn’t spread evenly. Some regions get plenty of rain, and others see it only a few times a year. |
 | 下=próximo/next 次 刷 牙 时 ， 请 想=pensar/think·一·想=pensar/think 这 个 勺子 。 | La próxima vez que te laves los dientes, acuérdate de la cucharita. | Next time you brush your teeth, think of this spoon. |
 
@@ -204,8 +204,8 @@ At the end of a word, 化 means something is turning that way: 城市化, urbani
 
 | text | es | en |
 | --- | --- | --- |
-| 在=en/in 亚洲 的 一=un/a 片 沙漠 里=en/in ， 有=hay/there_is 一=un/a 个 六·十 多=y_pico/plus 米 宽 的 大 洞 。 洞 里=en/in 的 火 已经 燃烧 了 五·十 多=y_pico/plus 年=años/years 。 | En un desierto de Asia hay un enorme hoyo de más de sesenta metros de ancho. El fuego de su interior lleva más de cincuenta años ardiendo. | In a desert in Asia, there’s a huge hole more than sixty meters wide. The fire inside it has been burning for over fifty years. |
+| 在=en/in 亚洲 的 一=un/a 片=unidad/unit 沙漠 里=en/in ， 有=hay/there_is 一=un/a 个 六·十 多=y_pico/plus 米 宽 的 大 洞 。 洞 里=en/in 的 火 已经 燃烧 了 五·十 多=y_pico/plus 年=años/years 。 | En un desierto de Asia hay un enorme hoyo de más de sesenta metros de ancho. El fuego de su interior lleva más de cincuenta años ardiendo. | In a desert in Asia, there’s a huge hole more than sixty meters wide. The fire inside it has been burning for over fifty years. |
 | 听说 ， 一·九·七·一 年 ， 一些 工程师 来·到=hasta/to 这里 找 地下 资源 。 突然 ， 地面 掉 了 下去 ， 机器 也 不见 了 。 | Cuentan que en 1971 unos ingenieros buscaban recursos bajo tierra cuando de pronto se hundió el suelo y la máquina desapareció. | The story goes that in 1971, engineers were searching for underground resources when suddenly the ground gave way and their machine vanished. |
 | 洞 里=en/in 出来 的 气 很 危险 。 他们 决定 用 火 把 它 烧·完 ， 预测 几=unos/a_few 个 星期 就 够 了 。 | El gas que salía era peligroso. Decidieron quemarlo hasta que se acabara y calcularon que bastarían unas semanas. | The gas coming out was dangerous. They decided to burn it off and predicted it would take a few weeks. |
-| 五·十 多=y_pico/plus 年=años/years 过去 了 ， 这 个 错误 的 预测 变成 了 有=tiene/has 名 的 风景 ， 每 年 有=hay/there_is 很 多=muchos/many 游客 来 看 。 | Han pasado más de cincuenta años y aquel error de cálculo es hoy un paisaje famoso que atrae a muchos turistas cada año. | More than fifty years later, that bad prediction has become a famous sight, and tourists come every year to see it. |
+| 五·十 多=y_pico/plus 年=años/years 过去=pasar/pass 了 ， 这 个 错误 的 预测 变成 了 有名 的 风景 ， 每 年 有=hay/there_is 很 多=muchos/many 游客 来 看 。 | Han pasado más de cincuenta años y aquel error de cálculo es hoy un paisaje famoso que atrae a muchos turistas cada año. | More than fifty years later, that bad prediction has become a famous sight, and tourists come every year to see it. |
 | 地下 的 事 ， 我们 知道 得 真 的 很 有限 。 | De lo que hay bajo tierra sabemos, la verdad, bastante poco. | What we know about the world underground really is quite limited. |

@@ -154,8 +154,8 @@ To get into an account, you 登录, with a 用户名 and a 密码. 输入 is typ
 | text | es | en |
 | --- | --- | --- |
 | 糟糕 ， 我 [删/搜/签] 错 了 文件 ！ | ¡Ay, no! Borré el archivo que no era. | Oh no, I deleted the wrong file! |
-| 这 些 照片 要=hay_que/have_to 不 要=hay_que/have_to 删除 ？ | ¿Eliminar estas fotos? | Delete these photos? |
-| 先 复制 一=un/a 份 ， 再=luego/then 修改 。 | Primero haz una copia y luego corrige. | Make a copy first, then edit. |
+| 这些 照片 要=hay_que/have_to 不 要=hay_que/have_to 删除 ？ | ¿Eliminar estas fotos? | Delete these photos? |
+| 先 复制 一=un/a 份=unidad/unit ， 再=luego/then 修改 。 | Primero haz una copia y luego corrige. | Make a copy first, then edit. |
 
 ## rule hard-and-soft
 
@@ -175,7 +175,7 @@ To get into an account, you 登录, with a 用户名 and a 密码. 输入 is typ
 | 这 个 [软件/鼠标/屏幕] 能=puede/can 翻译 三·十 种 语言 。 | Este programa traduce treinta idiomas. | This app can translate thirty languages. |
 | 手机 掉·到=hasta/to 地面 上=en/on ， 屏幕 破 了 。 | El celular se cayó al suelo y se rompió la pantalla. | The phone fell on the ground and the screen cracked. |
 | 鼠标 不 动 ， 是=es/is 软件 问题 还是 硬件 问题 ？ | El ratón no se mueve. ¿Es cosa del programa o del equipo? | The mouse won’t move. Is it a software problem or a hardware problem? |
-| 这 家=unidad/unit 酒店 硬件 很 好 ， 就是 服务 一般 。 | Las instalaciones de este hotel son muy buenas; el servicio, regular. | The facilities at this hotel are great; the service is just so-so. |
+| 这 家=unidad/unit 酒店 硬件 很 好 ， 就是 服务 一般=regular/average 。 | Las instalaciones de este hotel son muy buenas; el servicio, regular. | The facilities at this hotel are great; the service is just so-so. |
 
 ## dialogue three-people-online
 
@@ -186,8 +186,8 @@ To get into an account, you 登录, with a 用户名 and a 密码. 输入 is typ
 | --- | --- | --- | --- |
 | manager | 大卫 ， 直播 开始 了 吗 ？ 几 个 人=personas/people 在线 ？ | David, ¿ya empezó la transmisión? ¿Cuántos hay conectados? | David, has the stream started? How many people are online? |
 | dawei | 三 个 。 一=un/a 个 是=es/is 您 ， 一=un/a 个 是=es/is 李明 ， 还=además/also 有=hay/there_is 一=un/a 个 是=es/is 我 自己 。 | Tres. Uno es usted, otro es Li Ming y el tercero soy yo. | Three. One’s you, one’s Li Ming, and one’s me. |
-| manager | 没 关系 ， 慢 慢 来 。 你 介绍 一下 手 里=en/in 那 本 书 。 | No importa, poco a poco. Presenta el libro que tienes en la mano. | Don’t worry, give it time. Tell us about the book you’re holding. |
-| dawei | 各 位 ， 这 本 小说 很 旧 ， 从前 看·过 它=su/its 的 人=personas/people 在=en/at 第-一 页 写 了 一=un/a 句 ：“ 千万 别 借 给=a/to 小 王 。 ” | Amigos, esta novela es muy vieja. Quien la tuvo antes escribió en la primera página: «No prestársela a Xiao Wang por nada del mundo». | Everyone, this novel is very old. Whoever had it before wrote on the first page, “Whatever you do, don’t lend this to Xiao Wang.” |
+| manager | 没关系 ， 慢 慢 来 。 你 介绍 一下 手 里=en/in 那 本 书 。 | No importa, poco a poco. Presenta el libro que tienes en la mano. | Don’t worry, give it time. Tell us about the book you’re holding. |
+| dawei | 各位 ， 这 本 小说 很 旧 ， 从前 看·过 它=su/its 的 人=personas/people 在=en/at 第-一 页 写 了 一=un/a 句 ：“ 千万 别 借 给=a/to 小 王 。 ” | Amigos, esta novela es muy vieja. Quien la tuvo antes escribió en la primera página: «No prestársela a Xiao Wang por nada del mundo». | Everyone, this novel is very old. Whoever had it before wrote on the first page, “Whatever you do, don’t lend this to Xiao Wang.” |
 | manager | 快 看 ， 有=hay/there_is 人=gente/people 留言 了 ！ | ¡Mira, alguien dejó un comentario! | Look, someone’s left a comment! |
 | dawei | 写 的 是=es/is …… “ 我 就 是=soy/am 小 王 。 多少 钱 ？ 我 买 。 ” | Dice… «Yo soy Xiao Wang. ¿Cuánto cuesta? Lo compro». | It says… “I’m Xiao Wang. How much? I’ll take it.” |
 
@@ -199,11 +199,11 @@ To get into an account, you 登录, with a 用户名 and a 密码. 输入 is typ
 | text | es | en |
 | --- | --- | --- |
 | 第 三 次 直播 结束 以后 ， 大卫 按·了=completado/completed 一下 鼠标 ， 就 去 吃 饭 了 。 他 不 知道 ， 他 没 按·对 地方=lugares/places 。 | Al terminar su tercera transmisión, David hizo clic y se fue a cenar. No sabía que había hecho clic donde no era. | After his third livestream, David clicked the mouse and went to eat. He didn’t know he’d clicked in the wrong place. |
-| 屏幕 上=en/on ， 直播 还 开·着 。 | En la pantalla, la transmisión seguía. | On the screen, the stream was still running. |
-| 他 回来 整理 旧 书 ， 一·边 整理 一·边 小 声 读 。 读·到=hasta/to 好玩儿 的 地方=lugares/places ， 自己 笑 了 半天 。 | Volvió a ordenar libros viejos, leyendo en voz baja. Cuando daba con algo divertido, se reía solo un buen rato. | He came back to sort old books, reading quietly as he went. Whenever he hit a funny bit, he laughed to himself for ages. |
-| 半夜 十·二 点 ， 他 一·边 吃 面2 ， 一·边 对=a/to 书 说 ：“ 别 着急 ， 早晚 会=futuro/will 有=hay/there_is 人=gente/people 喜欢 你们 。 ” | A medianoche, mientras comía unos tallarines, les dijo a los libros: «No se preocupen, tarde o temprano alguien los va a querer». | At midnight, eating a bowl of noodles, he told the books, “Don’t worry. Sooner or later, someone’s going to like you.” |
+| 屏幕 上=en/on ， 直播 还 开=encender/turn_on·着 。 | En la pantalla, la transmisión seguía. | On the screen, the stream was still running. |
+| 他 回来 整理 旧 书 ， 一边 整理 一边 小 声=voz/voice 读 。 读·到=hasta/to 好玩儿 的 地方=lugares/places ， 自己 笑 了 半天 。 | Volvió a ordenar libros viejos, leyendo en voz baja. Cuando daba con algo divertido, se reía solo un buen rato. | He came back to sort old books, reading quietly as he went. Whenever he hit a funny bit, he laughed to himself for ages. |
+| 半夜 十·二 点 ， 他 一边 吃 面2 ， 一边 对=a/to 书 说 ：“ 别 着急 ， 早晚 会=futuro/will 有=hay/there_is 人=gente/people 喜欢 你们 。 ” | A medianoche, mientras comía unos tallarines, les dijo a los libros: «No se preocupen, tarde o temprano alguien los va a querer». | At midnight, eating a bowl of noodles, he told the books, “Don’t worry. Sooner or later, someone’s going to like you.” |
 | 第 二 天=día/day 早上 ， 他 发现 有=hay/there_is 八 千 人=personas/people 点赞 ， 二·百 本 书 全 卖 完 了 。 | A la mañana siguiente descubrió ocho mil «me gusta» y los doscientos libros vendidos. | The next morning, he found eight thousand likes and all two hundred books sold. |
-| 他 想 把 视频 删除 ， 可是 刘 经理 已经 复制 了 三 份 。 | Quiso borrar el video, pero el gerente Liu ya había hecho tres copias. | He wanted to delete the video, but Mr. Liu had already made three copies. |
+| 他 想 把 视频 删除 ， 可是 刘 经理 已经 复制 了 三 份=unidad/unit 。 | Quiso borrar el video, pero el gerente Liu ya había hecho tres copias. | He wanted to delete the video, but Mr. Liu had already made three copies. |
 | 留言 最 多=muchos/many 的 一=un/a 句 是=es/is ：“ 今天 晚上 还 忘 吗 ？ ” | El comentario más repetido: «¿Hoy también se te va a olvidar apagarla?». | The most common comment: “Are you going to forget again tonight?” |
 
 ## text how-to-watch
@@ -215,6 +215,6 @@ To get into an account, you 登录, with a 用户名 and a 密码. 输入 is typ
 | --- | --- | --- |
 | 每 周 五 晚上 八 点 ， 我们 在=en/at 网上 介绍 旧 书 。 第-一 次 来 的 朋友 请 看 说明 。 | Todos los viernes a las ocho de la noche presentamos libros usados en línea. Si es tu primera vez, lee estas indicaciones. | Every Friday at 8 p.m. we present used books online. If it’s your first time, please read these instructions. |
 | 第-一 步 ， 下载 软件 。 第 二 步 ， 用 手机 号码 登录 。 第 三 步 ， 搜索 “ 旧 书 不 旧 ” 。 | Primero, descarga la aplicación. Segundo, entra con tu número de celular. Tercero, busca «Libros viejos, no tanto». | Step one, download the app. Step two, log in with your cell phone number. Step three, search for “Old Books, Still New.” |
-| 没有 声音 怎么 办 ？ 先 看·看 你=tu/your 的 耳机 ， 再=luego/then 看·看 大卫 是=es/is 不 是=es/is 又 睡·着2=dormido/asleep 了 。 | ¿No se oye nada? Primero revisa tus audífonos; luego mira si David se volvió a quedar dormido. | No sound? First check your headphones. Then check whether David’s fallen asleep again. |
+| 没有 声音 怎么办 ？ 先 看·看 你=tu/your 的 耳机 ， 再=luego/then 看·看 大卫 是=es/is 不 是=es/is 又 睡·着2=dormido/asleep 了 。 | ¿No se oye nada? Primero revisa tus audífonos; luego mira si David se volvió a quedar dormido. | No sound? First check your headphones. Then check whether David’s fallen asleep again. |
 | 想 买 书 ， 请 留言 ， 输入 书 的 名字 和 数量 。 | Si quieres comprar, deja un comentario con el título y la cantidad. | To buy a book, leave a comment with the title and how many you want. |
 | 想 卖 旧 书 的 用户 ， 可以 上传 照片 。 请 只2 上传 书 ， 不要 再 上传 冰箱 了 。 | Quienes quieran vender libros usados pueden subir fotos. Solo de libros, por favor: basta ya de refrigeradores. | Users who want to sell old books can upload photos. Books only, please. No more refrigerators. |

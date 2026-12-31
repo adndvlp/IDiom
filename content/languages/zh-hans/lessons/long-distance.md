@@ -57,10 +57,10 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 各位 旅客 ， 开 往 西安 的 [列车/站台/铁路] 马上 就 要=ir_a/going_to 出发 了 。 | Estimados pasajeros, el tren con destino a Xi’an está por salir. | Attention passengers, the train to Xi’an is about to depart. |
-| 我们=nuestro/our 的 座位 在=en/in 八 号 车厢 。 | Nuestros asientos están en el vagón ocho. | Our seats are in car eight. |
+| 各位 旅客 ， 开=ir/head 往 西安 的 [列车/站台/铁路] 马上 就 要=ir_a/going_to 出发 了 。 | Estimados pasajeros, el tren con destino a Xi’an está por salir. | Attention passengers, the train to Xi’an is about to depart. |
+| 我们=nuestro/our 的 座位 在=en/in 八 号=número/number 车厢 。 | Nuestros asientos están en el vagón ocho. | Our seats are in car eight. |
 | 乘务员 说 ， 列车 只2 停 三 分钟 ， 别 去 站台 上=en/on 买 东西 。 | La encargada dice que el tren para solo tres minutos, que nadie baje a comprar al andén. | The attendant says the train only stops for three minutes, so don’t get off to buy things on the platform. |
-| 乘务员 ， 请问 七 号 车厢 怎么 走 ？ | Disculpe, ¿por dónde queda el vagón siete? | Excuse me, which way is car seven? |
+| 乘务员 ， 请问 七 号=número/number 车厢 怎么 走 ？ | Disculpe, ¿por dónde queda el vagón siete? | Excuse me, which way is car seven? |
 
 ## rule by-rail
 
@@ -96,7 +96,7 @@ These are the words on tickets and in announcements. 去 becomes 前往, 到 bec
 | text | es | en |
 | --- | --- | --- |
 | 我 要 一=un/a 张2 去 成都 的 [往返/到达/停留] 机票 。 | Quiero un boleto de avión de ida y vuelta a Chengdu. | I’d like a round-trip plane ticket to Chengdu. |
-| 前往 昆明 的 乘客 请 到 十·二 号 登机 口 登机 。 | Los pasajeros con destino a Kunming, favor de abordar por la puerta doce. | Passengers to Kunming, please board at gate twelve. |
+| 前往 昆明 的 乘客 请 到 十·二 号=número/number 登机 口=puerta/gate 登机 。 | Los pasajeros con destino a Kunming, favor de abordar por la puerta doce. | Passengers to Kunming, please board at gate twelve. |
 | 列车 将 在=en/at 十·八 点 二·十 分 到达 北京 。 | El tren llegará a Beijing a las 18:20. | The train will arrive in Beijing at 18:20. |
 | 雨 太 大 ， 司机 决定 返回 车站 。 | Llovía tanto que el chofer decidió regresar a la terminal. | The rain was so heavy that the driver decided to go back to the station. |
 
@@ -190,7 +190,7 @@ It’s the difference in time between two places, and also how it makes you feel
 | text | es | en |
 | --- | --- | --- |
 | 孩子 们 [一路/往返/宿舍] 唱·着 歌 回·到=hasta/to 学校 。 | Los niños regresaron a la escuela cantando todo el camino. | The children sang all the way back to school. |
-| 车 快要 开 了 ， 祝 你 一路顺风 ！ | Ya va a salir el tren, ¡buen viaje! | The train’s about to leave. Have a good trip! |
+| 车 快要 开=salir/leave 了 ， 祝 你 一路顺风 ！ | Ya va a salir el tren, ¡buen viaje! | The train’s about to leave. Have a good trip! |
 | 上=subir/get_on 飞机 以前 ， 朋友 发·来 四 个 字 ：“ 一路顺风 。” | Antes de subir al avión, un amigo me mandó cuatro caracteres: «Buen viaje». | Before I got on the plane, a friend sent me four characters: “Have a good trip.” |
 
 ## rule no-sooner-said
@@ -258,8 +258,8 @@ In conversation, 可 before the verb gives your words weight: it warns, insists 
 | ali | 我 再 拍 一=un/a 张2 …… 这个 站台 的 光 真 美 。 | Déjeme tomar una más… Qué bonita luz hay en este andén. | Just one more shot… The light on this platform is beautiful. |
 | attendant | 这 可 是=es/is 今天 最后 一 班 车 ！ | ¡Mire que es el último tren del día! | This is the last train of the day, you know! |
 | ali | 好 好 好 ， 来 了 ！ …… 哎 ？ 我=mi/my 的 车厢 怎么=por_qué/how_come 没有=no_tener/not_have 椅子 ？ | ¡Ya voy, ya voy!… ¿Eh? ¿Por qué mi vagón no tiene asientos? | OK, OK, I’m coming!… Huh? Why are there no seats in my car? |
-| attendant | 您 坐 的 是=es/is 几=qué/what 号 车厢 ？ | ¿En qué vagón va usted? | Which car are you in? |
-| ali | 十·二 号 。 可是 我=mi/my 的 包 在=en/in …… 那 趟 列车 上=en/on 。 | En el doce. Pero mi mochila está… en aquel tren. | Twelve. But my bag is… on that train over there. |
+| attendant | 您 坐 的 是=es/is 几=qué/what 号=número/number 车厢 ？ | ¿En qué vagón va usted? | Which car are you in? |
+| ali | 十·二 号=número/number 。 可是 我=mi/my 的 包=bolsa/bag 在=en/in …… 那 趟 列车 上=en/on 。 | En el doce. Pero mi mochila está… en aquel tren. | Twelve. But my bag is… on that train over there. |
 | attendant | 那 趟 是=es/is 前往 上海 的 ， 我们 去 西安 。 先生 ， 您 要=ir_a/going_to 去 哪儿 ？ | Aquel va a Shanghái y nosotros a Xi’an. Señor, ¿usted adónde va? | That one’s going to Shanghai. We’re going to Xi’an. Where are you going, sir? |
 | ali | …… 西安 也 挺 好 的 。 | …Xi’an también está muy bien. | …Xi’an sounds nice too. |
 
@@ -270,7 +270,7 @@ In conversation, 可 before the verb gives your words weight: it warns, insists 
 
 | text | es | en |
 | --- | --- | --- |
-| “ 说 走 就 走 ” 旅行社 为 您 准备 ： 西安 三 日 游 。 | La agencia Vámonos Ya le ofrece: Xi’an en tres días. | From the Up and Go Travel Agency: three days in Xi’an. |
+| “ 说 走 就 走 ” 旅行社 为 您 准备 ： 西安 三 日 游=recorrido/tour 。 | La agencia Vámonos Ya le ofrece: Xi’an en tres días. | From the Up and Go Travel Agency: three days in Xi’an. |
 | 第-一 天 ： 上午 坐 高铁 从 北京 出发 ， 下午 参观 古老 的 城 墙 ， 晚上 逛 夜市 。 | Día 1: salida de Beijing en tren de alta velocidad por la mañana, visita a la antigua muralla en la tarde y mercado nocturno. | Day 1: leave Beijing by high-speed train in the morning, visit the ancient city wall in the afternoon and stroll the night market in the evening. |
 | 第 二 天 ： 乘 大巴 前往 郊区 的 景点 ， 路线 很 长 ， 请 穿 舒服 的 鞋 。 | Día 2: autobús a los sitios de las afueras. El recorrido es largo, lleve zapatos cómodos. | Day 2: take the bus to the sights outside the city. It’s a long route, so wear comfortable shoes. |
 | 第 三 天 ： 自己 安排 ， 下午 四 点 在=en/at 酒店 大厅 集合 ， 返回 北京 。 | Día 3: tiempo libre; a las cuatro nos reunimos en el vestíbulo del hotel para regresar a Beijing. | Day 3: free time. Meet in the hotel lobby at four in the afternoon for the return to Beijing. |
@@ -290,4 +290,4 @@ In conversation, 可 before the verb gives your words weight: it warns, insists 
 | 有=hay/there_is 一=un/a 年 ， 对面 的 奶奶 给·了=completado/completed 我 一=un/a 个 鸡蛋 ， 一路 给=a/to 我 讲 她 孙子 的 故事 。 | Un año, la señora de enfrente me regaló un huevo cocido y me fue contando todo el camino las historias de su nieto. | One year, the old lady across from me gave me a boiled egg and told me stories about her grandson the whole way. |
 | 到 站 时 ， 她 又 给·了=completado/completed 我 三 个 ：“ 你 比 他 瘦 ， 多=más/more 吃 。 ” | Al llegar me dio otros tres: «Estás más flaco que él, come más». | When we arrived, she gave me three more. “You’re thinner than he is. Eat up.” |
 | 现在 的 车 又 快 又 安静 ， 四 个 小时 ， 没有=no_hay/there_isn’t 人=gente/people 说话 。 | Los trenes de hoy son rápidos y silenciosos: cuatro horas sin que nadie platique. | Today’s trains are fast and quiet. For four hours, no one says a word. |
-| 我 有时 会=futuro/will 想=pensar/think ， 如果 慢 一点儿 ， 我 会=futuro/will 不 会=futuro/will 又 得3·到=lograr/manage 一=un/a 个 鸡蛋 ？ | A veces me pregunto si, yendo un poco más lento, volvería a ganarme un huevo. | Sometimes I wonder: if we went a little slower, would someone give me an egg again? |
+| 我 有时 会=futuro/will 想=pensar/think ， 如果 慢 一点儿 ， 我 会=futuro/will 不 会=futuro/will 又 得到 一=un/a 个 鸡蛋 ？ | A veces me pregunto si, yendo un poco más lento, volvería a ganarme un huevo. | Sometimes I wonder: if we went a little slower, would someone give me an egg again? |
