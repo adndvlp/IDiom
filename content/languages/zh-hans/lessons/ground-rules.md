@@ -60,9 +60,9 @@ When you rent, you pay the 中介 for finding the place, sign the 协议 and lea
 | text | es | en |
 | --- | --- | --- |
 | ~ 找 中介 租 房子 要=hay_que/have_to 多=más/more 付 一些 钱 。 | Rentar por una agencia sale más caro. | Renting through an agency costs extra. |
-| 搬 走=lejos/away 那 天 ， 房东 把 [押金/协议/中介] 都 还2 给=a/to 我 了 。 | El día que me fui, la casera me devolvió todo el depósito. | The day I moved out, the landlady gave me back my whole deposit. |
-| 看 完 [协议/押金/保安] 再=luego/then 写 自己 的 名字 ， 别 着急 。 | Lee bien el contrato antes de firmar, sin prisa. | Read the whole agreement before you sign your name. Take your time. |
-| 中介 说 房子 离 地铁 很 近 ， 没 说 要=hay_que/have_to 走 四·十 分钟=minutos/minutes 。 | El agente dijo que la casa quedaba cerca del metro; no dijo que eran cuarenta minutos a pie. | The agent said the place was close to the subway; he didn’t say it was a forty-minute walk. |
+| 搬 走=lejos/away 那 天 ， 房东 把 [押金/协议/中介] 都=todo/all 还2 给=a/to 我 了 。 | El día que me fui, la casera me devolvió todo el depósito. | The day I moved out, the landlady gave me back my whole deposit. |
+| 看=leer/read 完 [协议/押金/保安] 再=luego/then 写 自己=propio/own 的 名字 ， 别 着急 。 | Lee bien el contrato antes de firmar, sin prisa. | Read the whole agreement before you sign your name. Take your time. |
+| 中介=agente/agent 说=decir/say 房子 离 地铁 很 近 ， 没 说=decir/say 要=hay_que/have_to 走=ir/go 四·十 分钟=minutos/minutes 。 | El agente dijo que la casa quedaba cerca del metro; no dijo que eran cuarenta minutos a pie. | The agent said the place was close to the subway; he didn’t say it was a forty-minute walk. |
 | 他们 两 家=familia/family 协议=acordar/agree ， 一起 用 这个 停车场 。 | Las dos familias acordaron compartir el estacionamiento. | The two families agreed to share the parking lot. |
 
 ## rule who-runs-the-building
@@ -80,8 +80,8 @@ In an apartment complex, the 物业 collects fees and arranges repairs, while th
 
 | text | es | en |
 | --- | --- | --- |
-| 电梯 又 坏 了 ， 快=rápido/quickly 给=a/to [物业/押金/中介] 打=hacer/make 电话 。 | Otra vez se descompuso el elevador, háblale a la administración. | The elevator’s broken again. Call the building management. |
-| 小区 门口 的 保安 认识 每 一=un/a 只 狗 ， 可是 记 不 住=fijar/firmly 我=mi/my 的 名字 。 | El guardia de la entrada conoce a todos los perros, pero no se aprende mi nombre. | The guard at the gate knows every dog, but he can’t remember my name. |
+| 电梯 又 坏 了 ， 快=rápido/quickly 给=a/to [物业/押金/中介] 打=hacer/make 电话=llamada/call 。 | Otra vez se descompuso el elevador, háblale a la administración. | The elevator’s broken again. Call the building management. |
+| 小区 门口 的 保安 认识 每 一=un/a 只 狗 ， 可是 记=memorizar/remember 不 住=fijar/firmly 我=mi/my 的 名字 。 | El guardia de la entrada conoce a todos los perros, pero no se aprende mi nombre. | The guard at the gate knows every dog, but he can’t remember my name. |
 | 外面 来 的 人 ， 请 先 在=en/at 这儿 [登记/限制/违反] 。 | Los visitantes deben registrarse aquí primero. | Visitors, please sign in here first. |
 
 ## rule keep-or-break
@@ -99,9 +99,9 @@ You follow a rule, 遵守规则, or break it, 违反规则. Official requirement
 
 | text | es | en |
 | --- | --- | --- |
-| 玩 游戏 以前 ， 先 说 清楚 [规则/响声/物业] 。 | Antes de jugar, hay que dejar claras las reglas. | Before we play, let’s get the rules straight. |
-| 每 个 人=personas/people 都 应该 遵守 交通 规则 。 | Todos debemos respetar las reglas de tránsito. | Everyone should follow the traffic rules. |
-| 在=en/at 图书馆 吃 东西 是=es/is [违反/遵守/符合] 规定 的 。 | Comer en la biblioteca va contra el reglamento. | Eating in the library is against the rules. |
+| 玩 游戏 以前 ， 先 说=decir/say 清楚=con_claridad/clearly [规则/响声/物业] 。 | Antes de jugar, hay que dejar claras las reglas. | Before we play, let’s get the rules straight. |
+| 每 个 人 都 应该 遵守 交通 规则 。 | Todos debemos respetar las reglas de tránsito. | Everyone should follow the traffic rules. |
+| 在=en/at 图书馆 吃 东西 是=es/is [违反/遵守/符合] 规定 的=énfasis/emphasis 。 | Comer en la biblioteca va contra el reglamento. | Eating in the library is against the rules. |
 | 这些 窗户 有=hay/there_is 大 有=hay/there_is 小 ， 很 不 规则=regular/regular 。 | Estas ventanas son muy irregulares: unas grandes, otras chicas. | These windows are very irregular: some are big and some are small. |
 
 ## rule paying-for-it
@@ -119,8 +119,8 @@ You follow a rule, 遵守规则, or break it, 违反规则. Official requirement
 
 | text | es | en |
 | --- | --- | --- |
-| 谁 迟到 ， 就 [罚/还2/借] 谁 洗 碗 。 | Al que llegue tarde le toca lavar los platos. | Whoever’s late has to do the dishes. |
-| 在=en/at 这里 停车 ， 要=hay_que/have_to 交 两 百 块 罚款 。 | Estacionarse aquí cuesta doscientos yuanes de multa. | Parking here means a two-hundred-yuan fine. |
+| 谁 迟到 ， 就=entonces/then [罚/还2/借] 谁 洗 碗 。 | Al que llegue tarde le toca lavar los platos. | Whoever’s late has to do the dishes. |
+| 在=en/at 这里 停车 ， 要=hay_que/have_to 交=pagar/pay 两 百 块 罚款 。 | Estacionarse aquí cuesta doscientos yuanes de multa. | Parking here means a two-hundred-yuan fine. |
 
 ## rule noise-at-night
 
@@ -156,9 +156,9 @@ You follow a rule, 遵守规则, or break it, 违反规则. Official requirement
 
 | text | es | en |
 | --- | --- | --- |
-| 外面 太 [吵/静/亮] 了 ， 我 听 不 清楚 你 说 什么 。 | Afuera hay mucho ruido, no te oigo bien. | It’s too noisy outside. I can’t hear what you’re saying. |
-| 小 声=voz/voice 一点儿=más/a_bit ， 别 把 孩子 吵 醒 了 。 | Baja la voz, no vayas a despertar al niño. | Keep it down. Don’t wake the baby. |
-| 请 大家 静 一 静 ， 比赛 马上 开始 。 | Silencio, por favor: el partido está por empezar. | Quiet, please, everyone. The match is about to start. |
+| 外面 太 [吵/静/亮] 了=énfasis/emphasis ， 我 听 不 清楚=con_claridad/clearly 你 说=decir/say 什么 。 | Afuera hay mucho ruido, no te oigo bien. | It’s too noisy outside. I can’t hear what you’re saying. |
+| 小 声=voz/voice 一点儿=más/a_bit ， 别 把 孩子 吵=con_ruido/by_noise 醒 了=ya/anymore 。 | Baja la voz, no vayas a despertar al niño. | Keep it down. Don’t wake the baby. |
+| 请 大家 静 一=un_poco/a_bit 静 ， 比赛=competencia/competition 马上 开始 。 | Silencio, por favor: el partido está por empezar. | Quiet, please, everyone. The match is about to start. |
 
 ## rule lock-up
 
@@ -176,7 +176,7 @@ It’s a verb and a noun: 锁门, “lock the door,” and 一把锁, “a lock.
 | text | es | en |
 | --- | --- | --- |
 | 出门 别 忘·了=completado/completed [锁/挂/擦] 门 。 | Al salir, no se te olvide cerrar con llave. | Don’t forget to lock the door when you leave. |
-| 自行车 上=poner/put_on·了=completado/completed 两 把 锁 ， 还=todavía/still 是=es/is 丢 了 。 | La bici tenía dos candados y de todos modos se la llevaron. | The bike had two locks on it, and it still got stolen. |
+| 自行车 上=poner/put_on·了=completado/completed 两 把=unidad/unit 锁=candado/lock ， 还=todavía/still 是=es/is 丢 了 。 | La bici tenía dos candados y de todos modos se la llevaron. | The bike had two locks on it, and it still got stolen. |
 
 ## rule without-a-doubt
 
@@ -193,8 +193,8 @@ It’s 一定 at full strength: 绝对不行, 绝对没问题. In an argument it
 
 | text | es | en |
 | --- | --- | --- |
-| 你 放心 ， 这 件=unidad/unit 事 我 [绝对/几乎/稍] 不 告诉 别人 。 | Tranquilo, esto no se lo cuento a nadie, para nada. | Don’t worry. I definitely won’t tell anyone about this. |
-| “ 男生 都 不 喜欢 跳舞 ” ？ 你 说 得 太 绝对 了 吧 。 | ¿«A los hombres no les gusta bailar»? ¿No estás generalizando demasiado? | “Boys don’t like dancing”? Isn’t that a bit of a sweeping statement? |
+| 你 放心 ， 这 件=unidad/unit 事 我 [绝对/几乎/稍]=para_nada/absolutely 不 告诉 别人 。 | Tranquilo, esto no se lo cuento a nadie, para nada. | Don’t worry. I definitely won’t tell anyone about this. |
+| “ 男生 都 不 喜欢 跳舞 ” ？ 你 说 得 太 绝对=absoluto/absolute 了 吧=suposición/guess 。 | ¿«A los hombres no les gusta bailar»? ¿No estás generalizando demasiado? | “Boys don’t like dancing”? Isn’t that a bit of a sweeping statement? |
 
 ## rule otherwise-then
 
@@ -211,8 +211,8 @@ It’s 否则 in conversation: first the advice, then 不然 and what would happ
 
 | text | es | en |
 | --- | --- | --- |
-| 快=rápido/quickly 走 吧 ， [不然/于是/而且] 赶 不 上=lograr/manage 最后 一=un/a 趟 车 了 。 | Vámonos ya, si no, se nos va el último camión. | Let’s go, or we’ll miss the last bus. |
-| 多=más/more 穿 一点儿=un_poco/a_bit ， 要 不然 会=futuro/will 感冒 的 。 | Abrígate más, que si no, te vas a resfriar. | Put on something warmer, or you’ll catch a cold. |
+| 快=rápido/quickly 走=irse/leave 吧 ， [不然/于是/而且] 赶=alcanzar/catch 不 上=lograr/manage 最后=último/last 一=un/a 趟 车 了=ya/anymore 。 | Vámonos ya, si no, se nos va el último camión. | Let’s go, or we’ll miss the last bus. |
+| 多=más/more 穿 一点儿=un_poco/a_bit ， 要=o/or 不然 会=futuro/will 感冒 的=énfasis/emphasis 。 | Abrígate más, que si no, te vas a resfriar. | Put on something warmer, or you’ll catch a cold. |
 
 ## rule limits
 
@@ -229,7 +229,7 @@ It’s a verb and a noun: 限制时间, 有年龄限制. “No limit” is 不�
 
 | text | es | en |
 | --- | --- | --- |
-| 这个 比赛 没有=no_hay/there_isn’t 年龄 [限制/押金/登记] ， 谁 都=todo/anyone 可以 参加 。 | Este concurso no tiene límite de edad, puede participar cualquiera. | There’s no age limit for this competition. Anyone can enter. |
+| 这个 比赛=competencia/competition 没有=no_hay/there_isn’t 年龄 [限制/押金/登记]=límite/limit ， 谁 都=todo/anyone 可以 参加 。 | Este concurso no tiene límite de edad, puede participar cualquiera. | There’s no age limit for this competition. Anyone can enter. |
 | 妈妈 限制 我 每 天 只2 能=puedo/can 玩 半 个 小时 手机 。 | Mi mamá solo me deja usar el celular media hora al día. | My mom limits me to half an hour a day on my phone. |
 
 ## rule it-got-broken
@@ -247,8 +247,8 @@ In conversation, 让 and 叫 can stand in for 被, but you have to say who did i
 
 | text | es | en |
 | --- | --- | --- |
-| 我=mi/my 的 鱼 [让/向/对] 猫 给=énfasis/emphasis 吃 了 ！ | ¡El gato se comió mi pescado! | The cat ate my fish! |
-| 杯子 被 他 给=énfasis/emphasis 打=golpear/hit 破 了 ， 他 还 说 是=es/is 风 。 | Rompió el vaso y encima dice que fue el viento. | He broke the glass, and then he said it was the wind. |
+| 我=mi/my 的 鱼=pez/fish [让/向/对] 猫 给=énfasis/emphasis 吃 了 ！ | ¡El gato se comió mi pescado! | The cat ate my fish! |
+| 杯子 被 他 给=énfasis/emphasis 打=golpear/hit 破=romperse/break 了 ， 他 还=encima/even 说=decir/say 是=es/is 风 。 | Rompió el vaso y encima dice que fue el viento. | He broke the glass, and then he said it was the wind. |
 
 ## dialogue six-rules-for-one-camera
 
@@ -257,14 +257,14 @@ In conversation, 让 and 叫 can stand in for 被, but you have to say who did i
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| ali | 阿姨 ， 我 想=quiero/want_to 在=en/at 院子 里=en/in 拍 一=un/a 部=unidad/unit 电影 ， 拍 一=un/a 年 的 生活 。 | Señora, quiero filmar una película en el patio: un año de su vida. | Ma’am, I’d like to make a film in the courtyard, about a year of life here. |
-| landlord | 绝对 不 行 ！ | ¡De ninguna manera! | Absolutely not! |
+| ali | 阿姨 ， 我 想=quiero/want_to 在=en/at 院子 里=en/in 拍=grabar/film 一=un/a 部=unidad/unit 电影 ， 拍=grabar/film 一=un/a 年 的 生活 。 | Señora, quiero filmar una película en el patio: un año de su vida. | Ma’am, I’d like to make a film in the courtyard, about a year of life here. |
+| landlord | 绝对=para_nada/absolutely 不 行 ！ | ¡De ninguna manera! | Absolutely not! |
 | ali | 为什么 呀=énfasis/emphasis ？ | ¿Por qué? | Why not? |
 | landlord | 你 看看 租 房子 的 协议 ： 夜间 不 能=puede/can 有=hay/there_is 响声 ， 院子 里=en/in 不 能=puede/can 放 东西 …… | Lee el contrato de renta: nada de ruido en la noche, nada de cosas en el patio… | Look at the rental agreement: no noise at night, no leaving things in the courtyard… |
 | ali | 相机 没有=no_tener/not_have 声音 。 | La cámara no hace ruido. | A camera doesn’t make any noise. |
 | landlord | 那=entonces/then 也=tampoco/either 不 行 。 你 还=todavía/still 没 登记 呢=énfasis/emphasis ， 先 去 登记 ！ | De todos modos no. Además, todavía no te registras. ¡Primero ve a registrarte! | Still no. And you haven’t registered yet. Go and do that first! |
-| ali | 登记 完 就 可以 拍 了 吗 ？ | ¿Y después de registrarme sí puedo filmar? | And once I’ve registered, can I film? |
-| landlord | 登记 完 可以 吃 午饭 。 你 看看 你 ， 太 瘦 了 。 | Después de registrarte puedes comer. Mírate nada más, estás muy flaco. | Once you’ve registered, you can have lunch. Look at you. You’re too thin. |
+| ali | 登记 完 就=entonces/then 可以 拍 了 吗 ？ | ¿Y después de registrarme sí puedo filmar? | And once I’ve registered, can I film? |
+| landlord | 登记 完 可以 吃 午饭 。 你 看看 你 ， 太 瘦 了=énfasis/emphasis 。 | Después de registrarte puedes comer. Mírate nada más, estás muy flaco. | Once you’ve registered, you can have lunch. Look at you. You’re too thin. |
 
 ## dialogue the-noise-upstairs
 
@@ -273,14 +273,14 @@ In conversation, 让 and 叫 can stand in for 被, but you have to say who did i
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| neighbor | 保安 ， 我 楼 上=arriba/up 太 吵 了 ！ 每 天 夜间 都 有=hay/there_is 响声 ， 我 睡 不 着2=dormido/asleep 。 | ¡Oiga, hacen muchísimo ruido arriba de mi casa! Todas las noches suena algo y no puedo dormir. | Excuse me, it’s so noisy upstairs! There’s a sound every single night, and I can’t sleep. |
+| neighbor | 保安 ， 我=mi/my 楼=piso/floor 上=arriba/up 太 吵 了=énfasis/emphasis ！ 每 天 夜间 都=siempre/always 有=hay/there_is 响声 ， 我 睡 不 着2=dormido/asleep 。 | ¡Oiga, hacen muchísimo ruido arriba de mi casa! Todas las noches suena algo y no puedo dormir. | Excuse me, it’s so noisy upstairs! There’s a sound every single night, and I can’t sleep. |
 | guard | 您 别 着急 ， 是=es/is 什么 声音 ？ | Tranquila. ¿Qué tipo de ruido es? | Don’t worry. What kind of sound is it? |
-| neighbor | 一 下=vez/time 、 一 下=vez/time 、 一 下=vez/time ， 像 有=hay/there_is 人=gente/people 在=en/in 打 球 。 | «Pum, pum, pum», como si jugaran con una pelota. | “Thump, thump, thump,” like someone playing ball. |
-| guard | 可是 您 住·在=en/at 最 高 一=un/a 层 啊 ， 楼 上=arriba/up 没有=no_hay/there_isn’t 人=gente/people 。 | Pero si usted vive en el último piso. Arriba no hay nadie. | But you live on the top floor. There’s no one above you. |
+| neighbor | 一 下=vez/time 、 一 下=vez/time 、 一 下=vez/time ， 像=como/like 有=hay/there_is 人=gente/people 在=en/in 打 球 。 | «Pum, pum, pum», como si jugaran con una pelota. | “Thump, thump, thump,” like someone playing ball. |
+| guard | 可是 您 住·在=en/at 最 高 一=un/a 层 啊 ， 楼=piso/floor 上=arriba/up 没有=no_hay/there_isn’t 人=gente/people 。 | Pero si usted vive en el último piso. Arriba no hay nadie. | But you live on the top floor. There’s no one above you. |
 | neighbor | …… 那 是=es/is 谁 啊 ？ | …¿Entonces quién es? | …Then who is it? |
-| guard | 您 家=casa/home 是=es/is 不 是=es/is 养 猫 了 ？ | ¿No tendrá usted un gato? | Do you have a cat, by any chance? |
-| neighbor | 哎 呀 ！ 它 晚上 爱 从 柜子 上=en/on 往 下=bajo/under 跳 ！ | ¡Ay! ¡En la noche le encanta saltar del armario! | Oh no! It loves jumping off the cabinet at night! |
-| guard | 那=entonces/then 就 罚 它 早 一点儿=un_poco/a_bit 睡觉 吧 。 | Pues castíguelo mandándolo a dormir temprano. | Then its punishment is an early bedtime. |
+| guard | 您=su/your 家=casa/home 是=es/is 不 是=es/is 养=tener/keep 猫 了 ？ | ¿No tendrá usted un gato? | Do you have a cat, by any chance? |
+| neighbor | 哎 呀=¡ay!/oh! ！ 它 晚上 爱=gustar/like 从=de/from 柜子 上=en/on 往 下=bajo/under 跳 ！ | ¡Ay! ¡En la noche le encanta saltar del armario! | Oh no! It loves jumping off the cabinet at night! |
+| guard | 那=entonces/then 就=entonces/then 罚 它 早 一点儿=un_poco/a_bit 睡觉 吧 。 | Pues castíguelo mandándolo a dormir temprano. | Then its punishment is an early bedtime. |
 
 ## text quiet-hours-notice
 
@@ -289,12 +289,12 @@ In conversation, 让 and 叫 can stand in for 被, but you have to say who did i
 
 | text | es | en |
 | --- | --- | --- |
-| 各位 居民 ： 为了 让=hacer_que/make 大家 休息 好=listo/done ， 请 遵守 下面 的 规则 。 | Estimados vecinos: para que todos descansemos bien, les pedimos cumplir estas reglas. | Dear residents: So that everyone can get a good rest, please follow the rules below. |
+| 各位 居民 ： 为了 让=hacer_que/make 大家 休息 好=bien/well ， 请 遵守 下面=a_continuación/following 的 规则 。 | Estimados vecinos: para que todos descansemos bien, les pedimos cumplir estas reglas. | Dear residents: So that everyone can get a good rest, please follow the rules below. |
 | 夜间 十 点 以后 ， 请 把 电视 和 音乐 的 音量 开=poner/set 小 。 | Después de las diez de la noche, bajen el volumen de la televisión y la música. | After ten at night, please turn down the volume on TVs and music. |
 | 客人 来 的 时候 ， 请 先 在=en/at 保安 那儿 登记 。 | Las visitas deben registrarse primero con el guardia. | Visitors should first sign in with the security guard. |
-| 楼梯 上=en/on 不 能=puede/can 停 自行车 ， 不然 一=un/a 次 罚款 五·十 元 。 | No se permite dejar bicicletas en la escalera; de lo contrario, la multa es de cincuenta yuanes por vez. | Do not leave bicycles on the stairs, or you will be fined fifty yuan each time. |
-| 自行车 停·在=en/at 楼 下=abajo/down 的 时候 ， 请 锁·好=listo/done 。 | Al dejar la bicicleta abajo, ciérrela bien con candado. | When you leave your bicycle downstairs, please lock it. |
-| 有=tiene/has 问题 请 找 物业 ， 电话 二·十·四 小时 有=hay/there_is 人=gente/people 接 。 | Cualquier problema, diríjanse a la administración: contestamos las veinticuatro horas. | If there’s a problem, contact the building management. Someone will answer 24 hours a day. |
+| 楼梯 上=en/on 不 能=puede/can 停=estacionar/park 自行车 ， 不然 一=un/a 次 罚款=multar/fine 五·十 元 。 | No se permite dejar bicicletas en la escalera; de lo contrario, la multa es de cincuenta yuanes por vez. | Do not leave bicycles on the stairs, or you will be fined fifty yuan each time. |
+| 自行车 停=estacionar/park·在=en/at 楼=piso/floor 下=abajo/down 的 时候 ， 请 锁·好=listo/done 。 | Al dejar la bicicleta abajo, ciérrela bien con candado. | When you leave your bicycle downstairs, please lock it. |
+| 有=tiene/has 问题=problema/problem 请 找 物业 ， 电话 二·十·四 小时 有=hay/there_is 人=gente/people 接=recoger/pick_up 。 | Cualquier problema, diríjanse a la administración: contestamos las veinticuatro horas. | If there’s a problem, contact the building management. Someone will answer 24 hours a day. |
 
 ## text the-landlady-s-own-rules
 
@@ -303,9 +303,9 @@ In conversation, 让 and 叫 can stand in for 被, but you have to say who did i
 
 | text | es | en |
 | --- | --- | --- |
-| 这个 院子 没有=no_hay/there_isn’t 物业 ， 我 就 是=es/is 物业 。 规则 不 多=muchos/many ， 只2 有=hay/there_is 五 条 。 | En este patio no hay administración: la administración soy yo. Las reglas no son muchas, solo cinco. | This courtyard has no management office. I’m the management. There aren’t many rules, only five. |
-| 第-一 ， 每 天 早上 必须 吃 早餐 ， 违反 的 人 罚 吃 两 份 。 | Uno: es obligatorio desayunar todos los días. Quien no cumpla será castigado con dos desayunos. | One: breakfast is required every morning. Anyone who breaks this rule will be punished with two. |
-| 第 二 ， 最后 进 门 的 人 锁 门 。 猫 不 算=contar_como/count 人 。 | Dos: el último en entrar cierra con llave. El gato no cuenta como persona. | Two: the last person in locks the door. The cat doesn’t count as a person. |
-| 第 三 ， 功夫 可以 练 ， 但是 别 吵 醒 邻居 。 | Tres: se puede practicar kung-fu, pero sin despertar a los vecinos. | Three: you may practice kung fu, but don’t wake the neighbors. |
-| 第 四 ， 房租 可以 晚 几=unas/a_few 天=días/days ， 生病 了 必须 马上 告诉 我 。 | Cuatro: la renta puede esperar unos días; si te enfermas, me avisas de inmediato. | Four: the rent can be a few days late. If you get sick, you tell me right away. |
+| 这个 院子 没有=no_hay/there_isn’t 物业 ， 我 就 是=soy/am 物业 。 规则 不 多=muchos/many ， 只2 有=hay/there_is 五 条 。 | En este patio no hay administración: la administración soy yo. Las reglas no son muchas, solo cinco. | This courtyard has no management office. I’m the management. There aren’t many rules, only five. |
+| 第-一=primero/first ， 每 天 早上 必须 吃 早餐 ， 违反 的 人 罚 吃 两 份=unidad/portion 。 | Uno: es obligatorio desayunar todos los días. Quien no cumpla será castigado con dos desayunos. | One: breakfast is required every morning. Anyone who breaks this rule will be punished with two. |
+| 第 二 ， 最后=último/last 进 门 的 人 锁 门 。 猫 不 算=contar_como/count 人 。 | Dos: el último en entrar cierra con llave. El gato no cuenta como persona. | Two: the last person in locks the door. The cat doesn’t count as a person. |
+| 第 三 ， 功夫 可以 练 ， 但是 别 吵=con_ruido/by_noise 醒 邻居 。 | Tres: se puede practicar kung-fu, pero sin despertar a los vecinos. | Three: you may practice kung fu, but don’t wake the neighbors. |
+| 第 四 ， 房租 可以 晚 几=unas/a_few 天=días/days ， 生病 了=completado/completed 必须 马上 告诉 我 。 | Cuatro: la renta puede esperar unos días; si te enfermas, me avisas de inmediato. | Four: the rent can be a few days late. If you get sick, you tell me right away. |
 | 第 五 ， 禁止 拍 我 ！ | Cinco: ¡prohibido filmarme! | Five: no filming me! |

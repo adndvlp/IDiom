@@ -78,10 +78,10 @@ As an adverb, 早晚 is “sooner or later”; as a noun, it’s mornings and ev
 
 | text | es | en |
 | --- | --- | --- |
-| 老是 不 睡觉 ， 身体 [早晚/随时/从前] 会=futuro/will 出=tener/have 问题 。 | Si nunca duermes, tarde o temprano el cuerpo te lo va a cobrar. | If you never sleep, your body will pay for it sooner or later. |
-| 有=hay/there_is 问题 可以 随时 给=a/to 我 打电话 。 | Si hay algún problema, puedes llamarme a cualquier hora. | You can call me any time if there’s a problem. |
-| 这 几 天=días/days 早晚 有点儿 凉 。 | Estos días refresca por la mañana y por la noche. | Mornings and evenings have been a bit chilly lately. |
-| 医院 的 急诊 随时 都 有=hay/there_is 医生 。 | En urgencias del hospital hay médicos a cualquier hora. | There are doctors in the emergency room at any time. |
+| 老是 不 睡觉 ， 身体=salud/health [早晚/随时/从前] 会=futuro/will 出=tener/have 问题=problema/problem 。 | Si nunca duermes, tarde o temprano el cuerpo te lo va a cobrar. | If you never sleep, your body will pay for it sooner or later. |
+| 有=hay/there_is 问题=problema/problem 可以 随时 给=a/to 我 打电话 。 | Si hay algún problema, puedes llamarme a cualquier hora. | You can call me any time if there’s a problem. |
+| 这 几=unos/a_few 天=días/days 早晚=mañana_y_noche/morning_and_evening 有点儿 凉=fresco/cool 。 | Estos días refresca por la mañana y por la noche. | Mornings and evenings have been a bit chilly lately. |
+| 医院 的 急诊 随时 都=siempre/always 有=hay/there_is 医生 。 | En urgencias del hospital hay médicos a cualquier hora. | There are doctors in the emergency room at any time. |
 
 ## rule knowing-what-matters
 
@@ -98,8 +98,8 @@ Two opposites together make one idea: 大小, size; 轻重, weight, and also how
 
 | text | es | en |
 | --- | --- | --- |
-| 事情 要=hay_que/have_to 分=dividir/divide [轻重/早晚/体力] ， 先 做 重要 的=cosas/things 。 | Hay que distinguir lo grave de lo leve: primero lo importante. | You have to tell what matters from what doesn’t. Do the important things first. |
-| 两 个 箱子 轻重 一样 ， 你 随便 拿 。 | Las dos cajas pesan lo mismo, agarra la que quieras. | Both boxes weigh the same. Take either one. |
+| 事情 要=hay_que/have_to 分=dividir/divide [轻重/早晚/体力]=importancia/importance ， 先 做 重要 的=cosas/things 。 | Hay que distinguir lo grave de lo leve: primero lo importante. | You have to tell what matters from what doesn’t. Do the important things first. |
+| 两 个 箱子=maleta/suitcase 轻重 一样 ， 你 随便=a_tu_gusto/whatever_you_like 拿=tomar/take 。 | Las dos cajas pesan lo mismo, agarra la que quieras. | Both boxes weigh the same. Take either one. |
 
 ## rule can-you-trust-it
 
@@ -116,7 +116,7 @@ Two opposites together make one idea: 大小, size; 轻重, weight, and also how
 
 | text | es | en |
 | --- | --- | --- |
-| 这 个 消息 是=énfasis/emphasis 从 哪儿 来 的=énfasis/emphasis ？ [可靠/良好/平衡] 吗 ？ | ¿De dónde salió esta noticia? ¿Es confiable? | Where did this news come from? Is it reliable? |
+| 这 个 消息=noticia/news 是=énfasis/emphasis 从=de/from 哪儿 来 的=énfasis/emphasis ？ [可靠/良好/平衡] 吗 ？ | ¿De dónde salió esta noticia? ¿Es confiable? | Where did this news come from? Is it reliable? |
 | 喝·了=completado/completed 酒 不 能=puede/can 开车 ， 这 是=es/is 常识 。 | Si tomaste, no manejas: es de sentido común. | You don’t drink and drive. That’s common sense. |
 
 ## rule longer-shorter
@@ -135,8 +135,8 @@ You can lengthen or shorten a time, a distance or a cable: 延长两天, 缩短�
 | text | es | en |
 | --- | --- | --- |
 | 考试 以前 ， 图书馆 开=abrir/open 门 的 时间 [延长/吸收/躲] 到=hasta/to 晚上 十·二 点 。 | Antes de los exámenes, la biblioteca alarga su horario hasta las doce de la noche. | Before exams, the library stays open until midnight. |
-| 有=hay/there_is 了 高铁 ， 路 上=en/on 的 时间 缩短 了 三 个 小时=horas/hours 。 | Con el tren bala, el viaje se acortó tres horas. | With the high-speed train, the trip is three hours shorter. |
-| 工作 时间 延长 ， 睡觉 时间 缩短 ， 谁 都 受不了 。 | Si se alarga el trabajo y se acorta el sueño, no hay quien aguante. | Longer work hours and shorter sleep: nobody can take that. |
+| 有=hay/there_is 了=completado/completed 高铁 ， 路 上=en/on 的 时间 缩短 了=completado/completed 三 个 小时=horas/hours 。 | Con el tren bala, el viaje se acortó tres horas. | With the high-speed train, the trip is three hours shorter. |
+| 工作=trabajo/work 时间 延长 ， 睡觉 时间 缩短 ， 谁 都=nadie/anyone 受不了 。 | Si se alarga el trabajo y se acorta el sueño, no hay quien aguante. | Longer work hours and shorter sleep: nobody can take that. |
 
 ## rule keep-it-or-avoid-it
 
@@ -153,9 +153,9 @@ You can lengthen or shorten a time, a distance or a cable: 延长两天, 缩短�
 
 | text | es | en |
 | --- | --- | --- |
-| 遇到 麻烦 ， 她 也 能=puede/can [保持/避免/损害] 好 心情 。 | Hasta en los problemas conserva el buen ánimo. | Even when things go wrong, she manages to stay in a good mood. |
-| 为了 避免 误会 ， 我 又 写·了=completado/completed 一=un/a 封 邮件 。 | Para evitar malentendidos, escribí otro correo. | To avoid any misunderstanding, I wrote another email. |
-| 毕业 以后 ， 我们 还 保持·着 联系 。 | Después de graduarnos seguimos en contacto. | We’ve kept in touch since graduation. |
+| 遇到 麻烦=problema/trouble ， 她 也 能=puede/can [保持/避免/损害] 好=bueno/good 心情 。 | Hasta en los problemas conserva el buen ánimo. | Even when things go wrong, she manages to stay in a good mood. |
+| 为了 避免 误会=malentendido/misunderstanding ， 我 又 写·了=completado/completed 一=un/a 封 邮件 。 | Para evitar malentendidos, escribí otro correo. | To avoid any misunderstanding, I wrote another email. |
+| 毕业 以后 ， 我们 还=todavía/still 保持·着 联系 。 | Después de graduarnos seguimos en contacto. | We’ve kept in touch since graduation. |
 
 ## rule doing-harm
 
@@ -172,9 +172,9 @@ You can lengthen or shorten a time, a distance or a cable: 延长两天, 缩短�
 
 | text | es | en |
 | --- | --- | --- |
-| 大家 都 知道 ， 烟 [危害/增强/吸收] 健康 。 | Todos saben que el tabaco daña la salud. | Everyone knows that smoking harms your health. |
-| 长 时间 看 手机 会=futuro/will 损害 眼睛 。 | Ver el celular mucho tiempo daña los ojos. | Looking at your phone for a long time damages your eyes. |
-| 想 避免 烟 的 危害 ， 最好 从来 不 开始 。 | Para evitar los daños del tabaco, lo mejor es no empezar nunca. | To avoid the harm tobacco does, it’s best never to start. |
+| 大家 都 知道 ， 烟=cigarro/cigarettes [危害/增强/吸收] 健康=salud/health 。 | Todos saben que el tabaco daña la salud. | Everyone knows that smoking harms your health. |
+| 长 时间 看=mirar/look_at 手机 会=futuro/will 损害 眼睛 。 | Ver el celular mucho tiempo daña los ojos. | Looking at your phone for a long time damages your eyes. |
+| 想 避免 烟=cigarro/cigarettes 的 危害=daño/harm ， 最好 从来=nunca/never 不 开始 。 | Para evitar los daños del tabaco, lo mejor es no empezar nunca. | To avoid the harm tobacco does, it’s best never to start. |
 | 总是 熬夜 ， 会=futuro/will 损害 大脑 。 | Desvelarse siempre daña el cerebro. | Staying up late all the time damages your brain. |
 
 ## rule what-helps
@@ -192,7 +192,7 @@ You can lengthen or shorten a time, a distance or a cable: 延长两天, 缩短�
 
 | text | es | en |
 | --- | --- | --- |
-| 睡 前 看 书 [有助于/一旦/损害] 放松 。 | Leer antes de dormir ayuda a relajarse. | Reading before bed helps you relax. |
+| 睡 前 看=leer/read 书 [有助于/一旦/损害] 放松 。 | Leer antes de dormir ayuda a relajarse. | Reading before bed helps you relax. |
 | 影响 睡眠 的 因素 很 多=muchos/many ， 比如 声音 、 光 和 心情 。 | Hay muchos factores que influyen en el sueño, como el ruido, la luz y el ánimo. | Many factors affect sleep, such as noise, light and mood. |
 
 ## rule taking-it-in
@@ -211,7 +211,7 @@ Plants 吸收 water, bodies 吸收 nutrients, and you can 吸收 new ideas. 增�
 | text | es | en |
 | --- | --- | --- |
 | 阳光 能=puede/can 帮助 身体 [吸收/避免/缩短] 营养 。 | El sol ayuda al cuerpo a absorber nutrientes. | Sunlight helps your body absorb nutrients. |
-| 第-一 次 比赛 就 赢 了 ， 增强 了 他=su/his 的 信心 。 | Ganar su primera competencia le dio más confianza. | Winning his first match boosted his confidence. |
+| 第-一=primera/first 次 比赛 就=entonces/then 赢 了 ， 增强 了=completado/completed 他=su/his 的 信心 。 | Ganar su primera competencia le dio más confianza. | Winning his first match boosted his confidence. |
 | 饭 后=después/after 马上 喝 茶 ， 会=futuro/will 影响 身体 吸收 营养 。 | Tomar té justo después de comer afecta la absorción de nutrientes. | Drinking tea right after a meal affects how your body absorbs nutrients. |
 
 ## rule good-and-bad-on-paper
@@ -229,9 +229,9 @@ They’re 好 and 坏 in a suit, and they usually go before a two-syllable noun:
 
 | text | es | en |
 | --- | --- | --- |
-| 从小 养成 [良好/刺激/暗] 的 阅读 习惯 ， 对=a/to 学习 很 有=tiene/has 帮助 。 | Adquirir desde niño el buen hábito de leer ayuda mucho en los estudios. | Getting into good reading habits early in life is a great help in your studies. |
-| 边 走路 边 看 手机 是=es/is 一=un/a 种 不良 习惯 。 | Caminar viendo el celular es un mal hábito. | Looking at your phone as you walk is a bad habit. |
-| 到=hasta/to 现在 ， 这 种 新 药 还=todavía/still 没有=no/not 发现 不良 反应 。 | Hasta ahora no se han detectado reacciones adversas de este medicamento nuevo. | So far, no adverse reactions to this new medicine have been found. |
+| 从小 养成 [良好/刺激/暗] 的 阅读=lectura/reading 习惯=costumbre/habit ， 对=para/for 学习 很 有=tiene/has 帮助=ayuda/help 。 | Adquirir desde niño el buen hábito de leer ayuda mucho en los estudios. | Getting into good reading habits early in life is a great help in your studies. |
+| 边=a_la_vez/while 走路 边=a_la_vez/while 看=mirar/look_at 手机 是=es/is 一=un/a 种 不良 习惯=costumbre/habit 。 | Caminar viendo el celular es un mal hábito. | Looking at your phone as you walk is a bad habit. |
+| 到=hasta/to 现在 ， 这 种 新 药 还=todavía/still 没有=no/not 发现=detectar/detect 不良=adverso/adverse 反应 。 | Hasta ahora no se han detectado reacciones adversas de este medicamento nuevo. | So far, no adverse reactions to this new medicine have been found. |
 
 ## rule once-it-happens
 
@@ -248,8 +248,8 @@ They’re 好 and 坏 in a suit, and they usually go before a two-syllable noun:
 
 | text | es | en |
 | --- | --- | --- |
-| [一旦/随时/通常] 养成 了 习惯 ， 就=entonces/then 不 觉得 难 了 。 | Una vez que se hace costumbre, deja de parecer difícil. | Once it becomes a habit, it no longer feels hard. |
-| 这 种 病 一旦 发现 ， 就=entonces/then 要=hay_que/have_to 马上 治疗 。 | Esta enfermedad, en cuanto se descubre, hay que tratarla de inmediato. | Once this disease is found, it has to be treated right away. |
+| [一旦/随时/通常] 养成 了=completado/completed 习惯=costumbre/habit ， 就=entonces/then 不 觉得 难 了=ya/anymore 。 | Una vez que se hace costumbre, deja de parecer difícil. | Once it becomes a habit, it no longer feels hard. |
+| 这 种 病 一旦 发现=detectar/detect ， 就=entonces/then 要=hay_que/have_to 马上 治疗 。 | Esta enfermedad, en cuanto se descubre, hay que tratarla de inmediato. | Once this disease is found, it has to be treated right away. |
 
 ## rule no-day-no-night
 
@@ -267,7 +267,7 @@ With two words of similar or opposite meaning, it says there’s no limit at all
 | text | es | en |
 | --- | --- | --- |
 | 他 没=no_tener/not_have 日 没=no_tener/not_have 夜 地 工作 ， 早晚 会=futuro/will 生病 的=énfasis/emphasis 。 | Trabaja día y noche; tarde o temprano se va a enfermar. | He works day and night. He’ll make himself ill sooner or later. |
-| 怎么 跟 爷爷 说话 呢 ？ 没=no_tener/not_have 大 没=no_tener/not_have 小 的 ！ | ¿Así le hablas a tu abuelo? ¡Qué falta de respeto! | Is that how you talk to your grandfather? Show some respect! |
+| 怎么 跟 爷爷 说话 呢=énfasis/emphasis ？ 没=no_tener/not_have 大=mayor/old 没=no_tener/not_have 小 的=énfasis/emphasis ！ | ¿Así le hablas a tu abuelo? ¡Qué falta de respeto! | Is that how you talk to your grandfather? Show some respect! |
 
 ## dialogue a-hundred-candles
 
@@ -276,14 +276,14 @@ With two words of similar or opposite meaning, it says there’s no limit at all
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| reporter | 高 奶奶 ， 祝 您 生日 快乐 ！ 一·百 岁 了 ， 身体 还 这么 好 。 您 有=tiene/has 什么 好 习惯 ？ | ¡Feliz cumpleaños, señora Gao! Cien años y tan sana. ¿Qué buenos hábitos tiene? | Happy birthday, Mrs. Gao! A hundred years old and in such good health. What’s your secret? |
-| grandma | 很 简单 。 我 从来 不 跟 别人 吵 。 | Muy sencillo: nunca discuto con nadie. | It’s simple. I never argue with anyone. |
-| reporter | 不 可能 只2 有=hay/there_is 这 一=un/a 个 因素 吧 ？ 您 一定 常常 锻炼 ， 保持 良好 的 睡眠 …… | No puede ser solo eso. Seguro que hace ejercicio, duerme bien… | That can’t be the only factor. You must exercise, get good sleep… |
-| grandma | 你 说 得 对 。 | Tiene usted razón. | You’re right. |
+| reporter | 高=Gao/Gao 奶奶 ， 祝 您 生日 快乐 ！ 一·百 岁 了 ， 身体=salud/health 还=todavía/still 这么 好=bueno/good 。 您 有=tiene/has 什么 好=bueno/good 习惯=costumbre/habit ？ | ¡Feliz cumpleaños, señora Gao! Cien años y tan sana. ¿Qué buenos hábitos tiene? | Happy birthday, Mrs. Gao! A hundred years old and in such good health. What’s your secret? |
+| grandma | 很 简单 。 我 从来=nunca/never 不 跟 别人 吵=pelear/argue 。 | Muy sencillo: nunca discuto con nadie. | It’s simple. I never argue with anyone. |
+| reporter | 不 可能=posible/possible 只2 有=hay/there_is 这 一=un/a 个 因素 吧=suposición/guess ？ 您 一定 常常 锻炼 ， 保持 良好 的 睡眠 …… | No puede ser solo eso. Seguro que hace ejercicio, duerme bien… | That can’t be the only factor. You must exercise, get good sleep… |
+| grandma | 你 说=decir/say 得 对=bien/right 。 | Tiene usted razón. | You’re right. |
 | reporter | 那=entonces/then 吃 的=cosas/things 呢 ？ 您 通常 吃 什么 ？ | ¿Y de comer? ¿Qué suele comer? | And food? What do you usually eat? |
-| grandma | 什么 都 吃 ， 吃 得 慢 ， 吃 得 高兴 。 对 了 ， 你们 带 蛋糕 来 了 吗 ？ | De todo, despacio y contenta. Por cierto, ¿trajeron pastel? | Everything, slowly and happily. By the way, did you bring cake? |
-| reporter | 带 了 。 可是 您=lo/you 女儿 说 ， 您 不 能=puede/can 吃 太 多=muchos/many 甜 的=cosas/things 。 | Sí, pero su hija dice que no debe comer mucho dulce. | We did. But your daughter says you mustn’t have too many sweets. |
-| grandma | 她 才=solo/only 七·十·八 ， 还 小 ， 不 懂 。 | Tiene apenas setenta y ocho. Está chica, no entiende. | She’s only seventy-eight. She’s young. She doesn’t understand. |
+| grandma | 什么=todo/everything 都=todo/anything 吃 ， 吃 得 慢 ， 吃 得 高兴 。 对=por_cierto/by_the_way 了 ， 你们 带 蛋糕 来 了 吗 ？ | De todo, despacio y contenta. Por cierto, ¿trajeron pastel? | Everything, slowly and happily. By the way, did you bring cake? |
+| reporter | 带 了 。 可是 您=lo/you 女儿 说=decir/say ， 您 不 能=puede/can 吃 太 多=muchos/many 甜 的=cosas/things 。 | Sí, pero su hija dice que no debe comer mucho dulce. | We did. But your daughter says you mustn’t have too many sweets. |
+| grandma | 她 才=solo/only 七·十·八 ， 还=todavía/still 小 ， 不 懂 。 | Tiene apenas setenta y ocho. Está chica, no entiende. | She’s only seventy-eight. She’s young. She doesn’t understand. |
 
 ## text true-or-false
 
@@ -292,11 +292,11 @@ With two words of similar or opposite meaning, it says there’s no limit at all
 
 | text | es | en |
 | --- | --- | --- |
-| 网上 的 健康 文章 又 多=muchos/many 又 怪 。 哪些 可靠 ？ 我们 问·了=completado/completed 医生 。 | En internet hay artículos de salud a montones, y bien raros. ¿Cuáles son confiables? Preguntamos a un médico. | There are plenty of health articles online, and some are very odd. Which can you trust? We asked a doctor. |
-| “ 出=sudar/sweat 汗 越 多=muchos/many ， 锻炼 效果 越 好 。 ” 不 对 。 出=sudar/sweat 汗 多=muchos/many 少 跟 天气 有关 ， 强度 适合 自己 才=solo_así/only_then 重要 。 | «Entre más sudas, mejor es el ejercicio.» Falso: el sudor depende del clima; lo que importa es una intensidad adecuada para ti. | “The more you sweat, the better the workout.” False. Sweat depends on the weather. What matters is an intensity that suits you. |
+| 网上 的 健康=salud/health 文章 又=además/also 多=muchos/many 又=además/also 怪 。 哪些 可靠 ？ 我们 问·了=completado/completed 医生 。 | En internet hay artículos de salud a montones, y bien raros. ¿Cuáles son confiables? Preguntamos a un médico. | There are plenty of health articles online, and some are very odd. Which can you trust? We asked a doctor. |
+| “ 出=sudar/sweat 汗 越 多=muchos/many ， 锻炼 效果 越 好=bueno/good 。 ” 不 对 。 出=sudar/sweat 汗 多=muchos/many 少 跟 天气 有关 ， 强度 适合 自己 才=solo_así/only_then 重要 。 | «Entre más sudas, mejor es el ejercicio.» Falso: el sudor depende del clima; lo que importa es una intensidad adecuada para ti. | “The more you sweat, the better the workout.” False. Sweat depends on the weather. What matters is an intensity that suits you. |
 | “ 天=tiempo/weather 冷 的 时候 不用 喝 水 。 ” 不 对 。 冬天 空气 很 干2 ， 更 要=hay_que/have_to 喝 。 | «Con frío no hace falta tomar agua.» Falso: en invierno el aire es muy seco, y con más razón. | “You don’t need to drink water when it’s cold.” False. Winter air is dry, so you need it all the more. |
-| “ 笑 有助于 健康 。 ” 对 。 笑 能=puede/can 缓解 压力 ， 而且 不 花 钱 。 | «Reír es bueno para la salud.» Cierto: alivia el estrés y además es gratis. | “Laughing is good for you.” True. It relieves stress, and it’s free. |
-| “ 这 篇 文章 不 告诉 十 个 朋友 ， 就=entonces/then 会=futuro/will 生病 。 ” 这 不 是=es/is 医学 ， 这 是=es/is 没=no_tener/not_have 常识 。 | «Si no le mandas este artículo a diez amigos, te enfermarás.» Eso no es medicina, es falta de sentido común. | “If you don’t send this to ten friends, you’ll fall ill.” That’s not medicine. That’s a lack of common sense. |
+| “ 笑 有助于 健康=salud/health 。 ” 对=claro/that’s_right 。 笑 能=puede/can 缓解 压力 ， 而且=además/besides 不 花 钱 。 | «Reír es bueno para la salud.» Cierto: alivia el estrés y además es gratis. | “Laughing is good for you.” True. It relieves stress, and it’s free. |
+| “ 这 篇 文章 不 告诉 十 个 朋友 ， 就=entonces/then 会=futuro/will 生病 。 ” 这 不 是=es/is 医学 ， 这 是=es/is 没=no_tener/not_have 常识=sentido_común/common_sense 。 | «Si no le mandas este artículo a diez amigos, te enfermarás.» Eso no es medicina, es falta de sentido común. | “If you don’t send this to ten friends, you’ll fall ill.” That’s not medicine. That’s a lack of common sense. |
 
 ## text the-stairs-club
 
@@ -305,9 +305,9 @@ With two words of similar or opposite meaning, it says there’s no limit at all
 
 | text | es | en |
 | --- | --- | --- |
-| 我 公司 在=en/in 十·二 层 。 有=hay/there_is 一=un/a 天=día/day 电梯 坏 了 ， 大家 只好 走 上去 ， 一边 走 一边 抱怨 。 | Mi oficina está en el piso doce. Un día se descompuso el elevador y todos subimos a pie, quejándonos. | My office is on the twelfth floor. One day the elevator broke, and we all had to walk up, complaining all the way. |
-| 走·到=hasta/to 六 层 ， 没=no_tener/not_have 人=gente/people 抱怨 了 ， 因为 都 没=no_tener/not_have 力气 说话 。 | En el piso seis ya nadie se quejaba: no quedaban fuerzas para hablar. | By the sixth floor, no one was complaining. We had no strength left to talk. |
-| 走·着 走·着 ， 我 认识 了 九 层 的 小 林 。 我们 在=en/at 同一 个 楼 里=en/in 工作 了 三 年=años/years ， 从来 没 见·过 。 | Subiendo y subiendo conocí a Xiao Lin, del piso nueve. Llevábamos tres años en el mismo edificio y nunca nos habíamos visto. | On the way up, I met Xiao Lin from the ninth floor. We’d worked in the same building for three years and had never met. |
-| 电梯 修 好 以后 ， 我们 还 走 楼梯 。 一旦 习惯 了 ， 十·二 层 也=tampoco/either 不 算=contar_como/count 高 。 | Arreglaron el elevador y seguimos usando las escaleras. Una vez que te acostumbras, doce pisos no son tanto. | Even after they fixed the elevator, we kept taking the stairs. Once you’re used to it, twelve floors isn’t so high. |
-| 现在 每 天 早上 八 点 半 ， 有=hay/there_is 二·十 多=y_pico/plus 个 人=personas/people 一起 走 。 大家 说 这 个 小组 应该 有=tiene/has 个 名字 。 | Ahora, a las ocho y media, subimos juntos más de veinte. Dicen que el grupo debería tener nombre. | Now more than twenty of us walk up together at half past eight every morning. People say the group should have a name. |
+| 我=mi/my 公司 在=en/in 十·二 层 。 有=hay/there_is 一=un/a 天=día/day 电梯 坏 了 ， 大家 只好 走 上去 ， 一边 走 一边 抱怨 。 | Mi oficina está en el piso doce. Un día se descompuso el elevador y todos subimos a pie, quejándonos. | My office is on the twelfth floor. One day the elevator broke, and we all had to walk up, complaining all the way. |
+| 走·到=hasta/to 六 层 ， 没=no_hay/there_isn’t 人=gente/people 抱怨 了=ya/anymore ， 因为 都 没=no_tener/not_have 力气 说话 。 | En el piso seis ya nadie se quejaba: no quedaban fuerzas para hablar. | By the sixth floor, no one was complaining. We had no strength left to talk. |
+| 走·着 走·着 ， 我 认识 了=completado/completed 九 层 的 小 林 。 我们 在=en/at 同一 个 楼 里=en/in 工作 了=completado/completed 三 年=años/years ， 从来=nunca/never 没 见=ver/see·过 。 | Subiendo y subiendo conocí a Xiao Lin, del piso nueve. Llevábamos tres años en el mismo edificio y nunca nos habíamos visto. | On the way up, I met Xiao Lin from the ninth floor. We’d worked in the same building for three years and had never met. |
+| 电梯 修 好=listo/ready 以后 ， 我们 还=todavía/still 走=ir_por/take 楼梯 。 一旦 习惯 了 ， 十·二 层 也=tampoco/either 不 算=contar_como/count 高 。 | Arreglaron el elevador y seguimos usando las escaleras. Una vez que te acostumbras, doce pisos no son tanto. | Even after they fixed the elevator, we kept taking the stairs. Once you’re used to it, twelve floors isn’t so high. |
+| 现在 每 天 早上 八 点 半 ， 有=hay/there_is 二·十 多=y_pico/plus 个 人=personas/people 一起 走 。 大家 说=decir/say 这 个 小组 应该 有=tiene/has 个 名字 。 | Ahora, a las ocho y media, subimos juntos más de veinte. Dicen que el grupo debería tener nombre. | Now more than twenty of us walk up together at half past eight every morning. People say the group should have a name. |
 | 小 林 建议 叫 “ 电梯 坏 了 ” 。 大家 都 同意 。 | Xiao Lin propuso «Se descompuso el elevador». Todos de acuerdo. | Xiao Lin suggested “The Elevator’s Broken.” Everyone agreed. |

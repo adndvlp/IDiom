@@ -60,7 +60,7 @@ A university 录取 you and sends a 录取通知书, a letter of admission. When
 | text | es | en |
 | --- | --- | --- |
 | 玛丽 被 这 所 大学 [录取/报到/推迟] 了 。 | A María la admitieron en esta universidad. | María’s been admitted to this university. |
-| 新 生 请 在=en/at 九·月 一 日 以前 来 学校 报到 。 | Los alumnos de nuevo ingreso deben presentarse antes del primero de septiembre. | New students must check in before September 1. |
+| 新 生=estudiante/student 请 在=en/at 九·月 一 日 以前 来 学校 报到 。 | Los alumnos de nuevo ingreso deben presentarse antes del primero de septiembre. | New students must check in before September 1. |
 
 ## rule departments-and-subjects
 
@@ -77,9 +77,9 @@ A 系 is a unit within a university: 中文系, 历史系; you ask 你是哪个�
 
 | text | es | en |
 | --- | --- | --- |
-| 你 是=eres/are 哪个 [系/课/题] 的 ？ | ¿De qué departamento eres? | What department are you in? |
+| 你 是=eres/are 哪个 [系/课/题] 的=énfasis/emphasis ？ | ¿De qué departamento eres? | What department are you in? |
 | 数学 系 的 办公室 在=en/in 三 层 。 | La oficina del departamento de Matemáticas está en el tercer piso. | The math department’s office is on the third floor. |
-| 数学 是=es/is 一切 科学 [学科/学历/学年] 的 基础 。 | Las matemáticas son la base de todas las disciplinas científicas. | Mathematics is the foundation of every scientific discipline. |
+| 数学 是=es/is 一切 科学=científico/scientific [学科/学历/学年] 的 基础 。 | Las matemáticas son la base de todas las disciplinas científicas. | Mathematics is the foundation of every scientific discipline. |
 
 ## rule how-many-credits
 
@@ -116,10 +116,10 @@ A 学年 has two 学期. Each course is worth a number of 学分, and you need e
 | text | es | en |
 | --- | --- | --- |
 | 才=solo/only 学 两 个 月=meses/months ， 你 应该 上=tener/have [初级/高级/学术] 班 。 | Llevas apenas dos meses, te toca el grupo inicial. | You’ve only studied for two months. You should take the beginners’ class. |
-| 她=su/her 的 汉语 已经 达到 了 中级 水平 。 | Su chino ya alcanzó el nivel intermedio. | Her Chinese has already reached intermediate level. |
-| 高级 口语 课 从来 不 点名 ， 可是 从来 没=no_tener/not_have 人=gente/people 迟到 。 | En la clase avanzada de conversación nunca pasan lista, pero nadie llega tarde. | They never take attendance in the advanced speaking class, yet no one is ever late. |
-| 从 初级 到=hasta/to 中级 ， 最 难 的 是=es/is 不 放弃 。 | Del nivel inicial al intermedio, lo más difícil es no rendirse. | Going from beginner to intermediate, the hardest part is not giving up. |
-| 高级 班 的 学生 有时 也 会=futuro/will 写 错 字 。 | Los alumnos del grupo avanzado a veces también escriben mal un carácter. | Even students in the advanced class sometimes write a character wrong. |
+| 她=su/her 的 汉语 已经 达到 了=completado/completed 中级 水平 。 | Su chino ya alcanzó el nivel intermedio. | Her Chinese has already reached intermediate level. |
+| 高级 口语 课 从来=nunca/never 不 点名 ， 可是 从来=nunca/never 没=no_hay/there_isn’t 人=gente/people 迟到 。 | En la clase avanzada de conversación nunca pasan lista, pero nadie llega tarde. | They never take attendance in the advanced speaking class, yet no one is ever late. |
+| 从 初级 到=hasta/to 中级 ， 最 难 的=cosas/things 是=es/is 不 放弃 。 | Del nivel inicial al intermedio, lo más difícil es no rendirse. | Going from beginner to intermediate, the hardest part is not giving up. |
+| 高级 班 的 学生 有时 也=hasta/even 会=futuro/will 写 错=mal/wrong 字 。 | Los alumnos del grupo avanzado a veces también escriben mal un carácter. | Even students in the advanced class sometimes write a character wrong. |
 
 ## rule theory-and-practice
 
@@ -137,9 +137,9 @@ A 学年 has two 学期. Each course is worth a number of 学分, and you need e
 | text | es | en |
 | --- | --- | --- |
 | 开车 只2 学 [理论/教材/学历] 是=énfasis/emphasis 不 够 的=énfasis/emphasis 。 | Para manejar no basta con aprender la teoría. | When it comes to driving, learning the theory isn’t enough. |
-| 这 个 办法 好 不 好 ， 实践 以后 才=solo_así/only_then 知道 。 | Si este método sirve o no, solo se sabe después de ponerlo en práctica. | You won’t know whether this method works until you’ve put it into practice. |
+| 这 个 办法 好=bueno/good 不 好=bueno/good ， 实践 以后 才=solo_así/only_then 知道 。 | Si este método sirve o no, solo se sabe después de ponerlo en práctica. | You won’t know whether this method works until you’ve put it into practice. |
 | 理论 很 简单 ， 实践 起来=al/when 却 不 容易 。 | La teoría es sencilla, pero llevarla a la práctica no es fácil. | The theory is simple, but putting it into practice isn’t easy. |
-| 别 跟 他 理论=discutir/argue ， 越 说 越 生气 。 | No discutas con él: mientras más hablas, más te enojas. | Don’t argue with him. The more you talk, the angrier you’ll get. |
+| 别 跟 他 理论=discutir/argue ， 越 说=decir/say 越 生气 。 | No discutas con él: mientras más hablas, más te enojas. | Don’t argue with him. The more you talk, the angrier you’ll get. |
 
 ## rule the-academic-world
 
@@ -195,8 +195,8 @@ As an adjective: 必要的条件. You’ll mostly hear 有必要 and 没有必�
 
 | text | es | en |
 | --- | --- | --- |
-| 这么 小 的 事 ， 没有=no_hay/there_isn’t [必要/理论/学历] 告诉 院长 。 | Es muy poca cosa, no hace falta decirle al director. | It’s such a small thing. There’s no need to tell the dean. |
-| 选 课 以前 ， 有=hay/there_is 必要 看看 自己 的 时间表 。 | Antes de elegir materias, hace falta revisar tu horario. | Before you pick your courses, you need to look at your schedule. |
+| 这么 小 的 事 ， 没有=no_hay/there_isn’t [必要/理论/学历]=necesidad/need 告诉 院长 。 | Es muy poca cosa, no hace falta decirle al director. | It’s such a small thing. There’s no need to tell the dean. |
+| 选 课 以前 ， 有=hay/there_is 必要=necesidad/need 看看 自己=propio/own 的 时间表 。 | Antes de elegir materias, hace falta revisar tu horario. | Before you pick your courses, you need to look at your schedule. |
 
 ## rule what-you-studied
 
@@ -213,8 +213,8 @@ It’s the highest level of schooling you’ve completed: 大学学历, 本科�
 
 | text | es | en |
 | --- | --- | --- |
-| 这 份=unidad/unit 工作 要求 本科 以上 [学历/学年/讲座] 。 | Para este trabajo piden licenciatura o más. | This job requires a bachelor’s degree or higher. |
-| 学历 高 ， 不 一定 能力 就 强 。 | Tener muchos estudios no siempre significa ser más capaz. | A better degree doesn’t always mean better skills. |
+| 这 份=unidad/unit 工作=trabajo/work 要求 本科 以上 [学历/学年/讲座] 。 | Para este trabajo piden licenciatura o más. | This job requires a bachelor’s degree or higher. |
+| 学历 高 ， 不 一定=necesariamente/necessarily 能力 就=entonces/then 强 。 | Tener muchos estudios no siempre significa ser más capaz. | A better degree doesn’t always mean better skills. |
 
 ## rule and-also
 
@@ -231,8 +231,8 @@ It joins items in a list, mostly in writing, with the last often a little less i
 
 | text | es | en |
 | --- | --- | --- |
-| 请 带·好=listo/done 护照 、 照片 [以及/于是/然而] 录取 通知 。 | Traiga su pasaporte, sus fotos y la carta de admisión. | Please bring your passport, photos and letter of admission. |
-| 老师 介绍 了 学习 的 内容 以及 考试 的 方式 。 | El profesor explicó el contenido del curso y la forma de evaluarlo. | The teacher went over the course content and how we’d be tested. |
+| 请 带·好=listo/done 护照 、 照片 [以及/于是/然而] 录取=admisión/admission 通知=aviso/notice 。 | Traiga su pasaporte, sus fotos y la carta de admisión. | Please bring your passport, photos and letter of admission. |
+| 老师 介绍=hablar_de/tell_about 了=completado/completed 学习 的 内容 以及 考试 的 方式 。 | El profesor explicó el contenido del curso y la forma de evaluarlo. | The teacher went over the course content and how we’d be tested. |
 
 ## rule this-one-of-ours
 
@@ -260,11 +260,11 @@ In signs and notices, 本 points to whoever is speaking or to what’s current: 
 | who | text | es | en |
 | --- | --- | --- | --- |
 | professor | 玛丽 ， 你 一共 选 了 …… 九 个 课程 ？ | María, ¿te inscribiste a… nueve materias? | María, you’ve signed up for… nine courses? |
-| mali | 对 ， 林 教授 。 每 个 都 很 有意思 ， 我 一=un/a 个 也=ni/even 不 想=quiero/want_to 放弃 。 | Sí, profesor Lin. Todas son muy interesantes, no quiero dejar ninguna. | Yes, Professor Lin. They’re all so interesting. I don’t want to give up a single one. |
-| professor | 一=un/a 个 学年 四·十 个 学分 就 够 了 ， 你=tu/your 的 课 加 起来=en_total/up 有=tiene/has 六·十 多=y_pico/plus 个 。 | Con cuarenta créditos al año basta, y tus materias suman más de sesenta. | Forty credits a year is enough, and yours add up to more than sixty. |
-| mali | 学分 多=muchos/many 不 是=es/is 好 事 吗 ？ | ¿Y no es bueno tener muchos créditos? | Isn’t it good to have lots of credits? |
-| professor | 你 看 ， 周 二 上午 ， 你 同时 要=tienes_que/have_to 上=tener/have 三 个 课 。 | Mira: el martes en la mañana tienes tres clases al mismo tiempo. | Look, on Tuesday morning you have three classes at the same time. |
-| mali | …… 啊2 。 我 还=todavía/still 以为 自己 能=puedo/can 赶上 呢=énfasis/emphasis 。 | …Ah. Creí que alcanzaba a llegar. | …Oh. I thought I could make it to all of them. |
+| mali | 对=claro/that’s_right ， 林 教授 。 每 个 都 很 有意思 ， 我 一=un/a 个 也=ni/even 不 想=quiero/want_to 放弃 。 | Sí, profesor Lin. Todas son muy interesantes, no quiero dejar ninguna. | Yes, Professor Lin. They’re all so interesting. I don’t want to give up a single one. |
+| professor | 一=un/a 个 学年 四·十 个 学分 就=ya/already 够 了 ， 你=tu/your 的 课 加 起来=en_total/up 有=tiene/has 六·十 多=y_pico/plus 个 。 | Con cuarenta créditos al año basta, y tus materias suman más de sesenta. | Forty credits a year is enough, and yours add up to more than sixty. |
+| mali | 学分 多=muchos/many 不 是=es/is 好=bueno/good 事 吗 ？ | ¿Y no es bueno tener muchos créditos? | Isn’t it good to have lots of credits? |
+| professor | 你 看=mira/look ， 周 二 上午 ， 你 同时 要=tienes_que/have_to 上=tener/have 三 个 课 。 | Mira: el martes en la mañana tienes tres clases al mismo tiempo. | Look, on Tuesday morning you have three classes at the same time. |
+| mali | …… 啊2 。 我 还=todavía/still 以为 自己 能=puedo/can 赶上=llegar_a_tiempo/make_it 呢=énfasis/emphasis 。 | …Ah. Creí que alcanzaba a llegar. | …Oh. I thought I could make it to all of them. |
 | professor | 做 学者 不用 着急 。 我 建议 你 先 选 五 个 ， 再=luego/then 去 听 几=unos/a_few 个 讲座 。 | Para ser investigadora no hay prisa. Te sugiero que elijas cinco y vayas a algunas conferencias. | There’s no rush to become a scholar. I suggest you pick five, then go along to some lectures. |
 | mali | 好 。 那=entonces/then …… 六 个 行 吗 ？ | Está bien. Entonces… ¿pueden ser seis? | All right. Then… how about six? |
 
@@ -276,11 +276,11 @@ In signs and notices, 本 points to whoever is speaking or to what’s current: 
 | text | es | en |
 | --- | --- | --- |
 | 玛丽 同学 ： | Estimada María: | Dear María, |
-| 祝贺 你 ！ 你 已经 被 本2 学院 翻译 专业 录取 了 。 | ¡Felicidades! Has sido admitida en la carrera de Traducción de nuestra facultad. | Congratulations! You have been admitted to our school’s translation program. |
+| 祝贺 你 ！ 你 已经 被 本2 学院 翻译=traducción/translation 专业 录取 了 。 | ¡Felicidades! Has sido admitida en la carrera de Traducción de nuestra facultad. | Congratulations! You have been admitted to our school’s translation program. |
 | 请 你 在=en/at 九·月 一 日 上午 来 学院 报到 。 | Preséntate en la facultad el primero de septiembre en la mañana. | Please check in at the school on the morning of September 1. |
-| 报到 时 ， 请 带·上=puesto/on 护照 、 学历 证明 以及 两 张2 照片 。 | Al presentarte, trae tu pasaporte, tu comprobante de estudios y dos fotografías. | When you check in, bring your passport, proof of your qualifications and two photos. |
-| 新 学年 的 第-一 个 讲座 在=en/in 九·月 三 日 ， 主要 内容 是=es/is “ 翻译 的 理论 和 实践 ” 。 | La primera conferencia del año será el 3 de septiembre: «Teoría y práctica de la traducción». | The first lecture of the academic year is on September 3: “Translation in Theory and Practice.” |
-| 另外 ， 食堂 的 包子 早上 七 点 半 就 卖 完 了 ， 请 注意 时间 。 | Por cierto: los bollos del comedor se acaban a las siete y media de la mañana, tómalo en cuenta. | By the way, the buns in the cafeteria sell out by half past seven in the morning, so plan accordingly. |
+| 报到 时 ， 请 带·上=consigo/along 护照 、 学历 证明=comprobante/proof 以及 两 张2 照片 。 | Al presentarte, trae tu pasaporte, tu comprobante de estudios y dos fotografías. | When you check in, bring your passport, proof of your qualifications and two photos. |
+| 新 学年 的 第-一=primer/first 个 讲座 在=en/in 九·月 三 日 ， 主要 内容 是=es/is “ 翻译=traducción/translation 的 理论 和 实践 ” 。 | La primera conferencia del año será el 3 de septiembre: «Teoría y práctica de la traducción». | The first lecture of the academic year is on September 3: “Translation in Theory and Practice.” |
+| 另外 ， 食堂 的 包子 早上 七 点 半 就=ya/already 卖 完 了 ， 请 注意 时间 。 | Por cierto: los bollos del comedor se acaban a las siete y media de la mañana, tómalo en cuenta. | By the way, the buns in the cafeteria sell out by half past seven in the morning, so plan accordingly. |
 | 外语 学院 办公室 | Oficina de la Facultad de Lenguas Extranjeras | Office of the School of Foreign Languages |
 
 ## text the-oldest-student
@@ -290,10 +290,10 @@ In signs and notices, 本 points to whoever is speaking or to what’s current: 
 
 | text | es | en |
 | --- | --- | --- |
-| 报到 那 天 ， 历史 系 来 了 一=un/a 位 七·十·一 岁 的 老人 。 | El día de las inscripciones llegó al departamento de Historia un señor de setenta y un años. | On registration day, a seventy-one-year-old man turned up at the history department. |
-| 办公室 的 老师 问 ： “ 您 是=es/is 来 送=llevar/take 孙子 的 吧 ？ ” | La maestra de la oficina le preguntó: «Viene a dejar a su nieto, ¿verdad?». | The teacher in the office asked, “You’re dropping off your grandson, aren’t you?” |
-| “ 不 ， 我 是=soy/am 来 报到 的 。 ” 他 拿 出=hacia_fuera/out 了 自己 的 录取 通知 。 | «No, vengo a inscribirme», dijo, y sacó su carta de admisión. | “No, I’m here to check in,” he said, and took out his own letter of admission. |
-| 他 年轻 时 考·上=lograr/manage 了 大学 ， 可是 家=casa/home 里=en/in 没=no_tener/not_have 钱 ， 只好 去 工作 。 | De joven lo aceptaron en la universidad, pero en su casa no había dinero y tuvo que ponerse a trabajar. | When he was young, he’d got into college, but his family had no money, so he had to go to work. |
-| 现在 他 上午 听 课 ， 下午 看 教材 ， 晚上 给=a/to 妻子 讲 历史 。 | Ahora va a clases en la mañana, estudia en la tarde y en la noche le cuenta historia a su esposa. | Now he goes to class in the morning, reads his textbooks in the afternoon and teaches his wife history in the evening. |
-| 有=hay/there_is 记者 问 他 ， 这个 年龄 ， 还 有=hay/there_is 必要 学 吗 ？ | Un periodista le preguntó si a su edad todavía hacía falta estudiar. | A reporter asked him whether there was any need to study at his age. |
-| 他 笑 了 ： “ 学历 可能 没有=no_hay/there_isn’t 用 ， 学习 有用 。 ” | Él se rio: «El título quizá no me sirva. Estudiar, sí». | He laughed. “The degree may be no use. The learning is.” |
+| 报到 那 天 ， 历史 系 来 了=completado/completed 一=un/a 位 七·十·一 岁 的 老人 。 | El día de las inscripciones llegó al departamento de Historia un señor de setenta y un años. | On registration day, a seventy-one-year-old man turned up at the history department. |
+| 办公室 的 老师 问 ： “ 您 是=énfasis/emphasis 来 送=llevar/take 孙子 的=énfasis/emphasis 吧=suposición/guess ？ ” | La maestra de la oficina le preguntó: «Viene a dejar a su nieto, ¿verdad?». | The teacher in the office asked, “You’re dropping off your grandson, aren’t you?” |
+| “ 不 ， 我 是=soy/am 来 报到 的=énfasis/emphasis 。 ” 他 拿=tomar/take 出=hacia_fuera/out 了=completado/completed 自己=propio/own 的 录取=admisión/admission 通知=aviso/notice 。 | «No, vengo a inscribirme», dijo, y sacó su carta de admisión. | “No, I’m here to check in,” he said, and took out his own letter of admission. |
+| 他 年轻 时 考=entrar_por_examen/get_in·上=lograr/manage 了=completado/completed 大学 ， 可是 家=casa/home 里=en/in 没=no_tener/not_have 钱 ， 只好 去 工作 。 | De joven lo aceptaron en la universidad, pero en su casa no había dinero y tuvo que ponerse a trabajar. | When he was young, he’d got into college, but his family had no money, so he had to go to work. |
+| 现在 他 上午 听 课 ， 下午 看=leer/read 教材 ， 晚上 给=a/to 妻子 讲=contar/tell 历史 。 | Ahora va a clases en la mañana, estudia en la tarde y en la noche le cuenta historia a su esposa. | Now he goes to class in the morning, reads his textbooks in the afternoon and teaches his wife history in the evening. |
+| 有=hay/there_is 记者 问 他 ， 这个 年龄 ， 还=todavía/still 有=hay/there_is 必要=necesidad/need 学 吗 ？ | Un periodista le preguntó si a su edad todavía hacía falta estudiar. | A reporter asked him whether there was any need to study at his age. |
+| 他 笑=reírse/laugh 了 ： “ 学历 可能 没有=no_hay/there_isn’t 用=utilidad/use ， 学习 有用 。 ” | Él se rio: «El título quizá no me sirva. Estudiar, sí». | He laughed. “The degree may be no use. The learning is.” |
