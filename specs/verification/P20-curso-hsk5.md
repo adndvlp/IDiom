@@ -81,12 +81,29 @@ Ejecutadas el 2026-12-25 sobre `062155f6`, en Linux con Node 26.13.1 y las depen
 | [51805555540](https://github.com/adndvlp/IDiom/actions/runs/51805555540) | `febd464a` | 891 pasan, 0 fallan, 6 omitidas; el nivel entero |
 | [51807442762](https://github.com/adndvlp/IDiom/actions/runs/51807442762) | `6086758c` | 891 pasan, 0 fallan, 6 omitidas; primer cotejo cerrado |
 | [51838977117](https://github.com/adndvlp/IDiom/actions/runs/51838977117) | `062155f6` | 891 pasan, 0 fallan, 6 omitidas; contenido final |
+| [52970158748](https://github.com/adndvlp/IDiom/actions/runs/52970158748) | `cfd729cf`, en `main` | 891 pasan, 0 fallan, 6 omitidas; sitio publicado |
 
 Las pruebas abren en 360 px las 2 749 fichas y los 204 índices de lección en español, y comprueban que nada se salga de la pantalla. En inglés no se abre cada ficha a ese ancho. Se comparó el largo de los significados y ninguna palabra inglesa es más larga que la más larga en español, que sí cabe.
 
 Repartidos en tres, ningún trabajo pasa de 18 minutos. El límite de cada uno es de 25.
 
-`npm run measure:static -- --check` solo corre en `main`. Se medirá al publicar.
+`npm run measure:static -- --check` solo corre en `main`. En `cfd729cf` pasó, con una mediana de LCP de 1216 ms y CLS 0. Con cuatro niveles eran 1220 ms.
+
+## Revisión en el sitio publicado
+
+El 31 de diciembre de 2026 se abrieron en un navegador, sobre `cfd729cf`:
+
+- el índice del curso, en español y en inglés: HSK 5 sale con sus 17 unidades y 82 lecciones, y «En preparación» empieza en HSK 6;
+- la lección `moving-day`, su ficha `for-a-while` con un ejercicio respondido, y su diálogo `where-does-it-go` con la consulta contextual, en español;
+- la lección `saying-goodbye` y su ficha `hold-on-to-it` en inglés, esta en ventana estrecha;
+- de los niveles anteriores, la lección `eating-out` y las fichas `moving/carry-the-sofa` y `graduation/getting-in` en español;
+- dos direcciones antiguas de HSK 1, `dialogues/intro-dialogue` en español y `hello-world/ask-age` en inglés, que llevan a su ficha nueva.
+
+Todo se veía con el modo oscuro. Ese navegador no tiene voces, así que el sonido no se probó.
+
+Al abrir palabras sueltas se vio que algunas frases de HSK 5 daban un sentido que no era el suyo: 把握 salía como «agarrar» donde quiere decir «seguridad», y 打 como «jugar» en 打电话. También había lecturas equivocadas de caracteres con más de una, como 两, 只, 得 o 过, que la segunda lectura no había visto, y palabras del curso escritas por partes, como 一起. Se repasaron las palabras de todas las frases del nivel y se corrigieron 788 líneas en las 82 lecciones, en el commit `e1e88027`. Las frases y sus traducciones completas no cambian; HSK 1 a HSK 4, tampoco.
+
+En HSK 1 a HSK 4 no se ha hecho ese repaso, y 打 también sale como «jugar» en varias frases con 电话.
 
 ## Peso
 
@@ -111,4 +128,3 @@ El [ADR 0018](../adrs/0018-peso-del-sitio.md#cuánto-cabe) dice qué hacer con c
 - La lectura de una persona nativa o de un docente.
 - El sonido. No se escuchó la voz de ningún dispositivo.
 - El uso en un aula.
-- El sitio publicado con HSK 5. Se revisará al publicar.
