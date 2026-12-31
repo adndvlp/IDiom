@@ -247,7 +247,7 @@ It closes a comparison: 像孩子似的, “like a child.” It means the same a
 | text | es | en |
 | --- | --- | --- |
 | 他 高兴 得 像=como/like 孩子 [似的/的话/以外] 。 | Está feliz como un niño. | He’s as happy as a kid. |
-| 外面 的 雨 像=como/like 有=hay/there_is 人=gente/people 在=en/in 倒 水 似的 。 | Afuera llueve como si alguien estuviera echando cubetazos de agua. | It’s raining outside as if someone were pouring water from a bucket. |
+| 外面 的 雨 像=como/like 有=hay/there_is 人=gente/people 在=está/is 倒 水 似的 。 | Afuera llueve como si alguien estuviera echando cubetazos de agua. | It’s raining outside as if someone were pouring water from a bucket. |
 
 ## rule scan-to-pay
 

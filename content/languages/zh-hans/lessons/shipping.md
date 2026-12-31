@@ -230,7 +230,7 @@ With 把, the verb can take a second object, usually what gets added or the resu
 | ali | 六·百 八·十 ？ 这 匹 马 才=apenas/only 花·了=completado/completed 我 五·十 ！ | ¿680? ¡Si el caballo me costó cincuenta! | 680? The horse only cost me fifty! |
 | clerk | 坐 飞机 贵 ， 坐 船 便宜 ， 可是 要=necesitar/need 两 个 月=meses/months 。 请 填 这 张2 海关 的 表 。 | En avión sale caro; en barco es más barato, pero tarda dos meses. Llene este formulario de la aduana. | It’s expensive by air. By sea it’s cheaper, but it takes two months. Please fill in this customs form. |
 | ali | 坐 船 吧 。 “ 里面 是=es/is 什么 ” …… 我 填 “ 马 ” 。 | En barco, entonces. «Contenido»… Pongo «caballo». | By sea, then. “Contents”… I’ll put “horse.” |
-| clerk | 请 填 “ 木头 做 的 马 ” ， 不然 ， 海关 的 人 会=futuro/will 给=a/to 它 准备 草 的 。 | Ponga «caballo de madera»; si no, en la aduana le van a preparar pasto. | Put “wooden horse,” or the people at customs will have hay ready for it. |
+| clerk | 请 填 “ 木头 做 的 马 ” ， 不然 ， 海关 的 人 会=futuro/will 给=para/for 它 准备 草 的 。 | Ponga «caballo de madera»; si no, en la aduana le van a preparar pasto. | Put “wooden horse,” or the people at customs will have hay ready for it. |
 
 ## text a-ton-of-books
 

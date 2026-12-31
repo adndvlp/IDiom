@@ -100,7 +100,7 @@ People ask whether a job has a 前途, a future, and what 待遇 it offers: pay,
 | 这 家=unidad/unit 公司 [待遇/资格/业务] 不错 ， 还=además/also 提供 午饭 。 | Esta empresa ofrece buenas condiciones, y hasta da la comida. | This company has good pay and benefits, and lunch is included. |
 | 学校 聘请 了=completado/completed 两 位 有名 的 教授 。 | La escuela contrató a dos profesores famosos. | The school has hired two well-known professors. |
 | 我 自己=mismo/myself 也 迟到 ， 没=no_tener/not_have 资格=derecho/right 批评 别人 。 | Yo también llego tarde, no tengo derecho a criticar a nadie. | I’m late too, so I’ve no right to criticize anyone. |
-| 年轻 人=gente/people 都 希望 有=tiene/has 一=un/a 份=unidad/portion 有=hay/there_is 前途 的 工作=trabajo/work 。 | Todos los jóvenes esperan un trabajo con futuro. | Every young person hopes for a job with a future. |
+| 年轻 人=gente/people 都 希望 有=tiene/has 一=un/a 份=unidad/unit 有=hay/there_is 前途 的 工作=trabajo/work 。 | Todos los jóvenes esperan un trabajo con futuro. | Every young person hopes for a job with a future. |
 | 你 有=tienes/have 五 年=años/years 经验 ， 完全 有=tiene/has 资格 申请 。 | Tienes cinco años de experiencia: cumples de sobra para postularte. | You have five years’ experience; you’re fully qualified to apply. |
 | 小区 聘请·了=completado/completed 一=un/a 位 律师 ， 帮·大家 解决 问题=problema/problem 。 | La colonia contrató a una abogada para ayudar a todos con sus problemas. | The residential complex hired a lawyer to help everyone with their problems. |
 

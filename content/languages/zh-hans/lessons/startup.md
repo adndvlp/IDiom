@@ -99,7 +99,7 @@ review:
 | 他 把 所有 的 存款 都=todo/all [投/亏/签]=invertir/invest 进去 了 。 | Metió ahí todos sus ahorros. | He put all his savings into it. |
 | 她 在=en/at 这 个 项目 上=en/on 投入 了=completado/completed 很 多=mucho/much 时间 。 | Le dedicó muchísimo tiempo a este proyecto. | She’s put a lot of time into this project. |
 | 我们 不 缺 主意 ， 缺 资金 。 | No nos faltan ideas, nos faltan fondos. | We’re not short of ideas. We’re short of funds. |
-| 她 画 画=dibujo/drawing 的=que/who 时候 特别 投入=concentrada/absorbed ， 叫=llamar/call 她 也=ni/even 听 不 见=percibir/perceive 。 | Cuando pinta se concentra tanto que la llamas y no oye. | She gets so absorbed when she paints that she doesn’t hear you calling. |
+| 她 画 画=dibujo/drawing 的 时候 特别 投入=concentrada/absorbed ， 叫=llamar/call 她 也=ni/even 听 不 见=percibir/perceive 。 | Cuando pinta se concentra tanto que la llamas y no oye. | She gets so absorbed when she paints that she doesn’t hear you calling. |
 | 这个 项目 的 投入=inversión/investment 很 大 ， 要=necesitar/need 三 家=unidad/unit 公司 一起 做 。 | La inversión de este proyecto es grande: hacen falta tres empresas. | This project’s a big investment. It takes three companies working together. |
 
 ## rule the-numbers
@@ -244,7 +244,7 @@ You say it to someone who’s done something nobody else would have thought of. 
 | 第-一=primer/first 条=cláusula/clause ： 甲 提供 一=un/a 个 房间 和 三 万 块 资金 ， 乙 负责 公司 的 经营 。 | Primero: la parte A aporta una habitación y treinta mil yuanes; la parte B se encarga de llevar la empresa. | One: Party A provides a room and thirty thousand yuan; Party B is responsible for running the company. |
 | 第 二 条=cláusula/clause ： 前=primeros/first 半=medio/half 年 不用 付 租金 。 乙 可以 修 洗衣机 ， 也 可以 扔 垃圾 。 | Segundo: el primer medio año no se paga renta. A cambio, la parte B puede arreglar la lavadora o sacar la basura. | Two: no rent is due for the first six months. Party B may fix the washing machine or take out the trash instead. |
 | 第 三 条=cláusula/clause ： 晚上 十 点 以后 不 能 开会 。 要是 有=hay/there_is 大 客户 打=hacer/make 电话=llamada/call 来=acá/here ， 可以 小 声=voz/voice 说 。 | Tercero: no hay reuniones después de las diez de la noche. Si llama un gran cliente, se puede hablar en voz baja. | Three: no meetings after ten at night. If a big client calls, you may speak quietly. |
-| 合同 一共 两 份=unidad/portion ， 甲 一=un/a 份=unidad/portion ， 乙 一=un/a 份=unidad/portion 。 左边 那 个 黑 的=que/who 是=es/is 猫 的 脚 ， 它 也 “ 签 ” 了 。 | El contrato se hace en dos ejemplares, uno para A y otro para B. Lo negro de la izquierda es la pata del gato, que también «firmó». | There are two copies of this contract, one for A and one for B. The black mark on the left is the cat’s paw. It “signed” too. |
+| 合同 一共 两 份=copia/copy ， 甲 一=un/a 份=copia/copy ， 乙 一=un/a 份=copia/copy 。 左边 那 个 黑 的=uno/one 是=es/is 猫 的 脚 ， 它 也 “ 签 ” 了 。 | El contrato se hace en dos ejemplares, uno para A y otro para B. Lo negro de la izquierda es la pata del gato, que también «firmó». | There are two copies of this contract, one for A and one for B. The black mark on the left is the cat’s paw. It “signed” too. |
 
 ## text ten-thousand-umbrellas
 

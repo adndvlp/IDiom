@@ -198,7 +198,7 @@ As an adverb, 死 is pure stubbornness: not giving in for anything. It nearly al
 
 | text | es | en |
 | --- | --- | --- |
-| 大家 都 知道 是=énfasis/emphasis 他 错=equivocarse/be_wrong 了 ， 他 还=todavía/still 死=terco/stubbornly 不 认=reconocer/admit 错=mal/wrong 。 | Todos saben que se equivocó, y él no lo reconoce ni a tiros. | Everyone knows he’s wrong, and he still flat-out refuses to admit it. |
+| 大家 都 知道 是=énfasis/emphasis 他 错=equivocarse/be_wrong 了 ， 他 还=todavía/still 死=terco/stubbornly 不 认=reconocer/admit 错=error/mistake 。 | Todos saben que se equivocó, y él no lo reconoce ni a tiros. | Everyone knows he’s wrong, and he still flat-out refuses to admit it. |
 
 ## rule starting-and-not-stopping
 

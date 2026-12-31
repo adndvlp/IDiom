@@ -120,7 +120,7 @@ These are the words that open a gala. You’ll also hear 欢迎光临 when you w
 | --- | --- | --- |
 | 一=un/a 个 习惯=costumbre/habit 要=necesitar/need 多=cuánto/how 久 才=solo_así/only_then 能=puede/can [形成/收看/光临] ？ | ¿Cuánto tarda en formarse un hábito? | How long does it take to form a habit? |
 | 路口 有=hay/there_is 一=un/a 个 “ 停 ” 的 标志 。 | En el cruce hay una señal de alto. | There’s a stop sign at the intersection. |
-| 这 座 桥 的 修建=construcción/construction 使得 两 地2=lugar/place 的 交通=transporte/transportation 方便 多=más/more 了 。 | La construcción del puente hizo mucho más fácil ir de un lado al otro. | The building of the bridge has made it much easier to get from one side to the other. |
+| 这 座 桥 的 修建=construcción/construction 使得 两 地2=lugar/place 的 交通=transporte/transportation 方便 多=mucho/much 了 。 | La construcción del puente hizo mucho más fácil ir de un lado al otro. | The building of the bridge has made it much easier to get from one side to the other. |
 | 他 先后=sucesivamente/successively 在=en/in 三 家=unidad/unit 公司 工作·过 。 | Trabajó en tres empresas, una tras otra. | He’s worked for three companies, one after another. |
 | 那 棵 老 树 是=es/is 我们=nuestro/our 村 的 标志=símbolo/symbol 。 | Ese árbol viejo es el símbolo de nuestro pueblo. | That old tree is our village’s landmark. |
 | 一=un/a 句 笑话 使得 紧张 的 会2 轻松·了=completado/completed 起来=empezar/start 。 | Un chiste relajó una reunión tensa. | One joke made a tense meeting relax. |
@@ -160,7 +160,7 @@ These are the words that open a gala. You’ll also hear 欢迎光临 when you w
 | --- | --- | --- | --- |
 | ali | 不得了 了=ya/anymore ！ 还=todavía/still 有=hay/there_is 十 分钟=minutos/minutes 就=ya/already 开始 ， 明星 不见 了=ya/anymore ！ | ¡Qué desastre! ¡Faltan diez minutos y la estrella desapareció! | This is terrible! We start in ten minutes, and the star’s gone missing! |
 | anna | 别 紧张 ， 导演 。 立即 行动 ： 你 去 厨房 ， 我 去 门口 。 | Tranquilo, director. Manos a la obra: tú ve a la cocina y yo voy a la entrada. | Calm down, Mr. Director. Let’s get moving. You take the kitchen, and I’ll take the entrance. |
-| liming | 饭馆 说=decir/say “ 经理 ” 今天 没 上班 ， 派出所 说=decir/say “ 队长 ” 早上 就=entonces/then 走=irse/leave 了 。 | En el restaurante dicen que el «gerente» hoy no fue a trabajar, y en la comisaría, que el «capitán» se fue temprano. | The restaurant says the “manager” didn’t come in today. The police station says the “captain” left this morning. |
+| liming | 饭馆 说=decir/say “ 经理 ” 今天 没 上班 ， 派出所 说=decir/say “ 队长 ” 早上 就=ya/already 走=irse/leave 了 。 | En el restaurante dicen que el «gerente» hoy no fue a trabajar, y en la comisaría, que el «capitán» se fue temprano. | The restaurant says the “manager” didn’t come in today. The police station says the “captain” left this morning. |
 | ali | 没有=no_hay/there_isn’t 它 ， 我们 没法儿 开始 啊 ！ | ¡Sin él no podemos empezar! | We can’t start without him! |
 | zhang | 你们 找 谁 ？ 它 早=hace_mucho/long_ago 就=ya/already 来 了 。 第-一=primera/first 排=fila/row ， 正=justo/right 中间 ， 我=mi/my 的 座位 ！ | ¿A quién buscan? Si llegó antes que nadie. Primera fila, justo al centro: ¡en mi asiento! | Who are you looking for? He got here before anybody. Front row, dead center, in my seat! |
 | anna | 那=entonces/then 您 坐=sentarse/sit 哪儿 ？ | ¿Y usted dónde se va a sentar? | Then where are you going to sit? |

@@ -138,7 +138,7 @@ You follow a rule, 遵守规则, or break it, 违反规则. Official requirement
 | text | es | en |
 | --- | --- | --- |
 | 这 路=línea/line 公交车 [夜间/响声/平常] 也 有=hay/there_is 。 | Esta ruta de autobús también pasa en la noche. | This bus runs at night, too. |
-| 半 夜 听·到=lograr/manage 奇怪 的 [响声/规则/作用] ， 原来=resulta_que/it_turns_out 是=es/is 猫 在=en/in 开=abrir/open 冰箱 。 | A medianoche oí un ruido raro: era el gato, que abría el refri. | I heard a strange noise in the middle of the night. It turned out to be the cat opening the fridge. |
+| 半 夜 听·到=lograr/manage 奇怪 的 [响声/规则/作用] ， 原来=resulta_que/it_turns_out 是=es/is 猫 在=está/is 开=abrir/open 冰箱 。 | A medianoche oí un ruido raro: era el gato, que abría el refri. | I heard a strange noise in the middle of the night. It turned out to be the cat opening the fridge. |
 | 请 把 电视 的 音量 开=poner/set 小 一点儿=más/a_bit 。 | Bájale un poco a la tele, por favor. | Please turn the TV down a little. |
 
 ## rule loud-and-quiet
@@ -275,7 +275,7 @@ In conversation, 让 and 叫 can stand in for 被, but you have to say who did i
 | --- | --- | --- | --- |
 | neighbor | 保安 ， 我=mi/my 楼=piso/floor 上=arriba/up 太 吵 了=énfasis/emphasis ！ 每 天 夜间 都=siempre/always 有=hay/there_is 响声 ， 我 睡 不 着2=dormido/asleep 。 | ¡Oiga, hacen muchísimo ruido arriba de mi casa! Todas las noches suena algo y no puedo dormir. | Excuse me, it’s so noisy upstairs! There’s a sound every single night, and I can’t sleep. |
 | guard | 您 别 着急 ， 是=es/is 什么 声音 ？ | Tranquila. ¿Qué tipo de ruido es? | Don’t worry. What kind of sound is it? |
-| neighbor | 一 下=vez/time 、 一 下=vez/time 、 一 下=vez/time ， 像=como/like 有=hay/there_is 人=gente/people 在=en/in 打 球 。 | «Pum, pum, pum», como si jugaran con una pelota. | “Thump, thump, thump,” like someone playing ball. |
+| neighbor | 一 下=vez/time 、 一 下=vez/time 、 一 下=vez/time ， 像=como/like 有=hay/there_is 人=gente/people 在=está/is 打 球 。 | «Pum, pum, pum», como si jugaran con una pelota. | “Thump, thump, thump,” like someone playing ball. |
 | guard | 可是 您 住·在=en/at 最 高 一=un/a 层 啊 ， 楼=piso/floor 上=arriba/up 没有=no_hay/there_isn’t 人=gente/people 。 | Pero si usted vive en el último piso. Arriba no hay nadie. | But you live on the top floor. There’s no one above you. |
 | neighbor | …… 那 是=es/is 谁 啊 ？ | …¿Entonces quién es? | …Then who is it? |
 | guard | 您=su/your 家=casa/home 是=es/is 不 是=es/is 养=tener/keep 猫 了 ？ | ¿No tendrá usted un gato? | Do you have a cat, by any chance? |
@@ -294,7 +294,7 @@ In conversation, 让 and 叫 can stand in for 被, but you have to say who did i
 | 客人 来 的 时候 ， 请 先 在=en/at 保安 那儿 登记 。 | Las visitas deben registrarse primero con el guardia. | Visitors should first sign in with the security guard. |
 | 楼梯 上=en/on 不 能=puede/can 停=estacionar/park 自行车 ， 不然 一=un/a 次 罚款=multar/fine 五·十 元 。 | No se permite dejar bicicletas en la escalera; de lo contrario, la multa es de cincuenta yuanes por vez. | Do not leave bicycles on the stairs, or you will be fined fifty yuan each time. |
 | 自行车 停=estacionar/park·在=en/at 楼=piso/floor 下=abajo/down 的 时候 ， 请 锁·好=listo/done 。 | Al dejar la bicicleta abajo, ciérrela bien con candado. | When you leave your bicycle downstairs, please lock it. |
-| 有=tiene/has 问题=problema/problem 请 找 物业 ， 电话 二·十·四 小时 有=hay/there_is 人=gente/people 接=recoger/pick_up 。 | Cualquier problema, diríjanse a la administración: contestamos las veinticuatro horas. | If there’s a problem, contact the building management. Someone will answer 24 hours a day. |
+| 有=tiene/has 问题=problema/problem 请 找 物业 ， 电话 二·十·四 小时 有=hay/there_is 人=gente/people 接=contestar/answer 。 | Cualquier problema, diríjanse a la administración: contestamos las veinticuatro horas. | If there’s a problem, contact the building management. Someone will answer 24 hours a day. |
 
 ## text the-landlady-s-own-rules
 

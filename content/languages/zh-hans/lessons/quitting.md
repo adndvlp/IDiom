@@ -227,7 +227,7 @@ It confirms what someone said or thought: yes, that’s so. Mind the reading: he
 | boss | 只2 有=hay/there_is 三 句 ？ 你 下=tomar/make 决心 了 吗 ？ | ¿Solo tres frases? ¿Estás decidido? | Only three sentences? Have you really made up your mind? |
 | liming | 我 犹豫 了=completado/completed 三 个 月=meses/months ， 上=pasado/last 个 星期 ， 半夜 三 点 ， 终于 想=pensar/think 明白 了 。 | Lo dudé tres meses. La semana pasada, a las tres de la madrugada, por fin lo vi claro. | I went back and forth for three months. Last week, at three in the morning, it finally became clear. |
 | boss | 是=es/is 因为 工资 ， 还是=o/or 因为 咖啡 和 我=mi/my 的 电脑 ？ | ¿Es por el sueldo, o por lo del café y mi computadora? | Is it the pay, or the coffee and my computer? |
-| liming | 都 不 是=es/is 。 我 想 自己 做 一=un/a 种 手机 ， 给=a/to 老人 用 。 | Ninguna de las dos. Quiero hacer un teléfono para personas mayores. | Neither. I want to make a phone for older people. |
+| liming | 都 不 是=es/is 。 我 想 自己 做 一=un/a 种 手机 ， 给=para/for 老人 用 。 | Ninguna de las dos. Quiero hacer un teléfono para personas mayores. | Neither. I want to make a phone for older people. |
 | boss | 做 手机 ？ 会=futuro/will 亏 钱 的=énfasis/emphasis 。 | ¿Teléfonos? Vas a perder dinero. | Phones? You’ll lose money. |
 | liming | 的确 有=hay/there_is 可能=posible/possible 。 反正 我 现在 也=tampoco/either 没有=no_tener/not_have 多少=mucho/much 钱 。 | Es verdad, puede ser. Total, tampoco es que ahora tenga mucho. | True, I might. I don’t have much now anyway. |
 | boss | …… 这样 的 信 我 也 写·过 一=un/a 封 。 放=meter/put_in 了=completado/completed 十·五 年=años/years ， 舍不得 扔 。 | …Yo también escribí una carta así. Lleva quince años guardada; no he sido capaz de tirarla. | …I wrote a letter like this once too. I’ve kept it for fifteen years. Couldn’t bring myself to throw it out. |

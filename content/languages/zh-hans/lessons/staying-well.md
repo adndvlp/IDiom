@@ -117,7 +117,7 @@ First the doctor 诊断, says what’s wrong; then comes 治疗, the treatment. 
 
 | text | es | en |
 | --- | --- | --- |
-| 山区 的 [医疗/包装/汽油] 条件 比 以前 好=mejor/better 多=más/more 了 。 | La atención médica en la sierra es mucho mejor que antes. | Medical care in the mountains is much better than it used to be. |
+| 山区 的 [医疗/包装/汽油] 条件 比 以前 好=mejor/better 多=mucho/much 了 。 | La atención médica en la sierra es mucho mejor que antes. | Medical care in the mountains is much better than it used to be. |
 | 她 大学 学 的=que/that 是=es/is 医学 。 | En la universidad estudió medicina. | She studied medicine at university. |
 | 这 种 疾病 在=en/in 老人 里=en/in 比较 常见 。 | Esta enfermedad es bastante común entre los mayores. | This disease is fairly common among older people. |
 

@@ -194,7 +194,7 @@ Sour, sweet, bitter and spicy: the flavors of food, and those of life too. 人�
 | text | es | en |
 | --- | --- | --- |
 | 妈妈 做 的 菜=platos/dishes 里=en/in ， 酸甜苦辣 都 有=hay/there_is 。 | En la comida de mi mamá hay de todo: ácido, dulce, amargo y picante. | My mother’s cooking has it all: sour, sweet, bitter and spicy. |
-| 这 本 小说 写 的=que/that 是=es/is 普通 人=gente/people 生活 中=de/of 的 [酸甜苦辣/保质期/二维码] 。 | La novela trata de las alegrías y las penas de la gente común. | The novel is about the ups and downs of ordinary people’s lives. |
+| 这 本 小说 写 的=que/that 是=es/is 普通 人=gente/people 生活 中=en/in 的 [酸甜苦辣/保质期/二维码] 。 | La novela trata de las alegrías y las penas de la gente común. | The novel is about the ups and downs of ordinary people’s lives. |
 
 ## rule practice-makes-smooth
 

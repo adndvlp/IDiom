@@ -266,8 +266,8 @@ With two words of similar or opposite meaning, it says there’s no limit at all
 
 | text | es | en |
 | --- | --- | --- |
-| 他 没=no_tener/not_have 日 没=no_tener/not_have 夜 地 工作 ， 早晚 会=futuro/will 生病 的=énfasis/emphasis 。 | Trabaja día y noche; tarde o temprano se va a enfermar. | He works day and night. He’ll make himself ill sooner or later. |
-| 怎么 跟 爷爷 说话 呢=énfasis/emphasis ？ 没=no_tener/not_have 大=mayor/old 没=no_tener/not_have 小 的=énfasis/emphasis ！ | ¿Así le hablas a tu abuelo? ¡Qué falta de respeto! | Is that how you talk to your grandfather? Show some respect! |
+| 他 没=sin/without 日 没=sin/without 夜 地 工作 ， 早晚 会=futuro/will 生病 的=énfasis/emphasis 。 | Trabaja día y noche; tarde o temprano se va a enfermar. | He works day and night. He’ll make himself ill sooner or later. |
+| 怎么 跟 爷爷 说话 呢=énfasis/emphasis ？ 没=sin/without 大=mayor/old 没=sin/without 小 的=énfasis/emphasis ！ | ¿Así le hablas a tu abuelo? ¡Qué falta de respeto! | Is that how you talk to your grandfather? Show some respect! |
 
 ## dialogue a-hundred-candles
 
@@ -282,7 +282,7 @@ With two words of similar or opposite meaning, it says there’s no limit at all
 | grandma | 你 说=decir/say 得 对=bien/right 。 | Tiene usted razón. | You’re right. |
 | reporter | 那=entonces/then 吃 的=cosas/things 呢 ？ 您 通常 吃 什么 ？ | ¿Y de comer? ¿Qué suele comer? | And food? What do you usually eat? |
 | grandma | 什么=todo/everything 都=todo/anything 吃 ， 吃 得 慢 ， 吃 得 高兴 。 对=por_cierto/by_the_way 了 ， 你们 带 蛋糕 来 了 吗 ？ | De todo, despacio y contenta. Por cierto, ¿trajeron pastel? | Everything, slowly and happily. By the way, did you bring cake? |
-| reporter | 带 了 。 可是 您=lo/you 女儿 说=decir/say ， 您 不 能=puede/can 吃 太 多=mucho/much 甜 的=cosas/things 。 | Sí, pero su hija dice que no debe comer mucho dulce. | We did. But your daughter says you mustn’t have too many sweets. |
+| reporter | 带 了 。 可是 您=su/your 女儿 说=decir/say ， 您 不 能=puede/can 吃 太 多=mucho/much 甜 的=cosas/things 。 | Sí, pero su hija dice que no debe comer mucho dulce. | We did. But your daughter says you mustn’t have too many sweets. |
 | grandma | 她 才=solo/only 七·十·八 ， 还=todavía/still 小 ， 不 懂 。 | Tiene apenas setenta y ocho. Está chica, no entiende. | She’s only seventy-eight. She’s young. She doesn’t understand. |
 
 ## text true-or-false

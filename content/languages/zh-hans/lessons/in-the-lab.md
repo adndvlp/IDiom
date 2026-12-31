@@ -211,7 +211,7 @@ It shows what a judgment is based on: 从数据来看, “judging from the data.
 
 | text | es | en |
 | --- | --- | --- |
-| [从/向/把] 数据 来=para/to 看=ver/see ， 今年 夏天 比 去年 热 得 多=más/more 。 | Según los datos, este verano es mucho más caluroso que el anterior. | Judging from the data, this summer is much hotter than last summer. |
+| [从/向/把] 数据 来=para/to 看=ver/see ， 今年 夏天 比 去年 热 得 多=mucho/much 。 | Según los datos, este verano es mucho más caluroso que el anterior. | Judging from the data, this summer is much hotter than last summer. |
 | 从 现在 的 情况 来=para/to 看=ver/see ， 实验 下=próximo/next 个 月 能=puede/can 结束 。 | Tal como van las cosas, el experimento puede terminar el mes que entra. | The way things look now, the experiment could be finished next month. |
 
 ## rule it-just-goes-to-show

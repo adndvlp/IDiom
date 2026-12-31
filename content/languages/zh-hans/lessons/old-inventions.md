@@ -81,7 +81,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 自从 有·了=completado/completed 手机 ， 我 就=entonces/then 不 戴 手表 了=ya/anymore 。 | Desde que tengo celular, ya no uso reloj. | Ever since I got a phone, I’ve stopped wearing a watch. |
-| [自从/围绕/关于] 搬 到=hasta/to 这里 以后 ， 她 睡 得 好 多=más/more 了 。 | Desde que se mudó aquí, duerme mucho mejor. | Ever since she moved here, she’s been sleeping much better. |
+| [自从/围绕/关于] 搬 到=hasta/to 这里 以后 ， 她 睡 得 好 多=mucho/much 了 。 | Desde que se mudó aquí, duerme mucho mejor. | Ever since she moved here, she’s been sleeping much better. |
 | 自从 那 次 以后 ， 他 再=más/again 也=ni/even 没有=no/not 迟到·过 。 | Desde aquella vez no ha vuelto a llegar tarde. | He’s never been late again since that time. |
 
 ## rule putting-it-to-use

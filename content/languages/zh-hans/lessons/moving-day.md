@@ -62,7 +62,7 @@ Rooms are named for what you do in them: you sleep in the 卧室 and read in the
 | text | es | en |
 | --- | --- | --- |
 | 我=mi/my 的=enlace/link [卧室/阳台/书房] 很 小 ， 除了=además_de/besides 床 ， 什么=nada/anything 都=nada/anything 放 不 下=caber/fit 。 | Mi recámara es muy chica: fuera de la cama, no cabe nada. | My bedroom is tiny. Nothing fits in it except the bed. |
-| 爸爸 说=decir/say 他 在=en/at 书房 看=leer/read 书 ， 其实 是=es/is 在=en/at 睡觉 。 | Mi papá dice que está leyendo en el estudio, pero en realidad está durmiendo. | Dad says he’s reading in the study, but he’s actually asleep. |
+| 爸爸 说=decir/say 他 在=en/at 书房 看=leer/read 书 ， 其实 是=es/is 在=está/is 睡觉 。 | Mi papá dice que está leyendo en el estudio, pero en realidad está durmiendo. | Dad says he’s reading in the study, but he’s actually asleep. |
 | 今天 太阳 好=bueno/good ， 把 衣服 挂·在=en/at [阳台/书房/厕所] 上=en/on 吧 。 | Hoy hay buen sol, cuelga la ropa en el balcón. | It’s nice and sunny today. Hang the clothes out on the balcony. |
 
 ## rule places-for-things

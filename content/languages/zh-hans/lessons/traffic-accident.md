@@ -120,7 +120,7 @@ A person 驾驶; a vehicle 行驶. In conversation it’s all 开车. You take a
 | --- | --- | --- |
 | 前方 有=hay/there_is 学校 ， 请 不要 [超速/报警/前往] 。 | Hay una escuela adelante, no exceda la velocidad. | School ahead. Do not speed. |
 | 没有=no_tener/not_have 驾照 就=entonces/then 开车 是=es/is 违法 的=énfasis/emphasis 。 | Manejar sin licencia es ilegal. | Driving without a license is illegal. |
-| 违法 停车 的=que/who 那 辆 ， 好像 是=es/is 警察 自己=propio/own 的 车 。 | El que está mal estacionado parece ser el coche del propio policía. | The illegally parked one seems to be the police officer’s own car. |
+| 违法 停车 的=que/that 那 辆 ， 好像 是=es/is 警察 自己=propio/own 的 车 。 | El que está mal estacionado parece ser el coche del propio policía. | The illegally parked one seems to be the police officer’s own car. |
 
 ## rule on-foot
 

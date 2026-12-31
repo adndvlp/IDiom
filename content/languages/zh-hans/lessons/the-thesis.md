@@ -119,7 +119,7 @@ A 论文 can be anything from a term paper to a thesis: 毕业论文. The 题目
 | --- | --- | --- |
 | 论文 [修改/熬夜/描述] 了=completado/completed 五 遍 ， 教授 终于 满意 了 。 | Corregí la tesis cinco veces y por fin el profesor quedó conforme. | I revised my thesis five times, and my professor was finally happy with it. |
 | 这 个 计划 还=todavía/still 不 完善 ， 我们 再=más/more 讨论 一下 吧 。 | Este plan todavía no está completo, discutámoslo un poco más. | This plan isn’t complete yet. Let’s discuss it a bit more. |
-| 医院 不断 [完善/参考/怀疑]=perfeccionar/improve 服务=servicio/service ， 看病 比 以前 方便 多=más/more 了 。 | El hospital ha ido mejorando su servicio: ahora ir al médico es mucho más fácil. | The hospital keeps improving its services, so seeing a doctor is much easier than before. |
+| 医院 不断 [完善/参考/怀疑]=perfeccionar/improve 服务=servicio/service ， 看病 比 以前 方便 多=mucho/much 了 。 | El hospital ha ido mejorando su servicio: ahora ir al médico es mucho más fácil. | The hospital keeps improving its services, so seeing a doctor is much easier than before. |
 
 ## rule clear-and-definite
 

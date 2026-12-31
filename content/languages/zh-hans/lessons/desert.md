@@ -83,8 +83,8 @@ A 沙漠 is made of 沙子. 石头 is counted with 块 and 洞 with 个: a hole 
 | 农民 离=separarse/part 不 开=separado/apart 土地 。 | El campesino no puede vivir sin su tierra. | A farmer can’t live without the land. |
 | 这 种 药品 用途 很 广 。 | Este medicamento tiene muchos usos. | This medicine has a wide range of uses. |
 | 感谢 广大 读者 的 支持 ！ | ¡Gracias a todos nuestros lectores por su apoyo! | Thank you to all our readers for your support! |
-| 地球 上=en/on 的 海洋 比 陆地 大 得 多=más/more 。 | En la Tierra hay mucho más mar que tierra firme. | There is far more ocean than land on Earth. |
-| 他 的 兴趣 很 广 ， 什么=todo/everything 都=todo/anything 想=quieres/want_to 学=aprender/learn 。 | Tiene intereses muy variados: todo lo quiere aprender. | His interests are wide-ranging: he wants to learn everything. |
+| 地球 上=en/on 的 海洋 比 陆地 大 得 多=mucho/much 。 | En la Tierra hay mucho más mar que tierra firme. | There is far more ocean than land on Earth. |
+| 他 的 兴趣 很 广 ， 什么=todo/everything 都=todo/anything 想=quiere/wants_to 学=aprender/learn 。 | Tiene intereses muy variados: todo lo quiere aprender. | His interests are wide-ranging: he wants to learn everything. |
 
 ## rule making-things-grow
 
