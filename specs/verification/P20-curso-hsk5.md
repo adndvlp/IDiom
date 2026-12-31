@@ -141,25 +141,25 @@ Con `5aaccf60` publicado se abrieron en un navegador, en español y en inglés, 
 
 ## Segunda vuelta de HSK 5
 
-HSK 5 se había corregido antes de fijar el criterio con el que después se repasaron HSK 1 a HSK 4, y muchas palabras seguían mostrando el primer sentido de su ficha. El 31 de diciembre de 2026 se volvió a leer el nivel entero de dos maneras: todas las filas en orden, y después cada palabra con todas sus frases juntas, para comparar unos usos con otros. Las correcciones están en los commits `e3b6a216` y `ec4a3a86`:
+HSK 5 se había corregido antes de fijar el criterio con el que después se repasaron HSK 1 a HSK 4, y muchas palabras seguían mostrando el primer sentido de su ficha. El 31 de diciembre de 2026 se volvió a leer el nivel entero de dos maneras: todas las filas en orden, y después cada palabra con todas sus frases juntas, para comparar unos usos con otros. Las correcciones están en los commits `e3b6a216`, `ec4a3a86` y `d4ddaf74`:
 
 | | HSK 5 |
 | --- | ---: |
 | Lecciones corregidas | 82 de 82 |
-| Filas corregidas | 2 758 |
-| Glosas | 5 366 |
+| Filas corregidas | 2 765 |
+| Glosas | 5 394 |
 | Lecturas | 8 |
 | Palabras partidas | 7 |
 
 Las correcciones tocan unas 700 palabras. Las que más cambian son 了, que ahora distingue «completado», «ya» y énfasis; 说, que salía como «hablar» donde es «decir»; 就, como «justo» donde es «entonces», «ya» o «solo»; 都, 看, 的 y 好. En `scan-to-pay`, 扫 salía como «barrer» y es «escanear». Seis de las ocho lecturas son 了 leído liǎo, como en 承受不了.
 
-El segundo commit reúne 137 glosas que aparecieron al releer juntas todas las frases de las palabras con varios sentidos: 多 cuando es «mucho», 还是 cuando une dos opciones, 走 cuando no es «caminar», 有 en 有人, 欢迎 como saludo y casos sueltos, como 笔, que es «pincel» en la unidad de caligrafía.
+El segundo commit reúne 137 glosas que aparecieron al releer juntas todas las frases de las palabras con varios sentidos: 多 cuando es «mucho», 还是 cuando une dos opciones, 走 cuando no es «caminar», 有 en 有人, 欢迎 como saludo y casos sueltos, como 笔, que es «pincel» en la unidad de caligrafía. El tercero reúne 38 más, de la misma lectura: 多 en 比去年热得多, 在 cuando la acción está en curso, 接 cuando es contestar el teléfono y 份 cuando es una copia del contrato.
 
 Se comparó cada fila con la de `5aaccf60` sin glosas ni separadores: ninguna frase ni ninguna traducción completa cambia. Las lecciones de HSK 1 a HSK 4 tampoco.
 
 En `words-and-sounds`, el curso escribe xíng sobre el 行 suelto de 银行的“行”, porque la lectura háng se enseña después, en `kung-fu-master`. La glosa dice cómo se lee.
 
-Los mismos comandos de la tabla anterior, ejecutados sobre `ec4a3a86`, dan el mismo resultado: 5505 archivos de contenido, 131 pruebas sin fallos y 5964 páginas en cada artefacto. El sitio para `/IDiom/` pesa 374,7 MB y la página media del curso, 46,5 KB.
+Los mismos comandos de la tabla anterior, ejecutados sobre `d4ddaf74`, dan el mismo resultado: 5505 archivos de contenido, 131 pruebas sin fallos y 5964 páginas en cada artefacto. El sitio para `/IDiom/` pesa 374,7 MB y la página media del curso, 46,5 KB.
 
 La ejecución de CI 53036847737, sobre `0f2a72bc`, terminó en verde, incluido el despliegue: 891 pruebas pasan, 6 se omiten y ninguna falla. Con ese commit publicado se abrieron en un navegador `night-market/scan-to-pay`, en español y en inglés, y `by-car/the-taxi-driver-s-map`, en español. En la segunda se vieron las primeras glosas de 还是 y 走 que corrige `ec4a3a86`.
 
