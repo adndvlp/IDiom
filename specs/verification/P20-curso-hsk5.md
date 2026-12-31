@@ -82,12 +82,13 @@ Ejecutadas el 2026-12-25 sobre `062155f6`, en Linux con Node 26.13.1 y las depen
 | [51807442762](https://github.com/adndvlp/IDiom/actions/runs/51807442762) | `6086758c` | 891 pasan, 0 fallan, 6 omitidas; primer cotejo cerrado |
 | [51838977117](https://github.com/adndvlp/IDiom/actions/runs/51838977117) | `062155f6` | 891 pasan, 0 fallan, 6 omitidas; contenido final |
 | [52970158748](https://github.com/adndvlp/IDiom/actions/runs/52970158748) | `cfd729cf`, en `main` | 891 pasan, 0 fallan, 6 omitidas; sitio publicado |
+| [53025078925](https://github.com/adndvlp/IDiom/actions/runs/53025078925) | `5aaccf60`, en `main` | 891 pasan, 0 fallan, 6 omitidas; repaso de HSK 1 a HSK 4 publicado |
 
 Las pruebas abren en 360 px las 2 749 fichas y los 204 índices de lección en español, y comprueban que nada se salga de la pantalla. En inglés no se abre cada ficha a ese ancho. Se comparó el largo de los significados y ninguna palabra inglesa es más larga que la más larga en español, que sí cabe.
 
 Repartidos en tres, ningún trabajo pasa de 18 minutos. El límite de cada uno es de 25.
 
-`npm run measure:static -- --check` solo corre en `main`. En `cfd729cf` pasó, con una mediana de LCP de 1216 ms y CLS 0. Con cuatro niveles eran 1220 ms.
+`npm run measure:static -- --check` solo corre en `main`. En `cfd729cf` pasó, con una mediana de LCP de 1216 ms y CLS 0; en `5aaccf60`, con 1204 ms y CLS 0. Con cuatro niveles eran 1220 ms.
 
 ## Revisión en el sitio publicado
 
@@ -119,7 +120,7 @@ Más de la mitad de las lecturas eran 得, que salía como dé, «sacar una nota
 
 Se comparó cada fila con la de `6b4616ad` sin glosas ni separadores: ninguna frase ni ninguna traducción completa cambia. Las lecciones de HSK 5 tampoco.
 
-Quedan dos cosas anotadas. En HSK 5, 就, 好 y 说 siguen mostrando casi siempre su primer sentido, «justo», «bien» y «hablar», también donde la frase pide «entonces», «bueno» o «decir». En la lección `online-shopping`, 倒 se lee dǎo en 它刚才自己倒了, pero esa lectura se enseña en HSK 5; ahí solo se corrigió la glosa.
+Quedaron dos cosas anotadas. En HSK 5, 就, 好 y 说 seguían mostrando casi siempre su primer sentido; se corrigió después, en la [segunda vuelta](#segunda-vuelta-de-hsk-5). En la lección `online-shopping`, 倒 se lee dǎo en 它刚才自己倒了, pero esa lectura se enseña en HSK 5; ahí solo se corrigió la glosa.
 
 Ejecutadas sobre `0b6f542a`, en Linux con Node 26.13.1:
 
@@ -135,6 +136,28 @@ Ejecutadas sobre `0b6f542a`, en Linux con Node 26.13.1:
 | `npm run verify:release` | Revisión completa |
 
 El sitio para `/IDiom/` pesa 374,5 MB y la página media del curso, 46,5 KB. El límite es 48 KB.
+
+Con `5aaccf60` publicado se abrieron en un navegador, en español y en inglés, fichas de los cinco niveles: `countries/countries-dialogue`, `eating-out/tea-shop`, `bank/bring-along`, `apartment/if-ruguo`, `repairs/right-away-ganjin` y `night-market/scan-to-pay`. También las dos direcciones antiguas de HSK 1, que siguen llevando a su ficha. Las glosas corregidas salían en los dos idiomas.
+
+## Segunda vuelta de HSK 5
+
+HSK 5 se había corregido antes de fijar el criterio con el que después se repasaron HSK 1 a HSK 4, y muchas palabras seguían mostrando el primer sentido de su ficha. El 31 de diciembre de 2026 se volvió a leer el nivel entero de dos maneras: todas las filas en orden, y después cada palabra con todas sus frases juntas, para comparar unos usos con otros. Las correcciones están en el commit `e3b6a216`:
+
+| | HSK 5 |
+| --- | ---: |
+| Lecciones corregidas | 82 de 82 |
+| Filas corregidas | 2 721 |
+| Glosas | 5 232 |
+| Lecturas | 8 |
+| Palabras partidas | 7 |
+
+Las correcciones tocan unas 700 palabras. Las que más cambian son 了, que ahora distingue «completado», «ya» y énfasis; 说, que salía como «hablar» donde es «decir»; 就, como «justo» donde es «entonces», «ya» o «solo»; 都, 看, 的 y 好. En `scan-to-pay`, 扫 salía como «barrer» y es «escanear». Seis de las ocho lecturas son 了 leído liǎo, como en 承受不了.
+
+Se comparó cada fila con la de `5aaccf60` sin glosas ni separadores: ninguna frase ni ninguna traducción completa cambia. Las lecciones de HSK 1 a HSK 4 tampoco.
+
+En `words-and-sounds`, el curso escribe xíng sobre el 行 suelto de 银行的“行”, porque la lectura háng se enseña después, en `kung-fu-master`. La glosa dice cómo se lee.
+
+Los mismos comandos de la tabla anterior, ejecutados sobre `e3b6a216`, dan el mismo resultado: 5505 archivos de contenido, 131 pruebas sin fallos y 5964 páginas en cada artefacto. El sitio para `/IDiom/` pesa 374,7 MB y la página media del curso, 46,5 KB.
 
 ## Peso
 
