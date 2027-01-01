@@ -255,7 +255,9 @@
         {"id": "curious-minds", "label": {"es": "Mentes curiosas", "en": "Curious minds"},
           "lessons": ["space-mission", "kitchen-science", "under-the-microscope", "talking-machines", "smart-home", "bridge-builders"]},
         {"id": "media", "label": {"es": "Los medios", "en": "The media"},
-          "lessons": ["breaking-news", "going-live", "rumors", "message-deleted"]}
+          "lessons": ["breaking-news", "going-live", "rumors", "message-deleted"]},
+        {"id": "living-together", "label": {"es": "Vivir juntos", "en": "Living together"},
+          "lessons": ["growing-old", "getting-married", "newborn", "paperwork", "in-court", "the-thief", "right-and-wrong", "zebra-crossing"]}
       ]
     },
     {
@@ -319,7 +321,8 @@
     "buyer": {"es": "La compradora", "en": "The buyer"},
     "xiaobei": {"es": "Xiaobei", "en": "Xiaobei"},
     "zhouping": {"es": "Zhou Ping", "en": "Zhou Ping"},
-    "guide": {"es": "Guía", "en": "Guide"}
+    "guide": {"es": "Guía", "en": "Guide"},
+    "judge": {"es": "Jueza", "en": "Judge"}
   },
   "retired": [
     {"id": "hello-world-overview", "groupId": "hello-world", "replacedBy": "hello"},
