@@ -127,7 +127,7 @@ Five new measures. 串 counts things on a string or stick: skewers, grapes, keys
 
 | text | es | en |
 | --- | --- | --- |
-| 来 十 串=brocheta/skewer 羊=cordero/lamb·肉=carne_de_borrego/lamb ， 五 串=brocheta/skewer 辣 的=cosas/things ， 五 串=brocheta/skewer 不 辣 的 。 | Diez brochetas de cordero: cinco con chile y cinco sin chile. | Ten lamb skewers, five spicy and five not. |
+| 来 十 [串/滴/升2]=brocheta/skewer 羊=cordero/lamb·肉=carne_de_borrego/lamb ， 五 串=brocheta/skewer 辣 的=cosas/things ， 五 串=brocheta/skewer 不 辣 的 。 | Diez brochetas de cordero: cinco con chile y cinco sin chile. | Ten lamb skewers, five spicy and five not. |
 | 最后 加=añadir/add 两 滴 醋 ， 味道 就=entonces/then 出来 了 。 | Al final le pones dos gotas de vinagre y sale el sabor. | Add two drops of vinegar at the end, and the flavor comes out. |
 | 冰箱 里=en/in 只2 剩=quedar/remain 一 罐 啤酒 ， 谁 也=ni/even 不好意思 拿=tomar/take 。 | En el refrigerador solo queda una lata de cerveza, y a todos les da pena tomarla. | There’s only one can of beer left in the fridge, and everyone’s too polite to take it. |
 | 一=una/one 个 人 每 天 要=deber/should 喝 一=un/a 升2 半=medio/half 水 。 | Una persona debe tomar litro y medio de agua al día. | A person should drink a liter and a half of water a day. |

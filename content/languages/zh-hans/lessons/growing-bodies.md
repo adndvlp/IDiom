@@ -59,7 +59,7 @@ review:
 | 打针 的 时候 ， 孩子 没 哭 ， 爸爸 哭 了 。 | Cuando lo inyectaron, el niño no lloró: lloró el papá. | The child didn’t cry when he got the shot. His dad did. |
 | 少儿 图书馆 里=en/in ， 椅子 都 很 小 。 | En la biblioteca infantil todas las sillas son chiquitas. | In the children’s library, all the chairs are tiny. |
 | 数学 是=es/is 我 最 怕 的 一=un/a 科=materia/subject 。 | Matemáticas es la materia que más me asusta. | Math is the subject I’m most afraid of. |
-| 奶奶 眼睛 不 好=bien/well ， 请 我 帮 她 穿 针 。 | La abuela ya no ve bien y me pide que le enhebre la aguja. | Grandma’s eyes aren’t good, so she asks me to thread the needle. |
+| 奶奶 眼睛 不 好=bien/well ， 请 我 帮 她 穿 [针/科/益处] 。 | La abuela ya no ve bien y me pide que le enhebre la aguja. | Grandma’s eyes aren’t good, so she asks me to thread the needle. |
 | “ 您 看=consultar/see 哪=cuál/which 一=un/a 科 ？”“ 我 找 厕所 。” | «¿A qué especialidad viene?». «Busco el baño». | “Which department are you here for?” “I’m looking for the bathroom.” |
 | 这 家=unidad/unit 医院 只有=solo/only 儿科 ， 大人 不 能=puede/can 看病 。 | Este hospital es solo de pediatría: no atienden adultos. | This hospital only has pediatrics. They don’t see adults. |
 
@@ -124,7 +124,7 @@ review:
 | --- | --- | --- |
 | 这 条=prenda/pair 裤子 太 肥 了 ， 能=puede/can 装·下=caber/fit 两 个 我 。 | Este pantalón me queda enorme: quepo dos veces. | These pants are so baggy I could fit in them twice. |
 | 他 不 爱=gustar/like 吃 肥 肉 ， 都 夹·给=a/to 了=completado/completed 狗 。 | No le gusta la grasa de la carne: se la pasa toda al perro. | He doesn’t like fatty meat, so it all goes to the dog. |
-| 儿童 肥胖 已经 成为 一=un/a 个 严重 的 问题=problema/problem 。 | La obesidad infantil ya es un problema serio. | Childhood obesity has become a serious problem. |
+| 儿童 [肥胖/近视/适度] 已经 成为 一=un/a 个 严重 的 问题=problema/problem 。 | La obesidad infantil ya es un problema serio. | Childhood obesity has become a serious problem. |
 | 房东 的 猫 又=además/also 肥=gordo/fat 又=además/also 懒 ， 谁 也=ni/even 搬 不 动=poder_mover/budge 它 。 | El gato de la casera es gordo y flojo: no hay quien lo mueva. | The landlady’s cat is fat and lazy, and nobody can budge it. |
 | 肥胖 会=futuro/will 增加 患 心脏 病 的 风险 。 | La obesidad aumenta el riesgo de enfermedades del corazón. | Obesity raises the risk of heart disease. |
 

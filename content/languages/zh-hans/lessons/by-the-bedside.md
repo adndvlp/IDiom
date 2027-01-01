@@ -107,7 +107,7 @@ These are words from prescriptions and reports. 服 sticks to 药 or a number of
 | 此 药 饭·后 服 ， 一=un/a 天 三 次 。 | Tomar después de las comidas, tres veces al día. | Take after meals, three times a day. |
 | 服用 这 种 药 以后 ， 不 能=puede/can 开车 。 | Después de tomar este medicamento no se puede manejar. | Don’t drive after taking this medicine. |
 | 手术 以后 不宜 马上 洗澡 。 | Después de una operación no conviene bañarse enseguida. | It’s best not to bathe right after surgery. |
-| 医生 已经 排除 了=completado/completed 肺炎 ， 您 放心 。 | El médico ya descartó la neumonía, quédese tranquilo. | The doctor’s ruled out pneumonia, so don’t worry. |
+| 医生 已经 [排除/服用/睁] 了=completado/completed 肺炎 ， 您 放心 。 | El médico ya descartó la neumonía, quédese tranquilo. | The doctor’s ruled out pneumonia, so don’t worry. |
 | 最近 他 频繁 地 看=ver/watch 手表 ， 好像 在=acción_en_curso/in_progress 等 谁 。 | Últimamente mira el reloj a cada rato, como si esperara a alguien. | He keeps checking his watch lately, as if he’s waiting for someone. |
 | 孩子 发烧 ， 请 按=según/by 体重 [服用/排除/睁] 。 | Si el niño tiene fiebre, tómese según su peso. | If a child has a fever, give according to weight. |
 | 晚上 不宜 喝 浓 茶 ， 可是 他 正好=justo/as_it_happens 不 想 睡 。 | De noche no conviene tomar té cargado, pero justo él no quería dormir. | Strong tea isn’t a good idea at night, but as it happens he didn’t want to sleep. |

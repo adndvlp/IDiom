@@ -130,7 +130,7 @@ Watch who does what: the sick person 传染给 someone, and that person 感染�
 
 | text | es | en |
 | --- | --- | --- |
-| 大 雪 封 了=completado/completed 山 ， 游客 被迫 在=en/at 村 里=en/in 过年 。 | La nieve cerró la montaña, y los turistas tuvieron que pasar el Año Nuevo en el pueblo. | Snow closed off the mountain, and the tourists had to spend New Year in the village. |
+| 大 雪 [封/害/患] 了=completado/completed 山 ， 游客 被迫 在=en/at 村 里=en/in 过年 。 | La nieve cerró la montaña, y los turistas tuvieron que pasar el Año Nuevo en el pueblo. | Snow closed off the mountain, and the tourists had to spend New Year in the village. |
 | 学校 停 课 ， 家长 为此 吵=pelear/argue 了=completado/completed 一=un/a 个 星期 。 | La escuela suspendió clases, y los padres discutieron por eso toda la semana. | The school canceled classes, and the parents argued about it for a week. |
 | 雪 覆盖 了=completado/completed 整个 院子 ， 乌龟 还=todavía/still 以为 天 亮=encenderse/light_up 了 。 | La nieve cubrió todo el patio, y la tortuga creyó que ya había amanecido. | Snow covered the whole courtyard, and the turtle thought it was morning. |
 | 专家 对=en/in 病毒 的 变化 表示 担忧 。 | Los expertos dicen estar preocupados por los cambios del virus. | Experts have expressed concern about the changes in the virus. |

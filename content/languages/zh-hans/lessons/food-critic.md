@@ -125,7 +125,7 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 有机 蔬菜 贵 ， 是=es/is 因为 产量 低 。 | La verdura orgánica es cara porque rinde menos. | Organic vegetables are expensive because yields are lower. |
+| [有机/专用/混合] 蔬菜 贵 ， 是=es/is 因为 产量 低 。 | La verdura orgánica es cara porque rinde menos. | Organic vegetables are expensive because yields are lower. |
 | 我 对=a/to 牛奶 制品 过敏 ， 连 冰激凌 也=ni/even 不 能=puede/can 吃 。 | Soy alérgico a los lácteos, ni helado puedo comer. | I’m allergic to dairy. I can’t even eat ice cream. |
 | 天然 的 不 一定=seguro/necessarily 安全 ， 有的 花2 就=entonces/then 有=hay/there_is 毒 。 | Lo natural no siempre es seguro: hay flores venenosas. | Natural doesn’t always mean safe. Some flowers are poisonous. |
 | 这 条 河 里=en/in 的 水 是=es/is 天然 的 镜子 。 | El agua de este río es un espejo natural. | The water in this river is a natural mirror. |
@@ -149,7 +149,7 @@ review:
 | --- | --- | --- |
 | 请问 ， 几 位 用餐 ？ | Buenas, ¿cuántos van a comer? | Hello, how many for dinner? |
 | 这 是=es/is 客人 专用 的 杯子 ， 家 里=en/in 人=gente/people 只2 能=puede/can 看 。 | Estas tazas son solo para visitas: la familia puede mirarlas. | These cups are for guests only. The family may look at them. |
-| 用餐 时间 是=es/is 十·二 点 到=a/to 两 点 。 | Se sirve la comida de doce a dos. | Lunch is served from twelve to two. |
+| [用餐/品尝/搭配] 时间 是=es/is 十·二 点 到=a/to 两 点 。 | Se sirve la comida de doce a dos. | Lunch is served from twelve to two. |
 | ~ 这 把=unidad/unit 椅子 是=es/is 猫 专用 的=énfasis/emphasis 。 | Esta silla es solo para el gato. | This chair is for the cat only. |
 
 ## dialogue nine-points

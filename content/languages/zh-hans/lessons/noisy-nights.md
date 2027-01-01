@@ -105,7 +105,7 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 服务=servicio/service·员=empleada/staff 不耐烦 地 看=ver/watch·了=completado/completed 一 眼 手表 。 | El mesero miró el reloj con impaciencia. | The waiter glanced at his watch impatiently. |
+| 服务=servicio/service·员=empleado/staff 不耐烦 地 看=ver/watch·了=completado/completed 一 眼 手表 。 | El mesero miró el reloj con impaciencia. | The waiter glanced at his watch impatiently. |
 | 妈妈 规定 ， 吃 饭 的 时候 [不许/不至于/不耐烦] 看=mirar/look_at 手机 。 | Mamá tiene una regla: en la mesa no se ve el celular. | Mom’s rule is no phones at the table. |
 | 不 就=solo/only 是=es/is 一=un/a 个 杯子 吗 ？ 不至于 哭 吧 。 | ¡Si solo es una taza! No es para llorar. | It’s only a cup. It’s not worth crying over. |
 | 得了=basta/enough ， 别 吵=pelear/argue 了=ya/anymore ， 把 票 给=a/to 我 ， 我 去 换 。 | Ya, dejen de pelear. Denme los boletos y voy a cambiarlos. | That’s enough, stop arguing. Give me the tickets and I’ll go change them. |

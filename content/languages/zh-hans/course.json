@@ -235,7 +235,9 @@
         {"id": "from-the-kitchen", "label": {"es": "De la cocina", "en": "From the kitchen"},
           "lessons": ["home-cooking", "food-safety", "food-critic", "festival-food", "banquet-manners"]},
         {"id": "body-and-mind", "label": {"es": "Cuerpo y mente", "en": "Body and mind"},
-          "lessons": ["inside-the-body", "going-viral", "by-the-bedside", "letting-go", "a-city-for-all", "growing-bodies"]}
+          "lessons": ["inside-the-body", "going-viral", "by-the-bedside", "letting-go", "a-city-for-all", "growing-bodies"]},
+        {"id": "learning-never-ends", "label": {"es": "Aprender no termina", "en": "Never stop learning"},
+          "lessons": ["choosing-a-path", "doctoral-student", "teaching-chinese", "study-methods", "after-class"]}
       ]
     },
     {

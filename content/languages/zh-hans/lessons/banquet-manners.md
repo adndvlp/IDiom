@@ -63,7 +63,7 @@ At a 宴会 every chair belongs to someone: the seat facing the door is for the 
 | 奶奶 用=con/with 最 好=bueno/good 的 茶 招待 客人 。 | La abuela recibe a las visitas con su mejor té. | Grandma serves her guests her best tea. |
 | 众人 都 等·着 他 说话 ， 他 却 忘·了=completado/completed 词 。 | Todos esperaban que hablara, y a él se le olvidó qué decir. | Everyone was waiting for him to speak, but he’d forgotten his lines. |
 | 见=ver/see·到=lograr/manage 长辈 ， 应该 先 打招呼 。 | Cuando ves a una persona mayor, debes saludar primero. | When you see an elder, you should be the first to say hello. |
-| 公司 在=en/in 年底 举行 宴会 ， 老板=jefe/boss 自己 当=ser/be 服务=servicio/service·员=empleada/staff 。 | A fin de año la empresa hizo un banquete, y el jefe sirvió las mesas. | The company held a banquet at the end of the year, and the boss waited on the tables himself. |
+| 公司 在=en/in 年底 举行 宴会 ， 老板=jefe/boss 自己 当=ser/be 服务=servicio/service·员=empleado/staff 。 | A fin de año la empresa hizo un banquete, y el jefe sirvió las mesas. | The company held a banquet at the end of the year, and the boss waited on the tables himself. |
 | 谢谢 你们 的 热情 招待 ， 下=próximo/next 次 来 我=mi/my 家=casa/home ！ | Gracias por recibirnos tan bien. ¡La próxima, en mi casa! | Thank you for looking after us so well. Next time, come to ours! |
 | 众人 一·看 ， 蛋糕 已经 被 猫 吃·了=completado/completed 一半 。 | Cuando todos voltearon, el gato ya se había comido medio pastel. | When everyone looked, the cat had already eaten half the cake. |
 
@@ -110,7 +110,7 @@ At a 宴会 every chair belongs to someone: the seat facing the door is for the 
 | 他 请客 从来=nunca/never 不 小气 ， 可是 从来=nunca/never 不 洗 碗 。 | Cuando invita nunca es tacaño, pero jamás lava los platos. | He’s never stingy when he’s treating people, but he never does the dishes. |
 | 今天 玩=divertirse/have_fun 得 真 痛快 ， 明天 再=ya_luego/then 上班 吧 。 | Hoy nos divertimos de lo lindo. Mañana será otro día de trabajo. | We had a great time today. Work can wait till tomorrow. |
 | 她 痛快 地 答应 了 ， 一=una/a 句 问题 也=ni/even 没有=no_haber/without 。 | Aceptó sin pensarlo y sin una sola pregunta. | She agreed right away, without a single question. |
-| 他 怕 丢 面子 ， 一直 说=decir/say 自己 会=sabe/can 开车 。 | Por no quedar mal, siempre dice que sabe manejar. | Afraid of losing face, he keeps saying he can drive. |
+| 他 怕 丢 [面子/场面/气氛] ， 一直 说=decir/say 自己 会=sabe/can 开车 。 | Por no quedar mal, siempre dice que sabe manejar. | Afraid of losing face, he keeps saying he can drive. |
 | 让=hacer_que/make 我 在=en/at 你们 两 个 中间=entre/between 选 ， 太 为难 我 了 。 | Hacerme elegir entre ustedes dos es ponerme en un aprieto. | Asking me to choose between you two isn’t fair to me. |
 
 ## rule at-the-round-table
@@ -128,7 +128,7 @@ At a 宴会 every chair belongs to someone: the seat facing the door is for the 
 
 | text | es | en |
 | --- | --- | --- |
-| 妈妈 给=para/for 每 个 人=personas/people 盛 了=completado/completed 一=un/a 碗 汤 。 | Mi mamá le sirvió a cada quien un tazón de sopa. | Mom ladled out a bowl of soup for everyone. |
+| 妈妈 给=para/for 每 个 人=personas/people [盛/夹/吐] 了=completado/completed 一=un/a 碗 汤 。 | Mi mamá le sirvió a cada quien un tazón de sopa. | Mom ladled out a bowl of soup for everyone. |
 | 奶奶 一直 给=a/to 我 夹 菜=comida/food ， 碗 里=en/in 像=como/like 一=un/a 座 小 山 。 | La abuela no dejaba de ponerme comida, y mi tazón parecía un cerrito. | Grandma kept putting food in my bowl until it looked like a little mountain. |
 | 刺 要=hay_que/have_to 吐·在=en/at 盘子 里=en/in ， 别 吐·在=en/at 桌子 上 。 | Las espinas se dejan en el plato, no en la mesa. | Spit the bones out on your plate, not on the table. |
 | 服务=servicio/service·员=empleado/staff ， 再=más/more 来=tráigame/bring_me 一 壶 茶 ！ | ¡Mesera, otra jarra de té! | Waitress, another pot of tea, please! |

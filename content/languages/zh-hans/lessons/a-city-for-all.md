@@ -106,7 +106,7 @@ Say 残疾人, with 人 at the end: a person first. 障碍 is what gets in the w
 | 她 借助 一=un/a 部=unidad/unit 手机 “ 看=vio/saw ” 见=ver/see 了=completado/completed 颜色 。 | Con ayuda de un celular «vio» los colores. | With the help of a phone, she “saw” colors. |
 | 每 辆 公共 汽车 都 配备 了=completado/completed 上下 轮椅 的 设备 。 | Todos los autobuses tienen equipo para subir y bajar sillas de ruedas. | Every bus is fitted with equipment for getting wheelchairs on and off. |
 | 机器 人=gente/people 只2 能=puede/can 辅助 医生 ， 不 能=puede/can 代替 医生 。 | Los robots pueden ayudar al médico, no reemplazarlo. | Robots can assist doctors, but they can’t replace them. |
-| 借助 字典 ， 他 读·完 了=completado/completed 第-一=primer/first 本 中文 小说 。 | Con un diccionario logró terminar su primera novela en chino. | With the help of a dictionary, he finished his first Chinese novel. |
+| [借助/配备/忽略] 字典 ， 他 读·完 了=completado/completed 第-一=primer/first 本 中文 小说 。 | Con un diccionario logró terminar su primera novela en chino. | With the help of a dictionary, he finished his first Chinese novel. |
 | ~ 大 楼 里=en/in 配备 了=completado/completed 两 名 护士 。 | En el edificio hay dos enfermeras asignadas. | Two nurses are assigned to the building. |
 | 这 种 辅助 工具 ， 能=puede/can 帮 老人 自己 穿 袜子 。 | Este aparato ayuda a los mayores a ponerse los calcetines solos. | This gadget helps older people put on their socks by themselves. |
 
@@ -150,7 +150,7 @@ Say 残疾人, with 人 at the end: a person first. 障碍 is what gets in the w
 | text | es | en |
 | --- | --- | --- |
 | 哥哥 喜欢 说=hablan/talk ， 弟弟 则 喜欢 听 。 | Al mayor le gusta hablar; al menor, en cambio, escuchar. | The older brother likes to talk, while the younger one likes to listen. |
-| 楼 上=arriba/upstairs 很 安静 ， 楼 下=abajo/downstairs 则 热闹 得 像 菜 市场 。 | Arriba hay silencio; abajo, en cambio, parece un mercado. | Upstairs it’s quiet, while downstairs it’s as noisy as a market. |
+| 楼 上=arriba/upstairs 很 安静 ， 楼 下=abajo/downstairs [则/才/再] 热闹 得 像 菜 市场 。 | Arriba hay silencio; abajo, en cambio, parece un mercado. | Upstairs it’s quiet, while downstairs it’s as noisy as a market. |
 | 北方 人=gente/people 早上 吃=come/eat 包子=bollos/buns ， 南方 人 则 喝 粥 。 | En el norte se desayunan bollos; en el sur, en cambio, atole de arroz. | In the north people eat steamed buns for breakfast, while in the south they have porridge. |
 
 ## dialogue the-ramp

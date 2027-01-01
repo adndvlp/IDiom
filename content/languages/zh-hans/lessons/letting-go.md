@@ -89,7 +89,7 @@ review:
 | 请 先 做 一=un/a 个 简单 的 自我 介绍 。 | Primero preséntese brevemente, por favor. | Please start with a brief introduction. |
 | 如果 有=hay/there_is 人=gente/people 说=decir/say 想=pensar_en/think_about 自杀 ， 别 让=pide_que/asks 他 一=un/a 个 人=personas/people 待·着 ， 马上 找 人=gente/people 帮忙 。 | Si alguien dice que piensa en el suicidio, no lo dejes solo y pide ayuda de inmediato. | If someone says they’re thinking about suicide, don’t leave them alone. Get help right away. |
 | 她 站2 在=en/in 镜子 跟前 ， 自我 安慰 了=completado/completed 一=un/a 番 。 | Se paró frente al espejo y se dio ánimos. | She stood in front of the mirror and gave herself a pep talk. |
-| 倾听 病人 的 感受 ， 也 是=es/is 治疗 。 | Escuchar lo que siente el paciente también es curar. | Listening to how patients feel is part of treating them. |
+| [倾听/释放/摆脱] 病人 的 感受 ， 也 是=es/is 治疗 。 | Escuchar lo que siente el paciente también es curar. | Listening to how patients feel is part of treating them. |
 
 ## rule stiff-as-a-board
 
@@ -136,7 +136,7 @@ These are the complaints of anyone who lives at a screen. 颈椎 are the bones i
 | 与 其=esa_persona/that_person 到处 找 减压 的 办法 ， 不如=mejor/better_to 早 一点儿 睡觉 。 | En vez de buscar mil formas de relajarte, mejor duérmete temprano. | Instead of trying everything to relieve stress, just go to bed earlier. |
 | 奶奶 给=a/to 爷爷 按摩 肩膀 ， 爷爷 给=a/to 奶奶 唱 戏 。 | La abuela le da masaje en los hombros al abuelo, y él le canta ópera. | Grandma massages Grandpa’s shoulders, and Grandpa sings opera to her. |
 | 爬 山 对=a/to 身心 都 有=tiene/has 好处 。 | Subir montañas les hace bien al cuerpo y a la mente. | Hiking is good for body and mind. |
-| 说=decir/say 清楚=con_claridad/clearly 了 ， 误会=malentendido/misunderstanding 就=entonces/then 消除 了 。 | Se aclararon las cosas y se acabó el malentendido. | Once they’d talked it through, the misunderstanding was gone. |
+| 说=decir/say 清楚=con_claridad/clearly 了 ， 误会=malentendido/misunderstanding 就=entonces/then [消除/按摩/扭] 了 。 | Se aclararon las cosas y se acabó el malentendido. | Once they’d talked it through, the misunderstanding was gone. |
 | ~ 按摩 了=completado/completed 半=medio/half 个 小时 ， 他 睡·着2=dormido/asleep 了 。 | Después de media hora de masaje se quedó dormido. | After half an hour of massage, he fell asleep. |
 | 他 想 摆脱 这 只 小 狗 ， 可是 小 狗 已经 爱·上=quedar_prendado/fall_for 了=completado/completed 他 。 | Quería deshacerse del perrito, pero el perrito ya se había enamorado de él. | He wanted to get rid of the puppy, but the puppy had already fallen in love with him. |
 
