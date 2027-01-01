@@ -247,7 +247,9 @@
         {"id": "money-moves", "label": {"es": "El dinero se mueve", "en": "Money on the move"},
           "lessons": ["bank-loan", "stock-market", "consumer-rights", "shopping-spree", "foreign-trade", "hard-times"]},
         {"id": "far-from-home", "label": {"es": "Lejos de casa", "en": "Far from home"},
-          "lessons": ["customs-check", "lost-in-the-hills", "holiday-traffic", "slow-boat", "tourist-trail"]}
+          "lessons": ["customs-check", "lost-in-the-hills", "holiday-traffic", "slow-boat", "tourist-trail"]},
+        {"id": "this-planet", "label": {"es": "Este planeta", "en": "This planet"},
+          "lessons": ["poles-and-oceans", "high-plateau", "wild-weather", "buried-treasure", "survival-instinct", "from-the-soil"]}
       ]
     },
     {
@@ -310,7 +312,8 @@
     "pupil": {"es": "Un alumno", "en": "A pupil"},
     "buyer": {"es": "La compradora", "en": "The buyer"},
     "xiaobei": {"es": "Xiaobei", "en": "Xiaobei"},
-    "zhouping": {"es": "Zhou Ping", "en": "Zhou Ping"}
+    "zhouping": {"es": "Zhou Ping", "en": "Zhou Ping"},
+    "guide": {"es": "Guía", "en": "Guide"}
   },
   "retired": [
     {"id": "hello-world-overview", "groupId": "hello-world", "replacedBy": "hello"},
