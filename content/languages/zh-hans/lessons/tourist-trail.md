@@ -64,6 +64,7 @@ review:
 | 最 迷人 的 景观 是=es/is 下班 后 的 城市 。 | No hay vista más encantadora que la ciudad a la hora de la salida. | There’s no more charming sight than the city after work. |
 | 雨 后 的 小 城 格外 迷人 ， 鞋·子 格外 脏 。 | Después de la lluvia, el pueblito se ve más encantador que nunca, y los zapatos más sucios que nunca. | The little town’s especially charming after the rain, and my shoes are especially dirty. |
 | 这 个 [古迹/环/周边] 修·了=completado/completed 三·十 年 ， 现在 看=parecer/seem 起来=al/when 很 新 。 | Llevan treinta años restaurando este monumento, y ahora parece nuevo. | They’ve been restoring this historic site for thirty years. Now it looks brand new. |
+| 观光 第-一=primer/first 天 ， 我们 看·了=completado/completed 五 处 名胜 和 两·万 个 人 的 背2 。 | El primer día de turismo vimos cinco lugares famosos y veinte mil espaldas. | On our first day of sightseeing we saw five famous sights and twenty thousand backs. |
 
 ## rule snap-and-go
 
@@ -106,6 +107,7 @@ A guide 讲解, explains the stones; a commentator 解说, tells you the match. 
 | 我 说=decir/say·过 不止 一=un/a 次 ， 猫 不 能=puede/can 坐=sentarse/sit·在=en/at 桌子 上 。 | Lo he dicho más de una vez: el gato no va sobre la mesa. | I’ve said it more than once: no cats on the dinner table. |
 | 这个 故事 不止 一=un/a 个 结果=al_final/in_the_end ， 我们 投票 吧 。 | Este cuento tiene más de un final: votemos. | This story has more than one ending. Let’s vote. |
 | 来 参观 的 [不止/当天/迷人] 是=es/is 学生 ， 还 有=hay/there_is 他们=su/their 的 奶奶 。 | No solo vinieron los estudiantes, también sus abuelas. | It wasn’t only students who came. Their grandmothers did too. |
+| 他 给=para/for 周边 的 老人 免费 解说 ， 其实 是=es/is 想=quiere/wants_to 有=hay/there_is 人=gente/people 听 。 | Les hace recorridos gratis a los ancianos de los alrededores; en realidad quiere que alguien lo escuche. | He gives free tours for the old people in the area. Really, he just wants somebody to listen. |
 
 ## rule off-the-path
 
@@ -127,6 +129,8 @@ When downtown’s full, there’s always the surrounding area, the 周边, and a
 | 我们 骑 车 环 湖 一=un/a 周 ， 又 回·到=hasta/to 了=completado/completed 那 家=unidad/unit 甜 点 店 。 | Le dimos la vuelta al lago en bici y acabamos otra vez en la misma pastelería. | We cycled all the way round the lake and ended up back at the same dessert shop. |
 | 城市 周边 的 小 村·子 ， 比 城市 更 有=tiene/has 故事 。 | Los pueblitos de los alrededores tienen más historias que la ciudad. | The little villages around the city have more stories than the city does. |
 | 当天 的 票 卖·完 了 ， 明天 的 也 卖·完 了 ， 后天 的 不 卖 。 | Los boletos de hoy se acabaron, los de mañana también, y los de pasado no se venden. | Today’s tickets are sold out, and so are tomorrow’s. The day after’s aren’t for sale. |
+| 民宿 的 景观 很 好=bueno/good ， 洗漱 的 时候 能=puede/can 看见 山 。 | La casa de huéspedes tiene una vista preciosa: te lavas la cara viendo la montaña. | The guesthouse has a wonderful view. You can see the mountains while you’re brushing your teeth. |
+| 有=hay/there_is 一=un/a 条 小 路 环·着 湖 ， 走 一=un/a 圈=vuelta/lap ， 正好=justo/exactly 吵=pelear/argue·完 一=un/a 次 架 。 | Un sendero rodea el lago. Una vuelta dura justo lo que una pelea. | There’s a path around the lake. One lap is exactly long enough for an argument. |
 | ~ 我们 当天 就=entonces/then 能=puede/can 回来 。 | Podemos volver el mismo día. | We can be back the same day. |
 
 ## rule drifting

@@ -65,6 +65,7 @@ The river from the inside: on top the 水面, where things 浮; below it the 水
 | 三 条 小 河 流入 这 个 湖 ， 一=un/a 条 也 没 问·过 湖 愿 不 愿意 。 | En este lago desembocan tres ríos, y ninguno le preguntó si quería. | Three rivers flow into this lake, and not one of them ever asked if it minded. |
 | 水库 的 下面=debajo/below ， 有=hay/there_is 一=un/a 个 老 村·子 ， 也 有=hay/there_is 它=su/its 的 学校 。 | Debajo del embalse hay un pueblo viejo, con todo y escuela. | Under the reservoir there’s an old village, with its school and all. |
 | 油 会=futuro/will [浮/流入/泼] 在=en/at 水 上=en/on ， 秘密 也 一样 。 | El aceite siempre flota en el agua, y los secretos también. | Oil floats on water. So do secrets. |
+| 往年 这里 的 水流 很 急=rápido/fast ， 今年 鸭子 能=puede/can 站2·着 过2=cruzar/cross 河 。 | Otros años aquí la corriente era fuerte; este año los patos cruzan de pie. | In other years the current here was fast. This year the ducks can wade across. |
 
 ## rule keeping-it-clean
 
@@ -87,6 +88,8 @@ The river from the inside: on top the 水面, where things 浮; below it the 水
 | 污水 处理 厂 的 工人 说=decir/say ：“ 你们 冲2 下去 的 ， 我们 都 认识 。” | Los de la planta de tratamiento dicen: «Todo lo que ustedes tiran por el baño, nosotros lo conocemos». | The workers at the sewage plant say, “Whatever you flush down, we’ve met it.” |
 | 她 维护 妹妹 ， 就=entonces/then 像=como/like 猫 维护 自己=propio/own 的 箱子 。 | Defiende a su hermana como un gato su caja. | She defends her little sister the way a cat defends its box. |
 | 保持 厕所 [清洁/往年/水流] ， 从 站2 近 一 点 开始 。 | Mantener limpio el baño empieza por acercarse un poco más. | Keeping the restroom clean starts with standing a little closer. |
+| 维护 公园 的 清洁 ， 最 难 的 季节 是=es/is 秋天 。 | Para mantener limpio el parque, la estación más difícil es el otoño. | When it comes to keeping the park clean, the hardest season is autumn. |
+| 左边 是=es/is 饮用水 ， 右边 是=es/is 给=para/for 马 喝 的 ， 他 喝·了=completado/completed 右边 的=énfasis/emphasis 。 | A la izquierda, agua potable; a la derecha, la de los caballos. Él bebió de la derecha. | Drinking water on the left, water for the horses on the right. He drank from the right. |
 
 ## rule early-at-the-river
 

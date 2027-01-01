@@ -62,6 +62,7 @@ review:
 | 档案 里=en/in 写·着 我 一 米 八 ， 那 天 我 穿·了=completado/completed 厚 鞋 。 | En mi expediente dice que mido uno ochenta; ese día traía zapatos gruesos. | My file says I’m one meter eighty. I had thick shoes on that day. |
 | 要=hay_que/have_to 查询 结果 ， 请 出示 身份证 ， 也 请 出示 耐心 。 | Para consultar el resultado, presente su identificación. Y su paciencia. | To look up your result, please show your ID. And your patience. |
 | 妈妈 负责 家庭 [事务/窗口/档案] ， 爸爸 负责 说=decir/say “ 好 ”。 | Mamá se encarga de los asuntos de la casa, y papá, de decir que sí. | Mom’s in charge of family affairs. Dad’s in charge of saying yes. |
+| 网上 可以 查询 ： 你 前面 还=todavía/still 有=hay/there_is 四·十 位 公民 。 | Se puede consultar en línea: tiene usted por delante a cuarenta ciudadanos. | You can check online: there are forty citizens ahead of you. |
 
 ## rule again-and-again
 
@@ -83,6 +84,7 @@ review:
 | 看=ver/see·到=lograr/manage 这 种 情形 ， 连 最 爱=gustar/like 说话 的 舅舅 都=hasta/even 不 说话 了=ya/anymore 。 | Ante semejante situación, hasta mi tío, que no para de hablar, se quedó callado. | Seeing that, even my uncle, who never stops talking, went quiet. |
 | 现在 不 拍照 ， 日后 你 会=futuro/will 忘·了=completado/completed 他 小时候 多=más/more 可爱 。 | Si no le tomas fotos ahora, más adelante olvidarás lo lindo que era de chico. | If you don’t take pictures now, someday you’ll forget how cute he was as a kid. |
 | 航班 [一再/日后/相应] 推迟=retrasar/delay ， 大家 已经 知道 了=completado/completed 彼此 孩子 的 名字 。 | El vuelo se retrasó una y otra vez; ya todos sabíamos cómo se llamaban los hijos de los demás. | The flight was delayed again and again. By then we all knew the names of each other’s children. |
+| 遇到 这 种 情形 ， 先 别 说话 ， 日后 再=luego/then 解释 。 | En una situación así, primero no digas nada; ya lo explicarás más adelante. | In a situation like this, say nothing for now. You can explain later on. |
 
 ## rule who-it-is-for
 
@@ -103,6 +105,8 @@ Here are three ways of saying “people.” 公民 is the citizen, with rights a
 | 每 个 公民 都 有=tiene/has 权利 提问 ， 也 有=tiene/has 权利 听 不 懂 回答=respuesta/answer 。 | Todo ciudadano tiene derecho a preguntar, y también a no entender la respuesta. | Every citizen has the right to ask questions, and the right not to understand the answers. |
 | 城镇 的 灯 越来越 多=más/more ， 星星 越来越 不 好=bueno/good 找 。 | En las ciudades y pueblos hay cada vez más luces, y cuesta más encontrar estrellas. | There are more and more lights in our cities and towns, and the stars are getting harder to find. |
 | 民众 最 关心 的 问题=problema/problem 有=hay/there_is 三 个 ： 房价 、 学校 和 今天 吃 什么 。 | A la gente le preocupan sobre todo tres cosas: la vivienda, la escuela y qué se come hoy. | There are three things the public cares about most: housing prices, schools, and what’s for dinner. |
+| 城镇 的 事务 中心 给=a/to 排队 的 群众 发放 小 椅子 ， 大家 说=decir/say 这 个 办法 最 切实 。 | El centro de trámites del pueblo reparte banquitos a la gente que hace fila. Todos dicen que es la medida más efectiva. | The town service center gives out little chairs to the people waiting in line. Everyone says it’s the most practical measure yet. |
+| 民众 的 意见 有=tiene/has 三·千 条 ， 两·千 条 是=es/is 关于 停车 的=énfasis/emphasis 。 | La gente envió tres mil opiniones; dos mil eran sobre el estacionamiento. | The public sent in three thousand comments. Two thousand were about parking. |
 
 ## rule making-it-easier
 
@@ -125,6 +129,9 @@ This is the language of official notices. 推行 is putting a measure into pract
 | 我 写 信 问·了=completado/completed 三 个 问题 ， 答复 是=es/is ：“ 谢谢 您=su/your 的 关心=interés/concern 。” | Escribí con tres preguntas, y la respuesta fue: «Gracias por su interés». | I wrote in with three questions. The reply was, “Thank you for your interest.” |
 | 要=hay_que/have_to 切实 解决 问题=problema/problem ， 第-一=primer/first 步 是=es/is [承认/发放/推行] 有=tiene/has 问题=problema/problem 。 | Para resolver de veras un problema, lo primero es admitir que existe. | If you really want to solve a problem, the first step is to admit there is one. |
 | 年龄 不同 ， 价格 也 相应 不同 ， 所以 爷爷 最 喜欢 买 票 。 | El precio cambia según la edad, y por eso al abuelo le encanta comprar boletos. | Ticket prices vary with age, which is why Grandpa loves buying tickets. |
+| 手续 简化 以后 ， 表格 从 九 张2 变成 了=completado/completed 十 张2 。 | Después de simplificar el trámite, los formularios pasaron de nueve a diez. | Once the procedure had been simplified, the number of forms went from nine to ten. |
+| 推行 不 用=con/with 纸 的 办公 以后 ， 通知=aviso/notice 都 打印 出来 ， 放·在=en/at 桌子 上 。 | Desde que se puso en práctica la oficina sin papel, todos los avisos se imprimen y se dejan en la mesa. | Since the paperless office was introduced, all notices are printed out and left on the desk. |
+| 他 在=en/at 家=casa/home 待2 了=completado/completed 三 天=días/days ， 冰箱 也 相应 地 空 了 。 | Se quedó tres días en casa, y el refrigerador, en consecuencia, se vació. | He stayed at home for three days, and the fridge emptied accordingly. |
 | ~ 请 给=a/to 我=mí/me 一=un/a 个 明确 的 答复 。 | Deme una respuesta clara, por favor. | Please give me a clear answer. |
 
 ## dialogue are-you-old

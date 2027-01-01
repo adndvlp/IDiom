@@ -63,6 +63,9 @@ review:
 | 风力 七 级=grado/force ， 帽子 店 的 生意 特别 好=bueno/good 。 | Con viento de fuerza siete, la sombrerería vendió muchísimo. | With a force seven wind, the hat shop did very good business. |
 | 咖啡 是=es/is 程序=programa/program·员=empleado/staff 的 主要 [燃料/风力/煤] 。 | El café es el principal combustible de los programadores. | Coffee is a programmer’s main fuel. |
 | 孩子 是=es/is 一=un/a 种 [能源/煤/燃料] ， 可惜 还=todavía/still 没有=no_hay/there_isn’t 人=gente/people 会=futuro/will 储存 。 | Los niños son una fuente de energía; lástima que todavía nadie sepa almacenarla. | Children are a source of energy. It’s a shame nobody’s learned how to store it yet. |
+| 风力 发电 不用 燃料 ， 只2 用 风 的 坏=malo/bad 脾气 。 | Generar luz con el viento no gasta combustible, solo el mal genio del viento. | Wind power doesn’t use fuel. It just uses the wind’s bad temper. |
+| 新能源 车 很 安静 ， 启动 的 时候 只2 有=hay/there_is 猫 知道 。 | Los coches de energías nuevas son tan silenciosos que cuando arrancan solo se entera el gato. | Electric cars are so quiet that only the cat knows when they start. |
+| 奶奶 的 能源 是=es/is 茶 ， 动力=motivación/motivation 是=es/is 孙子 。 | La energía de la abuela es el té, y su motivación, el nieto. | Grandma’s energy source is tea, and her motivation is her grandson. |
 
 ## rule keeping-it-running
 
@@ -85,6 +88,9 @@ You 启动 it, start it up; if all goes well it 运行; and somebody 监测 it o
 | 晚上 七 点 ， 千家万户 的 锅 同时 响 了=completado/completed 起来=empezar/start 。 | A las siete de la noche, las ollas de miles de hogares empezaron a sonar al mismo tiempo. | At seven in the evening, pots in countless homes started clattering at once. |
 | 手表 监测 他=su/his 的 睡眠 ， 发现 他 主要=sobre_todo/mainly 在=en/at 开会 的 时候 睡 。 | El reloj monitorea su sueño, y descubrió que duerme sobre todo en las juntas. | His watch monitors his sleep, and it found that he mostly sleeps in meetings. |
 | 大 雪 过后 ， [电力/动力/监测] 恢复=volver/come_back 了 ， 邻居 们 反而 不 想=quiero/want_to 回 家=casa/home 。 | Después de la nevada volvió la luz, y los vecinos ya no querían irse a su casa. | After the blizzard the power came back on, and now the neighbors didn’t want to go home. |
+| 邻居 们 最 近 在=está/is 做 一=un/a 个 新兴 的 工作=trabajo/work ： 监测 别人 家=casa/home 的 垃圾 。 | Últimamente los vecinos se dedican a un oficio emergente: monitorear la basura ajena. | The neighbors have taken up an emerging profession lately: monitoring other people’s trash. |
+| 电 能=puede/can 送=entregar/deliver·到=hasta/to 千家万户 ， 水 能=puede/can 再生 ， 耐心 还=todavía/still 没有 办法 。 | La luz llega a miles de hogares, el agua se regenera, pero con la paciencia todavía no hay manera. | Electricity reaches thousands of homes, and water’s renewable. Patience, they’re still working on. |
+| 这 台 冰箱 运行 了=completado/completed 三·十 年 ， 比 很 多=muchos/many 爱情 持久 。 | Este refrigerador lleva treinta años funcionando: ha durado más que muchos amores. | This fridge has been running for thirty years. It’s lasted longer than a lot of love stories. |
 
 ## rule built-to-last
 

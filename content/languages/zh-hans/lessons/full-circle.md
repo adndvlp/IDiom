@@ -65,6 +65,9 @@ Words for the end of the year. 回顾 is looking back calmly. 时光 is time wit
 | 他 说=decir/say 休息 片刻 ， 他 的 片刻 是=es/is 三 个 小时=horas/hours 。 | Dijo que iba a descansar un ratito. Sus ratitos son de tres horas. | He said he’d rest for a moment. His moments last three hours. |
 | 下雨 的 时候 ， 老 房子 仍旧 漏 水 ， 奶奶 依旧 说=decir/say 没关系 。 | Cuando llueve, la casa vieja sigue goteando, y mi abuela, como siempre, dice que no importa. | When it rains, the old house still leaks, and Grandma still says it doesn’t matter. |
 | 有些 菜 ， 吃 一辈子 也 吃 不 够 。 | Hay platillos que uno puede comer toda la vida sin cansarse. | There are some dishes you could eat your whole life and never have enough of. |
+| 他 一辈子 都 在=están/are 找 眼镜 ， 此刻 它 仍旧 在=en/at 头 上=en/on 。 | Lleva toda la vida buscando los lentes, y en este momento siguen en su cabeza. | He’s spent his whole life looking for his glasses. At this moment, they’re still on his head. |
+| 雪 盖·住=(firme)/(fully) 了=completado/completed 大地 ， 安静 了=completado/completed 片刻 ， 然后 学校 放假 了 。 | La nieve cubrió la tierra. Hubo un instante de silencio, y luego dieron vacaciones en la escuela. | Snow covered the land. There was a moment’s silence, and then school was canceled. |
+| 回顾 过去2 的 日记 ， 字 依旧 难看 ， 天气 写 得 最 清楚 。 | Repasando sus viejos diarios, la letra es tan fea como siempre; lo más claro es el clima. | Looking back through the old diaries, the handwriting’s as bad as ever. The clearest part is the weather. |
 
 ## rule under-the-moon
 
@@ -86,6 +89,9 @@ Words for the end of the year. 回顾 is looking back calmly. 时光 is time wit
 | 听说 今天 不用 打针 ， 孩子 露2·出=hacia_fuera/out 了=completado/completed [笑容/月光/时光] 。 | Al oír que hoy no había inyección, el niño dejó ver una sonrisa. | When he heard there’d be no shot today, a smile spread across the boy’s face. |
 | 家乡 很 遥远 ， 思念 很 近 ： 冰箱 里=en/in 有=hay/there_is 一=un/a 瓶 妈妈 做 的 辣椒 。 | El pueblo queda lejos; la nostalgia, cerca: en el refrigerador hay un frasco del chile que hace mamá. | Home is far away, but missing it is close by. There’s a jar of Mom’s chili in the fridge. |
 | 我 从 心底 感谢 发明 中午 睡觉 的 那 个 人=personas/people 。 | Le agradezco desde el fondo de mi corazón a quien inventó la siesta. | From the bottom of my heart, I thank whoever invented the nap. |
+| 思念 遥远 的 人=personas/people ， 就=entonces/then 给=a/to 身边 的 人=personas/people 多=más/more 做 一=un/a 碗 。 | Si extrañas a alguien que está lejos, sírvele un plato de más a quien tienes al lado. | If you’re missing someone far away, make an extra bowl for someone close by. |
+| 汤 很 清 ， 看=ver/see 得=poder/able_to 见=ver/see 碗 底 的 鱼 ， 鱼=pez/fish 也 看=mirar/look_at·着 我 。 | El caldo es tan claro que se ve el pez del fondo del plato; el pez también me ve. | The soup’s so clear that you can see the fish at the bottom of the bowl. The fish is looking at me too. |
+| 他 从=de/from 心底 觉得 ， 圆满 就是=es/is 锅 里=en/in 还=todavía/still 有=hay/there_is 一=un/a 碗 。 | En el fondo de su corazón, para él la felicidad completa es que quede otro plato en la olla. | Deep in his heart, he feels that perfect happiness is one more bowl left in the pot. |
 
 ## rule wishing-well
 
@@ -107,6 +113,7 @@ For a proper goodbye. 祝愿 is wishing something for someone else, and 心愿 i
 | 祝愿 你 一帆风顺 ， 也 祝愿 船 上=en/on 没有=no_tengo/don’t_have 洞 。 | Te deseo viento en popa, y que el barco no tenga agujeros. | I wish you smooth sailing, and a boat with no holes in it. |
 | 我们 俩 同行 ， 他 负责 地图 ， 我 负责 迷路 。 | Viajamos juntos: él se encarga del mapa, y yo, de perdernos. | We’re traveling together. He’s in charge of the map, and I’m in charge of getting lost. |
 | 这 是=es/is 奶奶 最 大 的 [心愿/月光/片刻] ： 全 家 坐=sentarse/sit·下=abajo/down 来 吃 一=un/a 顿 饭 ， 谁 也=ni/even 不 看=mirar/look_at 手机 。 | Este es el mayor deseo de la abuela: que toda la familia se siente a comer y nadie mire el celular. | This is Grandma’s dearest wish: for the whole family to sit down to a meal, with nobody looking at their phone. |
+| 跟 他 同行 三 天=días/days ， 我 听·完 了=completado/completed 他 所有 的 故事 。 | En tres días de viajar juntos escuché todas sus historias. | After three days of traveling with him, I’ve heard every story he has. |
 | ~ 祝愿 大家 一切 顺利 。 | Les deseo que todo les salga bien. | I hope everything goes well for all of you. |
 
 ## dialogue is-this-my-room

@@ -65,6 +65,8 @@ Continents end in 洲: 南美洲, 北美洲, 大洋洲. A pole is 极: 南极洲
 | 土豆 来自 南美洲 ， 现在 全 世界 都 说=decir/say 是=es/is 自己=propio/own 家=casa/home 的 。 | La papa viene de Sudamérica, y ahora todo el mundo dice que es suya. | Potatoes come from South America, and now everybody says they’re their own. |
 | 从 北美洲 打=llamar/call 来 的 电话=llamada/call ， 总 在=está/is 我们 睡觉 的 时候 响 。 | Las llamadas de Norteamérica siempre suenan cuando estamos dormidos. | Calls from North America always come when we’re asleep. |
 | 大洋洲 过2 新年 的 时候 ， 海 边 的 人=personas/people 都 穿·着 短裤 。 | En Oceanía, el Año Nuevo se pasa en la playa y en pantalón corto. | In Oceania, people see in the New Year on the beach in shorts. |
+| 南 极 和 北极 ， 两极 都=ni/even 不 适宜 穿 拖鞋 。 | Ni el Polo Sur ni el Polo Norte: ninguno de los dos polos es propicio para andar en chanclas. | The South Pole and the North Pole: neither pole is suitable for slippers. |
+| 他 去·过 南美洲 、 北美洲 和 大洋洲 ， 没 去·过 楼 下=abajo/downstairs 的 公园 。 | Conoce Sudamérica, Norteamérica y Oceanía, pero no el parque de abajo de su casa. | He’s been to South America, North America and Oceania. He’s never been to the park downstairs. |
 
 ## rule sea-and-shore
 
@@ -87,6 +89,8 @@ The sea in pieces: the 海岸 is where it ends; the 海面 is the part you see; 
 | 鲨鱼 不用 睡·在=en/at 床 上=en/on ， 所以 也=tampoco/either 没有 床单 要=hay_que/have_to 洗 。 | Los tiburones no duermen en cama, así que no tienen sábanas que lavar. | Sharks don’t sleep in beds, so they’ve no sheets to wash. |
 | 沿·着 海岸 走 ， 走·到=hasta/to 没有=no_haber/there_is_no 鞋 印=huella/print 的 地方 为止 。 | Camina por la costa hasta donde ya no haya huellas de zapatos. | Walk along the coast until there are no more shoe prints. |
 | 草 原 不 在=está/is 海 边 ， 可是 一样 [广阔/两极/海面] 。 | La pradera no está junto al mar, pero es igual de vasta. | The grassland’s nowhere near the sea, but it’s just as vast. |
+| 天气 炎热 ， 连 海面 上=en/on 的 鸟 都=hasta/even 在=están/are 找 影子 。 | Hace tanto calor que hasta las aves que vuelan sobre el mar buscan sombra. | It’s so hot that even the birds over the sea are looking for shade. |
+| 这 片 海域 很 广阔 ， 手机 信号 很 小 。 | Esta zona del mar es inmensa; la señal del celular, chiquita. | These waters are vast. The phone signal is tiny. |
 
 ## rule hot-and-cold
 

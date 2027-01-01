@@ -86,6 +86,8 @@ review:
 | 在=en/in 我们 这儿 ， 准时 的 公交车 极为 罕见 。 | Por aquí, un autobús puntual es algo sumamente raro. | Around here, a bus that’s on time is an extremely rare sight. |
 | 博物馆 丢 了=completado/completed 一=un/a 件 文物 ， 原来=resulta_que/it_turns_out 是=es/is 被 打扫 的 阿姨 擦 干净 了 ， 没=no_hay/there_isn’t 人=gente/people 认 出来 。 | Se perdió una pieza antigua del museo: la señora de la limpieza la había dejado tan limpia que nadie la reconoció. | The museum lost an artifact. It turned out the cleaning lady had got it so clean that nobody recognized it. |
 | 奶奶 的 锅 也 是=es/is 国宝 ， 谁 也 不许 用 。 | La olla de mi abuela también es tesoro nacional: nadie puede usarla. | Grandma’s pot is a national treasure too. Nobody’s allowed to use it. |
+| 这 个 碗 历经 三 次 搬家 ， 罕见 的 是=es/is ， 筷子 也 还=todavía/still 在=estar/be 。 | Este tazón ha pasado por tres mudanzas; lo insólito es que los palillos también siguen aquí. | This bowl has been through three moves. What’s unusual is that the chopsticks are still here too. |
+| 祖先 留下 的 文物 里=en/in 有=hay/there_is 一=un/a 封 信 ， 内容 是=es/is 让=pide_que/asks 人=gente/people 还=todavía/still 钱 。 | Entre las reliquias que dejaron los antepasados hay una carta: le pide a alguien que pague lo que debe. | Among the relics our ancestors left is a letter. It asks somebody to pay back some money. |
 
 ## rule before-and-after-us
 
@@ -105,6 +107,7 @@ review:
 | 古人 没有 手机 ， 就=entonces/then 写 诗 告诉 朋友 自己 喝·了=completado/completed 多少 酒 。 | Los antiguos no tenían celular: para contarles a sus amigos cuánto habían bebido, escribían poemas. | People in ancient times didn’t have phones, so they wrote poems to tell their friends how much they’d had to drink. |
 | 祖先 们 看=mirar/look_at·着 我 点2 外卖 ， 什么=nada/anything 也=ni/even 没 说=decir/say 。 | Mis antepasados me vieron pedir comida a domicilio y no dijeron nada. | My ancestors watched me order takeout and said nothing. |
 | 他 为2 [后代/古人/文物] 种2·了=completado/completed 一=un/a 棵 树 ， 后代 在=está/is 树 下=bajo/under 停=estacionar/park 自行车 。 | Plantó un árbol para sus descendientes, y los descendientes estacionan ahí la bicicleta. | He planted a tree for his descendants. His descendants park their bikes under it. |
+| 古人 也 抱怨 天气 ， 只是=solo_que/just 写 得 比 我们 好=mejor/better 。 | La gente de antes también se quejaba del clima, nada más que lo escribía mejor. | People in ancient times complained about the weather too. They just wrote it better. |
 | ~ 我们 都 是=es/is 他=su/his 的 后代 。 | Todos somos descendientes suyos. | We’re all his descendants. |
 
 ## rule putting-it-back-together

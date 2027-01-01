@@ -89,6 +89,8 @@ Two ways to raise a child. 严厉 raises its voice; 强迫 forces, and the child
 | 他 很 上进 ， 连 散步 都=hasta/even 要 比 昨天 快 。 | Siempre quiere superarse: hasta al pasear tiene que ir más rápido que ayer. | He’s always pushing himself. Even his walks have to be faster than yesterday’s. |
 | 爸爸 [强迫/引导/上进] 他 学·了=completado/completed 六 年 钢琴 ， 现在 他 一 听见 钢琴 就=entonces/then 头 疼 。 | Su papá lo obligó a estudiar piano seis años, y ahora nomás oye un piano y le duele la cabeza. | His dad forced him to take piano for six years, and now the sound of one gives him a headache. |
 | 妈妈 的 声音=voz/voice 忽然 严厉 起来=al/when ：“ 手机 给 我 。” | La voz de mamá se puso severa de golpe: «Dame el celular». | Mom’s voice suddenly turned stern. “Give me the phone.” |
+| 儿子 突然 很 上进 ， 妈妈 反思 了=completado/completed 一下 ： 他 一定 又 丢 了=completado/completed 什么 。 | De pronto al hijo le dio por superarse, y la mamá se puso a pensar: seguro volvió a perder algo. | Her son was suddenly keen to do better. Mom thought it over. He must have lost something again. |
+| 想 引导 孩子 正确 看待 输 赢 ， 大人 要=hay_que/have_to 先 学会 输 。 | Para enseñar a un niño a ver bien eso de ganar y perder, los adultos primero tienen que aprender a perder. | To guide children toward a healthy view of winning and losing, adults first have to learn how to lose. |
 | ~ 听话 的 孩子 不 一定=necesariamente/necessarily 快乐 。 | El niño obediente no siempre es feliz. | An obedient child isn’t necessarily a happy one. |
 
 ## rule words-that-land
@@ -137,6 +139,7 @@ They mostly come in pairs: 树立榜样, set an example; 在……心目中, in 
 | 学习 是=es/is 终身 的 事 ， 考试 不 是=es/is 。 | Aprender es cosa de toda la vida; los exámenes, no. | Learning is for life. Exams aren’t. |
 | 他=su/his 的 榜样 不 是=es/is 明星 ， 是=es/is 楼 下=abajo/downstairs 修 鞋 的 师傅 。 | Su modelo no es una estrella, sino el zapatero de abajo. | His role model isn’t a celebrity. It’s the man who repairs shoes downstairs. |
 | 那 次 夏令营 让=hacer_que/make 她 认识 了=completado/completed 终身 的 朋友 。 | En aquel campamento conoció a una amiga para toda la vida. | At that summer camp she met a lifelong friend. |
+| 爸爸 在=en/at 女儿 心目 中 树立 了=completado/completed 一=un/a 个 形象 ： 什么=nada/anything 都=todo/anything 敢 修 ， 什么=nada/anything 都=todo/anything 修 不 好=bueno/good 。 | Papá se ha hecho una imagen ante su hija: se anima a arreglarlo todo y no arregla nada. | Dad has built up an image in his daughter’s mind: a man who’ll try to fix anything, and can’t fix a thing. |
 
 ## rule rather-than
 

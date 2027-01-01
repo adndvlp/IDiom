@@ -65,6 +65,9 @@ The farming year in verbs: in spring you 播种, in fall you 割. In between, th
 | 这 一带 的 庄稼 长2 得 好=bien/well ， 鸟 也 长2 得 好=bien/well 。 | En esta zona los cultivos crecen muy bien, y los pájaros también. | The crops do well around here. So do the birds. |
 | 今年 苹果 丰收 ， 我们=nuestra/our 家=casa/home 早饭 、 午饭 、 晚饭 都 是=es/is 苹果 。 | Este año hubo muchísima manzana: desayunamos, comemos y cenamos manzana. | There was a bumper apple harvest this year. We’ve had apples for breakfast, lunch and dinner. |
 | 他 第-一=primera/first 次 [割/播种/丰收] 草 ， 割·出=salir/come_out 了=completado/completed 一=un/a 个 笑 脸 。 | La primera vez que cortó el pasto, le salió una carita sonriente. | The first time he cut the grass, he cut it into a smiley face. |
+| 春天 播种 ， 秋天 丰收 ， 中间 的 事 爷爷 说=hablan/talk 不 完 。 | En primavera se siembra y en otoño se cosecha. De lo que pasa en medio, el abuelo no acaba de hablar. | You sow in spring and bring in the harvest in autumn. Grandpa could talk forever about what happens in between. |
+| 这 块=trozo/piece 地 一=un/a 年 产出 两·千 斤 水稻 ， 和 一=un/a 个 腰=espalda/back 疼 的 爷爷 。 | Esta parcela da al año mil kilos de arroz y un abuelo con dolor de espalda. | This field produces a thousand kilos of rice a year, and a grandfather with a bad back. |
+| 他 上网 学=aprender/learn 种地 ， 可惜 土豆 没 看=ver/see·过 那些 视频 。 | Aprende a labrar la tierra en internet; lástima que las papas no hayan visto esos videos. | He’s learning to farm online. Unfortunately, the potatoes haven’t seen the videos. |
 
 ## rule rich-earth
 
@@ -107,6 +110,7 @@ La 梅花 florece en la nieve y por eso da consejos en los cuadros; la 兰花, e
 | 这 株 兰花 三 年 没 开=florecer/bloom ， 我 一=en_cuanto/as_soon_as 说=decir/say 要=ir_a/going_to 扔 ， 它 就=entonces/then 开=florecer/bloom 了 。 | Esta orquídea llevaba tres años sin florear; en cuanto dije que la iba a tirar, floreó. | This orchid hadn’t flowered for three years. The minute I said I’d throw it out, it bloomed. |
 | 夜 里=en/in 下=caer/fall·过=EXP/EXP 雨 ， 花朵 都 低=agachar/lower·着 头 ， 像=como/like 在=en/at 认错 。 | Llovió en la noche, y las flores amanecieron cabizbajas, como pidiendo perdón. | It rained in the night, and the flowers all had their heads down, as if they were saying sorry. |
 | 阳台 上=en/on 种·着 两 [株/枝/朵] 番茄 ， 和 一=un/a 株 不 知道 是=es/is 什么 的 植物 。 | En el balcón hay dos matas de jitomate y una planta que nadie sabe qué es. | There are two tomato plants on the balcony, and one plant that nobody can identify. |
+| 梅花 不 怕 雪 ， 兰花 怕 我 。 | La flor del ciruelo no le teme a la nieve; la orquídea me teme a mí. | Plum blossoms aren’t afraid of snow. Orchids are afraid of me. |
 
 ## rule bearing-fruit
 
@@ -128,6 +132,7 @@ Said in the first tone, 结 and 结果 aren’t a knot or a result: they’re be
 | 桃 树 三 年=años/years 结果2 ， 孩子 三·十 年 还=todavía/still 在=estamos/are 等 。 | Un durazno da fruto a los tres años; a un hijo, a los treinta, todavía lo estamos esperando. | A peach tree bears fruit in three years. With a child, you’re still waiting after thirty. |
 | 苹果 树 今年 不 结果2 ， 因为 去年 太 努力 了 。 | El manzano no va a dar este año porque el pasado se esforzó demasiado. | The apple tree isn’t bearing fruit this year. It worked too hard last year. |
 | 砖 中间=entre/between 的 小 草 ， [生命力/产出/庄稼] 比 谁 都=nadie/anyone 强 。 | La hierbita que sale entre los ladrillos tiene más vida que nadie. | The little weed growing between the bricks has more life in it than any of us. |
+| 这 种 草 的 生命力 很 强 ， 割 了=completado/completed 三 次=veces/times ， 还是=aun_así/still 遍地 都=todo/all 是=son/are 。 | Esta hierba tiene muchísima vitalidad: ya la cortaron tres veces y sigue por todas partes. | This grass is full of life. It’s been cut three times, and it’s still everywhere. |
 | ~ 一=un/a 只 蜜蜂 停=quedarse/stay·在=en/at 了=completado/completed 我=mi/my 的 帽子 上=en/on 。 | Una abeja se paró en mi sombrero. | A bee landed on my hat. |
 
 ## dialogue neighbors-with-wings

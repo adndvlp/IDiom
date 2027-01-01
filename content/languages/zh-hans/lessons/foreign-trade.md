@@ -64,6 +64,9 @@ review:
 | 鸡蛋 的 供给 很 充足 ， 鸡 说=decir/say 它们 很 累 。 | Hay huevo de sobra; las gallinas dicen que están agotadas. | There’s a plentiful supply of eggs. The chickens say they’re tired. |
 | 旅游 业 带·来=acá/here 了=completado/completed 收入 ， 也 带=traer/bring·来=acá/here 了=completado/completed 很 多=muchos/many 拍照 的 人=personas/people 。 | El turismo trajo ingresos y también muchísima gente tomándose fotos. | Tourism has brought in money, and a lot of people taking selfies too. |
 | 这 座 城市 每 年 向=a/to 外 [输出/经商/参展]=exportar/export 一·百·万 双 袜子 ， 左右 各 一半 。 | Esta ciudad exporta al año un millón de pares de calcetines, mitad izquierdos y mitad derechos. | This city exports a million pairs of socks a year, half of them left and half of them right. |
+| 他=su/his 家 三 代=generaciones/generations 经商 ， 到 了=completado/completed 他 这儿 ， 开始 写 诗 。 | En su familia llevan tres generaciones de comerciantes; con él empezaron a escribir poesía. | His family had been in business for three generations. Then he came along, and started writing poetry. |
+| 两 国 的 贸易 量 很 庞大 ， 其中 玩具 占 的 比重 最 高 。 | El comercio entre los dos países es enorme, y lo que más pesa son los juguetes. | Trade between the two countries is enormous, and toys make up the largest share. |
+| 这 个 村·子 人均 有=tiene/has 四 头=unidad/head 牛 ， 牛奶 的 供给 没有=no_hay/there_isn’t 问题=problema/problem 。 | En este pueblo hay cuatro vacas por persona; el suministro de leche está garantizado. | This village has four cows per person. The supply of milk isn’t a problem. |
 
 ## rule at-the-expo
 
@@ -84,6 +87,7 @@ In the 沿海 cities, the ones on the coast, there’s a 博览会 every year, a
 | 沿海 城市 的 人=personas/people 说=decir/say ， 海 的 味道=olor/smell 就 是=es/is 家=casa/home 的 味道=olor/smell 。 | La gente de la costa dice que el olor a mar es el olor a casa. | People from the coast say the smell of the sea is the smell of home. |
 | 今年 参展 的 有=tiene/has 两·千 家=unidad/unit 企业 ， 最 小 的 只2 有=hay/there_is 一=un/a 个 人=personas/people 和 一=un/a 只 狗 。 | Este año exponen dos mil empresas; la más chica es una persona con su perro. | Two thousand companies are exhibiting this year. The smallest is one man and a dog. |
 | 这个 计划 太 庞大 了 ， 光 目录 就=ya/already 有=hay/there_is 八·十 页 。 | El plan es gigantesco: nomás el índice tiene ochenta páginas. | The plan’s enormous. The table of contents alone runs to eighty pages. |
+| 展览 为期 三 天=días/days ， 参展 的 厂商 比 客人 多=más/more 。 | La feria dura tres días, y hay más expositores que visitantes. | The fair runs for three days, and there are more exhibitors than visitors. |
 | ~ 她 打算 去 南方 沿海 住 一=un/a 段=tramo/stretch 时间 。 | Piensa irse a vivir una temporada a la costa del sur. | She’s planning to live on the southern coast for a while. |
 
 ## rule reading-a-chart
@@ -106,6 +110,7 @@ To read a 图表: 占比 and 比重 tell you which slice of the pie you’re loo
 | 房租 在=en/at 支出 中 的 比重 太 大 了 ， 吃 饭 只好 小 一 点 。 | La renta pesa demasiado en los gastos, así que la comida tiene que pesar menos. | Rent takes up too big a share of our spending, so food has to take up less. |
 | 老年 用户 的 占比 从 两 成 升2 到=hasta/to 了=completado/completed 六 成 。 | La proporción de usuarios mayores pasó del veinte al sesenta por ciento. | The share of older users rose from twenty percent to sixty. |
 | 他 迟到 的 [率/业/券] 很 高 ： 十 次=veces/times 里=en/in 有=hay/there_is 九 次 。 | Su tasa de retardos es altísima: nueve de cada diez. | His late rate is very high: nine times out of ten. |
+| 减肥 的 成功 率 不 高 ， 可是 开始 率 非常 高 。 | El índice de éxito de las dietas no es alto, pero el de inicio es altísimo. | The success rate for diets isn’t high, but the starting rate is excellent. |
 
 ## rule how-much-it-moved
 

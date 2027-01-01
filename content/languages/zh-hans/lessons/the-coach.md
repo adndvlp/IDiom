@@ -64,6 +64,8 @@ review:
 | 市 长 率领 代表 团=delegación/group 参观 农村 ， 被 一=un/a 只 羊 率领 了=completado/completed 回来 。 | El alcalde encabezó una delegación al campo, y un borrego encabezó el regreso. | The mayor led a delegation on a visit to the countryside. A sheep led them back. |
 | 球队 纪律 很 严 ： 迟到 一=un/a 分钟 ， 唱 一=un/a 首 歌 。 | La disciplina del equipo es estricta: un minuto de retraso, una canción. | The team’s discipline is strict: one minute late, one song. |
 | 开会 不许 看=mirar/look_at 手机 ， 连 老板=jefe/boss 也 不 [例外/服从/谦虚] 。 | En las juntas no se puede ver el celular, y el jefe no es la excepción. | No phones in meetings, and the boss is no exception. |
+| 老师 带领 大家 唱 歌 ， 只2 有=hay/there_is 一=un/a 只 鸟 例外 ， 它 不 服从 。 | La maestra dirige el canto de todos con una excepción: un pájaro que no obedece. | The teacher leads everyone in song, with one exception: a bird that won’t obey. |
+| 奶奶 率领 全 家 包=envolver/wrap 饺子 ， 纪律 很 严 ： 谁 也=ni/even 不许 先 吃 。 | La abuela encabeza a toda la familia en la preparación de dumplings. La disciplina es estricta: nadie come antes de tiempo. | Grandma leads the whole family in making dumplings. Discipline is strict: nobody eats early. |
 
 ## rule one-rope
 
@@ -85,6 +87,10 @@ review:
 | 全 班 非常 团结 ： 一=una/one 个 人=personas/people 没 写 作业 ， 大家 都 没 写 。 | El grupo es muy unido: uno no hizo la tarea, y nadie la hizo. | The class is very united. One person didn’t do the homework, so nobody did. |
 | 她 把 三·十 年 奉献 给=a/to 了=completado/completed 学校 ， 学校 给=a/to 了=completado/completed 她 一 支 笔 。 | Le dedicó treinta años a la escuela, y la escuela le dio una pluma. | She gave the school thirty years. The school gave her a pen. |
 | 赢 了=completado/completed 是=es/is 大家 的 [荣誉/纪律/力度] ， 输 了=completado/completed 是=es/is 我 一=un/a 个 人 的 问题=problema/problem 。 | Si ganamos, el honor es de todos; si perdemos, el problema es mío. | If we win, the honor’s everybody’s. If we lose, it’s my problem. |
+| 搬家 那 天 大家 很 团结 ： 出力 的 有=tiene/has 两 个 ， 出=poner/provide 主意 的 有=hay/there_are 八 个 。 | El día de la mudanza todos estuvimos muy unidos: dos ponían la fuerza, y ocho, las ideas. | On moving day, everybody pulled together. Two provided the muscle, and eight provided ideas. |
+| 按摩 的 力度 正好 ， 他 一 觉 睡 到=hasta/to 了=completado/completed 关 门 。 | La fuerza del masaje era tan buena que durmió hasta que cerraron. | The pressure of the massage was just right. He slept till closing time. |
+| 她 为2 祖国 赢得 了=completado/completed 荣誉 ， 回 家=casa/home 还是=aun_así/still 得 洗 碗 。 | Ganó honores para su patria, y en su casa igual tuvo que lavar los platos. | She won honor for her country, and at home she still had to do the dishes. |
+| 他 把 所有 的 周末 都 奉献 给=a/to 了=completado/completed 沙发 。 | Ha entregado todos sus fines de semana al sofá. | He’s devoted every weekend to the sofa. |
 
 ## rule pep-talk
 
@@ -106,6 +112,7 @@ review:
 | 他 很 谦虚 ， 说=decir/say 自己 不 会=sabía/could 唱 歌 ， 然后 唱 了=completado/completed 两 个 小时 。 | Es muy modesto: dijo que no sabía cantar, y cantó dos horas. | He’s very modest. He said he couldn’t sing, and then he sang for two hours. |
 | 最 让=hacer_que/make 爷爷 自豪 的 ， 是=es/is 孙女 骂 人=personas/people 也 用=con/with 成语 。 | Lo que más enorgullece al abuelo es que su nieta use dichos clásicos hasta para insultar. | What makes Grandpa proudest is that his granddaughter uses classical idioms even when she’s insulting people. |
 | 教练 的 [鼓舞/纪律/荣誉] 只2 有=hay/there_is 一=un/a 句 ：“ 晚饭 有=hay/there_is 肉 。” | El discurso de aliento del entrenador fue una sola frase: «Hay carne en la cena». | The coach’s pep talk was one line: “There’s meat for dinner.” |
+| 听·到=lograr/manage 夸奖 ， 他 谦虚 了=completado/completed 一=un/a 分钟=minutos/minutes 。 | Al oír el elogio, fue modesto un minuto. | When he heard the praise, he was modest for a whole minute. |
 
 ## rule elected
 
@@ -126,6 +133,7 @@ review:
 | 他 当选 班 长 那 天 ， 第-一=primera/first 次 自己 系2·好=listo/done 了=completado/completed 鞋 带=agujeta/lace 。 | El día que lo eligieron jefe de grupo se amarró solo los zapatos por primera vez. | The day he was elected class monitor, he tied his own shoelaces for the first time. |
 | 离开 祖国 以后 ， 他 才 发现=descubrir/discover 自己 会=sabe/can 包=hacer/make 饺子 。 | Solo al dejar su patria descubrió que sabía hacer dumplings. | It was only after leaving his homeland that he discovered he could make dumplings. |
 | 打 棒球 最 难 的 不 是=es/is 打 球 ， 是=es/is 解释 规则 。 | Lo más difícil del beisbol no es jugarlo, sino explicar las reglas. | The hardest part of baseball isn’t playing. It’s explaining the rules. |
+| 孩子 在=en/at 地2=suelo/ground 上=en/on 划2 了=completado/completed 一=un/a 条 线=línea/line ， 说=decir/say 那边 是 大 海 。 | El niño trazó una línea en el suelo y dijo que del otro lado estaba el mar. | The boy drew a line on the ground, and said the other side was the ocean. |
 | ~ 我 为 你 感到 自豪 。 | Estoy orgulloso de ti. | I’m proud of you. |
 
 ## dialogue halftime

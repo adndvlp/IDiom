@@ -65,6 +65,7 @@ The idea factory. 创意 is the spark and 题材 is what it’s about. 新颖 me
 | 两 个 想法 碰撞 了=completado/completed 一下 ， 出来 了=completado/completed 第-三 个 ， 更 坏 。 | Chocaron dos ideas y salió una tercera, peor. | Two ideas collided and out came a third, which was worse. |
 | 故事 是=es/is [编/染/瞧] 的 ， 眼泪 是=es/is 真 的 。 | La historia es inventada; las lágrimas son de verdad. | The story is made up. The tears are real. |
 | 迟到 的 理由=excusa/excuse ， 他 编 了=completado/completed 一=un/a 个 系列 ， 今天 是=es/is 第-九 集 。 | Ha inventado toda una serie de excusas para llegar tarde; hoy toca el noveno episodio. | He’s made up a whole series of excuses for being late. Today is episode nine. |
+| 杯子 碰撞 的 瞬间 ， 新郎 忘·了=completado/completed 新娘 朋友 的 名字 。 | En el instante en que chocaron las copas, el novio olvidó el nombre de la amiga de la novia. | The instant the glasses touched, the groom forgot the name of the bride’s friend. |
 
 ## rule larger-than-life
 
@@ -88,6 +89,9 @@ The idea factory. 创意 is the spark and 题材 is what it’s about. 新颖 me
 | 他 描绘 的 春天 很 美 ， 他 自己 对=a/to 花2 过敏 。 | Retrata una primavera preciosa, y es alérgico a las flores. | The spring he depicts is beautiful. He’s allergic to flowers himself. |
 | 我们 俩 对比=contraste/contrast 鲜明=marcado/sharp ： 我 把 肉 留=guardar/save·到=hasta/to 最后=final/end ， 他 把 我 的 肉 也 吃·了=completado/completed 。 | Hay un contraste muy marcado entre nosotros: yo dejo la carne para el final, y él se come también la mía. | There’s a sharp contrast between us: I save my meat till last, and he eats mine too. |
 | 这 个 [系列/手势/瞬间] 出=cometer/make 了=completado/completed 三·十 本 ， 他 还=todavía/still 没 走·到=hasta/to 学校 。 | La serie va en el tomo treinta, y él todavía no llega a la escuela. | The series is thirty books long, and he still hasn’t made it to school. |
+| 他 染 了=completado/completed 头发 ， 造型 很 新颖 ， 外婆 以为 他 病=estar_enfermo/be_sick 了 。 | Se tiñó el pelo con un estilo muy novedoso. Su abuela creyó que estaba enfermo. | He dyed his hair, and the look’s highly original. His grandmother thought he was ill. |
+| 这 部=unidad/unit 动漫 描绘=retratar/portray 了=completado/completed 一=un/a 只 想 上班 的 狗 ， 创意 不错 ， 我 家=casa/home 的 狗 不 同意 。 | Este anime retrata a un perro que quiere trabajar. La idea es original; mi perro no está de acuerdo. | This anime portrays a dog who wants a job. It’s a nice idea. My dog disagrees. |
+| 他=su/his 的 态度 很 鲜明 ： 不 洗 碗 。 | Su postura es muy clara: no lava platos. | His position’s very clear: he doesn’t do dishes. |
 
 ## rule half-a-second
 
@@ -110,6 +114,8 @@ A panel is a 瞬间 with a border around it. 侧 is either side: 左侧, 右侧.
 | 一=una/a 张2 纸 折2 两 次=veces/times 是=es/is 信 ， 折2 十 次=veces/times 是=es/is 小 鸟 。 | Un papel doblado dos veces es una carta; doblado diez veces, un pajarito. | Fold a piece of paper twice and it’s a letter. Fold it ten times and it’s a little bird. |
 | 树 枝 折2=romperse/snap 了 ， 猫 还=todavía/still 在=está/is 上面 想=pensar/think 办法 。 | La rama se rompió, y la gata sigue arriba pensando qué hacer. | The branch has snapped, and the cat’s still up there working on a plan. |
 | 看见 红灯 ， 他 [联想/描绘/碰撞] 到=hasta/to 了=completado/completed 西红柿 。 他 饿 了 。 | Vio la luz roja y le vino a la mente un jitomate. Tiene hambre. | He saw the red light and thought of a tomato. He’s hungry. |
+| 看=ver/see·到=lograr/manage 云 ， 孩子 联想 到=hasta/to 羊 ， 爸爸 联想 到=hasta/to 没 收=recoger/bring_in 的 衣服 。 | Al ver una nube, el niño piensa en un borrego, y el papá, en la ropa tendida. | The cloud reminds the child of a sheep. It reminds Dad of the laundry on the line. |
+| 他 只2 能=puede/can 往 这 一=un/a 侧 睡 ， 因为 另 一=un/a 侧 是=es/is 狗 的=énfasis/emphasis 。 | Solo puede dormir de este lado, porque el otro es del perro. | He can only sleep on this side, because the other side’s the dog’s. |
 
 ## rule see-how-you-are
 

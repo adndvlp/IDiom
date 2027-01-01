@@ -87,6 +87,8 @@ These are measures for the kitchen and the lab. 毫 is a thousandth: 毫米, 毫
 | 两 块=trozo/piece 蛋糕 必须 完全 [相等/微小/间接] ， 不然 姐妹 俩 会=futuro/will 请 律师 。 | Los dos trozos de pastel deben ser exactamente iguales; si no, las hermanas llaman a un abogado. | The two slices of cake have to be exactly equal. Otherwise the sisters will call a lawyer. |
 | 油 的 密度 比 水 小 ， 所以 汤 上面 总 有=hay/there_is 一=un/a 层=capa/layer 黄 黄 的 东西 。 | El aceite es menos denso que el agua; por eso la sopa siempre lleva encima una capa dorada. | Oil’s less dense than water. That’s why there’s always a layer of gold on top of the soup. |
 | 再=más/more 微小 的 变化 ， 奶奶 也 尝 得 出来 ：“ 今天 换·了=completado/completed 盐 ？” | La abuela nota hasta el cambio más diminuto: —¿Hoy cambiaste de sal? | Grandma can taste even the tiniest change. “Did you switch salt today?” |
+| 两 杯 果汁 必须 相等 ， 差=falta/short_of 一=un/a 毫升 ， 弟弟 就=entonces/then 哭 。 | Los dos vasos de jugo tienen que ser iguales: si falta un mililitro, mi hermanito llora. | The two glasses of juice must be equal. If one’s a milliliter short, my little brother cries. |
+| 用=con/with 这 台 仪器 能=puede/can 看=ver/see·到=lograr/manage 床 上=en/on 微小 的 生命 ， 看·完 他 就=entonces/then 不 想=querer/want 睡觉 了 。 | Con este aparato se ven los seres diminutos que viven en la cama. Después de verlos, ya no quiso dormir. | With this instrument you can see the tiny life forms in a bed. Once he’d looked, he didn’t want to sleep. |
 
 ## rule how-do-we-know
 
@@ -109,6 +111,8 @@ This is science as a detective. Something 看似 simple; a 仪器 measures it; t
 | 这 台 仪器 非常 贵重 ， 不 能=puede/can 用 来=para/to 煮 鸡蛋 。 | Este instrumento es valiosísimo: no sirve para cocer huevos. | This is a very valuable instrument. You can’t use it to boil eggs. |
 | 他 写 科普 文章 ， 连 邻居 的 狗 都=hasta/even 听·懂 了=completado/completed 什么 是=es/is 能量 。 | Escribe divulgación tan bien que hasta el perro del vecino entendió qué es la energía. | He writes popular science so well that even the neighbor’s dog understood what energy is. |
 | 我 懂 冰箱 的 [原理/体积/仪器] ， 不 懂 它 为什么 半夜 唱 歌 。 | Entiendo el principio del refrigerador; lo que no entiendo es por qué canta a medianoche. | I understand how a fridge works. What I don’t understand is why it sings in the middle of the night. |
+| 科普 书 上=en/on 说=decir/say ， 轻 的 和 重 的 物体 一起 落地 ， 奶奶 的 杯子 证明 了=completado/completed 这个 原理 。 | El libro de divulgación dice que los objetos ligeros y los pesados caen al mismo tiempo. Las tazas de la abuela confirmaron el principio. | The popular science book says light and heavy objects land together. Grandma’s cups have proved the principle. |
+| 化石 不 说话 ， 可是 间接 地 告诉 我们 ， 它 是=énfasis/emphasis 怎么 死 的=énfasis/emphasis 。 | Los fósiles no hablan, pero nos cuentan, de manera indirecta, cómo murieron. | Fossils don’t talk, but indirectly they tell us how they died. |
 
 ## rule stone-and-force
 
@@ -128,6 +132,7 @@ This is science as a detective. Something 看似 simple; a 仪器 measures it; t
 | 老师 把 鱼=pez/fish 化石 放·在=en/at 桌子 上=en/on ， 猫 看=mirar/look_at·了=completado/completed 一 眼=mirada/look 就=entonces/then 走=irse/leave 了 。 | El maestro puso en la mesa el fósil de un pez; el gato le echó una mirada y se fue. | The teacher put a fish fossil on the table. The cat took one look and left. |
 | 一=un/a 粒 花生 的 能量 ， 够 你 爬 三 层 楼=piso/floor 。 | La energía de un cacahuate te alcanza para subir tres pisos. | There’s enough energy in one peanut to climb three floors. |
 | 要=hace_falta/takes·懂 手表 的 [构造/能量/化石] ， 不用 拆=desarmar/take_apart 爸爸 的 那 只=unidad/unit 。 | Para entender la estructura de un reloj no hace falta desarmar el de papá. | To understand how a watch is built, you don’t have to take Dad’s apart. |
+| 弟弟 研究·了=completado/completed 闹钟 的 构造 ， 现在 它 不 响 了 。 | Mi hermano estudió la estructura del despertador. Ahora ya no suena. | My brother studied the structure of the alarm clock. Now it doesn’t ring. |
 | ~ 能量 不 会=futuro/will 消失 。 | La energía no desaparece. | Energy doesn’t disappear. |
 
 ## rule old-words-in-the-lab

@@ -65,6 +65,9 @@ review:
 | 这 个 地区 常年 干旱 ， 下雨 的 时候 全 村 都 出来 淋 。 | Aquí es seco todo el año: cuando llueve, el pueblo entero sale a mojarse. | It’s dry here all year round. When it rains, the whole village comes out to get wet. |
 | 天 灾 难免 ， 但是 准备 可以 提前=con_anticipación/ahead_of_time 做 。 | Los desastres naturales no se pueden evitar, pero sí prepararse con tiempo. | You can’t avoid natural disasters, but you can get ready for them in advance. |
 | 自然 [灾害/田/消防] 面前 ， 邻居 比 亲戚 近 。 | Ante un desastre natural, el vecino está más cerca que el pariente. | In a natural disaster, a neighbor’s closer than a relative. |
+| 旱灾 是=es/is 天气 的 事 ， 忘·了=completado/completed 关=cerrar/turn_off 水 是=es/is 人为 的=énfasis/emphasis 。 | La sequía es cosa del clima; dejar la llave abierta es cosa de uno. | A drought is the weather’s doing. Leaving the tap running is man-made. |
+| 这 场 灾 过去 以后 ， 人=gente/people 们 见面 都 会=futuro/will 多=más/more 问 一=un/a 句 。 | Después de aquel desastre, al encontrarse, la gente pregunta siempre una cosa más. | After that disaster, whenever people met, they’d always ask one more question. |
+| 说 到=hasta/to 自然 灾害 ， 奶奶 先 看看=mirar/look 窗户 ， 再=luego/then 看看=mirar/look 孙子 。 | Cuando se habla de desastres naturales, la abuela mira primero la ventana y luego al nieto. | At any mention of natural disasters, Grandma looks first at the window, and then at her grandson. |
 
 ## rule water-everywhere
 
@@ -109,6 +112,7 @@ Water 淹 a kitchen, a car, a field; once it covers everything it’s 淹没, wh
 | 消防 通 道 不 是=es/is 停车场 ， 你=tu/your 的 车 再=por_más/however 小 也 不行 。 | La salida de emergencia no es estacionamiento, por chiquito que sea tu coche. | The fire lane isn’t a parking lot, however small your car is. |
 | 锅 里=en/in 的 鸡蛋 煮 了=completado/completed 两 个 小时 ， 最后 炸2 了 。 | El huevo llevaba dos horas en la olla, y acabó por reventar. | The egg had been boiling for two hours, and in the end it exploded. |
 | 她 听·完 就=entonces/then 炸2 了 ：“ 你 把 我 的 花2 当=ser/be 菜=verduras/vegetables 炒 了=completado/completed ？” | Al oírlo, estalló: —¿Guisaste mis flores como si fueran verdura? | When she heard, she exploded. “You cooked my flowers as if they were vegetables?” |
+| 火 很 快=pronto/soon 扑灭 了 ， 水 也 喷·到=lograr/manage 了=completado/completed 邻居 的 生日 蛋糕 上=en/on 。 | Apagaron el fuego muy pronto, y el agua alcanzó también el pastel de cumpleaños del vecino. | The fire was soon put out, and the neighbor’s birthday cake was sprayed too. |
 
 ## rule the-report
 
@@ -129,6 +133,8 @@ A disaster report answers four questions: what suddenly happened, 突发; whethe
 | 受灾 的 三 个 村·子 ， 互相 送 吃 的 ， 也 互相 送 笑话 。 | Los tres pueblos afectados se mandaban comida, y también chistes. | The three villages that were hit sent each other food, and jokes as well. |
 | 突发 情况 ： 会议·室 里=en/in 只2 剩=quedar/remain 一 杯=taza/cup 咖啡 。 | Emergencia: en la sala de juntas solo queda un café. | This is an emergency: there’s only one coffee left in the meeting room. |
 | 这 场 火灾 是=es/is [人为/受灾/干旱] 的 ， 原因 是=es/is 一=un/a 锅 忘·了=completado/completed 的 粥 。 | El incendio fue por culpa humana: una olla de arroz olvidada. | The fire was man-made. The cause was a forgotten pot of porridge. |
+| 遇到 突发 情况 ， 先 救 人=personas/people ， 再=luego/then 救 手机 。 | En una emergencia repentina, primero salva a las personas y luego el celular. | In a sudden emergency, save the people first and the phone second. |
+| 受灾 的 村·子 什么=todo/everything 都=todo/anything 缺 ， 就是=solo_que/only 不 缺 愿意 帮忙 的 人=personas/people 。 | Al pueblo damnificado le falta de todo, menos gente dispuesta a ayudar. | The stricken village is short of everything except people willing to help. |
 | ~ 昨天 的 洪水 没有=no/did_not 造成 伤亡 。 | La inundación de ayer no causó víctimas. | Yesterday’s flood caused no casualties. |
 
 ## dialogue calling-the-fire-department

@@ -64,6 +64,8 @@ review:
 | 他 塑造·过 十 个 警察 ， 真 警察 来 的 时候 ， 他 跑 得 最 快 。 | Ha dado vida a diez policías, y cuando llegó la policía de verdad, fue el que más corrió. | He’s created ten memorable policemen on screen. When the real police showed up, he ran the fastest. |
 | 那 条 狗 只2 出场 三 秒 ， 观众 只2 记=memorizar/remember·住=retener/keep 了=completado/completed 它 。 | El perro salió tres segundos, y el público solo se acordaba de él. | The dog was on screen for three seconds, and it was all the audience remembered. |
 | 在=en/in 自己=propio/own 的 生活 里=en/in 当=ser/be [主角/字幕/眉毛] ， 也 得2 自己 倒 垃圾 。 | Uno es el protagonista de su propia vida, y aun así tiene que sacar la basura. | You may be the main character in your own life, but you still have to take out the trash. |
+| 这 部=unidad/unit 改编 的 电影 里=en/in ， 主演 比 那个 真 人 高 二·十 厘米 。 | En esta película, adaptada de un caso real, el protagonista mide veinte centímetros más que la persona verdadera. | In this adaptation, the lead actor’s twenty centimeters taller than the real person. |
+| 他 塑造 了=completado/completed 一=un/a 个 典型 的 爸爸 ： 找 不 到=lograr/manage 眼镜 ， 眼镜 在=en/at 头 上=en/on 。 | Creó a un papá típico: no encuentra los lentes, y los trae en la cabeza. | He created a typical dad: he can’t find his glasses, and they’re on his head. |
 
 ## rule from-page-to-screen
 
@@ -87,6 +89,7 @@ A movie in order: somebody 改编s a novel, out comes a 剧本, it’s shot 场�
 | 没有=no_haber/there_is_no 字幕 ， 爷爷 也 看=ver/watch 哭 了 。 他 看=ver/watch 的 是=es/is 广告 。 | Sin subtítulos y todo, el abuelo acabó llorando. Estaba viendo un anuncio. | There were no subtitles, and Grandpa still ended up crying. He was watching a commercial. |
 | 晚上 的 场次 都·满 了 ， 只2 剩=quedar/remain 早上 六 点 的 ， 卖 票 的 说=decir/say ：“ 人=gente/people 少 ， 安静 。” | Las funciones de la noche están llenas. Solo queda la de las seis de la mañana. «Hay poca gente, es tranquila», dijo el de la taquilla. | The evening showings are all full. There’s only the six a.m. one left. “It’s quiet,” said the man selling tickets. “Not many people.” |
 | 我 猜·到=lograr/manage 了=completado/completed [结尾/场次/后期] ， 猜·错 了 ， 可是 我=mi/my 的 更 好=mejor/better 。 | Adiviné el final. Me equivoqué, pero el mío era mejor. | I guessed the ending. I was wrong, but mine was better. |
+| 晚上 的 场次 是=es/is 戏曲 ， 爷爷 下午 三 点 就=ya/already 坐=sentarse/sit·好=listo/done 了 。 | La función de la noche es de ópera tradicional. El abuelo ya está en su asiento desde las tres de la tarde. | The evening show is Chinese opera. Grandpa was in his seat by three in the afternoon. |
 
 ## rule laugh-or-cry
 
@@ -129,6 +132,7 @@ In 戏曲, the makeup tells half the story: red face, loyal; white face, don’t
 | 奶奶 很 有=tiene/has 眼光=ojo/eye ， 她 选 的 西瓜 没有=no_hay/there_isn’t 不 甜 的 。 | Mi abuela tiene muy buen ojo: no hay sandía escogida por ella que no salga dulce. | Grandma has an eye for it. Every watermelon she picks is sweet. |
 | 他 感觉 到=lograr/manage 了=completado/completed 大家 的 眼光 ， 原来=resulta_que/it_turns_out 两 只 鞋 不 一样 。 | Sintió las miradas de todos: llevaba un zapato de cada par. | He could feel everybody’s eyes on him. It turned out his shoes didn’t match. |
 | 你=tu/your 的 [眼光/剧本/悲剧] 真 好=bueno/good ， 一 眼 就=entonces/then 看=ver/see·上=lograr/manage 了=completado/completed 最 贵 的=uno/one 。 | Qué buen ojo tienes: a la primera te gustó el más caro. | You’ve got a good eye. You went straight for the most expensive one. |
+| 她 化妆 化 到=hasta/to 一半 ， 没 电=luz/power 了=ya/anymore ， 只2 有=hay/there_is 一=un/a 条 眉毛 。 | Estaba a medio maquillarse cuando se fue la luz. Se quedó con una sola ceja. | She was halfway through her makeup when the power went out. She only had one eyebrow. |
 | ~ 这 部=unidad/unit 喜剧 的 主角 是=es/is 一=un/a 只 猫 。 | El protagonista de esta comedia es un gato. | The lead in this comedy is a cat. |
 
 ## dialogue take-forty-seven

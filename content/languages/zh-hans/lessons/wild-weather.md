@@ -65,6 +65,7 @@ This is weather-service language: the 台风 doesn’t come, it 来临; rain 伴
 | 他 很 极端 ： 要么 不 吃 ， 要么 吃 六 碗 。 | Es de extremos: o no come, o se come seis platos. | He goes to extremes: either he eats nothing, or he eats six bowls. |
 | 饭·后 别 做 剧烈 运动=hacer_ejercicio/exercise ， 洗 碗 不 算=contar_como/count 。 | Después de comer no hagas ejercicio intenso; lavar los platos no cuenta. | Don’t do any strenuous exercise after a meal. Washing the dishes doesn’t count. |
 | 风 力 正在 [减弱/来临/伴随] ， 可以 出门 了 。 | El viento está amainando: ya se puede salir. | The wind’s dying down. We can go out now. |
+| 天气 再=por_más/however 恶劣 、 再=por_más/however 极端 ， 送 牛奶 的 人 六 点 也 会=futuro/will·到 。 | Por malo y extremo que esté el tiempo, el lechero llega a las seis. | However foul and extreme the weather gets, the milkman’s there at six. |
 
 ## rule flash-and-bang
 
@@ -86,6 +87,7 @@ First the 闪电 and then the 雷: light runs faster. A 阵雨 comes down in a h
 | 阵雨 只2 下=caer/fall 了=completado/completed 五 分钟 ， 恰好 是=es/is 我 走·到=hasta/to 车站 的 五 分钟=minutos/minutes 。 | El chubasco duró cinco minutos, justo los cinco que tardé en llegar a la parada. | The shower only lasted five minutes. They happened to be the five it took me to walk to the bus stop. |
 | 我们 在=en/at 茶馆 避 雨 ， 雨 停 了 ， 茶 还=todavía/still 没 喝·完 。 | Nos resguardamos de la lluvia en una casa de té; paró, y no habíamos acabado el té. | We sheltered from the rain in a teahouse. It stopped, and we hadn’t finished our tea. |
 | 他 把 外套 给=a/to 了=completado/completed 书包 ， 自己 [淋/避/飘] 成 了=completado/completed 水 里=en/in 的 猫 。 | Con la chamarra cubrió la mochila, y él quedó empapado como gato en el agua. | He put his jacket over his schoolbag and got as soaked as a cat in a pond himself. |
+| 伴随·着 一=un/a 声 雷 ， 阵雨 来 了 ， 我们 跑·进 一=un/a 家=unidad/unit 理发 的 店 避 雨 ， 出来 的 时候 头发 都 短 了 。 | Con un trueno llegó el chubasco. Nos metimos a una peluquería a resguardarnos, y salimos todos con el pelo más corto. | With a clap of thunder came the shower. We ran into a barber’s to get out of the rain, and we all came out with shorter hair. |
 
 ## rule after-the-storm
 
@@ -108,6 +110,8 @@ Once the clouds go, you’re left with the pretty words: a 晴朗 sky, a 彩虹,
 | 两 只=unidad/unit 手 握·着 杯子 ， 慢·慢 就=entonces/then 暖 了 。 | Con las dos manos alrededor de la taza, poco a poco se fueron calentando. | With both hands around the cup, they slowly grew warm. |
 | 他 中暑 了 ， 因为 他 非常 相信 天气 预报 。 | Le dio un golpe de calor por creerle demasiado al pronóstico. | He got heatstroke, because he’d trusted the forecast completely. |
 | 早=buenos_días/morning 市 上=en/on·满 是=es/is 热闹 的 [景象/彩虹/闪电] ： 鱼 在=en/at 跳=saltar/jump ， 人=gente/people 在=está/is 喊 。 | El mercado de la mañana era un espectáculo: los peces saltaban y la gente gritaba. | The morning market was a lively scene, with fish jumping and people shouting. |
+| 雨 减弱 以后 出=salir/come_out 了=completado/completed 彩虹 ， 这个 景象 只2 持续·了=completado/completed 一=un/a 张2 照片 的 时间 。 | Cuando aflojó la lluvia salió el arcoíris, y el espectáculo duró lo que una foto. | When the rain eased off, a rainbow came out. The sight lasted exactly one photo. |
+| 天 刚 暖 ， 就=entonces/then 有=hay/there_is 人=gente/people 中暑 ， 第-二 天 大家 又=además/also 穿·上=puesto/on 了=completado/completed 毛衣 。 | Apenas calentó el día, a alguien le dio un golpe de calor, y al día siguiente todos volvieron a ponerse el suéter. | No sooner had it turned warm than somebody got heatstroke. The next day, everyone was back in sweaters. |
 
 ## rule now-and-again
 

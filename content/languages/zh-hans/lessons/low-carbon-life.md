@@ -63,6 +63,7 @@ Everything that moves 消耗 something and 排放 something. What comes out is c
 | 牛 也 排放 二氧化碳 ， 不过 它们 不 开会 讨论 这 个 。 | Las vacas también emiten dióxido de carbono, pero no hacen juntas para discutirlo. | Cows give off carbon dioxide too, but they don’t hold meetings about it. |
 | 照顾 双方 父母 ， 很 消耗 体力 ， 也 很 消耗 水果 。 | Atender a los papás de los dos gasta mucha energía, y mucha fruta. | Looking after both sets of parents takes a lot of energy, and a lot of fruit. |
 | 走路 去 买 菜 ， 是=es/is 最 便宜 的 [低碳/迫切/多余] 生活=vivir/live 。 | Ir a pie al mercado es la forma más barata de contaminar menos. | Walking to the market’s the cheapest way to live low-carbon. |
+| 开会 消耗 的 能=puede/can 量 不 多 ， 消耗 的 饼干 很 多 。 | Las reuniones no consumen mucha energía; galletas, muchísimas. | Meetings don’t use up much energy. They use up a lot of cookies. |
 
 ## rule nature-in-motion
 
@@ -85,6 +86,9 @@ Nature is 循环, a circle: water goes up, comes down, 流动 and starts again. 
 | 小区 的 绿化 工作=trabajo/work ， 主要=sobre_todo/mainly 靠=depender_de/rely_on 一=un/a 位 退休 的 厨师 。 | Las áreas verdes de la colonia dependen sobre todo de un cocinero jubilado. | The neighborhood’s greenery depends mainly on a retired chef. |
 | 周末 ， 一=un/a 家=unidad/unit 流动=móvil/mobile 图书馆 开·到=hasta/to 村 口=entrada/entrance ， 车 后面 跟·着 一 群 孩子 。 | Los fines de semana llega a la entrada del pueblo una biblioteca móvil, con un montón de niños detrás. | On weekends a mobile library drives up to the village, with a crowd of children running behind. |
 | 气温 上升 ， [加剧/融化/绿化] 了=completado/completed 北方 的 干旱 。 | El aumento de la temperatura agravó la sequía del norte. | Rising temperatures have made the drought in the north worse. |
+| 剩余 的 饺子 明天 再=luego/then 吃 ， 这 叫 循环 。 | Los dumplings sobrantes se comen mañana: a eso se le llama ciclo. | The leftover dumplings get eaten tomorrow. It’s called recycling. |
+| 城市 绿化 以后 ， 生态=ecosistema/ecosystem 好=mejor/better 了 ， 鸟 多=más/more 了=énfasis/emphasis ， 能=puede/can 睡 到=hasta/to 八 点 的 人=personas/people 少=menos/less·了=completado/completed 。 | Desde que plantaron árboles en la ciudad mejoró el ecosistema, hay más pájaros y menos gente que pueda dormir hasta las ocho. | Since they planted trees all over the city, the ecosystem’s better, there are more birds, and fewer people can sleep till eight. |
+| 人=gente/people 越 多=más/more ， 空气 越 不 流动 ， 矛盾 越 加剧 ， 电梯 就 是 这样 。 | Entre más gente, menos circula el aire y más se agravan los conflictos: así son los elevadores. | The more people there are, the less the air moves and the worse the conflicts get. That’s elevators for you. |
 
 ## rule calling-on-everyone
 
@@ -107,6 +111,10 @@ This is speech material: 众所周知 opens, 迫切 adds urgency, 一系列 prom
 | 文明 排队 ， 从 不 推 前面 的 人=personas/people 开始 。 | La civilización en la fila empieza por no empujar al de adelante. | Civilized lining up starts with not pushing the person in front. |
 | 语言 不 通=tener_salida/go_through ， 并 没有=no/did_not 阻碍 他们 谈 恋爱=enamorarse/fall_in_love 。 | No hablar el mismo idioma no les impidió enamorarse. | Not speaking the same language didn’t stop them from falling in love. |
 | 我 有=tengo/have 一=un/a 个 [迫切/剩余/多余] 的 问题 ： 厕所 在=está/is 哪儿 ？ | Tengo una pregunta urgente: ¿dónde está el baño? | I have an urgent question: where’s the restroom? |
+| 众所周知 ， 冰 最 怕 的=que/that 是=es/is 融化 ， 冰箱 最 怕 的=que/that 是=es/is 开=abrir/open·着 门 想=pensar/think 事情 的 人=personas/people 。 | Como todos saben, lo que más teme el hielo es derretirse, y lo que más teme el refrigerador es a quien se queda pensando con la puerta abierta. | As everyone knows, what ice fears most is melting, and what a fridge fears most is somebody thinking with the door open. |
+| 文明 就 是=es/is ： 再=por_más/however 迫切 ， 也 排队 。 | Civilización es hacer fila por urgente que sea. | Civilization means standing in line, no matter how urgent it is. |
+| 语言 没有=no/did_not 阻碍 两 个 孩子 交=hacer/make 朋友 ， 一=un/a 辆 玩具 车 阻碍 了 。 | El idioma no fue obstáculo para que los dos niños se hicieran amigos; un cochecito de juguete, sí. | Language didn’t stop the two children from becoming friends. A toy car did. |
+| 医生 问·了=completado/completed 一系列 问题 ， 最后=último/last 一=un/a 个 是=es/is ：“ 你 家=casa/home 的 狗 也 这样 吗 ？” | La doctora hizo una serie de preguntas. La última fue: «¿Su perro también hace eso?». | The doctor asked a series of questions. The last one was, “Does your dog do it too?” |
 
 ## rule too-much
 

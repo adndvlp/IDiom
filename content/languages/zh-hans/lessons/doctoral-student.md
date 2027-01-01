@@ -66,6 +66,7 @@ These are the steps of a doctorate. Your 导师 guides the thesis, your 课题 i
 | 语言 学会 每 年 开=celebrar/hold 一=un/a 次 会2 ， 主要=sobre_todo/mainly 是=es/is 吃 饭=comer/eat 。 | La sociedad de lingüística se reúne una vez al año, sobre todo para comer. | The linguistics society meets once a year, mostly to eat. |
 | 这个 课题 花·了=completado/completed 十 年 ， 结果 只2 有=hay/there_is 三 页 。 | Esta investigación tomó diez años, y el resultado cabe en tres páginas. | This project took ten years, and the results fill three pages. |
 | 助手 比 教授 更 清楚=con_claridad/clearly 他 的 时间表 。 | El asistente conoce la agenda del profesor mejor que él mismo. | The assistant knows the professor’s schedule better than he does. |
+| 他 有=tiene/has 三 个 学位 ， 精通 五 种 语言 ， 可是 解答 不 了2=poder/able 女儿 的 一=un/a 个 “ 为什么 ”。 | Tiene tres títulos y domina cinco lenguas, pero no puede contestarle a su hija ni un «¿por qué?». | He has three degrees and a mastery of five languages, but he can’t answer a single one of his daughter’s whys. |
 
 ## rule paper-mountain
 

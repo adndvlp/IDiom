@@ -89,6 +89,7 @@ At a 宴会 every chair belongs to someone: the seat facing the door is for the 
 | 音乐 一=un/a 停 ， [气氛/场合/长辈] 就=entonces/then 有点儿 冷 了 。 | En cuanto paró la música, el ambiente se enfrió un poco. | When the music stopped, the mood went a little cold. |
 | 不管 什么 场合 ， 她 都 带·着 那 把 旧 雨 伞 。 | Sea cual sea la ocasión, siempre lleva ese paraguas viejo. | Whatever the occasion, she always brings that old umbrella. |
 | 当=ser/be 老师 的 人=personas/people ， 处处 都 要=hay_que/have_to 注意 自己=propio/own 的 语言 。 | Un maestro tiene que cuidar sus palabras en todo momento. | A teacher has to watch their language at every turn. |
+| 爷爷 信心 十足 地 站2·了=completado/completed 起来=arriba/up ， 那个 场面 我们 都 记得 ： 他 讲=hablar/speak·了=completado/completed 两 个 小时=horas/hours 。 | El abuelo se puso de pie con toda la confianza del mundo. Todos recordamos la escena: habló dos horas. | Grandpa stood up, brimming with confidence. We all remember the scene. He spoke for two hours. |
 
 ## rule saving-face
 

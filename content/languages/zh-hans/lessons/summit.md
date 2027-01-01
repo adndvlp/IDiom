@@ -64,6 +64,9 @@ review:
 | 据 有关 [人士/国歌/论坛] 说=decir/say ， 冰箱 里=en/in 的 蛋糕 不 是=es/is 自己 不 见=percibir/perceive 的=énfasis/emphasis 。 | Según fuentes cercanas al asunto, el pastel del refrigerador no desapareció solo. | According to sources close to the matter, the cake in the fridge did not disappear by itself. |
 | 联合国 有=tiene/has 六 种 工作=trabajo/work 语言 ， 没有=no_hay/there_isn’t 一=un/a 种 能=puede/can 让=hacer_que/make 孩子 早 点 睡觉=se_duerme/goes_to_sleep 。 | Las Naciones Unidas tienen seis lenguas oficiales, y ninguna sirve para que un niño se duerma temprano. | The United Nations has six official languages, and not one of them will get a child to bed early. |
 | 女儿 很 懂 外交 ： 先 说=decir/say 妈妈 漂亮 ， 再=luego/then 说=decir/say 要 买 什么 。 | Mi hija domina la diplomacia: primero dice que mamá está guapa, y luego dice qué quiere que le compren. | My daughter understands diplomacy. First she says Mom looks beautiful, and then she says what she wants. |
+| 外交 人士 不 说=decir/say “ 不 ”， 他们 说=decir/say “ 我们 再=luego/then 研讨 一下 ”。 | En la diplomacia nadie dice «no»: dicen «lo seguiremos estudiando». | People in diplomacy never say no. They say, “We’ll discuss it further.” |
+| 联合国 门口 有=hay/there_is 一·百 多=y_pico/plus 面=(unidad)/(classifier) 国旗 ， 风 对=a/to 它们 一样 公平 。 | A la entrada de las Naciones Unidas hay más de cien banderas, y el viento es igual de justo con todas. | There are over a hundred national flags outside the United Nations, and the wind treats them all fairly. |
+| 总理 会见 了=completado/completed 那 位 画家 和 他=su/his 的 夫人=esposa/wife ， 夫人=esposa/wife 问 有=hay/there_is 没有=o_no/or_not 茶 。 | El primer ministro recibió al pintor y a su esposa, y la esposa preguntó si había té. | The prime minister met the painter and his wife. His wife asked if there was any tea. |
 
 ## rule flags-and-handshakes
 
@@ -85,6 +88,8 @@ You raise the 国旗 and stand up for the 国歌, even if you don’t know the s
 | [官方/内外/国情] 的 说法 是=es/is 堵车 ， 其实 是=es/is 没 起床 。 | La versión oficial es que había tráfico; la verdad, que no se levantó. | The official version is that there was traffic. In fact he hadn’t gotten out of bed. |
 | 两 家=casa/home 往来 了=completado/completed 三·十 年 ， 是=es/is 因为 一=un/a 个 没 还=todavía/still 的 锅 。 | Las dos familias llevan treinta años tratándose, y todo por una olla que nadie devolvió. | The two families have been in and out of each other’s homes for thirty years, all because of a pot that was never returned. |
 | 会见 客人 以前 ， 他 对=a/to·着 镜子 练 了=completado/completed 十 分钟=minutos/minutes 的 笑 。 | Antes de recibir a los invitados ensayó la sonrisa diez minutos frente al espejo. | Before meeting his guests, he practiced smiling in the mirror for ten minutes. |
+| 国歌 太 短 ， 他 刚 站2=pararse/stand 起来=arriba/up ， 就=entonces/then 唱·完 了 。 | El himno nacional era tan corto que, cuando acabó de pararse, ya había terminado. | The national anthem’s so short that it was over by the time he’d stood up. |
+| 两 国 往来 三·百 年=años/years ， 国情 不同 ， 可是 都 离=separarse/part 不 开=separado/apart 茶 。 | Los dos países llevan trescientos años de trato. Son muy distintos, pero ninguno puede vivir sin té. | The two countries have been in contact for three hundred years. Their national conditions differ, but neither can do without tea. |
 
 ## rule two-days-of-talk
 
@@ -109,6 +114,8 @@ The vocabulary of two days in chairs. You 研讨 a topic, hear some proposals, a
 | 会2 场 内外 站2·着 两·百 人=personas/people ， 真正 开会 的 有=hay/there_is 八 个 。 | Dentro y fuera de la sala había doscientas personas; en la reunión, ocho. | There were two hundred people inside and outside the hall. Eight of them were actually in the meeting. |
 | 客人 们 观赏 了=completado/completed 一=un/a 个 小时=horas/hours 的 花2=flores/flowers ， 其实 都 在=están/are 找 椅子 。 | Los invitados pasaron una hora admirando las flores; en realidad buscaban dónde sentarse. | The guests spent an hour admiring the flowers. In fact they were all looking for a chair. |
 | 我 只2 听·懂 了=completado/completed 一=un/a 个 大概=idea_general/general_idea ： 有=hay/there_is 人=gente/people 结婚 了 ， 也 可能 是=es/is 离婚 了 。 | Solo entendí la idea general: alguien se casó, o a lo mejor se divorció. | I only got the general idea. Somebody got married, or possibly divorced. |
+| 海内外 的 客人 都 来 山 上=en/on 观赏 太阳 ， 今天 看=ver/see·到=lograr/manage 的 无疑 是=es/is 云 。 | Vienen visitantes de aquí y del extranjero a contemplar el sol desde la montaña. Lo que vieron hoy fue, sin duda, una nube. | Visitors from home and abroad come up the mountain to admire the sun. What they saw today was undoubtedly a cloud. |
+| 房子 内外 都 刷 了=completado/completed 一=un/a 遍 ， 他 自己=mismo/himself 也 刷 了=completado/completed 一=un/a 遍 。 | Pintó la casa por dentro y por fuera, y de paso se pintó él. | He painted the house inside and out, and painted himself too. |
 | ~ 这 个 建议=propuesta/proposal 被 大会 采纳 了 。 | La asamblea aceptó la propuesta. | The proposal was adopted by the assembly. |
 
 ## dialogue please-laugh

@@ -64,6 +64,10 @@ review:
 | 家=casa/home 里=en/in 有=hay/there_is 喜事 ， 连 平时 不 笑 的 舅舅 都=hasta/even 唱 歌 了 。 | Hubo buena noticia en la casa: hasta mi tío, que no se ríe, cantó. | There was happy news in the family. Even my uncle, who never smiles, sang. |
 | 孩子 盼望 长2·大 ， 大人 盼望 周 五 。 | Los niños sueñan con crecer; los adultos, con el viernes. | Children look forward to growing up. Adults look forward to Friday. |
 | 很 多=muchos/many 好=bueno/good 主意 都 是=énfasis/emphasis 在=en/at 洗澡 的 时候 [诞生/怀孕/特意] 的=énfasis/emphasis 。 | Muchas buenas ideas nacen en la regadera. | A lot of good ideas are born in the shower. |
+| 办公室 有=hay/there_is 喜事 ， 桌子 上=en/on 就=ya/already 有=hay/there_is 糖果 ， 所以 他 天·天=todos_los_días/every_day 问 谁 要=ir_a/going_to 结婚 。 | Cuando hay una buena noticia en la oficina, hay dulces en la mesa. Por eso él pregunta a diario quién se va a casar. | When there’s happy news at the office, there’s candy on the table, so he asks every day who’s getting married. |
+| 她 怀孕 以后 ， 丈夫 的 肚子 也 大 了=énfasis/emphasis 。 | Desde que está embarazada, también le creció la panza al marido. | Since she got pregnant, her husband’s belly has grown too. |
+| 除 雨 天 外 ， 他 每 天 跑步 ； 这里 天·天=todos_los_días/every_day 下=caer/fall 雨 。 | Salvo los días de lluvia, corre a diario. Aquí llueve a diario. | He runs every day, except on rainy days. It rains here every day. |
+| 他 最 好=bueno/good 的 主意 都 是=es/is 洗澡 的 时候 诞生 的=énfasis/emphasis ， 出来 就=entonces/then 忘·了=completado/completed 。 | Sus mejores ideas nacen en la regadera, y al salir se le olvidan. | His best ideas are born in the shower, and forgotten when he gets out. |
 
 ## rule first-months
 
@@ -85,6 +89,7 @@ review:
 | 哇 ！ 这个 娃娃 的 手 ， 还=todavía/still 没有=no_haber/there_is_no 我=mi/my 的 手指 大 ！ | ¡Guau! ¡La mano de este nene es más chica que mi dedo! | Wow! This baby’s whole hand is smaller than my finger! |
 | 半夜 三 点 ， 他 把 奶粉 倒·进=dentro_de/into 了=completado/completed 自己=propio/own 的 咖啡 里=en/in 。 | A las tres de la madrugada le echó la leche del bebé a su propio café. | At three in the morning he put the baby’s formula in his own coffee. |
 | 外面 打雷 闪电 ， 孩子 不 醒 ； 我 放·下=abajo/down 杯子 ， 他 醒 了 。 | Hay truenos y relámpagos y el niño no despierta; dejo la taza en la mesa, y despierta. | There’s thunder and lightning outside and he doesn’t wake up. I put down a cup and he does. |
+| 为了 逗 孩子 笑=reírse/laugh ， 爸爸 什么 模样 都 做·过 了 ， 孩子 只2 看=mirar/look_at 灯=lámpara/lamp 。 | Para hacer reír al bebé, papá ya puso todas las caras posibles. El bebé solo mira la lámpara. | Dad’s pulled every face there is to make the baby laugh. The baby just looks at the lamp. |
 
 ## rule everybody-visits
 
@@ -106,6 +111,7 @@ Your dad’s sister is your 姑姑; your mom’s is your 姨. Nephews have sides
 | 侄子 问 我 有 没有=o_no/or_not 钱 ， 我 说=decir/say 有 ， 他 说=decir/say ：“ 那=entonces/then 你 为什么 不 买 糖果 ？” | Mi sobrino me preguntó si tenía dinero. Le dije que sí. «¿Y entonces por qué no compras dulces?» | My nephew asked if I had any money. I said yes. He said, “Then why don’t you buy candy?” |
 | 她 在=está/is 卡片 上=en/on 写 ：“ 欢迎=bienvenido/welcome 来·到=hasta/to 地球 ， 出口 在=está/is 哪儿 我 也 不 知道 。” | En la tarjeta escribió: «Bienvenido a la Tierra. Yo tampoco sé dónde está la salida». | On the card she wrote, “Welcome to Earth. I don’t know where the exit is either.” |
 | 除 舅舅 外 ， 全 家 人=personas/people 都 会=futuro/will [换/牵/逗] 孩子 的 裤子 。 | Salvo mi tío, toda la familia sabe cambiarle el pantalón al niño. | Except for my uncle, everyone in the family knows how to change the baby’s pants. |
+| 侄子 和 外甥 一样 淘气 ， 所以 姑姑 和 姨 都=los_dos/both 买·了=completado/completed 耳机 。 | El sobrino de una y el sobrino de la otra son igual de traviesos, así que las dos tías se compraron audífonos. | One nephew’s as naughty as the other, so both aunts have bought headphones. |
 
 ## rule hugs-and-mischief
 
@@ -128,6 +134,7 @@ Your dad’s sister is your 姑姑; your mom’s is your 姨. Nephews have sides
 | 小时候 淘气 的 那 个 ， 现在 当=ser/be 了=completado/completed 校长 。 | El que de niño era un travieso ahora es director de escuela. | The one who was naughty as a kid is a school principal now. |
 | 她 用心 记=anotar/note·下=anotar/down 孩子 说=decir/say 的 第-一=primer/first 个 词 ：“ 手机 ”。 | Anotó con todo cuidado la primera palabra de su hijo: «celular». | She carefully wrote down her child’s first word: “phone.” |
 | 妈妈 [问/摸/逗] 这 问 那 ， 就是=solo_que/only 不 问 我 饿 不 饿 ， 因为 饭 已经 好=listo/done 了 。 | Mamá pregunta esto y pregunta lo otro, todo menos si tengo hambre, porque la comida ya está lista. | Mom asks this and asks that. The only thing she doesn’t ask is whether I’m hungry, because dinner’s already on the table. |
+| “ 哇 ， 这 张2 卡片 是=es/is 你 画 的=énfasis/emphasis ？ 真 用心 ！ 这个 胖 的=que/that 是=es/is 我 吗 ？” | —¡Guau! ¿Esta tarjeta la dibujaste tú? ¡Cuánta dedicación! ¿Y este gordito soy yo? | “Wow, did you draw this card? You’ve put so much care into it! Is the fat one me?” |
 | ~ 你 别 问 这 问 那 了 。 | Ya no preguntes tanto. | Stop asking so many questions. |
 
 ## dialogue advice-for-two

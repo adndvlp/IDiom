@@ -130,6 +130,7 @@ review:
 | 网站 正常 运营 以后 ， 他们 才 敢 睡觉 。 | Solo cuando el sitio empezó a funcionar bien se atrevieron a dormir. | Only once the site was running properly did they dare to sleep. |
 | 公司 的 业务 已经 扩展 到=hasta/to 五 个 城市 。 | El negocio ya se extendió a cinco ciudades. | The company’s business has expanded to five cities. |
 | 谁 都=ni/even 不 [看好/扩展/运营] 这 支=unidad/unit 球队 ， 除了 队员 的 妈妈·们 。 | Nadie le ve futuro a este equipo, salvo las mamás de los jugadores. | No one likes this team’s chances, except the players’ mothers. |
+| 他 创办 的 公司 很 有=tiene/has 潜力 ， 运营 了=completado/completed 三 年=años/years ， 扩展 到=hasta/to 了=completado/completed 两 个 人=personas/people 。 | La empresa que fundó tiene mucho potencial: en tres años de operación ya creció a dos personas. | The company he founded has a lot of potential. After three years in operation, it’s expanded to two people. |
 
 ## rule even-if-it-counts
 

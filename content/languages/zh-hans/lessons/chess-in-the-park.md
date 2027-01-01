@@ -65,6 +65,7 @@ In 象棋 there’s a river down the middle of the board, elephants that can’t
 | 他 学 围棋 十 年 ， 最 大 的 进步 是=es/is 学=aprender/learn·会 了=completado/completed 不 说话 。 | Lleva diez años estudiando go; su mayor avance es que aprendió a quedarse callado. | He’s been learning go for ten years. His biggest improvement is that he’s learned to keep quiet. |
 | 打 台球 的 时候 ， 他 先 算 角度 ， 再=luego/then 怪=culpar/blame 桌子 。 | En el billar primero calcula el ángulo y después le echa la culpa a la mesa. | When he plays pool he works out the angle first, and then blames the table. |
 | 再=más/more 来=tráigame/bring_me 一 [局2/轮/抛] ！ 刚才 那 局2 不 算=contar_como/count ， 猫 坐=sentado/sitting·在=en/at 上面 了 。 | ¡Otra partida! La de hace rato no cuenta: se sentó encima el gato. | One more game! That last one doesn’t count. The cat was sitting on it. |
+| 打 台球 的 时候 ， 爸爸 的 第-一=primer/first 次 攻击 打=dar/hit 中 了=completado/completed 灯=lámpara/lamp 。 | En el billar, el primer ataque de papá le dio a la lámpara. | Dad’s opening attack at the pool table hit the lamp. |
 
 ## rule attack
 
@@ -86,6 +87,9 @@ This is war vocabulary for people sitting down. 攻击 is attacking; 对抗 is s
 | 他 不 敢 攻击 老板=jefe/boss ， 就=entonces/then 攻击 了=completado/completed 一=un/a 碗 牛肉 面2=fideos/noodles 。 | No se atrevió a atacar al jefe, así que atacó un plato de fideos con carne. | He didn’t dare attack his boss, so he attacked a bowl of beef noodles. |
 | 他 把 工作=trabajo/work 抛·在=en/at 身 后=atrás/behind ， 去 山 里=en/in 养 鸡 ， 鸡 比 老板=jefe/boss 还=todavía/still 严格 。 | Dejó atrás el trabajo para criar gallinas en la sierra; las gallinas resultaron más estrictas que el jefe. | He left his job behind to raise chickens in the mountains. The chickens are even stricter than his boss. |
 | 用=con/with 一=un/a 杯 咖啡 [对抗/佩服/争夺] 星期·一 ， 是=énfasis/emphasis 不够 的 。 | Un solo café no alcanza para enfrentar un lunes. | One cup of coffee isn’t enough to take on a Monday. |
+| 我 佩服 他 ： 自己=propio/own 的 弱点 ， 他 自己 先 讲=contar/tell 。 | Lo admiro: de sus puntos débiles es él quien habla primero. | I admire him. He’s the first to talk about his own weak points. |
+| 他 把 钥匙 抛·给=a/to 我=mí/me ， 抛 得 很 远 ， 抛·进=en/into 了=completado/completed 湖 里=en/in 。 | Me lanzó las llaves, y las lanzó tan lejos que cayeron en el lago. | He tossed me the keys. He tossed them a long way, into the lake. |
+| 两 个 孩子 对抗 了=completado/completed 一=un/a 个 下午 ， 为·的=énfasis/emphasis 是=es/is 一=un/a 个 坏 了=completado/completed 的 玩具 。 | Los dos niños se enfrentaron toda la tarde por un juguete descompuesto. | The two kids battled each other all afternoon over a broken toy. |
 
 ## rule win-or-lose
 
@@ -107,6 +111,8 @@ This is war vocabulary for people sitting down. 攻击 is attacking; 对抗 is s
 | 我 佩服 早上 六 点 跑步 的 人=personas/people ， 特别 是=es/is 从 被子 里=en/in 佩服 。 | Admiro a los que corren a las seis de la mañana, sobre todo desde mis cobijas. | I admire people who go running at six in the morning, especially from under my blanket. |
 | 胜 也好 ， 败 也好 ， 晚饭 都 是=es/is 饺子 。 | Gane o pierda, hay dumplings de cena. | Win or lose, it’s dumplings for dinner. |
 | 七 岁 的 女孩儿 [击败/佩服/抛] 了=completado/completed 校长 ， 校长 要求=pedir/ask_for 重新 来 。 | Una niña de siete años derrotó al director, y el director pidió la revancha. | A seven-year-old girl defeated the principal. The principal demanded a rematch. |
+| 围棋 高手 击败 了=completado/completed 电脑 ， 败·给=a/to 了=completado/completed 自己=propio/own 的 闹钟 。 | El as del go derrotó a la computadora y perdió contra su despertador. | The go master defeated the computer, and lost to his own alarm clock. |
+| 他 战胜 了=completado/completed 所有 人 ， 回·到=hasta/to 起点 ， 发现 大家 都 回 家=casa/home 了 。 | Venció a todos, volvió al punto de partida y descubrió que ya se habían ido a su casa. | He beat everyone, got back to the starting point, and found they’d all gone home. |
 
 ## rule how-good-are-you
 
@@ -128,6 +134,8 @@ A 竞赛 is a contest with rules, like the math Olympiads. 等级 puts everyone 
 | 酒店 按=según/by 星星 分=puntos/points 等级 ， 奶奶 按=según/by 早饭 分=puntos/points 等级 。 | Los hoteles se clasifican por estrellas; mi abuela los clasifica por el desayuno. | Hotels are graded by stars. Grandma grades them by breakfast. |
 | 草 长2 得 齐=a_la_altura_de/level_with 了=completado/completed 腰 ， 只2 看见 一=un/a 个 帽子 在=en/at·走 。 | La hierba llegaba a la cintura; lo único que se veía era un sombrero caminando. | The grass had grown waist-high. All you could see was a hat walking along. |
 | 大家 齐=a_la_vez/together 声=sonido/sound 说=decir/say “ 不 累 ”， 然后 齐=a_la_vez/together 声=voz/voice 打=hacer/make·了=completado/completed 个 哈 欠 。 | Todos dijeron a coro «no estamos cansados», y a coro bostezaron. | Everybody said together, “We’re not tired,” and then everybody yawned together. |
+| 智力 竞赛 到=hasta/to 了=completado/completed 最后 ， 争夺 第-一=primero/first 的 两 个 人=personas/people 都 饿 了 。 | Al final del concurso de inteligencia, los dos que se disputaban el primer lugar tenían hambre. | By the end of the quiz contest, the two people fighting for first place were both hungry. |
+| 方便面 也 分=dividir/divide 等级 ： 有=tiene/has 鸡蛋 的 和 没有=sin/without 鸡蛋 的=énfasis/emphasis 。 | La sopa instantánea también tiene categorías: con huevo y sin huevo. | Instant noodles come in grades too: with an egg, and without. |
 | ~ 起点 不同 ， 终点 也 可以 一样 。 | El punto de partida puede ser distinto y la meta, la misma. | You can start from different places and still end up in the same one. |
 
 ## dialogue the-champion-of-bench-three

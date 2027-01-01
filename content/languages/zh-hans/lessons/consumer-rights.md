@@ -61,6 +61,7 @@ The ad makes a 承诺, a promise. If it isn’t kept, it slides from 诚信, hon
 | 这 家=unidad/unit 店 最 讲=contar/tell 诚信 ， 不 新鲜 的 鱼 会=futuro/will 告诉 你 不 新鲜 。 | Es la tienda más honrada: si el pescado no está fresco, te lo dicen. | This shop’s the most honest there is. If the fish isn’t fresh, they tell you so. |
 | 她 愤怒 地 写·了=completado/completed 三·千 字 ， 最后 只2 发 了=completado/completed 一=un/a 个 “ 哦 ”。 | Furiosa, escribió tres mil caracteres, y al final solo mandó un «ah». | She wrote three thousand furious characters, and in the end all she sent was “Oh.” |
 | 做 生意 要=hay_que/have_to 讲=respetar/stress [诚信/欺骗/愤怒] ， 客人 才 会=futuro/will 再=volver_a/again 来 。 | En los negocios hay que ser honrado: solo así vuelve la gente. | You have to do business in good faith. That’s what brings customers back. |
+| 商家 承诺 三 天=días/days 送=entregar/deliver·到=(llegar)/arrive ， 没 说=decir/say 从 哪 天=días/days 算·起=(desde)/from ， 顾客 很 愤怒 。 | La tienda prometió entregar en tres días, pero no dijo contando desde cuándo. El cliente está furioso. | The store promised delivery within three days, but didn’t say starting when. The customer’s furious. |
 
 ## rule with-the-receipt
 

@@ -64,6 +64,9 @@ Before you play, you have to 创建 something: an account, a group, a character.
 | 关=apagar/turn_off 了=completado/completed 灯 ， 视觉 休息 ， 听觉 上班 ： 谁 在=está/is 吃=comiendo/eating 饼干 ？ | Con la luz apagada descansa la vista y entra a trabajar el oído: ¿quién está comiendo galletas? | Lights out: vision goes off duty and hearing goes to work. Who’s eating cookies? |
 | 老师 用=con/with 饺子 讲 数学 ， 课 很 有=tiene/has 趣味 ， 饺子 没 了 。 | El profesor explicó matemáticas con dumplings: la clase tuvo mucha gracia, y los dumplings se acabaron. | The teacher used dumplings to explain math. The class was great fun, and the dumplings were gone. |
 | 同一 件=unidad/unit 事 ， 爸爸 和 妈妈 有=tiene/has 两 个 版本 ， 猫 什么=todo/everything 都=todo/anything 知道 。 | Del mismo asunto, papá y mamá tienen dos versiones; la gata lo sabe todo. | Dad and Mom have two versions of the same event. The cat knows everything. |
+| 狗 的 听觉 很 好=bueno/good ： 听 得 见=percibir/perceive 打开 饼干 的 声音 ， 听 不 见=percibir/perceive 自己=propio/own 的 名字 。 | El perro tiene un oído buenísimo: oye cuando abren las galletas, pero no oye su nombre. | The dog has excellent hearing. It can hear cookies being opened, but not its own name. |
+| 他 只顾 看=pensar/think 视觉 效果 ， 没 发现 坐·错 了=completado/completed 地方 。 | Por estar pensando solo en los efectos visuales, no se dio cuenta de que estaba en un asiento ajeno. | He was so absorbed in the visual effects that he didn’t notice he was in the wrong seat. |
+| 导游 的话 题 转换 得 很 有=tiene/has 趣味 ， 讲=contar/tell·着 历史 ， 就=entonces/then 到 了=completado/completed 商店 。 | El guía cambia de tema con mucha gracia: va contando historia y, de pronto, ya estamos en la tienda. | The guide changes subject very entertainingly. One minute it’s history, and the next we’re in a shop. |
 
 ## rule spinning
 
@@ -85,6 +88,9 @@ Before you play, you have to 创建 something: an account, a group, a character.
 | 他 一口气 爬·到=hasta/to 十 层 ， 才 想=recordar/remember 起来=a_la_mente/to_mind 自己 住 九 层 。 | Subió de un tirón hasta el décimo piso, y entonces se acordó de que vive en el noveno. | He climbed to the tenth floor in one go, and then remembered he lives on the ninth. |
 | 从 周末 转换 到=hasta/to 星期·一 ， 需要 两 杯=taza/cup 咖啡 。 | Para pasar del fin de semana al lunes hacen falta dos cafés. | Switching from the weekend to Monday takes two cups of coffee. |
 | 他 [只顾/勇于/向往] 看=mirar/look_at 手机 ， 跟=seguir/follow·着 别人 回 了=completado/completed 家=casa/home 。 | Iba tan metido en el celular que siguió a un desconocido hasta su casa. | He was so wrapped up in his phone that he followed a stranger home. |
+| 他 一口气 爬·到=hasta/to 了=completado/completed 十 楼=piso/floor ， 才 想=recordar/remember 起来=a_la_mente/to_mind 自己 住 九 楼=piso/floor 。 | Subió de un tirón hasta el décimo piso, y entonces se acordó de que vivía en el noveno. | He climbed to the tenth floor in one go, and then remembered he lives on the ninth. |
+| 洗衣机 旋转 了=completado/completed 一=un/a 个 小时 ， 她 心爱 的 毛衣 小 了=completado/completed 一半 。 | La lavadora dio vueltas una hora, y su suéter favorito se redujo a la mitad. | The washing machine spun for an hour, and her beloved sweater came out half the size. |
+| 他 转动 钥匙 ， 门 没 开=abrir/open ， 因为 这 不 是=es/is 他 家=casa/home 。 | Giró la llave y la puerta no se abrió, porque no era su casa. | He turned the key, and the door didn’t open, because it wasn’t his house. |
 
 ## rule who-makes-the-rules
 
@@ -107,6 +113,7 @@ Before you play, you have to 创建 something: an account, a group, a character.
 | 他 勇于 承认 错误 ， 特别 是 别人 的 错误 。 | Tiene el valor de reconocer los errores, sobre todo los ajenos. | He has the courage to admit mistakes, especially other people’s. |
 | [暴力/趣味/自律] 解决 不 了2=poder/able 问题=problema/problem ， 也 打=abrir/open 不 开=abrir/open 这 瓶 果汁 。 | La violencia no resuelve los problemas, ni abre esta botella de jugo. | Violence doesn’t solve problems, and it doesn’t open this bottle of juice either. |
 | 她 勇于 尝试 ， 家=casa/home 里=en/in 没有=no_hay/there_isn’t 一=un/a 个 不 坏=roto/broken 的 碗 。 | Se atreve a probarlo todo: en su casa no queda un solo plato sano. | She dares to try anything. There isn’t an unbroken bowl in the house. |
+| 这个 游戏 未成年人 不 能 玩 ， 大人 没 时间 玩 。 | Este juego los menores de edad no lo pueden jugar, y los adultos no tienen tiempo. | Minors aren’t allowed to play this game, and adults don’t have time. |
 
 ## rule so-so-good
 
@@ -127,6 +134,7 @@ Before you play, you have to 创建 something: an account, a group, a character.
 | 嘿 ， 别 睡 了 ， 到 站 了 ！ | ¡Eh, despierta, ya llegamos! | Hey, wake up, it’s our stop! |
 | 他 把 心爱 的 自行车 搬 进 卧室 ， 把 自己 搬·到=hasta/to 了=completado/completed 客厅 。 | Metió su querida bicicleta al cuarto, y él se mudó a la sala. | He moved his beloved bicycle into the bedroom, and moved himself into the living room. |
 | 他 一直 [向往/约束/转动] 大 海 ， 可是 一=en_cuanto/as_soon_as 坐 船 就=entonces/then 头 疼=duele/hurts 。 | Siempre ha soñado con el mar, pero en cuanto sube a un barco le duele la cabeza. | He’s always longed for the sea, but the minute he gets on a boat his head hurts. |
+| 他 向往 海 边 的 生活 ， 可是 怕=tener_miedo_de/be_afraid_of 鱼=pez/fish 。 | Sueña con vivir junto al mar, pero les tiene miedo a los peces. | He longs for a life by the sea, but he’s afraid of fish. |
 | ~ 今天 我 特 高兴 。 | Hoy estoy súper contenta. | I’m super happy today. |
 
 ## dialogue just-one-more-round

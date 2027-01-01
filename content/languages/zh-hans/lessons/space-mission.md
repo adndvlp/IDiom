@@ -65,6 +65,7 @@ For 天文 all you need to do is 仰 your head and turn off the light. In the �
 | 他 是=es/is 天文 爱好=aficionado/enthusiast·者 ， 所以 最 讨厌 的 东西 是=es/is 云 。 | Es aficionado a la astronomía; por eso, lo que más odia son las nubes. | He’s an amateur astronomer, so what he hates most is clouds. |
 | 她 脑子=cabeza/mind 里=en/in [闪/射/仰] 过=cruzar/cross 一=un/a 个 主意 ， 然后 又 飞·走=lejos/away 了 。 | Le cruzó una idea por la cabeza, y se le fue volando. | An idea flashed through her mind, and then it flew away again. |
 | 手机 没=no_tener/not_have 电=batería/battery 了 ， 屏幕 黑 了 ， 他 第-一=primera/first 次 看见 了=completado/completed 晴朗 的 夜 空 。 | Se quedó sin pila, la pantalla se puso negra, y por primera vez vio el cielo despejado de la noche. | His phone died, the screen went black, and for the first time he saw the clear night sky. |
+| 太阳 发光 ， 万物 生长 ， 只2 有=hay/there_is 我 起=levantarse/get_up 不 来=arriba/up 。 | Brilla el sol, todo crece, y yo soy el único que no se levanta. | The sun shines and all things grow. I’m the only one who can’t get up. |
 
 ## rule leaving-home
 
@@ -87,6 +88,7 @@ For 天文 all you need to do is 仰 your head and turn off the light. In the �
 | 他 射 了=completado/completed 十 支 箭 ， 打=golpear/hit 中 了=completado/completed 别人 的 苹果 。 | Disparó diez flechas y le dio a la manzana del vecino. | He shot ten arrows and hit somebody else’s apple. |
 | 我=mi/my 的 生活 终于 回·到=hasta/to 了=completado/completed 正常 [轨道/基地/太空] ， 只2 用=tardar/take·了=completado/completed 三 个 闹钟 。 | Mi vida volvió por fin a su órbita normal: solo hicieron falta tres despertadores. | My life’s finally back on track. All it took was three alarm clocks. |
 | 研究 人员 打算 在=en/at 那里 建 一=un/a 个 基地 ， 先 送=entregar/deliver 去 的=que/that 是=es/is 机器人 。 | Los investigadores piensan construir allá una base; primero mandaron a los robots. | Researchers plan to build a base there. The robots have been sent first. |
+| 月亮 每 天 准时 在=están/are 轨道 上=en/on ， 探索 它=la/it 的 人=personas/people 常常 迟到 。 | La luna va por su órbita siempre puntual; quienes la exploran suelen llegar tarde. | The moon’s always on time in its orbit. The people exploring it are often late. |
 
 ## rule dreaming-it-first
 
@@ -108,6 +110,8 @@ Every journey starts in the mind: a 幻想, which owes nobody anything; a 假设
 | 弟弟 对=a/to 世界 的 探索 ， 是=énfasis/emphasis 从=de/from 厨房 的 柜子 开始 的=énfasis/emphasis 。 | Mi hermanito empezó a explorar el mundo por las alacenas de la cocina. | My little brother’s exploration of the world began with the kitchen cupboards. |
 | 他 幻想 中 了=completado/completed 彩票 以后 的 生活 ， 坐·过 了=completado/completed 四 站2 。 | Fantaseando con su vida después de ganarse la lotería, se pasó cuatro estaciones. | He was fantasizing about life after winning the lottery, and he missed his stop by four stations. |
 | 这 次 飞行=vuelo/flight [开启/假设/幻想]=inaugurar/usher_in 了=completado/completed 一=un/a 个 新 的 时代 。 | Aquel vuelo inauguró una nueva época. | That flight ushered in a new era. |
+| 一 杯 咖啡 开启 了=completado/completed 他=su/his 的 大脑 ， 第-二=segunda/second 杯 开启 了=completado/completed 他=su/his 的 嘴 。 | Un café le abrió el cerebro; el segundo, la boca. | One cup of coffee switched his brain on. The second switched his mouth on. |
+| 他 幻想 自己 在=en/in 踢=jugar/play 世界 杯 ， 一 脚 射 门 ， 灯=lámpara/lamp 坏 了 。 | Fantaseaba con que jugaba el Mundial: tiró a gol y rompió la lámpara. | He was imagining he was playing in the World Cup. He took a shot, and broke the lamp. |
 | ~ 这 只是 一=un/a 个 假设=hipótesis/hypothesis 。 | Es solo una hipótesis. | It’s only a hypothesis. |
 
 ## rule bigger-than-us
@@ -130,6 +134,7 @@ These words call for background music. 万物, “the ten thousand things,” is
 | 从 那么 高 的 地方 看=visto/seen ， 海岸 犹如 一=un/a 条 细 细 的 白=blanco/white 线=línea/line 。 | Vista desde tan alto, la costa es como una línea blanca muy delgada. | Seen from that high up, the coast is like a thin white line. |
 | 她=su/her 的 目标 是=es/is 超越 自己 ， 今天 先 超越 了=completado/completed 前面 那 辆 自行车 。 | Su meta es superarse a sí misma; por lo pronto hoy rebasó a la bicicleta de adelante. | Her goal is to surpass herself. For today, she’s surpassed the bike in front. |
 | 寒冬 的 夜 [漫长/黑暗/犹如] ， 正好=justo/exactly 讲=contar/tell 故事 。 | Las noches de pleno invierno son largas, perfectas para contar cuentos. | Nights in the depths of winter are long, just right for telling stories. |
+| 弟弟 一直 想 超越 哥哥 ， 哥哥 只2 想=quiero/want_to 睡觉 。 | El menor siempre ha querido superar al mayor; el mayor solo quiere dormir. | The younger brother has always wanted to outdo his big brother. His big brother just wants to sleep. |
 
 ## rule more-than-more
 

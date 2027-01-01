@@ -87,6 +87,7 @@ What’s under the surface. 层次 are layers: of a color, a flavor, an argument
 | 奶奶 的 审美 很 简单 ： 红 的 比 不 红 的=uno/one 好看 。 | El gusto de mi abuela es sencillo: lo rojo es más bonito que lo que no es rojo. | Grandma’s taste is simple: red things look better than things that aren’t red. |
 | 透过 窗户 ， 他 看见 对面=de_enfrente/across 的 人=personas/people 也 在=está/is 透过 窗户 看=mirar/look_at 他 。 | Por la ventana vio que el vecino de enfrente también lo miraba por la ventana. | Through the window he saw the person across the way looking at him through the window. |
 | 封 面=unidad/unit 很 漂亮 ， 书 的 [内涵/气质/审美] 我 还=todavía/still 在=estás/are 找 。 | La portada es preciosa; el contenido del libro lo sigo buscando. | The cover’s beautiful. I’m still looking for the book’s deeper meaning. |
+| 墙 的 颜色 融合 了=completado/completed 我们 两 个 人 的 审美 ， 所以 谁 都=ni/even 不 喜欢 。 | El color de la pared fusiona el gusto de los dos; por eso no le gusta a ninguno. | The color of the wall blends our two tastes, so neither of us likes it. |
 
 ## rule with-great-care
 
@@ -107,6 +108,8 @@ Two 精 words that don’t swap places: 精心 is how it was made (with great ca
 | 蛋糕 太 精致 了 ， 谁 也=ni/even 不 敢 切 ， 最后 坏=echarse_a_perder/go_bad 了 。 | El pastel era tan delicado que nadie se atrevió a cortarlo, y acabó echándose a perder. | The cake was so exquisite that nobody dared cut it. In the end it went bad. |
 | 店 里=en/in 的 [模特儿/手法/个体] 穿 这 条 裙子 比 我 好看 ， 可是 她 没有 头 。 | A la modelo de la tienda le queda mejor esta falda que a mí; eso sí, no tiene cabeza. | The mannequin in the store looks better in this skirt than I do. She doesn’t have a head, though. |
 | 老板=jefe/boss 很 赞赏 我=mi/my 的 工作=trabajo/work ， 赞赏 了=completado/completed 三 年=años/years ， 工资 没 动·过 。 | El jefe admira mi trabajo. Lleva tres años admirándolo, y el sueldo no se ha movido. | My boss really admires my work. He’s admired it for three years, and my pay hasn’t moved. |
+| 她 的 气质 很 好=bueno/good ， 连 等 车 都=hasta/even 像=como/like 模特儿 。 | Tiene tanto porte que hasta esperando el camión parece modelo. | She has such poise that she looks like a model even waiting for the bus. |
+| 他 精心 做·了=completado/completed 一=un/a 个 精致 的 蛋糕 ， 孩子 赞赏 了=completado/completed 一=un/a 秒 ， 就=entonces/then 把 手 放·了=completado/completed 进去 。 | Hizo con esmero un pastel finísimo. El niño lo admiró un segundo y le metió la mano. | He took great care making an exquisite cake. The child admired it for a second, and then put a hand in it. |
 
 ## rule one-and-everyone
 
@@ -129,6 +132,7 @@ Two 精 words that don’t swap places: 精心 is how it was made (with great ca
 | 人=gente/people 人 都 有=tiene/has 局限 ， 我=mi/my 的 局限 是=es/is 早上 。 | Todos tenemos un límite; el mío son las mañanas. | Everyone has their limitations. Mine is mornings. |
 | 活动 限于 六·十 岁 以上 的 老人 ， 五·十·九 岁 的 刘 大爷 很 着急 。 | La actividad se limita a mayores de sesenta, y don Liu, de cincuenta y nueve, está desesperado. | The event is limited to people over sixty. Old Mr. Liu, who’s fifty-nine, is beside himself. |
 | 邻居 们 [评选/限于/融合] “ 最 安静 的 狗 ”， 没有=no_hay/there_isn’t 一=un/a 只 当选 。 | Los vecinos votaron por «el perro más callado», y no ganó ninguno. | The neighbors voted for the “Quietest Dog.” Not one was elected. |
+| 他=su/his 的 兴趣 局限 在=en/in 吃·上=(en)/on ， 可是 不 限于 早饭 。 | Su interés se limita a la comida, pero no se limita al desayuno. | His interests are confined to eating, but not limited to breakfast. |
 | ~ 我 很 认同 你 的 看法 。 | Coincido mucho con tu opinión. | I very much agree with you. |
 
 ## dialogue the-kitchen-wall

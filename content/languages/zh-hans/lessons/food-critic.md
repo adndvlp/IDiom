@@ -63,6 +63,7 @@ review:
 | 他 [品尝/混合/专用] 了=completado/completed 一=un/a 口=sorbo/sip 汤 ， 半天=buen_rato/a_long_while 没 说话 。 | Probó una cucharada de sopa y se quedó callado un buen rato. | He tasted a spoonful of soup and said nothing for a long while. |
 | 年纪 大=mayor/old 了 ， 味觉 会=futuro/will 慢·慢 变=volverse/become 弱 。 | Con la edad, el gusto se va debilitando. | Your sense of taste slowly gets weaker with age. |
 | 米饭 煮 得 久 一点儿 ， 口感 更 软 。 | Si cueces el arroz un poco más, queda más suave. | Cook the rice a little longer for a softer texture. |
+| 奶奶 做 菜=comida/food 不 看=leer/read 书 ： 这个 料 放 一点儿=un_poco/a_bit ， 那个 粉 放 一点儿=un_poco/a_bit ， 就=entonces/then 很 可口 。 | Mi abuela cocina sin recetario: un poco de este ingrediente, un poco de aquel polvo, y queda riquísimo. | Grandma doesn’t cook from a book. A bit of this, a bit of that powder, and it’s delicious. |
 
 ## rule what-goes-with-what
 

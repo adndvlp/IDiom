@@ -65,6 +65,7 @@ The palace ladder. At the top, the 皇帝, who had everything except free time. 
 | 他 爷爷 当=ser/be 过 官 ， 爸爸 给=a/to 官 开·过 车 ， 他 给=a/to 官 修·过 车 。 | Su abuelo fue funcionario; su papá le manejó el coche a un funcionario, y él le arregló el coche a otro. | His grandfather was an official. His father drove an official’s car, and he’s fixed an official’s car. |
 | [官员/朝代/后人] 来 参观 那 天 ， 所有 的 电梯 都 好=funcionar/working 了 。 | El día que vino de visita el funcionario, todos los elevadores funcionaban. | On the day the official came to visit, every elevator worked. |
 | 宫 里=en/in 有=hay/there_is 几=unos/a_few 千 个 房间 ， 皇帝 还是=aun_así/still 睡 不 着2=dormido/asleep 。 | El palacio tenía miles de habitaciones, y el emperador seguía sin poder dormir. | There were thousands of rooms in the palace, and the emperor still couldn’t sleep. |
+| 这 位 将军 得到 了=completado/completed 半=medio/half 个 天下 ， 回 家=casa/home 还是=aun_así/still 得2 先 洗 手 。 | Este general conquistó medio mundo, y en su casa igual tenía que lavarse las manos primero. | This general won half the world. At home he still had to wash his hands first. |
 
 ## rule placing-it-in-time
 
@@ -86,6 +87,7 @@ To get your bearings: 公元 numbers the years, with 公元前 for BC, and 朝�
 | 他 出去 了=completado/completed 十 分钟=minutos/minutes ， 其间 会议 结束 了 ， 蛋糕 也 没 了 。 | Salió diez minutos; entretanto terminó la junta y se acabó el pastel. | He stepped out for ten minutes. In the meantime the meeting ended, and so did the cake. |
 | [天下/势力/公元] 的 妈妈 都 觉得 你 穿 得 太 少 。 | Todas las mamás del mundo creen que vas poco abrigado. | Every mother under heaven thinks you’re not wearing enough. |
 | 后人 给=a/to 他 写·了=completado/completed 很 多=muchos/many 故事 ， 他 自己 只2 写·过 买 菜=comida/groceries 的 单=solo/only·子 。 | La posteridad escribió muchas historias sobre él; él solo escribió la lista del mercado. | Later generations wrote many stories about him. All he ever wrote himself was a shopping list. |
+| 公元 前 的 官 也 要=hay_que/have_to 开会 ， 哪个 朝代 都 一样 。 | Los funcionarios de antes de nuestra era también tenían juntas. En todas las dinastías es igual. | Officials in the BC era had to go to meetings too. It’s the same in every dynasty. |
 
 ## rule getting-it-and-keeping-it
 
@@ -108,6 +110,8 @@ To get your bearings: 公元 numbers the years, with 公元前 for BC, and 朝�
 | 会2 上=en/on 确立 了=completado/completed 三 个 目标 ， 没 说=decir/say 谁 来 做 。 | En la junta quedaron establecidos tres objetivos, y nadie dijo a quién le tocaban. | The meeting established three goals. Nobody said who was going to do them. |
 | 他 开创 了=completado/completed 一=un/a 个 新 时代=era/era ： 上班 可以 穿 拖鞋 。 | Inauguró una nueva era: se puede ir a trabajar en pantuflas. | He started a new era. You can wear slippers to work. |
 | 一=un/a 只 小 狗 跟随 他 走 了=completado/completed 十 公里 ， 他 只好 给=para/for 它 买·了=completado/completed 饭 。 | Un perrito lo siguió diez kilómetros, y no le quedó más que comprarle comida. | A little dog followed him for ten kilometers. In the end he had to buy it dinner. |
+| 他 在=en/at 家=casa/home 里=en/in 的 势力 是=es/is 半=medio/half 张2 沙发 ， 另 一半 被 猫 占有 了 。 | Su zona de influencia en casa es medio sofá. La otra mitad la ocupó el gato. | His sphere of influence at home is half a sofa. The cat holds the other half. |
+| 奶奶 开创 了=completado/completed 一=un/a 条 新 规则 ， 也 确立 了=completado/completed 她=su/her 的 地位 ： 谁 洗 碗 ， 谁 选 电视 节目=programa/program 。 | La abuela inauguró una regla nueva y dejó establecida su autoridad: quien lava los platos elige el programa de televisión. | Grandma introduced a new rule, and established her position: whoever washes the dishes picks the TV show. |
 
 ## rule grand-and-ordinary
 
@@ -127,6 +131,7 @@ To get your bearings: 公元 numbers the years, with 公元前 for BC, and 朝�
 | 计划 很 宏大 ， 存款 很 平凡 ： 一共 十·二 块 。 | El plan es grandioso; los ahorros, comunes y corrientes: doce yuanes en total. | The plan is grand. The savings are ordinary: twelve yuan in all. |
 | 他 讲=contar/tell 创业 的 艰辛 ， 讲=contar/tell·到=de/about 第-三 个 小时 ， 听 的 人=personas/people 也 很 艰辛 。 | Contó las penurias de emprender; a la tercera hora, las penurias eran de los que escuchaban. | He talked about the hardships of starting a business. By the third hour, it was a hardship for the audience too. |
 | [平凡/宏大/艰辛] 的 一=un/a 天 ： 没 迟到 ， 没 丢 东西 ， 没=no_hay/there_isn’t 人=gente/people 生气 。 | Un día común y corriente: no llegué tarde, no perdí nada, nadie se enojó. | An ordinary day: I wasn’t late, I didn’t lose anything, and nobody got angry. |
+| 官员 说=decir/say 计划 很 宏大 ， 跟随 他 的 人=personas/people 说=decir/say 过程 很 艰辛 。 | El funcionario dice que el plan es grandioso; los que lo siguen dicen que el camino es penoso. | The official says it’s a grand plan. The people following him say it’s been a hard road. |
 | ~ 我 只2 想·过 平凡 的 生活 。 | Yo solo quiero llevar una vida sencilla. | I just want to live an ordinary life. |
 
 ## dialogue not-a-good-job

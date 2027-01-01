@@ -65,6 +65,9 @@ A 天才 is born. 才华 is something you have and need to look after. A 大师 
 | 大师 只2 说=decir/say·了=completado/completed 一=un/a 句 ：“ 明天 再=luego/then 来 。” 他 来 了=completado/completed 二·十 年=años/years 。 | El maestro solo le dijo: «Vuelve mañana». Estuvo viniendo veinte años. | The master said only one thing: “Come back tomorrow.” He came for twenty years. |
 | 文艺 晚会 上=en/on ， 最 受=ser/be 欢迎=popular/popular 的 节目 是=es/is 晚饭 。 | En la gala artística, el número más aplaudido fue la cena. | At the arts gala, the most popular act was dinner. |
 | 五 岁 会=saber/can 弹 钢琴 的=que/that 是=es/is [天才/民歌/话筒] ， 五·十 岁 才 开始 学 的=que/that 是=es/is 勇敢 的 人=personas/people 。 | El que toca el piano a los cinco años es un genio; el que empieza a los cincuenta, un valiente. | Someone who can play the piano at five is a genius. Someone who starts at fifty is brave. |
+| 他 多才多艺 ， 会=sabe/can 唱 歌 ， 会=sabe/can 做饭 ， 可是 不 能=puede/can 一起 做 。 | Tiene muchos talentos: canta y cocina, pero no al mismo tiempo. | He’s multitalented. He can sing and he can cook, just not at the same time. |
+| 大师 说=decir/say 他 有=tiene/has 才华 ， 没 说=decir/say 是=es/is 什么 才华 。 | El gran maestro le dijo que tenía talento. No le dijo cuál. | The master told him he had talent. He didn’t say what kind. |
+| 文艺 晚会 排练 了=completado/completed 三 次=veces/times ， 每 次 都 少=faltar/be_missing 一=un/a 个 人=personas/people 。 | La velada artística se ensayó tres veces, y cada vez faltaba alguien distinto. | We rehearsed for the variety show three times, and each time somebody was missing. |
 
 ## rule tools-of-the-trade
 
@@ -86,6 +89,7 @@ A 天才 is born. 才华 is something you have and need to look after. A 大师 
 | 校长 一=en_cuanto/as_soon_as 拿=conseguir/get·到=lograr/manage [话筒/乐器/节奏] ， 就=entonces/then 不 还2 了 。 | En cuanto el director agarra el micrófono, ya no lo devuelve. | Once the principal gets hold of the microphone, he doesn’t give it back. |
 | 她 唱 了=completado/completed 一=un/a 个 晚上 ， 嗓子 休息·了=completado/completed 三 天=días/days ， 家 里=en/in 人=gente/people 也 休息·了=completado/completed 三 天=días/days 。 | Cantó toda la noche: su garganta descansó tres días, y la familia también. | She sang all night. Her voice got three days’ rest, and so did her family. |
 | 这 首 歌 录制 了=completado/completed 三·十 遍 ， 最后 用 的=que/that 是=es/is 第-一=primera/first 遍 。 | Grabaron la canción treinta veces, y al final usaron la primera toma. | They recorded this song thirty times, and in the end they used the first take. |
+| 一 打开 麦克风 ， 他=su/his 的 嗓子=voz/voice 就=entonces/then 不 听话 了 。 | En cuanto prendió el micrófono, la voz dejó de obedecerle. | The moment the microphone was switched on, his voice stopped doing as it was told. |
 
 ## rule what-you-hear
 
@@ -108,6 +112,8 @@ A 天才 is born. 才华 is something you have and need to look after. A 大师 
 | 最 [动听/古典/文艺] 的 是=es/is 这 几=unos/a_few 个 字 ：“ 今天 不用 加班 。” | Las palabras que mejor suenan son: «Hoy no hay que quedarse a trabajar». | The sweetest-sounding words are “No overtime today.” |
 | 鸟 从 早上 四 点 开始 歌唱 ， 没有=no_hay/there_isn’t 一=un/a 只 问·过 我=mi/my 的 意见 。 | Los pájaros empiezan a cantar a las cuatro de la mañana, y ninguno me ha pedido mi opinión. | The birds start singing at four in the morning. Not one of them has asked what I think. |
 | 一 曲 跳·完 ， 他 才 发现 踩 的 是=es/is 老师 的 脚 。 | Al terminar la pieza se dio cuenta de que lo que pisaba era el pie de la maestra. | When the dance was over, he realized it was the teacher’s foot he’d been stepping on. |
+| 录制 那 天 ， 狗 也 参加·了=completado/completed 歌唱 ， 节奏 比 我们 准=preciso/accurate 。 | El día de la grabación, el perro también cantó, y llevaba mejor el ritmo que nosotros. | On the day of the recording the dog joined in the singing. Its rhythm was better than ours. |
+| 这 首 古典 曲=pieza/piece 很 动听 ， 医院 用=con/with 它 来=para/to 叫=llamar/call 号=número/number 。 | Esta pieza clásica es preciosa. En el hospital la usan para llamar los turnos. | This classical piece is lovely. The hospital uses it to call out numbers. |
 
 ## rule one-more-time
 
@@ -127,6 +133,7 @@ A 天才 is born. 才华 is something you have and need to look after. A 大师 
 | 排练 的 时候 什么=todo/everything 都=todo/anything 错=equivocarse/go_wrong 了 ， 演出=función/show 的 时候 只2 错=equivocarse/go_wrong 了=completado/completed 一半 。 | En el ensayo salió todo mal; en la función, solo la mitad. | In rehearsal everything went wrong. In the show, only half of it did. |
 | 他 演奏 得 很 有=tiene/has 感情=sentimientos/feelings ， 可惜 大家 在=en/at 等 另 一=un/a 支 乐曲 。 | Tocó con mucho sentimiento; lástima que todos esperaban otra pieza. | He played with great feeling. It’s a pity everybody was expecting a different piece. |
 | 她 每 天 发 一=un/a 条 动态 ：“ 今天 练 琴 了=completado/completed 。” 楼 下=abajo/downstairs 每 天 回复 ：“ 知道 。” | Todos los días publica: «Hoy practiqué piano». Y todos los días el de abajo contesta: «Ya sé». | Every day she posts an update: “Practiced piano today.” Every day the person downstairs replies, “I know.” |
+| 看 她=su/her 的 动态 ， 生活 很 精彩 ； 看 她=su/her 的 厨房 ， 就=entonces/then 不 一定=necesariamente/necessarily 了 。 | Por lo que publica, su vida es fantástica; por su cocina, quién sabe. | From her posts, she has a wonderful life. From her kitchen, I’m not so sure. |
 | ~ 你 会=futuro/will 演奏 什么 乐器 ？ | ¿Qué instrumento tocas? | What instrument do you play? |
 
 ## dialogue is-the-cat-ill

@@ -85,6 +85,9 @@ review:
 | 射击 选手 说=decir/say ， 最 难 打=golpear/hit 中=dar_en/hit 的=que/that 是=es/is 早上 的 闹钟 。 | El tirador dice que lo más difícil de atinarle es al despertador. | The shooter says the hardest thing to hit is the alarm clock in the morning. |
 | 田径 场 上=en/on ， 爷爷 走 了=completado/completed 一=un/a 周=vuelta/lap ， 蚂蚁 也 走=irse/leave 了=completado/completed 一=un/a 周=vuelta/lap 。 | En la pista de atletismo el abuelo dio una vuelta, y una hormiga también. | Grandpa did a lap of the running track. So did an ant. |
 | 为了 这 场 赛事 ， 城 里=en/in 新 建 了=completado/completed 三 个 [场馆/称号/季军] ， 停车 位 一=un/a 个 也=ni/even 没有 。 | Para el evento construyeron tres recintos nuevos y ni un solo lugar de estacionamiento. | The city built three new venues for the event, and not one parking space. |
+| 体操 、 跳水 、 射击 ， 爷爷 都 懂 ， 在=en/at 沙发 上=en/on 都 懂 。 | Gimnasia, clavados, tiro: el abuelo sabe de todo, desde el sofá. | Gymnastics, diving, shooting: Grandpa’s an expert in all of them, from the sofa. |
+| 村 里=en/in 的 赛事 不 大 ， 可是 有=tiene/has 了=completado/completed 冠军 的 称号 ， 买 菜=verduras/vegetables 便宜 一=un/a 块 钱 。 | Las competencias del pueblo son chicas, pero con el título de campeón te rebajan un yuan en la verdura. | The village contest isn’t a big event, but with the title of champion you get one yuan off your vegetables. |
+| 田径 队 选拔 队员 ， 她 是=es/is 追·着 公共 汽车 跑 来 的=énfasis/emphasis ， 当场 入选 。 | El equipo de atletismo seleccionaba miembros. Ella llegó corriendo detrás del autobús, y quedó elegida ahí mismo. | The track team was selecting members. She arrived running after a bus, and was picked on the spot. |
 
 ## rule staying-in
 
@@ -106,6 +109,9 @@ review:
 | 她 从 三·千 人=personas/people 里=en/in 被 选拔 出来 ， 第-一=primera/first 件=unidad/unit 事 是=es/is 给=para/for 妈妈 打电话=llamo/call 。 | La eligieron entre tres mil, y lo primero que hizo fue llamarle a su mamá. | She was chosen out of three thousand people. The first thing she did was call her mom. |
 | 世界 排名 第-八 ， 在=en/at 家=casa/home 里=en/in 排名 第-四 ， 猫 排=ordenar/arrange 第-三=tercer/third 。 | Es la octava del mundo y la cuarta en su casa; el tercer lugar es del gato. | She’s ranked eighth in the world and fourth at home. The cat’s third. |
 | 最后=último/last 一=un/a 秒 ， 他 [夺取/落后/淘汰] 了=completado/completed 胜利 ， 也 丢 了=completado/completed 一=un/a 只 鞋 。 | En el último segundo conquistó la victoria y perdió un zapato. | In the last second he snatched victory and lost a shoe. |
+| 他 第-一=primer/first 场 就=entonces/then 被 淘汰 了 ， 正好=justo/as_it_happens 赶上 回 家=casa/home 的 火车 。 | Lo eliminaron en el primer partido, y alcanzó justo el tren de regreso. | He was knocked out in the first round, just in time to catch the train home. |
+| 他 一直 落后 ， 排名 最后=último/last ， 可是 笑 得 最 久 。 | Iba siempre atrás y quedó en último lugar, pero fue el que más tiempo sonrió. | He was behind the whole way and ranked last, but he smiled the longest. |
+| 姐姐 夺 了=completado/completed 银牌 ， 弟弟 夺取 了=completado/completed 她=su/her 的 巧克力 。 | La hermana ganó la medalla de plata, y el hermanito conquistó los chocolates de ella. | She took the silver medal, and her little brother captured her chocolate. |
 
 ## rule well-known
 

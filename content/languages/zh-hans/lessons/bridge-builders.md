@@ -65,6 +65,9 @@ On a 工地 everything wears a helmet. 水泥, “water mud,” is powder until 
 | 这 座 城市 里=en/in 最 老 的 建筑物 是=es/is 一=un/a 个 厕所 ， 很 受=ser/be 保护 。 | La construcción más antigua de la ciudad es un baño, y está muy protegido. | The oldest building in this city is a toilet. It’s very well protected. |
 | 我们=nuestro/our 公司 用 的 高新技术 ， 主要=sobre_todo/mainly 是=es/is 一=un/a 把=unidad/unit 椅子 和 一 根 胶带 。 | La alta tecnología de la empresa consiste sobre todo en una silla y cinta adhesiva. | The high technology our company uses is mainly a chair and some tape. |
 | 过2·了=completado/completed 劳动=trabajo/labor 节=día/day ， [工地/水泥/尺] 上=en/on 又=además/also 招 了=completado/completed 一·百 个 工人 。 | Pasado el Día del Trabajo, contrataron a otros cien obreros en la obra. | After Labor Day, they took on another hundred workers at the site. |
+| 水泥 还=todavía/still 没 干2 ， 一=un/a 只 鸡 走 了=completado/completed 过去 ， 留下 了=completado/completed 签名=firma/signature 。 | El cemento todavía no se secaba cuando pasó una gallina y dejó su firma. | Before the cement was dry, a chicken walked across it and left its signature. |
+| 这 座 建筑物 用·了=completado/completed 很 多=muchos/many 高新技术 ， 可是 没有=no_hay/there_isn’t 人=gente/people 找 得到 厕所 。 | Este edificio tiene muchísima alta tecnología, pero nadie encuentra el baño. | This building’s full of advanced technology, but nobody can find the bathroom. |
+| 孩子 是=es/is 两 家 人=personas/people 的 桥梁 ， 也 占据 了=completado/completed 两 家 人=personas/people 的 沙发 。 | El niño es un puente entre las dos familias, y ocupa los sofás de ambas. | The child’s a bridge between two families. He’s also taken over both their sofas. |
 
 ## rule straight-up
 
@@ -86,6 +89,7 @@ To build you have to 测量, and for that there’s the 尺, which is a ruler an
 | 钢琴 吊·在=en/at 半=medio/half 空中 ， 整 条 街 的 人=personas/people 都 不 敢 呼吸 。 | El piano colgaba en el aire, y nadie en la calle se atrevía a respirar. | The piano was hanging in midair, and nobody in the street dared breathe. |
 | 奶奶 的 尺子 量·过 三 代=generaciones/generations 人 的 裤子 。 | La regla de la abuela ha medido los pantalones de tres generaciones. | Grandma’s ruler has measured the pants of three generations. |
 | 三 尺 等于 一 米 ， 所以 他 说=decir/say 自己 身高 五 [尺/寸/足] 多=más/more ， 听 起来=al/when 很 高 。 | Tres chi son un metro; por eso dice que mide más de cinco chi, que suena altísimo. | Three chi make a meter, so he says he’s over five chi tall. It sounds like a lot. |
+| 这 座 山 几乎 是=es/is 垂直 的=énfasis/emphasis ， 只2 是=es/is 羊=cabra/goat 不 知道 。 | Esta montaña es casi vertical, pero las cabras no lo saben. | This mountain’s almost vertical. Nobody’s told the goats. |
 
 ## rule holding-it-up
 
@@ -108,6 +112,8 @@ The part of a building you don’t see is the part that 支撑 it. 撑 is pushin
 | 这 条 路 一直 延伸 到=hasta/to 海 边 ， 走·到=hasta/to 头=extremo/end 就 是=es/is 鱼 店 。 | El camino se extiende hasta el mar; al final está la pescadería. | The road stretches all the way to the sea. At the end of it there’s a fish shop. |
 | 狗 占据 了=completado/completed 沙发 ， 猫 占据 了=completado/completed 狗 。 | El perro ocupó el sofá, y el gato ocupó al perro. | The dog took over the couch, and the cat took over the dog. |
 | 全 靠=depender_de/rely_on 一=un/a 杯=taza/cup 咖啡 [支撑/占据/延伸] 到 下班 。 | Llegó a la hora de la salida sostenido por un solo café. | One cup of coffee held him up until the end of the workday. |
+| 他 用=con/with 一 根 筷子 支2·着 窗户 ， 支撑 了=completado/completed 一=un/a 个 夏天 。 | Sostuvo la ventana con un palillo chino, y aguantó todo el verano. | He propped the window open with a chopstick, and it held all summer. |
+| 小 路 一直 延伸 到=hasta/to 海 边 ， 足 有=hay/there_is 十 公里 ， 他 走·到=hasta/to 一半 想=recordar/remember·起=a_la_memoria/to_mind 没 关=apagar/turn_off 火 。 | El sendero se extiende hasta el mar: diez kilómetros bien medidos. A la mitad se acordó de que no había apagado la estufa. | The path runs all the way to the sea, a good ten kilometers. Halfway there, he remembered he hadn’t turned off the stove. |
 
 ## rule how-impressive
 
@@ -130,6 +136,7 @@ To tell people about a big project you need figures and gestures: a train’s �
 | 旧 报纸 的 用处 很 多=muchos/many ， 看=leer/read 新闻 是=es/is 最后=último/last 一=una/one 个 。 | El periódico viejo sirve para mucho; leer noticias es lo último. | Old newspapers have many uses. Reading the news is the last of them. |
 | 事情 大致 是=es/is 这样 ： 我 睡·着2=dormido/asleep 了 ， 鱼=pez/fish 没 睡·着2=dormido/asleep 。 | El asunto fue más o menos así: yo me dormí; el pez, no. | What happened was roughly this: I fell asleep, and the fish didn’t. |
 | 这 个 西瓜 [足/支/尺] 有=tiene/has 十 公斤 ， 我们 吃·了=completado/completed 三 天=días/days 。 | Esta sandía pesaba sus buenos diez kilos: la comimos durante tres días. | This watermelon weighed a good ten kilos. It took us three days to eat it. |
+| 车=tren/train 的 时速 是=es/is 三·百 公里 ， 他 睡·着2=dormido/asleep 的 速度 更 惊人 。 | El tren va a trescientos kilómetros por hora, pero más asombroso es lo rápido que se duerme él. | The train does three hundred kilometers an hour. The speed he falls asleep at is even more astonishing. |
 | ~ 这个 设计 非常 巧妙 。 | Este diseño es muy ingenioso. | This design is very ingenious. |
 
 ## dialogue the-bridge-and-the-village

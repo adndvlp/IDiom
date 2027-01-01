@@ -65,6 +65,7 @@ review:
 | 士兵 们 学=aprender/learn 的 第-一=primera/first 件=unidad/unit 事 是=es/is 整理 床 ， 第-二=segunda/second 件 是=es/is 重新 整理 。 | Lo primero que aprende un soldado es a tender la cama; lo segundo, a tenderla otra vez. | The first thing soldiers learn is how to make a bed. The second is how to make it again. |
 | 一 支 军队 最 怕 的 人=personas/people 是=es/is 厨师 ， 因为 他 会=futuro/will 生气 。 | La persona más temida de un ejército es el cocinero, porque se puede enojar. | The person an army fears most is the cook, because he might get angry. |
 | 女儿 长2·大 以后 也 当=ser/be 了=completado/completed 军人 ， 爷爷 一=un/a 个 字 没 说=decir/say ， 擦 了=completado/completed 三 遍 她 的 鞋 。 | La nieta creció y también se hizo militar. El abuelo no dijo nada: le limpió los zapatos tres veces. | When his granddaughter grew up, she joined the army too. Grandpa said nothing. He polished her shoes three times. |
+| 军队 可以 停 一=un/a 天 ， 厨房 不行 。 | El ejército puede parar un día; la cocina, no. | The army can stop for a day. The kitchen can’t. |
 
 ## rule under-fire
 
@@ -89,6 +90,10 @@ review:
 | 部队 夜 里=en/in 渡 河 ， 谁 也=ni/even 不 敢 咳嗽 。 | La tropa cruzó el río de noche, y nadie se atrevía a toser. | The troops crossed the river at night, and nobody dared cough. |
 | 外婆 没 敢 杀 那 只 鸡 ， 养=cuidar/keep·了=completado/completed 它 八 年=años/years 。 | Mi abuela no se atrevió a matar a la gallina, y la cuidó ocho años. | My grandmother couldn’t bring herself to kill the chicken. She kept it for eight years. |
 | 战斗 结束 以后 ， 两 边 的 士兵 用=con/with 同一 条 河 洗 脸 。 | Al terminar el combate, los soldados de los dos bandos se lavaron la cara en el mismo río. | After the battle, the soldiers from both sides washed their faces in the same river. |
+| 孩子 的 武器 是=es/is 眼泪 ， 爸爸 一=un/a 秒 也 抵抗 不 了2=poder/able 。 | El arma de los niños son las lágrimas, y papá no resiste ni un segundo. | A child’s weapon is tears. Dad can’t hold out for even a second. |
+| 他 跟 一=un/a 个 打=abrir/open 不 开=abrir/open 的 瓶子 顽强 地 战斗 了=completado/completed 十 分钟=minutos/minutes 。 | Combatió con tenacidad diez minutos contra un frasco que no se abría. | He fought tenaciously for ten minutes with a jar that wouldn’t open. |
+| 战争 结束 以后 ， 村 里=en/in 的 英雄 回 家=casa/home 种地 ， 谁 也=ni/even 没 说=decir/say 自己 是=es/is 英雄 。 | Al acabar la guerra, los héroes del pueblo volvieron a labrar la tierra, y ninguno dijo que lo fuera. | When the war was over, the village’s heroes went home to farm the land, and not one of them said they were a hero. |
+| 他 写 的 书 里=en/in ， 每 一 页 都 有=hay/there_is 人=gente/people 被 杀 ， 可是 他 自己 看见 血 就=entonces/then 晕 。 | En los libros que escribe matan a alguien en cada página, pero él se marea cuando ve sangre. | Somebody’s killed on every page of the books he writes. He himself faints at the sight of blood. |
 
 ## rule what-it-was-for
 
@@ -111,6 +116,8 @@ review:
 | 和平 就 是=es/is 早上 被 鸟 吵=con_ruido/by_noise 醒 ， 不 是=es/is 被 别的 。 | La paz es que por la mañana te despierten los pájaros, y no otra cosa. | Peace is being woken up in the morning by the birds, and not by anything else. |
 | 这 种 减肥 办法 反=anti/anti 科学 ， 也 反=anti/anti 饺子 。 | Este método para adelgazar es anticientífico, y además antidumplings. | This weight-loss method is anti-science, and also anti-dumpling. |
 | [战争/信念/部队] 结束 那 天 ， 他 做 的 第-一=primera/first 件=unidad/unit 事 是 睡觉 。 | El día que terminó la guerra, lo primero que hizo fue dormir. | The day the war ended, the first thing he did was sleep. |
+| 他们 渡·过 了=completado/completed 最 难 的 一=un/a 年 ， 靠=depender_de/rely_on 的 是=es/is 一=un/a 个 信念 和 很 多=muchos/many 方便面 。 | Lograron pasar el año más difícil gracias a una convicción y a mucha sopa instantánea. | They got through the hardest year on one belief and a lot of instant noodles. |
+| 放假 那 天 ， 学生·们 觉得=siento/feel 自己 被 解放 了 ， 妈妈·们 觉得=siento/feel 革命 开始 了 。 | El día que empiezan las vacaciones, los estudiantes se sienten liberados, y las mamás sienten que empieza la revolución. | On the first day of the school break, the students feel they’ve been liberated. Their mothers feel a revolution has begun. |
 | ~ 每 个 人=personas/people 都 希望 世界 和平 。 | Todos deseamos la paz en el mundo. | Everybody wants world peace. |
 
 ## dialogue the-cook

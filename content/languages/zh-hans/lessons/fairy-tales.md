@@ -107,6 +107,7 @@ The voice of a fairy tale. 渴望 is being thirsty for something that isn’t wa
 | 听说 最后=último/last 一=un/a 块=trozo/piece 蛋糕 是=es/is 猫 吃 的=énfasis/emphasis ， 大家 后悔 不已 。 | Al saber que el último trozo de pastel se lo comió la gata, todos se arrepintieron muchísimo. | When they heard the cat had eaten the last piece of cake, they were all filled with regret. |
 | “ 月亮 为何 跟=sigue/follow·着 我 ？”“ 因为 你 走 得 慢 。” | «¿Por qué me sigue la luna?». «Porque caminas despacio». | “Why does the moon follow me?” “Because you walk slowly.” |
 | [即便/为何/不已] 下雨 ， 他 也=aun_así/still 要=hay_que/have_to 洗 车 ， 计划 就是 计划 。 | Aunque llueva, él lava el coche: un plan es un plan. | Even if it’s raining, he’ll wash the car. A plan’s a plan. |
+| 即便 是=es/is 神奇 的 棍 ， 也 不 会=futuro/will 自己 扫 地2=suelo/floor 。 | Por muy mágico que sea un palo, no barre solo. | Even a magic stick won’t sweep the floor by itself. |
 | ~ 这个 童话 的 结尾 很 悲伤 。 | El final de este cuento es muy triste. | This fairy tale has a very sad ending. |
 
 ## dialogue the-princess-has-a-job

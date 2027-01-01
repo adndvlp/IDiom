@@ -85,6 +85,7 @@ review:
 | 感谢 大家 给予 我们 的 帮助=ayuda/help 。 | Gracias a todos por la ayuda que nos han brindado. | Thank you all for the help you’ve given us. |
 | 贫困 家庭 的 孩子 可以 免费 上=en/on 夏令营 。 | Los niños de familias pobres pueden ir gratis al campamento. | Children from poor families can go to the summer camp for free. |
 | 老师 给予 他=su/his 的 不 只2 是=es/is 知识 ， 还 有=hay/there_is 信心 。 | El maestro no solo le dio conocimientos, también confianza. | What his teacher gave him wasn’t only knowledge. It was confidence. |
+| 这 个 月 他们 救助 了=completado/completed 十·二 只 狗 ， 总计 丢 了=completado/completed 九 只2 鞋 。 | Este mes rescataron a doce perros y perdieron, en total, nueve zapatos. | This month they rescued twelve dogs and lost a total of nine shoes. |
 | ~ 社区 非常 关爱 一=un/a 个 人=personas/people 生活 的 老人 。 | El barrio está muy pendiente de los ancianos que viven solos. | The community takes good care of older people who live alone. |
 
 ## rule from-the-heart

@@ -85,6 +85,7 @@ A 公告 is an official notice. 事项 are the points you need to attend to, as 
 | 晚饭 吃 什么 ， 我们 家=casa/home 一向 投票 决定 。 | En mi casa siempre votamos qué cenar. | At our house, we always vote on what’s for dinner. |
 | 这个 班 很 民主 ， 连 教室 的 颜色 都=hasta/even 是=es/is 大家 选 的=énfasis/emphasis 。 | Este grupo es muy democrático: hasta el color del salón lo eligieron entre todos. | This class is very democratic. Everyone even got to choose the color of the classroom. |
 | 快递=paquete/package·员=sufijo/suffix 要求=pedir/ask_for 当面 检查 包裹 。 | El mensajero pide revisar el paquete en su presencia. | The courier asks you to check the package in front of him. |
+| 我们 家 很 民主 ： 吃 什么 大家 投票 ， 最后 吃 奶奶 想 吃 的=énfasis/emphasis 。 | Mi familia es muy democrática: votamos qué comer, y al final comemos lo que quiere la abuela. | Our family’s very democratic. We all vote on what to eat, and then we eat what Grandma wants. |
 | ~ 我 给=por/for 那 只 最 胖 的 猫 投=echar/cast 了=completado/completed 一=un/a 票 。 | Yo voté por el gato más gordo. | I voted for the fattest cat. |
 
 ## rule everyone-together

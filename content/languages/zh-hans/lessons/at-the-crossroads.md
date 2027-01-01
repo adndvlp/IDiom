@@ -85,6 +85,7 @@ Four ways to end a dilemma. 干脆 cuts straight through it; 算了 lets it go; 
 | 他 回答 得 很 干脆 ：“ 不 去 。” | Contestó sin rodeos: «No voy». | His answer was short and sweet: “Not going.” |
 | 好 不 容易 放假 了 ， 老板=jefe/boss 又 发·来=acá/here 一=un/a 个 文件=archivo/file 。 | Con lo que costó llegar a las vacaciones, y el jefe ya mandó otro archivo. | My vacation had finally come, and then the boss sent another file. |
 | 孩子 [总算/干脆/未必] 睡 了 ， 大人 们 谁 也=ni/even 不 敢 咳嗽 。 | El niño por fin se durmió, y ningún adulto se atreve ni a toser. | The baby’s finally asleep, and none of the grown-ups dares to cough. |
+| 好容易 排·到=(llegar_a)/to 我 ， 他们 下班 了 。 | Por fin me tocaba, y se acabó el horario de atención. | After all that, it was finally my turn, and they closed for the day. |
 | ~ 这 件=unidad/unit 事 还是=mejor/better 算了 吧 。 | Mejor dejemos este asunto. | Let’s just drop it. |
 
 ## rule on-the-other-hand
@@ -131,6 +132,7 @@ A crossroads usually comes after a blow. 挫折 is the setback, and 艰难 the u
 | 开始 的 几=unos/a_few 年=años/years 很 艰难 ， 他们 俩 分=dividir/share 吃 一=un/a 碗 面2=fideos/noodles 。 | Los primeros años fueron duros: compartían un plato de fideos entre los dos. | The early years were hard. The two of them used to share one bowl of noodles. |
 | 窗户 没 关 严 ， 猫 已经 出去 散步 了 。 | La ventana no quedó bien cerrada, y el gato ya salió de paseo. | The window wasn’t shut properly, and the cat’s already out for a walk. |
 | 这里 的 规定 很 严 ， 连 鲜花 也 不 能=puede/can 带=llevar/take 进去 。 | Aquí las reglas son estrictas: no dejan entrar ni flores. | The rules are strict here. You can’t even bring in flowers. |
+| 这 一=un/a 步 很 艰难 ， 他 后退 了=completado/completed 三 次=veces/times ， 才 对=a/to 她 说=decir/say·出=lograr/manage “ 你好 ”。 | Fue un paso difícil: retrocedió tres veces antes de decirle «hola». | It was a hard step to take. He backed away three times before he managed to say hello to her. |
 
 ## rule people-and-trades
 

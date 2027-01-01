@@ -65,6 +65,7 @@ review:
 | 奶奶 的 耳朵 很 尖 ， 隔=a_través_de/across·着 两 层 楼=piso/floor 都=hasta/even 能 听见 我 开=abrir/open 冰箱 。 | La abuela tiene el oído finísimo: a dos pisos de distancia me oye abrir el refrigerador. | Grandma has sharp ears. From two floors away, she can hear me open the fridge. |
 | 草原 上=en/on 没有=no_hay/there_isn’t 红绿灯 ， 只有=solo/only 牛 过2=cruzar/cross 马路 。 | En la pradera no hay semáforos; solo vacas que cruzan el camino. | There are no traffic lights on the grassland, just cows crossing the road. |
 | 高原 的 天=cielo/sky 蓝 得 像 刚 洗·过 一样 。 | En el altiplano, el cielo es tan azul que parece recién lavado. | Up on the plateau, the sky’s so blue it looks freshly washed. |
+| 两 座 山峰 相连 ， 像=como/like 两 个 人=personas/people 在=en/at 小 声=voz/voice 说=decir/say 别人 的 事 。 | Dos picos unidos, como dos personas que hablan bajito de otra. | Two peaks joined together, like two people whispering about somebody else. |
 
 ## rule where-it-lies
 
@@ -86,6 +87,7 @@ To say where things are: 地形 is the shape of the land, 地域 is a region wit
 | 火车 站=estación/station 一带 的 包子=bollos/buns 最 便宜 ， 也 最 香 。 | Los bollos de por la estación son los más baratos y los que mejor huelen. | The buns around the train station are the cheapest, and they smell the best too. |
 | 不同 地域 的 人=personas/people ， 连 打招呼 的 方式 都=hasta/even 不 一样 。 | La gente de cada región tiene hasta su propia manera de saludar. | People from different regions even say hello in different ways. |
 | 他 研究·了=completado/completed 一=un/a 天 [地形/村庄/湿度] ， 最后 决定 问 路边 的 孩子 。 | Estudió el terreno todo el día, y al final decidió preguntarle a un niño que pasaba. | He studied the terrain all day, and in the end decided to ask a child by the road. |
+| 他 买·了=completado/completed 最 贵 的 装备 ， 研究·了=completado/completed 地形 ， 然后 坐 车 上=en/on 了=completado/completed 山 。 | Compró el equipo más caro, estudió el relieve y luego subió la montaña en coche. | He bought the most expensive gear, studied the terrain, and then took a bus up the mountain. |
 
 ## rule height-and-distance
 
@@ -128,6 +130,7 @@ In the north everything’s 干燥 and your lips crack; in the south it’s 潮�
 | 他 装备 齐全 ： 帐篷 、 地图 、 三 双 鞋 ， 就=solo/only 差=faltar/be_short_of 力气 。 | Trae el equipo completo: casa de campaña, mapa, tres pares de zapatos. Nada más le falta fuerza. | He’s got all the gear: a tent, a map, three pairs of shoes. All he’s missing is the energy. |
 | 一=un/a 阵 风 把 报纸 吹·走=lejos/away 了 ， 也 把 坏=malo/bad 消息=noticia/news 吹·走=lejos/away 了 。 | Una ráfaga se llevó el periódico, y de paso las malas noticias. | A gust of wind blew the newspaper away, and the bad news with it. |
 | 教室 里=en/in 响·起=empezar/start [一阵/一带/山坡] 笑 声=sonido/sound ， 老师 也=tampoco/either 没 忍·住=aguantar/hold 。 | En el salón se oyeron carcajadas, y el maestro tampoco se aguantó. | There was a burst of laughter in the classroom, and the teacher couldn’t hold back either. |
+| 不同 地域 有=tiene/has 不同 的 烦恼 ： 北方 太 干燥 ， 南方 的 湿度 能=puede/can 养 鱼=pez/fish 。 | Cada región tiene sus problemas: el norte es demasiado seco, y con la humedad del sur se podrían criar peces. | Different regions, different troubles. The north’s too dry, and the south’s humid enough to keep fish in. |
 | ~ 这 一带 的 房子 都 很 潮湿 。 | Las casas de esta zona son todas muy húmedas. | The houses around here are all very damp. |
 
 ## dialogue take-it-slowly

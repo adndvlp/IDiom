@@ -65,6 +65,10 @@ When the worst happens, 灾难, some people get out and others go in: the ones h
 | 护士 给=a/to 伤员 讲=contar/tell 笑话 ， 伤员 说=decir/say ， 伤口 更 疼 了 。 | La enfermera les contaba chistes a los heridos, y ellos decían que les dolía más la herida. | The nurse told the wounded jokes. They said it made their wounds hurt more. |
 | 那 个 包子 店 停 业 三 天=días/days ， 全 店 去 救灾 了 。 | El local de bollos cerró tres días: todos se fueron a ayudar a los damnificados. | The bun shop closed for three days. The whole staff had gone to help with the relief effort. |
 | 对=para/for 蚂蚁 来=para/to 说=decir/say ， 一=un/a 杯 打=volcar/knock 翻 的 水 就 是=es/is 一=un/a 场 [灾难/救援/伤员] 。 | Para una hormiga, un vaso de agua derramado es una catástrofe. | To an ant, a spilled glass of water is a catastrophe. |
+| 救灾 的 车 日夜 往 灾区 运送 水 和 药 。 | Los camiones de auxilio llevan agua y medicinas a la zona del desastre día y noche. | Relief trucks are taking water and medicine to the disaster area day and night. |
+| 爸爸 做 饭 是=es/is 一=un/a 场 小 灾难 ， 也 是=es/is 对=para/for 全 家 的 考验 。 | Cuando cocina papá es una pequeña catástrofe, y una prueba para toda la familia. | Dad’s cooking is a small catastrophe, and a test for the whole family. |
+| 听见 有=hay/there_is 人=gente/people 喊 “ 救命=¡auxilio!/help! ”， 大家 都 聚集 过去 ， 原来=resulta_que/it_turns_out 他 在=está/is 跟 一=un/a 条 小 鱼=pez/fish 说话 。 | Alguien gritó «¡auxilio!» y todos acudieron. Resultó que le hablaba a un pececito. | Somebody shouted “Help!” and everyone gathered around. It turned out he was talking to a little fish. |
+| 一=un/a 只 狗 协助 医生 找·到=lograr/manage 了=completado/completed 三 名 伤员 ， 奖品 是=es/is 三 根 香肠 。 | Un perro ayudó a los médicos a encontrar a tres heridos. Su premio fueron tres salchichas. | A dog helped the doctors find three of the injured. Its prize was three sausages. |
 
 ## rule lending-hands
 
@@ -86,6 +90,7 @@ These are the orders of whoever’s in charge: 封闭 the road, 运送 water, �
 | 闭·上=bien/shut 嘴 ， 听 三 分钟 ， 你 会=futuro/will 知道 很 多=muchos/many 事 。 | Cierra la boca y escucha tres minutos: te enterarás de muchas cosas. | Shut your mouth and listen for three minutes. You’ll learn a lot. |
 | 一 架 小 飞机 运送 了=completado/completed 三·十 袋 面包 和 一=un/a 位 医生 。 | Una avioneta llevó treinta bolsas de pan y a un médico. | A small plane carried in thirty bags of bread and one doctor. |
 | 小 狗 [协助/封闭/聚集] 警察 找·到=lograr/manage 了=completado/completed 钱 包=bolsa/bag ， 钱 包=envolver/wrap 里=en/in 只2 有=hay/there_is 它 的 照片 。 | El perrito ayudó a la policía a encontrar la cartera, y en ella solo había una foto suya. | The puppy helped the police find the wallet. All there was in it was the puppy’s picture. |
+| 路 封闭 了=completado/completed 三 天=días/days ， 他 得以 在=en/at 家=casa/home 吃·上=en/at 热=caliente/hot 饭 。 | La carretera estuvo cerrada tres días, y gracias a eso él pudo comer caliente en su casa. | The road was closed for three days, which meant he got to eat hot meals at home. |
 
 ## rule through-wind-and-rain
 
@@ -107,6 +112,7 @@ What you hold out against: 日夜 without a break, 风雨 outside and in. 考验
 | 爷爷 奶奶 一起 走·过2 四·十 年 风雨 ， 现在 为=por/to 看=ver/watch 什么 节目=programa/program 吵架 。 | Los abuelos han pasado juntos cuarenta años de tempestades, y ahora se pelean por el programa que van a ver. | Grandma and Grandpa have been through forty years of storms together, and now they fight over what to watch on TV. |
 | 他 绝望 地 看=mirar/look_at·着 空 空2 的 冰箱 ， 冰箱 也 看=mirar/look_at·着 他 。 | Miraba con desesperación el refrigerador vacío, y el refrigerador lo miraba a él. | He looked in despair at the empty fridge. The fridge looked back at him. |
 | 她 [不顾/得以/协助] 大家 反对 ， 把 头发 做 成 了=completado/completed 绿色 。 | Sin hacer caso de nadie, se pintó el pelo de verde. | Ignoring everyone’s objections, she dyed her hair green. |
+| 他 不顾 风雨 跑 去 见 她 ， 她 说=decir/say ：“ 你 怎么=por_qué/how_come 不 带 伞 ？” | Corrió a verla sin hacer caso del viento ni de la lluvia, y ella le dijo: «¿Por qué no traes paraguas?». | He ran to see her in spite of the wind and rain. “Why didn’t you bring an umbrella?” she said. |
 
 ## rule after-the-worst
 
@@ -128,6 +134,7 @@ What you hold out against: 日夜 without a break, 风雨 outside and in. 考验
 | 桥 修=reparar/repair·好=listo/done 了 ， 两 边 的 村·子 得以 继续 吵架 。 | Con el puente reparado, los dos pueblos pudieron seguir peleándose. | The bridge was repaired, and the two villages were able to go on arguing. |
 | 重建 学校 的 时候 ， 孩子 们 要求=pedir/ask 窗户 再=más/more 大 一 点 。 | Cuando se reconstruyó la escuela, los niños pidieron ventanas más grandes. | When the school was being rebuilt, the children asked for bigger windows. |
 | 小 鸟 用=tardar/take·了=completado/completed 三 天=días/days ， 把 被 风 吹·掉 的 家=casa/home [重建/运送/考验] 好=listo/done 了 。 | En tres días, el pajarito reconstruyó la casa que se le llevó el viento. | It took the little bird three days to rebuild the home the wind had blown away. |
+| 空调 上=en/on 的 鸟 把 家园 又 建 了=completado/completed 一=una/one 次 ， 比 上=pasado/last 次 的 结实 。 | El pájaro del aire acondicionado volvió a construir su hogar, y más firme que el anterior. | The bird on the air conditioner has built its home all over again, sturdier than the last one. |
 | ~ 我们 要=ir_a/going_to 一起 重建 家园 。 | Vamos a reconstruir juntos nuestro hogar. | We’ll rebuild our home together. |
 
 ## dialogue seventy-two-hours

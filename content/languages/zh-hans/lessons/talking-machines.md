@@ -64,6 +64,7 @@ review:
 | 手机 地图 里=en/in 的 声音=voz/voice 是=es/is 合成 的 ， 生气 却 像=parecerse/be_alike 是=es/is 真 的 。 | La voz del navegador es sintética, pero el enojo parece de verdad. | The voice on the GPS is synthetic, but the annoyance sounds real. |
 | 人工 智能=inteligencia/intelligence 玩 游戏 很 厉害=fuerte/hard ， 可是 赢 了=completado/completed 以后 不 会=futuro/will 请=invitar/invite 你 吃 饭=cena/dinner 。 | La inteligencia artificial juega muy bien, pero cuando gana no te invita a cenar. | Artificial intelligence is brilliant at games, but it won’t buy you dinner when it wins. |
 | 医生 用 它 [识别/干扰/存储] 肺 部=unidad/unit 图像 里=en/in 的 小 问题=problema/problem 。 | Los médicos la usan para detectar pequeños problemas en las imágenes de los pulmones. | Doctors use it to identify small problems in images of the lungs. |
+| 她 把 自己 和 月亮 合成 在=en/at 一=un/a 张2 照片 里=en/in ， 月亮 比 她 清晰 。 | Se puso a sí misma y a la luna en una misma foto con la computadora. La luna salió más nítida. | She combined herself and the moon in one photo. The moon came out clearer. |
 
 ## rule how-well
 
@@ -85,6 +86,9 @@ review:
 | 信号 不 好=bueno/good ， 只2 有=hay/there_is “ 借=prestar/lend 钱 ” 两 个 字 特别 清晰 。 | Había mala señal; lo único nítido fue la palabra «préstame». | The signal was bad. The only words that came through clearly were “lend me.” |
 | 双方 带·来=acá/here 的 礼物 一模一样 ： 都=todo/all 是=es/is 对方 去年 送 的=énfasis/emphasis 。 | Los dos llevaron regalos idénticos: los que el otro les había dado el año pasado. | They’d brought each other exactly the same kind of present: the one they’d been given last year. |
 | 这 种 按摩 只2 对=a/to [特定/清晰/精确] 的 人=personas/people 有效 ， 比如 我 。 | Este masaje solo les sirve a ciertas personas específicas; por ejemplo, a mí. | This kind of massage only works on specific people. Me, for instance. |
+| 时间 不用 太 精确 ， 老 王 说=decir/say 的 “ 马上 ” 是=es/is 半=medio/half 个 小时 。 | No hace falta ser tan exactos con la hora: el «ahorita» del viejo Wang es media hora. | No need to be too exact about the time. Old Wang’s “right away” is half an hour. |
+| 猫 很 精准 ， 只2 在=en/at 特定 的 时间 叫=maullar/meow ： 早上 五 点 。 | El gato es muy preciso: maúlla solo a una hora específica, las cinco de la mañana. | The cat’s very precise. It only meows at one specific time: five in the morning. |
+| 扫描 出来 的 画=dibujo/picture 跟 原来 的 一模一样 ， 连 咖啡 也 在=está/is 。 | El dibujo escaneado es idéntico al original, hasta con la mancha de café. | The scanned picture is identical to the original, coffee stain and all. |
 
 ## rule moving-data
 
@@ -106,6 +110,8 @@ Data gets 存储, gets 传输, and on the way something 干扰 it. 混 is mixing
 | 请 不要 干扰 司机 ， 也=tampoco/either 不 要 教 他 怎么 开 。 | Favor de no distraer al chofer, ni de enseñarle a manejar. | Please don’t disturb the driver, and don’t teach him how to drive either. |
 | 他 把 盐 和 糖 混 了 ， 从此 咖啡 有=tiene/has 了=completado/completed 新 口味=sabor/flavor 。 | Confundió la sal con el azúcar, y desde entonces el café tiene un sabor nuevo. | He mixed up the salt and the sugar, and now coffee comes in a new flavor. |
 | 他 在=está/is 公司 [混/存储/传输] 了=completado/completed 十 年 ， 连 打印机 在=está/is 哪儿 都=ni/even 不 知道 。 | Lleva diez años en la empresa nomás pasándola: ni siquiera sabe dónde está la impresora. | He’s been muddling along at the company for ten years. He doesn’t even know where the printer is. |
+| 文件=archivo/file 传输 得 很 快=rápido/quickly ， 存储 得 很 好=bueno/good ， 就是=y_ya/that’s_all 找 不 到=lograr/manage 了 。 | El archivo se transmitió rapidísimo, se almacenó muy bien, y ya no aparece. | The file was transferred quickly and stored safely. It just can’t be found. |
+| 别 干扰 他 ， 他 在=está/is 等 面2=fideos/noodles 煮 熟 。 | No lo interrumpas: está esperando a que se cuezan los fideos. | Don’t disturb him. He’s waiting for the noodles to cook. |
 
 ## rule the-race
 
@@ -127,6 +133,8 @@ This is how the technology race gets told: everything moves 飞速, somebody is 
 | 问题 本身 不 难 ， 难 的=cosas/things 是=es/is 看=leer/read·懂 题目=pregunta/question 。 | La pregunta en sí no es difícil; lo difícil es entender el enunciado. | The question itself isn’t hard. What’s hard is understanding how it’s worded. |
 | 这 台 国产 相机 又=y/and 便宜 又=y/and 好=bueno/good ， 性价比 高 得3=ganar/win 让=hacer_que/make 人=gente/people 怀疑 。 | Esta cámara nacional es buena y barata: tan buena compra que da desconfianza. | This Chinese-made camera’s both cheap and good. It’s such good value that it makes you suspicious. |
 | 我=mi/my 家=casa/home 的 猫 也 有=tiene/has 重大 [突破/本身/国产] ： 它 会=sabe/can 开=abrir/open 门 了 。 | Mi gato también hizo un gran avance: ya sabe abrir la puerta. | Our cat’s made a major breakthrough too. He can open the door now. |
+| 这 款 国产 机器人 率先 学=aprender/learn·会 了=completado/completed 切 菜=verduras/vegetables ， 第-二 天 又=además/also 有=tiene/has 了=completado/completed 突破 ： 学=aprender/learn·会 了=completado/completed 喊 疼 。 | Este robot de fabricación nacional fue el primero en aprender a picar verdura. Al día siguiente hubo otro gran avance: aprendió a gritar «¡ay!». | This Chinese-made robot was the first to learn to chop vegetables. The next day came another breakthrough. It learned to shout “Ow!” |
+| 技术 飞速 发展 ， 我 爸爸 的 密码 二·十 年 没 变 。 | La tecnología avanza a toda velocidad; la contraseña de mi papá no ha cambiado en veinte años. | Technology’s advancing at high speed. My dad’s password hasn’t changed in twenty years. |
 | ~ 手机 本身 没有=no_hay/there_isn’t 问题=problema/problem 。 | El celular en sí no tiene problema. | There’s nothing wrong with the phone itself. |
 
 ## dialogue homework-or-not

@@ -85,6 +85,8 @@ The bank gives you a 贷款 and then 收取, collects, the 利息: the price of 
 | 这 个 月 最 大 的 支出 是=es/is 猫 看病 。 | El mayor gasto de este mes fue el veterinario del gato. | The biggest expense this month was the cat’s vet bill. |
 | 妈妈 理财 的 办法 是=es/is ： 不 带=llevar/carry 钱 包=bolsa/purse 出门 。 | El método de mamá para administrar el dinero: salir sin cartera. | Mom’s approach to managing money is to go out without her wallet. |
 | 收入 增加 了 ， [支出/余额/储蓄] 增加 得 更 快 。 | Los ingresos aumentaron; los gastos, más rápido. | Our income went up. Our spending went up faster. |
+| 他=su/his 的 理财 方法 很 简单 ： 不 看=mirar/look_at 余额 。 | Su método para manejar el dinero es sencillo: no ver el saldo. | His approach to managing money is simple. He doesn’t look at his balance. |
+| 奶奶 不 买 基金 ， 她=su/her 的 储蓄 在=estar/be 米=arroz/rice 下面 。 | La abuela no compra fondos: sus ahorros están debajo del arroz. | Grandma doesn’t buy into funds. Her savings are under the rice. |
 
 ## rule moving-money
 

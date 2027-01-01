@@ -64,6 +64,7 @@ review:
 | 公安 人员 问 他 为什么 逃跑 ， 他 说=decir/say ：“ 你们 追 我 啊 ！” | Los policías le preguntaron por qué huía, y él dijo: «¡Porque me vienen siguiendo!». | The police asked him why he was running away. He said, “Because you’re chasing me!” |
 | 孩子 捉 了=completado/completed 一=un/a 天 鱼 ， 捉·到=lograr/manage 的 只有=con_才/with_才 感冒 。 | El niño pasó el día tratando de pescar con las manos, y lo único que pescó fue un resfriado. | The boy spent all day trying to catch fish with his hands. All he caught was a cold. |
 | 他 考试 时 看=mirar/look_at 别人 的 卷·子 ， [当场/逃跑/线索] 就=entonces/then 被 老师 请 出去 了 。 | Copió en el examen, y la maestra lo sacó en el acto. | He looked at somebody else’s paper during the exam, and the teacher threw him out on the spot. |
+| 骗子 逃跑 的 时候 忘·了=completado/completed 拿=tomar/take 手机 ， 留下 了=completado/completed 最 好=bueno/good 的 线索 。 | Al huir, el estafador olvidó el celular y dejó la mejor pista. | The con man forgot his phone when he ran off, and left behind the best clue of all. |
 
 ## rule what-was-taken
 
@@ -85,6 +86,9 @@ review:
 | 项链 是=es/is 假2 的 ， 可是 她 高兴 的 样子 是=es/is 真 的 。 | El collar era falso, pero su cara de felicidad era de verdad. | The necklace was fake, but her happiness was real. |
 | 珠宝 店 的 保安 每 天 看=ver/watch 的 不 是=es/is 珠宝 ， 是=es/is 时间 。 | El guardia de la joyería no se pasa el día mirando las joyas, sino el reloj. | The jewelry store’s security guard doesn’t spend all day watching the jewelry. He watches the clock. |
 | 爷爷 全部 的 [财产/线索/动机] ： 一=un/a 把=unidad/unit 椅子 、 一=un/a 台 电视 和 好=bueno/good 脾气 。 | Todo el patrimonio del abuelo: una silla, una tele y buen carácter. | Everything Grandpa owns: a chair, a TV and a good temper. |
+| 小 偷 没 拿=tomar/take 珠宝 ， 也 没 拿=tomar/take 别的 财物 ， 只2 吃·了=completado/completed 鱼 ， 大家 都 看=mirar/look_at 猫 。 | El ladrón no se llevó las joyas ni nada de valor: solo se comió el pescado. Todos miran al gato. | The thief didn’t take the jewelry, or anything else of value. He only ate the fish. Everyone’s looking at the cat. |
+| 他 跪·在=en/at 地2=suelo/floor 上=en/on ， 大家 以为 要=ir_a/going_to 求婚 ， 其实 他 在=en/at 找 耳环 。 | Se hincó en el suelo y todos creyeron que iba a pedir matrimonio; en realidad buscaba un arete. | He got down on his knees, and everyone thought he was going to propose. He was looking for an earring. |
+| 他 的 全部 财产 是=es/is 一=un/a 辆 自行车 和 三 把 锁=candado/lock 。 | Todos sus bienes son una bicicleta y tres candados. | All the property he has is one bicycle and three locks. |
 
 ## rule why-did-he
 
@@ -101,10 +105,11 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 他 所2 说=decir/say 的 和 他 所 做 的=énfasis/emphasis ， 好像 是=es/is 两 个 人=personas/people 的 事 。 | Lo que dice y lo que hace parecen de dos personas distintas. | What he says and what he does seem to belong to two different people. |
+| 他 所2 说=decir/say 的 和 他 所2 做 的=énfasis/emphasis ， 好像 是=es/is 两 个 人=personas/people 的 事 。 | Lo que dice y lo que hace parecen de dos personas distintas. | What he says and what he does seem to belong to two different people. |
 | 唯一 的 线索 是=es/is 地2=suelo/floor 上=en/on 的 小 块=trozo/piece 饼干 ， 一直 通=llegar_a/lead_to·到=hasta/to 爸爸 的 桌子 。 | La única pista eran unas migajas de galleta que llegaban hasta el escritorio de papá. | The only clue was a trail of cookie crumbs leading all the way to Dad’s desk. |
 | 孩子 忽然 主动 洗 碗 ， 这 个 举动=gesto/move 让=hacer_que/make 妈妈 很 不安 。 | De pronto el niño se puso a lavar los platos por iniciativa propia, y el gesto inquietó a su mamá. | The boy suddenly did the dishes without being asked. His mother found this move very worrying. |
 | 警察 问 动机 ， 他 说=decir/say ：“ 我 只是=solo/just 想 看看 那 幅 画=cuadro/painting 睡·着2=dormido/asleep 的 样子 。” | La policía le preguntó el motivo. «Nada más quería ver cómo es el cuadro cuando duerme», dijo. | The police asked about his motive. He said, “I just wanted to see what the painting looks like when it’s asleep.” |
+| 他=su/his 的 这 个 举动 为 邻居 们 所2 感谢 ： 他 不 唱 歌 了 。 | Los vecinos le agradecen el gesto: dejó de cantar. | The neighbors are grateful for this gesture of his: he’s stopped singing. |
 
 ## rule own-up
 
@@ -127,6 +132,7 @@ review:
 | 那个 骗子 最 大 的 错误 ， 是=es/is 骗 了=completado/completed 另 一=un/a 个 骗子 。 | El gran error de ese estafador fue estafar a otro estafador. | That con artist’s biggest mistake was conning another con artist. |
 | 他 跪·在=en/at 地2=suelo/floor 上=en/on ， 不 是=es/is 求婚 ， 是=es/is 找 眼镜 。 | Estaba de rodillas, pero no pidiendo matrimonio, sino buscando los lentes. | He was on his knees. He wasn’t proposing. He was looking for his glasses. |
 | 妈妈 的 [惩罚/举动/财物] 很 简单 ： 今天 的 菜 ， 全=todo/all 是=es/is 豆腐 。 | El castigo de mamá fue sencillo: la comida de hoy es puro tofu. | Mom’s punishment was simple: today every dish is tofu. |
+| 他 把 迟到 赖 给=para/for 闹钟 ， 闹钟 受到 了=completado/completed 惩罚 。 | Le echó la culpa del retraso al despertador, y el despertador fue castigado. | He blamed the alarm clock for his being late, and the alarm clock was punished. |
 | ~ 我 知道 我 犯 了=completado/completed 一=un/a 个 错误 。 | Sé que cometí un error. | I know I made a mistake. |
 
 ## dialogue describe-him

@@ -65,6 +65,7 @@ Every family in China knows these words. 补 fills a hole: in a sock, in a misse
 | 他 白天 上学=va_a_la_escuela/goes_to_school ， 晚上 补习 ， 梦 里=en/in 考试 。 | De día va a la escuela, de noche a clases de apoyo y en sueños presenta exámenes. | School by day, extra lessons by night, and exams in his dreams. |
 | 奶奶 补 的 袜子 比 新 的 还2 结实 。 | Los calcetines que remienda la abuela duran más que los nuevos. | The socks Grandma mends are stronger than new ones. |
 | 升学 的 压力 不 只2 在=en/at 孩子 身 上=en/on ， 也 在=estar/be 父母 身 上=en/on 。 | La presión por entrar a una buena escuela no la cargan solo los hijos, también los padres. | The pressure to get into a good school isn’t only on the children. It’s on the parents too. |
+| 补习 了=completado/completed 一=un/a 年 ， 最 大 的 成效 是=es/is 他 跟 老师 成 了=completado/completed 朋友 。 | Tras un año de clases de apoyo, el mayor resultado es que se hizo amigo del maestro. | After a year of tutoring, the biggest result is that he and the teacher are friends. |
 
 ## rule opening-a-class
 

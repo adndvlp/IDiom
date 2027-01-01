@@ -88,6 +88,7 @@ In a hospital the signs don’t say 病人 or 家人. They say 患者 and 家属
 | 他 跑 得 太 快 ， 头 有点儿 [晕/睁/服] 。 | Corrió tan rápido que se mareó un poco. | He ran so fast he got a bit dizzy. |
 | 爷爷 发病 的 时候 ， 身边 只2 有=hay/there_is 一=un/a 只 猫 。 | Cuando al abuelo le dio el ataque, solo estaba con él el gato. | When Grandpa was taken ill, there was no one with him but the cat. |
 | 炎症 没 消失 以前 ， 不 能=puede/can 做 手术=operar/operate 。 | No se puede operar hasta que baje la inflamación. | They can’t operate until the inflammation’s gone. |
+| 学·了=completado/completed 急救 以后 ， 他 每 天 都 看=mirar/look_at·着 我 ， 等 我 不 舒服=bien/well 。 | Desde que tomó el curso de primeros auxilios, me mira todos los días, esperando a que me sienta mal. | Ever since he learned first aid, he watches me every day, waiting for me to feel unwell. |
 
 ## rule what-the-label-says
 
@@ -111,6 +112,8 @@ These are words from prescriptions and reports. 服 sticks to 药 or a number of
 | 最近 他 频繁 地 看=ver/watch 手表 ， 好像 在=acción_en_curso/in_progress 等 谁 。 | Últimamente mira el reloj a cada rato, como si esperara a alguien. | He keeps checking his watch lately, as if he’s waiting for someone. |
 | 孩子 发烧 ， 请 按=según/by 体重 [服用/排除/睁] 。 | Si el niño tiene fiebre, tómese según su peso. | If a child has a fever, give according to weight. |
 | 晚上 不宜 喝 浓 茶 ， 可是 他 正好=justo/as_it_happens 不 想 睡 。 | De noche no conviene tomar té cargado, pero justo él no quería dormir. | Strong tea isn’t a good idea at night, but as it happens he didn’t want to sleep. |
+| 医生 排除 了=completado/completed 肠 的 问题=problema/problem ， 也 排除 了=completado/completed 胃 的 问题=problema/problem ， 最后 发现 是=es/is 裤子 太 小 。 | La doctora descartó el intestino, descartó el estómago, y al final resultó que el pantalón le quedaba chico. | The doctor ruled out the intestines, and then the stomach. In the end it turned out the pants were too small. |
+| 他 不 按时 服 药 ， 病情 加重 了 ， 还 说=decir/say 药 不 好=bueno/good 。 | No se tomaba la medicina a sus horas, se puso peor, y todavía decía que la medicina no servía. | He didn’t take his medicine on time, he got worse, and then he said the medicine was no good. |
 | ~ 搬家 太 频繁 ， 连 送=entregar/deliver 快递=paquete/package 的 都=ni/even 找 不 到=lograr/manage 他 。 | Se muda tan seguido que ni los repartidores lo encuentran. | He moves so often that even the delivery people can’t find him. |
 
 ## rule awake-at-last

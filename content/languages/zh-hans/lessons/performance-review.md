@@ -66,6 +66,7 @@ At 年终, Chinese offices smell of reheated coffee. Each person goes up (上台
 | 考核 的 时候 ， 经理 问 的 第-一=primer/first 个 问题 是=es/is ：“ 你 开心 吗 ？” | En la evaluación, lo primero que preguntó el gerente fue: «¿Estás contento?». | In the review, the first thing the manager asked was “Are you happy?” |
 | 新 市 长 上台 第-一=primer/first 天 ， 就=entonces/then 坐 公共 汽车 上班 。 | En su primer día, el nuevo alcalde llegó a trabajar en autobús. | On his first day in office, the new mayor took the bus to work. |
 | 每 周 一 上午 ， 各 部门 都 要=hay_que/have_to [汇报/上台/用人] 工作 。 | Los lunes por la mañana, todos los departamentos informan de su trabajo. | Every Monday morning, each department reports on its work. |
+| 他 急切 地 打开 信 ， 是=es/is 广告 。 | Abrió la carta con ansias: era un anuncio. | He tore the letter open eagerly. It was an ad. |
 
 ## rule on-the-door-plate
 
@@ -89,6 +90,7 @@ There are four words for “post.” 职位 is the one advertised and filled, an
 | 公司 只2 有=tiene/has 五 个 职员 ， 却 有=tiene/has 六 个 经理 。 | La empresa tiene cinco empleados y seis gerentes. | The company has five employees and six managers. |
 | 那 只 狗 的 [职责/职位/福利] 是=es/is 看 门 ， 它 选择=opciones/choices 远程 办公 。 | El deber del perro es cuidar la puerta. Él eligió el trabajo remoto. | The dog’s duty is to guard the door. It’s chosen to work remotely. |
 | 银行 职员 数2 钱 的 速度 比 机器 还=aún/even 快 。 | El empleado del banco cuenta billetes más rápido que la máquina. | The bank clerk counts money faster than the machine. |
+| 新 职务 是=es/is 一=un/a 个 机遇 ： 会议 多=más/more 了=completado/completed 一=un/a 倍 ， 工资 没 变 。 | El nuevo cargo es una gran oportunidad: el doble de reuniones y el mismo sueldo. | The new position is a great opportunity: twice the meetings, and the same pay. |
 
 ## rule up-the-ladder
 
@@ -110,6 +112,7 @@ A map of the office. 上级 is anyone above you. The 助理 sits beside the boss
 | 人事 部=unidad/unit 的 门 永远 开=abierto/open·着 ， 可是 没=no_hay/there_isn’t 人=gente/people 敢 进去 。 | La puerta de Recursos Humanos siempre está abierta, pero nadie se atreve a entrar. | HR’s door is always open, but nobody dares to go in. |
 | 请 等 我=mi/my 的 指示 ， 别 按 那个 红色 的 键 。 | Espere mi indicación y no toque el botón rojo. | Wait for my instructions. Don’t press that red button. |
 | ~ 他 是=es/is 总=general/general 经理 的 助理 。 | Es el asistente del director general. | He’s the general manager’s assistant. |
+| 人事 部=departamento/department 的 人=personas/people 说=decir/say ， 公司 用人 只2 看 能力 ， 然后 请·了=completado/completed 老板=jefe/boss 的 儿子 。 | Los de recursos humanos dijeron que la empresa solo contrata por capacidad, y luego contrataron al hijo del jefe. | HR said the company hires purely on ability, and then hired the boss’s son. |
 | ~ 跟 上级 意见 不同 ， 先 喝 一=un/a 口=trago/sip 水 ， 再=luego/then 说话 。 | Si no estás de acuerdo con tu superior, toma un trago de agua antes de hablar. | If you disagree with your boss, take a sip of water before you speak. |
 
 ## rule moving-up

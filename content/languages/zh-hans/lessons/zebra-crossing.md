@@ -64,6 +64,7 @@ review:
 | 没有=no_hay/there_isn’t 警察 的 路口 ， [秩序/摄像头/叉] 全=todo/all 靠=depender_de/rely_on 一=un/a 个 卖 烤 玉米 的=énfasis/emphasis 。 | En ese cruce no hay policía: el orden lo mantiene un vendedor de elotes. | There are no police at this intersection. Order’s kept entirely by a man selling roasted corn. |
 | 违规 停车 的 处罚 通知=aviso/notice ， 他 收集 了=completado/completed 一=un/a 整 本 。 | De multas por mal estacionado ya tiene el álbum completo. | He’s got enough parking violation notices to fill an album. |
 | 请 不要 [拦/闯/踩] 在=en/at 门口 ， 我 要 出去 。 | No tape la puerta, por favor, que quiero salir. | Please don’t block the door. I’d like to get out. |
+| 地铁 里=en/in 秩序 很 好=bueno/good ， 出入 畅通 ， 直到 有=hay/there_is 人=gente/people 丢 了=completado/completed 一=un/a 只 鞋 。 | En el metro todo estaba en orden y se entraba y salía con fluidez, hasta que alguien perdió un zapato. | The subway was orderly, and people were moving in and out smoothly, until someone lost a shoe. |
 
 ## rule clear-roads
 
@@ -86,6 +87,7 @@ review:
 | 春节 的 北京 ， 道路 畅通 得 让=hacer_que/make 人=gente/people 有=tiene/has 点 难过 。 | En Año Nuevo las calles de Pekín están tan despejadas que dan un poco de tristeza. | At Spring Festival the roads in Beijing are so clear it makes you a bit sad. |
 | 你 站2 在=en/in 这儿 会=futuro/will 妨碍 大家 看=ver/watch 电视 ， 尤其 是=es/is 猫 。 | Ahí parado no dejas ver la tele a nadie, menos al gato. | You’re blocking everyone’s view of the TV there, especially the cat’s. |
 | 高峰 时间 的 地铁 ， 一=un/a 只=unidad/unit 脚 出去 ， 就=entonces/then [误/拾/拦] 了=completado/completed 回来 的 位置 。 | En el metro a la hora pico, si sacas un pie, pierdes el lugar. | On the subway at rush hour, put one foot out and you’ve lost your place. |
+| 车 发动 不 了2=poder/able ， 妨碍 了=completado/completed 交通 ， 他 唱·起=empezar/start 了=completado/completed 歌 ， 想 转移 大家 的 注意 。 | El coche no arrancaba y estorbaba el tráfico, así que se puso a cantar para desviar la atención. | His car wouldn’t start and was holding up traffic, so he burst into song to divert everyone’s attention. |
 
 ## rule rules-everywhere
 
@@ -108,6 +110,8 @@ review:
 | 他 给=para/for 交通 局 写 信 ， 要求=requisito/requirement 红灯 短 一 点 ； 交通 局 答复 ： 请 您 早 一点儿 出门 。 | Escribió a la oficina de tránsito pidiendo altos más cortos; le contestaron: «Salga más temprano». | He wrote to the traffic bureau asking for shorter red lights. The bureau replied, “Please leave home earlier.” |
 | 他 写 “ 的 地 得 ” 特别 规范 ， 写 别的 字 只2 有=hay/there_is 他 自己 认识 。 | Escribe de, de y de según la norma; las demás letras solo las entiende él. | He writes his three de’s strictly by the book. Nobody but him can read the rest. |
 | 出国 以前 先 看看 当地=del_lugar/local 法规 ： 有的 地方 ， 口 香 糖 也 是=es/is 问题=problema/problem 。 | Antes de viajar conviene leer las normas del lugar: en algunos, hasta un chicle es un problema. | Check the local laws before you go abroad. In some places even chewing gum’s a problem. |
+| 摄像头 拍 到=hasta/to 一=un/a 只 羊=cabra/goat 闯 红灯 ， 法规 里=en/in 没 写 怎么 处罚 羊=cabra/goat 。 | La cámara captó a una cabra pasándose un alto. El reglamento no dice cómo sancionar a una cabra. | The camera caught a goat running a red light. The regulations don’t say how to fine a goat. |
+| 他=su/his 的 动作 很 规范 ， 就是=solo_que/only 方向 反 了 。 | Hace los movimientos según la norma, solo que al revés. | His movements are by the book. They’re just in the wrong direction. |
 
 ## rule on-the-ground
 
@@ -128,6 +132,7 @@ review:
 | 老师 画·了=completado/completed 一=un/a 个 大 叉=cruz/cross ， 又=además/also 在=en/at 旁边 画·了=completado/completed 一=un/a 个 笑 脸 。 | La maestra puso una cruz enorme y, al lado, una carita feliz. | The teacher drew a big cross, and then drew a smiley face next to it. |
 | 她 在=en/at 路上 拾·到=lograr/manage 一=un/a 把=unidad/unit 钥匙 ， 从此 看=mirar/look_at 每 扇2 门 都 不 一样 。 | Encontró una llave en la calle, y desde entonces no ve igual ninguna puerta. | She picked up a key in the street. She’s never looked at a door the same way since. |
 | 吃 面2=fideos/noodles 用=con/with 叉 ？ 随便 ， 面2=fideos/noodles 不 会=futuro/will 告诉 别人 。 | ¿Fideos con tenedor? Adelante, ellos no van a contarlo. | Noodles with a fork? Go ahead. The noodles won’t tell anybody. |
+| 他 拾·到=hasta/to 一·百 块 钱 ， 为了 找·到=lograr/manage 是=es/is 谁 丢 的=énfasis/emphasis ， 花·了=completado/completed 一·百·二 。 | Recogió cien yuanes del suelo, y para encontrar a quien los perdió gastó ciento veinte. | He picked up a hundred yuan, and spent a hundred and twenty finding out who’d lost it. |
 | ~ 请 走 人行道 。 | Camine por la banqueta, por favor. | Please use the sidewalk. |
 
 ## dialogue excuse-me-sir

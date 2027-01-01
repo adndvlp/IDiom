@@ -62,6 +62,10 @@ Every word has its 由来, the story of how it got here. 起源 is the source of
 | 我们 的 友谊 源于 一=un/a 次 误解 ： 他 拿=tomar/take·了=completado/completed 我=mi/my 的 伞 。 | Nuestra amistad nació de un malentendido: él se llevó mi paraguas. | Our friendship came from a misunderstanding. He’d taken my umbrella. |
 | 这 个 习惯=costumbre/habit 在=en/in 我=mi/my 家=casa/home 延续=durar/go_on 了=completado/completed 三 代=generaciones/generations ： 出门 以后 ， 再=luego/then 回来 看 一=una/one 次 煤 气 。 | En mi familia esta costumbre dura ya tres generaciones: salir de casa y volver a revisar el gas. | This habit has gone on in my family for three generations: you leave the house, and then you go back to check the gas. |
 | 我 查·了=completado/completed 自己 名字 的 由来 ： 那 天 医院 的 护士 也 叫 这 个 。 | Investigué el origen de mi nombre: así se llamaba la enfermera del hospital ese día. | I looked into the origin of my name. It was the nurse’s name at the hospital that day. |
+| 相传 ， 筷子 起源 于 一=un/a 个 怕=tener_miedo_de/be_afraid_of 烫 手 的 人=personas/people 。 | Según la leyenda, los palillos tienen su origen en alguien que no quería quemarse los dedos. | Legend has it that chopsticks originated with someone who was afraid of burning their fingers. |
+| 外来 的 菜·过 了=completado/completed 三 代=generaciones/generations ， 就=entonces/then 被 称作 “ 奶奶 的 味道 ”。 | Un platillo extranjero, al cabo de tres generaciones, pasa a llamarse «el sabor de la abuela». | After three generations, a foreign dish gets called “Grandma’s cooking.” |
+| 他=su/his 的 自信 源于 没有=no/did_not 照=mirarse/look 镜子 。 | Su confianza proviene de no haberse visto al espejo. | His confidence comes from not having looked in the mirror. |
+| 她 延续 了=completado/completed 爸爸 的 习惯=costumbre/habit ： 先 修 ， 再=luego/then 看=leer/read 说明书 。 | Ella continúa la costumbre de su papá: primero arreglar y después leer el instructivo. | She’s carried on her father’s habit: first fix it, then read the instructions. |
 
 ## rule what-they-mean
 
@@ -84,6 +88,9 @@ Every word has its 由来, the story of how it got here. 起源 is the source of
 | 书店 把 《 怎么 省2 钱 》 放·在=en/at 了=completado/completed “ 科幻 ” 类别 里=en/in 。 | La librería puso «Cómo ahorrar» en la categoría de ciencia ficción. | The bookstore put “How to Save Money” in the science fiction category. |
 | 外婆 的 花园 ， 被 猫 称作 “ 厕所 ”。 | Al jardín de mi abuela, la gata lo llama «baño». | Grandma’s garden is what the cat calls “the bathroom.” |
 | 笑·在=en/at 哪儿 都 [通用/外来/延续] ， 除了 拍 护照 照片 的 时候 。 | La sonrisa sirve en todas partes, menos en la foto del pasaporte. | A smile works everywhere, except in a passport photo. |
+| 微笑=sonrisa/smile 在=en/at 哪儿 都 通用 ， 护照 照片 上=en/on 除 外 。 | La sonrisa es de uso general en todas partes, menos en la foto del pasaporte. | A smile is accepted everywhere, except in passport photos. |
+| 他 把 书籍 分=separar/sort 成 两 个 类别 ， 还 区分 了=completado/completed 颜色 ： 看=leer/read·过 的 和 买·过 的=énfasis/emphasis 。 | Clasificó sus libros en dos categorías, distinguidas por color: los leídos y los comprados. | He’s sorted his books into two categories, and distinguished them by color: the ones he’s read, and the ones he’s bought. |
+| 她 是=es/is 第-三 代=generaciones/generations 移民 ， 中文 只2 剩=quedar/remain·下=(resto)/left 对=a/to 外婆 的 称呼 和 三 道 菜=platos/dishes 的 名字 。 | Es nieta de inmigrantes, y del chino solo le quedan la forma de llamar a su abuela y el nombre de tres platillos. | She’s a third-generation immigrant. All the Chinese she has left is what she calls her grandmother, and the names of three dishes. |
 
 ## rule talking-like-home
 
@@ -106,6 +113,8 @@ En 方言 se regaña, se regatea y se quiere; el 普通话 es para los trámites
 | 外公 移民 的 时候 只2 带 了=completado/completed 两 件 东西 ： 一=un/a 口=unidad/unit 锅 和 他=su/his 的 方言 。 | Cuando mi abuelo emigró solo se llevó dos cosas: una olla y su dialecto. | When my grandfather emigrated, he took just two things: a pot and his dialect. |
 | 这 次 失败 给=a/to 了=completado/completed 我 很 大 启示 ： 下=próximo/next 次 先 看=leer/read 说明书 。 | Este fracaso me dejó una gran enseñanza: la próxima vez, primero el instructivo. | This failure taught me an important lesson: next time, read the instructions first. |
 | 他=su/his 家=casa/home 书籍 很 多=muchos/many ， 桌子 的 每 条 腿 下面=debajo/below 都 有=hay/there_is 一=una/one 本 。 | En su casa hay muchos libros: uno debajo de cada pata de la mesa. | There are a lot of books in his house. There’s one under each leg of the table. |
+| 他 模仿 爸爸 打电话 ， 奶奶 跟 他 聊·了=completado/completed 半=medio/half 个 小时 。 | Imitó la voz de su papá por teléfono, y la abuela platicó con él media hora. | He imitated his dad on the phone, and Grandma chatted with him for half an hour. |
+| 相声 给=a/to 我 的 启示 是=es/is ： 旁边 那 个 人=personas/people 也 很 重要 。 | La enseñanza que me deja el diálogo cómico es que el de al lado también importa. | What comic dialogue has taught me is that the other guy matters too. |
 | ~ 这个 词 的 由来 很 有意思 。 | El origen de esta palabra es muy interesante. | The origin of this word is very interesting. |
 
 ## dialogue what-i-said-yes-to

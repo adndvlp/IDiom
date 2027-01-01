@@ -65,6 +65,8 @@ At midnight 欲望, desire, gives you a push, and your hand 下单, places the o
 | 人=gente/people 的 欲望 像=como/like 行李 ， 越 多=más/more 越 觉得 不 够 。 | Los deseos son como el equipaje: entre más llevas, más crees que te falta. | Desires are like luggage. The more you carry, the more you think you’re missing. |
 | 累 的 时候 ， 人=personas/people 们 倾向 于 吃 甜 的 。 | Cuando estamos cansados, tendemos a comer dulce. | When people are tired, they tend to eat sweet things. |
 | 先 喝 杯 水 ， [头脑/冲动/欲望] 清楚 了=completado/completed 再=luego/then 决定 。 | Tómate primero un vaso de agua y decide con la cabeza despejada. | Have a glass of water first, and decide once your head’s clear. |
+| 进 超市 以前 他 很 理性 ， 闻·到=lograr/manage 面包 ， 欲望 就=entonces/then 打败·了=completado/completed 头脑 。 | Antes de entrar al súper era un hombre racional; olió el pan, y el antojo venció a la cabeza. | He was perfectly rational before he went into the supermarket. Then he smelled the bread, and desire defeated reason. |
+| 我 倾向 于 不 参加 抽奖 ， 上=pasada/last 次 我 得3=ganar/win·了=completado/completed 一=un/a 只 活 鸡 。 | Yo tiendo a no entrar en rifas. La última vez me gané una gallina viva. | I tend not to enter prize draws. Last time I won a live chicken. |
 
 ## rule bargains-and-prizes
 
@@ -86,6 +88,7 @@ Shops have their tricks. 推销 pushes; 券, coupons, make you spend a hundred t
 | 抽奖 的 人=personas/people 排·到=lograr/manage 了=completado/completed 街 上=en/on ， 奖品 是=es/is 一=un/a 包 纸巾 。 | La fila de la rifa llegaba a la calle, y el premio era un paquete de pañuelos. | The line for the prize draw went out into the street. The prize was a packet of tissues. |
 | 她 中奖 了 ， 奖品 是=es/is 再=luego/then 抽 一=un/a 次 。 | Ganó un premio: volver a participar. | She won a prize: another go. |
 | 这 家=unidad/unit 小 店 又=además/also 实惠 又=además/also 好吃 ， 所以 我 不 告诉 别人 。 | Ese lugarcito es barato y riquísimo, por eso no se lo cuento a nadie. | That little place is cheap and delicious, which is why I don’t tell anyone about it. |
+| 她 向=a/to 我 推销 一=un/a 条=prenda/pair 裤子 ： 显 瘦 ， 实惠 ， 有=tiene/has 现货 ， 就=solo/just 是=es/is 坐=sentarse/sit 不 下去 。 | Quería venderme un pantalón: hace ver delgada, está a buen precio y lo tienen en existencia; lo único es que no te puedes sentar. | She tried to sell me a pair of pants. They’re slimming, good value and in stock. You just can’t sit down in them. |
 | ~ 黑色 的 有=tiene/has 现货 吗 ？ | ¿Tienen el negro en existencia? | Do you have the black one in stock? |
 
 ## rule how-it-looks
@@ -109,6 +112,7 @@ Shops have their tricks. 推销 pushes; 券, coupons, make you spend a hundred t
 | 电梯 里=en/in 的 香水 味=olor/smell 比 她 晚 走=irse/leave 了=completado/completed 十 分钟=minutos/minutes 。 | El olor de su perfume se quedó en el elevador diez minutos más que ella. | The smell of her perfume left the elevator ten minutes after she did. |
 | 棕色 的 沙发 最 好=bueno/good ， 咖啡 倒 上去 看 不 出来 。 | El mejor sofá es el café: si le tiras el café encima, no se nota. | A brown sofa’s best. If you spill coffee on it, nobody can tell. |
 | 别 用=con/with [外表/香水/欲望] 判断 一=un/a 本 书 ， 也 别 用=con/with 它 判断 一=un/a 个 人=personas/people 。 | No juzgues un libro por su apariencia; a una persona tampoco. | Don’t judge a book by its cover, or a person either. |
+| 衣服 太 小 ， 露·着 肚子 ， 他 说=decir/say 这 是=es/is 今年 的 潮流 。 | La playera le queda chica y se le ve la panza. Dice que es la moda de este año. | His shirt’s too small and his belly’s showing. He says it’s this year’s trend. |
 
 ## rule tough-love
 

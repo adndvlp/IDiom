@@ -65,6 +65,8 @@ In a 报社 everything’s a 稿件, text coming in, until the 编辑 cuts it. E
 | 这 期 专题=reportaje/feature 探讨 的 是=es/is ： 为什么 大家 都 不 看=leer/read 专题=reportaje/feature ？ | El reportaje de este número analiza por qué nadie lee los reportajes. | This issue’s feature explores why nobody reads features. |
 | 她=su/her 的 第-一=primera/first 份=unidad/unit 工作=trabajo/work 在=en/at 一=un/a 家=unidad/unit 新闻 社 ， 任务 是=es/is 给=para/for 大家 买 午饭 。 | Su primer trabajo fue en una agencia de noticias: le tocaba comprar la comida de todos. | Her first job was at a news agency. Her task was buying everyone lunch. |
 | 编辑 收到 一=un/a 封 [稿件/报社/外界] ， 里面 只2 有=hay/there_is 一=un/a 张2 空=huecos/blanks 白 的 纸 。 | El editor recibió un texto: era una hoja en blanco. | The editor received a submission. It was one blank sheet of paper. |
+| 日前 ， 这 家=unidad/unit 报社 做·了=completado/completed 一=un/a 个 关于 睡觉 的 专题=reportaje/feature ， 记者 们 三 天=días/days 没 睡 。 | Hace unos días, este periódico preparó un especial sobre el sueño. Los reporteros pasaron tres días sin dormir. | A few days ago, this newspaper put together a special feature on sleep. The reporters didn’t sleep for three days. |
+| 他们 办·了=completado/completed 一=un/a 个 诗 社 ， 社 里=en/in 有=hay/there_is 八 个 人=personas/people ， 七 个 是=es/is 来 喝 茶 的=énfasis/emphasis 。 | Fundaron una sociedad de poesía: son ocho, y siete van por el té. | They’ve started a poetry society. It has eight members, and seven of them come for the tea. |
 
 ## rule paper-and-screen
 
@@ -87,6 +89,10 @@ This is thirty years of the press: 报刊 were 发行 on paper; 新媒体 涌现
 | 以往 人=gente/people 们 靠=depender_de/rely_on 报刊 了解 世界 ， 现在 靠=depender_de/rely_on 朋友 发 的 图片 。 | Antes la gente conocía el mundo por periódicos y revistas; ahora, por las imágenes que mandan los amigos. | People used to learn about the world from newspapers and magazines. Now it’s from pictures that friends send. |
 | 迟到 五 分钟 ， 在=en/at 我们=nuestro/our 公司 已经 是=es/is [主流/报刊/专题] 了 。 | Llegar cinco minutos tarde ya es la norma en la empresa. | Being five minutes late has gone mainstream at our company. |
 | 他 喜欢 的 游戏 下线 了 ， 他 只好 开始 认识=conocer/know 家人 。 | Cerraron el juego que le gustaba, y no le quedó más remedio que empezar a conocer a su familia. | His favorite game was taken offline, so he had to start getting to know his family. |
+| 车站=estación/station 还=todavía/still 卖 报刊 。 虽然 有=tiene/has 了=completado/completed 新媒体 ， 下雨 的 时候 还=todavía/still 是=es/is 很 好=bien/well 卖 。 | En la estación todavía venden periódicos y revistas. Aunque ya existan los medios digitales, cuando llueve se venden muy bien. | The station still sells newspapers and magazines. New media or no new media, they sell very well when it rains. |
+| 这 份=unidad/unit 报纸 发行 了=completado/completed 一·百 年=años/years ， 爷爷 只2 看=leer/read 天气 那 一=un/a 栏 。 | Este periódico lleva cien años publicándose, y el abuelo solo lee la columna del tiempo. | This newspaper’s been in print for a hundred years. Grandpa only reads the weather column. |
+| 网上 涌现 了=completado/completed 很 多=muchos/many 做饭 的 视频 ， 主流 的 做法 还是=aun_así/still 问 妈妈 。 | En internet han surgido miles de videos de cocina, pero lo mayoritario sigue siendo preguntarle a mamá. | Cooking videos have sprung up all over the internet. The mainstream method is still asking Mom. |
+| 电·子 邮件 取代 了=completado/completed 信 ， 可是 没有=no_hay/there_isn’t 人=gente/people 把 邮件 放·在=en/at 盒子 里=en/in 留=conservar/keep 三·十 年=años/years 。 | El correo electrónico sustituyó a las cartas, pero nadie guarda un correo treinta años en una caja. | Email has replaced letters, but nobody keeps an email in a box for thirty years. |
 
 ## rule the-news-breaks
 
@@ -109,6 +115,7 @@ This is thirty years of the press: 报刊 were 发行 on paper; 新媒体 涌现
 | 看=mirar/look_at·着 孩子 画 的 “ 爸爸 ”， 他 不禁 摸·了=completado/completed·摸 自己=propio/own 的 头发 。 | Al ver el «papá» que dibujó su hijo, no pudo evitar tocarse el pelo. | Looking at his child’s drawing of “Daddy,” he couldn’t help feeling his own hair. |
 | 外界 都 说=decir/say 他们 要=ir_a/going_to 破产 ， 他们 却 在=está/is 讨论 午饭 吃 什么 。 | Afuera todos dicen que van a quebrar; ellos están discutiendo qué van a comer. | The outside world says they’re about to go bankrupt. They’re discussing what to have for lunch. |
 | 听·到=lograr/manage 这 首 老 歌 ， 奶奶 [不禁/一一/日前] 跟=seguir/follow·着 唱 了=completado/completed 起来=empezar/start 。 | Al oír aquella vieja canción, la abuela no pudo evitar ponerse a cantar. | When she heard the old song, Grandma couldn’t help singing along. |
+| 我 把 信 转交 给=a/to 他 ， 他 很 惊讶 ： 信 是=es/is 他 自己 写 的=énfasis/emphasis 。 | Le hice llegar la carta y se quedó sorprendido: la había escrito él. | I passed the letter on to him, and he was astonished. He’d written it himself. |
 
 ## rule hand-to-hand
 

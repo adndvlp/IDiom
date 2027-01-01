@@ -65,6 +65,7 @@ In a 谈判, two 立场 sit face to face: the spot where each side is standing. 
 | 那个 集团 什么=todo/everything 都=todo/anything 做 ， 从 牙膏 到=hasta/to 飞机 。 | Ese grupo fabrica de todo, desde pasta de dientes hasta aviones. | That corporation makes everything from toothpaste to airplanes. |
 | 表面=apariencia/surface 上=en/on 是=es/is 爸爸 主导 ， 实际上 是=es/is 奶奶 点头 才=solo_así/only_then 行 。 | En apariencia manda papá; en realidad, nada pasa si la abuela no asiente. | On the surface Dad’s in charge. In reality, nothing happens until Grandma nods. |
 | 站2 在=en/in 孩子 的 [立场/集团/总裁] 想 一·想=pensar/think ， 睡觉 真 的 很 无聊 。 | Ponte en el lugar del niño: dormir es aburridísimo. | Look at it from the child’s point of view. Sleeping really is boring. |
+| 家=casa/home 里=en/in 的 采购 由 奶奶 主导 ， 她 一 说=decir/say “ 成交 ”， 卖 菜=verdura/vegetables 的 人=personas/people 就=entonces/then 想 哭 。 | En casa, las compras las dirige la abuela. Cuando dice «trato hecho», al verdulero le dan ganas de llorar. | Grandma’s in charge of the shopping in our family. When she says “Deal,” the vegetable seller wants to cry. |
 
 ## rule bigger-fish
 
@@ -108,6 +109,7 @@ In a 谈判, two 立场 sit face to face: the spot where each side is standing. 
 | 重大 决策=decisión/decision 之前 ， 老板=jefe/boss 喜欢 一=un/a 个 人 洗 碗 。 | Antes de una gran decisión, al jefe le gusta lavar los platos a solas. | Before a big decision, the boss likes to wash the dishes alone. |
 | 两 个 邻居 都=los_dos/both 在=están/are 寻求 猫 的 支持 。 | Los dos vecinos buscan el apoyo del gato. | Both neighbors are seeking the cat’s support. |
 | 我 可以 借=prestar/lend 你 车 ， [前提/策略/局面] 是=es/is 你 有=tengo/have 驾照 。 | Te presto el coche, con la condición de que tengas licencia. | I can lend you my car, provided you have a license. |
+| 婚礼 的 前期 准备 花·了=completado/completed 半=medio/half 年 ， 真正 的 婚礼 花·了=completado/completed 二·十 分钟=minutos/minutes 。 | Los preparativos de la boda tomaron medio año; la boda en sí, veinte minutos. | The early preparations for the wedding took six months. The actual wedding took twenty minutes. |
 
 ## rule on-every-level
 

@@ -64,6 +64,9 @@ Here are some words for regret: you 点击 in the wrong place, open a dubious �
 | 屏幕 提示 ：“ 您=su/your 的 密码 太 简单 ， 连 您=su/your 的 猫 都=hasta/even 知道 。” | La pantalla avisó: «Su contraseña es tan simple que hasta su gato la sabe». | A message popped up: “Your password’s too simple. Even your cat knows it.” |
 | 奶奶 把 浏览器 叫 “ 小 地球 ”， 因为 点 一下 就=ya/already 能=puede/can 出国 。 | La abuela le dice al navegador «la tierrita», porque con un toque sales del país. | Grandma calls the browser “the little globe,” because one tap takes you abroad. |
 | 消息 发·错 了=completado/completed 群 ， [撤回/点击/提示] 已经 来不及 了 。 | Mandé el mensaje al grupo equivocado, y ya era tarde para retirarlo. | I’d sent the message to the wrong group, and it was too late to unsend it. |
+| 不 认识 的 链接 不要 点击 ， 爷爷 发·来=acá/here 的=enlace/link 也=tampoco/either 不 要 。 | No hagas clic en enlaces desconocidos; en los que manda el abuelo, tampoco. | Don’t click on links you don’t recognize. Don’t click on the ones Grandpa sends, either. |
+| 手机 提示 容量 不够 ， 他 先 删 了=completado/completed 自己=propio/own 的 照片 。 | El celular le avisó que no tenía capacidad, y lo primero que borró fueron sus propias fotos. | His phone warned him it was out of space. The first photos he deleted were the ones of himself. |
+| 浏览器 记得 他 搜·过 什么=todo/everything ， 他 太太=esposa/wife 也 记得 。 | El navegador recuerda todo lo que él ha buscado. Su esposa, también. | The browser remembers everything he’s searched for. So does his wife. |
 
 ## rule words-get-through
 
@@ -85,6 +88,10 @@ Here are some words for regret: you 点击 in the wrong place, open a dubious �
 | 那 家=unidad/unit 公司 还=todavía/still 在=está/is 用=con/with 传真 ， 因为 没有=no_hay/there_isn’t 人=gente/people 敢 告诉 老板=jefe/boss 。 | Esa empresa sigue usando fax porque nadie se atreve a decírselo al jefe. | That company still uses a fax machine, because nobody dares tell the boss. |
 | 风 雪 把 通讯 切 断=romperse/break 了 ， 整个 小 城 忽然 开始 互相 敲 门 。 | La nevada cortó las comunicaciones, y en todo el pueblo la gente empezó a tocarse la puerta. | The blizzard cut off communications, and suddenly the whole town started knocking on each other’s doors. |
 | 弟弟 负责 [传达/传真/通话] ：“ 妈妈 说=decir/say 吃 饭 ， 还 说=decir/say 别 告诉 你 有=hay/there_are 鸡 腿 。” | Mi hermanito es el mensajero: —Dice mamá que a comer, y que no te diga que hay pierna de pollo. | My little brother passes on the messages. “Mom says dinner’s ready. And she said not to tell you there are drumsticks.” |
+| 跟 奶奶 视频 通话 ， 全程 只2 能=puede/can 看=ver/see·到=lograr/manage 她=su/her 的 耳朵 。 | En las videollamadas con la abuela, de principio a fin solo se le ve la oreja. | On a video call with Grandma, all you can see from start to finish is her ear. |
+| 办公室 的 传真 十 年 没 响 了 ， 昨天 突然 传=reenviar/forward 来 一=un/a 张2 菜单 。 | El fax de la oficina llevaba diez años sin sonar. Ayer, de pronto, llegó un menú. | The office fax machine hadn’t rung in ten years. Yesterday a menu suddenly came through. |
+| 以前 通信 要=tarda/takes 等 一=un/a 个 月 ； 现在 通讯 快捷 了 ， 他 回=contestar/reply 信 还是=aun_así/still 要=tarda/takes 一=un/a 个 月 。 | Antes, para comunicarse por carta había que esperar un mes. Ahora la comunicación es rápida y cómoda, y él sigue tardando un mes en contestar. | It used to take a month to exchange letters. Communication’s quick and easy now, and it still takes him a month to reply. |
+| 他 传达 了=completado/completed 经理 的 面部 表情 ， 忘·了=completado/completed 传达 内容 。 | Transmitió la expresión de la cara del gerente, pero olvidó transmitir el mensaje. | He conveyed the manager’s facial expression, and forgot to convey the message. |
 
 ## rule live-and-timed
 
@@ -107,6 +114,7 @@ This is machine time. 播 is broadcasting; 实时, as it happens; 定时, at the
 | 三 个 小时=horas/hours 的 会2 ， 他 全程 微笑 ， 其实 耳机 里=en/in 是=es/is 足球 比赛 。 | La junta duró tres horas y él sonrió de principio a fin: en el audífono traía el partido. | He smiled through the whole three-hour meeting. There was a soccer game on in his earphone. |
 | 电饭锅 可以 [定时/全程/实时] ， 爱情 不 可以 。 | La arrocera se puede programar; el amor, no. | You can set a timer on a rice cooker. You can’t set one on love. |
 | 手机 付 款 方便 快捷 ， 钱 走=irse/leave 的 时候 一点儿 声音 都=siquiera/even 没有=sin/without 。 | Pagar con el celular es rápido y cómodo: el dinero se va sin hacer ruido. | Paying by phone is fast and convenient. The money leaves without a sound. |
+| 这个 锅 能=puede/can 定时=programar/timed ， 能=puede/can 实时 播 天气 ， 就是=solo_que/only 不 会=saben/know_how_to 做饭 。 | Esta olla se programa y transmite el clima en tiempo real; lo único que no sabe es cocinar. | This pot has a timer and gives you live weather updates. It just can’t cook. |
 
 ## rule zooming-in
 

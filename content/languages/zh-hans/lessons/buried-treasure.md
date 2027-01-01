@@ -63,6 +63,8 @@ Gold 金, silver 银, bronze 铜: the three metals on the podium, 金牌, 银牌
 | 人=gente/people 的 身体 里=en/in 也 有=hay/there_is 金属 ， 少=poco/little·了=completado/completed 一=un/a 点 就=ya/already 没 力气 。 | En el cuerpo humano también hay metales: en cuanto falta un poco, no hay fuerzas. | There’s metal in the human body too. Run a little short, and you’ve no energy. |
 | 奶奶 的 珍珠 是=es/is 假2 的 ， 故事 是=es/is 真 的 。 | Las perlas de la abuela son falsas; su historia es verdadera. | Grandma’s pearls are fake. The story behind them is real. |
 | 世界 上=en/on 所有 的 东西 ， 都 是=es/is 一·百 多=y_pico/plus 种 [元素/珍珠/金子] 写 成 的=énfasis/emphasis 。 | Todo lo que hay en el mundo está escrito con poco más de cien elementos. | Everything in the world is written with just over a hundred elements. |
+| 科学=científico/scientific 家=especialista/expert 发现=descubrir/discover·了=completado/completed 一=un/a 种 新 元素 ， 用=con/with 自己=propio/own 的 猫 命名 。 | Un científico descubrió un elemento nuevo y le puso el nombre de su gato. | A scientist discovered a new element and named it after his cat. |
+| 这 把 铜=bronce/bronze 制 的 刀 很 漂亮 ， 可是 切 不 了2 面包 。 | Este cuchillo de bronce es precioso, pero no corta el pan. | This bronze knife is beautiful, but it won’t cut bread. |
 
 ## rule from-underground
 
@@ -85,6 +87,8 @@ El 地质 es la naturaleza del suelo. Para llegar al 石油 hay que 钻, taladra
 | 天=cielo/sky 一=en_cuanto/as_soon_as 冷 ， 猫 就=entonces/then 往 被子 里=en/in 钻 ， 只2 留下 尾巴 。 | En cuanto hace frío, el gato se mete bajo las cobijas y solo deja afuera la cola. | As soon as it’s cold, the cat burrows under the covers. All you can see is its tail. |
 | 村 里=en/in 人=gente/people 花·了=completado/completed 三 年=años/years ， 把 山 上=en/on 的 水 [引/钻/制] 到=hasta/to 了=completado/completed 家=casa/home 门口 。 | Los del pueblo tardaron tres años en traer el agua del monte hasta la puerta de sus casas. | It took the villagers three years to bring the water down from the mountain to their doors. |
 | 他=su/his 的 新 发 型 引=atraer/attract 来 了=completado/completed 邻居 ， 也 引=atraer/attract 来 了=completado/completed 鸟 。 | Su nuevo peinado atrajo a los vecinos, y también a los pájaros. | His new hairstyle attracted the neighbors, and the birds as well. |
+| 地质 队 没有 找·到=lograr/manage 石油 ， 找·到=lograr/manage 了=completado/completed 一=un/a 个 能=puede/can 洗澡 的 热=caliente/hot 水 湖 ， 大家 都 没 生气 。 | El equipo de geólogos no encontró petróleo, sino un lago de agua caliente donde bañarse, y nadie se enojó. | The geological team didn’t find oil. They found a hot lake you could bathe in. Nobody was upset. |
+| 这 条 管道 把 天然气 输送 到 三·千 公里 外 ， 煮 熟 了=completado/completed 我=mi/my 的 方便面 。 | Este ducto lleva el gas natural a tres mil kilómetros, y con él se coció mi sopa instantánea. | This pipeline carries natural gas three thousand kilometers, and it’s what cooked my instant noodles. |
 
 ## rule made-of
 
@@ -105,6 +109,7 @@ El 地质 es la naturaleza del suelo. Para llegar al 石油 hay que 钻, taladra
 | 好=bueno/good 木材 会=futuro/will 呼吸 ， 所以 老 房子 夜 里=en/in 会=futuro/will 说话 。 | La buena madera respira; por eso de noche las casas viejas hablan. | Good timber breathes. That’s why old houses talk at night. |
 | 这 块=trozo/piece 面包 太 坚硬 了 ， 可以 用来 修 墙 。 | Este pan está tan duro que sirve para arreglar la pared. | This bread’s so hard you could fix a wall with it. |
 | 他 用=con/with 妻子 的 名字 命名 了=completado/completed 一 颗 星星 ， 却 忘·了=completado/completed 她=su/her 的 生日 。 | Le puso a una estrella el nombre de su esposa, y se le olvidó el cumpleaños de ella. | He named a star after his wife, and forgot her birthday. |
+| 这 种 木材 很 坚硬 ， 做 椅子 好=bueno/good ， 做 枕头 不行 。 | Esta madera es durísima: buena para sillas, mala para almohadas. | This wood’s very hard. It’s good for chairs, and no good for pillows. |
 
 ## rule lines-and-sums
 

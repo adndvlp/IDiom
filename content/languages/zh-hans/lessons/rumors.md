@@ -64,6 +64,8 @@ Before you believe something, it’s worth knowing what you’ve got: a 猜测, 
 | 不要 猜测 我 在=en/at 想=pensar/think 什么 ， 我 在=en/at 想=pensar/think 中午 吃 什么 。 | No trates de adivinar en qué pienso: pienso en qué vamos a comer. | Don’t try to guess what I’m thinking. I’m thinking about lunch. |
 | “ 免费 ” 两 个 字 ， 让=hacer_que/make 最 聪明 的 人=personas/people 也 [上当/解读/猜测] 。 | Con la palabra «gratis» cae hasta el más listo. | The word “free” fools even the smartest people. |
 | 他 买 的 “ 三·百 年=años/years ” 花2 瓶 底下 写·着 ： 可以 放·进 洗衣机 。 | El jarrón «de trescientos años» que compró decía por debajo: «Apto para lavadora». | On the bottom of the “three-hundred-year-old” vase he’d bought it said “machine washable.” |
+| 说=decir/say 实话 ， 大家 的 猜测 比 新闻 好看 。 | La verdad, las suposiciones de la gente son más entretenidas que la noticia. | To tell the truth, people’s guesses are more entertaining than the news. |
+| 他 上当 三 次=veces/times ， 第-四 次 遭到 了=completado/completed 太太=esposa/wife 的 批评=crítica/criticism 。 | Tres veces lo engañaron, y a la cuarta fue objeto de las críticas de su esposa. | He was taken in three times. The fourth time, he came in for criticism from his wife. |
 
 ## rule two-sides
 
@@ -86,6 +88,8 @@ Every 热点, every hot topic, brings 评论 from both sides: 正面 and 负面.
 | 今天 的 热点 新闻 ， 明天 就=ya/already 去=ir_a/going_to 包=envolver/wrap 包子=bollos/buns 了 。 | La noticia del momento de hoy, mañana envuelve bollos. | Today’s hot news will be wrapping buns tomorrow. |
 | 别 只2 指责 孩子 看=mirar/look_at 手机 ， 先 看看 你=tu/your 手 里=en/in 是=es/is 什么 。 | No le reproches nada más a tu hijo que mire el celular: primero fíjate qué traes en la mano. | Don’t just blame your child for looking at the phone. See what’s in your own hand first. |
 | 他=su/his 的 建议=sugerencia/suggestion [遭到/散发/跟踪] 全 家 反对 ， 包括 没 听·懂 的 爷爷 。 | Su propuesta encontró el rechazo de toda la familia, incluido el abuelo, que ni la entendió. | His suggestion met with opposition from the whole family, including Grandpa, who hadn’t understood it. |
+| 正面 的 评价=opinión/review 他 看=leer/read 一=un/a 遍 ， 负面 的 看=leer/read 三·十 遍 。 | Los comentarios positivos los lee una vez; los negativos, treinta. | He reads the positive reviews once, and the negative ones thirty times. |
+| 生日 会=fiesta/party 的 焦点 是=es/is 蛋糕 ， 不 是=es/is 他 。 | El foco de la fiesta de cumpleaños era el pastel, no él. | The focus of the birthday party was the cake, not him. |
 
 ## rule private-things
 
@@ -107,6 +111,9 @@ Every 热点, every hot topic, brings 评论 from both sides: 正面 and 负面.
 | 她=su/her 的 偶像 不 是=es/is 明星 ， 是=es/is 能=puede/can 一=un/a 次 背2=recitar/recite 五 袋 米=arroz/rice 的 妈妈 。 | Su ídolo no es ninguna estrella, sino su mamá, que puede cargar cinco costales de arroz. | Her idol isn’t a star. It’s her mom, who can carry five bags of rice at once. |
 | 手机 一直 跟踪=rastrear/track 我=mi/my 的 步 数2 ， 昨天 它 问 我 还=todavía/still 活=vivo/alive·着 吗 。 | El celular rastrea mis pasos; ayer me preguntó si seguía vivo. | My phone keeps track of my steps. Yesterday it asked if I was still alive. |
 | 谁 [偷/藏/露] 了=completado/completed 我=mi/my 的 筷子 ？ 我 只好 用=con/with 手 吃 。 | ¿Quién me robó los palillos? Tuve que comer con la mano. | Who stole my chopsticks? I’ve had to eat with my hands. |
+| 偶像 也 有=tiene/has 隐私 ， 比如 他 怕=tener_miedo_de/be_afraid_of 鸡 。 | Los ídolos también tienen vida privada. Este, por ejemplo, les tiene miedo a las gallinas. | Idols have private lives too. This one, for example, is scared of chickens. |
+| 他 没 说=decir/say 自己 在=en/in 哪儿 ， 可是 照片 里=en/in 的 塔 暴露 了=completado/completed 他 。 | No dijo dónde estaba, pero la torre de la foto lo delató. | He didn’t say where he was, but the tower in the photo gave him away. |
+| 他 以为 有=hay/there_is 人=gente/people 跟踪 他 ， 走 得 更 快 了 ， 后面 的 人=personas/people 喊 ：“ 您=su/your 的 伞 ！” | Creyó que alguien lo seguía y apretó el paso. El de atrás le gritó: «¡Su paraguas!». | He thought somebody was following him, and walked faster. “Your umbrella!” shouted the person behind him. |
 
 ## rule asking-the-crowd
 

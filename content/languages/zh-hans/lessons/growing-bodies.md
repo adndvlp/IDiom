@@ -62,6 +62,7 @@ review:
 | 奶奶 眼睛 不 好=bien/well ， 请 我 帮 她 穿 [针/科/益处] 。 | La abuela ya no ve bien y me pide que le enhebre la aguja. | Grandma’s eyes aren’t good, so she asks me to thread the needle. |
 | “ 您 看=consultar/see 哪=cuál/which 一=un/a 科 ？”“ 我 找 厕所 。” | «¿A qué especialidad viene?». «Busco el baño». | “Which department are you here for?” “I’m looking for the bathroom.” |
 | 这 家=unidad/unit 医院 只有=solo/only 儿科 ， 大人 不 能=puede/can 看病 。 | Este hospital es solo de pediatría: no atienden adultos. | This hospital only has pediatrics. They don’t see adults. |
+| 这个 少儿 节目=programa/program 里=en/in 没有=no_hay/there_isn’t 言语=palabras/words ， 可是 孩子 全 看=leer/read·懂 了 ， 爸爸 没 看=leer/read·懂 。 | En este programa infantil no hay palabras. Los niños lo entendieron todo; el papá, no. | There are no words in this children’s program. The kids understood all of it. Their dad didn’t. |
 
 ## rule eyes-on-the-screen
 

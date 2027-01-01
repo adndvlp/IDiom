@@ -65,6 +65,9 @@ Half a zoo fits in here. 公 is the male and 母 the female: 母狮子. 野生 i
 | 狼 走路 很 安静 ， 所以 人=gente/people 们 总 觉得 它 在=en/at 身 后=atrás/behind 。 | El lobo camina tan callado que la gente siempre cree traerlo atrás. | Wolves walk so quietly that people always think there’s one behind them. |
 | 这 种 野生 菊花 只2 开=florecer/bloom 三 天=días/days ， 没有=no_hay/there_isn’t 人=gente/people 给=para/for 它 浇 水 。 | Este crisantemo silvestre florece tres días, y nadie lo riega. | This wild chrysanthemum only blooms for three days, and nobody waters it. |
 | 厨房 里=en/in 有=hay/there_is 一=un/a 只 [老鼠/狮子/狼] ， 它 比 我 先 找·到=lograr/manage 了=completado/completed 饼干 。 | En la cocina hay un ratón que encontró las galletas antes que yo. | There’s a mouse in the kitchen, and it found the cookies before I did. |
+| 狮子 一=un/a 天 睡 二·十 个 小时 ， 奔跑 是=es/is 为了 再 睡 。 | El león duerme veinte horas al día. Corre para poder volver a dormirse. | A lion sleeps twenty hours a day. It runs so that it can sleep again. |
+| 野生 的 鸟 躲避 人=gente/people ， 公园 里=en/in 的 鸟 向=a/from 人=gente/people 要=ir_a/going_to 面包 。 | Las aves salvajes huyen de la gente; las del parque le piden pan. | Wild birds hide from people. The birds in the park ask them for bread. |
+| 爸爸 属 老虎 ， 妈妈 属 羊=cabra/goat ， 我们=nuestro/our 家=casa/home 听 羊=cabra/goat 的=énfasis/emphasis 。 | Papá es del año del Tigre, y mamá, del de la Cabra. En mi casa manda la cabra. | Dad was born in the Year of the Tiger, and Mom in the Year of the Goat. In our house, the goat’s in charge. |
 
 ## rule run-or-hide
 
@@ -87,6 +90,7 @@ Six verbs from a nature documentary. One 捕, hunts, and sometimes 吞 it whole;
 | 那 只 鸟 一边 捕 虫子 ， 一边 躲避 自己=propio/own 的 孩子 。 | Ese pájaro atrapa bichos mientras esquiva a sus hijos. | That bird’s catching insects and dodging its own children at the same time. |
 | 什么=nada/anything 都=nada/anything 阻挡 不 了2=poder/able 奶奶 去 早=buenos_días/morning 市 。 | No hay nada que le impida a la abuela ir al mercado de la mañana. | Nothing can stop Grandma from going to the morning market. |
 | 答案 到=hasta/to 了=completado/completed 嘴 边 ， 他 又 [吞/逃/捕] 了=completado/completed 回去 。 | Tenía la respuesta en la punta de la lengua, y se las volvió a tragar. | The answer was on the tip of his tongue, and he swallowed it again. |
+| 猫 进化 得 很 成功=exitoso/successful ： 有=hay/there_is 人=gente/people 给=a/to 它 做饭 ， 谁 也=ni/even 阻挡 不 了2=poder/able 它 睡觉 。 | El gato ha evolucionado con mucho éxito: alguien le da de comer y nadie le impide dormir. | Cats have evolved very successfully. Somebody makes their meals, and nobody can stop them sleeping. |
 
 ## rule fear
 
@@ -129,6 +133,8 @@ Six verbs from a nature documentary. One 捕, hunts, and sometimes 吞 it whole;
 | 春天 是=es/is 繁殖 的 季节 ， 树 上=en/on 比 早 市 还=todavía/still 吵 。 | La primavera es época de reproducción: en los árboles hay más ruido que en el mercado. | Spring’s the breeding season. It’s noisier up in the trees than at the market. |
 | 停=cortarse/go_out 电 以后 ， 我们 用=con/with 最 原始 的 方法=manera/way 聊 天=charla/chat ： 面=cara/face 对面 。 | Cuando se fue la luz, platicamos de la manera más primitiva: cara a cara. | When the power went out, we chatted in the most primitive way there is: face to face. |
 | 他 看 起来=se_ve/looks 很 [强壮/原始/恐惧] ， 可是 打=abrir/open 不 开=abrir/open 这个 瓶子 。 | Se ve muy fuerte, pero no puede abrir el frasco. | He looks strong, but he can’t open this jar. |
+| 他 买·了=completado/completed 两 只 兔子 ， 没 想=pensar/think·到=lograr/manage 繁殖 得 这么 快 ， 现在 见=ver_a/meet 人=gente/people 就=entonces/then 送 。 | Compró dos conejos y no imaginó que se reprodujeran tan rápido. Ahora se los regala a todo el que ve. | He bought two rabbits and had no idea they’d breed so fast. Now he gives them to everyone he meets. |
+| 原始 人=personas/people 没有 电视 ， 他们 看=ver/watch 火 ， 也 能=puede/can 看=ver/watch 一=un/a 个 晚上 。 | Los hombres primitivos no tenían televisión: miraban el fuego, y también se les iba la noche. | Primitive people had no TV. They watched the fire, and could watch that all evening too. |
 
 ## dialogue the-hunter
 

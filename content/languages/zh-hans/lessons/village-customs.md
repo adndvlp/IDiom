@@ -63,6 +63,8 @@ New Year lasts fifteen days. On the first you go to 拜年, wishing people well 
 | 停=cortarse/go_out 电 那 天 ， 他 [点燃/崇拜/融入] 了=completado/completed 最后=último/last 一 根 火柴 ， 看见 了=completado/completed 没 交=pagar/pay 的 电 费 单=pedidos/orders 。 | El día del apagón encendió el último cerillo, y a su luz vio el recibo de luz sin pagar. | The day the power went out, he lit his last match, and by its light he saw the unpaid electricity bill. |
 | “ 八 ” 很 吉祥 ， 可是 八·百·八·十·八 块 一=un/a 碗 面2=fideos/noodles ， 太 吉祥 了 。 | El ocho es de buen augurio, pero un plato de fideos a 888 yuanes es demasiado augurio. | Eight is a lucky number, but 888 yuan for a bowl of noodles is a bit too lucky. |
 | 她 穿 得 很 鲜艳 ， 说=decir/say 这样 过2=cruzar/cross 马路 安全 。 | Se viste de colores muy vivos; dice que así es más seguro cruzar la calle. | She wears very bright colors. She says it’s safer for crossing the street. |
+| 拜年 的 时候 只2 说=decir/say 吉祥 的 ， 别 问 工资 。 | Al felicitar el Año Nuevo, di solo cosas de buen augurio y no preguntes por el sueldo. | When you’re paying New Year visits, only say auspicious things, and don’t ask about salaries. |
+| 民间 有=hay/there_is 一=un/a 种 说法 ： 衣服 越 鲜艳 ， 孩子 越 不 容易 丢 。 | Según un dicho popular, entre más vivo el color de la ropa, más difícil es que se pierda el niño. | There’s a folk saying: the brighter the clothes, the harder it is to lose the child. |
 
 ## rule unwritten-rules
 
@@ -82,6 +84,7 @@ New Year lasts fifteen days. On the first you go to 拜年, wishing people well 
 | 我们=nuestra/our 家=casa/home 的 规矩 是=es/is ： 谁 做饭 ， 谁 不 洗 碗 。 | En mi casa la regla es: el que cocina no lava los platos. | The rule in our house is that whoever cooks doesn’t do the dishes. |
 | 这里 的 人=personas/people 很 [好客/鲜艳/浓厚] ， 你 说=decir/say “ 饱 了=completado/completed ”， 他们 听 成 “ 再=más/more 来=tráigame/bring_me 一=un/a 碗 ”。 | La gente de aquí es muy hospitalaria: dices «ya me llené» y oyen «sírvame otro». | People here are so hospitable that when you say “I’m full,” they hear “Another bowl, please.” |
 | 按=según/by 这里 的 习俗 ， 客人 先 坐=sentarse/sit ； 按=según/by 猫 的 习俗 ， 谁 先 到 谁 坐=sentarse/sit 。 | Según la costumbre de aquí, primero se sienta el invitado; según la del gato, el que llega primero. | By local custom, guests sit first. By the cat’s custom, it’s whoever gets there first. |
+| 这儿 的 人=personas/people 太 好客 了 ， 不 吃 第-四 碗 别 想 走=irse/leave 。 | La gente de aquí es tan hospitalaria que no te vas sin comerte el cuarto plato. | The people here are so hospitable that you can forget about leaving before your fourth bowl. |
 
 ## rule of-the-people
 
@@ -102,10 +105,14 @@ New Year lasts fifteen days. On the first you go to 拜年, wishing people well 
 | 民俗 博物馆 里=en/in 的 锅 ， 奶奶 家=casa/home 还=todavía/still 在=está/is 用 。 | La olla que está en el museo de tradiciones populares, en casa de mi abuela todavía se usa. | They have a pot in the folk museum just like the one my grandmother still uses. |
 | 地方2 新闻 ： 一=un/a 只 羊 走·丢 了 ， 又=además/also 自己=solo/by_itself 回来 了 。 | Noticias locales: se perdió una oveja y volvió sola. | Local news: a sheep got lost, and came back by itself. |
 | 镇·上=en/on 只2 有=hay/there_is 一=un/a 个 红绿灯 ， 大家 周末 去 看=mirar/look_at 它 。 | En el pueblo hay un solo semáforo, y los fines de semana la gente va a verlo. | The town has only one traffic light. People go to look at it on weekends. |
-| 美 国 有=tiene/has 五·十 个 州 ， 他 在=está_en/is_in 三 个 州 丢·过 行李 。 | Estados Unidos tiene cincuenta estados; él ha perdido maletas en tres. | America has fifty states. He’s lost luggage in three of them. |
+| 美 国 有=tiene/has 五·十 个 州 ， 他 在=en/in 三 个 州 丢·过 行李 。 | Estados Unidos tiene cincuenta estados; él ha perdido maletas en tres. | America has fifty states. He’s lost luggage in three of them. |
 | 这里 的 文化 气氛 很 浓厚 ， 饭馆 的 油 烟 也 很 浓厚 。 | Aquí el ambiente cultural es muy intenso, y el humo de los restaurantes también. | The cultural atmosphere here is very thick. So is the smoke from the restaurants. |
 | 他 很 快=pronto/soon 就=ya/already [融入/点燃/拜年] 了=completado/completed 当地=del_lugar/local 生活 ， 第-二 天 就=enseguida/right_away 会=sabe/can 说=decir/say “ 太 贵 了=completado/completed ”。 | Se integró enseguida a la vida local: al segundo día ya sabía decir «está carísimo». | He blended into local life very quickly. By day two he could say “That’s too expensive.” |
 | 弟弟 崇拜 姐姐 ， 特别 是=es/is 她 打开 果汁 的 时候 。 | El niño venera a su hermana mayor, sobre todo cuando ella abre el jugo. | He worships his big sister, especially when she gets the juice open. |
+| 这个 州 比 我们=nuestro/our 国家 还=todavía/still 大 ， 他 开 了=completado/completed 三 天=días/days 车 ， 还=todavía/still 没 出去 。 | Este estado es más grande que nuestro país: lleva tres días manejando y todavía no sale. | This state’s bigger than our whole country. He’s been driving for three days, and he still isn’t out of it. |
+| 他 对=a/to 喝 茶 的 兴趣 很 浓厚 ， 泡 的 茶 很 淡 。 | Tiene un interés muy intenso en el té; el que prepara es muy suave. | He has a strong interest in tea. The tea he makes is weak. |
+| 他 崇拜 这 位 厨师 ， 可是 融入 厨房 的 第-一=primer/first 步 是=es/is 洗 碗 。 | Admira a esta chef, pero el primer paso para integrarse en la cocina es lavar platos. | He worships this chef, but the first step to fitting into the kitchen is washing dishes. |
+| 中央 的 新闻 他 知道 ， 地方2=locales/local 的 新闻 他 奶奶 知道 。 | De las noticias nacionales se entera él; de las locales, su abuela. | He knows the national news. His grandmother knows the local news. |
 | ~ 每 个 地方 都 有=tiene/has 自己=propio/own 的 习俗 。 | Cada lugar tiene sus costumbres. | Every place has its own customs. |
 
 ## dialogue never-empty-the-bowl

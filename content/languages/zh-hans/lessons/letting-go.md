@@ -139,6 +139,7 @@ These are the complaints of anyone who lives at a screen. 颈椎 are the bones i
 | 说=decir/say 清楚=con_claridad/clearly 了 ， 误会=malentendido/misunderstanding 就=entonces/then [消除/按摩/扭] 了 。 | Se aclararon las cosas y se acabó el malentendido. | Once they’d talked it through, the misunderstanding was gone. |
 | ~ 按摩 了=completado/completed 半=medio/half 个 小时 ， 他 睡·着2=dormido/asleep 了 。 | Después de media hora de masaje se quedó dormido. | After half an hour of massage, he fell asleep. |
 | 他 想 摆脱 这 只 小 狗 ， 可是 小 狗 已经 爱·上=quedar_prendado/fall_for 了=completado/completed 他 。 | Quería deshacerse del perrito, pero el perrito ya se había enamorado de él. | He wanted to get rid of the puppy, but the puppy had already fallen in love with him. |
+| 有=hay/there_is 人=gente/people 用=con/with 跑步 减压 ， 有=hay/there_is 人=gente/people 用=con/with 老 电影 释放 眼泪 。 | Hay quien alivia el estrés corriendo, y hay quien suelta las lágrimas con películas viejas. | Some people relieve stress by running. Others let their tears out over old movies. |
 
 ## rule talking-to-the-wall
 

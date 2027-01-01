@@ -64,6 +64,8 @@ A 主播 might present the news or sell socks at midnight. What makes you one is
 | 录像 里=en/in 很 清楚 ： 蛋糕 是=es/is 狗 吃 的=énfasis/emphasis ， 可是 门 是=es/is 猫 开=abrir/open 的=énfasis/emphasis 。 | En la grabación se ve clarísimo: el pastel se lo comió el perro, pero la puerta la abrió el gato. | The video’s perfectly clear. The dog ate the cake, but the cat opened the door. |
 | 访谈 开始 十 分钟=minutos/minutes 了 ， 客人 还=todavía/still 在=está/is 介绍 自己=propio/own 的 母亲 。 | Llevan diez minutos de entrevista, y el invitado sigue hablando de su mamá. | Ten minutes into the interview, the guest’s still introducing his mother. |
 | 一 看见 [镜头/渠道/热度] ， 弟弟 就=entonces/then 不 会=sé/can 走路 了 。 | En cuanto ve una cámara, a mi hermanito se le olvida cómo se camina. | The moment he sees a camera, my little brother forgets how to walk. |
+| 访谈 的 录像 里=en/in ， 这 位 艺人 说=decir/say·了=completado/completed 一=un/a 句 实在 的 ， 足以 让=hacer_que/make 网上 热议 三 天=días/days 。 | En el video de la entrevista, el artista dijo una sola cosa sincera, y bastó para que en internet se discutiera tres días. | In the recording of the interview, the performer said one honest thing. It was enough to keep the internet arguing for three days. |
+| 他 换·了=completado/completed 一·百 个 频道 ， 最后 看=ver/watch·了=completado/completed 天气 。 | Recorrió cien canales y acabó viendo el clima. | He went through a hundred channels and ended up watching the weather. |
 
 ## rule being-talked-about
 
@@ -86,6 +88,8 @@ Fame can be measured: 流量, how many people came by; 热度, how hot the topic
 | 大家 在=está/is 背后 议论 新 来 的 经理 ， 她 就 站2 在=está/is 背后 。 | Todos murmuraban a espaldas de la nueva gerente, y ella estaba justo a espaldas de ellos. | Everyone was talking about the new manager behind her back. She was standing right behind theirs. |
 | 这 位 老 艺人 唱 了=completado/completed 一生 ， 最 怕 的 观众 是=es/is 自己=propio/own 的 母亲 。 | Este viejo artista cantó toda la vida, y el público que más temía era su propia madre. | This old performer sang all his life. The audience he feared most was his own mother. |
 | 视频 的 [热度/名气/录像] 过2·了=completado/completed ， 留·下=restante/left 的 是=es/is 八·百 双 没 卖·完 的 袜子 。 | Pasó la fiebre del video, y quedaron ochocientos pares de calcetines sin vender. | The video’s popularity passed. What was left was eight hundred pairs of unsold socks. |
+| 他=su/his 的 照片 入选 了 ， 大家 议论 的 是=es/is 照片 里=en/in 的 猫 。 | Su foto fue seleccionada, y de lo que todos hablan es del gato que sale en ella. | His photo was selected. What everyone’s talking about is the cat in it. |
+| 热度 过去 以后 ， 店 门口 不用 排队 了 ， 味道 也 好=mejor/better 了 。 | Cuando pasó la fiebre, ya no hubo que hacer fila en el local, y hasta mejoró el sabor. | Once the hype had died down, there was no more line outside the shop, and the food got better too. |
 
 ## rule farm-to-phone
 
@@ -107,6 +111,9 @@ With live streaming, which 兴起 a few years ago, a farmer can show his 农产�
 | 这 种 辣椒 足以 让=hacer_que/make 一=un/a 个 大 男人 想=pensar/think·起=a_la_memoria/to_mind 妈妈 。 | Este chile basta para que un hombrón se acuerde de su mamá. | These chilies are enough to make a grown man think of his mother. |
 | 农产品 好=bueno/good 不 好=bueno/good ， 要=hay_que/have_to 问 虫子 ， 不要 问 广告 。 | Si un producto del campo es bueno, pregúntaselo a los bichos, no al anuncio. | To know whether farm produce is good, ask the bugs, not the ads. |
 | 厂家 换·了=completado/completed 销售=ventas/sales [渠道/镜头/艺人] ， 价格 便宜 了=completado/completed 三 成 。 | El fabricante cambió de canal de ventas, y el precio bajó un treinta por ciento. | The manufacturer changed its sales channel, and the price came down thirty percent. |
+| 这 位 主播=streamer/streamer 靠=depender_de/rely_on 睡觉 出名 ， 每 天 晚上 成千上万 的 人=personas/people 看=ver/watch 她 睡 。 | Esta streamer se hizo famosa por dormir: cada noche miles y miles de personas la ven dormir. | This streamer’s famous for sleeping. Every night, thousands and thousands of people watch her do it. |
+| 村 里=en/in 的 农产品 有=tiene/has 了=completado/completed 新 渠道 ， 现在 土豆 的 名气 比 我 大 。 | Los productos del pueblo tienen un nuevo canal de venta, y ahora las papas tienen más fama que yo. | The village’s farm produce has a new sales channel, and now the potatoes are more famous than I am. |
+| 最近 兴起 了=completado/completed 一=un/a 种 运动 ， 叫=llamar/call 走路 。 | Últimamente se ha puesto de moda un deporte que se llama caminar. | There’s a sport that’s become popular lately. It’s called walking. |
 
 ## rule let-slip
 

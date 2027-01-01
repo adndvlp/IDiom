@@ -63,6 +63,7 @@ The 港口 is the whole port; the 码头 is the dock where people say goodbye. S
 | 大=fuerte/heavy 风·天 ， 所有 船只 都 不 准=permitir/allow 出 海 。 | Con ventarrón, ninguna embarcación puede salir al mar. | In high winds, no vessels may put to sea. |
 | 码头 上=en/on 的 猫 认识=conocía/know 每 一 艘 卖 鱼 的 船 。 | El gato del muelle conoce todos los barcos que venden pescado. | The cat on the dock knows every boat that sells fish. |
 | 小 城 的 [码头/轮船/船只] 每 天 只2 热闹 两 次=veces/times 。 | El muelle de la pequeña ciudad solo se anima dos veces al día. | The little town’s dock only comes to life twice a day. |
+| 港口 的 船只 繁忙 有序 ， 我 家=casa/home 的 早上 只有=solo/only 繁忙 。 | En el puerto los barcos van y vienen con mucho movimiento y mucho orden. En mi casa, por las mañanas, solo hay movimiento. | The boats in the harbor are busy and orderly. Mornings at my house are just busy. |
 
 ## rule late-again
 

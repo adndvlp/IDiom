@@ -109,6 +109,9 @@ Up in the 高层, the top floors, sit the bosses. The 副 stands half a step beh
 | 他 数学 薄弱 ， 可是 找 零钱 从来=nunca/never 不错 。 | Es flojo en matemáticas, pero nunca se equivoca al dar el cambio. | He’s weak in math, but he never gets the change wrong. |
 | 农村 缺 年轻 人=gente/people ， 秋天 的 时候 劳动力 不够 。 | En el campo faltan jóvenes, y en otoño no alcanza la mano de obra. | The countryside’s short of young people, and in the fall there aren’t enough hands. |
 | 孩子 归 妈妈 管 ， 妈妈 归 奶奶 管 。 | De los niños se encarga mamá, y de mamá se encarga la abuela. | Mom’s in charge of the kids, and Grandma’s in charge of Mom. |
+| 一 道 好=bueno/good 菜 有=tiene/has 三 个 要素 ： 盐 、 火 和 一=un/a 个 不 说话 的 人 。 | Un buen platillo tiene tres elementos esenciales: sal, fuego y alguien que no opine. | A good dish has three essential elements: salt, fire, and a person who keeps quiet. |
+| 面试=entrevista/interview 至关重要 ， 所以 他 强化 练习 了=completado/completed 一=un/a 个 星期 的 微笑=sonrisa/smile 。 | La entrevista era de vital importancia, así que se pasó una semana en entrenamiento intensivo de sonrisas. | The interview was crucial, so he spent a week on intensive smiling practice. |
+| 包=envolver/wrap 饺子 那 天 ， 奶奶 是=es/is 核心 ， 别人 都 是=es/is 劳动力 。 | El día de los dumplings la abuela es el centro de todo; los demás, mano de obra. | On dumpling day, Grandma’s at the center of things. Everyone else is labor. |
 | ~ 我们=nuestro/our 的 优势 就 在=está/is 这个 薄弱 的 地方 。 | Nuestra ventaja está justo en este punto flaco. | Our strength lies in this very weak spot. |
 
 ## rule sleepy-or-lively

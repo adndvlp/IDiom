@@ -87,6 +87,7 @@ A 设想 is an idea in the air. A 规划 has drawings and dates, and usually bel
 | 客厅 二·十 平方 ， 卧室 只2 有=hay/there_is 八 平方 。 | La sala mide veinte metros cuadrados, y la recámara, solo ocho. | The living room is twenty square meters, and the bedroom only eight. |
 | 广场 旁边 的 那 栋 灰色 大 楼 以前 是=es/is 邮局 。 | Ese edificio gris junto a la plaza era antes el correo. | That gray building next to the square used to be the post office. |
 | 孩子 们 在=en/at 空地 上=en/on 踢=jugar/play 球 ， 踢=juega/play·坏 了=completado/completed 三 扇2 窗户 。 | Los niños juegan futbol en el terreno y ya rompieron tres ventanas. | The kids play soccer on the empty lot, and they’ve broken three windows. |
+| 在=en/in 这 个 三·十 平方 的 家=casa/home 里=en/in ， 我 忍受 一=un/a 个 人=personas/people 唱 歌 ， 他 忍受 我 做饭 。 | En esta casa de treinta metros cuadrados yo soporto que alguien cante y él soporta cómo cocino. | In this thirty-square-meter home, I put up with somebody’s singing, and he puts up with my cooking. |
 
 ## rule from-all-sides
 

@@ -64,6 +64,8 @@ The 法官 listens to both sides. You 委托 the matter to someone, and that som
 | 妹妹 请 我 做 她=su/her 的 代理 ， 去 跟 妈妈 谈 零花钱 。 | Mi hermana me nombró su representante para negociar con mamá el dinero de la semana. | My little sister asked me to act for her in talks with Mom about her allowance. |
 | 正义 有时 迟到 ， 所以 [证据/漏洞/案例] 要=hay_que/have_to 先 到 。 | A veces la justicia llega tarde, así que las pruebas tienen que llegar antes. | Justice is sometimes late, so the evidence needs to get there first. |
 | 律师 看=leer/read·完 合同 ， 说=decir/say ：“ 签字 的 人=personas/people 真 勇敢 。” | El abogado leyó el contrato y dijo: «Qué valor tuvo el que firmó esto». | The lawyer read the contract and said, “Whoever signed this has a lot of nerve.” |
+| 妈妈 不 追究 是=es/is 谁 吃 的=énfasis/emphasis ， 她 只2 说=decir/say ：“ 为了 正义 ， 今天 都=ni/even 没有=no_hay/there_isn’t 糖=dulce/candy 。” | Mamá no investiga quién se lo comió. Solo dice: «En nombre de la justicia, hoy no hay dulces para nadie». | Mom doesn’t go into who ate it. She just says, “In the name of justice, no candy for anyone today.” |
+| 他 委托 弟弟 代理 自己 ， 去 跟 老师 见面 。 | Le encargó a su hermano que lo representara en la cita con el maestro. | He entrusted his brother with representing him at the meeting with the teacher. |
 
 ## rule guilty-or-not
 
@@ -107,6 +109,7 @@ Contract Chinese wears its own suit. 该公司 is “the said company,” and th
 | 他 认真 履行 合同 ： 每 天 带 狗 散步 一=un/a 小时 ， 狗 累 得 要=hay_que/have_to 加=añadir/add 工资 。 | Cumple su contrato con seriedad: pasea al perro una hora diaria, y el perro, agotado, pide aumento. | He takes his contract seriously and walks the dog for an hour every day. The dog’s so tired it wants a raise. |
 | 法定 假日 一共 就=ya/already 这 几=unos/a_few 天 ， 他 已经 全部 睡·完 了 。 | Los días festivos son estos pocos, y él ya se los durmió todos. | There are only a few public holidays a year, and he’s already slept through all of them. |
 | 本2 店 商品 [一律/上述/法定] 九 折 ， 包括 这 把=unidad/unit 椅子 ， 不 包括 老板 。 | Todo al noventa por ciento, sin excepción: incluida esta silla, no incluido el dueño. | Everything in the store’s 10% off, without exception. That includes this chair. It doesn’t include the owner. |
+| 在=en/at 法定 的 假期 里=en/in ， 他 履行 了=completado/completed 唯一 的 任务 ： 吃 。 | En los días de descanso que marca la ley cumplió con su única tarea: comer. | Over the statutory holiday, he fulfilled his one duty: eating. |
 
 ## rule letting-the-light-in
 
@@ -128,6 +131,9 @@ Contract Chinese wears its own suit. 该公司 is “the said company,” and th
 | 我=mi/my 家=casa/home 的 冰箱 门 是=es/is 透明 的 ， 秘密 都 不 安全 。 | El refrigerador de mi casa tiene puerta transparente: no hay secreto a salvo. | Our fridge has a see-through door. No secret’s safe. |
 | 我们 有=tenemos/have 健全 的 道歉 机制 ： 谁 先 笑=ríe/laughs ， 谁 洗 碗 。 | Tenemos un mecanismo de disculpas muy completo: el primero que se ríe lava los platos. | We’ve got a well-established apology mechanism. Whoever laughs first does the dishes. |
 | 东西 损坏 可以 赔 ， 朋友 之间 的 信任=confianza/trust 不 能=puede/can 转让 。 | Lo que se daña se paga; la confianza entre amigos no es transferible. | You can pay for damaged goods. Trust between friends isn’t transferable. |
+| 他 公开 承认 蛋糕 是=es/is 他 吃 的=(énfasis)/(emphasis) ： 罪 不 大 ， 肚子 大 。 | Admitió públicamente que se comió el pastel. El delito era chico; la panza, grande. | He admitted publicly that he’d eaten the cake. It wasn’t a big crime, but it was a big belly. |
+| 公司 的 钱 很 透明 ： 大家 都 看见 它 没 了 。 | El dinero de la empresa es muy transparente: todos vieron cómo se acabó. | The company’s finances are very transparent. Everyone watched the money disappear. |
+| 上述 案例 说明=mostrar/show ， 该2=dicha/the_said 公司 的 机制 很 健全 ， 只2 有=hay/there_is 一=un/a 个 漏洞 ： 人=gente/people 。 | El caso antes mencionado demuestra que los mecanismos de dicha empresa son muy completos, salvo por una laguna: la gente. | The above case shows that the company’s mechanisms are thoroughly sound, with only one loophole: people. |
 | ~ 法官 会=futuro/will 公正 地 处理=encargarse/take_care_of 。 | El juez lo resolverá con imparcialidad. | The judge will handle it fairly. |
 
 ## dialogue the-rooster-case

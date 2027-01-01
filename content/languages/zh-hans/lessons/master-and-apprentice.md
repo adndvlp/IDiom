@@ -64,6 +64,8 @@ review:
 | 第-一=primer/first 年 ， 师父 只2 教 他 扫 地2=suelo/floor 。 第-二=segunda/second 年 ， 教 他 重新 扫 。 | El primer año el maestro solo le enseñó a barrer. El segundo, a barrer otra vez. | The first year, the master only taught him to sweep. The second year, he taught him to sweep again. |
 | 他 切 豆腐 的 技艺 很 高超 ， 就是=solo_que/only 切·完 不 能=puede/can 动=poder_mover/budge 。 | Corta el tofu con destreza magistral, pero una vez cortado no se puede mover. | He cuts tofu with superb skill. You just can’t move it afterward. |
 | 外婆 的 饺子 [传承/示范/鉴定] 到=hasta/to 我 这 一代 ， 变成 了=completado/completed 外卖 。 | Los dumplings de mi abuela pasaron de generación en generación hasta la mía, que los pide a domicilio. | My grandmother’s dumplings were passed down through the generations until they reached mine, and became takeout. |
+| 他 剪 头发 的 技艺 很 高超 ， 两 边 从来=nunca/never 不 对称 。 | Corta el pelo con una destreza magistral: los dos lados nunca quedan simétricos. | His haircutting skills are masterful. The two sides are never symmetrical. |
+| 这 道 汤 有=tiene/has 十·八 道 工序 ， 传承 到=hasta/to 第-四 代=generaciones/generations ， 用=con/with 的=que/that 是=es/is 方便面 。 | Esta sopa lleva dieciocho pasos. Transmitida hasta la cuarta generación, se hace con fideos instantáneos. | This soup takes eighteen steps. Handed down to the fourth generation, it’s now made with instant noodles. |
 
 ## rule made-for-you
 
@@ -107,6 +109,8 @@ The collector’s world. 瓷器 is the porcelain English calls china, and no won
 | 苏州 的 园林 很 精美 ， 找 出口 要=necesitar/need 半=medio/half 个 小时 。 | Los jardines de Suzhou son exquisitos, y encontrar la salida lleva media hora. | The gardens of Suzhou are exquisite. It takes half an hour to find the way out. |
 | 这 是=es/is 我们 家 现存 最 早=antiguo/early 的 照片 ， 里面 没有=no_hay/there_isn’t 一=un/a 个 人 笑 。 | Es la foto más antigua que conserva la familia. No sonríe nadie. | This is the earliest surviving photo of our family. Nobody in it is smiling. |
 | 这个 盒子 太 [精美/对称/高超] 了 ， 礼物 是=es/is 什么 我 忘·了=completado/completed 。 | La caja era tan exquisita que ya se me olvidó cuál era el regalo. | The box was so exquisite that I’ve forgotten what the present was. |
+| 专家 鉴定 书画 ， 先 看=mirar/look_at 材质 ， 再=luego/then 看=mirar/look_at 主人 的 脸色 。 | El experto que autentifica pinturas y caligrafías mira primero el material y luego la cara del dueño. | When an expert appraises a painting, he looks at the materials first, and then at the owner’s face. |
+| 现存 的 园林 里=en/in ， 最 安静 的 是=es/is 门票 最 贵 的 那 个 。 | De los jardines tradicionales que se conservan, el más tranquilo es el que cobra la entrada más cara. | Of the classical gardens still in existence, the quietest is the one with the most expensive ticket. |
 | ~ 他 收藏 了=completado/completed 很 多=muchos/many 精美 的 瓷器 。 | Colecciona muchas porcelanas exquisitas. | He has collected a lot of exquisite porcelain. |
 
 ## dialogue this-big

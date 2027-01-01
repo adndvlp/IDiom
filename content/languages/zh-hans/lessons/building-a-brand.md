@@ -64,6 +64,7 @@ review:
 | 计划 很 美 ， 就是=solo_que/only 一直 没有=no/did_not 落地 。 | El plan es precioso; lo malo es que nunca se ha hecho realidad. | It’s a beautiful plan. It just never got off the ground. |
 | 飞机 刚 落地 ， 大家 就=entonces/then 站2=pararse/stand 起来=arriba/up 等·了=completado/completed 二·十 分钟=minutos/minutes 。 | Apenas aterrizó el avión, todos se pararon para esperar veinte minutos. | The plane had barely landed when everyone stood up and waited for twenty minutes. |
 | 这 项 技术 已经 申请·了=completado/completed [专利/商标/订单] ， 别人 不 能=puede/can 随便=así_nomás/casually 用 。 | Esta técnica ya tiene solicitud de patente: nadie puede usarla así nomás. | We’ve filed for a patent on this technology. Others can’t just use it. |
+| 他 花 大 钱 打造 了=completado/completed 一=un/a 个 商标 ， 店铺 里=en/in 却 没有=no_hay/there_isn’t 东西 卖 。 | Gastó una fortuna en crear una marca, y en la tienda no tenía nada que vender. | He spent a fortune creating a trademark, and there was nothing in the shop to sell. |
 
 ## rule shelves-and-orders
 
@@ -107,6 +108,7 @@ review:
 | 他 不 跟 潮流 ， 潮流·过 几=unos/a_few 年=años/years 会=futuro/will 来 找 他 。 | Él no sigue la moda; la moda vendrá a buscarlo en unos años. | He doesn’t follow trends. In a few years the trends will come looking for him. |
 | “ 这 条=prenda/pair 裤子 太 土=anticuado/dowdy 了=completado/completed 。”“ 这 叫 传统 。” | —Ese pantalón está pasadísimo de moda. —Se llama tradición. | “Those pants are so dowdy.” “It’s called tradition.” |
 | 这 种 [款式/潮流/订单] 的 裙子 有=hay/there_is 几 个 颜色 ？ | ¿En cuántos colores viene este diseño de falda? | How many colors does this style of skirt come in? |
+| 当今 的 潮流 是 旧 的=uno/one ： 新款 看 起来=al/when 都 像=como/like 爷爷 的 衣服 。 | La moda de hoy es lo viejo: los modelos nuevos parecen ropa del abuelo. | The trend nowadays is old. All the new styles look like Grandpa’s clothes. |
 
 ## rule among-rivals
 
@@ -127,6 +129,7 @@ To position a product you have to say where it stands. 同类 compares it with i
 | 高端 酒店 的 毛巾 ， 比 我=mi/my 的 被子 还=todavía/still 厚 。 | Las toallas de un hotel de lujo son más gruesas que mi cobija. | The towels at high-end hotels are thicker than my quilt. |
 | 这 是=es/is 一=un/a 个 本土 品牌 ， 连 说明书 都=hasta/even 像=como_si/as_if 邻居 写 的=énfasis/emphasis 。 | Es una marca local: hasta el manual parece escrito por un vecino. | It’s a homegrown brand. Even the manual reads as if a neighbor wrote it. |
 | 当今 世界 ， 最 贵 的 东西 是=es/is 注意 力 。 | En el mundo de hoy, lo más caro es la atención. | In today’s world, the most expensive thing is attention. |
+| 顾客 信赖 这个 牌子 ， 因为 同类 产品 坏 得 更 快 。 | Los clientes confían en esta marca porque las del mismo tipo se descomponen antes. | Customers trust this brand because similar products break even faster. |
 | ~ 本土 咖啡 店 也 很 受=ser/be 年轻 人=gente/people 欢迎=popular/popular 。 | Las cafeterías locales también les gustan mucho a los jóvenes. | Local coffee shops are popular with young people too. |
 
 ## rule kinds-and-thanks

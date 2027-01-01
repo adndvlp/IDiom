@@ -64,6 +64,7 @@ This is how a business goes under. First comes 亏损, losses; then 短缺, not 
 | 连续=sin_parar/in_a_row 两 年=años/years 亏损=pérdida/loss ， 老板 的 笑话 也=hasta/even 没有 以前 好=bueno/good 了 。 | Con dos años de pérdidas, hasta los chistes del dueño ya no son lo que eran. | After two straight years of losses, even the owner’s jokes aren’t as good as they were. |
 | 家=casa/home 里=en/in 出现 了=completado/completed [危机/亏损/时机] ： 最后=último/last 一=un/a 卷=rollo/roll 纸 用·完 了 。 | Hay una crisis en casa: se acabó el último rollo de papel. | We have a crisis at home. The last roll of paper’s gone. |
 | 节日 前 ， 火车·票 [短缺/亏损/破产] ， 连 站2 票 都=ni/even 没有=no_haber/there_is_no 了 。 | Antes de las fiestas escasean los boletos de tren; ni de pie quedan. | Train tickets are short before the holidays. Even the standing ones are gone. |
+| 公司 陷入 危机 ， 第-一=primer/first 个 决定=decisión/decision 是=es/is 不 再=más/anymore 买 昂贵 的 咖啡 。 | La empresa cayó en crisis, y su primera decisión fue dejar de comprar café caro. | The company fell into crisis, and its first decision was to stop buying expensive coffee. |
 
 ## rule under-the-weight
 
@@ -85,6 +86,7 @@ Only bad things come after 遭受: losses, attacks, blows. 打击 is the blow; �
 | 农民 遭受 了=completado/completed 很 大 的 损失=pérdida/loss ， 可是 春天 还是=aun_así/still 要=hay_que/have_to 种 地 。 | Los campesinos sufrieron pérdidas enormes, pero en primavera hay que sembrar de todos modos. | The farmers suffered heavy losses, but come spring they still have to plant. |
 | 我 拖·着 沉重 的 脚步 上=en/on 了=completado/completed 六 楼=piso/floor ， 钥匙 在=en/at 一 楼=piso/floor 。 | Subí los seis pisos arrastrando los pies, y la llave estaba en la planta baja. | I dragged my heavy feet up to the sixth floor. My keys were on the first. |
 | 别 [打击/陷入/遭受] 孩子 的 信心 ， 那 幅 画 真 的 有=tiene/has 点 像=como/like 马 。 | No le quites la confianza al niño: el dibujo sí se parece un poco a un caballo. | Don’t crush the child’s confidence. The drawing really does look a bit like a horse. |
+| 他 今天 遭受 了=completado/completed 诸多 打击 ： 地铁 走=irse/leave 了 ， 雨 来 了 ， 钥匙 在=en/at 家=casa/home 里=en/in 。 | Hoy sufrió numerosos golpes: se fue el metro, llegó la lluvia y las llaves están en casa. | He suffered numerous blows today. The subway left, the rain arrived, and his keys are at home. |
 
 ## rule dark-clouds
 
@@ -107,6 +109,7 @@ The 悲观 person sees the glass as half empty, and cracked too. 异常 is anyth
 | 搬家 带=traer/bring·来=acá/here 了=completado/completed 诸多 不便 ， 比如 找 不 到=lograr/manage 裤子 。 | La mudanza trajo numerosos inconvenientes, como no encontrar los pantalones. | Moving has caused a good many inconveniences, such as not being able to find my pants. |
 | 听·到=lograr/manage “ 奖金 ” 两 个 字 ， 大家 信心 倍增 。 | Al oír la palabra «bono», a todos se les multiplicó la confianza. | At the word “bonus,” everyone’s confidence doubled. |
 | 电脑 发出 [异常/昂贵/诸多] 的 声音 ， 像=como/like 在=en/at 煮 饭=arroz/rice 。 | La computadora hace un ruido raro, como si estuviera cociendo arroz. | The computer’s making an odd noise, as if it’s cooking rice. |
+| 听说 有=hay/there_is 免费 的 午饭 ， 报名 的 人数 倍增 。 | Al saberse que había comida gratis, el número de inscritos se multiplicó. | When word got out that there was a free lunch, the number of sign-ups multiplied. |
 
 ## rule before-and-next
 

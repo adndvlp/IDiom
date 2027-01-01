@@ -88,6 +88,7 @@ Writing characters starts with two strokes: 横, from left to right, and 竖, fr
 | 她 发·来=acá/here 的 短信 只2 有=hay/there_is 一=un/a 个 符号 ： 问 号=signo/mark 。 | El mensaje que mandó era un solo signo: el de interrogación. | The text she sent was just one symbol: a question mark. |
 | 猫 横 在=en/at 门口 ， 谁 也=ni/even 别 想 出去 。 | El gato está atravesado en la puerta: de aquí no sale nadie. | The cat’s lying across the doorway. Nobody’s getting out. |
 | 地图 上=en/on 的 红色 符号 表示 医院 。 | En el mapa, los símbolos rojos indican hospitales. | The red symbols on the map mark hospitals. |
+| 这个 字 的 难点 不 是=es/is 书写 ， 是=es/is 想=recordar/remember 起来=surgir/come_up 。 | Lo difícil de este carácter no es escribirlo, es acordarse de él. | The hard part of this character isn’t writing it. It’s remembering it. |
 | ~ 这 几=unos/a_few 个 字 书写 得 很 漂亮 。 | Estos caracteres están escritos con mucha belleza. | These characters are beautifully written. |
 
 ## rule teachers-toolbox
@@ -137,6 +138,7 @@ Some teachers 传授, handing down what they know; others 启发, getting you to
 | 每 个 数字 [对应/修订/传授] 一=un/a 种 颜色 ， 孩子 很 快=rápido/quickly 就=ya/already 记=memorizar/remember·住=retener/keep 了 。 | A cada número le corresponde un color, y los niños lo memorizaron rápido. | Each number matches a color, and the kids learned it quickly. |
 | 用=con/with 多媒体 上课 ， 学生 不 困 了 ， 老师 更 累 了 。 | Con la clase multimedia, los alumnos ya no se duermen y el maestro acaba más cansado. | With multimedia lessons, the students stay awake and the teacher’s more tired. |
 | 规定 修订 以后 ， 猫 也 可以 进 图书馆 了 。 | Después de la reforma del reglamento, también los gatos pueden entrar a la biblioteca. | Now that the rules have been revised, cats are allowed in the library too. |
+| 这 位 杰出 的 科学=científico/scientific 家=especialista/expert ， 小时候 最 怕 的 科目 是=es/is 科学 。 | A esta destacada científica, de niña, la materia que más miedo le daba era ciencias. | As a child, this outstanding scientist’s most dreaded subject was science. |
 
 ## rule in-a-manner-of-speaking
 

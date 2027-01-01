@@ -64,6 +64,8 @@ review:
 | 山 上=en/on 开=florecer/bloom·满 了=completado/completed 野 花2 ， 没有=no_hay/there_isn’t 一 朵 是=es/is 种2 的 。 | El monte está lleno de flores silvestres; ninguna la plantó nadie. | The hill’s covered in wild flowers, and nobody planted a single one. |
 | 在=en/in 野外 ， 最好 的 同伴 是=es/is 带 了=completado/completed 吃 的 的 那 个 。 | En el campo, el mejor compañero es el que trae comida. | Out in the wild, the best companion is the one who’s brought food. |
 | 我 搭 邻居 的 车 去 上班 ， 他 搭 我=mi/my 的 早饭 。 | El vecino me da aventón al trabajo, y yo le doy de desayunar. | I get a ride to work with my neighbor, and he gets breakfast with me. |
+| 在=en/at 野外 迷路 ， 先 看=mirar/look_at 太阳 ， 再=luego/then 找 方位 ， 最后 跟 同伴 吵架 。 | Si te pierdes en el campo, primero mira el sol, luego busca el rumbo y al final pelea con tu compañero. | If you get lost in the wild, look at the sun first, then work out your bearings, and then have a fight with your companion. |
+| 手机 定位 说=decir/say 他 在=en/at 湖 里=en/in ， 其实 他 在=en/at 郊外 的 路 边 吃 西瓜 。 | La ubicación del celular decía que estaba dentro del lago; en realidad comía sandía a la orilla de un camino, en las afueras. | His phone’s location said he was in the lake. In fact he was on the outskirts of town, eating watermelon by the road. |
 | ~ 这 种 [野/近/直] 水果 能=puede/can 不 能=puede/can 吃 ？ | ¿Estas frutas silvestres se pueden comer? | Can you eat these wild berries? |
 
 ## rule left-right-and-lost
@@ -88,6 +90,7 @@ Your phone 定位, pins you down; the 方位, your bearings, are up to you. 拐 
 | 剩·下=restante/left 的 [路程/方位/脚印] 不 远 ， 就是=solo_que/only 一直 要=hay_que/have_to 往 上=en/on 走 。 | Lo que falta no es mucho; lo malo es que es pura subida. | There isn’t far to go. It’s just all uphill. |
 | 孩子 一=un/a 年 长 了=completado/completed 三 寸 ， 裤子 一=un/a 寸 也=ni/even 没 长 。 | El niño creció tres pulgadas en un año; los pantalones, ni una. | The boy grew three inches in a year. His pants didn’t grow at all. |
 | 找 不 到=lograr/manage [方位/路程/脚印] 的 时候 ， 就=entonces/then 看=mirar/look_at 太阳 。 | Si pierdes el rumbo, fíjate en el sol. | When you lose your bearings, look at the sun. |
+| 路程 不 远 ， 可是 每 个 人=personas/people 都 说=decir/say “ 快=casi/nearly 到 了=completado/completed ”。 | No es un trayecto largo, pero todos dicen «ya casi llegamos». | It’s not a long way, but everyone keeps saying “Nearly there.” |
 
 ## rule signs-of-trouble
 
@@ -110,6 +113,8 @@ There’s a scary story in five words: 脚印, footprints, in the mud; a 警告 
 | 他 冒·着 大 雨 来 送=llevar/bring 伞 ， 自己 没 带 伞 。 | Vino bajo el aguacero a traer un paraguas, y él no traía. | He came through the pouring rain to bring an umbrella, and hadn’t brought one for himself. |
 | 楼 上传 来 求救 的 声音 ： 他 又 进 不 了2 浴室 了 。 | De arriba se oyó un grito de auxilio: otra vez se había quedado afuera del baño. | There was a cry for help from upstairs. He was locked out of the bathroom again. |
 | 饥饿 的 时候 ， 说明书 看=parecer/look 起来=al/when 也 像=como/like 菜单 。 | Con hambre, hasta un instructivo parece menú. | When you’re starving, even an instruction manual looks like a menu. |
+| 他 第-一=primera/first 次 求救 是=es/is 因为 饥饿 ： 外卖 送=entregar/deliver·错 了=completado/completed 楼 。 | La primera vez que pidió auxilio fue por hambre: habían entregado la comida en otro edificio. | The first time he called for help, it was out of hunger. His takeout had gone to the wrong building. |
+| 妈妈 的 警告 很 短 ： 把 你 名字 的 三 个 字 都 叫 出来 。 | La advertencia de una mamá es breve: dice tu nombre completo. | A mother’s warning is short. She says all three characters of your name. |
 
 ## rule not-as-planned
 

@@ -65,6 +65,8 @@ The airport speaks its own Chinese, all in pairs: 入境 and 出境, in and out;
 | 上=subir/get_on 飞机 不 能=puede/can 携带 这么 多=muchos/many 水 ， 你 只好 现在 喝·完 。 | No se puede subir al avión con tanta agua: te la tendrás que tomar ahora. | You can’t take that much water on the plane. You’ll just have to drink it now. |
 | 全 家 出游 ， 一共 五 个 人=personas/people ， 九 个 包=envolver/wrap ， 一=un/a 只 不 高兴 的 狗 。 | La familia sale de viaje: cinco personas, nueve maletas y un perro de mal humor. | The whole family’s off on a trip: five people, nine bags and one unhappy dog. |
 | 部=unidad/unit 长 由 翻译 [陪同/携带/出示] ， 参观 了=completado/completed 一=un/a 家=unidad/unit 包子 店 。 | Acompañado por su intérprete, el ministro visitó un local de bollos. | The minister, accompanied by an interpreter, visited a bun shop. |
+| 出境 以前 ， 他 在=en/at 免税 店 买·了=completado/completed 巧克力 ， 没 上=en/on 飞机 就=ya/already 吃·完 了 。 | Antes de salir del país compró chocolates en la tienda libre de impuestos, y se los acabó sin haber subido al avión. | Before leaving the country, he bought chocolate at the duty-free shop. It was gone before he’d boarded. |
+| 爷爷 第-一=primera/first 次 出游 ， 由 三 个 孙子 陪同 ， 行李 限 二·十 公斤 ， 他 带 了=completado/completed 十·五 公斤 馒头 。 | El abuelo salió de viaje por primera vez, acompañado de tres nietos. El límite de equipaje era de veinte kilos, y él llevaba quince de panecillos. | Grandpa’s first trip, accompanied by three grandsons. The baggage limit was twenty kilos. He’d brought fifteen kilos of steamed buns. |
 
 ## rule bags-and-belongings
 
@@ -87,6 +89,7 @@ What’s 贵重 stays with you; the rest you 托运, check in. 塞 is shoving in
 | 我 把 帽子 落2·在=en/at 火车 上=en/on 了 ， 它 继续 去 了=completado/completed 南方 。 | Dejé el gorro en el tren, y él siguió su viaje al sur. | I left my hat on the train. It went on to the south without me. |
 | 行李 超 重=de_peso/in_weight 了 ， 他 把 三 件 外套 都 穿·在=en/at 身 上=en/on 。 | La maleta pasaba del peso, así que se puso los tres abrigos. | His luggage was overweight, so he put on all three jackets. |
 | 箱子=maleta/suitcase 太 小 ， [塞/限/扣] 不 下=caber/fit 你=tu/your 的 玩具 熊 。 | La maleta es muy chica: no cabe tu oso de peluche. | The suitcase is too small. Your teddy bear won’t fit. |
+| 托运 行李 请 到 指定 的 地方=lugares/places ， 猫 不 算=contar_como/count 行李 。 | Para documentar equipaje, pase al lugar indicado. Los gatos no cuentan como equipaje. | Please check your luggage at the designated counter. Cats do not count as luggage. |
 
 ## rule buttons-and-knots
 
@@ -129,6 +132,7 @@ In the 免税 shop you don’t pay the tax; with 退税 you get it back. 指定 
 | 请 在=en/at 指定 的 地方 抽 烟=cigarro/cigarette ， 不要 在=en/at 指定 的 地方 后面 。 | Fume en el área indicada, no atrás del área indicada. | Please smoke in the designated area, not behind the designated area. |
 | 自助 餐厅 里=en/in ， 爷爷 第-一=primera/first 次 吃·了=completado/completed 四 种 甜 点 。 | En el bufé, el abuelo probó por primera vez cuatro postres seguidos. | At the buffet, Grandpa had four desserts for the first time in his life. |
 | 请 小 声=voz/voice 一 点 ， [以免/自助/指定] 吵=con_ruido/by_noise 醒 警察 的 狗 。 | Más bajito, para no despertar al perro policía. | Keep your voice down, so as not to wake the police dog. |
+| 我们 为了=para/for·十·二 块 钱 的 退税 ， 排=hacer_(fila)/stand_in 了=completado/completed 两 个 小时=horas/hours 的 队=fila/line 。 | Por una devolución de impuestos de doce yuanes hicimos dos horas de fila. | We stood in line for two hours for a tax refund of twelve yuan. |
 | ~ 你 可以 用 那 台 自助 机器 。 | Puedes usar esa máquina de autoservicio. | You can use that self-service machine. |
 
 ## dialogue anything-to-declare

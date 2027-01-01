@@ -89,6 +89,7 @@ review:
 | 看见 价格 ， 他 突然 没有 胃口 了 。 | Al ver el precio, de pronto se le quitó el apetito. | When he saw the price, he suddenly lost his appetite. |
 | 红色 和 黄色 能=puede/can 增加 [食欲/欢乐/团圆] ， 所以 快餐 店 都 爱 用 。 | El rojo y el amarillo abren el apetito; por eso les encantan a los restaurantes de comida rápida. | Red and yellow stimulate the appetite, so fast food places love them. |
 | 粥 越 煮 越 香 ， 不 能=puede/can 着急 。 | El atole de arroz mejora cuanto más se cuece: no hay que apurarse. | Porridge gets better the longer it cooks. You can’t rush it. |
+| 这 家=unidad/unit 店 的 菜单 很 杂 ， 最 清淡 的 是=es/is 一=un/a 杯=vaso/glass 水 。 | El menú de este lugar tiene de todo; lo más ligero es un vaso de agua. | This place has a bit of everything on the menu. The lightest thing on it is a glass of water. |
 
 ## rule snacks-for-the-show
 

@@ -85,6 +85,7 @@ The 白领 has the white collar; the 主管 asks about the 进度. 值班 is sta
 | 工作=trabajo/work 很 单调 ， 可是 窗 外 的 风景 天·天=todos_los_días/every_day 不同 。 | El trabajo es monótono, pero la vista por la ventana cambia cada día. | The work’s monotonous, but the view from the window is different every day. |
 | 电话=llamada/call 忽然 中断 ， 我 只2 听见 半=medio/half 句 ：“ 我 爱=gustar/like ……” | La llamada se cortó de pronto, y solo oí media frase: «Te a…». | The call suddenly cut off, and all I heard was half a sentence: “I lo…” |
 | 写 得 太 [匆忙/单调/空闲] ， 连 自己=propio/own 的 名字 都=hasta/even 写 错=mal/wrong 了 。 | Lo escribió con tanta prisa que hasta su nombre puso mal. | He wrote it in such a hurry that he even got his own name wrong. |
+| 他 的 生活 很 单调 ： 空闲 的 时候 看=mirar/look_at 手机 ， 忙 的 时候 也 看=mirar/look_at 手机 。 | Lleva una vida monótona: cuando está libre ve el celular, y cuando está ocupado, también. | His life’s pretty monotonous. When he’s free, he looks at his phone. When he’s busy, he looks at his phone. |
 
 ## rule finding-balance
 
@@ -109,6 +110,7 @@ The 白领 has the white collar; the 主管 asks about the 进度. 值班 is sta
 | 别 [勉强/轮流/中断] ， 不 想=quiero/want_to 唱 就=entonces/then 不 唱 。 | No te obligues: si no quieres cantar, no cantes. | Don’t force yourself. If you don’t want to sing, don’t. |
 | 他 空闲 的 时候 修 手表 ， 修·好=listo/done 了=completado/completed 就=entonces/then 忘·了=completado/completed 时间 。 | En sus ratos libres arregla relojes, y cuando acaba ya perdió la noción del tiempo. | In his spare time he repairs watches. By the time he’s done, he’s lost track of time. |
 | 这 条 牛仔裤 很 有=tiene/has 弹性 ， 过年 以后 也=aun_así/still 能=puede/can 穿 。 | Estos jeans son muy elásticos: se pueden usar hasta después de las fiestas. | These jeans are very stretchy. You can still wear them after the holidays. |
+| 他 顾 了=completado/completed 孩子 就=entonces/then 顾 不 了2=poder/able 锅 ， 两 个 都=los_dos/both 在=está/is 叫=gritar/shout 。 | Si atiende al niño no puede atender la olla, y los dos están gritando. | If he sees to the baby he can’t see to the pot, and they’re both screaming. |
 
 ## rule while-you-can
 

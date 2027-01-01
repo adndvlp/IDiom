@@ -67,6 +67,7 @@ For telling how things begin. 好感 is “I like them,” with potential. 暗�
 | 第-一=primera/first 次 见面 ， 猫 就=entonces/then 对=a/to 他 有=tiene/has 了=completado/completed 好感 。 | Desde el primer día, al gato le cayó bien. | The cat took to him the first time they met. |
 | 他 看=ver/watch 手表 ， 是=énfasis/emphasis 在=en/at [暗示/在意/交谈] 客人 该=ser_hora_de/time_to 走=irse/leave 了 。 | Miró el reloj para insinuarle al invitado que ya era hora de irse. | He looked at his watch, hinting that it was time for the guest to leave. |
 | 输 赢 无所谓 ， 可是 他 一 夜 没 睡 。 | Ganar o perder da lo mismo, pero no durmió en toda la noche. | Winning or losing doesn’t matter, he says, but he didn’t sleep all night. |
+| 两 个 人=personas/people 交谈 得 很 愉快 ， 谁 也=ni/even 没 在意 下雨 。 | Platicaban tan a gusto que a ninguno le importó la lluvia. | The two of them were chatting so happily that neither noticed the rain. |
 
 ## rule what-theyre-like
 
@@ -137,6 +138,8 @@ For telling how things begin. 好感 is “I like them,” with potential. 暗�
 | 他 不 喜欢 交际 ， 朋友 却 很 多 。 | No le gusta la vida social, pero tiene muchos amigos. | He doesn’t like socializing, but he has a lot of friends. |
 | 别 总 想=pensar/think·着 明天 ， 享受 当下 吧 。 | Deja de pensar en mañana: disfruta el ahora. | Stop thinking about tomorrow. Enjoy the moment. |
 | 孩子 以为 [影子/转身/当下] 是=es/is 另 一=un/a 个 朋友 。 | El niño creía que su sombra era otro amigo. | The child thought his shadow was another friend. |
+| 这里 的 咖啡 店 很 密 ， 两 家=unidad/unit 中间=entre/between 还 有=hay/there_is 一=un/a 家=unidad/unit 。 | Aquí las cafeterías están muy apretadas: entre una y otra hay otra más. | The coffee shops are packed in tight here. Between any two there’s another one. |
+| 活·在=en/at 当下 很 难 ， 因为 当下 总 有=hay/there_is 人=gente/people 打电话 。 | Vivir el presente es difícil, porque en el presente siempre llama alguien por teléfono. | Living in the present is hard, because in the present somebody’s always calling. |
 | ~ 他们 亲密 得 像=como/like 一=un/a 家 人=personas/people 。 | Son tan unidos como una familia. | They’re as close as family. |
 
 ## rule through-and-through

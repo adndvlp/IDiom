@@ -65,6 +65,8 @@ review:
 | 股市 开=abrir/open 门 的 时候 ， 办公室 最 安静 。 | Cuando abre la bolsa, la oficina queda en completo silencio. | The office is quietest when the stock market opens. |
 | 新 手机 上市 那 天 ， 有=hay/there_is 人=gente/people 带·着 被子 来 排队 。 | El día que salió el celular nuevo, hubo quien llegó a la fila con cobija. | On the day the new phone came out, people showed up to stand in line with quilts. |
 | 女儿 的 大学 学费 ， 是=es/is 他 最 满意 的 [投资/股市/持有] 。 | La universidad de su hija es la inversión que más lo enorgullece. | His daughter’s college tuition is the investment he’s happiest with. |
+| 他 持有 的 股票 上市 第-一=primer/first 天 就=ya/already 加倍 ， 第-二=segundo/second 天 又 回来 了 ， 白白 高兴 了=completado/completed 一=un/a 个 晚上 。 | Las acciones que tenía se duplicaron el día que salieron a la bolsa, y al siguiente volvieron a donde estaban. Una noche de alegría en balde. | His shares doubled on the first day of trading and were back where they started on the second. One whole evening of happiness, for nothing. |
+| 没有=no_hay/there_isn’t 人=gente/people 逼 你 进 股市 ， 也=tampoco/either 没有=no_hay/there_isn’t 人=gente/people 帮 你 出来 。 | Nadie te obliga a entrar a la bolsa, ni nadie te ayuda a salir. | Nobody forces you into the stock market, and nobody helps you out of it. |
 
 ## rule rises-and-falls
 
@@ -87,6 +89,7 @@ review:
 | 收益 越 高 ， 晚上 越 睡 不 着2=dormido/asleep 。 | A mayor rendimiento, menos sueño. | The higher the return, the less you sleep. |
 | 他 输 了 ， 决定 加倍=redoblar/redouble 努力=esfuerzo/effort ， 也 加倍=redoblar/redouble 吃 饭 。 | Perdió, y decidió redoblar el esfuerzo. También las porciones. | He lost, so he decided to redouble his efforts. And his portions. |
 | 气温 一 夜 [跌/逼/中2] 了=completado/completed 十 度 ， 我 把 所有 的 衣服 都 穿·上=puesto/on 了 。 | En una noche la temperatura cayó diez grados, y me puse toda la ropa que tengo. | The temperature fell ten degrees overnight, and I put on every piece of clothing I own. |
+| 考试 结果 比 预期 好=mejor/better ， 因为 他=su/his 的 预期 是=es/is 零 分=puntos/points 。 | Le fue mejor de lo previsto en el examen, porque preveía un cero. | His exam result was better than expected, because what he’d expected was zero. |
 
 ## rule luck-and-wealth
 

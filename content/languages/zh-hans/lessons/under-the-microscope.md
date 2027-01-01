@@ -64,6 +64,7 @@ review:
 | 你 身 上=en/on 的 细胞 ， 大=mayor/greater 部分 都 比 你 年轻 。 | La mayoría de las células de tu cuerpo son más jóvenes que tú. | Most of the cells in your body are younger than you are. |
 | 我们 和 香蕉 有=hay/there_is 一半 左右 的 基因 相似 ， 难 怪 我 这么 懒 。 | Más o menos la mitad de nuestros genes se parecen a los del plátano; con razón soy tan flojo. | About half our genes are similar to a banana’s. That explains why I’m so lazy. |
 | 迟到 会=futuro/will 不 会=futuro/will [遗传/采集/消毒] ？ 我们 全 家 都=todo/all 想=queremos/would_like_to 知道 。 | ¿La impuntualidad se hereda? En mi familia todos queremos saberlo. | Is being late hereditary? My whole family would like to know. |
+| 他 说=decir/say 爱=gustar/like 迟到 是=es/is 基因 的 问题=problema/problem ， 医生 没有=no/did_not 证实 。 | Dice que su impuntualidad es cosa de genes; la doctora no lo ha confirmado. | He says being late is in his genes. The doctor hasn’t confirmed it. |
 
 ## rule fighting-germs
 
@@ -85,6 +86,8 @@ There are three degrees of war: 抑制, stop them growing; 消毒, clean the gro
 | 这 种 药 能=puede/can 抑制=contener/suppress 疼痛 ， 可是 抑制=contener/suppress 不 了2=poder/able 他=su/his 的 嘴 。 | Esta medicina contiene el dolor, pero no hay quien le contenga la boca. | This drug suppresses pain, but nothing suppresses his mouth. |
 | 他 在=en/at 医药 公司 工作 ， 家=casa/home 里=en/in 最 常用 的 药 却 是=es/is 热=caliente/hot 水 。 | Trabaja en una farmacéutica, y en su casa la medicina más usada es el agua caliente. | He works for a pharmaceutical company, but the medicine they use most at home is hot water. |
 | 洗 手 二·十 秒 ， 是=es/is 最 便宜 的 [防治/遗传/验证] 办法 。 | Lavarse las manos veinte segundos es la forma más barata de prevenir. | Washing your hands for twenty seconds is the cheapest form of prevention. |
+| 首要 的 工作=trabajo/work 是=es/is 给=para/for 手 消毒 ， 第-二=segunda/second 是=es/is 给=para/for 手机 消毒 。 | Lo primordial es desinfectarse las manos; lo segundo, desinfectar el celular. | The most important job is disinfecting your hands. The second is disinfecting your phone. |
+| 药 还=todavía/still 没 吃=tomar/take 就=entonces/then 不 疼 了 ， 医药 专家 说=decir/say ， 这 也 是=es/is 一=un/a 种 效应 。 | Se le quitó el dolor antes de tomar la medicina. Los expertos en medicamentos dicen que eso también es un efecto. | The pain went away before he’d even taken the medicine. Medical experts say that’s an effect too. |
 
 ## rule proving-it
 
@@ -106,6 +109,7 @@ This is how a discovery travels. First 采集, gathering samples; then 验证, p
 | 他 用·了=completado/completed 三 年=años/years 验证 一=un/a 个 想法 ， 想法 错 了 ， 他 却 很 高兴 。 | Pasó tres años poniendo a prueba una idea; resultó falsa, y él, feliz. | He spent three years testing an idea. It was wrong, and he was delighted. |
 | 在=en/in 我=mi/my 家=casa/home 的 教育 体系 里=en/in ， 首要 任务 是=es/is 吃·饱 。 | En el sistema educativo de mi casa, la tarea primordial es comer bien. | In my family’s education system, the foremost task is eating your fill. |
 | 消息=noticia/news 还=todavía/still 没有=no/did_not 得到 [证实/抑制/关联] ， 奶奶 已经 告诉 了=completado/completed 整 栋 楼 。 | La noticia aún no se confirma, y la abuela ya se la contó a todo el edificio. | The news hasn’t been confirmed yet, and Grandma’s already told the whole building. |
+| 实验 进展 得 很 顺利 ： 采集 来 的 细胞 还=todavía/still 活·着 ， 研究生 也 还=todavía/still 活·着 。 | El experimento avanza sin problemas: las células recolectadas siguen vivas, y los estudiantes de posgrado, también. | The experiment’s progressing smoothly. The cells they collected are still alive, and so are the grad students. |
 
 ## rule patterns
 
@@ -128,6 +132,9 @@ This is what you look for when you look many times: with what 频率 it happens,
 | 水 有=tiene/has 一=un/a 个 奇怪 的 特性 ： 烧=hervir/boil 开=hervir/boil 了=completado/completed 以后 ， 谁 都=ni/even 说=decir/say 要=hay_que/have_to 多=más/more 喝 。 | El agua tiene una característica curiosa: en cuanto hierve, todos te dicen que tomes mucha. | Water has one strange characteristic: once it’s been boiled, everyone tells you to drink more of it. |
 | 常规 检查 没有=o_no/or_not 问题=problema/problem ， 问题=problema/problem 是=es/is 他 怕=tener_miedo_de/be_afraid_of 医生 。 | El chequeo de rutina salió bien; el problema es que le tiene miedo al médico. | The routine checkup found no problems. The problem is that he’s afraid of doctors. |
 | 一=una/one 个 人=personas/people 困 了 ， 一 车 人=gente/people 都 困 了 ， 这 叫=se_llama/is_called 什么 [效应/体系/特性] ？ | A uno le da sueño y se duerme el vagón entero: ¿cómo se llama ese efecto? | One person gets sleepy, and then the whole bus is sleepy. What’s that effect called? |
+| 常规 检查 一=un/a 年 一=un/a 个 周期 ， 他 忘记 的 频率 也 是=es/is 一=un/a 年 一=un/a 次 。 | El ciclo de la revisión de rutina es anual, y la frecuencia con que se le olvida, también. | Routine checkups run on a one-year cycle. He forgets them with the same frequency. |
+| 水 有=tiene/has 一=un/a 个 特性 ： 总是 往 邻居 家=casa/home 流 。 | El agua tiene una característica: siempre fluye hacia la casa del vecino. | Water has one characteristic: it always flows toward the neighbors. |
+| 我们 家=casa/home 有 一 套=(unidad)/(classifier) 完整 的 体系 ： 他 做 饭 ， 我 吃 。 | En mi casa tenemos un sistema completo: él cocina y yo como. | We have a complete system at home. He cooks and I eat. |
 | ~ 两 件=unidad/unit 事=cosa/thing 没有 直接 关联 。 | Las dos cosas no tienen relación directa. | The two things aren’t directly linked. |
 
 ## dialogue hope-and-patience

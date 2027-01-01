@@ -85,6 +85,9 @@ A 舅舅 is only your mom’s brother: Chinese doesn’t let you mix up your unc
 | 妈妈 对=a/to 新 来 的 媳妇 说=decir/say ：“ 儿子 送 你 了 ， 不 能=puede/can 退 。” | La suegra le dijo a la nuera: «Te regalo a mi hijo. No se aceptan devoluciones». | The mother-in-law told her daughter-in-law, “My son’s all yours. No returns.” |
 | 酒店 服务=servicio/service 很 周到 ， 连 新郎 的 眼泪 都=hasta/even 准备·了=completado/completed 纸巾 。 | El servicio del hotel era muy atento: había pañuelos hasta para las lágrimas del novio. | The hotel was very thoughtful. They even had tissues ready for the groom’s tears. |
 | 过年 时 ， 亲属 们 [谈论/继承/祝福] 最 多 的 是=es/is 别人 的 工资 。 | En Año Nuevo, de lo que más hablan los parientes es del sueldo ajeno. | At New Year, what relatives talk about most is other people’s pay. |
+| 订婚 前 ， 他 去 拜访 她 的 父母 ， 周到 得 连 狗 都=hasta/even 有=hay/there_is 礼物 。 | Antes de comprometerse visitó a los papás de ella, tan atento que hasta el perro recibió regalo. | Before the engagement, he called on her parents. He was so thoughtful that even the dog got a present. |
+| 爷爷 留=dejar/leave·下=(atrás)/behind 的 遗产 是=es/is 一=un/a 架 钢琴 ， 和 三·十 个 不 会=sabe/can 弹 琴 的 亲属 。 | El abuelo dejó de herencia un piano y treinta parientes que no saben tocarlo. | Grandpa’s legacy was one piano and thirty relatives who can’t play it. |
+| 他 娶 了=completado/completed 一=un/a 个 会=sabe/can 修 车 的 媳妇 ， 仪式 那 天 车 坏 了 ， 是=énfasis/emphasis 她 修 的=énfasis/emphasis 。 | Se casó con una mujer que sabe arreglar coches. El día de la ceremonia se descompuso el coche, y lo arregló ella. | He married a woman who can fix cars. On the day of the ceremony the car broke down, and she was the one who fixed it. |
 
 ## rule not-this-not-that
 

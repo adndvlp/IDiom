@@ -63,6 +63,7 @@ School in China is a ladder: 初等教育, 中等教育, 高等教育. 中等 al
 | 初等 教育 最 重要 的=cosas/things ， 是 让=hacer_que/make 孩子 不 怕 提问 。 | Lo más importante de la educación básica es que los niños no tengan miedo de preguntar. | The most important thing in elementary education is teaching children not to be afraid to ask. |
 | 这 种 茶 只是=solo_que/just 中等 ， 味道 却 不 差 。 | Este té es de calidad media, pero no sabe nada mal. | This is a mid-grade tea, but it tastes pretty good. |
 | 医生 说=decir/say 她 需要 去 专科=especialidad/specialty 医院 。 | El médico le dijo que fuera a un hospital de especialidad. | The doctor said she needed to go to a specialist hospital. |
+| 高等 数学 和 初等 数学 的 差别 是=es/is ： 学 初等 数学 的 时候 ， 我 还=todavía/still 知道 自己 不 会=saber/know_how 什么 。 | La diferencia entre las matemáticas superiores y las elementales es que en las elementales yo todavía sabía qué era lo que no sabía. | The difference between higher math and elementary math is that with elementary math, I still knew what it was I didn’t know. |
 
 ## rule arts-or-sciences
 
@@ -86,6 +87,7 @@ School in China is a ladder: 初等教育, 中等教育, 高等教育. 中等 al
 | 十 年 前=hace/ago 的 热门 专业 ， 现在 不 一定=seguro/necessarily 好=fácil/easy 找 工作=trabajo/work 。 | Una carrera muy solicitada hace diez años hoy no garantiza trabajo. | A major that was popular ten years ago may not get you a job now. |
 | 这 门=unidad/unit 课 太 [热门/必修/中等] 了 ， 三 分钟 就=ya/already 选·满 了 。 | Esta materia es tan solicitada que se llenó en tres minutos. | This class is so popular that it filled up in three minutes. |
 | 电影院 里=en/in 最 热门 的 座位 是=son/are 中间 那 几=unos/few 个 。 | En el cine, los asientos más peleados son los de en medio. | The most popular seats in the movie theater are the ones in the middle. |
+| 他 就读 的 大学 里=en/in ， 游泳 是=es/is 必修 课 ， 睡觉 是=es/is 他 自己 加=añadir/add 的 选修 课 。 | En su universidad, natación es obligatoria; dormir es una optativa que agregó él. | At the university he attends, swimming is a required course. Sleeping is an elective he added himself. |
 
 ## rule places-available
 
@@ -132,6 +134,7 @@ The school does 招生; the student does 报名. 名额 are the places available
 | 这 本 书 一共 十·二 章 ， 我 只2 看=leer/read·懂 了=completado/completed 第-一=primer/first 章 。 | El libro tiene doce capítulos, y solo entendí el primero. | The book has twelve chapters, and I only understood the first. |
 | 我 不 期望 你 得2 第-一=primero/first ， 只2 期望 你 按时 吃 饭 。 | No espero que seas el primero, solo que comas a tus horas. | I don’t expect you to come first. I only want you to eat on time. |
 | 最后=último/last 一=un/a [章/科/针] ， 作者 把 所有 人=personas/people 的 秘密 都 说=decir/say·出来 了 。 | En el último capítulo, el autor revela los secretos de todos. | In the last chapter, the author gives away everyone’s secrets. |
+| 念书 的 时候 想 上班 ， 上班 以后 想 念书 。 | Cuando estudiaba quería trabajar, y ahora que trabajo quiero estudiar. | When I was studying I wanted to work, and now that I’m working I want to study. |
 
 ## dialogue the-form
 

@@ -65,6 +65,8 @@ review:
 | 别 问 手机 ， 先 动 动 脑子 ！ | No le preguntes al celular: ¡piensa primero! | Don’t ask your phone. Use your head first! |
 | 我 脑子=cabeza/mind 里=en/in 只2 有=hay/there_is 一=una/a 件=unidad/unit 事=cosa/thing ： 午饭 。 | Solo tengo una cosa en la cabeza: el almuerzo. | There’s only one thing on my mind: lunch. |
 | 一=un/a 个 五 岁 的 孩子 识 了=completado/completed 两·千 个 字 ， 却 不 认识=conocía/know 回 家=casa/home 的 路 。 | Un niño de cinco años conocía dos mil caracteres, pero no el camino a su casa. | A five-year-old could read two thousand characters but didn’t know the way home. |
+| 他 今天 过2=vivir/live 得 很 充实 ： 抄 了=completado/completed 三 页 汉字=caracteres/characters ， 看=mirar/look_at 手机 的 次数 只2 有=hay/there_is 五·十 。 | Tuvo un día muy provechoso: copió tres páginas de caracteres y solo vio el celular cincuenta veces. | He had a very full day. He copied out three pages of characters and only looked at his phone fifty times. |
+| 我 对=a/to 自己=propio/own 的 认知 有=tiene/has 两 种 ： 考试 以前 的 和 考试 以后 的=énfasis/emphasis 。 | Tengo dos ideas de mí mismo: la de antes del examen y la de después. | I have two views of myself: the one before the exam and the one after. |
 
 ## rule building-habits
 

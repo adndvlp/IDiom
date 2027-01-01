@@ -86,6 +86,8 @@ review:
 | 专家 评估 了=completado/completed 两 个 月=meses/months ， 结论 是=es/is “ 需要 再=luego/then 评估 ”。 | Los expertos evaluaron dos meses y concluyeron que «hace falta seguir evaluando». | The experts assessed it for two months and concluded that “further assessment is needed.” |
 | 原材料 涨价 了 ， 包子=bollos/buns 却 变=volverse/become 小 了 。 | La materia prima subió de precio, y los bollos se encogieron. | The price of raw materials went up, and the buns got smaller. |
 | 不管 包装 多=más/more 漂亮 ， 也 盖 不 住=tapar/hide 质量 的 [缺陷/评估/公众] 。 | Por bonito que sea el empaque, no tapa los defectos de calidad. | However pretty the packaging, it can’t hide flaws in quality. |
+| 专家 事后 评估 说=decir/say ， 问题=problema/problem 本来 可以 避免 ， 公众 早=hace_mucho/long_ago 就=ya/already 说=decir/say·过 。 | Los expertos evaluaron después que el problema se pudo evitar; el público ya lo había dicho desde antes. | The experts’ assessment afterward was that the problem could’ve been avoided. The public had been saying so all along. |
+| 这 份=unidad/unit 报告 有=tiene/has 八·十 页 ， 实质=fondo/substance 内容 有=tiene/has 一=un/a 句 。 | El informe tiene ochenta páginas y una frase de fondo. | This report has eighty pages and one sentence of substance. |
 
 ## rule facing-the-public
 

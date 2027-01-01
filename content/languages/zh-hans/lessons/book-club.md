@@ -64,6 +64,8 @@ review:
 | 散文 像=como/like 散步 ， 不 一定=seguro/necessarily 要=tener_que/have_to·到=hasta/to 哪儿=ningún_lado/anywhere 。 | Un ensayo es como un paseo: no tiene por qué llegar a ningún lado. | An essay is like a walk. It doesn’t have to get anywhere. |
 | 爷爷 会=sabe/can 背2=recitar/recite 三·百 首 诗词 ， 记=memorizar/remember 不 住=retener/keep 自己=propio/own 的 密码 。 | Mi abuelo se sabe de memoria trescientos poemas clásicos, pero no su contraseña. | Grandpa knows three hundred classical poems by heart. He can’t remember his own password. |
 | 诗歌 很 短 ， 想=pensar/think 它 的 时间 很 长 。 | La poesía es corta; lo largo es el rato que te quedas pensando. | Poetry is short. It’s the thinking about it that takes a long time. |
+| 他=su/his 的 著作 有=tiene/has 五 卷2 ， 太太=esposa/wife 看=leer/read·完 了=completado/completed 第-一=primera/first 页 。 | Su obra tiene cinco tomos. Su esposa ya terminó la primera página. | His great work runs to five volumes. His wife’s finished the first page. |
+| 这 本 书 很 畅销 ， 第-二=segunda/second 版 只2 改=cambiar/change 了=completado/completed 一=un/a 个 字 ： 把 “ 恨 ” 改=cambiar/change 成 了=completado/completed “ 很 ”。 | Este libro se vende muchísimo. En la segunda edición solo se cambió un carácter: «odiar» pasó a ser «muy». | This book’s a bestseller. Only one character was changed in the second edition: “hate” became “very.” |
 
 ## rule telling-it-well
 
@@ -86,6 +88,8 @@ review:
 | 请 按时 间 顺序 叙述 ， 不用 从 您 出生 开始 。 | Cuéntelo en orden cronológico. No hace falta empezar por su nacimiento. | Please tell it in chronological order. You don’t need to start with your birth. |
 | 他 朗读 得 太 好 了 ， 孩子 们 五 分钟=minutos/minutes 就=ya/already 睡·着2=dormido/asleep 了 。 | Lee en voz alta tan bien que a los cinco minutos los niños ya estaban dormidos. | He reads aloud so well that the children were asleep in five minutes. |
 | 这 部=obra/work 小说 很 [贴近/打动/赋予] 生活 ， 第-一=primer/first 页 就=entonces/then 堵车 。 | Esta novela es muy cercana a la vida: en la primera página ya hay un embotellamiento. | This novel’s very true to life. There’s a traffic jam on page one. |
+| 他 描写 了=completado/completed 一=un/a 碗 面2=fideos/noodles ， 写 得 太 好 ， 读者 都 去 煮 面2=fideos/noodles 了 。 | Describió un plato de fideos, y tan bien que todos los lectores se fueron a cocer fideos. | He described a bowl of noodles so well that all his readers went off to cook some. |
+| 他 叙述 了=completado/completed 一=un/a 个 贴近 生活 的 故事 ： 没 带 钥匙 。 | Narró una historia muy cercana a la vida: la del que olvidó las llaves. | He told a true-to-life story: he’d forgotten his keys. |
 
 ## rule what-stays-with-you
 
@@ -107,6 +111,9 @@ review:
 | 法律 赋予=dar/give 他 沉默 的 权利 ， 可惜 他 太太=esposa/wife 也 在=está/is 。 | La ley le da derecho a guardar silencio; lástima que también estaba su esposa. | The law gives him the right to remain silent. Unfortunately, his wife was there too. |
 | 这 条 街 的 文化 很 [多元/畅销/心灵] ， 有=hay/there_is 八 个 国家 的 早饭 。 | Esta calle tiene una cultura muy diversa: hay desayunos de ocho países. | The culture on this street is very diverse. You can get breakfast from eight countries. |
 | 这 是=es/is 一=un/a 个 多=y_pico/plus 功能 沙发 ： 能=puede/can 坐=sentarse/sit ， 能=puede/can 睡 ， 能=puede/can 藏 饼干 。 | Es un sofá multiusos: sirve para sentarse, dormir y esconder galletas. | This is a multipurpose sofa. You can sit on it, sleep on it, and hide cookies in it. |
+| 诗词 打动 心灵 ， 外卖 打动 胃 。 | La poesía conmueve el alma; la comida a domicilio, el estómago. | Poetry touches the soul. Takeout touches the stomach. |
+| 这 条 街 很 多元 ， 走 一·百 米 ， 有=hay/there_is 八 种 早饭 。 | Esta calle es muy diversa: en cien metros hay ocho clases de desayuno. | This street’s very diverse. In a hundred meters there are eight kinds of breakfast. |
+| 生活 赋予=dar/give 了=completado/completed 他 一=un/a 双 大 手 和 一 架 小 钢琴 。 | La vida le dio unas manos enormes y un piano chiquito. | Life gave him big hands and a small piano. |
 
 ## rule not-once-not-yet
 

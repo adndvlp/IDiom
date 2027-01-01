@@ -62,6 +62,8 @@ You don’t ask older people 你几岁. You ask 您多大岁数. 岁月 is the y
 | 问 她 长寿 的 秘密 ， 她 说=decir/say ：“ 别 死 就=entonces/then 行 。” | Le preguntan el secreto de su larga vida, y ella dice: «Basta con no morirse». | When people ask her the secret of a long life, she says, “Just don’t die.” |
 | 岁月 在=en/in 他 脸 上=en/on 写·了=completado/completed 很 多=muchos/many 字 ， 都 是=son/are 笑话 。 | Los años le escribieron mucho en la cara, y todo son chistes. | The years have written a lot on his face, and it’s all jokes. |
 | 生日 吃 长寿 面2=fideos/noodles ， 中间 不 能=puede/can 咬 断 ， 所以 爷爷 吃 得 很 急=con_prisa/in_a_hurry 。 | En el cumpleaños se comen fideos de la longevidad sin cortarlos con los dientes, así que el abuelo come con prisa. | You eat long-life noodles on your birthday, and you mustn’t bite through them, so Grandpa eats fast. |
+| 岁月 对=a/to 他 很 客气 ， 只2 拿=llevarse/take·走=lejos/away 了=completado/completed 头发 。 | Los años han sido amables con él: solo se llevaron el pelo. | The years have been polite to him. All they took was his hair. |
+| 有=hay/there_is 人=gente/people 研究 怎么 延长 寿命 ， 有=hay/there_is 人=gente/people 研究 怎么 过2·完 今天 下午 。 | Hay quien estudia cómo alargar la vida, y quien estudia cómo terminar la tarde de hoy. | Some people study how to extend the human life span. Others study how to get through this afternoon. |
 
 ## rule old-age-plans
 
@@ -84,6 +86,7 @@ You don’t ask older people 你几岁. You ask 您多大岁数. 岁月 is the y
 | 村·子 富裕 了 ， 路 宽 了 ， 可是 年轻 人=gente/people 回来 得 更 少=menos/less·了=completado/completed 。 | El pueblo prosperó y las calles se ensancharon, pero los jóvenes vuelven menos. | The village is well-off now and its roads are wider, but the young people come back less often. |
 | 有=hay/there_is 三 个 孩子 ， 不 等于 养老 有=tiene/has [保障/政策/寿命] 。 | Tener tres hijos no garantiza la vejez. | Having three children doesn’t guarantee you’ll be looked after when you’re old. |
 | 老人 要=necesitar/need 的 不 只2 是=es/is 药 ， 还 要=necesitar/need 身心 都 有=hay/there_is 人=gente/people 照顾 。 | Un mayor no necesita solo medicinas, sino que alguien cuide de su cuerpo y de su ánimo. | Older people don’t only need medicine. They need someone to look after them in body and mind. |
+| 新 政策 来 了=completado/completed 以后 ， 村·子 日益 富裕 ， 勤劳 的 人=personas/people 起=levantarse/get_up 得 更 早 了 。 | Desde la nueva política, el pueblo es cada día más próspero, y los trabajadores madrugan todavía más. | Since the new policy came in, the village has been getting richer by the day, and hardworking people get up even earlier. |
 
 ## rule though-old
 
@@ -105,6 +108,7 @@ You don’t ask older people 你几岁. You ask 您多大岁数. 岁月 is the y
 | 记忆 日益 衰老 ， 奶奶 却 从来=nunca/never 没 忘·过 谁 欠 她 钱 。 | La memoria le envejece día a día, pero la abuela nunca ha olvidado quién le debe dinero. | Her memory’s getting older by the day, but Grandma’s never forgotten who owes her money. |
 | 勤劳 的 人=personas/people 最 怕 退休 ： 没有=sin/without 活=quehacer/work 干2 ， 手 不 知道 放 哪儿 。 | Lo que más teme la gente trabajadora es jubilarse: sin quehacer, no sabe dónde poner las manos. | What hardworking people fear most is retirement. With nothing to do, they don’t know where to put their hands. |
 | 你 说=decir/say 他 老 了=completado/completed 不 该=ser_hora_de/time_to 结婚 ， [恰恰/往后/日益] 相反 ， 他 没有 时间 等·了=completado/completed 。 | Dices que está viejo para casarse; es justo al revés: ya no tiene tiempo de esperar. | You say he’s too old to get married. It’s exactly the opposite: he’s got no time to wait. |
+| 她 白天 研究 衰老 和 死亡=muerte/death ， 晚上 去 跳舞 。 | De día investiga el envejecimiento y la muerte; de noche se va a bailar. | By day she researches aging and death. At night she goes dancing. |
 
 ## rule who-stays
 
@@ -126,6 +130,7 @@ Hablar de la 死亡 cuesta; en la mesa se usan rodeos. 怀念 es acordarse con c
 | 我 怀念 外婆 的 汤 ， 也 怀念 她 说=decir/say 的 “ 再=más/more 喝 一=un/a 碗 ”。 | Extraño la sopa de mi abuela, y también su «tómate otra». | I miss my grandma’s soup. I miss her saying “Have another bowl,” too. |
 | 往后 的 日子=vida/life ， 少=menos/less 一 点 后悔 ， 多=más/more 一 点 睡觉 。 | De aquí en adelante, menos arrepentimientos y más siestas. | From now on, fewer regrets and more naps. |
 | 寂寞 不 是=es/is 一=un/a 个 人=personas/people 吃 饭 ， 是=es/is 没有=no_hay/there_isn’t 人=gente/people 问 你 吃·了=completado/completed 没有=o_no/or_not 。 | La soledad no es comer solo, es que nadie te pregunte si ya comiste. | Loneliness isn’t eating alone. It’s having nobody ask whether you’ve eaten. |
+| 他 怀念 小时候=infancia/childhood 的 夏天 ， 其实 是=es/is 怀念 不用 上班 。 | Añora los veranos de su infancia; en realidad añora no tener que trabajar. | He’s nostalgic for his childhood summers. Really, he’s nostalgic for not having a job. |
 | ~ 天=tiempo/weather 冷 了 ， 多=más/more 添 一=un/a 件 衣服 。 | Hace frío, ponte algo más. | It’s getting cold. Put on another layer. |
 
 ## dialogue the-inspection

@@ -63,6 +63,7 @@ A 机动车 is anything with an engine and a license plate. The 货车 carries g
 | 客车 司机 边 开 边 唱 ， 乘客 边 听 边 找 安全带 。 | El chofer del autobús manejaba cantando; los pasajeros lo oían buscando el cinturón. | The bus driver sang as he drove. The passengers listened and looked for their seat belts. |
 | 摩托车 后面 坐=sentarse/sit·着 一=un/a 只 戴 眼镜 的 狗 。 | En la moto, atrás, iba un perro con lentes. | There was a dog in goggles sitting on the back of the motorcycle. |
 | 爸爸 骑 摩托车 送=llevar/take 我们 上学 ， 头发 一路 都 站2·着 。 | Papá nos llevaba en moto a la escuela, y llegábamos con los pelos de punta. | Dad used to take us to school on his motorcycle, and our hair stood on end the whole way. |
+| 机动车 不 能=puede/can 进 公园 ， 爷爷 的 轮椅 可以 ， 他 拐弯 还=todavía/still 要=necesitar/need 喊 一=un/a 声 。 | Los vehículos de motor no entran al parque, pero la silla de ruedas del abuelo sí, y él avisa a gritos cuando da vuelta. | Motor vehicles aren’t allowed in the park, but Grandpa’s wheelchair is. He shouts when he’s about to turn a corner. |
 
 ## rule stuck
 
@@ -85,6 +86,8 @@ The radio gives you the 路况, what the traffic’s like. 高峰 is a mountain 
 | 厨房 一=un/a 片 混乱 ， 蛋糕 却 很 完美 。 | La cocina era un caos, pero el pastel quedó perfecto. | The kitchen was in chaos, but the cake was perfect. |
 | 下雨 了 ， 路面 很 滑 ， 慢 一 点 。 | Está lloviendo y el pavimento está resbaloso: más despacio. | It’s raining and the road’s slippery. Slow down. |
 | 节日 前 ， 火车 站=estación/station 里=en/in [混乱/疲劳/险] 极=muy/extremely 了=énfasis/emphasis 。 | Antes de las fiestas, la estación de tren es un caos total. | The train station’s absolute chaos before the holidays. |
+| 我们 在=en/at 最 拥挤 的 桥 上=en/on 听见 广播 说=decir/say ， 今天 路况 很 好=bueno/good 。 | Atorados en el puente más atestado, oímos en la radio que hoy el tráfico estaba muy bien. | Stuck on the most crowded bridge in town, we heard on the radio that traffic conditions were good today. |
+| 司机 太 疲劳 了 ， 连 路面 看 起来=al/when 都=hasta/even 像=como/like 一=un/a 张2 床 。 | El chofer estaba tan cansado que hasta el pavimento le parecía una cama. | The driver was so exhausted that even the road looked like a bed. |
 
 ## rule hills-and-bends
 
@@ -106,6 +109,7 @@ Driving is a string of verbs: 穿过 a tunnel, 拐弯 at the corner, climb the �
 | 上=subir/go_up 坡 的 时候 ， 大家 都 不 说话 ； 下=bajar/go_down 坡 的 时候 ， 都 唱 歌 。 | De subida nadie habla; de bajada, todos cantan. | Going uphill, nobody talks. Going downhill, everybody sings. |
 | 他 说话 喜欢 拐弯 ， 借 十 块 钱 先 谈 半=medio/half 个 小时 天气 。 | Le gusta andarse con rodeos: para pedir diez yuanes habla media hora del clima. | He likes to beat around the bush. To borrow ten yuan, he starts with half an hour on the weather. |
 | 光 [穿过/刹车/拐弯] 窗户 ， 照·在=en/at 睡·着2=dormido/asleep 的 狗 身 上=en/on 。 | La luz entraba por la ventana y caía sobre el perro dormido. | The light came through the window and fell on the sleeping dog. |
+| 穿过 这 片 树林 ， 上=en/on 一=un/a 个 坡 ， 再=luego/then 问 一=una/one 个 人=personas/people 。 | Atraviese este bosque, suba una cuesta y vuelva a preguntarle a alguien. | Go through these woods, up a slope, and then ask somebody else. |
 
 ## rule are-we-there-yet
 

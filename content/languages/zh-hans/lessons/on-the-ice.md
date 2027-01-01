@@ -64,6 +64,7 @@ You know 滑 from wet floors. Here people do it on purpose. 滑冰 comes with bl
 | 狗 扑 过来 的 时候 ， 他 以为 要=ir_a/going_to 被 咬 ， 其实 是=es/is 想=extrañar/miss 他 了 。 | Cuando el perro se le abalanzó creyó que lo iba a morder; en realidad lo extrañaba. | When the dog jumped on him he thought it was going to bite him. It had just missed him. |
 | 南方 来 的 同学 第-一=primera/first 次 滑冰 ， 冰 没 坏=romperse/tear ， 裤子 坏=muchísimo/terribly 了 。 | Mi compañero del sur patinó por primera vez: el hielo quedó intacto, el pantalón no. | It was my southern classmate’s first time skating. The ice was fine. His pants weren’t. |
 | 妈妈 [扑/披/扎] 上去 抱·住 孩子 ， 奶奶 已经 抱·住=retener/keep 了=completado/completed 他们 俩 。 | Mamá se lanzó a abrazar al niño, y la abuela ya los tenía abrazados a los dos. | Mom threw herself forward and hugged the child. Grandma already had her arms around them both. |
+| 他 在=en/at 冰 上=en/on 滑行 了=completado/completed 三 米 ， 损伤 的 只有=solo/only 面子 。 | Se deslizó tres metros sobre el hielo; lo único que se lastimó fue el orgullo. | He slid three meters across the ice. The only thing injured was his pride. |
 
 ## rule dressing-for-it
 
@@ -85,6 +86,8 @@ Dressing for the north means layers: 保暖内衣 underneath, 棉 in the middle,
 | 奶奶 披·着 被子 开=abrir/open 门 ， 快递·员=empleado/staff 说=decir/say ：“ 您 这 一身 真 时尚 ！” | La abuela abrió la puerta con la cobija en los hombros, y el repartidor le dijo: «¡Qué a la moda anda usted!». | Grandma answered the door with a blanket around her shoulders. “That’s a very fashionable outfit,” said the courier. |
 | 这 一身 衣服 花·了=completado/completed 两·千 块 ， 淋 了=completado/completed 一 身=conjunto/outfit 雨 ， 像=como/like 二·十 块 。 | El conjunto costó dos mil yuanes; después del aguacero parecía de veinte. | This outfit cost two thousand yuan. After getting soaked in the rain, it looked like twenty. |
 | 外婆 做 的 棉=acolchado/padded 鞋 不 好看 ， 可是 脚 不 想=quiero/want_to [脱/披/扑] 。 | Los zapatos acolchados de mi abuela no son bonitos, pero los pies no se los quieren quitar. | Grandma’s padded shoes aren’t pretty, but my feet don’t want to take them off. |
+| 保暖 内衣 不 酷 ， 感冒 更 不 酷 。 | La ropa interior térmica no es nada padre; un resfriado, menos. | Thermal underwear isn’t cool. Having a cold is even less cool. |
+| 羽绒服 里=en/in 跑 出来 一 根 毛 ， 扎 了=completado/completed 他 一=un/a 天 。 | De la chamarra se salió una pluma que lo estuvo picando todo el día. | A feather worked its way out of his down jacket and pricked him all day. |
 
 ## rule ouch
 
@@ -107,6 +110,8 @@ Dressing for the north means layers: 保暖内衣 underneath, 棉 in the middle,
 | 猫 的 身体 那么 柔软=flexible/supple ， 是=es/is 因为 它 没有 上=en/on·过 班=salida/service 。 | El gato es tan flexible porque nunca ha trabajado en una oficina. | The reason cats are so supple is that they’ve never had a job. |
 | 裤子 [松/扎/披] 了 ， 是=énfasis/emphasis 我 瘦 了 ， 还是 裤子 累 了 ？ | Me queda flojo el pantalón: ¿adelgacé yo o se cansó él? | My pants are loose. Have I lost weight, or are they just tired? |
 | 发 工资 的 快乐 ， 挡 不 住=retener/keep 房租 的 [冲击/俱乐部/时尚] 。 | La alegría del sueldo no aguanta el golpe de la renta. | The joy of payday can’t withstand the impact of the rent. |
+| 棉 的 最 柔软 ， 所以 猫 选·了=completado/completed 我=mi/my 的 毛衣 。 | Lo más suave es el algodón; por eso la gata eligió mi suéter. | Cotton’s the softest, which is why the cat chose my sweater. |
+| 吃·完 年夜饭 ， 他 松 了=completado/completed 松 裤子 ， 准备 迎接 第-二=segunda/two 次 冲击 ： 水果 。 | Después de la cena de Año Nuevo se aflojó el pantalón y se preparó para el segundo impacto: la fruta. | After New Year’s Eve dinner he loosened his pants and braced for the second impact: fruit. |
 
 ## rule joining-up
 
@@ -125,6 +130,7 @@ Dressing for the north means layers: 保暖内衣 underneath, 棉 in the middle,
 | --- | --- | --- |
 | 早 起=levantarse/get_up 俱乐部 第-一=primer/first 天 来 了=completado/completed 二·十 人=personas/people ， 第-三=tercer/third 天 来 了=completado/completed 一=un/a 个 。 | El primer día del club de madrugadores llegaron veinte; el tercero, uno. | Twenty people came to the Early Risers’ Club on the first day. On the third day, one did. |
 | 滑雪 协会 的 会2 长 住·在=en/at 一=un/a 个 从来=nunca/never 不 下=caer/fall 雪 的 城市 。 | El presidente de la asociación de esquí vive en una ciudad donde nunca nieva. | The president of the ski association lives in a city where it never snows. |
+| 村 里=en/in 有=hay/there_is 一=un/a 个 钓鱼 协会 ， 会员 都 说=decir/say 自己=propio/own 的 鱼 更 大 。 | En el pueblo hay una asociación de pesca; todos los socios dicen que su pez era más grande. | There’s a fishing association in the village. Every member says their fish was bigger. |
 | ~ 我 想 加入 这个 俱乐部 。 | Quiero inscribirme en este club. | I’d like to join this club. |
 
 ## dialogue three-books-on-falling

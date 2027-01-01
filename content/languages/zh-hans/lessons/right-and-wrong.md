@@ -64,6 +64,10 @@ review:
 | 幸福 的 定义 每 年 都 在=están/are 变 ， 今年 是=es/is 九 个 小时=horas/hours 的 睡眠 。 | La definición de felicidad cambia cada año; la de este es dormir nueve horas. | The definition of happiness changes every year. This year it’s nine hours’ sleep. |
 | 她 说=decir/say 自己=propio/own 的 动机 很 高尚 ： 帮 我 吃·掉 最后=último/last 一=un/a 块=trozo/piece 蛋糕 。 | Dice que su motivo es muy noble: ayudarme con la última rebanada de pastel. | She says her motives are very noble: she’s helping me finish the last piece of cake. |
 | 道德=ética/ethics 课 上=en/on ， 老师 丢 了=completado/completed 一 支 笔 ， 全 班 [立/跪/赖] 起来=arriba/up 帮 他 找 。 | En clase de ética al maestro se le perdió una pluma, y todo el grupo se puso de pie para buscarla. | The teacher lost a pen in ethics class, and the whole class stood up to help him look. |
+| 道德 是=es/is 用来 考 自己=propio/own 的 ， 不 是=es/is 用来 考 别人 的 。 | La moral es un examen para uno mismo, no para los demás. | Morality is a test for yourself, not for other people. |
+| 高尚 的 人=personas/people 也 会=futuro/will 在=en/in 半夜 吃 别人 的 蛋糕 ， 区别 是=es/is 他 会=futuro/will 承认 。 | La gente noble también se come a medianoche el pastel ajeno; la diferencia es que lo admite. | Noble people also eat other people’s cake in the middle of the night. The difference is, they admit it. |
+| 一=una/one 个 人 的 素质 ， 看 他 怎么 对待 服务=servicio/service·员=empleado/staff 。 | La educación de una persona se ve en cómo trata al mesero. | You can tell what a person’s made of by the way they treat the waiter. |
+| 他 的 生活 很 朴素 ： 一=un/a 张2 床 ， 一=un/a 张2 桌子 ， 一·千 双 鞋 。 | Lleva una vida sencilla: una cama, una mesa y mil pares de zapatos. | He lives simply: one bed, one table, a thousand pairs of shoes. |
 
 ## rule measuring-things
 
@@ -85,6 +89,9 @@ review:
 | 只2 听 姐姐 的话 太 片面 了 ， 所以 妈妈 也 听·了=completado/completed 猫 的=énfasis/emphasis 。 | Oír solo a mi hermana era muy parcial, así que mamá también escuchó al gato. | Just hearing my sister’s side would’ve been too one-sided, so Mom heard the cat’s too. |
 | 兄弟 俩 用=con/with 一=un/a 条 线 划分 房间 ， 门 在=en/at 哥哥 那边 。 | Los dos hermanos dividieron el cuarto con una raya; la puerta quedó del lado del mayor. | The two brothers divided their room with a line. The door was on the older one’s side. |
 | 为了 一=un/a 个 停车 位 吵架 ， [代价/素质/定义] 是=es/is 两 个 朋友 。 | Pelear por un lugar de estacionamiento le costó dos amigos. | The price of fighting over a parking spot was two friends. |
+| 时间 不 能=puede/can 用=con/with 金钱 衡量=medir/measure ， 停车 时间 可以 。 | El tiempo no se puede medir con dinero; el de estacionamiento, sí. | Time can’t be measured in money. Parking time can. |
+| 两 个 孩子 把 床 划分 成 两 半 ， 斗争 持续 到=hasta/to 十 点 。 | Los dos niños dividieron la cama a la mitad, y la lucha siguió hasta las diez. | The two children divided the bed in half, and the struggle went on till ten. |
+| 说=decir/say 他 懒 太 片面 了 ， 他 吃 饭 很 积极 。 | Decir que es flojo es muy parcial: para comer es muy dinámico. | Calling him lazy is one-sided. He’s very energetic about eating. |
 
 ## rule fine-if-you-say-so
 
@@ -127,6 +134,10 @@ Here’s how to let something go and move on: 丢了就丢了, “if it’s lost
 | 出于 好奇 ， 他 按 了=completado/completed 那个 写·着 “ 别 按 ” 的 开关 。 | Por pura curiosidad apretó el interruptor que decía «No apretar». | Out of curiosity, he pressed the switch marked “Do not press.” |
 | 第-一=primera/first 份=unidad/unit 工资 要=hay_que/have_to 管 方方面面 ： 衣食住行 ， 还 有=tiene/has 妈妈 的 礼物 。 | El primer sueldo tiene que alcanzar para todo: ropa, comida, techo, transporte y el regalo de mamá. | Your first paycheck has to cover everything: clothes, food, rent, transport, and a present for your mom. |
 | 爸爸 妈妈 意见 对立 时 ， 孩子 总是 同意 给=a/to 糖=dulce/candy 的 那 位 。 | Cuando papá y mamá opinan lo contrario, el niño siempre está de acuerdo con el que da dulces. | When Mom and Dad take opposite sides, the child always agrees with whoever’s handing out candy. |
+| 朋友 的 定义 是=es/is ： 看=visto/seen·过 你 最 难看 的 照片 ， 还=todavía/still 看得起 你 。 | Definición de amigo: el que ha visto tu peor foto y todavía te tiene en estima. | The definition of a friend: someone who’s seen your worst photo and still thinks well of you. |
+| 出于 礼貌 ， 他 吃·了=completado/completed 三 碗 ， 得到 了=completado/completed 她 妈妈 的 认可 。 | Por cortesía se comió tres platos, y se ganó la aprobación de la mamá de ella. | He ate three bowls out of politeness, and won her mother’s approval. |
+| 原先 意见 对立 的 两 个 人=personas/people ， 被 关·在=en/at 一=un/a 个 电梯 里=en/in ， 出来 就=entonces/then 成 了=completado/completed 朋友 。 | Dos personas que antes tenían opiniones opuestas se quedaron encerradas en un elevador y salieron amigas. | Two people who’d once been on opposing sides got stuck in an elevator, and came out friends. |
+| 从 衣食住行 到=hasta/to 方方面面 ， 妈妈 都 有=tiene/has 意见 。 | Comida, ropa, casa, transporte y todo lo demás: mamá tiene una opinión sobre cada aspecto de la vida. | From food, clothing, housing and transport to everything else there is, Mom has an opinion. |
 | ~ 他=su/his 的 努力=esfuerzo/effort 得到 了=completado/completed 大家 的 认可 。 | Su esfuerzo se ganó el reconocimiento de todos. | His hard work won everybody’s approval. |
 
 ## dialogue the-wrong-change
