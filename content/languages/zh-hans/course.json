@@ -249,7 +249,9 @@
         {"id": "far-from-home", "label": {"es": "Lejos de casa", "en": "Far from home"},
           "lessons": ["customs-check", "lost-in-the-hills", "holiday-traffic", "slow-boat", "tourist-trail"]},
         {"id": "this-planet", "label": {"es": "Este planeta", "en": "This planet"},
-          "lessons": ["poles-and-oceans", "high-plateau", "wild-weather", "buried-treasure", "survival-instinct", "from-the-soil"]}
+          "lessons": ["poles-and-oceans", "high-plateau", "wild-weather", "buried-treasure", "survival-instinct", "from-the-soil"]},
+        {"id": "protecting-it", "label": {"es": "Cuidar lo que hay", "en": "Taking care of it"},
+          "lessons": ["fire-and-flood", "rescue-team", "clean-energy", "low-carbon-life", "river-chief"]}
       ]
     },
     {
