@@ -110,7 +110,7 @@ review:
 | 她 从 三·千 人=personas/people 里=en/in 被 选拔 出来 ， 第-一=primera/first 件=unidad/unit 事 是=es/is 给=para/for 妈妈 打电话=llamo/call 。 | La eligieron entre tres mil, y lo primero que hizo fue llamarle a su mamá. | She was chosen out of three thousand people. The first thing she did was call her mom. |
 | 世界 排名 第-八 ， 在=en/at 家=casa/home 里=en/in 排名 第-四 ， 猫 排=ordenar/arrange 第-三=tercer/third 。 | Es la octava del mundo y la cuarta en su casa; el tercer lugar es del gato. | She’s ranked eighth in the world and fourth at home. The cat’s third. |
 | 最后=último/last 一=un/a 秒 ， 他 [夺取/落后/淘汰] 了=completado/completed 胜利 ， 也 丢 了=completado/completed 一=un/a 只 鞋 。 | En el último segundo conquistó la victoria y perdió un zapato. | In the last second he snatched victory and lost a shoe. |
-| 他 第-一=primer/first 场 就=entonces/then 被 淘汰 了 ， 正好=justo/as_it_happens 赶上 回 家=casa/home 的 火车 。 | Lo eliminaron en el primer partido, y alcanzó justo el tren de regreso. | He was knocked out in the first round, just in time to catch the train home. |
+| 我=mi/my 的 旧 手机 没 被 淘汰 ， 它 现在 是=es/is 奶奶 的 闹钟 。 | Mi celular viejo no quedó descartado: ahora es el despertador de mi abuela. | My old phone hasn’t been retired. It’s Grandma’s alarm clock now. |
 | 他 一直 落后 ， 排名 最后=último/last ， 可是 笑 得 最 久 。 | Iba siempre atrás y quedó en último lugar, pero fue el que más tiempo sonrió. | He was behind the whole way and ranked last, but he smiled the longest. |
 | 姐姐 夺 了=completado/completed 银牌 ， 弟弟 夺取 了=completado/completed 她=su/her 的 巧克力 。 | La hermana ganó la medalla de plata, y el hermanito conquistó los chocolates de ella. | She took the silver medal, and her little brother captured her chocolate. |
 

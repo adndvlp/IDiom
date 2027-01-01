@@ -88,7 +88,7 @@ El 地质 es la naturaleza del suelo. Para llegar al 石油 hay que 钻, taladra
 | 村 里=en/in 人=gente/people 花·了=completado/completed 三 年=años/years ， 把 山 上=en/on 的 水 [引/钻/制] 到=hasta/to 了=completado/completed 家=casa/home 门口 。 | Los del pueblo tardaron tres años en traer el agua del monte hasta la puerta de sus casas. | It took the villagers three years to bring the water down from the mountain to their doors. |
 | 他=su/his 的 新 发 型 引=atraer/attract 来 了=completado/completed 邻居 ， 也 引=atraer/attract 来 了=completado/completed 鸟 。 | Su nuevo peinado atrajo a los vecinos, y también a los pájaros. | His new hairstyle attracted the neighbors, and the birds as well. |
 | 地质 队 没有 找·到=lograr/manage 石油 ， 找·到=lograr/manage 了=completado/completed 一=un/a 个 能=puede/can 洗澡 的 热=caliente/hot 水 湖 ， 大家 都 没 生气 。 | El equipo de geólogos no encontró petróleo, sino un lago de agua caliente donde bañarse, y nadie se enojó. | The geological team didn’t find oil. They found a hot lake you could bathe in. Nobody was upset. |
-| 这 条 管道 把 天然气 输送 到 三·千 公里 外 ， 煮 熟 了=completado/completed 我=mi/my 的 方便面 。 | Este ducto lleva el gas natural a tres mil kilómetros, y con él se coció mi sopa instantánea. | This pipeline carries natural gas three thousand kilometers, and it’s what cooked my instant noodles. |
+| 管道 坏 了=completado/completed 三 天=días/days ， 天然气 没 输送 过来 ， 全 家 都 吃 凉 面2=fideos/noodles 。 | El ducto estuvo descompuesto tres días; como no llegaba el gas natural, toda la familia comió fideos fríos. | The pipeline was down for three days. No natural gas could get through, so the whole family ate cold noodles. |
 
 ## rule made-of
 

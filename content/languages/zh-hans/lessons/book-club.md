@@ -85,10 +85,10 @@ review:
 | 他=su/his 的 小说 都 只2 有=tiene/has 开头 ， 一共 四·十 个 。 | Sus novelas solo tienen principio. Ya lleva cuarenta. | His novels are all beginnings. He has forty of them. |
 | 情节 很 简单 ： 一=un/a 个 人=personas/people 找·了=completado/completed 一=un/a 天 眼镜 ， 眼镜 在=en/in 他 头 上=en/on 。 | La trama es sencilla: un hombre pasa el día buscando sus lentes, y los lleva en la cabeza. | The plot is simple. A man spends all day looking for his glasses, and they’re on his head. |
 | 作者 用=con/with 三 页 描写 一=un/a 碗 面2=fideos/noodles ， 看·完 我 就=entonces/then 点2·了=completado/completed 外卖 。 | El autor dedica tres páginas a describir un plato de fideos; al terminar pedí comida a domicilio. | The author spends three pages describing a bowl of noodles. When I finished, I ordered takeout. |
-| 请 按时 间 顺序 叙述 ， 不用 从 您 出生 开始 。 | Cuéntelo en orden cronológico. No hace falta empezar por su nacimiento. | Please tell it in chronological order. You don’t need to start with your birth. |
+| 请 按 时间 顺序 叙述 ， 不用 从 您 出生 开始 。 | Cuéntelo en orden cronológico. No hace falta empezar por su nacimiento. | Please tell it in chronological order. You don’t need to start with your birth. |
 | 他 朗读 得 太 好 了 ， 孩子 们 五 分钟=minutos/minutes 就=ya/already 睡·着2=dormido/asleep 了 。 | Lee en voz alta tan bien que a los cinco minutos los niños ya estaban dormidos. | He reads aloud so well that the children were asleep in five minutes. |
 | 这 部=obra/work 小说 很 [贴近/打动/赋予] 生活 ， 第-一=primer/first 页 就=entonces/then 堵车 。 | Esta novela es muy cercana a la vida: en la primera página ya hay un embotellamiento. | This novel’s very true to life. There’s a traffic jam on page one. |
-| 他 描写 了=completado/completed 一=un/a 碗 面2=fideos/noodles ， 写 得 太 好 ， 读者 都 去 煮 面2=fideos/noodles 了 。 | Describió un plato de fideos, y tan bien que todos los lectores se fueron a cocer fideos. | He described a bowl of noodles so well that all his readers went off to cook some. |
+| 他 描写 了=completado/completed 二·十 页 天气 ， 主角 还=todavía/still 没 出门 。 | Lleva veinte páginas describiendo el clima, y el protagonista todavía no sale de su casa. | He’s spent twenty pages describing the weather, and the hero still hasn’t left the house. |
 | 他 叙述 了=completado/completed 一=un/a 个 贴近 生活 的 故事 ： 没 带 钥匙 。 | Narró una historia muy cercana a la vida: la del que olvidó las llaves. | He told a true-to-life story: he’d forgotten his keys. |
 
 ## rule what-stays-with-you

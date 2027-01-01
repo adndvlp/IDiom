@@ -65,7 +65,7 @@ This is weather-service language: the 台风 doesn’t come, it 来临; rain 伴
 | 他 很 极端 ： 要么 不 吃 ， 要么 吃 六 碗 。 | Es de extremos: o no come, o se come seis platos. | He goes to extremes: either he eats nothing, or he eats six bowls. |
 | 饭·后 别 做 剧烈 运动=hacer_ejercicio/exercise ， 洗 碗 不 算=contar_como/count 。 | Después de comer no hagas ejercicio intenso; lavar los platos no cuenta. | Don’t do any strenuous exercise after a meal. Washing the dishes doesn’t count. |
 | 风 力 正在 [减弱/来临/伴随] ， 可以 出门 了 。 | El viento está amainando: ya se puede salir. | The wind’s dying down. We can go out now. |
-| 天气 再=por_más/however 恶劣 、 再=por_más/however 极端 ， 送 牛奶 的 人 六 点 也 会=futuro/will·到 。 | Por malo y extremo que esté el tiempo, el lechero llega a las seis. | However foul and extreme the weather gets, the milkman’s there at six. |
+| 这里 的 天气 很 极端 ： 早上 恶劣 得 不 能=puede/can 出门 ， 中午 可以 游泳 。 | Aquí el clima es extremo: en la mañana está tan feo que no se puede salir, y a mediodía se puede nadar. | The weather here goes to extremes: too foul to go out in the morning, and by noon you can go swimming. |
 
 ## rule flash-and-bang
 

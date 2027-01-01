@@ -130,7 +130,7 @@ review:
 | 老实 说=decir/say ， 我 不 是=es/is 迟到 ， 我 是=es/is 根本 没 想 来 。 | La verdad, no es que llegara tarde: es que no pensaba venir. | To be honest, I wasn’t running late. I just wasn’t planning to come. |
 | 每 个 人=personas/people 都 会=futuro/will 犯·错=error/mistake ， 有的 人=personas/people 犯 得 很 有=tiene/has 经验 。 | Todos cometemos errores; algunos, con mucha experiencia. | Everybody makes mistakes. Some people are very experienced at it. |
 | 那个 骗子 最 大 的 错误 ， 是=es/is 骗 了=completado/completed 另 一=un/a 个 骗子 。 | El gran error de ese estafador fue estafar a otro estafador. | That con artist’s biggest mistake was conning another con artist. |
-| 他 跪·在=en/at 地2=suelo/floor 上=en/on ， 不 是=es/is 求婚 ， 是=es/is 找 眼镜 。 | Estaba de rodillas, pero no pidiendo matrimonio, sino buscando los lentes. | He was on his knees. He wasn’t proposing. He was looking for his glasses. |
+| 孩子 跪·在=en/at 椅子 上=en/on 写 作业 ， 猫 睡·在=en/at 作业 上=en/on 。 | El niño hace la tarea de rodillas en la silla, y el gato duerme encima de la tarea. | The child does his homework kneeling on a chair, and the cat sleeps on the homework. |
 | 妈妈 的 [惩罚/举动/财物] 很 简单 ： 今天 的 菜 ， 全=todo/all 是=es/is 豆腐 。 | El castigo de mamá fue sencillo: la comida de hoy es puro tofu. | Mom’s punishment was simple: today every dish is tofu. |
 | 他 把 迟到 赖 给=para/for 闹钟 ， 闹钟 受到 了=completado/completed 惩罚 。 | Le echó la culpa del retraso al despertador, y el despertador fue castigado. | He blamed the alarm clock for his being late, and the alarm clock was punished. |
 | ~ 我 知道 我 犯 了=completado/completed 一=un/a 个 错误 。 | Sé que cometí un error. | I know I made a mistake. |

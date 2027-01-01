@@ -88,7 +88,7 @@ Before you play, you have to 创建 something: an account, a group, a character.
 | 他 一口气 爬·到=hasta/to 十 层 ， 才 想=recordar/remember 起来=a_la_mente/to_mind 自己 住 九 层 。 | Subió de un tirón hasta el décimo piso, y entonces se acordó de que vive en el noveno. | He climbed to the tenth floor in one go, and then remembered he lives on the ninth. |
 | 从 周末 转换 到=hasta/to 星期·一 ， 需要 两 杯=taza/cup 咖啡 。 | Para pasar del fin de semana al lunes hacen falta dos cafés. | Switching from the weekend to Monday takes two cups of coffee. |
 | 他 [只顾/勇于/向往] 看=mirar/look_at 手机 ， 跟=seguir/follow·着 别人 回 了=completado/completed 家=casa/home 。 | Iba tan metido en el celular que siguió a un desconocido hasta su casa. | He was so wrapped up in his phone that he followed a stranger home. |
-| 他 一口气 爬·到=hasta/to 了=completado/completed 十 楼=piso/floor ， 才 想=recordar/remember 起来=a_la_mente/to_mind 自己 住 九 楼=piso/floor 。 | Subió de un tirón hasta el décimo piso, y entonces se acordó de que vivía en el noveno. | He climbed to the tenth floor in one go, and then remembered he lives on the ninth. |
+| 她 一口气 看=leer/read·完 了=completado/completed 说明书 ， 还是=aun_así/still 不 知道 怎么 开始 。 | Se leyó el instructivo de un tirón y siguió sin saber cómo empezar. | She read the whole manual in one go, and still didn’t know how to start. |
 | 洗衣机 旋转 了=completado/completed 一=un/a 个 小时 ， 她 心爱 的 毛衣 小 了=completado/completed 一半 。 | La lavadora dio vueltas una hora, y su suéter favorito se redujo a la mitad. | The washing machine spun for an hour, and her beloved sweater came out half the size. |
 | 他 转动 钥匙 ， 门 没 开=abrir/open ， 因为 这 不 是=es/is 他 家=casa/home 。 | Giró la llave y la puerta no se abrió, porque no era su casa. | He turned the key, and the door didn’t open, because it wasn’t his house. |
 

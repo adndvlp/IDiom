@@ -63,7 +63,7 @@ Put 开 and 关 together and you get a 开关, something that opens and closes: 
 | 图书馆 数字化 以后 ， 老鼠 很 失望 。 | Cuando la biblioteca se digitalizó, los ratones se llevaron una decepción. | When the library was digitized, the mice were disappointed. |
 | 他 去 家居 商场 买 一=un/a 个 枕头 ， 推 回来 一=un/a 车 东西 。 | Fue a la tienda de artículos para el hogar por una almohada y volvió empujando un carrito lleno. | He went to the home store for one pillow and came back pushing a full cart. |
 | 我 需要 一=un/a 个 能=puede/can 关=apagar/turn_off·掉=del_todo/off 闹钟 的 [开关/图案/都市] ， 最好 离 床 近 一 点 。 | Necesito un interruptor que apague el despertador; de preferencia, cerca de la cama. | I need a switch that turns off the alarm, as near the bed as possible. |
-| 冰箱 联网 以后 ， 全 家 都=todo/all 知道 我 几=qué/what 点 吃·了=completado/completed 蛋糕 。 | Desde que el refrigerador se conecta a la red, toda la familia sabe a qué hora me comí el pastel. | Ever since the fridge went online, the whole family knows what time I ate the cake. |
+| 家=casa/home 里=en/in 的 灯 都 联网 了 ， 网 一 断 ， 大家 就=entonces/then 坐=sentarse/sit·在=en/at 黑暗=oscuro/dark 里=en/in 找 手机 。 | En la casa todas las luces están conectadas a la red; cuando se cae, todos nos quedamos a oscuras buscando el celular. | All the lights at home are online. When the network goes down, everyone sits in the dark looking for their phone. |
 | 空调 能=puede/can 自动 调节 温度 ， 不 能=puede/can 调节 两 个 人=personas/people 的 意见 。 | El aire acondicionado regula solo la temperatura, pero no las opiniones de dos personas. | The air conditioner can adjust the temperature by itself. It can’t adjust two people’s opinions. |
 | 数字化 以后 ， 表格 还是=aun_así/still 那 张2 表格 ， 只2 是=es/is 不 能=puede/can 擦 桌子 了 。 | Ya digitalizado, el formulario es el mismo de siempre, solo que ahora no sirve para limpiar la mesa. | Since they went digital, it’s still the same old form. You just can’t wipe the table with it now. |
 
@@ -88,7 +88,7 @@ This is how a brochure talks: the product is 坚固, it can take a beating; 美�
 | 爷爷 的 机械=mecánico/mechanical 手表 不用 充电 ， 只2 用=con/with 每 天 早上 想=pensar/think 它 一=un/a 次 。 | El reloj mecánico del abuelo no necesita cargarse: basta con acordarse de él cada mañana. | Grandpa’s mechanical watch doesn’t need charging. He just has to think of it once every morning. |
 | 杯子 上=en/on 的 图案 ， 喝·完 热=caliente/hot 茶 就=entonces/then 不 见=percibir/perceive 了 。 | El dibujo de la taza desaparece cuando te acabas el té caliente. | The pattern on the cup disappears when you finish your hot tea. |
 | 保修 期 一·过=pasar/pass ， 再=más/more [坚固/智能/美观]=resistente/sturdy 的 机器 也 会=futuro/will 坏=echarse_a_perder/go_bad 。 | En cuanto se acaba la garantía, hasta la máquina más resistente se descompone. | Once the warranty’s over, even the sturdiest machine breaks down. |
-| 这 把=unidad/unit 椅子 很 美观 ， 性能 是=es/is 不 能=puede/can 坐=sentarse/sit 。 | Esta silla es preciosa; en cuanto a prestaciones, no sirve para sentarse. | This chair’s very attractive. Performance-wise, you can’t sit on it. |
+| 这 把=unidad/unit 伞 很 美观 ， 性能 一般=regular/average ： 只2 挡 太阳 ， 不 挡 雨 。 | Este paraguas es muy bonito; de prestaciones, regular: tapa el sol, pero no la lluvia. | This umbrella’s very attractive. Its performance is so-so: it keeps off the sun, but not the rain. |
 | 他 用=con/with 机械=mecánico/mechanical 手 模拟 了=completado/completed 一=un/a 次 手术 ， 西瓜 没有=no/did_not 活 下来 。 | Simuló una operación con una mano mecánica. La sandía no sobrevivió. | He simulated an operation with a mechanical hand. The watermelon didn’t survive. |
 | 崭新 的 沙发 上=en/on 多=más/more 了=completado/completed 一=un/a 个 图案 ， 是=es/is 猫 的 脚 。 | El sofá flamante tiene un dibujo nuevo: la pata del gato. | There’s an extra pattern on the brand-new sofa: the cat’s paw. |
 
@@ -116,7 +116,7 @@ This is how new things come into a city: you make a 模型, 模拟 what would ha
 | 这 辆 车 借鉴 了=completado/completed 鱼=pez/fish 的 形态 ， 可惜 一 下=caer/fall 雨 ， 里面 也 有=hay/there_is 水 。 | Este coche toma ideas de la forma de un pez; lástima que cuando llueve también haya agua adentro. | This car’s shape borrows from a fish. Unfortunately, when it rains there’s water on the inside too. |
 | 飞机 模型 比 真 飞机 好=mejor/better ： 从来=nunca/never 不 晚点 。 | Un avión a escala es mejor que uno de verdad: nunca se retrasa. | Model planes are better than real ones. They’re never delayed. |
 | 从 农村 到=hasta/to 都市 ， 他 有=tiene/has 一=un/a 个 过渡 ： 先 学=aprender/learn·会 不 跟 每 个 人=personas/people 打招呼 。 | Del campo a la gran ciudad hubo una transición: primero aprendió a no saludar a todo el mundo. | There was a transition when he moved from the countryside to the city. First he had to learn not to say hello to everyone. |
-| 学校 引入 了=completado/completed 机器人 老师 ， 孩子 们 先 教 会=sabe/can 了=completado/completed 它 请假 。 | La escuela introdujo un maestro robot, y lo primero que le enseñaron los niños fue a pedir permiso para faltar. | The school brought in a robot teacher. The first thing the children taught it was how to ask for time off. |
+| 饭馆 引入 了=completado/completed 一=un/a 台 切 菜=verduras/vegetables 的 机器 ， 厨师 站2 在=en/in 旁边 教 它 。 | El restaurante incorporó una máquina para picar verdura, y el cocinero se para junto a ella a enseñarle. | The restaurant brought in a vegetable-cutting machine, and the chef stands next to it giving it lessons. |
 
 ## rule two-endings
 

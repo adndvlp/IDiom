@@ -88,7 +88,7 @@ A 天才 is born. 才华 is something you have and need to look after. A 大师 
 | 话筒 和 麦克风 是=es/is 同一 个 东西 ， 一=un/a 个 是=es/is 中文 ， 一=un/a 个 假2 装 是=es/is 中文 。 | 话筒 y 麦克风 son la misma cosa: una palabra es china, y la otra hace como que es china. | 话筒 and 麦克风 are the same thing. One word is Chinese. The other’s pretending to be. |
 | 校长 一=en_cuanto/as_soon_as 拿=conseguir/get·到=lograr/manage [话筒/乐器/节奏] ， 就=entonces/then 不 还2 了 。 | En cuanto el director agarra el micrófono, ya no lo devuelve. | Once the principal gets hold of the microphone, he doesn’t give it back. |
 | 她 唱 了=completado/completed 一=un/a 个 晚上 ， 嗓子 休息·了=completado/completed 三 天=días/days ， 家 里=en/in 人=gente/people 也 休息·了=completado/completed 三 天=días/days 。 | Cantó toda la noche: su garganta descansó tres días, y la familia también. | She sang all night. Her voice got three days’ rest, and so did her family. |
-| 这 首 歌 录制 了=completado/completed 三·十 遍 ， 最后 用 的=que/that 是=es/is 第-一=primera/first 遍 。 | Grabaron la canción treinta veces, y al final usaron la primera toma. | They recorded this song thirty times, and in the end they used the first take. |
+| 录制 到=hasta/to 一半 ， 猫 走 进来 唱 了=completado/completed 一=un/a 句 ， 大家 决定 留下 。 | A media grabación entró el gato y cantó una línea; decidieron dejarla. | Halfway through the recording, the cat walked in and sang a line. They decided to keep it. |
 | 一 打开 麦克风 ， 他=su/his 的 嗓子=voz/voice 就=entonces/then 不 听话 了 。 | En cuanto prendió el micrófono, la voz dejó de obedecerle. | The moment the microphone was switched on, his voice stopped doing as it was told. |
 
 ## rule what-you-hear

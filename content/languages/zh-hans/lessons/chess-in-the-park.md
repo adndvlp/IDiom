@@ -65,7 +65,7 @@ In 象棋 there’s a river down the middle of the board, elephants that can’t
 | 他 学 围棋 十 年 ， 最 大 的 进步 是=es/is 学=aprender/learn·会 了=completado/completed 不 说话 。 | Lleva diez años estudiando go; su mayor avance es que aprendió a quedarse callado. | He’s been learning go for ten years. His biggest improvement is that he’s learned to keep quiet. |
 | 打 台球 的 时候 ， 他 先 算 角度 ， 再=luego/then 怪=culpar/blame 桌子 。 | En el billar primero calcula el ángulo y después le echa la culpa a la mesa. | When he plays pool he works out the angle first, and then blames the table. |
 | 再=más/more 来=tráigame/bring_me 一 [局2/轮/抛] ！ 刚才 那 局2 不 算=contar_como/count ， 猫 坐=sentado/sitting·在=en/at 上面 了 。 | ¡Otra partida! La de hace rato no cuenta: se sentó encima el gato. | One more game! That last one doesn’t count. The cat was sitting on it. |
-| 打 台球 的 时候 ， 爸爸 的 第-一=primer/first 次 攻击 打=dar/hit 中 了=completado/completed 灯=lámpara/lamp 。 | En el billar, el primer ataque de papá le dio a la lámpara. | Dad’s opening attack at the pool table hit the lamp. |
+| 台球 桌子 上=en/on 睡·着2=dormido/asleep 一=un/a 只 猫 ， 谁 也=ni/even 不 敢 攻击 它 旁边 的 球 。 | En la mesa de billar duerme un gato, y nadie se atreve a atacar la bola que tiene al lado. | There’s a cat asleep on the pool table, and nobody dares attack the ball next to it. |
 
 ## rule attack
 
@@ -145,7 +145,7 @@ A 竞赛 is a contest with rules, like the math Olympiads. 等级 puts everyone 
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| dawei | 小朋友 ， 这儿 有=hay/there_is 人=gente/people 吗 ？ 我 想 学=aprender/learn 象棋 。 | Oye, amiguito, ¿está ocupado? Quiero aprender ajedrez chino. | Hey there, is this seat taken? I’d like to learn Chinese chess. |
+| dawei | 小朋友 ， 这儿 有=hay/there_is 人=gente/people 吗 ？ 我 想 学=aprender/learn 象棋 。 | Oye, amiguita, ¿está ocupado? Quiero aprender ajedrez chino. | Hey there, is this seat taken? I’d like to learn Chinese chess. |
 | pupil | 可以 。 一=un/a 局2 五 块 钱 。 | Sí. Son cinco yuanes por partida. | Sure. It’s five yuan a game. |
 | dawei | 你 几 岁 ？ | ¿Cuántos años tienes? | How old are you? |
 | pupil | 八 岁 。 别 看=leer/read 我 小 ， 这个 公园 的 爷爷 们 都 怕=tener_miedo_de/be_afraid_of 我 。 | Ocho. No se fije en mi tamaño: todos los abuelos de este parque me tienen miedo. | Eight. Don’t be fooled by my size. All the grandpas in this park are scared of me. |

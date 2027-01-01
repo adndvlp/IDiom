@@ -89,7 +89,7 @@ review:
 | 只2 听 姐姐 的话 太 片面 了 ， 所以 妈妈 也 听·了=completado/completed 猫 的=énfasis/emphasis 。 | Oír solo a mi hermana era muy parcial, así que mamá también escuchó al gato. | Just hearing my sister’s side would’ve been too one-sided, so Mom heard the cat’s too. |
 | 兄弟 俩 用=con/with 一=un/a 条 线 划分 房间 ， 门 在=en/at 哥哥 那边 。 | Los dos hermanos dividieron el cuarto con una raya; la puerta quedó del lado del mayor. | The two brothers divided their room with a line. The door was on the older one’s side. |
 | 为了 一=un/a 个 停车 位 吵架 ， [代价/素质/定义] 是=es/is 两 个 朋友 。 | Pelear por un lugar de estacionamiento le costó dos amigos. | The price of fighting over a parking spot was two friends. |
-| 时间 不 能=puede/can 用=con/with 金钱 衡量=medir/measure ， 停车 时间 可以 。 | El tiempo no se puede medir con dinero; el de estacionamiento, sí. | Time can’t be measured in money. Parking time can. |
+| 别 用=con/with 金钱 衡量 一=un/a 份=unidad/unit 礼物 ， 用=con/with 盒子 的 大小 也 不行 。 | No midas un regalo por el dinero que costó; por el tamaño de la caja, tampoco. | Don’t measure a present by the money. Don’t go by the size of the box, either. |
 | 两 个 孩子 把 床 划分 成 两 半 ， 斗争 持续 到=hasta/to 十 点 。 | Los dos niños dividieron la cama a la mitad, y la lucha siguió hasta las diez. | The two children divided the bed in half, and the struggle went on till ten. |
 | 说=decir/say 他 懒 太 片面 了 ， 他 吃 饭 很 积极 。 | Decir que es flojo es muy parcial: para comer es muy dinámico. | Calling him lazy is one-sided. He’s very energetic about eating. |
 
@@ -137,7 +137,7 @@ Here’s how to let something go and move on: 丢了就丢了, “if it’s lost
 | 朋友 的 定义 是=es/is ： 看=visto/seen·过 你 最 难看 的 照片 ， 还=todavía/still 看得起 你 。 | Definición de amigo: el que ha visto tu peor foto y todavía te tiene en estima. | The definition of a friend: someone who’s seen your worst photo and still thinks well of you. |
 | 出于 礼貌 ， 他 吃·了=completado/completed 三 碗 ， 得到 了=completado/completed 她 妈妈 的 认可 。 | Por cortesía se comió tres platos, y se ganó la aprobación de la mamá de ella. | He ate three bowls out of politeness, and won her mother’s approval. |
 | 原先 意见 对立 的 两 个 人=personas/people ， 被 关·在=en/at 一=un/a 个 电梯 里=en/in ， 出来 就=entonces/then 成 了=completado/completed 朋友 。 | Dos personas que antes tenían opiniones opuestas se quedaron encerradas en un elevador y salieron amigas. | Two people who’d once been on opposing sides got stuck in an elevator, and came out friends. |
-| 从 衣食住行 到=hasta/to 方方面面 ， 妈妈 都 有=tiene/has 意见 。 | Comida, ropa, casa, transporte y todo lo demás: mamá tiene una opinión sobre cada aspecto de la vida. | From food, clothing, housing and transport to everything else there is, Mom has an opinion. |
+| 他 一=un/a 个 人 住 以后 才 知道 ， 衣食住行 ， 方方面面 都 要=hay_que/have_to 自己 来 。 | Hasta que vivió solo supo que ropa, comida, casa y transporte, todo absolutamente, le tocaba a él. | It wasn’t until he lived alone that he found out: clothes, food, home, getting around, every single thing was up to him. |
 | ~ 他=su/his 的 努力=esfuerzo/effort 得到 了=completado/completed 大家 的 认可 。 | Su esfuerzo se ganó el reconocimiento de todos. | His hard work won everybody’s approval. |
 
 ## dialogue the-wrong-change

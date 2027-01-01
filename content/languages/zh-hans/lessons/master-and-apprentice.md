@@ -64,7 +64,7 @@ review:
 | 第-一=primer/first 年 ， 师父 只2 教 他 扫 地2=suelo/floor 。 第-二=segunda/second 年 ， 教 他 重新 扫 。 | El primer año el maestro solo le enseñó a barrer. El segundo, a barrer otra vez. | The first year, the master only taught him to sweep. The second year, he taught him to sweep again. |
 | 他 切 豆腐 的 技艺 很 高超 ， 就是=solo_que/only 切·完 不 能=puede/can 动=poder_mover/budge 。 | Corta el tofu con destreza magistral, pero una vez cortado no se puede mover. | He cuts tofu with superb skill. You just can’t move it afterward. |
 | 外婆 的 饺子 [传承/示范/鉴定] 到=hasta/to 我 这 一代 ， 变成 了=completado/completed 外卖 。 | Los dumplings de mi abuela pasaron de generación en generación hasta la mía, que los pide a domicilio. | My grandmother’s dumplings were passed down through the generations until they reached mine, and became takeout. |
-| 他 剪 头发 的 技艺 很 高超 ， 两 边 从来=nunca/never 不 对称 。 | Corta el pelo con una destreza magistral: los dos lados nunca quedan simétricos. | His haircutting skills are masterful. The two sides are never symmetrical. |
+| 他 理发 的 技艺 还=todavía/still 不 太 高超 ， 所以 我=mi/my 的 头发 不 对称 。 | Su oficio de peluquero todavía no es muy magistral; por eso mi pelo no es simétrico. | His barbering skills aren’t quite masterful yet, which is why my hair isn’t symmetrical. |
 | 这 道 汤 有=tiene/has 十·八 道 工序 ， 传承 到=hasta/to 第-四 代=generaciones/generations ， 用=con/with 的=que/that 是=es/is 方便面 。 | Esta sopa lleva dieciocho pasos. Transmitida hasta la cuarta generación, se hace con fideos instantáneos. | This soup takes eighteen steps. Handed down to the fourth generation, it’s now made with instant noodles. |
 
 ## rule made-for-you

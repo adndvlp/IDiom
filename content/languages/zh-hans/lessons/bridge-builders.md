@@ -65,9 +65,9 @@ On a 工地 everything wears a helmet. 水泥, “water mud,” is powder until 
 | 这 座 城市 里=en/in 最 老 的 建筑物 是=es/is 一=un/a 个 厕所 ， 很 受=ser/be 保护 。 | La construcción más antigua de la ciudad es un baño, y está muy protegido. | The oldest building in this city is a toilet. It’s very well protected. |
 | 我们=nuestro/our 公司 用 的 高新技术 ， 主要=sobre_todo/mainly 是=es/is 一=un/a 把=unidad/unit 椅子 和 一 根 胶带 。 | La alta tecnología de la empresa consiste sobre todo en una silla y cinta adhesiva. | The high technology our company uses is mainly a chair and some tape. |
 | 过2·了=completado/completed 劳动=trabajo/labor 节=día/day ， [工地/水泥/尺] 上=en/on 又=además/also 招 了=completado/completed 一·百 个 工人 。 | Pasado el Día del Trabajo, contrataron a otros cien obreros en la obra. | After Labor Day, they took on another hundred workers at the site. |
-| 水泥 还=todavía/still 没 干2 ， 一=un/a 只 鸡 走 了=completado/completed 过去 ， 留下 了=completado/completed 签名=firma/signature 。 | El cemento todavía no se secaba cuando pasó una gallina y dejó su firma. | Before the cement was dry, a chicken walked across it and left its signature. |
-| 这 座 建筑物 用·了=completado/completed 很 多=muchos/many 高新技术 ， 可是 没有=no_hay/there_isn’t 人=gente/people 找 得到 厕所 。 | Este edificio tiene muchísima alta tecnología, pero nadie encuentra el baño. | This building’s full of advanced technology, but nobody can find the bathroom. |
-| 孩子 是=es/is 两 家 人=personas/people 的 桥梁 ， 也 占据 了=completado/completed 两 家 人=personas/people 的 沙发 。 | El niño es un puente entre las dos familias, y ocupa los sofás de ambas. | The child’s a bridge between two families. He’s also taken over both their sofas. |
+| 他 买·错 了 ， 买 的 不 是=es/is 面粉 ， 是=es/is 水泥 ， 蛋糕 非常 坚固=resistente/sturdy 。 | Se equivocó y en vez de harina compró cemento; el pastel quedó muy resistente. | He bought the wrong thing, cement instead of flour. It’s a very sturdy cake. |
+| 这 座 建筑物 用 的 全=todo/all 是=es/is 高新技术 ， 停=cortarse/go_out 电 那 天 ， 谁 也=ni/even 出 不 来=poder/back 。 | En este edificio todo es alta tecnología; el día que se fue la luz, nadie pudo salir. | This building is all advanced technology. The day the power went out, nobody could leave. |
+| 为了 看=visitar/visit 那 座 新 桥梁 ， 游人 占据 了=completado/completed 河 边 所有 的 椅子 。 | Para ver el puente nuevo, los paseantes ocuparon todas las bancas de la orilla. | To see the new bridge, visitors took over every bench along the river. |
 
 ## rule straight-up
 
@@ -113,7 +113,7 @@ The part of a building you don’t see is the part that 支撑 it. 撑 is pushin
 | 狗 占据 了=completado/completed 沙发 ， 猫 占据 了=completado/completed 狗 。 | El perro ocupó el sofá, y el gato ocupó al perro. | The dog took over the couch, and the cat took over the dog. |
 | 全 靠=depender_de/rely_on 一=un/a 杯=taza/cup 咖啡 [支撑/占据/延伸] 到 下班 。 | Llegó a la hora de la salida sostenido por un solo café. | One cup of coffee held him up until the end of the workday. |
 | 他 用=con/with 一 根 筷子 支2·着 窗户 ， 支撑 了=completado/completed 一=un/a 个 夏天 。 | Sostuvo la ventana con un palillo chino, y aguantó todo el verano. | He propped the window open with a chopstick, and it held all summer. |
-| 小 路 一直 延伸 到=hasta/to 海 边 ， 足 有=hay/there_is 十 公里 ， 他 走·到=hasta/to 一半 想=recordar/remember·起=a_la_memoria/to_mind 没 关=apagar/turn_off 火 。 | El sendero se extiende hasta el mar: diez kilómetros bien medidos. A la mitad se acordó de que no había apagado la estufa. | The path runs all the way to the sea, a good ten kilometers. Halfway there, he remembered he hadn’t turned off the stove. |
+| 他=su/his 的 梦 延伸 到=hasta/to 了=completado/completed 第-二 天 中午 ， 足 有=tiene/has 十·二 个 小时 。 | Su sueño se extendió hasta el mediodía siguiente: doce horas bien contadas. | His dream stretched on until noon the next day, a good twelve hours. |
 
 ## rule how-impressive
 

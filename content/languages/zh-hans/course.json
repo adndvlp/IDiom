@@ -228,7 +228,14 @@
         "es": "Resumir y discutir con matices temas sociales, económicos y culturales.",
         "en": "Summarize and discuss social, economic and cultural topics in detail."
       },
-      "target": {"words": 1800, "characters": 413, "writing": 150},
+      "adopts": ["成语", "典礼", "盘"],
+      "target": {
+        "words": 1800,
+        "characters": 413,
+        "writing": 150,
+        "wordsSha256": "b314518972623744c74001fd01cb1774068968f99f0c126310d20ee0427556c0",
+        "writingSha256": "e5db5c41f75b3dcc605f606d6d6f375672a5fed659fb311e469c0957dc536f36"
+      },
       "units": [
         {"id": "courtyard-again", "label": {"es": "El patio, otra vez", "en": "Back in the courtyard"},
           "lessons": ["new-tenant", "broken-pipes", "noisy-nights", "community-center", "hutong-plans"]},
@@ -266,7 +273,8 @@
           "lessons": ["under-the-courtyard", "emperors", "master-and-apprentice", "village-customs", "sayings-and-dialects"]},
         {"id": "the-wider-world", "label": {"es": "El mundo es ancho", "en": "The wide world"},
           "lessons": ["summit", "letters-from-the-front", "full-circle"]}
-      ]
+      ],
+      "complete": true
     },
     {
       "id": "hsk-7-9",

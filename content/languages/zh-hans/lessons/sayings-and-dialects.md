@@ -88,7 +88,7 @@ Every word has its 由来, the story of how it got here. 起源 is the source of
 | 书店 把 《 怎么 省2 钱 》 放·在=en/at 了=completado/completed “ 科幻 ” 类别 里=en/in 。 | La librería puso «Cómo ahorrar» en la categoría de ciencia ficción. | The bookstore put “How to Save Money” in the science fiction category. |
 | 外婆 的 花园 ， 被 猫 称作 “ 厕所 ”。 | Al jardín de mi abuela, la gata lo llama «baño». | Grandma’s garden is what the cat calls “the bathroom.” |
 | 笑·在=en/at 哪儿 都 [通用/外来/延续] ， 除了 拍 护照 照片 的 时候 。 | La sonrisa sirve en todas partes, menos en la foto del pasaporte. | A smile works everywhere, except in a passport photo. |
-| 微笑=sonrisa/smile 在=en/at 哪儿 都 通用 ， 护照 照片 上=en/on 除 外 。 | La sonrisa es de uso general en todas partes, menos en la foto del pasaporte. | A smile is accepted everywhere, except in passport photos. |
+| 这 张2 券 全 国 通用 ， 他 家=casa/home 楼 下=abajo/downstairs 的 店 除 外 。 | Este cupón vale en todo el país, excepto en la tienda de abajo de su casa. | This coupon’s good anywhere in the country, except at the store downstairs from him. |
 | 他 把 书籍 分=separar/sort 成 两 个 类别 ， 还 区分 了=completado/completed 颜色 ： 看=leer/read·过 的 和 买·过 的=énfasis/emphasis 。 | Clasificó sus libros en dos categorías, distinguidas por color: los leídos y los comprados. | He’s sorted his books into two categories, and distinguished them by color: the ones he’s read, and the ones he’s bought. |
 | 她 是=es/is 第-三 代=generaciones/generations 移民 ， 中文 只2 剩=quedar/remain·下=(resto)/left 对=a/to 外婆 的 称呼 和 三 道 菜=platos/dishes 的 名字 。 | Es nieta de inmigrantes, y del chino solo le quedan la forma de llamar a su abuela y el nombre de tres platillos. | She’s a third-generation immigrant. All the Chinese she has left is what she calls her grandmother, and the names of three dishes. |
 

@@ -109,7 +109,7 @@ A movie in order: somebody 改编s a novel, out comes a 剧本, it’s shot 场�
 | 别人 摔 倒是 喜剧 ， 自己 摔 倒是 悲剧 。 | Que se caiga otro es comedia; que te caigas tú, tragedia. | When someone else falls over, it’s a comedy. When you do, it’s a tragedy. |
 | 这 是=es/is 典型 的 星期·一 ： 下雨 ， 堵车 ， 咖啡 在=en/at 衣服 上=en/on 。 | Un lunes típico: lluvia, tráfico y el café en la ropa. | It’s a typical Monday: rain, traffic, and coffee all over your clothes. |
 | 灯 一=en_cuanto/as_soon_as 亮=encenderse/light_up ， 大家 顿时 不 哭 了 ， 开始 找 外套=abrigo/coat 。 | En cuanto se encendió la luz, todos dejaron de llorar al instante y se pusieron a buscar su abrigo. | The moment the lights came up, everybody stopped crying at once and started looking for their coats. |
-| 听说 有=hay/there_is 免费 的 午饭 ， 会议·室 [顿时/典型/后期] 坐=sentarse/sit·满 了 。 | Al saberse que había almuerzo gratis, la sala de juntas se llenó al instante. | As soon as word got out about the free lunch, the meeting room was instantly full. |
+| 停=cortarse/go_out 电 了 ， 安静 的 办公室 [顿时/典型/后期] 热闹 起来=empezar/start 。 | Se fue la luz, y la oficina, tan callada, se animó al instante. | The power went out, and the quiet office came alive at once. |
 
 ## rule before-the-curtain
 

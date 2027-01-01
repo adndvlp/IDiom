@@ -64,7 +64,7 @@ review:
 | 鸡蛋 的 供给 很 充足 ， 鸡 说=decir/say 它们 很 累 。 | Hay huevo de sobra; las gallinas dicen que están agotadas. | There’s a plentiful supply of eggs. The chickens say they’re tired. |
 | 旅游 业 带·来=acá/here 了=completado/completed 收入 ， 也 带=traer/bring·来=acá/here 了=completado/completed 很 多=muchos/many 拍照 的 人=personas/people 。 | El turismo trajo ingresos y también muchísima gente tomándose fotos. | Tourism has brought in money, and a lot of people taking selfies too. |
 | 这 座 城市 每 年 向=a/to 外 [输出/经商/参展]=exportar/export 一·百·万 双 袜子 ， 左右 各 一半 。 | Esta ciudad exporta al año un millón de pares de calcetines, mitad izquierdos y mitad derechos. | This city exports a million pairs of socks a year, half of them left and half of them right. |
-| 他=su/his 家 三 代=generaciones/generations 经商 ， 到 了=completado/completed 他 这儿 ， 开始 写 诗 。 | En su familia llevan tres generaciones de comerciantes; con él empezaron a escribir poesía. | His family had been in business for three generations. Then he came along, and started writing poetry. |
+| 她 经商 十 年 ， 最 会=saber/can 卖 的 还是=aun_así/still 自己=propio/own 的 笑话 。 | Lleva diez años en los negocios, y lo que mejor vende siguen siendo sus chistes. | She’s been in business ten years, and what she sells best is still her jokes. |
 | 两 国 的 贸易 量 很 庞大 ， 其中 玩具 占 的 比重 最 高 。 | El comercio entre los dos países es enorme, y lo que más pesa son los juguetes. | Trade between the two countries is enormous, and toys make up the largest share. |
 | 这 个 村·子 人均 有=tiene/has 四 头=unidad/head 牛 ， 牛奶 的 供给 没有=no_hay/there_isn’t 问题=problema/problem 。 | En este pueblo hay cuatro vacas por persona; el suministro de leche está garantizado. | This village has four cows per person. The supply of milk isn’t a problem. |
 
