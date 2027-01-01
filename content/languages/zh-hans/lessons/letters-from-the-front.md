@@ -66,6 +66,7 @@ review:
 | 一 支 军队 最 怕 的 人=personas/people 是=es/is 厨师 ， 因为 他 会=futuro/will 生气 。 | La persona más temida de un ejército es el cocinero, porque se puede enojar. | The person an army fears most is the cook, because he might get angry. |
 | 女儿 长2·大 以后 也 当=ser/be 了=completado/completed 军人 ， 爷爷 一=un/a 个 字 没 说=decir/say ， 擦 了=completado/completed 三 遍 她 的 鞋 。 | La nieta creció y también se hizo militar. El abuelo no dijo nada: le limpió los zapatos tres veces. | When his granddaughter grew up, she joined the army too. Grandpa said nothing. He polished her shoes three times. |
 | 军队 可以 停 一=un/a 天 ， 厨房 不行 。 | El ejército puede parar un día; la cocina, no. | The army can stop for a day. The kitchen can’t. |
+| 这 部=obra/work 小说 的 主角 是=es/is 个 反=anti/anti 英雄 ： 怕=tener_miedo_de/be_afraid_of 黑=oscuro/dark ， 怕=tener_miedo_de/be_afraid_of 狗 ， 还 怕=tener_miedo_de/be_afraid_of 太太=esposa/wife 。 | El protagonista de la novela es un antihéroe: le tiene miedo a la oscuridad, a los perros y a su esposa. | The main character of the novel is an antihero. He’s afraid of the dark, of dogs and of his wife. |
 
 ## rule under-fire
 

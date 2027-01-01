@@ -40,6 +40,7 @@ review:
 | 顾 | gù | atender; pensar en | attend to; consider | verb |  |
 | 趁 | chèn | aprovechar | take advantage of; while | adposition |  |
 | 净 | jìng | puro; no más que | nothing but; only | adjective |  |
+| +亚健康 | yà·jiànkāng | ni enfermo ni sano | run-down | noun | 亚=segundo/second 健康=salud/health |
 
 ## rule office-people
 
@@ -62,6 +63,8 @@ The 白领 has the white collar; the 主管 asks about the 进度. 值班 is sta
 | 今天 晚上 我 值班 ， 你们 把 零食 留下 。 | Hoy me toca guardia: dejen las botanas. | I’m on duty tonight. Leave the snacks. |
 | 工程 的 进度 比 计划 快=rápido/quickly 了=completado/completed 两 个 月=meses/months ， 大家 都 不 敢 相信 。 | La obra va dos meses adelantada, y nadie se lo cree. | The project’s two months ahead of schedule, and nobody can believe it. |
 | 兄弟 俩 [轮流/值班/中断] 用=con/with 一=un/a 辆 自行车 。 | Los dos hermanos se turnan una bicicleta. | The two brothers take turns using one bicycle. |
+| 医生 说=decir/say 他 没 病 ， 只是=solo_que/just 亚健康 ： 累 ， 困 ， 还 爱=gustar/like 发=soltar/lose 脾气 。 | El médico dice que enfermo no está, pero sano tampoco: cansado, con sueño y de malas. | The doctor says he isn’t ill, just run-down: tired, sleepy and quick to lose his temper. |
+| 办公室 里=en/in 一半 人=gente/people 亚健康 ， 另 一半 正在 喝 咖啡 。 | Media oficina no está ni enferma ni sana, y la otra media está tomando café. | Half the office is run-down, and the other half is drinking coffee. |
 
 ## rule rushed-hours
 

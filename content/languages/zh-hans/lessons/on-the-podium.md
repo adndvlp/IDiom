@@ -64,6 +64,7 @@ review:
 | 他 三 次 夺 得 金牌 ， 还是=aun_así/still 找 不 到=lograr/manage 自己=propio/own 的 钥匙 。 | Ha ganado tres veces el oro, y sigue sin encontrar sus llaves. | He’s won gold three times, and he still can’t find his keys. |
 | 银牌 和 金牌 之间 ， 差=diferir/differ 的 是=es/is 一 根 头发 。 | Entre la plata y el oro hay un cabello de diferencia. | The difference between silver and gold is a hair. |
 | 当=ser/be 了=completado/completed 五 年=años/years 亚军 ， 他 只2 盼望 一=un/a 件=unidad/unit 事 ： 冠军 搬·到=hasta/to 别的 城市 。 | Lleva cinco años de subcampeón y solo desea una cosa: que el campeón se mude a otra ciudad. | He’s been runner-up five years in a row. All he hopes for now is that the champion moves to another city. |
+| 比赛=competencia/competition 结束 了 ， 他 不 是=es/is 冠军 ， 也=tampoco/either 不 是=es/is 亚军 ， 只是=solo_que/just 亚健康 。 | Terminó la competencia: no quedó ni campeón ni subcampeón: quedó ni enfermo ni sano. | The competition’s over. He’s not the champion or the runner-up, just run-down. |
 
 ## rule which-sport
 

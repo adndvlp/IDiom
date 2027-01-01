@@ -153,7 +153,7 @@ Watch who does what: the sick person 传染给 someone, and that person 感染�
 
 | text | es | en |
 | --- | --- | --- |
-| 多=más/more 喝 水 只2 有=hay/there_is 好=bueno/good 处=lado/side ， 没 有害 处=lado/side 。 | Beber agua hace bien y no hace ningún daño. | Drinking plenty of water does you nothing but good. |
+| 多=más/more 喝 水 只2 有=hay/there_is 好处 ， 没有=no_hay/there_isn’t 坏处 。 | Beber agua hace bien y no hace ningún daño. | Drinking plenty of water does you nothing but good. |
 | 用·过 的 电池 是=son/are 有害 垃圾 ， 要=hay_que/have_to 单独 扔 。 | Las pilas usadas son residuos peligrosos: se tiran aparte. | Used batteries are hazardous waste and have to be thrown out separately. |
 | 不 是=es/is 所有 的 病毒 都 对=a/to 人=gente/people 有=tiene/has 害 。 | No todos los virus le hacen daño a la gente. | Not all viruses are harmful to people. |
 | 熬夜 对=a/to 哪个 部位 有害 ？ 对=a/to 第-二 天 的 所有 部位 。 | ¿A qué parte del cuerpo le hace daño desvelarse? A todas las del día siguiente. | Which part of the body does staying up late harm? All of them, the next day. |

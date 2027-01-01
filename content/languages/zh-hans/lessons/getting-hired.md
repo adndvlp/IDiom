@@ -38,7 +38,7 @@ review:
 | 委屈 | wěi·qu | sentirse ofendido | feel wronged | adjective | 委=rodeado/bent 屈=ofendido/wronged |
 | 薪水 | xīn·shui | sueldo | salary | noun | 薪=leña/firewood 水=agua/water |
 | 正规 | zhèng·guī | formal; en regla | regular; proper | adjective | 正=correcto/proper 规=norma/rule |
-| 料2 | liào | prever | expect; foresee | noun |  |
+| 料2 | liào | prever | expect; foresee | verb |  |
 | 至于 | zhì·yú | en cuanto a | as for | verb | 至=llegar/reach 于=a/to |
 
 ## rule paper-first
@@ -127,8 +127,8 @@ The first battle is on paper. 求职 is job hunting, and 简介 the four lines t
 | --- | --- | --- |
 | 薪水 不 高 ， 可是 同事 会=futuro/will 带 蛋糕 来 。 | El sueldo no es alto, pero los compañeros traen pastel. | The salary isn’t great, but people bring cake to the office. |
 | 正规 公司 不 会=futuro/will 让=piden/ask 你 先 交=pagar/pay 钱 。 | Una empresa seria no te pide dinero por adelantado. | A proper company won’t ask you to pay first. |
-| 谁 也=ni/even 没 料2 到=lograr/manage ， 第-一=primer/first 名 会=futuro/will 是=es/is 他 。 | Nadie se esperaba que él fuera el primero. | Nobody expected him to come first. |
-| 我 料2 到·会 下雨 ， 没 料2 到·会 下=caer/fall 三 天=días/days 。 | Me esperaba la lluvia, pero no tres días de lluvia. | I expected rain. I didn’t expect three days of it. |
+| 谁 也=ni/even 没 料2·到=lograr/manage ， 第-一=primer/first 名 会=futuro/will 是=es/is 他 。 | Nadie se esperaba que él fuera el primero. | Nobody expected him to come first. |
+| 我 料2·到=lograr/manage·会 下雨 ， 没 料2·到=lograr/manage·会 下=caer/fall 三 天=días/days 。 | Me esperaba la lluvia, pero no tres días de lluvia. | I expected rain. I didn’t expect three days of it. |
 | 他 学·过 两 年=años/years 正规 的 京剧 ， 现在 在=en/in 洗澡 的 时候 唱 。 | Estudió ópera de Pekín en serio dos años, y ahora canta en la regadera. | He had two years of proper Peking opera training. Now he sings in the shower. |
 | 发 [薪水/正规/特长] 那 天 ， 食堂 里=en/in 没有=no_hay/there_isn’t 人=gente/people 。 | El día de pago, el comedor está vacío. | On payday, there’s nobody in the cafeteria. |
 

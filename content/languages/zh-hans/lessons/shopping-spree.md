@@ -98,17 +98,17 @@ Shops have their tricks. 推销 pushes; 券, coupons, make you spend a hundred t
 
 ### es
 
-显 es lo que la ropa le hace al cuerpo: 显瘦, te hace ver delgado; 显老, mayor. 露 deja asomar un tobillo, una sonrisa o un secreto. 外表 es la cáscara de todo eso, y el 香水 entra antes que tú.
+显 es lo que la ropa le hace al cuerpo: 显瘦, te hace ver delgado; 显老, mayor. 露 deja asomar un tobillo o un talento: 露一手 es lucirse con lo que uno sabe hacer. 外表 es la cáscara de todo eso, y el 香水 entra antes que tú.
 
 ### en
 
-显 is what clothes do for your body: 显瘦 makes you look slim; 显老, old. 露 lets something peek out: an ankle, a smile, a secret. 外表 is the outside of it all, and 香水 walks in before you do.
+显 is what clothes do for your body: 显瘦 makes you look slim; 显老, old. 露 lets something peek out, an ankle or a talent: 露一手 is showing off what you can do. 外表 is the outside of it all, and 香水 walks in before you do.
 
 | text | es | en |
 | --- | --- | --- |
 | 妈妈 说=decir/say 黑色 显 瘦 ， 所以 她 连 拖鞋 都=hasta/even 是=es/is 黑 的=énfasis/emphasis 。 | Mamá dice que el negro adelgaza, y hasta las pantuflas las tiene negras. | Mom says black makes you look slimmer, so even her slippers are black. |
 | 他 外表 很 冷 ， 手机 里=en/in 全=todo/all 是=es/is 小 猫 的 照片 。 | Por fuera parece frío; en el celular tiene puras fotos de gatitos. | He seems cold on the outside, but his phone’s full of kitten pictures. |
-| 爷爷 终于 露·出=aparecer/out 了=completado/completed 微笑=sonrisa/smile ： 鱼 来 了 。 | El abuelo por fin dejó ver una sonrisa: había llegado el pescado. | Grandpa finally broke into a smile. The fish had arrived. |
+| 昨天 晚上 爷爷 给=a/to 大家 露 了=completado/completed 一=un/a 手 ： 一=un/a 条 鱼 ， 五 种 味道 。 | Anoche el abuelo se lució con todos: un pescado, cinco sabores. | Last night Grandpa showed everyone what he could do: one fish, five flavors. |
 | 电梯 里=en/in 的 香水 味=olor/smell 比 她 晚 走=irse/leave 了=completado/completed 十 分钟=minutos/minutes 。 | El olor de su perfume se quedó en el elevador diez minutos más que ella. | The smell of her perfume left the elevator ten minutes after she did. |
 | 棕色 的 沙发 最 好=bueno/good ， 咖啡 倒 上去 看 不 出来 。 | El mejor sofá es el café: si le tiras el café encima, no se nota. | A brown sofa’s best. If you spill coffee on it, nobody can tell. |
 | 别 用=con/with [外表/香水/欲望] 判断 一=un/a 本 书 ， 也 别 用=con/with 它 判断 一=un/a 个 人=personas/people 。 | No juzgues un libro por su apariencia; a una persona tampoco. | Don’t judge a book by its cover, or a person either. |

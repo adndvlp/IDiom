@@ -40,7 +40,7 @@ review:
 | 环 | huán | anillo; rodear | ring; loop | noun |  |
 | 当天 | dàng·tiān | ese mismo día | that day; same day | noun | 当=ese/that 天=día/day |
 | 不止 | bù·zhǐ | más de; no solo | more than; not only | verb | 不=no/not 止=parar/stop |
-| 散2 | sǎn | dispersarse; esparcir | scatter; break up | verb |  |
+| 散2 | sàn | dispersarse; esparcir | scatter; break up | verb |  |
 | 漂 | piāo | flotar; ir a la deriva | float; drift | verb |  |
 
 ## rule what-to-see

@@ -35,7 +35,7 @@ review:
 | 透过 | tòu·guò | a través de | through | verb | 透=atravesar/go_through 过=pasar/pass |
 | 精心 | jīng·xīn | con esmero | with great care | adjective | 精=fino/fine 心=corazón/heart |
 | 精致 | jīng·zhì | fino; delicado | exquisite; delicate | adjective | 精=fino/fine 致=delicado/delicate |
-| 模特儿 | mótèrmótèr·mótèr | modelo; maniquí | model; mannequin | noun | 模特=(modelo)/(model) 儿=(sufijo)/(suffix) |
+| 模特儿 | mótèr | modelo; maniquí | model; mannequin | noun |  |
 | 赞赏 | zàn·shǎng | admirar; elogiar | admire; praise | verb | 赞=elogiar/praise 赏=apreciar/appreciate |
 | 个体 | gè·tǐ | individuo | individual | noun | 个=individual/individual 体=cuerpo/body |
 | 认同 | rèn·tóng | estar de acuerdo | agree; identify with | verb | 认=reconocer/recognize 同=igual/same |

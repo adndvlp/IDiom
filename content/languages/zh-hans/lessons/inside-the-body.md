@@ -38,7 +38,7 @@ review:
 | 伤口 | shāng·kǒu | herida | wound | noun | 伤=herida/injury 口=boca/opening |
 | 不适 | bú·shì | malestar | unwell; discomfort | adjective | 不=no/not 适=cómodo/comfortable |
 | 恶心 | ě·xin | con náuseas; dar asco | nauseous; disgusting | adjective | 恶=malo/bad 心=corazón/heart |
-| 吐2 | tǔ | vomitar | vomit | verb |  |
+| 吐2 | tù | vomitar | vomit | verb |  |
 | 发炎 | fā·yán | inflamarse | get inflamed | verb | 发=surgir/develop 炎=inflamación/inflammation |
 | 肿 | zhǒng | hincharse | swell | verb |  |
 | 痒 | yǎng | que da comezón | itchy | adjective |  |

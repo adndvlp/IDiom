@@ -33,7 +33,7 @@ review:
 | 月光 | yuè·guāng | luz de la luna | moonlight | noun | 月=luna/moon 光=luz/light |
 | 大地 | dà·dì | la tierra | the earth; the land | noun | 大=grande/great 地=tierra/earth |
 | 清 | qīng | claro; límpido | clear | adjective |  |
-| 露2 | lòu | dejar ver; asomar | show; reveal | verb |  |
+| 露2 | lù | dejar ver; asomar | show; reveal | verb |  |
 | 笑容 | xiào·róng | sonrisa | smile | noun | 笑=sonreír/smile 容=rostro/face |
 | 遥远 | yáo·yuǎn | lejano; remoto | distant | adjective | 遥=lejos/far 远=lejos/far |
 | 思念 | sī·niàn | extrañar; añorar | miss; long for | verb | 思=pensar/think 念=recordar/think_of |

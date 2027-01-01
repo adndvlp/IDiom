@@ -164,7 +164,7 @@ These are the jars in any Chinese kitchen. 酱 is a thick paste, and 酱油 is i
 | landlord | 好 。 先 把 肉 切·好=bien/well ， 每 块=trozo/piece 都 要=hay_que/have_to 均匀 。 再=luego/then 放 一点儿 酱油 ， 一点儿 糖 。 | Está bien. Primero corta la carne, en trozos parejos. Luego, un poco de salsa de soya y un poco de azúcar. | All right. First cut the meat, in nice even pieces. Then add a little soy sauce and a little sugar. |
 | mali | 那=entonces/then “ 一点儿 ” 到底=por_fin/exactly 是=es/is 几 克 ？ | ¿Cuántos gramos es «un poco»? | How many grams is a little? |
 | landlord | 一点儿 就 是 一点儿 。 手 一·动 ， 就=entonces/then 知道 了 。 | Un poco es un poco. La mano sabe. | A little is a little. Your hand just knows. |
-| mali | 那=entonces/then 煮 多=cuánto/how 长 时间 ？ | ¿Y cuánto tiempo se cocina? | And how long does it cook? |
+| mali | 那=entonces/then 要=hay_que/have_to 煮 到=hasta/to 什么 时候 ？ | ¿Y hasta cuándo se deja en la lumbre? | And how long do I leave it on for? |
 | landlord | 煮 到=hasta/to 香 。 | Hasta que huela rico. | Until it smells good. |
 | mali | 阿姨 ， 我 是=énfasis/emphasis 学 翻译=traducción/translation 的=énfasis/emphasis ， 这 几=unos/a_few 句 我 翻译=traducción/translation 不 了2=poder/able 。 | Señora, yo estudio traducción, y esto no lo puedo traducir. | Auntie, I’m studying translation, and I can’t translate this. |
 | landlord | 不用 翻译 ， 用=con/with 鼻子 。 来 ， 撒 一点儿 盐 。 哎 呀 ， 那 是=es/is 糖 ！ | No lo traduzcas, usa la nariz. A ver, échale un poco de sal. ¡Ay, eso es azúcar! | Don’t translate it. Use your nose. Here, sprinkle in some salt. Oh no, that’s the sugar! |

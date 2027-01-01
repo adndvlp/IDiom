@@ -145,7 +145,7 @@ A 竞赛 is a contest with rules, like the math Olympiads. 等级 puts everyone 
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| dawei | 我 可以 坐=sentarme/sit 这儿 吗 ？ 我 想 学=aprender/learn 象棋 。 | ¿Me puedo sentar? Quiero aprender ajedrez chino. | Can I sit here? I’d like to learn Chinese chess. |
+| dawei | 小朋友 ， 这儿 有=hay/there_is 人=gente/people 吗 ？ 我 想 学=aprender/learn 象棋 。 | Oye, amiguito, ¿está ocupado? Quiero aprender ajedrez chino. | Hey there, is this seat taken? I’d like to learn Chinese chess. |
 | pupil | 可以 。 一=un/a 局2 五 块 钱 。 | Sí. Son cinco yuanes por partida. | Sure. It’s five yuan a game. |
 | dawei | 你 几 岁 ？ | ¿Cuántos años tienes? | How old are you? |
 | pupil | 八 岁 。 别 看=leer/read 我 小 ， 这个 公园 的 爷爷 们 都 怕=tener_miedo_de/be_afraid_of 我 。 | Ocho. No se fije en mi tamaño: todos los abuelos de este parque me tienen miedo. | Eight. Don’t be fooled by my size. All the grandpas in this park are scared of me. |

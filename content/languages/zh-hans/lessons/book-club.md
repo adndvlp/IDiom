@@ -25,7 +25,7 @@ review:
 | --- | --- | --- | --- | --- | --- |
 | 著作 | zhù·zuò | obra; libro | work; writings | noun | 著=escribir/write 作=crear/create |
 | 版 | bǎn | edición | edition | noun |  |
-| 卷2 | juǎn | tomo | volume | verb |  |
+| 卷2 | juàn | tomo | volume | classifier |  |
 | 畅销 | chàng·xiāo | venderse muy bien | sell very well | verb | 畅=fluido/freely 销=vender/sell |
 | 散文 | sǎn·wén | ensayo; prosa | essay; prose | noun | 散=suelto/loose 文=escrito/writing |
 | 诗词 | shī·cí | poesía clásica | classical poetry | noun | 诗=poema/poem 词=letra_(de_canción)/lyric |

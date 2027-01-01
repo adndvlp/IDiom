@@ -111,6 +111,7 @@ La 梅花 florece en la nieve y por eso da consejos en los cuadros; la 兰花, e
 | 夜 里=en/in 下=caer/fall·过=EXP/EXP 雨 ， 花朵 都 低=agachar/lower·着 头 ， 像=como/like 在=en/at 认错 。 | Llovió en la noche, y las flores amanecieron cabizbajas, como pidiendo perdón. | It rained in the night, and the flowers all had their heads down, as if they were saying sorry. |
 | 阳台 上=en/on 种·着 两 [株/枝/朵] 番茄 ， 和 一=un/a 株 不 知道 是=es/is 什么 的 植物 。 | En el balcón hay dos matas de jitomate y una planta que nadie sabe qué es. | There are two tomato plants on the balcony, and one plant that nobody can identify. |
 | 梅花 不 怕 雪 ， 兰花 怕 我 。 | La flor del ciruelo no le teme a la nieve; la orquídea me teme a mí. | Plum blossoms aren’t afraid of snow. Orchids are afraid of me. |
+| 他 从 树 上=en/on 剪·下=abajo/down 三 枝 梅花 ， 被 梅花 的 主人 看见 了 。 | Cortó del árbol tres ramas de ciruelo en flor, y lo vio el dueño. | He cut three sprigs of plum blossom from the tree, and the owner saw him. |
 
 ## rule bearing-fruit
 

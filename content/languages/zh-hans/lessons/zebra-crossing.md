@@ -38,7 +38,7 @@ review:
 | 转移 | zhuǎn·yí | trasladar; desviar | shift; transfer | verb | 转=girar/turn 移=mover/move |
 | 摄像头 | shèxiàng·tóu | cámara (de vigilancia) | camera; webcam | noun | 摄像=filmar/film 头=cabeza/head |
 | 出入 | chū·rù | entrar y salir; discrepancia | go in and out; discrepancy | noun | 出=salir/go_out 入=entrar/enter |
-| 局 | jú | oficina pública | bureau; office | classifier |  |
+| 局 | jú | oficina pública | bureau; office | noun |  |
 | 误 | wù | perder (por tarde); error | miss; mistake | verb |  |
 | 踩 | cǎi | pisar | step on | verb |  |
 | 拾 | shí | recoger (del suelo) | pick up | verb |  |

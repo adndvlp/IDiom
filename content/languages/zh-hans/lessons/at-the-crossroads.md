@@ -109,6 +109,7 @@ Four ways to end a dilemma. 干脆 cuts straight through it; 算了 lets it go; 
 | 他 一时 生气 ， 把 手机 扔·进=dentro_de/into 了=completado/completed 河 里=en/in 。 | En un arranque de coraje, aventó el celular al río. | In a moment of anger, he threw his phone into the river. |
 | 妹妹 不 着急 ， 我 倒 急=apurarse/hurry 得 睡 不 着2=dormido/asleep 。 | Mi hermana está tranquila, y soy yo la que no puede dormir. | My sister’s not worried at all. I’m the one who can’t sleep. |
 | 外面 很 冷 ， 房间 里=en/in [倒是/要么/难免] 挺 暖和 。 | Afuera hace frío; adentro, en cambio, se está muy calientito. | It’s cold outside, but it’s actually quite warm in here. |
+| 你 说=decir/say 早 一点儿 走=irse/leave 不 堵车 ， 那 倒 也 是=es/is 。 | Dices que saliendo temprano no hay tráfico; en eso tienes razón. | You say there’s no traffic if we leave early, and you do have a point there. |
 
 ## rule hard-roads
 

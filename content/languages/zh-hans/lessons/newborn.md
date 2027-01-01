@@ -68,6 +68,7 @@ review:
 | 她 怀孕 以后 ， 丈夫 的 肚子 也 大 了=énfasis/emphasis 。 | Desde que está embarazada, también le creció la panza al marido. | Since she got pregnant, her husband’s belly has grown too. |
 | 除 雨 天 外 ， 他 每 天 跑步 ； 这里 天·天=todos_los_días/every_day 下=caer/fall 雨 。 | Salvo los días de lluvia, corre a diario. Aquí llueve a diario. | He runs every day, except on rainy days. It rains here every day. |
 | 他 最 好=bueno/good 的 主意 都 是=es/is 洗澡 的 时候 诞生 的=énfasis/emphasis ， 出来 就=entonces/then 忘·了=completado/completed 。 | Sus mejores ideas nacen en la regadera, y al salir se le olvidan. | His best ideas are born in the shower, and forgotten when he gets out. |
+| 准=futuro/to_be 爷爷 已经 准备=preparar/ready 好=listo/done 了=completado/completed 一=un/a 屋子 玩具 ， 孩子 还=todavía/still 有=hay/there_is 五 个 月=meses/months 才 出生 。 | El futuro abuelo ya llenó un cuarto de juguetes, y al niño le faltan cinco meses para nacer. | The grandfather-to-be already has a whole room full of toys ready. The baby isn’t due for another five months. |
 
 ## rule first-months
 

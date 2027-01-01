@@ -23,7 +23,7 @@ review:
 
 | text | reading | es | en | pos | parts |
 | --- | --- | --- | --- | --- | --- |
-| 小偷儿 | xiǎotōur·xiǎotōur·xiǎotōur | ladrón; ratero | thief | noun | 小=pequeño/small 偷=robar/steal 儿=(sufijo)/(suffix) |
+| 小偷儿 | xiǎo·tōur | ladrón; ratero | thief | noun | 小=(despectivo)/(petty) 偷儿=ladrón/thief |
 | 骗子 | piàn·zi | estafador; mentiroso | cheat; con artist | noun | 骗=engañar/cheat 子=(sufijo)/(suffix) |
 | 捉 | zhuō | atrapar | catch; seize | verb |  |
 | 逃跑 | táo·pǎo | fugarse; huir | run away | verb | 逃=escapar/escape 跑=correr/run |

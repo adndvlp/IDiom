@@ -41,7 +41,7 @@ review:
 | 之所以 | zhī·suǒyǐ | si… es porque | the reason why | conjunction | 之=partícula/particle 所以=por_eso/so |
 | 前者 | qián·zhě | el primero (de dos) | the former | noun | 前=antes/before 者=el_que/one |
 | 后者 | hòu·zhě | el segundo (de dos) | the latter | noun | 后=después/after 者=el_que/one |
-| 冲2 | chòng | fuerte; penetrante | strong; pungent | adjective |  |
+| 冲2 | chòng | hacia; a (alguien) | toward; at | adposition |  |
 
 ## rule it-blew-up
 
@@ -139,18 +139,18 @@ When the 公众 asks questions, 质疑 is doubting out loud. 加以 is pure offi
 
 ### es
 
-之所以 pone primero el resultado y guarda la causa para el final: suena a discurso o a artículo. 前者 y 后者 evitan repetir: «el primero… el segundo…». 冲, en cuarto tono, es un olor que pega o un carácter que embiste.
+之所以 pone primero el resultado y guarda la causa para el final: suena a discurso o a artículo. 前者 y 后者 evitan repetir: «el primero… el segundo…». 冲, en cuarto tono, apunta a la cara de alguien, como 对 pero más de la calle: 冲我笑, 冲我喊.
 
 ### en
 
-之所以 puts the result first and saves the cause for the end, which makes it sound like a speech or an article. 前者 and 后者 save repeating yourself: “the former… the latter…” In the fourth tone, 冲 is a smell that hits you, or a manner that does.
+之所以 puts the result first and saves the cause for the end, which makes it sound like a speech or an article. 前者 and 后者 save repeating yourself: “the former… the latter…” In the fourth tone, 冲 points straight at someone, like 对 but more colloquial: 冲我笑, 冲我喊.
 
 | text | es | en |
 | --- | --- | --- |
 | 我 之所以 迟到 ， 是=es/is 因为 我 忘·了=completado/completed 今天 是=es/is 星期·一 。 | Si llegué tarde, es porque se me olvidó que hoy es lunes. | The reason I’m late is that I forgot it was Monday. |
 | 猫 和 狗 都=los_dos/both 很 可爱 ， 前者 不 理 你 ， 后者 不 让 你 走=irse/leave 。 | Los gatos y los perros son adorables: los primeros te ignoran, los segundos no te dejan ir. | Cats and dogs are both lovable. The former ignore you, and the latter won’t let you leave. |
-| 电池 为什么 味道=olor/smell 这么 冲2 ？ | ¿Por qué huele tan fuerte la pila? | Why does the battery smell so strong? |
-| 他 说话 有=tiene/has 点 冲2 ， 可是 人=personas/people 不 坏=malo/bad 。 | Habla medio golpeado, pero no es mala persona. | He’s a bit blunt, but he’s not a bad guy. |
+| 别 冲2 我 喊 ， 爆炸 的 是=es/is 电池 ， 不 是=es/is 我 。 | A mí no me grite: la que explotó fue la pila, no yo. | Don’t shout at me. It was the battery that exploded, not me. |
+| 他 冲2 我 笑 了=completado/completed 笑 ， 然后 拿=tomar/take·走=lejos/away 了=completado/completed 最后=último/last 一=un/a 个 饺子 。 | Me sonrió y luego se llevó el último jiaozi. | He smiled at me, then took the last dumpling. |
 | 人=gente/people 们 [之所以/事后/接连] 喜欢 她 ， 是=es/is 因为 她 从来=nunca/never 不 说=decir/say “ 我 早=hace_mucho/long_ago 就=ya/already 说=decir/say·过 ”。 | Si la gente la quiere es porque nunca dice «te lo dije». | The reason people like her is that she never says “I told you so.” |
 | 快乐 和 安静 ， 孩子 给 你 前者 ， 睡·着2=dormido/asleep 的 孩子 给 你 后者 。 | De la alegría y la calma, un niño te da la primera; un niño dormido, la segunda. | Joy and quiet: a child gives you the former, and a sleeping child the latter. |
 
