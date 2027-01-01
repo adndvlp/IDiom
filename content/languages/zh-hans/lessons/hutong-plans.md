@@ -131,7 +131,7 @@ Con 左一个，右一个 o 你一句，我一句 las cosas llegan una tras otra
 | 我 赞同 你=tu/your 的 看法 ， 可是 不 赞同 你=tu/your 的 语气 。 | Estoy de acuerdo con lo que dices, pero no con el tono. | I agree with what you’re saying, but not with your tone. |
 | 这 部=unidad/unit 电影 从 公布 到=hasta/to 现在 一直 有=tiene/has 争议 。 | Esta película ha causado polémica desde que se anunció. | This movie has been controversial ever since it was announced. |
 | 她 [坚决/可行/配套] 不 收=aceptar/take 红包 ， 说=decir/say 谢谢 就=ya/already 够 了 。 | Se negó rotundamente a aceptar el sobre rojo: con las gracias bastaba. | She firmly refused the red envelope and said a thank-you was enough. |
-| 这 条 规定 争议 很 大 ， 最后 没有 通过 。 | La norma causó mucha polémica y al final no se aprobó. | The rule was very controversial, and in the end it didn’t pass. |
+| 这 条 规定 争议 很 大 ， 最后 没有=no/did_not 通过 。 | La norma causó mucha polémica y al final no se aprobó. | The rule was very controversial, and in the end it didn’t pass. |
 | 多数 居民 赞同 在=en/in 院子 里=en/in 种2 树 。 | La mayoría de los vecinos está a favor de plantar árboles en el patio. | Most residents are in favor of planting trees in the courtyard. |
 
 ## rule money-on-the-table

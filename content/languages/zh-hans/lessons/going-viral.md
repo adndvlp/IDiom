@@ -112,7 +112,7 @@ Watch who does what: the sick person 传染给 someone, and that person 感染�
 | 护士 用=con/with 酒精 擦 了=completado/completed 擦 伤口 ， 他 叫=gritar/shout 得 全 楼 都=todo/all 听见 了 。 | La enfermera le limpió la herida con alcohol, y el grito se oyó en todo el edificio. | The nurse wiped the cut with alcohol, and the whole building heard him yell. |
 | [血液/酒精/病毒] 检查 的 结果 明天 才 出来 。 | Los resultados del análisis de sangre salen hasta mañana. | The blood test results won’t be out until tomorrow. |
 | 医生 给=a/to 村 里=en/in 的 老人 讲 怎么 防治 高 血压 。 | El médico les explica a los ancianos del pueblo cómo prevenir y tratar la presión alta. | The doctor teaches the older villagers how to prevent and treat high blood pressure. |
-| 有=hay/there_is 人=gente/people 相信 血型 决定 性格 ， 科学=científico/scientific 家=unidad/unit 不 同意 。 | Hay quien cree que el tipo de sangre define el carácter. Los científicos no están de acuerdo. | Some people believe your blood type decides your personality. Scientists don’t agree. |
+| 有=hay/there_is 人=gente/people 相信 血型 决定 性格 ， 科学=científico/scientific 家=especialista/expert 不 同意 。 | Hay quien cree que el tipo de sangre define el carácter. Los científicos no están de acuerdo. | Some people believe your blood type decides your personality. Scientists don’t agree. |
 | 听·了=completado/completed 十 年 ， 我 对=a/to 他=su/his 的 笑话 已经 免疫 了 。 | Después de diez años, ya soy inmune a sus chistes. | After ten years, I’m immune to his jokes. |
 
 ## rule shut-it-down

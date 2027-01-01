@@ -129,7 +129,7 @@ You don’t say 精通 about yourself; it sounds boastful. 学问 is the learnin
 | --- | --- | --- |
 | 他 精通 七 种 语言 ， 在=en/at 家=casa/home 里=en/in 却 说=discutir/argue 不过 妻子 。 | Domina siete idiomas, pero en casa nunca le gana una discusión a su esposa. | He’s mastered seven languages, but at home he can’t win an argument with his wife. |
 | 洗 碗 也 有=tiene/has 学问 ， 不 信=creer/believe 你 问 我 爸爸 。 | Hasta lavar platos tiene su ciencia. Si no me crees, pregúntale a mi papá. | There’s an art even to washing dishes. Ask my dad if you don’t believe me. |
-| 她 是=es/is 一=un/a 位 杰出 的 科学=científico/scientific 家=casa/home ， 也 是=es/is 一=un/a 位 马虎 的 司机 。 | Es una científica destacada y una conductora descuidada. | She’s a distinguished scientist, and a careless driver. |
+| 她 是=es/is 一=un/a 位 杰出 的 科学=científico/scientific 家=especialista/expert ， 也 是=es/is 一=un/a 位 马虎 的 司机 。 | Es una científica destacada y una conductora descuidada. | She’s a distinguished scientist, and a careless driver. |
 | 请·谈·谈 您 获奖 的 感想 。 | Cuéntenos qué siente al recibir el premio. | Tell us how you feel about winning. |
 | ~ 奶奶 没 上=ir_a/go_to·过 学=escuela/school ， 可是 很 有=tiene/has 学问 。 | Mi abuela nunca fue a la escuela, pero sabe muchísimo. | My grandma never went to school, but she knows a great deal. |
 | 看=leer/read·完 电影 ， 老师 要求=pedir/ask_for 写 八·百 字 的 感想 ， 大家 都 后悔·了=completado/completed 。 | Después de la película, la maestra pidió ochocientos caracteres de reflexión, y todos se arrepintieron. | After the movie, the teacher asked for eight hundred characters of reflections, and everyone regretted it. |

@@ -85,7 +85,7 @@ Before you fix or 清洗 an appliance, you cut the power: 关闭电源. 备用 g
 | 楼 里=en/in 停=cortarse/go_out 电 了 ， 只有=solo/only 走廊 还=todavía/still 有=hay/there_is 备用 照明 。 | Se fue la luz en el edificio, y solo quedó la iluminación de respaldo en el corredor. | The power went out in the building, and only the corridor still had backup lighting. |
 | 我 把 备用 钥匙 放·在=en/at 一=un/a 个 安全 的 地方 ， 现在 想=recordar/remember 不 起来=al/when 是=es/is 哪儿 了 。 | Guardé la llave de repuesto en un lugar seguro, y ahora no me acuerdo dónde. | I put the spare key somewhere safe, and now I can’t remember where. |
 | 空调 每 年 夏天 以前 都 应该 清洗 一=un/a 次 。 | El aire acondicionado se debe limpiar cada año antes del verano. | The air conditioner should be cleaned once a year before summer. |
-| 台灯 不 亮=encenderse/light_up ， 检查·了=completado/completed 半天 ， 原来=resulta_que/it_turns_out 是=es/is 电源 没有=no/not 开=encender/turn_on 。 | La lámpara no prendía. La revisamos un buen rato, y es que la corriente estaba apagada. | The lamp wouldn’t light. We checked it for ages, and it turned out the power was off. |
+| 台灯 不 亮=encenderse/light_up ， 检查·了=completado/completed 半天 ， 原来=resulta_que/it_turns_out 是=es/is 电源 没有=no/did_not 开=encender/turn_on 。 | La lámpara no prendía. La revisamos un buen rato, y es que la corriente estaba apagada. | The lamp wouldn’t light. We checked it for ages, and it turned out the power was off. |
 | 手机 也 可以 用来 照明 ， 不过 电池 很 快 就=ya/already 用·完 。 | El celular también sirve para alumbrar, pero se acaba rápido la batería. | You can use your phone for light too, but the battery runs out fast. |
 
 ## rule bricks-and-walls
@@ -132,7 +132,7 @@ Before you fix or 清洗 an appliance, you cut the power: 关闭电源. 备用 g
 | 小学 老师 教 的 诗 ， 我 到=hasta/to 现在 还=todavía/still 记得 很 牢 。 | Los poemas que aprendí en la primaria los tengo todavía bien grabados. | The poems I learned in elementary school are still firmly in my memory. |
 | 糖=dulce/candy 粘·在=en/at 牙 上=en/on 了 ， 他 半天 不 能=puede/can 说话 。 | Se le pegó el dulce a los dientes y pasó un buen rato sin poder hablar. | The candy stuck to his teeth, and for a while he couldn’t say a word. |
 | 这 瓶 胶水 粘 纸 可以 ， 粘 鞋 不 行 。 | Este pegamento sirve para papel, pero no para zapatos. | This glue is fine for paper, but not for shoes. |
-| 书架 没有 放 平=nivelado/level ， 书 全都 歪 到=hasta/to 一=un/a 边 去 了 。 | El librero no quedó nivelado, y todos los libros se fueron para un lado. | The bookcase isn’t level, and all the books have leaned over to one side. |
+| 书架 没有=no/did_not 放 平=nivelado/level ， 书 全都 歪 到=hasta/to 一=un/a 边 去 了 。 | El librero no quedó nivelado, y todos los libros se fueron para un lado. | The bookcase isn’t level, and all the books have leaned over to one side. |
 | 椅子 要=ir_a/going_to 扶=sostener/hold 牢 ， 我 站2 上去 看=a_ver/see·看 。 | Sujeta bien la silla, que me voy a subir a ver. | Hold the chair steady. I’m going to stand on it and take a look. |
 
 ## rule put-your-back-into-it
