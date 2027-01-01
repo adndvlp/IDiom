@@ -223,7 +223,7 @@ Before a verb, “with no steps in between”: 直接回家. As an adjective it 
 | dawei | 我 刚 搬家 ， 什么=todo/everything 都=todo/anything 要=necesitar/need 买 。 等到 付 钱 的 时候 ， 我 才 发现 买 多 了 。 | Me acabo de mudar y me hacía falta de todo. Ya al pagar me di cuenta de que me había pasado. | I just moved, so I needed everything. It wasn’t until I paid that I realized I’d bought too much. |
 | courier | 需要 我 直接 给=para/for 您 送=entregar/deliver·到=hasta/to 家=casa/home 吗 ？ | ¿Quiere que se las lleve directo a su casa? | Would you like me to take them straight to your place? |
 | dawei | 不用 ， 谢谢 。 我 有=tiene/has 自行车 。 | No hace falta, gracias. Traigo bicicleta. | No need, thanks. I’ve got my bike. |
-| courier | 是=es/is 门口 那 辆 吗 ？ 它 刚才 自己=solo/by_itself 倒=caerse/fall_over 了 。 | ¿La que está en la entrada? Hace rato se cayó sola. | The one by the door? It just fell over all by itself. |
+| courier | 是=es/is 门口 那 辆 吗 ？ 它 刚才 自己=solo/by_itself 倒2=caerse/fall_over 了 。 | ¿La que está en la entrada? Hace rato se cayó sola. | The one by the door? It just fell over all by itself. |
 
 ## text a-courier-s-day
 
