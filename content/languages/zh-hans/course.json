@@ -257,7 +257,9 @@
         {"id": "media", "label": {"es": "Los medios", "en": "The media"},
           "lessons": ["breaking-news", "going-live", "rumors", "message-deleted"]},
         {"id": "living-together", "label": {"es": "Vivir juntos", "en": "Living together"},
-          "lessons": ["growing-old", "getting-married", "newborn", "paperwork", "in-court", "the-thief", "right-and-wrong", "zebra-crossing"]}
+          "lessons": ["growing-old", "getting-married", "newborn", "paperwork", "in-court", "the-thief", "right-and-wrong", "zebra-crossing"]},
+        {"id": "sport", "label": {"es": "El deporte", "en": "Sport"},
+          "lessons": ["on-the-podium", "the-coach", "on-the-ice", "chess-in-the-park"]}
       ]
     },
     {
@@ -322,7 +324,8 @@
     "xiaobei": {"es": "Xiaobei", "en": "Xiaobei"},
     "zhouping": {"es": "Zhou Ping", "en": "Zhou Ping"},
     "guide": {"es": "Guía", "en": "Guide"},
-    "judge": {"es": "Jueza", "en": "Judge"}
+    "judge": {"es": "Jueza", "en": "Judge"},
+    "coach": {"es": "Entrenadora", "en": "Coach"}
   },
   "retired": [
     {"id": "hello-world-overview", "groupId": "hello-world", "replacedBy": "hello"},

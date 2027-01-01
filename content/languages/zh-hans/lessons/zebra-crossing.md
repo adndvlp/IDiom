@@ -38,7 +38,7 @@ review:
 | 转移 | zhuǎn·yí | trasladar; desviar | shift; transfer | verb | 转=girar/turn 移=mover/move |
 | 摄像头 | shèxiàng·tóu | cámara (de vigilancia) | camera; webcam | noun | 摄像=filmar/film 头=cabeza/head |
 | 出入 | chū·rù | entrar y salir; discrepancia | go in and out; discrepancy | noun | 出=salir/go_out 入=entrar/enter |
-| 局 | jú | oficina pública; partida | bureau; game | classifier |  |
+| 局 | jú | oficina pública | bureau; office | classifier |  |
 | 误 | wù | perder (por tarde); error | miss; mistake | verb |  |
 | 踩 | cǎi | pisar | step on | verb |  |
 | 拾 | shí | recoger (del suelo) | pick up | verb |  |
@@ -94,18 +94,18 @@ review:
 
 ### es
 
-法规 es la ley escrita; 规范, cómo debe hacerse, aunque nadie multe. 局 es una oficina del gobierno (公安局), pero también cuenta partidas: 下一局. 出入 es entrar y salir, y cuando dos versiones no coinciden, 有出入. 转移 es mover algo de sitio, hasta la atención.
+法规 es la ley escrita; 规范, cómo debe hacerse, aunque nadie multe. 局 es una oficina del gobierno: 公安局, 交通局, 邮局. 出入 es entrar y salir, y cuando dos versiones no coinciden, 有出入. 转移 es mover algo de sitio, hasta la atención.
 
 ### en
 
-法规 is the written law; 规范 is how it ought to be done, even if nobody fines you. A 局 is a government bureau (公安局), and it counts games too: 下一局. 出入 is going in and out, and when two stories don’t match, 有出入. 转移 is moving something somewhere else, even people’s attention.
+法规 is the written law; 规范 is how it ought to be done, even if nobody fines you. A 局 is a government office: 公安局, 交通局, 邮局. 出入 is going in and out, and when two stories don’t match, 有出入. 转移 is moving something somewhere else, even people’s attention.
 
 | text | es | en |
 | --- | --- | --- |
 | 摄像头 拍 到=lograr/manage 的 “ 小偷儿 ”， 是=es/is 回来 拿=tomar/take 钥匙 的 爸爸 。 | El «ladrón» que captó la cámara era papá, que volvió por las llaves. | The “thief” on the camera was Dad, coming back for his keys. |
 | 两 个 人 讲=contar/tell 的 故事 有=tiene/has [出入/违规/秩序] ： 一=un/a 个 说=decir/say 是=es/is 狗 ， 一=un/a 个 说=decir/say 是=es/is 狼 。 | Las dos versiones no coinciden: uno dice que era un perro, y el otro, que un lobo. | The two stories don’t match. One says it was a dog, and the other says it was a wolf. |
 | 爷爷 一=en_cuanto/as_soon_as 输 就=entonces/then 转移 话题 ：“ 哎 ， 你 吃 水果 吗 ？” | En cuanto pierde, el abuelo cambia de tema: «Oye, ¿quieres fruta?». | The moment Grandpa loses, he changes the subject. “Hey, want some fruit?” |
-| 再=más/more 来=tráigame/bring_me 一 局=partida/game ！ 这 一=un/a 局=partida/game 不 算=contar_como/count ， 猫 坐=sentado/sitting·在=en/at 上面 了 。 | ¡Otra partida! Esta no cuenta, se sentó encima el gato. | One more game! That one doesn’t count. The cat was sitting on it. |
+| 他 给=para/for 交通 局 写 信 ， 要求=requisito/requirement 红灯 短 一 点 ； 交通 局 答复 ： 请 您 早 一点儿 出门 。 | Escribió a la oficina de tránsito pidiendo altos más cortos; le contestaron: «Salga más temprano». | He wrote to the traffic bureau asking for shorter red lights. The bureau replied, “Please leave home earlier.” |
 | 他 写 “ 的 地 得 ” 特别 规范 ， 写 别的 字 只2 有=hay/there_is 他 自己 认识 。 | Escribe de, de y de según la norma; las demás letras solo las entiende él. | He writes his three de’s strictly by the book. Nobody but him can read the rest. |
 | 出国 以前 先 看看 当地=del_lugar/local 法规 ： 有的 地方 ， 口 香 糖 也 是=es/is 问题=problema/problem 。 | Antes de viajar conviene leer las normas del lugar: en algunos, hasta un chicle es un problema. | Check the local laws before you go abroad. In some places even chewing gum’s a problem. |
 
