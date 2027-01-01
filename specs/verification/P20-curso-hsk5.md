@@ -120,7 +120,7 @@ Más de la mitad de las lecturas eran 得, que salía como dé, «sacar una nota
 
 Se comparó cada fila con la de `6b4616ad` sin glosas ni separadores: ninguna frase ni ninguna traducción completa cambia. Las lecciones de HSK 5 tampoco.
 
-Quedaron dos cosas anotadas. En HSK 5, 就, 好 y 说 seguían mostrando casi siempre su primer sentido; se corrigió después, en la [segunda vuelta](#segunda-vuelta-de-hsk-5). En la lección `online-shopping`, 倒 se lee dǎo en 它刚才自己倒了, pero esa lectura se enseña en HSK 5; ahí solo se corrigió la glosa.
+Quedaron dos cosas anotadas. En HSK 5, 就, 好 y 说 seguían mostrando casi siempre su primer sentido; se corrigió después, en la [segunda vuelta](#segunda-vuelta-de-hsk-5). En la lección `online-shopping`, 倒 se lee dǎo en 它刚才自己倒了, pero esa lectura se enseña en HSK 5; ahí solo se corrigió la glosa. La lectura se corrigió el 1 de enero de 2027, como explica [Dos lecturas adelantadas](#dos-lecturas-adelantadas).
 
 Ejecutadas sobre `0b6f542a`, en Linux con Node 26.13.1:
 
@@ -157,11 +157,24 @@ El segundo commit reúne 137 glosas que aparecieron al releer juntas todas las f
 
 Se comparó cada fila con la de `5aaccf60` sin glosas ni separadores: ninguna frase ni ninguna traducción completa cambia. Las lecciones de HSK 1 a HSK 4 tampoco.
 
-En `words-and-sounds`, el curso escribe xíng sobre el 行 suelto de 银行的“行”, porque la lectura háng se enseña después, en `kung-fu-master`. La glosa dice cómo se lee.
+En `words-and-sounds`, el curso escribía xíng sobre el 行 suelto de 银行的“行”, porque la lectura háng se enseña después, en `kung-fu-master`. La glosa decía cómo se lee. También se corrigió en [Dos lecturas adelantadas](#dos-lecturas-adelantadas).
 
 Los mismos comandos de la tabla anterior, ejecutados sobre `d4ddaf74`, dan el mismo resultado: 5505 archivos de contenido, 131 pruebas sin fallos y 5964 páginas en cada artefacto. El sitio para `/IDiom/` pesa 374,7 MB y la página media del curso, 46,5 KB.
 
 La ejecución de CI 53036847737, sobre `0f2a72bc`, terminó en verde, incluido el despliegue: 891 pruebas pasan, 6 se omiten y ninguna falla. Con ese commit publicado se abrieron en un navegador `night-market/scan-to-pay`, en español y en inglés, y `by-car/the-taxi-driver-s-map`, en español. En la segunda se vieron las primeras glosas de 还是 y 走 que corrige `ec4a3a86`.
+
+## Dos lecturas adelantadas
+
+El compilador rechazaba una palabra numerada antes de la lección que la presenta, así que dos frases mostraban la lectura de otra palabra que se escribe igual. Desde el commit `248d8732`, una frase puede adelantar esa palabra si la que se escribe igual ya está presentada y la frase trae la glosa en todos los idiomas. El [contrato del curso](../core/course-contract-sdd.md#frases) recoge la regla y una prueba la comprueba.
+
+| Lección | Frase | Antes | Ahora | Commit |
+| --- | --- | --- | --- | --- |
+| `online-shopping`, HSK 4 | 它刚才自己倒了 | dào | dǎo | `86d4bd2b` |
+| `words-and-sounds`, HSK 5 | 银行的“行” | xíng | háng | `f7498028` |
+
+Se compiló el curso antes y después, y se compararon sus 13 358 expresiones: solo cambian esas dos, en la lectura. La explicación del ejercicio de `words-and-sounds` toma la lectura nueva. Las glosas y las traducciones son las mismas. También se leyeron las demás frases que usan 倒 y 行, y ninguna muestra una lectura equivocada.
+
+Sobre `f7498028` pasan `content:validate`, `generate --check` con 5505 archivos, `typecheck`, las 132 pruebas y `verify:static`, con 5964 páginas en cada artefacto. La página media del curso sigue en 46,5 KB.
 
 ## Peso
 
