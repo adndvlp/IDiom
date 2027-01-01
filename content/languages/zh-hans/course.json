@@ -263,7 +263,9 @@
         {"id": "making-art", "label": {"es": "Hacer arte", "en": "Making art"},
           "lessons": ["art-show", "comic-artist", "video-games", "on-set", "learning-music", "book-club", "fairy-tales"]},
         {"id": "old-and-new", "label": {"es": "Lo viejo y lo nuevo", "en": "Old and new"},
-          "lessons": ["under-the-courtyard", "emperors", "master-and-apprentice", "village-customs", "sayings-and-dialects"]}
+          "lessons": ["under-the-courtyard", "emperors", "master-and-apprentice", "village-customs", "sayings-and-dialects"]},
+        {"id": "the-wider-world", "label": {"es": "El mundo es ancho", "en": "The wide world"},
+          "lessons": ["summit", "letters-from-the-front", "full-circle"]}
       ]
     },
     {
