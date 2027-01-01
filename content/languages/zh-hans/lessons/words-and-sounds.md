@@ -58,7 +58,7 @@ El 读音 es cómo se lee un carácter; la 发音, cómo pronuncia una persona: 
 
 | text | es | en |
 | --- | --- | --- |
-| “ 行 ” 字 有=tiene/has 两 个 [读音/用法/标题] ： 银行 的 “ 行=se_lee_háng/read_háng ” 和 自行车 的 “ 行=se_lee_xíng/read_xíng ” 。 | El carácter 行 tiene dos lecturas: la de «banco» y la de «bicicleta». | The character 行 has two readings: the one in “bank” and the one in “bicycle.” |
+| “ 行 ” 字 有=tiene/has 两 个 [读音/用法/标题] ： 银行 的 “ 行2=se_lee_háng/read_háng ” 和 自行车 的 “ 行=se_lee_xíng/read_xíng ” 。 | El carácter 行 tiene dos lecturas: la de «banco» y la de «bicicleta». | The character 行 has two readings: the one in “bank” and the one in “bicycle.” |
 | 他=su/his 的 发音 很 标准 ， 像=como/like 广播 里=en/in 的 人=personas/people 。 | Su pronunciación es muy correcta, parece locutor de radio. | His pronunciation is very standard. He sounds like someone on the radio. |
 | 奶奶 不 喜欢 写 短信 ， 每 次 都=siempre/always 给=a/to 我 发 语音=mensaje_de_voz/voice_message 。 | A mi abuela no le gusta escribir mensajes: siempre me manda audios. | My grandma doesn’t like texting. She always sends me voice messages. |
 | 学=aprender/learn 语言 ， 语音 、 词汇 和 语法 都 重要 。 | Para aprender un idioma importan los sonidos, el vocabulario y la gramática. | When learning a language, sounds, vocabulary and grammar all matter. |
