@@ -166,7 +166,9 @@ export function courseFixture() {
   const {levels: [first, ...upcoming], ...base} = course();
   const second = {id: 'one-b', label: {es: 'Nivel 1B', en: 'Level 1B'}, goal: {es: 'Practicar.', en: 'Practice.'},
     target: {words: 1, characters: 1, writing: 1}, units: [{id: 'home', label: {es: 'La casa', en: 'Home'}, lessons: ['family']}]};
-  const source = {...base, levels: [first, second, ...upcoming], retired: []};
+  const units = [{...first.units[0], lessons: ['greetings']},
+    {id: 'naming', label: {es: 'Llamarse', en: 'Names'}, lessons: ['names']}];
+  const source = {...base, levels: [{...first, units}, second, ...upcoming], retired: []};
   const local = (text) => text.replace(/^- (?:concepts|previous): .*\n/gm, '');
   const texts = new Map([...lessons({family})].map(([lesson, text]) => [lesson, local(text)]));
   const {course: compiled, groupOrder, ...records} = compileCourse(source, texts, target, id);

@@ -117,7 +117,7 @@ test('el idioma revisado en memoria obtiene nombre, ruta y búsqueda con el fluj
     const page = routes.find((route) => route.kind === 'card');
     assert.equal(page.path, mount + 'apuntes/pt/hello-world/saludo/');
     assert.ok(JSON.stringify(page).includes(translation));
-    assert.ok(JSON.parse(assets.get('navigation/search/pt.json')).length);
+    assert.ok(JSON.parse(assets.get('navigation/search/pt.json')).groups.length);
   }
   const custom = {...withLanguage(bundle), ui: {es: {'language.pt.label': 'Portugués brasileño'}, en: {}}};
   assert.equal(buildNavigation(compileContent(custom), 'es', '/').global.languages[0].label, 'Portugués brasileño');

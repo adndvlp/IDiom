@@ -209,9 +209,13 @@ export function compileContent(input: unknown, {includeFixtures = false} = {}): 
           const source = index.expressions.get(id)!;
           terms.add(source.text);
           terms.add(expression.naturalTranslation);
-          for (const reading of source.readings) terms.add(reading.value);
+          // Una frase se encuentra por su texto, su lectura entera y su traducción. Repetir cada palabra
+          // con su lectura, glosa y categoría triplicaba el índice, y esa palabra ya tiene su propia ficha.
+          const sentence = source.segments.filter(({pos}) => pos).length > 1;
+          for (const {value, segmentIds} of source.readings) if (!sentence || !segmentIds) terms.add(value);
+          if (sentence) continue;
           for (const gloss of expression.glosses) terms.add(gloss.text);
-          for (const segment of source.segments) if (segment.pos) terms.add(segment.pos);
+          for (const {pos} of source.segments) if (pos) terms.add(pos);
         }
         for (const id of card.exampleIds) {
           const example = index.exampleLocalizations.get(localKey(locale, id));

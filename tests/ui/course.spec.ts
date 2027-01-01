@@ -44,8 +44,11 @@ test('la lección muestra objetivo, fichas en orden y caracteres para escribir',
   const writing = main.getByRole('region', {name: 'Caracteres para escribir'});
   await expect(writing.getByText('你', {exact: true})).toHaveAttribute('lang', 'zh-Hant');
   const sidebar = page.getByRole('navigation', {name: 'Lecciones'});
-  await expect(sidebar.getByText('Conocerse')).toBeVisible();
+  await expect(sidebar.getByRole('button', {name: 'Conocerse'})).toHaveAttribute('aria-expanded', 'true');
   await expect(sidebar.getByRole('link', {name: 'Persona + 好'})).toBeVisible();
+  // La unidad cerrada no lleva sus lecciones en la página hasta que se abre.
+  await expect(sidebar.locator('a[href*="/names/"]')).toHaveCount(0);
+  await sidebar.getByRole('button', {name: 'Llamarse'}).click();
   await expect(sidebar.locator('a[href*="/names/"]')).toHaveCount(1);
   await sidebar.getByRole('button', {name: 'Nombres'}).click();
   await expect(sidebar.getByRole('link', {name: '叫什么'})).toBeVisible();

@@ -6,7 +6,7 @@ import {availableCardLocales, cardRoute, expressionIdsFor, isFixture, languageIn
 import type {LanguageIndex} from '../../src/domain/content/relations.mts';
 import type {CompiledOriginals} from '../../src/domain/content/generate.mts';
 import type {AudioAsset, Card, CardKey, EditorialContent, LanguageBundle} from '../../src/domain/content/types.mts';
-import type {SearchDocument} from '../../src/domain/navigation/types.mts';
+import {unpackSearch} from '../../src/domain/navigation/search.mts';
 
 export const pilotId = 'zh-hans';
 const pilotLocales = ['es', 'en'] as const;
@@ -65,7 +65,7 @@ function checkProjection(content: EditorialContent, files: ReadonlyMap<string, s
       issues.push({code: 'artifact', locale, message: `${prefix} carece del índice del piloto.`});
     }
 
-    const search = JSON.parse(navigation.assets.get(`navigation/search/${pilotId}.json`) ?? '[]') as SearchDocument[];
+    const search = unpackSearch(JSON.parse(navigation.assets.get(`navigation/search/${pilotId}.json`) ?? '{"language":[],"groups":[]}'));
     const contextual = mergeCorpus((navigation.global.languages.find(({id}) => id === pilotId)?.corpus ?? [])
       .map((shard) => unpackCorpus(JSON.parse(navigation.assets.get(corpusAsset(shard)) ?? 'null'))));
     const routes = new Map(navigation.routes.map((route) => [route.path, route]));

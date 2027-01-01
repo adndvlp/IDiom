@@ -39,24 +39,36 @@ Con HSK 4 la página media del curso pasó de 48 KB y la prueba de peso detuvo l
 | Ficha de HSK 4, media sin comprimir | 60 KB | 45 KB |
 | Ficha de HSK 3, media sin comprimir | 46 KB | 36 KB |
 
+## Índice lateral y buscador
+
+Antes de escribir HSK 6 se tomaron las dos medidas que este ADR había dejado pendientes, el 2027-01-01:
+
+- **El índice lateral lleva solo las lecciones de la unidad abierta.** Las demás unidades del nivel muestran su nombre y se despliegan al pulsarlo, sin pedir nada más al servidor. Sin JavaScript se ve la unidad abierta, y el nombre del idioma lleva al índice completo.
+- **El índice de búsqueda no repite lo que ya dice.** Una frase se guarda con su texto, su lectura entera y su traducción. Antes llevaba además cada palabra con su lectura, su glosa y su categoría, que ya están en la ficha de esa palabra. El nombre y la dirección de cada lección se escriben una vez, no en cada ficha.
+
+Medido con HSK 1 a HSK 5:
+
+| | Antes | Después |
+| --- | ---: | ---: |
+| Sitio completo | 375 MB | 272 MB |
+| Página del curso, media sin comprimir | 46,5 KB | 30,1 KB |
+| Ficha de HSK 5, media sin comprimir | 59 KB | 35 KB |
+| Índice de búsqueda en español | 4,3 MB | 2,2 MB |
+| Índice de búsqueda en español, con gzip | 1,4 MB | 0,9 MB |
+
+Buscar una palabra lleva primero a su ficha. Buscar por una glosa que no esté en la traducción ya no encuentra las frases que la usan, pero sí la palabra. La prueba de peso exige que cada lección nombre solo las de su unidad y que el índice no pase de 1,4 MB comprimido.
+
 ## Cuánto cabe
 
-Las filas sin medir suponen lo que ocupa el sitio con HSK 5: unos 63 KB por página contando todo. También suponen el ritmo de páginas de ese nivel, 1,3 por palabra entre los dos idiomas de explicación. HSK 4 tuvo casi dos, así que son estimaciones a la baja si los niveles siguientes enseñan menos palabras por ficha:
+Las filas sin medir suponen lo que ocupa el sitio con HSK 5, unos 46 KB por página contando todo, y el ritmo de páginas de ese nivel, 1,3 por palabra entre los dos idiomas de explicación. HSK 4 tuvo casi dos, así que son estimaciones a la baja si los niveles siguientes enseñan menos palabras por ficha:
 
 | Alcance | Páginas | Peso estimado |
 | --- | ---: | ---: |
-| Hasta HSK 3 | 1 916 | 120 MB, medido antes de aligerar el índice |
-| Hasta HSK 4 | 3 850 | 237 MB, medido |
-| Hasta HSK 5 | 5 964 | 375 MB, medido |
-| Hasta HSK 6 | 8 400 | 530 MB |
-| Hasta HSK 7–9 | 15 600 | 1,0 GB |
+| Hasta HSK 5 | 5 962 | 272 MB, medido |
+| Hasta HSK 6 | 8 400 | 385 MB |
+| Hasta HSK 7–9 | 15 600 | 715 MB |
 
-El curso cabe hasta HSK 6 junto con lo publicado. HSK 7–9 llega al límite de GitHub Pages, y tampoco caben varios idiomas completos en el mismo sitio.
-
-De las medidas que este ADR dejó previstas, la consulta contextual ya se compactó con HSK 5, como explica el [ADR 0008](0008-consulta-contextual-local.md#formato-compacto). Quedan dos que hay que tomar **antes de escribir HSK 6**, porque sus límites se alcanzan antes que el del sitio:
-
-- **Reducir el índice lateral a la unidad abierta.** Nombra las 82 lecciones de HSK 5, y por eso sus fichas pesan 59 KB de media. La media del curso está en 46,5 KB y el límite es 48 KB. Un nivel más como HSK 5 lo pasaría.
-- **Compactar o repartir el índice de búsqueda.** Pesa 4,3 MB por idioma de explicación, 1,4 MB comprimido, y se descarga entero la primera vez que se abre el buscador.
+El curso entero cabe en GitHub Pages. Varios idiomas completos no caben en el mismo sitio. Con HSK 7–9 el índice de búsqueda volvería a pasar de 2 MB comprimido y habrá que repartirlo por nivel.
 
 Repartir los idiomas en varios sitios queda para cuando haya un segundo curso completo.
 

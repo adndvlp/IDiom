@@ -43,7 +43,7 @@ test('las tres entregas comparten compilador y el borrador queda fuera de los í
   assert.equal(french[0].expression.text, 'É 01');
   assert.equal(russian[0].expression.text, 'Я 02');
   assert.ok(es.has('navigation/practice/fr/entry.json'));
-  assert.deepEqual(JSON.parse(en.get('navigation/search/ru.json')), []);
+  assert.deepEqual(JSON.parse(en.get('navigation/search/ru.json')).groups, []);
   assert.ok(JSON.parse(en.get('navigation/cards.json'))['ru/entry'].fallback);
   assert.ok(!es.has('navigation/search/de.json'));
   const [fr, ru, de] = content.languages;

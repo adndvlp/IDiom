@@ -30,6 +30,12 @@ export interface SearchDocument extends CardLink {
   terms: string[];
 }
 
+/** Índice de búsqueda de un idioma: nombre y dirección de cada grupo, y en cada ficha id, título, términos y alias. */
+export interface SearchShard {
+  language: [id: string, label: string];
+  groups: [label: string, path: string, cards: [id: string, title: string, terms: string[], aliases?: string[]][]][];
+}
+
 export interface NavigationIndex {
   locale: string;
   home: string;

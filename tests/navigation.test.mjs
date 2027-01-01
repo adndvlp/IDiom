@@ -1,9 +1,10 @@
 import assert from 'node:assert/strict';
 import {test} from 'node:test';
 import {buildNavigation} from '../plugins/navigation-data.mts';
-import {searchCards} from '../src/domain/navigation/search.mts';
+import {packSearch, searchCards, unpackSearch} from '../src/domain/navigation/search.mts';
 import {applyLibraryChange, parseLibraryExport} from '../src/storage/library-data.mts';
 import {fixture} from './fixtures/p01.mjs';
+import {courseFixture} from './fixtures/p16.mjs';
 import {compileContent} from '../src/domain/content/generate.mts';
 
 test('las rutas compartidas conservan el prefijo de proyecto y locale y agrupan una sola identidad', () => {
@@ -35,6 +36,28 @@ test('la búsqueda distingue coincidencia exacta, diacríticos, prefijos, aproxi
   assert.equal(searchCards(entries, 'прив')[0].key, 'fixture-ru/c');
   assert.equal(searchCards(entries, 'превет')[0].key, 'fixture-ru/c');
   assert.equal(searchCards([...entries, entries[1]], 'muestra fuerte').length, 1);
+});
+
+test('el índice compacto devuelve las mismas fichas y rechaza una dirección que no siga a su grupo', () => {
+  const rows = [['a', 'uno', ['你好'], ['alias']], ['b', 'uno', ['再见']], ['c', 'dos', ['谢谢']]].map(([id, group, terms, aliases]) => ({
+    key: `fixture-zh/${id}`, title: `Ficha ${id}`, languageId: 'fixture-zh', language: 'Mandarín', group,
+    path: `/IDiom/apuntes/fixture-zh/${group}/${id}/`, fallback: false, terms, ...(aliases ? {aliases} : {}),
+  }));
+  const packed = packSearch('fixture-zh', 'Mandarín', rows);
+  assert.equal(packed.groups.length, 2);
+  assert.deepEqual(unpackSearch(JSON.parse(JSON.stringify(packed))), rows);
+  assert.throws(() => packSearch('fixture-zh', 'Mandarín', [{...rows[0], path: '/otra/'}]), /sin su grupo/);
+});
+
+test('el índice busca una frase por su texto, lectura y traducción, y una palabra también por su glosa', () => {
+  const content = fixture();
+  content.languages.push(courseFixture());
+  const entries = JSON.parse(compileContent(content, {includeFixtures: true}).get('search/es.json'));
+  const termsOf = (id) => entries.find(({cardKey}) => cardKey === `fixture-course/${id}`).terms;
+  assert.ok(['noun', 'mamá', 'māma'].every((term) => termsOf('family-words').includes(term)));
+  const dialogue = termsOf('family-dialogue');
+  assert.ok(dialogue.includes('妈妈好！') && dialogue.includes('¡Hola, mamá!') && dialogue.includes('Māma hǎo!'));
+  assert.ok(!dialogue.includes('māma') && !dialogue.includes('noun'));
 });
 
 test('la biblioteca fusiona favoritos y visitas por clave y valida importaciones antes de aplicarlas', () => {
