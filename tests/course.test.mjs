@@ -143,6 +143,17 @@ test('dos palabras que se escriben igual conservan cada una su lectura, su glosa
   rejects('markdown', {names: twins.replace('[花2/好]', '[花2/花]')});
 });
 
+test('una lectura que se enseña después se puede adelantar si la frase trae su glosa', () => {
+  const later = names.replace('| +没 |', '| 你2 | nì | cansar | tire | verb | |\n| +没 |')
+    .replace('| ana | 我 叫=me_llamo', '| li | 我 你2 你 。 | Te canso. | I tire you. |\n| ana | 我 叫=me_llamo');
+  const early = (token) => greetings.replace('安娜 好 。 | Ana está bien. | Anna is well. |', `安娜 ${token} 。 | Ana cansa. | Anna is tiring. |`);
+  const bundle = compile(undefined, lessons({greetings: early('你2=cansa/tires'), names: later}));
+  assert.equal(byText(bundle, '安娜你。').readings[0].value, 'Ānnà nì.');
+  assert.deepEqual(localized(bundle, '安娜你。', 'en').glosses.map(({text}) => text), ['Anna', 'tires']);
+
+  for (const token of ['你2', '你2=cansa', '我=yo/I']) rejects('course/unknown', {greetings: early(token), names: later});
+});
+
 test('la cobertura cuenta las palabras que se escriben igual con sus caracteres reales', () => {
   const twins = names.replace('| +没 |', '| 花 | huā | gastar | spend | verb | |\n| 花2 | huā | flor | flower | noun | |\n| +没 |')
     .replace('| ana | 我 叫=me_llamo', '| li | 我 花 花2 。 | Gasto en flores. | I spend on flowers. |\n| ana | 我 叫=me_llamo');

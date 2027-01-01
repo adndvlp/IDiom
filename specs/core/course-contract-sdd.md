@@ -156,6 +156,7 @@ Las palabras y los signos se separan con espacios. Cada palabra toma lectura y g
 - `一·百` une las lecturas (yībǎi) y `第-一` las une con guion (dì-yī). Cada palabra conserva su columna.
 - El mandarín sigue GB/T 16159-2012: 着, 过 y 了 se unen al verbo (`去·过`, qùguo; `买·了`, mǎile), salvo el 了 que cierra la frase. Un verbo y su complemento se unen si cada uno tiene una sílaba (`听·懂`, tīngdǒng) y se separan en los demás casos (`拿 出来`, ná chūlái).
 - `[correcta/otra/otra]` marca el hueco del ejercicio. La primera opción es la que se lee en la frase.
+- Una palabra numerada se puede adelantar a la lección que la presenta si la que se escribe igual ya está presentada y la frase trae la glosa en todos los idiomas. Así, `倒2=caerse/fall_over` se lee dǎo aunque esa lectura se enseñe después.
 - `~` al principio genera un ejercicio de ordenar, con tres palabras o más. Se usa solo si la frase admite un único orden.
 
 ## 4. Reglas
@@ -164,7 +165,7 @@ Las palabras y los signos se separan con espacios. Cada palabra toma lectura y g
 | --- | --- |
 | `course/title` | Dos lecciones no comparten título en ningún idioma de explicación |
 | `course/word` | Una palabra se define en una sola lección. Una palabra numerada exige que la anterior ya esté definida |
-| `course/unknown` | Una frase solo usa palabras de su lección o de lecciones anteriores |
+| `course/unknown` | Una frase solo usa palabras de su lección o de lecciones anteriores. La única excepción es una palabra que se escribe como otra ya presentada, con su glosa en todos los idiomas |
 | `course/repeat` | Una frase de cuatro palabras o más aparece una sola vez en el curso. Una más corta puede aparecer hasta tres veces, con la misma traducción |
 | `course/unused` | Cada palabra nueva del temario aparece en al menos una frase de su lección. En un nivel completo, en al menos dos frases distintas del curso. Una palabra recogida, además, en una frase del nivel que la recoge |
 | `course/adopts` | Un nivel solo recoge palabras propias del curso, marcadas con `+` en un nivel anterior, y cada una se recoge una vez |

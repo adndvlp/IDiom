@@ -238,10 +238,13 @@ export function compileCourse(source: CourseSource, sources: ReadonlyMap<Id, str
   }
 
   function parseSentence(source: string, lesson: number, location: string) {
-    const known = (text: string) => {
+    const known = (text: string, glossed = false) => {
       const word = lexicon.get(text);
       if (!word) return reject('course/unknown', location, `${text} no está en el vocabulario del curso`);
-      if (word.lesson > lesson) reject('course/unknown', location, `${text} se presenta después, en ${lessons[word.lesson].id}`);
+      // Una palabra que se escribe como otra ya presentada se puede adelantar si la frase trae su glosa en todos los idiomas.
+      const {previous} = readKey(text);
+      const early = glossed && previous !== undefined && lexicon.get(previous)!.lesson <= lesson;
+      if (word.lesson > lesson && !early) reject('course/unknown', location, `${text} se presenta después, en ${lessons[word.lesson].id}`);
       return word;
     };
     return source.split(/\s+/).flatMap((token) => {
@@ -251,10 +254,10 @@ export function compileCourse(source: CourseSource, sources: ReadonlyMap<Id, str
         const [form, gloss = ''] = (joint === ' ' ? part : part.slice(1)).split('=');
         const [text, ...options] = form.startsWith('[') && form.endsWith(']') ? form.slice(1, -1).split('/') : [form];
         if (form.startsWith('[') && !options.length) reject('markdown', location, 'el hueco necesita al menos otra opción');
-        const word = known(text);
+        const overrides = gloss ? gloss.split('/').map(spaced) : [];
+        const word = known(text, overrides.length === locales.length && !overrides.includes(''));
         const choices = options.map((option) => known(option).text);
         if (choices.includes(word.text)) reject('markdown', location, `${text}: una opción se escribe igual que la respuesta`);
-        const overrides = gloss ? gloss.split('/').map(spaced) : [];
         if (overrides.length > locales.length) reject('markdown', location, `${text}: sobran glosas`);
         return {text: word.text, word, overrides, options: choices, joint};
       });
