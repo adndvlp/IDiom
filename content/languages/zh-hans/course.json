@@ -261,7 +261,9 @@
         {"id": "sport", "label": {"es": "El deporte", "en": "Sport"},
           "lessons": ["on-the-podium", "the-coach", "on-the-ice", "chess-in-the-park"]},
         {"id": "making-art", "label": {"es": "Hacer arte", "en": "Making art"},
-          "lessons": ["art-show", "comic-artist", "video-games", "on-set", "learning-music", "book-club", "fairy-tales"]}
+          "lessons": ["art-show", "comic-artist", "video-games", "on-set", "learning-music", "book-club", "fairy-tales"]},
+        {"id": "old-and-new", "label": {"es": "Lo viejo y lo nuevo", "en": "Old and new"},
+          "lessons": ["under-the-courtyard", "emperors", "master-and-apprentice", "village-customs", "sayings-and-dialects"]}
       ]
     },
     {
