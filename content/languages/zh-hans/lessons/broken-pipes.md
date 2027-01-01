@@ -142,11 +142,11 @@ Before you fix or 清洗 an appliance, you cut the power: 关闭电源. 备用 g
 
 ### es
 
-El sujeto de 把 no siempre actúa adrede: 一场雨把我淋病了. Una cosa puede dejar así a alguien: 这件事把她急哭了. Lo que va detrás del verbo cuenta cómo quedó.
+El sujeto de 把 no siempre actúa adrede: 一场雨把我淋病了. Una cosa puede dejar así a alguien: 这件事把她急哭了. Y a veces quien va detrás de 把 es quien lo siente: 把她急坏了, «se angustió muchísimo».
 
 ### en
 
-The subject of 把 doesn’t always act on purpose: a thing can leave someone in a certain state, as in 这件事把她急哭了. What follows the verb tells you how they ended up.
+The subject of 把 doesn’t always act on purpose: a thing can leave someone in a certain state, as in 这件事把她急哭了. And sometimes the person after 把 is the one who feels it: 把她急坏了, “she was worried sick.”
 
 | text | es | en |
 | --- | --- | --- |
@@ -158,6 +158,8 @@ The subject of 把 doesn’t always act on purpose: a thing can leave someone in
 | ~ 搬家 把 他 累 坏=muchísimo/terribly 了 。 | La mudanza lo dejó molido. | The move wore him out. |
 | 女儿 的 一=un/a 封 信 把 妈妈 感动 哭 了 。 | La carta de su hija hizo llorar a la mamá. | Her daughter’s letter moved the mother to tears. |
 | 猫 [蹲/粘/歪] 在=está/is 水 池=estanque/pond 旁边 ， 一·看=mirar/watch 就 是=es/is 一=un/a 个 下午 。 | El gato se agacha junto al estanque y se queda mirando toda la tarde. | The cat crouches by the pond and watches for a whole afternoon. |
+| 找·了=completado/completed 一=un/a 天 没 找·到=lograr/manage 人=gente/people 来 修 ， 把 房东 急=apurarse/hurry 得 吃 不 下=caber/fit 饭=comer/eat 。 | Pasó el día sin encontrar quien lo arreglara, y la casera, de la angustia, no pudo ni comer. | After a whole day with nobody to fix it, the landlady was so worried she couldn’t eat. |
+| 把 个 孩子 高兴 得 跳=saltar/jump 起来=al/when 了 ！ | ¡Al niño le dio tanto gusto que se puso a brincar! | The child was so happy he jumped up and down! |
 | 她 使劲 点头 ， 生2 怕 别人 看=ver/see 不 见=percibir/perceive 。 | Asentía con todas sus fuerzas, no fuera a ser que no la vieran. | She nodded as hard as she could, in case nobody noticed. |
 
 ## dialogue water-under-the-door
