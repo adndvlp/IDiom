@@ -42,7 +42,8 @@ review:
 | 影子 | yǐng·zi | sombra; reflejo | shadow; reflection | noun | 影=sombra/shadow 子=sufijo/suffix |
 | 转身 | zhuǎn·shēn | darse la vuelta | turn around | verb | 转=girar/turn 身=cuerpo/body |
 | 当下 | dāng·xià | el presente | the present moment | noun | 当=en/at 下=ahora/now |
-| 毫无 | háo·wú | no tener nada de | not have the slightest | noun | 毫=pelo/hair 无=no_haber/not_have |
+| 毫无 | háo·wú | no tener nada de | not have the slightest | verb | 毫=pelo/hair 无=no_haber/not_have |
+| 周平 | Zhōu·Píng | Zhou Ping | Zhou Ping | proper-noun | 周=Zhou/Zhou 平=Ping/Ping |
 
 ## rule first-sparks
 
@@ -105,7 +106,7 @@ For telling how things begin. 好感 is “I like them,” with potential. 暗�
 
 | text | es | en |
 | --- | --- | --- |
-| 他 叫=se_llama/is_called·错 了=completado/completed 女朋友 的 名字 ， 气氛 非常 尴尬 。 | Llamó a su novia por otro nombre, y el ambiente se puso incomodísimo. | He called his girlfriend by the wrong name, and things got very awkward. |
+| 他 叫=llamar/call·错 了=completado/completed 女朋友 的 名字 ， 气氛 非常 尴尬 。 | Llamó a su novia por otro nombre, y el ambiente se puso incomodísimo. | He called his girlfriend by the wrong name, and things got very awkward. |
 | 听·到=lograr/manage 这个 消息=noticia/news ， 大家 都 呆 了 。 | Al oír la noticia, todos se quedaron de una pieza. | When they heard the news, everyone was stunned. |
 | 一=una/one 个 人=personas/people 吃 火锅 ， 不 一定=necesariamente/necessarily 寂寞 。 | Comer hot pot solo no significa sentirse solo. | Eating hot pot alone doesn’t mean you’re lonely. |
 | 她 转身 走 了 ， 又 回来 拿=tomar/take 伞 。 | Dio media vuelta y se fue. Luego volvió por el paraguas. | She turned and walked away, then came back for her umbrella. |
@@ -153,7 +154,7 @@ For telling how things begin. 好感 is “I like them,” with potential. 暗�
 
 | text | es | en |
 | --- | --- | --- |
-| 今天 糟 透 了 ： 丢 了=completado/completed 钱 包=envolver/wrap ， 还 碰见 了=completado/completed 以前 的 老板=jefe/boss 。 | Hoy fue un desastre total: perdí la cartera y encima me topé con mi antiguo jefe. | Today was a total disaster. I lost my wallet and then ran into my old boss. |
+| 今天 糟 透 了 ： 丢 了=completado/completed 钱 包=bolsa/bag ， 还 碰见 了=completado/completed 以前 的 老板=jefe/boss 。 | Hoy fue un desastre total: perdí la cartera y encima me topé con mi antiguo jefe. | Today was a total disaster. I lost my wallet and then ran into my old boss. |
 | 桃·子 熟=maduro/ripe 透 了 ， 一 碰 就=entonces/then 破 。 | Los duraznos están tan maduros que se abren con tocarlos. | The peaches are so ripe they split if you touch them. |
 | 没 带 伞 ， 我=mi/my 的 鞋 湿 透 了 。 | No llevaba paraguas, y los zapatos se me empaparon. | I didn’t have an umbrella, and my shoes got soaked through. |
 | 好 你 个 李明 ， 结婚 也=ni/even 不 告诉 我 ！ | ¡Ah, qué Li Ming! ¡Te casas y ni me avisas! | Well, aren’t you something, Li Ming! Getting married and not telling me! |
@@ -168,7 +169,7 @@ For telling how things begin. 好感 is “I like them,” with potential. 暗�
 | who | text | es | en |
 | --- | --- | --- | --- |
 | mali | 好 你 个 小北 ！ 门口 等 你=tu/your 的 那 个 人=gente/people 是=es/is 谁 ？ | ¡Ah, qué Xiaobei! ¿Quién es ese que te espera en la puerta? | Well, aren’t you something, Xiaobei! Who’s that waiting for you at the gate? |
-| xiaobei | 就 是=es/is 一=un/a 个 …… 读者 。 他 叫=se_llama/is_called 周=Zhou/Zhou 平 。 | Es nada más… un lector. Se llama Zhou Ping. | He’s just… a reader. His name’s Zhou Ping. |
+| xiaobei | 就 是=es/is 一=un/a 个 …… 读者 。 他 叫=se_llama/is_called 周平 。 | Es nada más… un lector. Se llama Zhou Ping. | He’s just… a reader. His name’s Zhou Ping. |
 | mali | 读者 ？ 那=entonces/then 你 脸 红 什么 ？ | ¿Un lector? ¿Y por qué te pones roja? | A reader? Then why are you blushing? |
 | xiaobei | 我们 在=en/at 图书馆 认识 的=énfasis/emphasis 。 他 把 围巾 戴 反 了 ， 我 提醒 他 ， 他 说=decir/say ：“ 我 知道 ， 这样 别人 会=futuro/will 跟 我 说话 。” | Nos conocimos en la biblioteca. Traía la bufanda al revés; le avisé, y me dijo: «Ya lo sé, así la gente me habla». | We met at the library. He had his scarf on inside out. I told him, and he said, “I know. This way people talk to me.” |
 | mali | 哈 哈 ， 挺 幽默 。 性格 怎么样 ？ | Ja, ja, qué gracioso. ¿Y cómo es? | Ha, that’s funny. What’s he like? |
@@ -183,11 +184,11 @@ For telling how things begin. 好感 is “I like them,” with potential. 暗�
 
 | text | es | en |
 | --- | --- | --- |
-| 周=Zhou/Zhou 平 在=en/at 图书馆 整理 旧 书 。 他 不 善于 交际 ， 一=un/a 天 说=decir/say 的 句子 不 到=lograr/manage 十 个 ， 其中 八 个 是=es/is “ 请 安静 ”。 | Zhou Ping ordena libros viejos en la biblioteca. No se le da la vida social: en todo el día no dice ni diez frases, y ocho son «Silencio, por favor». | Zhou Ping sorts old books at the library. He’s no good at socializing. He doesn’t say ten sentences a day, and eight of them are “Quiet, please.” |
+| 周平 在=en/at 图书馆 整理 旧 书 。 他 不 善于 交际 ， 一=un/a 天 说=decir/say 的 句子 不 到=lograr/manage 十 个 ， 其中 八 个 是=es/is “ 请 安静 ”。 | Zhou Ping ordena libros viejos en la biblioteca. No se le da la vida social: en todo el día no dice ni diez frases, y ocho son «Silencio, por favor». | Zhou Ping sorts old books at the library. He’s no good at socializing. He doesn’t say ten sentences a day, and eight of them are “Quiet, please.” |
 | 有=hay/there_is 一=un/a 天 早上 ， 他 出门 太 急=apurarse/hurry ， 围巾 戴 反 了 。 结果=al_final/in_the_end 那 天 ， 有=hay/there_is 五 个 人=personas/people 来 提醒 他 ：“ 先生 ， 您=su/your 的 围巾 反 了=completado/completed 。” | Una mañana salió con tanta prisa que se puso la bufanda al revés. Ese día se lo hicieron notar cinco personas: «Señor, trae la bufanda al revés». | One morning he left home in such a hurry that he put his scarf on inside out. That day, five people spoke to him. “Sir, your scarf’s inside out.” |
 | 第-二=segundo/next 天 ， 他 故意 又 戴 反 了 。 | Al día siguiente se la puso al revés a propósito. | The next day, he did it on purpose. |
 | 就=así/just 这样·过 了=completado/completed 一=un/a 个 冬天 。 大 多数 人=personas/people 说=decir/say·完 就=enseguida/right_away 走 。 只2 有=hay/there_is 一=un/a 个 女孩儿 ， 说=decir/say·完 以后 没有=no/did_not 转身 ， 而=sino/but 是=es/is 问 ：“ 那 你 想=quieres/want_to 聊 什么 ？” | Así pasó todo un invierno. Casi todos se lo decían y se iban. Solo una muchacha no se dio la vuelta, sino que preguntó: «¿Y de qué quieres platicar?». | A whole winter went by like that. Most people told him and walked off. Only one girl didn’t turn away. “So what do you want to talk about?” she asked. |
-| 周=Zhou/Zhou 平 呆 住 了 。 他 准备·了=completado/completed 一=un/a 个 冬天 ， 却 没 准备 第-二=segundo/second 个 句子 。 | Zhou Ping se quedó mudo. Llevaba todo el invierno preparándose, pero no había preparado la segunda frase. | Zhou Ping was lost for words. He’d had all winter to prepare, but he hadn’t prepared a second sentence. |
+| 周平 呆 住 了 。 他 准备·了=completado/completed 一=un/a 个 冬天 ， 却 没 准备 第-二=segundo/second 个 句子 。 | Zhou Ping se quedó mudo. Llevaba todo el invierno preparándose, pero no había preparado la segunda frase. | Zhou Ping was lost for words. He’d had all winter to prepare, but he hadn’t prepared a second sentence. |
 | 尴尬 了=completado/completed 半天 ， 他 指·着 她 的 包=bolso/bag 说=decir/say ：“ 你=tu/your 的 包=bolso/bag 里=en/in 有=hay/there_is 一=un/a 只 乌龟 。” | Tras un largo silencio incómodo, señaló la mochila de ella: «En tu mochila hay una tortuga». | After a long, awkward silence, he pointed at her bag. “There’s a turtle in your bag.” |
 | “ 对=a/to ，” 她 说=decir/say ，“ 她 叫 明天 。” | «Sí —dijo ella—. Se llama Mañana». | “Yes,” she said. “Her name’s Tomorrow.” |
-| 现在 天气 暖和 了 ， 周=Zhou/Zhou 平 还=todavía/still 戴·着 围巾 。 这 次 没有=no/not 反 。 | Ya hace calor, y Zhou Ping todavía lleva la bufanda. Ahora al derecho. | It’s warm now, and Zhou Ping’s still wearing his scarf. The right way round this time. |
+| 现在 天气 暖和 了 ， 周平 还=todavía/still 戴·着 围巾 。 这 次 没有=no/not 反 。 | Ya hace calor, y Zhou Ping todavía lleva la bufanda. Ahora al derecho. | It’s warm now, and Zhou Ping’s still wearing his scarf. The right way round this time. |

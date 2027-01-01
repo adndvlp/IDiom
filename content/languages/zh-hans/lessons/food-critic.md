@@ -159,14 +159,14 @@ review:
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| coworker | 两 位 用餐 吗 ？ 请 坐=sentarse/sit 。 今天 的 鱼 特别 新鲜 。 | ¿Mesa para dos? Pasen. Hoy el pescado está fresquísimo. | Table for two? Please sit down. The fish is especially fresh today. |
+| waiter | 两 位 用餐 吗 ？ 请 坐=sentarse/sit 。 今天 的 鱼 特别 新鲜 。 | ¿Mesa para dos? Pasen. Hoy el pescado está fresquísimo. | Table for two? Please sit down. The fish is especially fresh today. |
 | xiaobei | 就=entonces/then 要=hay_que/have_to 鱼 ， 再=más/more 来=pedir/have 一=un/a 碗 豆腐 汤 。 玛丽 ， 你 为什么 拿·着 笔记本 吃 饭 ？ | El pescado, entonces, y una sopa de tofu. María, ¿por qué comes con libreta? | The fish, then, and a bowl of tofu soup. María, why do you have a notebook at dinner? |
 | mali | 我 给=para/for 一=un/a 个 美食 网站 写 评价=opinión/review 。 味道 、 口感 、 搭配 ， 每 项 十 分=puntos/points 。 | Escribo reseñas para un sitio de comida. Sabor, textura, combinación: diez puntos cada cosa. | I write reviews for a food website. Flavor, texture, pairing: ten points each. |
 | xiaobei | 那=entonces/then 你 快 写 吧 ， 我 饿 了 。 哎 呀 ， 好 烫 ！ | Pues escribe rápido, que tengo hambre. ¡Ay, quema! | Well, write fast, I’m hungry. Ow, that’s hot! |
 | mali | “ 鱼 皮 很 香=sabroso/tasty ， 肉 很 软 ， 没有=no_hay/there_isn’t 小 刺 。 九 分=puntos/points 。” | «Piel sabrosa, carne suave, sin espinitas. Nueve». | “Tasty skin, soft meat, no little bones. Nine.” |
 | xiaobei | 九 分=puntos/points ？ 哪儿 不 好=bueno/good ？ | ¿Nueve? ¿Qué le falta? | Nine? What’s wrong with it? |
 | mali | 没有=no_hay/there_isn’t 不 好=bueno/good 。 给=a/to 十 分 ， 老板 就=entonces/then 骄傲 了 。 | Nada. Pero si le pongo diez, se le sube al dueño. | Nothing. But if I give it a ten, the owner will get a big head. |
-| coworker | 老板 已经 很 骄傲 了 。 老板 就 是=es/is 我 。 | El dueño ya lo tiene muy subido. El dueño soy yo. | The owner already has a big head. I’m the owner. |
+| waiter | 老板 已经 很 骄傲 了 。 老板 就 是=es/is 我 。 | El dueño ya lo tiene muy subido. El dueño soy yo. | The owner already has a big head. I’m the owner. |
 
 ## text the-best-noodles
 

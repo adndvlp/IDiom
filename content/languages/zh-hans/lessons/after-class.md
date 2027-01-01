@@ -38,7 +38,7 @@ review:
 | 坚定 | jiān·dìng | firme; decidido | firm; steadfast | adjective | 坚=firme/firm 定=fijo/fixed |
 | 成效 | chéng·xiào | resultado; efecto | result; effect | noun | 成=logro/achievement 效=efecto/effect |
 | 工夫 | gōng·fu | tiempo; rato | time; while | noun | 工=trabajo/work 夫=sufijo/suffix |
-| 下功夫 | xià·gōng·fu | esforzarse; trabajar duro | put in effort | noun | 下=poner/put_in 功=esfuerzo/effort 夫=sufijo/suffix |
+| 下功夫 | xià·gōng·fu | esforzarse; trabajar duro | put in effort | verb | 下=poner/put_in 功=esfuerzo/effort 夫=sufijo/suffix |
 | 愁 | chóu | preocuparse | worry | verb |  |
 | 再三 | zài·sān | una y otra vez | again and again | adverb | 再=otra_vez/again 三=tres/three |
 | 进而 | jìn·ér | y de ahí; y después | and then; and in turn | conjunction | 进=avanzar/advance 而=y/and |

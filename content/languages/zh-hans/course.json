@@ -239,7 +239,15 @@
         {"id": "learning-never-ends", "label": {"es": "Aprender no termina", "en": "Never stop learning"},
           "lessons": ["choosing-a-path", "doctoral-student", "teaching-chinese", "study-methods", "after-class"]},
         {"id": "young-people", "label": {"es": "Gente joven", "en": "Young people"},
-          "lessons": ["campus-gala", "teenagers", "getting-close", "lending-a-hand"]}
+          "lessons": ["campus-gala", "teenagers", "getting-close", "lending-a-hand"]},
+        {"id": "careers", "label": {"es": "Oficios y carreras", "en": "Careers"},
+          "lessons": ["getting-hired", "performance-review", "at-the-crossroads", "nine-to-nine"]},
+        {"id": "running-a-company", "label": {"es": "Llevar una empresa", "en": "Running a company"},
+          "lessons": ["growing-business", "product-recall", "at-the-table-again", "under-pressure", "building-a-brand"]},
+        {"id": "money-moves", "label": {"es": "El dinero se mueve", "en": "Money on the move"},
+          "lessons": ["bank-loan", "stock-market", "consumer-rights", "shopping-spree", "foreign-trade", "hard-times"]},
+        {"id": "far-from-home", "label": {"es": "Lejos de casa", "en": "Far from home"},
+          "lessons": ["customs-check", "lost-in-the-hills", "holiday-traffic", "slow-boat", "tourist-trail"]}
       ]
     },
     {
@@ -301,7 +309,8 @@
     "engineer": {"es": "El ingeniero", "en": "The engineer"},
     "pupil": {"es": "Un alumno", "en": "A pupil"},
     "buyer": {"es": "La compradora", "en": "The buyer"},
-    "xiaobei": {"es": "Xiaobei", "en": "Xiaobei"}
+    "xiaobei": {"es": "Xiaobei", "en": "Xiaobei"},
+    "zhouping": {"es": "Zhou Ping", "en": "Zhou Ping"}
   },
   "retired": [
     {"id": "hello-world-overview", "groupId": "hello-world", "replacedBy": "hello"},
