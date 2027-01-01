@@ -251,7 +251,9 @@
         {"id": "this-planet", "label": {"es": "Este planeta", "en": "This planet"},
           "lessons": ["poles-and-oceans", "high-plateau", "wild-weather", "buried-treasure", "survival-instinct", "from-the-soil"]},
         {"id": "protecting-it", "label": {"es": "Cuidar lo que hay", "en": "Taking care of it"},
-          "lessons": ["fire-and-flood", "rescue-team", "clean-energy", "low-carbon-life", "river-chief"]}
+          "lessons": ["fire-and-flood", "rescue-team", "clean-energy", "low-carbon-life", "river-chief"]},
+        {"id": "curious-minds", "label": {"es": "Mentes curiosas", "en": "Curious minds"},
+          "lessons": ["space-mission", "kitchen-science", "under-the-microscope", "talking-machines", "smart-home", "bridge-builders"]}
       ]
     },
     {
