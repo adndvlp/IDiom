@@ -259,7 +259,9 @@
         {"id": "living-together", "label": {"es": "Vivir juntos", "en": "Living together"},
           "lessons": ["growing-old", "getting-married", "newborn", "paperwork", "in-court", "the-thief", "right-and-wrong", "zebra-crossing"]},
         {"id": "sport", "label": {"es": "El deporte", "en": "Sport"},
-          "lessons": ["on-the-podium", "the-coach", "on-the-ice", "chess-in-the-park"]}
+          "lessons": ["on-the-podium", "the-coach", "on-the-ice", "chess-in-the-park"]},
+        {"id": "making-art", "label": {"es": "Hacer arte", "en": "Making art"},
+          "lessons": ["art-show", "comic-artist", "video-games", "on-set", "learning-music", "book-club", "fairy-tales"]}
       ]
     },
     {
@@ -325,7 +327,8 @@
     "zhouping": {"es": "Zhou Ping", "en": "Zhou Ping"},
     "guide": {"es": "Guía", "en": "Guide"},
     "judge": {"es": "Jueza", "en": "Judge"},
-    "coach": {"es": "Entrenadora", "en": "Coach"}
+    "coach": {"es": "Entrenadora", "en": "Coach"},
+    "director": {"es": "Director", "en": "Director"}
   },
   "retired": [
     {"id": "hello-world-overview", "groupId": "hello-world", "replacedBy": "hello"},
