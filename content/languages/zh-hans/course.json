@@ -229,7 +229,10 @@
         "en": "Summarize and discuss social, economic and cultural topics in detail."
       },
       "target": {"words": 1800, "characters": 413, "writing": 150},
-      "units": []
+      "units": [
+        {"id": "courtyard-again", "label": {"es": "El patio, otra vez", "en": "Back in the courtyard"},
+          "lessons": ["new-tenant", "broken-pipes", "noisy-nights", "community-center", "hutong-plans"]}
+      ]
     },
     {
       "id": "hsk-7-9",
@@ -289,7 +292,8 @@
     "athlete": {"es": "Lin Yu", "en": "Lin Yu"},
     "engineer": {"es": "El ingeniero", "en": "The engineer"},
     "pupil": {"es": "Un alumno", "en": "A pupil"},
-    "buyer": {"es": "La compradora", "en": "The buyer"}
+    "buyer": {"es": "La compradora", "en": "The buyer"},
+    "xiaobei": {"es": "Xiaobei", "en": "Xiaobei"}
   },
   "retired": [
     {"id": "hello-world-overview", "groupId": "hello-world", "replacedBy": "hello"},
