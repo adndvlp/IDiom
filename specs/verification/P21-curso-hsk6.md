@@ -79,10 +79,34 @@ Ejecutadas el 2027-01-01 sobre `c01f6078`, en Linux con Node 26.13.1 y las depen
 | --- | --- | --- |
 | [53225609429](https://github.com/adndvlp/IDiom/actions/runs/53225609429) | `b23a811c` | No llega a las pruebas: al compilar se acaban los 4 GB de memoria que Node usa por omisión. Se canceló |
 | [53226591793](https://github.com/adndvlp/IDiom/actions/runs/53226591793) | `b543a137` | 1170 pasan, 0 fallan, 6 omitidas; el nivel entero, con más memoria para compilar |
+| [53228451936](https://github.com/adndvlp/IDiom/actions/runs/53228451936) | `a942e1ac`, en `main` | 1170 pasan, 0 fallan, 6 omitidas; sitio publicado |
 
 Las pruebas abren en 360 px las 3 436 fichas y los 297 índices de lección en español, y comprueban que nada se salga de la pantalla. En inglés no se abre cada ficha a ese ancho. Se comparó el largo de las palabras de las explicaciones, y en HSK 6 ninguna en inglés es más larga que las que ya había.
 
 Compilar el sitio llega a 5,3 GB de memoria. `npm run build` permite ahora hasta 8 GB, como explica el [ADR 0018](../adrs/0018-peso-del-sitio.md#cuánto-cabe). Ningún trabajo pasa de 17 minutos; el límite de cada uno es de 25.
+
+`npm run measure:static -- --check` solo corre en `main`. En `a942e1ac` pasó, con una mediana de LCP de 1208 ms y CLS 0. Con cinco niveles eran 1204 ms.
+
+## Revisión en el sitio publicado
+
+El 2 de enero de 2027 se abrieron en un navegador, sobre `a942e1ac`:
+
+- el índice del curso, en español y en inglés: HSK 6 sale con sus 18 unidades y 93 lecciones, y «En preparación» empieza en HSK 7–9;
+- la lección `new-tenant` y su ficha `a-room-to-rent`, con un ejercicio respondido, en español;
+- la lección `full-circle` en inglés y su diálogo `is-this-my-room` en los dos idiomas, con la consulta contextual en inglés y en ventana estrecha en español;
+- el índice lateral, que solo muestra las lecciones de la unidad abierta y despliega otra al pulsarla;
+- el buscador, en los dos idiomas, con palabras de HSK 1 y de HSK 6 en chino y una en español;
+- de los niveles anteriores, `names/names-dialogue`, `bank/bring-along` y la lección `moving-day` en español, y `age/ask-age`, `eating-out/tea-shop` y `repairs/right-away-ganjin` en inglés;
+- dos direcciones antiguas de HSK 1, `dialogues/intro-dialogue` en español y `hello-world/ask-age` en inglés, que llevan a su ficha nueva.
+
+Todo se veía con el modo oscuro. Ese navegador no tiene voces, así que el sonido no se probó. El buscador mira las fichas, no los nombres de las lecciones, igual que antes de HSK 6.
+
+En `is-this-my-room` se vieron dos descuidos, que también estaban en otras lecciones y se corrigieron en `29f25f58`:
+
+- 人 salía como «personas» o «gente» donde la frase habla de una sola, como en 一个人 o 那个人. Ahora es «persona» en 104 sitios, de HSK 3 a HSK 6.
+- Siete nombres salían con el pinyin pegado, como ZhōuPíng. Ahora llevan espacio, como Lǐ Míng: 周平, 林雨, 毕昇, 屠呦呦, 李白, 老孙 y 中华民族.
+
+Ninguna frase ni ninguna traducción completa cambia.
 
 ## Peso
 
