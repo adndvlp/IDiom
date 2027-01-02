@@ -1,6 +1,6 @@
 # IDiom — SDD de chino mandarín simplificado
 
-**ID** `zh-hans` · **Versión** 1.2 · **Fecha** 2026-12-25 · **Estado** HSK 1 a HSK 5 completos y revisados con IA ([informe de HSK 1](../verification/P16-curso-hsk1.md), [informe de HSK 2](../verification/P17-curso-hsk2.md), [informe de HSK 3](../verification/P18-curso-hsk3.md), [informe de HSK 4](../verification/P19-curso-hsk4.md), [informe de HSK 5](../verification/P20-curso-hsk5.md)).
+**ID** `zh-hans` · **Versión** 1.3 · **Fecha** 2027-01-01 · **Estado** HSK 1 a HSK 6 completos y revisados con IA ([informe de HSK 1](../verification/P16-curso-hsk1.md), [informe de HSK 2](../verification/P17-curso-hsk2.md), [informe de HSK 3](../verification/P18-curso-hsk3.md), [informe de HSK 4](../verification/P19-curso-hsk4.md), [informe de HSK 5](../verification/P20-curso-hsk5.md), [informe de HSK 6](../verification/P21-curso-hsk6.md)).
 
 Sustituye al inventario de 305 fichas por categoría gramatical de la versión 0.2, que queda en el historial de Git. El contenido sigue el [contrato del curso](../core/course-contract-sdd.md) y la [referencia HSK de 2025](../curriculum/hsk-2025.md).
 
@@ -25,7 +25,7 @@ Completar un nivel del curso no acredita el nivel ni garantiza aprobar el examen
 | HSK 3 | 500 | 32 | Resolver un viaje, un trámite o un problema cotidiano y narrar una experiencia | Relatos de un párrafo |
 | HSK 4 | 1 000 | 52 | Dar y defender opiniones sobre estudio, trabajo, salud y relaciones | Artículos adaptados |
 | HSK 5 | 1 600 | 82 | Leer prensa y seguir una charla; escribir un texto organizado | Prensa y divulgación |
-| HSK 6 | 1 800 | 60 | Resumir y discutir temas sociales, económicos y culturales con matices | Ensayo, entrevista e informe |
+| HSK 6 | 1 800 | 93 | Resumir y discutir temas sociales, económicos y culturales con matices | Ensayo, entrevista e informe |
 | HSK 7–9 | 5 600 | 140 | Leer textos académicos y literarios, traducir y exponer con precisión | Textos originales y especializados |
 
 Las cifras de palabras vienen del temario. El número de lecciones es una previsión propia. Supone unas 15 palabras por lección en los primeros niveles y hasta 40 al final, cuando muchas palabras nuevas combinan caracteres conocidos. Cada nivel detalla sus unidades aquí antes de redactarse. No se escribe un nivel sin haber cerrado el anterior.
@@ -199,7 +199,41 @@ Personajes nuevos con nombre o que salen en varias lecciones:
 
 Los demás salen por su oficio: ingeniero, encargada del vagón, operadora, compradora, los gemelos y un alumno.
 
-## 8. Base lingüística
+## 8. HSK 6
+
+Las 93 lecciones cuentan el año siguiente en el mismo patio. Al cuarto de Ali llega Xiaobei, dibujante de cómics que trabaja de noche. Un plan de obras amenaza el hutong, hasta que al cavar aparece algo antiguo y Chen Yue deja la oficina del museo por la excavación. Ella y Li Ming tienen un bebé. La empresa de los teléfonos crece, retira un modelo que se calienta y negocia con una grande. María empieza el doctorado, David se hace aprendiz del abuelo Zhang y Anna vuelve a Beijing como periodista. La mayoría de los textos no depende de ese hilo: son noticias, avisos, relatos, divulgación, informes, reseñas, cuentos e historia, que se entienden por separado. La [referencia HSK](../curriculum/hsk-2025.md#plan-de-hsk-6) dice qué palabras, caracteres, gramática y tareas del temario enseña cada una.
+
+| Unidad | Lecciones |
+| --- | --- |
+| 1 El patio, otra vez | `new-tenant`, `broken-pipes`, `noisy-nights`, `community-center`, `hutong-plans` |
+| 2 De la cocina | `home-cooking`, `food-safety`, `food-critic`, `festival-food`, `banquet-manners` |
+| 3 Cuerpo y mente | `inside-the-body`, `going-viral`, `by-the-bedside`, `letting-go`, `a-city-for-all`, `growing-bodies` |
+| 4 Aprender no termina | `choosing-a-path`, `doctoral-student`, `teaching-chinese`, `study-methods`, `after-class` |
+| 5 Gente joven | `campus-gala`, `teenagers`, `getting-close`, `lending-a-hand` |
+| 6 Oficios y carreras | `getting-hired`, `performance-review`, `at-the-crossroads`, `nine-to-nine` |
+| 7 Llevar una empresa | `growing-business`, `product-recall`, `at-the-table-again`, `under-pressure`, `building-a-brand` |
+| 8 El dinero se mueve | `bank-loan`, `stock-market`, `consumer-rights`, `shopping-spree`, `foreign-trade`, `hard-times` |
+| 9 Lejos de casa | `customs-check`, `lost-in-the-hills`, `holiday-traffic`, `slow-boat`, `tourist-trail` |
+| 10 Este planeta | `poles-and-oceans`, `high-plateau`, `wild-weather`, `buried-treasure`, `survival-instinct`, `from-the-soil` |
+| 11 Cuidar lo que hay | `fire-and-flood`, `rescue-team`, `clean-energy`, `low-carbon-life`, `river-chief` |
+| 12 Mentes curiosas | `space-mission`, `kitchen-science`, `under-the-microscope`, `talking-machines`, `smart-home`, `bridge-builders` |
+| 13 Los medios | `breaking-news`, `going-live`, `rumors`, `message-deleted` |
+| 14 Vivir juntos | `growing-old`, `getting-married`, `newborn`, `paperwork`, `in-court`, `the-thief`, `right-and-wrong`, `zebra-crossing` |
+| 15 El deporte | `on-the-podium`, `the-coach`, `on-the-ice`, `chess-in-the-park` |
+| 16 Hacer arte | `art-show`, `comic-artist`, `video-games`, `on-set`, `learning-music`, `book-club`, `fairy-tales` |
+| 17 Lo viejo y lo nuevo | `under-the-courtyard`, `emperors`, `master-and-apprentice`, `village-customs`, `sayings-and-dialects` |
+| 18 El mundo es ancho | `summit`, `letters-from-the-front`, `full-circle` |
+
+Personajes nuevos con nombre o que salen en varias lecciones:
+
+| ID | Nombre | Quién es |
+| --- | --- | --- |
+| `xiaobei` | 小北, Xiaobei | Vecina nueva, dibujante de cómics |
+| `zhouping` | 周平, Zhou Ping | Trabaja en la biblioteca; novio de Xiaobei |
+
+Los demás salen por su oficio: guía, jueza, entrenadora y director de cine.
+
+## 9. Base lingüística
 
 - Escritura morfosilábica: distinguir carácter 字, palabra 词, morfema y componente. Un carácter suele corresponder a una sílaba/morfema, pero no siempre a una palabra; 葡萄 no se glosa como dos palabras. No enseñar que todos son dibujos. Diferenciar componente gráfico, radical de índice, componente fonético y significado; no convertir caracteres tradicionales mecánicamente (发 puede corresponder a 發 o 髮).
 - Fonología: inicial, final, tono; no todas las combinaciones son posibles. Contraste de aspiración (b/p, d/t, g/k, j/q, zh/ch, z/c), no oposición española de sonoridad; distinción j/q/x frente a zh/ch/sh y z/c/s, n/ng, ü/u. Cuatro tonos léxicos y sílabas de tono neutro; el tercero no realiza siempre curva descendente-ascendente completa. Enseñar percepción, articulación y habla enlazada.
@@ -210,7 +244,7 @@ Los demás salen por su oficio: ingeniero, encargada del vagón, operadora, comp
 - Negación: 不 para numerosos estados, hábitos e intenciones; 没(有) para ausencia y eventos no realizados según contexto; distinguir 不了 de 没…了. 了 perfectivo no es pasado ni siempre culminación, 了 final marca situación nueva según contexto; 过 experiencia, 着 estado durativo, 在/正在 progresión.
 - La cortesía depende del contexto: 你好吗 puede sonar formularia; 你好 es saludo útil, no traducir todo saludo español literalmente. 您, 请, 不好意思, 麻烦, títulos y formas de tratamiento con notas de registro. No enseñar 吃了吗 como saludo universal.
 
-## 9. Convenciones de escritura
+## 10. Convenciones de escritura
 
 - Caracteres simplificados, puntuación china de ancho completo, sin espacios en el texto visible.
 - Pinyin con tonos de diccionario. 不 y 一 conservan su tono en las frases (bù, yī). Las palabras que el temario escribe con el tono cambiado se respetan: 不要 búyào, 一下 yíxià, 一点儿 yìdiǎnr. Los cambios de tono se explican en fichas propias.
@@ -219,9 +253,9 @@ Los demás salen por su oficio: ingeniero, encargada del vagón, operadora, comp
 - La traducción es la frase que se diría en esa situación, no un calco. El español usa *ustedes* y vocabulario de América; el inglés, ortografía y vocabulario de Estados Unidos.
 - 你好吗 no se usa como saludo de relleno. Aparece solo en la ficha que explica cuándo preguntarlo; los diálogos abren con lo que se diría en esa situación.
 - Una palabra se descompone en partes solo si la descomposición ayuda: 电脑, «electricidad + cerebro». No se inventan etimologías.
-- Las palabras de apoyo fuera de la lista del nivel se limitan a nombres propios y a piezas que la gramática del nivel necesita: 没, 杯, 前边, 后边, 里边, y 生 y 觉 cuando un verbo se separa. En HSK 2 se añaden 常, 留学生, 跳 y 舞 sueltos, y lo que piden sus temas: 牛肉, 好喝, 新年, 春节 y 红包. Las 17 de [HSK 3](../curriculum/hsk-2025.md#qué-no-está-entre-las-500-palabras), las 19 de [HSK 4](../curriculum/hsk-2025.md#qué-no-está-entre-las-1-000-palabras) y las dos de [HSK 5](../curriculum/hsk-2025.md#qué-no-está-entre-las-1-600-palabras) están en la referencia HSK.
+- Las palabras de apoyo fuera de la lista del nivel se limitan a nombres propios y a piezas que la gramática del nivel necesita: 没, 杯, 前边, 后边, 里边, y 生 y 觉 cuando un verbo se separa. En HSK 2 se añaden 常, 留学生, 跳 y 舞 sueltos, y lo que piden sus temas: 牛肉, 好喝, 新年, 春节 y 红包. Las 17 de [HSK 3](../curriculum/hsk-2025.md#qué-no-está-entre-las-500-palabras), las 19 de [HSK 4](../curriculum/hsk-2025.md#qué-no-está-entre-las-1-000-palabras) las dos de [HSK 5](../curriculum/hsk-2025.md#qué-no-está-entre-las-1-600-palabras) y las siete de [HSK 6](../curriculum/hsk-2025.md#qué-no-está-entre-las-1-800-palabras) están en la referencia HSK.
 
-## 10. Revisión y publicación
+## 11. Revisión y publicación
 
 Una lección pasa a `published` cuando:
 
@@ -231,7 +265,7 @@ Una lección pasa a `published` cuando:
 
 La revisión no incluye escucha ni sustituye a una persona nativa. El sitio lo declara.
 
-## 11. Derechos y fuentes
+## 12. Derechos y fuentes
 
 Traducciones, explicaciones, frases y diálogos son propios. Las obras citadas se usan para contrastar datos y no se copian. Las fuentes se registran en `content/languages/zh-hans/sources.json`:
 

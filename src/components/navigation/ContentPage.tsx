@@ -33,32 +33,33 @@ function Sidebar({language, groupId, cardKey}: {language: LanguageNavigation; gr
   const text = useNavigationText();
   const [open, setOpen] = useState(() => new Set(groupId ? [groupId] : []));
   const prefix = useId();
-  function toggle(id: string) {
-    setOpen((previous) => {
-      const next = new Set(previous);
-      if (next.has(id)) next.delete(id);
-      else next.add(id);
-      return next;
-    });
-  }
+  const toggled = (id: string) => (previous: Set<string>) => {
+    const next = new Set(previous);
+    if (!next.delete(id)) next.add(id);
+    return next;
+  };
   // A course lists the current level, or the first one with lessons, under its units.
   const levels = language.course?.levels.filter(({units}) => units.length) ?? [];
   const level = levels.find(({units}) => units.some(({lessons}) => lessons.includes(groupId ?? ''))) ?? levels[0];
   const units = level?.units ?? [{id: '', label: '', lessons: language.groups.map(({id}) => id)}];
+  const [openUnits, setOpenUnits] = useState(() =>
+    new Set([(units.find(({lessons}) => lessons.includes(groupId ?? '')) ?? units[0]).id]));
   return <aside className="idiom-sidebar">
     <nav aria-label={level ? text.course.lessons : text.groups} id="idiom-groups" tabIndex={-1}>
       <Link className="idiom-sidebar-title" to={language.path} autoAddBaseUrl={false}>
         <LanguageArt language={language}/><span>{language.label}</span>
       </Link>
+      {/* Solo la unidad abierta lleva sus lecciones en la página, o su peso crecería con las del nivel. */}
       {units.map((unit) => <div key={unit.id}>
-        {unit.label && <p className="idiom-sidebar-unit">{unit.label}</p>}
-        {language.groups.filter((group) => unit.lessons.includes(group.id)).map((group) => {
+        {unit.label && <button type="button" className="idiom-sidebar-unit" aria-expanded={openUnits.has(unit.id)}
+          onClick={() => setOpenUnits(toggled(unit.id))}>{unit.label}</button>}
+        {openUnits.has(unit.id) && language.groups.filter((group) => unit.lessons.includes(group.id)).map((group) => {
           const id = prefix + group.id;
           const expanded = open.has(group.id);
           return <div className="idiom-sidebar-group" key={group.id}>
             {/* Las flechas están en la hoja de estilos: dos por lección pesaban más que los títulos en todas las páginas. */}
             <div className="idiom-sidebar-row">
-              <button type="button" aria-expanded={expanded} aria-controls={id} onClick={() => toggle(group.id)}>{group.label}</button>
+              <button type="button" aria-expanded={expanded} aria-controls={id} onClick={() => setOpen(toggled(group.id))}>{group.label}</button>
               <Link to={group.path} autoAddBaseUrl={false} aria-label={group.label} title={group.label}/>
             </div>
             {/* Cada página de un curso lleva solo las fichas de su lección, o su peso crecería con el curso entero. */}

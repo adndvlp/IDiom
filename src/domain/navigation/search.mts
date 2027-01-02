@@ -1,4 +1,5 @@
-import type {SearchDocument} from './types.mts';
+import type {CardKey} from '../content/types.mts';
+import type {SearchDocument, SearchShard} from './types.mts';
 
 const eastAsian = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]/u;
 const clean = (value: string) => value.normalize('NFC').toLowerCase().trim().replace(/\s+/gu, ' ');
@@ -67,4 +68,24 @@ export function searchCards(entries: SearchDocument[], query: string, languageId
     if (score < (byCard.get(entry.key)?.score ?? Infinity)) byCard.set(entry.key, {...entry, score, snippet});
   }
   return Array.from(byCard.values()).sort((a, b) => a.score - b.score || (a.key < b.key ? -1 : 1)).slice(0, 30);
+}
+
+/** Cada grupo escribe una sola vez su nombre y su dirección; la de una ficha es la del grupo más su identificador. */
+export function packSearch(languageId: string, language: string, entries: SearchDocument[]): SearchShard {
+  const groups = new Map<string, SearchShard['groups'][number]>();
+  for (const {key, group, path, title, terms: words, aliases} of entries) {
+    const id = key.slice(languageId.length + 1);
+    const base = path.slice(0, -id.length - 1);
+    if (key !== `${languageId}/${id}` || path !== `${base}${id}/` || !base.endsWith('/')) throw new Error(`Dirección de búsqueda sin su grupo: ${path}`);
+    if (!groups.has(base)) groups.set(base, [group, base, []]);
+    groups.get(base)![2].push(aliases?.length ? [id, title, words, aliases] : [id, title, words]);
+  }
+  return {language: [languageId, language], groups: [...groups.values()]};
+}
+
+export function unpackSearch({language: [languageId, language], groups}: SearchShard): SearchDocument[] {
+  return groups.flatMap(([group, base, cards]) => cards.map(([id, title, words, aliases]) => ({
+    key: `${languageId}/${id}` as CardKey, title, languageId, language, group, path: `${base}${id}/`, fallback: false,
+    terms: words, ...(aliases ? {aliases} : {}),
+  })));
 }

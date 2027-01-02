@@ -199,7 +199,7 @@ No se generan ejercicios de escucha sin audio revisado.
 - La página del idioma muestra los niveles, el objetivo de cada uno, sus unidades y sus lecciones numeradas. Los niveles sin lecciones aparecen como próximos, sin enlaces.
 - La página de la lección muestra su objetivo, sus fichas y los caracteres para escribir.
 - La ficha de palabras reparte los bloques en columnas. Las de gramática, sonidos y escritura muestran título y explicación. Las de diálogo muestran el hablante de cada línea.
-- El índice lateral lista las lecciones del nivel y solo incluye las fichas de la lección abierta. Así el peso de una página no crece con el curso entero.
+- El índice lateral muestra las unidades del nivel, con las lecciones de la unidad abierta y las fichas de la lección abierta. Las otras unidades se despliegan al pulsarlas. Así el peso de una página no crece con el nivel ni con el curso.
 - Cada página lleva sus datos al lado, en `page.json`, y el JavaScript de entrada no enumera las fichas ([ADR 0018](../adrs/0018-peso-del-sitio.md)).
 - «Anterior» y «Siguiente» recorren el curso completo, también entre lecciones.
 

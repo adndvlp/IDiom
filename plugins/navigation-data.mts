@@ -3,6 +3,7 @@ import type {CompiledOriginals, LocalizedBundle, PublicRoute} from '../src/domai
 import type {CapabilityManifest, CardLink, LanguageNavigation, LocaleDestination, NavigationIndex, NavigationRoute, SearchDocument} from '../src/domain/navigation/types.mts';
 import type {TranslationRelease} from '../src/domain/translation/policy.mts';
 import {unpackCorpus} from '../src/domain/contextual/compact.mts';
+import {packSearch} from '../src/domain/navigation/search.mts';
 import {projectReading} from './reading-data.mts';
 import {corpusAsset, corpusPayload} from './contextual-data.mts';
 import type {AgendaItem, PracticeExercise} from '../src/learning/types.mts';
@@ -240,7 +241,8 @@ export function buildNavigation(files: ReadonlyMap<string, string>, locale: stri
     if (card && !card.fallback) shards.get(card.languageId)?.push({...card, terms, aliases});
   }
   const assets = new Map<string, string>([['navigation/cards.json', JSON.stringify(Object.fromEntries(cards))]]);
-  for (const [id, entries] of shards) assets.set(`navigation/search/${id}.json`, JSON.stringify(entries));
+  for (const [id, entries] of shards) assets.set(`navigation/search/${id}.json`,
+    JSON.stringify(packSearch(id, languages.get(id)!.label, entries)));
   for (const [shard, payload] of [...corpora.values()].flatMap((shards) => [...shards])) assets.set(corpusAsset(shard), payload);
   for (const [path, payload] of practiceAssets) assets.set(path, payload);
   for (const [id, entries] of agenda) assets.set(`navigation/review/${id}.json`, JSON.stringify(entries));

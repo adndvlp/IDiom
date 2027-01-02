@@ -1,7 +1,7 @@
 import {createContext, useCallback, useContext, useEffect, useId, useMemo, useRef, useState} from 'react';
 import type {KeyboardEvent, ReactNode} from 'react';
 import {useHistory, useLocation} from '@docusaurus/router';
-import {searchCards} from '../../domain/navigation/search.mts';
+import {searchCards, unpackSearch} from '../../domain/navigation/search.mts';
 import type {SearchDocument} from '../../domain/navigation/types.mts';
 import {useNavigation, useNavigationText} from './navigation';
 import {Modal, useModal} from './Modal';
@@ -65,7 +65,7 @@ export default function SearchDialog({children}: {children: ReactNode}) {
       if (stored) return stored;
       const response = await fetch(path, {signal: controller.signal});
       if (!response.ok) throw new Error('search index');
-      const entries = await response.json() as SearchDocument[];
+      const entries = unpackSearch(await response.json());
       cache.current.set(path, entries);
       return entries;
     })).then((entries) => {
