@@ -60,7 +60,7 @@ The idea factory. 创意 is the spark and 题材 is what it’s about. 新颖 me
 | text | es | en |
 | --- | --- | --- |
 | 他 的 创意 都 是=es/is 洗澡 的 时候 来 的=énfasis/emphasis ， 所以 他 一=un/a 天 洗 三 次=veces/times 。 | Las ideas siempre le llegan en la ducha, así que se baña tres veces al día. | All his ideas come to him in the shower, so he takes three a day. |
-| 新颖 的 题材 不 好=fácil/easy 找 ， 他 画·了=completado/completed 一=un/a 个 跟 闹钟 恋爱=enamorarse/fall_in_love 的 人=personas/people 。 | No es fácil dar con un tema novedoso: dibujó a un hombre enamorado de su despertador. | Original subjects are hard to find. He drew a man who falls in love with his alarm clock. |
+| 新颖 的 题材 不 好=fácil/easy 找 ， 他 画·了=completado/completed 一=un/a 个 跟 闹钟 恋爱=enamorarse/fall_in_love 的 人=persona/person 。 | No es fácil dar con un tema novedoso: dibujó a un hombre enamorado de su despertador. | Original subjects are hard to find. He drew a man who falls in love with his alarm clock. |
 | 这 条=prenda/pair 裤子 过时 了=completado/completed 二·十 年 ， 今年 又=además/also 时尚 了 。 | Este pantalón llevaba veinte años pasado de moda, y este año volvió a usarse. | These pants were out of style for twenty years. This year they’re back in. |
 | 两 个 想法 碰撞 了=completado/completed 一下 ， 出来 了=completado/completed 第-三 个 ， 更 坏 。 | Chocaron dos ideas y salió una tercera, peor. | Two ideas collided and out came a third, which was worse. |
 | 故事 是=es/is [编/染/瞧] 的 ， 眼泪 是=es/is 真 的 。 | La historia es inventada; las lágrimas son de verdad. | The story is made up. The tears are real. |
@@ -162,7 +162,7 @@ A panel is a 瞬间 with a border around it. 侧 is either side: 左侧, 右侧.
 
 | text | es | en |
 | --- | --- | --- |
-| 老 黄 画·了=completado/completed 三·十 年 漫画 ， 只2 画 一=un/a 个 小 个子 男人 。 这 个 人=personas/people 站2 在=en/at 车站 ， 等 一=un/a 辆 一直 没 来 的 公交车 。 | El viejo Huang llevaba treinta años dibujando cómics, siempre del mismo hombrecito. Estaba en una parada, esperando un autobús que nunca llegaba. | Old Huang had been drawing comics for thirty years, always about the same little man. He stood at a bus stop, waiting for a bus that never came. |
+| 老 黄 画·了=completado/completed 三·十 年 漫画 ， 只2 画 一=un/a 个 小 个子 男人 。 这 个 人=persona/person 站2 在=en/at 车站 ， 等 一=un/a 辆 一直 没 来 的 公交车 。 | El viejo Huang llevaba treinta años dibujando cómics, siempre del mismo hombrecito. Estaba en una parada, esperando un autobús que nunca llegaba. | Old Huang had been drawing comics for thirty years, always about the same little man. He stood at a bus stop, waiting for a bus that never came. |
 | 他 等 的 时候 什么=todo/everything 都=hasta/even 发生·过 ： 下雨 ， 恋爱 ， 地震 ， 有=hay/there_is 一=un/a 次 还 有=hay/there_is 人=gente/people 向=a/to 他 问 路 。 就 是=es/is 车 没 来 。 | Mientras esperaba le había pasado de todo: lluvia, amores, un terremoto, y hasta una vez alguien le preguntó por una calle. Pero el autobús, nada. | While he waited, everything had happened to him: rain, romance, an earthquake. Once somebody even asked him for directions. But no bus. |
 | 报社 说=decir/say ， 这个 题材 过时 了 ， 年底 就=entonces/then 停 吧 。 老 黄 说=decir/say·好=listo/done 。 | El periódico dijo que el tema estaba pasado de moda y que lo dejaran a fin de año. El viejo Huang dijo que sí. | The newspaper said the subject was out of date, and told him to stop at the end of the year. Old Huang said fine. |
 | 十·二 月 ， 他 收到 一=un/a 封 信 ， 信 纸 折 成 了=completado/completed 一=un/a 辆 小 车 。 | En diciembre recibió una carta. El papel venía doblado en forma de autobusito. | In December he got a letter. The paper had been folded into a little bus. |

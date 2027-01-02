@@ -261,7 +261,7 @@ They go after the number: 十岁以下, “ten and under”; 三天以上, “th
 | text | es | en |
 | --- | --- | --- |
 | 图书馆 从 早上 八 点 开=abrir/open·到=hasta/until 晚上 十 点 ， 星期·一 上午 休息 。 | La biblioteca abre de ocho de la mañana a diez de la noche; los lunes por la mañana descansa. | The library is open from eight in the morning until ten at night, and closed on Monday mornings. |
-| 每 个 人=gente/people 可以 借 十 本 以下 ， 一=un/a 个 月=mes/month 以后 必须 还2 。 | Cada persona puede llevar hasta diez libros y debe devolverlos en un mes. | Each person may borrow up to ten books and must return them after a month. |
+| 每 个 人=persona/person 可以 借 十 本 以下 ， 一=un/a 个 月=mes/month 以后 必须 还2 。 | Cada persona puede llevar hasta diez libros y debe devolverlos en un mes. | Each person may borrow up to ten books and must return them after a month. |
 | 除了 水 以外 ， 其他 吃 的=cosas/things 、 喝 的=cosas/things 都 不 可以 拿=tomar/take 进来 。 | No se permite entrar con comida ni bebida, excepto agua. | No food or drink may be brought in except water. |
 | 请 安静 。 打电话 或 聊天儿 ， 请 去 外面 。 | Guarde silencio. Para hablar por teléfono o platicar, salga. | Please be quiet. To make a call or chat, please go outside. |
 

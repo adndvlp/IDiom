@@ -206,7 +206,7 @@ It is becoming something after a process. 当 is the everyday job.
 
 | text | es | en |
 | --- | --- | --- |
-| 这个 月 干 得 好=bien/well ， 每 个 人=personas/people 都 有=tiene/has 一 千 元 [奖金/材料/目的] 。 | Este mes trabajaron bien: todos reciben un bono de mil yuanes. | Good work this month. Everyone gets a 1,000-yuan bonus. |
+| 这个 月 干 得 好=bien/well ， 每 个 人=persona/person 都 有=tiene/has 一 千 元 [奖金/材料/目的] 。 | Este mes trabajaron bien: todos reciben un bono de mil yuanes. | Good work this month. Everyone gets a 1,000-yuan bonus. |
 | 同事 们 都 羡慕 他 ： 他 家=casa/home 就 在=está/is 公司 楼 上=arriba/upstairs 。 | Todos sus compañeros lo envidian: vive justo arriba de la oficina. | His coworkers all envy him. He lives right upstairs from the office. |
 
 ## rule real-and-actual

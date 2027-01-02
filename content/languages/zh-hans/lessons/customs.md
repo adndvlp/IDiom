@@ -98,7 +98,7 @@ It means “ordinary,” nothing special, and also “usually.” In the second 
 
 | text | es | en |
 | --- | --- | --- |
-| 他 是=es/is 一=un/a 个 [平常/空2/细] 的 人=personas/people ， 做 的 事 却 不 平常 。 | Es un hombre común, pero lo que hace no es nada común. | He’s an ordinary man, but what he does is anything but. |
+| 他 是=es/is 一=un/a 个 [平常/空2/细] 的 人=persona/person ， 做 的 事 却 不 平常 。 | Es un hombre común, pero lo que hace no es nada común. | He’s an ordinary man, but what he does is anything but. |
 | 你 平常=normalmente/usually 几 点 睡觉 ？ | ¿A qué hora te duermes normalmente? | What time do you usually go to bed? |
 
 ## rule the-end-of

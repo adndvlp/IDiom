@@ -323,7 +323,7 @@ Entre el número y la medida caben 大 y 小 para exagerar: 一大口, 一小袋
 | 北方 冬天 又=además/also 长 又=además/also 冷 ， 以前 新鲜 的 菜=verdura/vegetables 很 少 ， 食物 里=en/in 就=entonces/then 要=hay_que/have_to 多=más/more 放 盐 。 | En el norte los inviernos son largos y fríos; antes había poca verdura fresca y a la comida se le ponía más sal. | Winters in the north are long and cold. Fresh vegetables used to be scarce, so people added more salt to their food. |
 | 南方 离 海 近 ， 鱼 多 ， 大家 喜欢 鲜 的 味道 ， 做 菜 时 还=además/also 放 一点儿 糖 。 | El sur está cerca del mar y hay mucho pescado; allá prefieren los sabores delicados y le ponen algo de azúcar a la comida. | The south is near the sea and has plenty of fish. People there like fresh, savory flavors and even add a little sugar when they cook. |
 | 现在 天气 和 地方 的 影响=influencia/influence 小 了 ， 想 吃 什么 都=todo/anything 能=puede/can 买·到=lograr/manage 。 | Hoy el clima y el lugar influyen menos: se consigue de todo. | Climate and place matter less these days. You can buy whatever you feel like eating. |
-| 可是 ， 每 个 人=personas/people 最 喜欢 的 ， 往往 还是=aun_así/still 小时候 家=casa/home 里=en/in 的 味道 。 | Pero lo que más nos gusta suele seguir siendo el sabor de casa cuando éramos niños. | Still, what each of us loves most is often the taste of home when we were small. |
+| 可是 ， 每 个 人=persona/person 最 喜欢 的 ， 往往 还是=aun_así/still 小时候 家=casa/home 里=en/in 的 味道 。 | Pero lo que más nos gusta suele seguir siendo el sabor de casa cuando éramos niños. | Still, what each of us loves most is often the taste of home when we were small. |
 
 ## text bitter-first
 

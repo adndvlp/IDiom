@@ -82,9 +82,9 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 搬 沙发 的 时候 ， 五 个 人=personas/people 出力 ， 一=un/a 个 人=personas/people 出=poner/set 主意 。 | Al mover el sillón, cinco ponen la fuerza y uno pone las ideas. | When we move the couch, five people put in the effort and one person puts in the ideas. |
+| 搬 沙发 的 时候 ， 五 个 人=personas/people 出力 ， 一=un/a 个 人=persona/person 出=poner/set 主意 。 | Al mover el sillón, cinco ponen la fuerza y uno pone las ideas. | When we move the couch, five people put in the effort and one person puts in the ideas. |
 | 按摩 的 人=personas/people 问 [力度/纪律/荣誉] 怎么样 ， 他 只2 说=decir/say 得 出=lograr/manage “ 啊 ”。 | La masajista le preguntó qué tal la fuerza, y él solo alcanzó a decir «¡ah!». | The masseuse asked if the pressure was all right. All he could say was “Ah!” |
-| 全 班 非常 团结 ： 一=una/one 个 人=personas/people 没 写 作业 ， 大家 都 没 写 。 | El grupo es muy unido: uno no hizo la tarea, y nadie la hizo. | The class is very united. One person didn’t do the homework, so nobody did. |
+| 全 班 非常 团结 ： 一=una/one 个 人=persona/person 没 写 作业 ， 大家 都 没 写 。 | El grupo es muy unido: uno no hizo la tarea, y nadie la hizo. | The class is very united. One person didn’t do the homework, so nobody did. |
 | 她 把 三·十 年 奉献 给=a/to 了=completado/completed 学校 ， 学校 给=a/to 了=completado/completed 她 一 支 笔 。 | Le dedicó treinta años a la escuela, y la escuela le dio una pluma. | She gave the school thirty years. The school gave her a pen. |
 | 赢 了=completado/completed 是=es/is 大家 的 [荣誉/纪律/力度] ， 输 了=completado/completed 是=es/is 我 一=un/a 个 人 的 问题=problema/problem 。 | Si ganamos, el honor es de todos; si perdemos, el problema es mío. | If we win, the honor’s everybody’s. If we lose, it’s my problem. |
 | 搬家 那 天 大家 很 团结 ： 出力 的 有=tiene/has 两 个 ， 出=poner/provide 主意 的 有=hay/there_are 八 个 。 | El día de la mudanza todos estuvimos muy unidos: dos ponían la fuerza, y ocho, las ideas. | On moving day, everybody pulled together. Two provided the muscle, and eight provided ideas. |

@@ -85,7 +85,7 @@ In the 沿海 cities, the ones on the coast, there’s a 博览会 every year, a
 | --- | --- | --- |
 | 为期 五 天=días/days 的 博览会 ， 他 迷路 了=completado/completed 三 天=días/days 。 | La exposición duraba cinco días; él estuvo perdido tres. | The expo lasted five days. He was lost for three of them. |
 | 沿海 城市 的 人=personas/people 说=decir/say ， 海 的 味道=olor/smell 就 是=es/is 家=casa/home 的 味道=olor/smell 。 | La gente de la costa dice que el olor a mar es el olor a casa. | People from the coast say the smell of the sea is the smell of home. |
-| 今年 参展 的 有=tiene/has 两·千 家=unidad/unit 企业 ， 最 小 的 只2 有=hay/there_is 一=un/a 个 人=personas/people 和 一=un/a 只 狗 。 | Este año exponen dos mil empresas; la más chica es una persona con su perro. | Two thousand companies are exhibiting this year. The smallest is one man and a dog. |
+| 今年 参展 的 有=tiene/has 两·千 家=unidad/unit 企业 ， 最 小 的 只2 有=hay/there_is 一=un/a 个 人=persona/person 和 一=un/a 只 狗 。 | Este año exponen dos mil empresas; la más chica es una persona con su perro. | Two thousand companies are exhibiting this year. The smallest is one man and a dog. |
 | 这个 计划 太 庞大 了 ， 光 目录 就=ya/already 有=hay/there_is 八·十 页 。 | El plan es gigantesco: nomás el índice tiene ochenta páginas. | The plan’s enormous. The table of contents alone runs to eighty pages. |
 | 展览 为期 三 天=días/days ， 参展 的 厂商 比 客人 多=más/more 。 | La feria dura tres días, y hay más expositores que visitantes. | The fair runs for three days, and there are more exhibitors than visitors. |
 | ~ 她 打算 去 南方 沿海 住 一=un/a 段=tramo/stretch 时间 。 | Piensa irse a vivir una temporada a la costa del sur. | She’s planning to live on the southern coast for a while. |

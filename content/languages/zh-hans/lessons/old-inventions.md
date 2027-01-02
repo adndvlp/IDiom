@@ -42,7 +42,7 @@ review:
 | 显示 | xiǎnshì | mostrar datos | show; display | verb |  |
 | 大于 | dà·yú | mayor que | greater than | verb | 大=grande/big 于=que/than |
 | 小于 | xiǎo·yú | menor que | less than | verb | 小=pequeño/small 于=que/than |
-| 毕昇 | Bì·Shēng | Bi Sheng | Bi Sheng | proper-noun |  |
+| 毕昇 | Bì Shēng | Bi Sheng | Bi Sheng | proper-noun |  |
 
 ## rule making-something-new
 

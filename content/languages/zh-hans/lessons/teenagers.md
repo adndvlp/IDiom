@@ -135,7 +135,7 @@ They mostly come in pairs: 树立榜样, set an example; 在……心目中, in 
 | 在=en/in 孩子 心目 中 ， 爸爸 什么=cualquier/any 都=todo/anything 会=sabe/can 修 。 | A los ojos de su hijo, papá sabe arreglar cualquier cosa. | In his child’s eyes, Dad can fix anything. |
 | 哥哥 要=hay_que/have_to 给=para/for 弟弟 树立 一=un/a 个 好=bueno/good 榜样 。 | El hermano mayor tiene que darle un buen ejemplo al menor. | An older brother should set a good example for the younger one. |
 | 你 怎么 看待 孩子 玩 游戏 这 件=unidad/unit 事 ？ | ¿Cómo ves que los niños jueguen videojuegos? | How do you feel about kids playing video games? |
-| 夏令营 最后=último/last 一=un/a 天 ， 没有=no_hay/there_isn’t 一=un/a 个 人=personas/people 想 回 家=casa/home 。 | El último día del campamento, nadie quería volver a casa. | On the last day of summer camp, nobody wanted to go home. |
+| 夏令营 最后=último/last 一=un/a 天 ， 没有=no_hay/there_isn’t 一=un/a 个 人=persona/person 想 回 家=casa/home 。 | El último día del campamento, nadie quería volver a casa. | On the last day of summer camp, nobody wanted to go home. |
 | 学习 是=es/is 终身 的 事 ， 考试 不 是=es/is 。 | Aprender es cosa de toda la vida; los exámenes, no. | Learning is for life. Exams aren’t. |
 | 他=su/his 的 榜样 不 是=es/is 明星 ， 是=es/is 楼 下=abajo/downstairs 修 鞋 的 师傅 。 | Su modelo no es una estrella, sino el zapatero de abajo. | His role model isn’t a celebrity. It’s the man who repairs shoes downstairs. |
 | 那 次 夏令营 让=hacer_que/make 她 认识 了=completado/completed 终身 的 朋友 。 | En aquel campamento conoció a una amiga para toda la vida. | At that summer camp she met a lifelong friend. |

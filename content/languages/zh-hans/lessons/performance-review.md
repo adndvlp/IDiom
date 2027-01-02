@@ -43,7 +43,7 @@ review:
 | 远程 | yuǎn·chéng | remoto; a distancia | remote | adjective | 远=lejos/far 程=trayecto/distance |
 | 上台 | shàng·tái | subir al escenario; asumir | go on stage; take office | verb | 上=subir/go_up 台=escenario/stage |
 | 毫不 | háo·bù | nada; en absoluto | not at all | adverb | 毫=pelo/hair 不=no/not |
-| 老孙 | Lǎo·Sūn | el viejo Sun | Old Sun | proper-noun | 老=viejo/old 孙=Sun/Sun |
+| 老孙 | Lǎo Sūn | el viejo Sun | Old Sun | proper-noun | 老=viejo/old 孙=Sun/Sun |
 
 ## rule year-end-nerves
 

@@ -245,7 +245,7 @@ The other person goes with 跟, and the relationship is 好 or 不好: 我跟她
 | text | es | en |
 | --- | --- | --- |
 | 我 跟 姐姐 [关系/认识/见面] 特别 好=bueno/good 。 | Mi hermana y yo nos llevamos muy bien. | My sister and I are very close. |
-| 你 跟 那 个 人=gente/people 是 什么 关系 ？ | ¿Qué relación tienes con esa persona? | What is your relationship with that person? |
+| 你 跟 那 个 人=persona/person 是 什么 关系 ？ | ¿Qué relación tienes con esa persona? | What is your relationship with that person? |
 
 ## dialogue looking-at-photos
 

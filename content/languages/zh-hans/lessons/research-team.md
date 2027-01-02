@@ -42,7 +42,7 @@ review:
 | 联合 | lián·hé | unirse; en conjunto | join forces; joint | verb | 联=enlazar/link 合=unir/combine |
 | 组成 | zǔ·chéng | formar; componer | make up; form | verb | 组=agrupar/group 成=formar/become |
 | 陆续 | lù·xù | uno tras otro | one after another | adverb |  |
-| 屠呦呦 | Tú·Yōu·yōu | Tu Youyou | Tu Youyou | proper-noun |  |
+| 屠呦呦 | Tú Yōuyōu | Tu Youyou | Tu Youyou | proper-noun |  |
 
 ## rule what-the-team-is-made-of
 

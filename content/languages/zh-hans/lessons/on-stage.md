@@ -274,7 +274,7 @@ After a date it’s “around”: 春节前后. Before an amount it adds everyth
 | who | text | es | en |
 | --- | --- | --- | --- |
 | dawei | 张 爷爷 ， 那 个 红色 脸 的 演员 怎么=qué/what 了=pasa/happened ？ 他 发烧 了 吗 ？ | Abuelo Zhang, ¿qué tiene ese actor de la cara roja? ¿Tiene fiebre? | Grandpa Zhang, what’s wrong with that actor with the red face? Does he have a fever? |
-| zhang | 不 是=es/is ！ 在=en/at 京剧 里=en/in ， 红色 的 脸 表示 这 个 人=personas/people 勇敢 、 诚实 。 | ¡No! En la ópera de Beijing, la cara roja indica que el personaje es valiente y honesto. | No! In Beijing opera, a red face shows that a character is brave and honest. |
+| zhang | 不 是=es/is ！ 在=en/at 京剧 里=en/in ， 红色 的 脸 表示 这 个 人=persona/person 勇敢 、 诚实 。 | ¡No! En la ópera de Beijing, la cara roja indica que el personaje es valiente y honesto. | No! In Beijing opera, a red face shows that a character is brave and honest. |
 | dawei | 那=entonces/then 白色 的 呢=ahora/now ？ | ¿Y la blanca? | What about a white one? |
 | zhang | 白色 的 往往 很 聪明 ， 可是 不 能=puedes/can 相信 。 | Los de cara blanca suelen ser muy listos, pero no hay que fiarse de ellos. | White-faced ones are usually very clever, but not to be trusted. |
 | dawei | 明白 了 。 她 只2 走·了=completado/completed 几=unos/a_few 步 ， 怎么=por_qué/how_come 就=entonces/then 说=decir/say 到=lograr/manage 家=casa/home 了 ？ | Entendido. Y ella, que solo dio unos pasos, ¿por qué dice que ya llegó a su casa? | Got it. She only took a few steps. Why does she say she’s home already? |

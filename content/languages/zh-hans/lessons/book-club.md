@@ -83,7 +83,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 他=su/his 的 小说 都 只2 有=tiene/has 开头 ， 一共 四·十 个 。 | Sus novelas solo tienen principio. Ya lleva cuarenta. | His novels are all beginnings. He has forty of them. |
-| 情节 很 简单 ： 一=un/a 个 人=personas/people 找·了=completado/completed 一=un/a 天 眼镜 ， 眼镜 在=en/in 他 头 上=en/on 。 | La trama es sencilla: un hombre pasa el día buscando sus lentes, y los lleva en la cabeza. | The plot is simple. A man spends all day looking for his glasses, and they’re on his head. |
+| 情节 很 简单 ： 一=un/a 个 人=persona/person 找·了=completado/completed 一=un/a 天 眼镜 ， 眼镜 在=en/in 他 头 上=en/on 。 | La trama es sencilla: un hombre pasa el día buscando sus lentes, y los lleva en la cabeza. | The plot is simple. A man spends all day looking for his glasses, and they’re on his head. |
 | 作者 用=con/with 三 页 描写 一=un/a 碗 面2=fideos/noodles ， 看·完 我 就=entonces/then 点2·了=completado/completed 外卖 。 | El autor dedica tres páginas a describir un plato de fideos; al terminar pedí comida a domicilio. | The author spends three pages describing a bowl of noodles. When I finished, I ordered takeout. |
 | 请 按 时间 顺序 叙述 ， 不用 从 您 出生 开始 。 | Cuéntelo en orden cronológico. No hace falta empezar por su nacimiento. | Please tell it in chronological order. You don’t need to start with your birth. |
 | 他 朗读 得 太 好 了 ， 孩子 们 五 分钟=minutos/minutes 就=ya/already 睡·着2=dormido/asleep 了 。 | Lee en voz alta tan bien que a los cinco minutos los niños ya estaban dormidos. | He reads aloud so well that the children were asleep in five minutes. |

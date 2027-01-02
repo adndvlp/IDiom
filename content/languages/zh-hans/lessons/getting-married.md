@@ -62,7 +62,7 @@ In Chinese the verb depends on who’s saying it: she 嫁给他, he 娶她. Many
 | “ 嫁·给=a/to 我 吧 ！”“ 你 先 把 碗 洗 了=completado/completed 。” | —¡Cásate conmigo! —Primero lava los platos. | “Marry me!” “Do the dishes first.” |
 | 他们 牵·着 手 走 了=completado/completed 五·十 年 ， 现在 是=es/is 怕 对方 摔 倒 。 | Llevan cincuenta años caminando de la mano; ahora es para que el otro no se caiga. | They’ve been walking hand in hand for fifty years. These days it’s so the other one won’t fall. |
 | 他们 上午 订婚 ， 下午 就=ya/already 为3 婚礼 的 颜色 吵架 。 | Se comprometieron en la mañana, y en la tarde ya estaban peleando por los colores de la boda. | They got engaged in the morning, and by the afternoon they were fighting about the colors for the wedding. |
-| 哥哥 想 娶 一=un/a 个 会=sabe/can 做饭 的 人=personas/people ， [结果/经过/原因]=al_final/in_the_end 自己 学=aprender/learn·会 了 。 | Mi hermano quería una esposa que supiera cocinar; acabó aprendiendo él. | My brother wanted to marry someone who could cook. He ended up learning himself. |
+| 哥哥 想 娶 一=un/a 个 会=sabe/can 做饭 的 人=persona/person ， [结果/经过/原因]=al_final/in_the_end 自己 学=aprender/learn·会 了 。 | Mi hermano quería una esposa que supiera cocinar; acabó aprendiendo él. | My brother wanted to marry someone who could cook. He ended up learning himself. |
 | 戒指 上=en/on 的 钻 很 小 ， 要=hay_que/have_to 戴 眼镜 才 看=ver/see 得=se_puede/able_to 见=percibir/perceive 。 | El diamante del anillo es tan chico que hay que ponerse lentes para verlo. | The diamond in the ring’s so small you need glasses to see it. |
 
 ## rule family-meeting

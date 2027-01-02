@@ -42,7 +42,7 @@ review:
 | 克服 | kèfú | superar; una dificultad | overcome | verb |  |
 | 强大 | qiáng·dà | poderoso | powerful | adjective | 强=fuerte/strong 大=grande/big |
 | 高度 | gāo·dù | altura; muy | height; highly | noun | 高=alto/high 度=grado/degree |
-| 林雨 | Lín·Yǔ | Lin Yu | Lin Yu | proper-noun |  |
+| 林雨 | Lín Yǔ | Lin Yu | Lin Yu | proper-noun |  |
 
 ## rule on-the-track
 

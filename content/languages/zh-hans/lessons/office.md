@@ -309,7 +309,7 @@ With 把 the verb can’t stand alone. How many times or how long can close it.
 | --- | --- | --- | --- |
 | boss | 这 周 有=hay/there_is 三 项 任务 ： 查 资料 、 写 文章 、 做 网站 的 图片 。 | Esta semana hay tres tareas: buscar información, escribir los artículos y hacer las imágenes del sitio. | There are three tasks this week: research, writing the articles, and making the images for the site. |
 | liming | 我 来=para/to 写 文章 ！ | ¡Yo escribo los artículos! | I’ll write the articles! |
-| coworker | 那=entonces/then 我 做 图片 。 可是 资料 那么 多 ， 一=un/a 个 人=personas/people 查 不 完 。 | Entonces yo hago las imágenes. Pero es tanta información que una sola persona no termina. | Then I’ll do the images. But there’s so much research that one person can’t finish it. |
+| coworker | 那=entonces/then 我 做 图片 。 可是 资料 那么 多 ， 一=un/a 个 人=persona/person 查 不 完 。 | Entonces yo hago las imágenes. Pero es tanta información que una sola persona no termina. | Then I’ll do the images. But there’s so much research that one person can’t finish it. |
 | boss | 你们 俩 一起 查 吧 。 星期·四 下班 以前 能=puedes/can 完成 吗 ？ | Búsquenla entre los dos. ¿Terminan antes de la salida del jueves? | Do it together, then. Can you finish by the end of the day on Thursday? |
 | liming | 完全 没 问题=problema/problem ！ 几=qué/what 点 做 什么 ， 我 都=siempre/always 写·在=en/at 计划 里=en/in 了 。 | ¡Sin ningún problema! Ya puse en el plan qué se hace a cada hora. | No problem at all! I’ve put it all in a plan, hour by hour. |
 | coworker | 李明 ， 这儿 怎么=por_qué/how_come 还=todavía/still 有=hay/there_is “ 三 点 十 分 ， 去 洗手间 ” ？ | Li Ming, ¿por qué dice aquí «3:10, ir al baño»? | Li Ming, why does it say “3:10, go to the bathroom”? |

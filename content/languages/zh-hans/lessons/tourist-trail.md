@@ -164,7 +164,7 @@ When downtown’s full, there’s always the surrounding area, the 周边, and a
 | anna | 他们 来 打卡 。 网上 说=decir/say ， 这里 是=es/is “ 花2 衣服 奶奶 的 院子 ”。 | Vienen a tomarse la foto. En internet dicen que aquí es «el patio de la abuela de la blusa de flores». | They’re here to take pictures. Online it says this is “the courtyard of the grandma in the flowered shirt.” |
 | landlord | 有=hay/there_is 什么 好看 的=uno/one ？ 墙 是=es/is 歪 的=énfasis/emphasis ， 门 是 旧 的=énfasis/emphasis 。 | ¿Y qué le ven? La pared está chueca y la puerta, vieja. | What’s there to see? The wall’s crooked and the door’s old. |
 | anna | 他们 说=decir/say ， 这 叫 “ 本地 风光 ”。 | Dicen que eso se llama «paisaje local». | They say it’s called “local scenery.” |
-| landlord | 那 个 年轻 人=gente/people 在=están/are 干 什么 ？ 怎么=por_qué/how_come 躺·在=en/at 地2=suelo/ground 上=en/on ？ | ¿Y ese muchacho qué hace? ¿Por qué está tirado en el suelo? | What’s that young man doing? Why’s he lying on the ground? |
+| landlord | 那 个 年轻 人=persona/person 在=están/are 干 什么 ？ 怎么=por_qué/how_come 躺·在=en/at 地2=suelo/ground 上=en/on ？ | ¿Y ese muchacho qué hace? ¿Por qué está tirado en el suelo? | What’s that young man doing? Why’s he lying on the ground? |
 | anna | 在=está/is 拍=fotografiar/photograph 您=su/your 家=casa/home 的 猫 。 | Está retratando a su gato. | He’s taking a picture of your cat. |
 | landlord | 猫 呢 ？ | ¿Y el gato? | And the cat? |
 | anna | 猫 在=está/is 收=cobrar/charge 小 费 。 | El gato está cobrando propinas. | The cat’s collecting tips. |

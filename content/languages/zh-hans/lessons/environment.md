@@ -78,7 +78,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 自己 带 杯子 买 咖啡 ， 又=además/also 便宜 又=además/also [环保/污染/浪费] 。 | Llevar tu propio vaso para el café es más barato y ecológico. | Bringing your own cup for coffee is cheaper and better for the environment. |
-| 环保 不 是=es/is 一=un/a 个 人=personas/people 的 事 。 | Cuidar el medio ambiente no es cosa de una sola persona. | Protecting the environment isn’t a job for just one person. |
+| 环保 不 是=es/is 一=un/a 个 人=persona/person 的 事 。 | Cuidar el medio ambiente no es cosa de una sola persona. | Protecting the environment isn’t a job for just one person. |
 | 骑 自行车 上班 是=es/is 一=un/a 种 绿色=ecológico/green 的 出行 方法 。 | Ir en bici al trabajo es una forma ecológica de moverse. | Biking to work is a green way to get around. |
 
 ## rule what-a-waste
@@ -186,7 +186,7 @@ A 用来 + verb: what A is for. With 是……的 it sounds more natural: 这是
 
 | text | es | en |
 | --- | --- | --- |
-| 一=un/a 本 好=bueno/good 书 可以 [改变/变化/变] 一=un/a 个 人=personas/people 的 一生 。 | Un buen libro puede cambiarle la vida a una persona. | A good book can change a person’s life. |
+| 一=un/a 本 好=bueno/good 书 可以 [改变/变化/变] 一=un/a 个 人=persona/person 的 一生 。 | Un buen libro puede cambiarle la vida a una persona. | A good book can change a person’s life. |
 | 他 每 次 想 改变 计划 ， 都=siempre/always 要=ir_a/going_to 先 写 一=un/a 个 新 计划 。 | Cada vez que quiere cambiar de plan, primero escribe un plan nuevo. | Every time he wants to change plans, he writes a new plan first. |
 
 ## rule short-and-formal
@@ -295,7 +295,7 @@ It is cleanliness that protects health. As an adjective: 不卫生. 打扫卫生
 
 | text | es | en |
 | --- | --- | --- |
-| 保护 地球 是=es/is 我们 每 个 人=personas/people 的 [责任/信心/理想] 。 | Proteger la Tierra es responsabilidad de cada uno de nosotros. | Protecting the Earth is everyone’s responsibility. |
+| 保护 地球 是=es/is 我们 每 个 人=persona/person 的 [责任/信心/理想] 。 | Proteger la Tierra es responsabilidad de cada uno de nosotros. | Protecting the Earth is everyone’s responsibility. |
 | 水 的 问题=problema/problem 关系=afectar/concern·到=afectar/affect 每 一=un/a 个 家庭 。 | El problema del agua afecta a todos los hogares. | The water problem affects every household. |
 
 ## dialogue bring-your-own-box

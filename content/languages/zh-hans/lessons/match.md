@@ -56,7 +56,7 @@ Between two numbers, 比 is the “to” in a score: 三比二, “three to two�
 | --- | --- | --- |
 | 现在 几=qué/what 比=a/to 几=qué/what ？ | ¿Cómo van? | What’s the score? |
 | 最后=final/final 得分=marcador/score 是=fue/was 三 [比/和/离]=a/to 二 。 | El marcador final fue de tres a dos. | The final score was three to two. |
-| 她 一=una/one 个 人=personas/people 就=ya/already 得3=anotar/score·了=completado/completed 二·十 分=puntos/points 。 | Ella sola anotó veinte puntos. | She scored twenty points all by herself. |
+| 她 一=una/one 个 人=persona/person 就=ya/already 得3=anotar/score·了=completado/completed 二·十 分=puntos/points 。 | Ella sola anotó veinte puntos. | She scored twenty points all by herself. |
 | 他 跑 得 快 ， 可是 很 少=raras_veces/rarely 得分 。 | Corre rápido, pero casi nunca anota. | He runs fast, but he rarely scores. |
 
 ## rule join-in
@@ -148,7 +148,7 @@ Games played with the hands or a racket take 打: 打网球, 打羽毛球, 打�
 | text | es | en |
 | --- | --- | --- |
 | 下午 有=hay/there_is [体育/身高/得分] 课 ， 别 忘·了=completado/completed 换 鞋 。 | En la tarde hay educación física, no olvides cambiarte los zapatos. | We have PE this afternoon. Don’t forget to change your shoes. |
-| 下=caer/fall 雨 了 ， [球场/盘子/生日] 上=en/on 一 个 人=personas/people 都=ni/even 没有=no_haber/there_is_no 。 | Está lloviendo y no hay nadie en la cancha. | It’s raining, and there’s no one on the court. |
+| 下=caer/fall 雨 了 ， [球场/盘子/生日] 上=en/on 一 个 人=persona/person 都=ni/even 没有=no_haber/there_is_no 。 | Está lloviendo y no hay nadie en la cancha. | It’s raining, and there’s no one on the court. |
 | 学校 的 体育馆 周末 也 开=abrir/open 门 。 | El gimnasio de la escuela también abre los fines de semana. | The school gym is open on weekends too. |
 
 ## rule athletes-and-stars

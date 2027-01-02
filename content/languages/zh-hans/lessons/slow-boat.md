@@ -125,7 +125,7 @@ This is how loudspeakers talk. 因 is the 因为 of announcements: 因大雾, �
 | text | es | en |
 | --- | --- | --- |
 | 他 站2 在=en/in 山 上=en/on 望 了=completado/completed 很 久 ， 在=en/at 找 自己=propio/own 家=casa/home 的 房子 。 | Se quedó un buen rato en lo alto del monte mirando a lo lejos: buscaba su casa. | He stood up on the mountain, gazing out for a long time. He was looking for his house. |
-| 我 向=a/to 一=un/a 个 人=personas/people 招手 ， 走 近 了=completado/completed 才 发现 不 认识 。 | Le hice señas a alguien y, ya de cerca, vi que no lo conocía. | I waved at someone, and only when I got closer did I realize I didn’t know them. |
+| 我 向=a/to 一=un/a 个 人=persona/person 招手 ， 走 近 了=completado/completed 才 发现 不 认识 。 | Le hice señas a alguien y, ya de cerca, vi que no lo conocía. | I waved at someone, and only when I got closer did I realize I didn’t know them. |
 | 奶奶 把 远方 的 儿子 的 照片 放·在=en/at 电视 旁边 。 | La abuela tiene junto a la tele la foto de su hijo, el que vive lejos. | Grandma keeps a photo of her son, the one far away, next to the TV. |
 | 车 开 远 了 ， 她 还=todavía/still 在=está/is [招手/抵达/延期] 。 | El coche ya iba lejos, y ella seguía diciendo adiós con la mano. | The car was a long way off, and she was still waving. |
 
@@ -146,7 +146,7 @@ This is how loudspeakers talk. 因 is the 因为 of announcements: 因大雾, �
 | --- | --- | --- |
 | 我 口袋 里=en/in 恰好 有=hay/there_is 一=un/a 把=unidad/unit 伞 ， 你 呢=énfasis/emphasis ， 恰好 没有=no_haber/there_is_no 。 | Yo casualmente traigo un paraguas; tú, casualmente, no. | I happen to have an umbrella in my pocket. You happen not to. |
 | 两 个 人=personas/people 恰好 买·了=completado/completed 同一 件 毛衣 ， 只好 轮流 穿 。 | Por casualidad los dos compraron el mismo suéter, y se lo ponen por turnos. | They happened to buy the same sweater, so they had to take turns wearing it. |
-| 剩·下=restante/left 的 饭 [恰好/只得/因] 够 一=un/a 个 人=personas/people 吃 ， 可是 有=hay/there_is 两 个 人=personas/people 。 | La comida que quedaba alcanzaba justo para uno, y éramos dos. | There was just enough food left for one person, and there were two of us. |
+| 剩·下=restante/left 的 饭 [恰好/只得/因] 够 一=un/a 个 人=persona/person 吃 ， 可是 有=hay/there_is 两 个 人=personas/people 。 | La comida que quedaba alcanzaba justo para uno, y éramos dos. | There was just enough food left for one person, and there were two of us. |
 
 ## dialogue no-plane-please
 
@@ -176,5 +176,5 @@ This is how loudspeakers talk. 因 is the 因为 of announcements: 因大雾, �
 | “ 说=decir/say 你 饿 了=completado/completed 。” 王 阿姨 马上 回答 ，“ 你 妈妈 等 的 就是=es_justo/is_just 这 一=un/a 句 。” | —Di que tienes hambre —contestó enseguida la tía Wang—. Es justo lo que tu mamá está esperando. | “Say you’re hungry,” Auntie Wang answered at once. “That’s exactly what your mother’s waiting for.” |
 | 年轻 人=gente/people 笑=reírse/laugh 了 ， 把 纸 收=guardar/put_away 了=completado/completed 起来=aparte/away 。 过2=pasar/go_by·了=completado/completed 一会儿 ， 他 又 问 ：“ 那 妈妈 第-一=primera/first 句 该 说=decir/say 什么 ？” | El joven se rio y guardó la hoja. Luego volvió a preguntar: —¿Y qué es lo primero que debe decir una mamá? | The young man laughed and put his paper away. A little later he asked, “And what’s the first thing a mother should say?” |
 | 王 阿姨 望·着 海 ， 很 久 没 说话 。 | La tía Wang se quedó mirando el mar, y tardó mucho en hablar. | Auntie Wang gazed out at the sea, and for a long time she said nothing. |
-| 第-三=tercer/third 天 早上 ， 船 抵达 港口 。 码头 上=en/on 人=gente/people 很 多=muchos/many ， 一=un/a 个 又=además/also 高 又=además/also 瘦 的 人=personas/people 正在 招手 ： 小北 早=hace_mucho/long_ago 就=ya/already 给=a/to 他 打=llamar/call·过=EXP/EXP 电话=llamada/call 了 。 | A la tercera mañana, el barco arribó al puerto. En el muelle lleno de gente, alguien alto y flaco hacía señas: Xiaobei lo había llamado desde el principio. | On the third morning the ship reached port. The dock was crowded, and a tall, thin man was waving. Xiaobei had phoned him right at the start. |
+| 第-三=tercer/third 天 早上 ， 船 抵达 港口 。 码头 上=en/on 人=gente/people 很 多=muchos/many ， 一=un/a 个 又=además/also 高 又=además/also 瘦 的 人=persona/person 正在 招手 ： 小北 早=hace_mucho/long_ago 就=ya/already 给=a/to 他 打=llamar/call·过=EXP/EXP 电话=llamada/call 了 。 | A la tercera mañana, el barco arribó al puerto. En el muelle lleno de gente, alguien alto y flaco hacía señas: Xiaobei lo había llamado desde el principio. | On the third morning the ship reached port. The dock was crowded, and a tall, thin man was waving. Xiaobei had phoned him right at the start. |
 | 王 阿姨 把 想=pensar/think·了=completado/completed 两 天=días/days 两 夜 的话 全=todo/all 忘·了=completado/completed 。 她 打开 包=bolsa/bag ， 拿=tomar/take·出=hacia_fuera/out 一=un/a 瓶 酱 ：“ 吃 饭 了 没有=o_no/or_not ？” | A la tía Wang se le olvidó todo lo que había pensado en dos días y dos noches. Abrió la bolsa y sacó un frasco de salsa: —¿Ya comiste? | Everything Auntie Wang had thought of over two days and two nights went out of her head. She opened her bag and took out a jar of sauce. “Have you eaten?” |

@@ -212,7 +212,7 @@ It is in front of a person, with or without 的: 在大家面前. For a building
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| wang | 星期·五 是=son/are 晚会 。 每 个 人=personas/people 都 要=tener_que/have_to 表演 一=un/a 个 节目 。 | El viernes es la gala. Cada uno tiene que presentar un número. | The show is on Friday. Everyone has to do an act. |
+| wang | 星期·五 是=son/are 晚会 。 每 个 人=persona/person 都 要=tener_que/have_to 表演 一=un/a 个 节目 。 | El viernes es la gala. Cada uno tiene que presentar un número. | The show is on Friday. Everyone has to do an act. |
 | anna | 我 跳舞 ， 玛丽 唱 歌 。 | Yo bailo y María canta. | I’ll dance, and María will sing. |
 | dawei | 老师 ， 我 也 想=quiero/want_to 唱 ！ | Profesora, ¡yo también quiero cantar! | Professor, I want to sing too! |
 | mali | 大卫 …… 你=tu/your 的 声音=voz/voice 很 特别=especial/special 。 | David… Tu voz es muy especial. | David… Your voice is very special. |

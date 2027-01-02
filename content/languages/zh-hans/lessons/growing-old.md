@@ -129,7 +129,7 @@ Hablar de la 死亡 cuesta; en la mesa se usan rodeos. 怀念 es acordarse con c
 | 她 不 怕 死亡=muerte/death ， 只2 怕 没 人=gente/people 知道 猫 爱=gustar/like 吃 什么 。 | No le teme a la muerte, sino a que nadie sepa qué le gusta comer al gato. | She’s not afraid of death. She’s just afraid nobody will know what the cat likes to eat. |
 | 我 怀念 外婆 的 汤 ， 也 怀念 她 说=decir/say 的 “ 再=más/more 喝 一=un/a 碗 ”。 | Extraño la sopa de mi abuela, y también su «tómate otra». | I miss my grandma’s soup. I miss her saying “Have another bowl,” too. |
 | 往后 的 日子=vida/life ， 少=menos/less 一 点 后悔 ， 多=más/more 一 点 睡觉 。 | De aquí en adelante, menos arrepentimientos y más siestas. | From now on, fewer regrets and more naps. |
-| 寂寞 不 是=es/is 一=un/a 个 人=personas/people 吃 饭 ， 是=es/is 没有=no_hay/there_isn’t 人=gente/people 问 你 吃·了=completado/completed 没有=o_no/or_not 。 | La soledad no es comer solo, es que nadie te pregunte si ya comiste. | Loneliness isn’t eating alone. It’s having nobody ask whether you’ve eaten. |
+| 寂寞 不 是=es/is 一=un/a 个 人=persona/person 吃 饭 ， 是=es/is 没有=no_hay/there_isn’t 人=gente/people 问 你 吃·了=completado/completed 没有=o_no/or_not 。 | La soledad no es comer solo, es que nadie te pregunte si ya comiste. | Loneliness isn’t eating alone. It’s having nobody ask whether you’ve eaten. |
 | 他 怀念 小时候=infancia/childhood 的 夏天 ， 其实 是=es/is 怀念 不用 上班 。 | Añora los veranos de su infancia; en realidad añora no tener que trabajar. | He’s nostalgic for his childhood summers. Really, he’s nostalgic for not having a job. |
 | ~ 天=tiempo/weather 冷 了 ， 多=más/more 添 一=un/a 件 衣服 。 | Hace frío, ponte algo más. | It’s getting cold. Put on another layer. |
 

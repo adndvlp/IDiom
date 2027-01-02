@@ -131,7 +131,7 @@ It is how someone behaves or performs in others’ eyes. It is also a verb: 表�
 
 | text | es | en |
 | --- | --- | --- |
-| 比赛 快要 开始 了 ， 我们 还=todavía/still [缺/存/背] 一=un/a 个 人=personas/people 。 | Ya va a empezar el partido y todavía nos falta uno. | The game’s about to start, and we’re still one player short. |
+| 比赛 快要 开始 了 ， 我们 还=todavía/still [缺/存/背] 一=un/a 个 人=persona/person 。 | Ya va a empezar el partido y todavía nos falta uno. | The game’s about to start, and we’re still one player short. |
 | 这 篇 文章 的 语法 没 问题=problema/problem ， 可是 缺少 新 的 想法 。 | La gramática del texto está bien, pero le faltan ideas nuevas. | The essay’s grammar is fine, but it lacks fresh ideas. |
 
 ## rule not-enough

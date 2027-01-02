@@ -207,7 +207,7 @@ You name two opposite situations, and the answer is the same: it’s this one, f
 
 | text | es | en |
 | --- | --- | --- |
-| 父亲 一=un/a 个 人=personas/people 住 。 去年 ， 我 给=para/for 他 买 了=completado/completed 一=un/a 个 会=sabe/can 说话 的 小 机器人 。 | Mi padre vive solo. El año pasado le compré un robotcito que habla. | My father lives alone. Last year I bought him a little robot that talks. |
+| 父亲 一=un/a 个 人=persona/person 住 。 去年 ， 我 给=para/for 他 买 了=completado/completed 一=un/a 个 会=sabe/can 说话 的 小 机器人 。 | Mi padre vive solo. El año pasado le compré un robotcito que habla. | My father lives alone. Last year I bought him a little robot that talks. |
 | 刚 开始=al_principio/at_first 他 很 不 高兴 ：“ 我 用不着 机器 陪 。 ” | Al principio no le hizo ninguna gracia: «No necesito que me acompañe una máquina». | He wasn’t pleased at first: “I don’t need a machine for company.” |
 | 每 天 晚上 八 点 ， 机器人 都=siempre/always 会=futuro/will 问 他 ：“ 您 今天 过2=vivir/live 得 怎么样 ？ ” 他 总是 说=decir/say ：“ 跟 昨天 一样 。 ” | Cada noche, a las ocho, el robot le pregunta: «¿Qué tal su día?». Y él siempre contesta: «Igual que ayer». | Every night at eight, the robot asks him, “How was your day?” And he always says, “Same as yesterday.” |
 | 上=pasado/last 个 月 ， 系统 更新=actualizarse/update 以后 ， 机器人 给=a/to 我 发 了=completado/completed 一=un/a 条 消息 ：“ 您=su/your 父亲 这 个 星期 问·了=completado/completed 我 六 次=veces/times ， 女儿 什么 时候 回来 。 ” | El mes pasado, tras una actualización, el robot me mandó un mensaje: «Esta semana su padre me ha preguntado seis veces cuándo vuelve su hija». | Last month, after a system update, the robot sent me a message: “This week your father has asked me six times when his daughter’s coming home.” |

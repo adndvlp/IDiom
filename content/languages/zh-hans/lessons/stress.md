@@ -327,7 +327,7 @@ The thing that fills up becomes the measure: 一屋子人, 一脸汗. It means �
 | 老师 ， 您 好 ！ 我 今年 十·七 岁 ， 明年 要=ir_a/going_to 考 大学 。 | Hola, maestra. Tengo diecisiete años y el año que viene presento el examen para la universidad. | Dear teacher, I’m seventeen, and next year I’ll take the college entrance exam. |
 | 妈妈 每 天 问 我 作业 ， 爸爸 每 天 问 我 分数 ， 我 烦 死=a_morir/to_death 了 。 | Mi mamá me pregunta a diario por la tarea y mi papá por las calificaciones, y ya estoy harta. | Every day Mom asks about my homework and Dad asks about my grades. I’m so fed up. |
 | 周末 我 想 轻松 一下 ， 他们 就=entonces/then 说=decir/say ： “ 你 还=todavía/still 有=tiene/has 空 玩=divertirse/have_fun ？ ” | Si el fin de semana quiero descansar un poco, me dicen: «¿Y te sobra tiempo para jugar?». | When I want to take it easy on the weekend, they say, “You have time to play?” |
-| 我 不 讨厌 学习 ， 也 不 觉得 上课 无聊 。 可是 没有=no_haber/there_is_no 一=un/a 个 人=personas/people 问 我 ： “ 你 今天 心情 怎么样 ？ ” | No detesto estudiar ni me aburren las clases. Pero nadie me pregunta: «¿Cómo te sientes hoy?». | I don’t hate studying, and I don’t find class boring. But no one ever asks me, “How are you feeling today?” |
+| 我 不 讨厌 学习 ， 也 不 觉得 上课 无聊 。 可是 没有=no_haber/there_is_no 一=un/a 个 人=persona/person 问 我 ： “ 你 今天 心情 怎么样 ？ ” | No detesto estudiar ni me aburren las clases. Pero nadie me pregunta: «¿Cómo te sientes hoy?». | I don’t hate studying, and I don’t find class boring. But no one ever asks me, “How are you feeling today?” |
 | 我 应该 怎么 跟 他们 说=decir/say ？ | ¿Cómo se lo digo? | How should I tell them? |
 
 ## text the-answer

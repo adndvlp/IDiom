@@ -64,7 +64,7 @@ review:
 | 在=en/in 一=un/a 个 有=tiene/has 两·千·万 人=personas/people 的 城市 ， 也 会=futuro/will 感到 孤独 。 | Uno también se siente solo en una ciudad de veinte millones. | You can feel lonely even in a city of twenty million. |
 | 失眠 困扰 了=completado/completed 他 好=bastantes/quite_a 几=unos/a_few 年=años/years 。 | El insomnio lo agobió durante varios años. | He was troubled by insomnia for years. |
 | 看=parecer/seem 起来=al_parecer/seem 很 坚强 的 人=personas/people ， 有=algunas/some·时候 最 脆弱 。 | A veces los que parecen más fuertes son los más frágiles. | Sometimes the people who seem strongest are the most vulnerable. |
-| 他 一=un/a 个 人=personas/people 旅行 ， 可是 一点儿=nada/at_all 也=ni/even 不 孤独 。 | Viaja solo, pero no se siente nada solo. | He travels alone, but he isn’t lonely at all. |
+| 他 一=un/a 个 人=persona/person 旅行 ， 可是 一点儿=nada/at_all 也=ni/even 不 孤独 。 | Viaja solo, pero no se siente nada solo. | He travels alone, but he isn’t lonely at all. |
 | 有=hay/there_is 什么 事情 困扰=preocupar/bother·着 你 吗 ？ | ¿Hay algo que te preocupe? | Is something bothering you? |
 | 手机 没=no_tener/not_have 电 的 时候 ， 我 比 手机 还=aún_más/even [焦虑/孤独/弯曲] 。 | Cuando el celular se queda sin pila, me pongo más ansioso que él. | When my phone dies, I’m the one who panics. |
 
@@ -87,7 +87,7 @@ review:
 | 预防 自杀 的 电话=llamada/call ， 一=un/a 天 二·十·四 小时 都=siempre/always 有=hay/there_is 人=gente/people 接=contestar/answer 。 | En la línea de prevención del suicidio contestan las veinticuatro horas. | The suicide prevention line is answered twenty-four hours a day. |
 | 孩子 跑·到=hasta/to 奶奶 跟前 ， 小 声=voz/voice 说=decir/say·了=completado/completed 一=un/a 个 秘密 。 | El niño corrió junto a su abuela y le contó un secreto al oído. | The child ran up to Grandma and whispered a secret. |
 | 请 先 做 一=un/a 个 简单 的 自我 介绍 。 | Primero preséntese brevemente, por favor. | Please start with a brief introduction. |
-| 如果 有=hay/there_is 人=gente/people 说=decir/say 想=pensar_en/think_about 自杀 ， 别 让=pide_que/asks 他 一=un/a 个 人=personas/people 待·着 ， 马上 找 人=gente/people 帮忙 。 | Si alguien dice que piensa en el suicidio, no lo dejes solo y pide ayuda de inmediato. | If someone says they’re thinking about suicide, don’t leave them alone. Get help right away. |
+| 如果 有=hay/there_is 人=gente/people 说=decir/say 想=pensar_en/think_about 自杀 ， 别 让=pide_que/asks 他 一=un/a 个 人=persona/person 待·着 ， 马上 找 人=gente/people 帮忙 。 | Si alguien dice que piensa en el suicidio, no lo dejes solo y pide ayuda de inmediato. | If someone says they’re thinking about suicide, don’t leave them alone. Get help right away. |
 | 她 站2 在=en/in 镜子 跟前 ， 自我 安慰 了=completado/completed 一=un/a 番 。 | Se paró frente al espejo y se dio ánimos. | She stood in front of the mirror and gave herself a pep talk. |
 | [倾听/释放/摆脱] 病人 的 感受 ， 也 是=es/is 治疗 。 | Escuchar lo que siente el paciente también es curar. | Listening to how patients feel is part of treating them. |
 

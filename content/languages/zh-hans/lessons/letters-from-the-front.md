@@ -119,7 +119,7 @@ review:
 | [战争/信念/部队] 结束 那 天 ， 他 做 的 第-一=primera/first 件=unidad/unit 事 是 睡觉 。 | El día que terminó la guerra, lo primero que hizo fue dormir. | The day the war ended, the first thing he did was sleep. |
 | 他们 渡·过 了=completado/completed 最 难 的 一=un/a 年 ， 靠=depender_de/rely_on 的 是=es/is 一=un/a 个 信念 和 很 多=muchos/many 方便面 。 | Lograron pasar el año más difícil gracias a una convicción y a mucha sopa instantánea. | They got through the hardest year on one belief and a lot of instant noodles. |
 | 放假 那 天 ， 学生·们 觉得=siento/feel 自己 被 解放 了 ， 妈妈·们 觉得=siento/feel 革命 开始 了 。 | El día que empiezan las vacaciones, los estudiantes se sienten liberados, y las mamás sienten que empieza la revolución. | On the first day of the school break, the students feel they’ve been liberated. Their mothers feel a revolution has begun. |
-| ~ 每 个 人=personas/people 都 希望 世界 和平 。 | Todos deseamos la paz en el mundo. | Everybody wants world peace. |
+| ~ 每 个 人=persona/person 都 希望 世界 和平 。 | Todos deseamos la paz en el mundo. | Everybody wants world peace. |
 
 ## dialogue the-cook
 

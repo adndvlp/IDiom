@@ -135,7 +135,7 @@ You 赢 or 输 a match, or to someone. Scores use 比: 三比二. 打败 takes t
 | --- | --- | --- |
 | 今年 有=hay/there_is 四·十 个 国家 的 运动员 [参赛/打败/受伤] 。 | Este año compiten atletas de cuarenta países. | Athletes from forty countries are competing this year. |
 | 他 参加·了=completado/completed 八 次 比赛=competencia/competition ， 只2 得3=ganar/win·过 一=un/a 个 奖 。 | Compitió ocho veces y ganó un solo premio. | He competed eight times and won only one prize. |
-| 这个 奖 是=es/is 大家 的 ， 不 是=es/is 我 一=un/a 个 人=personas/people 的 。 | Este premio es de todos, no solo mío. | This award belongs to all of us, not just me. |
+| 这个 奖 是=es/is 大家 的 ， 不 是=es/is 我 一=un/a 个 人=persona/person 的 。 | Este premio es de todos, no solo mío. | This award belongs to all of us, not just me. |
 
 ## rule excellent-or-fierce
 
@@ -208,7 +208,7 @@ Here 了 is read liǎo: it says whether something can be done or finished: 去�
 | text | es | en |
 | --- | --- | --- |
 | 这么 多=muchos/many 菜 ， 我们 三 个 人=personas/people 吃 [不/没/别] 了2 。 | Es demasiada comida, entre tres no nos la acabamos. | This is so much food. The three of us can’t finish it. |
-| 这个 箱子 你 一=un/a 个 人=personas/people 拿=cargar/carry 得=se_puede/able_to 了2 吗 ？ | ¿Puedes con esta caja sin ayuda? | Can you manage this box by yourself? |
+| 这个 箱子 你 一=un/a 个 人=persona/person 拿=cargar/carry 得=se_puede/able_to 了2 吗 ？ | ¿Puedes con esta caja sin ayuda? | Can you manage this box by yourself? |
 | 我 明天 有=tiene/has 课 ， 去 不 了2 机场 接 你 了 。 | Mañana tengo clase, no voy a poder ir por ti al aeropuerto. | I have class tomorrow, so I can’t pick you up at the airport. |
 
 ## rule racket-sports

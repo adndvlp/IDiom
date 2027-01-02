@@ -225,7 +225,7 @@ As a noun, 分 is a point on a grade. It goes with 得, read dé, or with 考: �
 
 | text | es | en |
 | --- | --- | --- |
-| 每 个 人=gente/people 都 有=tiene/has 自己=propio/own 的 学习=estudio/study [方法/水平/难题] 。 | Cada quien tiene su propio método de estudio. | Everyone has their own way of studying. |
+| 每 个 人=persona/person 都 有=tiene/has 自己=propio/own 的 学习=estudio/study [方法/水平/难题] 。 | Cada quien tiene su propio método de estudio. | Everyone has their own way of studying. |
 | 这 个 方法 很 好=bueno/good ： 每 天 只2 记=memorizar/remember 五 个 词 。 | Este método es muy bueno: memorizar solo cinco palabras al día. | This is a very good method: memorize just five words a day. |
 
 ## rule answer-huida

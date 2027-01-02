@@ -28,7 +28,7 @@ review:
 | 省会 | shěng·huì | capital de provincia | provincial capital | noun | 省=provincia/province 会=ciudad_principal/main_city |
 | 区域 | qū·yù | zona; región | area; region | noun | 区=zona/zone 域=territorio/territory |
 | 中华 | Zhōng·huá | China; lo chino | China; Chinese | noun | 中=centro/middle 华=China/China |
-| 中华民族 | Zhōnghuá·Mínzú | la nación china | the Chinese nation | noun | 中华=China/China 民族=pueblo/people |
+| 中华民族 | Zhōnghuá Mínzú | la nación china | the Chinese nation | noun | 中华=China/China 民族=pueblo/people |
 | 族 | zú | etnia; grupo | ethnic group; type | noun |  |
 | 整体 | zhěng·tǐ | conjunto; el todo | whole; overall | noun | 整=entero/whole 体=cuerpo/body |
 | 占 | zhàn | ocupar; representar | take up; account for | verb |  |

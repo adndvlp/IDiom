@@ -152,7 +152,7 @@ It’s 没有 on labels and in sayings: 无糖 “sugar-free.” Doubled, 无…
 | text | es | en |
 | --- | --- | --- |
 | 请 给=a/to 我 一=un/a 杯 [无/此/满] 糖 的 咖啡 。 | Me da un café sin azúcar, por favor. | One sugar-free coffee, please. |
-| 他 一=un/a 个 人=personas/people 出门 旅行 ， 无 计划 无 目的 。 | Se fue de viaje solo, sin plan ni destino. | He set off on a trip alone, with no plan and no destination. |
+| 他 一=un/a 个 人=persona/person 出门 旅行 ， 无 计划 无 目的 。 | Se fue de viaje solo, sin plan ni destino. | He set off on a trip alone, with no plan and no destination. |
 
 ## rule pointing
 
@@ -379,7 +379,7 @@ This is how Confucius defines knowing: “what you know, say you know; what you 
 | text | es | en |
 | --- | --- | --- |
 | 很 久 以前 ， 几=unos/a_few 个 人=personas/people 得到 了=completado/completed 一=un/a 瓶 酒 。 人=gente/people 多=muchos/many 酒 少 ， 不够 喝 。 | Hace mucho tiempo, a unos hombres les regalaron una botella de licor. Eran muchos y no alcanzaba para todos. | Long ago, a few men were given a bottle of wine. There were too many of them and not enough wine. |
-| 其中 一=un/a 个 说=decir/say ： “ 每 个 人=personas/people 画 一=una/a 条 蛇 。 谁 先 画·完 ， 酒 就=entonces/then 是=es/is 谁 的 。 ” | Uno de ellos dijo: «Que cada quien dibuje una serpiente. El que termine primero se queda con la botella». | One of them said, “Let’s each draw a snake. Whoever finishes first gets the wine.” |
+| 其中 一=un/a 个 说=decir/say ： “ 每 个 人=persona/person 画 一=una/a 条 蛇 。 谁 先 画·完 ， 酒 就=entonces/then 是=es/is 谁 的 。 ” | Uno de ellos dijo: «Que cada quien dibuje una serpiente. El que termine primero se queda con la botella». | One of them said, “Let’s each draw a snake. Whoever finishes first gets the wine.” |
 | 有=hay/there_is 一=un/a 位 画 得 最 快 。 他 看见 别人 还=todavía/still 在=están/are 画=dibujo/picture ， 就=entonces/then 得意 地 说=decir/say ： “ 你们 真 慢 ！ 我 还=además/also 能=puedo/can 给=a/to 蛇 加上=poner/add 脚 呢=énfasis/emphasis ！ ” | El más rápido vio que los demás seguían dibujando y dijo, muy ufano: «¡Qué lentos son! ¡Hasta me da tiempo de ponerle patas!». | The fastest saw that the others were still drawing and said proudly, “You’re so slow! I even have time to give my snake feet!” |
 | 脚 还=todavía/still 没 画·好=listo/done ， 第 二 个 人=personas/people 已经 画·完 了 ， 拿=tomar/take·起=levantar/up 了=completado/completed 酒 。 | No había acabado las patas cuando otro terminó su serpiente y tomó la botella. | Before the feet were done, a second man finished his snake and picked up the wine. |
 | “ 蛇 没有=no_tener/not_have 脚 。 ” 他 笑·着 说=decir/say ， “ 有·了=completado/completed 脚 ， 就=entonces/then 不 算=contar_como/count_as 蛇 了 。 ” | «Las serpientes no tienen patas —dijo sonriendo—. Con patas, eso ya no es una serpiente». | “Snakes don’t have feet,” he said with a smile. “With feet, it’s no longer a snake.” |

@@ -43,7 +43,7 @@ review:
 | 转身 | zhuǎn·shēn | darse la vuelta | turn around | verb | 转=girar/turn 身=cuerpo/body |
 | 当下 | dāng·xià | el presente | the present moment | noun | 当=en/at 下=ahora/now |
 | 毫无 | háo·wú | no tener nada de | not have the slightest | verb | 毫=pelo/hair 无=no_haber/not_have |
-| 周平 | Zhōu·Píng | Zhou Ping | Zhou Ping | proper-noun | 周=Zhou/Zhou 平=Ping/Ping |
+| 周平 | Zhōu Píng | Zhou Ping | Zhou Ping | proper-noun | 周=Zhou/Zhou 平=Ping/Ping |
 
 ## rule first-sparks
 
@@ -109,7 +109,7 @@ For telling how things begin. 好感 is “I like them,” with potential. 暗�
 | --- | --- | --- |
 | 他 叫=llamar/call·错 了=completado/completed 女朋友 的 名字 ， 气氛 非常 尴尬 。 | Llamó a su novia por otro nombre, y el ambiente se puso incomodísimo. | He called his girlfriend by the wrong name, and things got very awkward. |
 | 听·到=lograr/manage 这个 消息=noticia/news ， 大家 都 呆 了 。 | Al oír la noticia, todos se quedaron de una pieza. | When they heard the news, everyone was stunned. |
-| 一=una/one 个 人=personas/people 吃 火锅 ， 不 一定=necesariamente/necessarily 寂寞 。 | Comer hot pot solo no significa sentirse solo. | Eating hot pot alone doesn’t mean you’re lonely. |
+| 一=una/one 个 人=persona/person 吃 火锅 ， 不 一定=necesariamente/necessarily 寂寞 。 | Comer hot pot solo no significa sentirse solo. | Eating hot pot alone doesn’t mean you’re lonely. |
 | 她 转身 走 了 ， 又 回来 拿=tomar/take 伞 。 | Dio media vuelta y se fue. Luego volvió por el paraguas. | She turned and walked away, then came back for her umbrella. |
 | 我 对=en/in 做 菜 毫无 兴趣 ， 对=a/to 吃 很 有=tiene/has 兴趣 。 | Cocinar no me interesa en lo más mínimo; comer, muchísimo. | I have zero interest in cooking and a lot of interest in eating. |
 | 最 尴尬 的 是=es/is ， 电梯 门 一直 不 关 。 | Lo más incómodo fue que la puerta del elevador no se cerraba. | The most awkward part was that the elevator door wouldn’t close. |
@@ -171,7 +171,7 @@ For telling how things begin. 好感 is “I like them,” with potential. 暗�
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| mali | 好 你 个 小北 ！ 门口 等 你=tu/your 的 那 个 人=gente/people 是=es/is 谁 ？ | ¡Ah, qué Xiaobei! ¿Quién es ese que te espera en la puerta? | Well, aren’t you something, Xiaobei! Who’s that waiting for you at the gate? |
+| mali | 好 你 个 小北 ！ 门口 等 你=tu/your 的 那 个 人=persona/person 是=es/is 谁 ？ | ¡Ah, qué Xiaobei! ¿Quién es ese que te espera en la puerta? | Well, aren’t you something, Xiaobei! Who’s that waiting for you at the gate? |
 | xiaobei | 就 是=es/is 一=un/a 个 …… 读者 。 他 叫=se_llama/is_called 周平 。 | Es nada más… un lector. Se llama Zhou Ping. | He’s just… a reader. His name’s Zhou Ping. |
 | mali | 读者 ？ 那=entonces/then 你 脸 红 什么 ？ | ¿Un lector? ¿Y por qué te pones roja? | A reader? Then why are you blushing? |
 | xiaobei | 我们 在=en/at 图书馆 认识 的=énfasis/emphasis 。 他 把 围巾 戴 反 了 ， 我 提醒 他 ， 他 说=decir/say ：“ 我 知道 ， 这样 别人 会=futuro/will 跟 我 说话 。” | Nos conocimos en la biblioteca. Traía la bufanda al revés; le avisé, y me dijo: «Ya lo sé, así la gente me habla». | We met at the library. He had his scarf on inside out. I told him, and he said, “I know. This way people talk to me.” |

@@ -206,7 +206,7 @@ After a noun or an adjective it makes “a sense of…”: 幸福感, 安全感,
 
 | text | es | en |
 | --- | --- | --- |
-| 他 是=es/is 一=un/a 个 很 有=tiene/has 责任·[感/期/图] 的 人=personas/people 。 | Es una persona muy responsable. | He’s a person with a strong sense of responsibility. |
+| 他 是=es/is 一=un/a 个 很 有=tiene/has 责任·[感/期/图] 的 人=persona/person 。 | Es una persona muy responsable. | He’s a person with a strong sense of responsibility. |
 | 家=casa/home 里=en/in 有=hay/there_is 一=un/a 只 大 狗 ， 我 很 有=tiene/has 安全=seguridad/safety·感 。 | Con un perro grande en casa me siento muy seguro. | With a big dog at home, I feel very safe. |
 
 ## rule before-your-eyes

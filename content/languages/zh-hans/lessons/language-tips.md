@@ -80,7 +80,7 @@ These are the names of the four parts of a course or exam. 口语 is also spoken
 | --- | --- | --- |
 | 他 的 普通话 很 [标准/简单/仔细] ， 好像 电视 上=en/on 的 人 。 | Su mandarín es impecable, parece de la televisión. | His Mandarin is so standard he sounds like someone on TV. |
 | 爷爷 说=decir/say 的 不 是 普通话 ， 我 只2 能 听·懂 一半 。 | Mi abuelo no habla en mandarín estándar y solo le entiendo la mitad. | My grandpa doesn’t speak standard Mandarin, so I only catch half of it. |
-| 每 个 人=personas/people 的 “ 好 ” 都 有 不同 的 标准=criterio/standard 。 | Cada quien tiene su propio criterio de lo que es «bueno». | Everyone has a different standard for what’s “good.” |
+| 每 个 人=persona/person 的 “ 好 ” 都 有 不同 的 标准=criterio/standard 。 | Cada quien tiene su propio criterio de lo que es «bueno». | Everyone has a different standard for what’s “good.” |
 
 ## rule fluent-speech
 

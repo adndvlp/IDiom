@@ -61,7 +61,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 每 年 冬天 ， 他们 都 去 南方 [度假/入住/安排] 。 | Cada invierno se van de vacaciones al sur. | Every winter they go on vacation down south. |
-| 我 喜欢 一=un/a 个 人=personas/people 旅行 ， 想 去 哪儿 就=entonces/then 去 哪儿 。 | Me gusta viajar sin compañía: voy a donde se me antoja. | I like traveling alone. I go wherever I feel like going. |
+| 我 喜欢 一=un/a 个 人=persona/person 旅行 ， 想 去 哪儿 就=entonces/then 去 哪儿 。 | Me gusta viajar sin compañía: voy a donde se me antoja. | I like traveling alone. I go wherever I feel like going. |
 | 景点 里=en/in 人=gente/people 太 多 ， 没 办法 好好 游玩 。 | Había tanta gente en los lugares turísticos que no se podía pasear a gusto. | The sights were so crowded that we couldn’t really enjoy them. |
 
 ## rule plans-and-schedules

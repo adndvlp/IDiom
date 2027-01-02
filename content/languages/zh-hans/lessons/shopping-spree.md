@@ -111,7 +111,7 @@ Shops have their tricks. 推销 pushes; 券, coupons, make you spend a hundred t
 | 昨天 晚上 爷爷 给=a/to 大家 露 了=completado/completed 一=un/a 手 ： 一=un/a 条 鱼 ， 五 种 味道 。 | Anoche el abuelo se lució con todos: un pescado, cinco sabores. | Last night Grandpa showed everyone what he could do: one fish, five flavors. |
 | 电梯 里=en/in 的 香水 味=olor/smell 比 她 晚 走=irse/leave 了=completado/completed 十 分钟=minutos/minutes 。 | El olor de su perfume se quedó en el elevador diez minutos más que ella. | The smell of her perfume left the elevator ten minutes after she did. |
 | 棕色 的 沙发 最 好=bueno/good ， 咖啡 倒 上去 看 不 出来 。 | El mejor sofá es el café: si le tiras el café encima, no se nota. | A brown sofa’s best. If you spill coffee on it, nobody can tell. |
-| 别 用=con/with [外表/香水/欲望] 判断 一=un/a 本 书 ， 也 别 用=con/with 它 判断 一=un/a 个 人=personas/people 。 | No juzgues un libro por su apariencia; a una persona tampoco. | Don’t judge a book by its cover, or a person either. |
+| 别 用=con/with [外表/香水/欲望] 判断 一=un/a 本 书 ， 也 别 用=con/with 它 判断 一=un/a 个 人=persona/person 。 | No juzgues un libro por su apariencia; a una persona tampoco. | Don’t judge a book by its cover, or a person either. |
 | 衣服 太 小 ， 露·着 肚子 ， 他 说=decir/say 这 是=es/is 今年 的 潮流 。 | La playera le queda chica y se le ve la panza. Dice que es la moda de este año. | His shirt’s too small and his belly’s showing. He says it’s this year’s trend. |
 
 ## rule tough-love
@@ -134,7 +134,7 @@ Shops have their tricks. 推销 pushes; 券, coupons, make you spend a hundred t
 | 这个 问题 把 老师 难=poner_en_aprietos/stump 住 了 ：“ 为什么 今天 是=es/is 今天 ？” | La pregunta puso en aprietos a la maestra: «¿Por qué hoy es hoy?». | The question stumped the teacher: “Why is today today?” |
 | 老板 这 次 下=caer/fall 了=completado/completed 狠 心 ， 把 价格 降 了=completado/completed 两 块 钱 。 | Esta vez el dueño se armó de valor y bajó el precio dos yuanes. | This time the owner steeled himself and knocked two yuan off the price. |
 | 没有=no_haber/there_is_no 什么=nada/anything 能=puede/can 难=vencer/defeat 倒 她 ， 除了 说明书 。 | Nada la vence, salvo los instructivos. | Nothing defeats her, except instruction manuals. |
-| 他 不 [恨/狠/显] 那 个 人=personas/people ， 他 已经 忘·了=completado/completed 那 个 人=personas/people 。 | No lo odia: ya lo olvidó. | He doesn’t hate that man. He’s forgotten him. |
+| 他 不 [恨/狠/显] 那 个 人=persona/person ， 他 已经 忘·了=completado/completed 那 个 人=persona/person 。 | No lo odia: ya lo olvidó. | He doesn’t hate that man. He’s forgotten him. |
 
 ## rule left-and-right
 

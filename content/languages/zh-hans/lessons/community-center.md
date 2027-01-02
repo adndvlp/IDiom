@@ -163,7 +163,7 @@ A 公告 is an official notice. 事项 are the points you need to attend to, as 
 
 | who | text | es | en |
 | --- | --- | --- | --- |
-| committee | 大伙儿 安静 一下 。 今天 的 公告 有=tiene/has 三 个 事项=punto/item 。 第-一=primero/first ， 星期·六 上午 清扫 院子 ， 每 户 出=tener/have 一=un/a 个 人=personas/people 。 | Silencio, por favor, a todos. El aviso de hoy tiene tres puntos. Primero: el sábado en la mañana se limpia el patio, una persona por familia. | Quiet down, everybody. Today’s notice has three items. First, we’re cleaning the courtyard on Saturday morning, one person per household. |
+| committee | 大伙儿 安静 一下 。 今天 的 公告 有=tiene/has 三 个 事项=punto/item 。 第-一=primero/first ， 星期·六 上午 清扫 院子 ， 每 户 出=tener/have 一=un/a 个 人=persona/person 。 | Silencio, por favor, a todos. El aviso de hoy tiene tres puntos. Primero: el sábado en la mañana se limpia el patio, una persona por familia. | Quiet down, everybody. Today’s notice has three items. First, we’re cleaning the courtyard on Saturday morning, one person per household. |
 | zhang | 我 八·十 了 ， 能=puede/can 不 能=puede/can 免 了 ？ | Yo ya tengo ochenta. ¿Me lo perdonan? | I’m eighty. Can I be excused? |
 | committee | 您 天·天=todos_los_días/every_day 五 点 起床 练 武术 ， 还 要 免 ？ 第-二 ， 晾 衣服 别 挡·着 楼道 ， 影响 通风 。 | ¿Usted, que se levanta a las cinco a hacer kung-fu? Segundo: no tapen el pasillo con ropa tendida, que no corre el aire. | You’re up at five every day practicing kung fu, and you want to be excused? Second, don’t block the hallway with drying clothes. It stops the air getting through. |
 | landlord | 那=entonces/then 第-三=tercer/third 呢 ？ 你 别 老=siempre/always 看=mirar/look_at·着 我 。 | ¿Y el tercero? No me mire tanto. | And the third? Stop looking at me like that. |

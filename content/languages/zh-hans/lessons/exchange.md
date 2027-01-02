@@ -185,7 +185,7 @@ It’s a group put together for a task, and a measure word too: 第一组, 三�
 | text | es | en |
 | --- | --- | --- |
 | 老师 让=hacer_que/make 我们 四 个 人=personas/people 一=un/a [组/等2/主意] ， 一起 画 一 张2 地图 。 | El maestro nos puso en equipos de cuatro para dibujar un mapa. | The teacher put us in groups of four to draw a map together. |
-| 我们 组 比 他们 组 少=faltar/be_missing 一=un/a 个 人=personas/people 。 | Nuestro equipo tiene uno menos que el de ellos. | Our team has one fewer person than theirs. |
+| 我们 组 比 他们 组 少=faltar/be_missing 一=un/a 个 人=persona/person 。 | Nuestro equipo tiene uno menos que el de ellos. | Our team has one fewer person than theirs. |
 
 ## rule formal-this-time
 

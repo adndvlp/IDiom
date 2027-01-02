@@ -90,7 +90,7 @@ Your phone 定位, pins you down; the 方位, your bearings, are up to you. 拐 
 | 剩·下=restante/left 的 [路程/方位/脚印] 不 远 ， 就是=solo_que/only 一直 要=hay_que/have_to 往 上=en/on 走 。 | Lo que falta no es mucho; lo malo es que es pura subida. | There isn’t far to go. It’s just all uphill. |
 | 孩子 一=un/a 年 长 了=completado/completed 三 寸 ， 裤子 一=un/a 寸 也=ni/even 没 长 。 | El niño creció tres pulgadas en un año; los pantalones, ni una. | The boy grew three inches in a year. His pants didn’t grow at all. |
 | 找 不 到=lograr/manage [方位/路程/脚印] 的 时候 ， 就=entonces/then 看=mirar/look_at 太阳 。 | Si pierdes el rumbo, fíjate en el sol. | When you lose your bearings, look at the sun. |
-| 路程 不 远 ， 可是 每 个 人=personas/people 都 说=decir/say “ 快=casi/nearly 到 了=completado/completed ”。 | No es un trayecto largo, pero todos dicen «ya casi llegamos». | It’s not a long way, but everyone keeps saying “Nearly there.” |
+| 路程 不 远 ， 可是 每 个 人=persona/person 都 说=decir/say “ 快=casi/nearly 到 了=completado/completed ”。 | No es un trayecto largo, pero todos dicen «ya casi llegamos». | It’s not a long way, but everyone keeps saying “Nearly there.” |
 
 ## rule signs-of-trouble
 

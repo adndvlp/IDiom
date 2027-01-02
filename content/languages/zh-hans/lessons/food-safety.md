@@ -128,7 +128,7 @@ A label answers three questions: where it’s from (产地), what it’s made of
 | --- | --- | --- |
 | 凡是 过期 的 食品 ， 都 要=hay_que/have_to 扔·掉 。 | Todo alimento caducado se tira. | Anything past its date has to be thrown out. |
 | 仓库 重 地 ， 严禁 吸=fumar/smoke 烟=cigarro/cigarettes 。 | Almacén: estrictamente prohibido fumar. | Warehouse. Smoking strictly forbidden. |
-| 孩子 不得 一=un/a 个 人=personas/people 进入 厨房 。 | No se permite que los niños entren solos a la cocina. | Children must not enter the kitchen alone. |
+| 孩子 不得 一=un/a 个 人=persona/person 进入 厨房 。 | No se permite que los niños entren solos a la cocina. | Children must not enter the kitchen alone. |
 | [凡是/不得/严禁] 奶奶 做 的 菜 ， 他 都 说=decir/say 好吃 。 | Todo lo que cocina su abuela le parece delicioso. | Whatever his grandma cooks, he says it’s delicious. |
 | 食品 包装 上=en/on 不·得=poder/able 写 “ 治 病 ”。 | En el envase de un alimento no se puede poner que «cura enfermedades». | Food packaging must not say that it “cures illness.” |
 | 凡是 来·过 这 家=unidad/unit 店 的 人=personas/people ， 都 会=futuro/will 再 来 。 | Todo el que viene a esta tienda vuelve. | Everyone who’s been to this place comes back. |

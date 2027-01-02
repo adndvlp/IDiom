@@ -107,7 +107,7 @@ review:
 | text | es | en |
 | --- | --- | --- |
 | 爸爸 买·了=completado/completed 二·十 年 彩票 ， 中2·过2 一=un/a 次 ： 一=un/a 条 毛巾 。 | Papá lleva veinte años comprando lotería y se la ha sacado una vez: una toalla. | Dad’s been buying lottery tickets for twenty years. He’s won once: a towel. |
-| 一=una/one 个 人=personas/people 最 大=mayor/greater 的 财富 是=es/is 睡 得=poder/able·着 。 | La mayor riqueza es poder dormir. | The greatest wealth is being able to sleep. |
+| 一=una/one 个 人=persona/person 最 大=mayor/greater 的 财富 是=es/is 睡 得=poder/able·着 。 | La mayor riqueza es poder dormir. | The greatest wealth is being able to sleep. |
 | 她 在=en/at 金融 公司 工作 ， 自己=propio/own 的 钱 放·在=en/at 饼干 盒 里=en/in 。 | Trabaja en una financiera, y su dinero lo guarda en una lata de galletas. | She works for a finance company, and keeps her own money in a cookie tin. |
 | 你 说=decir/say 中2 了 ， 蛋糕 是=es/is 我 吃 的=énfasis/emphasis 。 | Atinaste: el pastel me lo comí yo. | You guessed right. I’m the one who ate the cake. |
 | 他 把 老 照片 当作 全 家 的 财富 。 | Para él, las fotos viejas son la fortuna de la familia. | To him, the old photos are the family’s fortune. |

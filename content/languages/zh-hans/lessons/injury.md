@@ -211,7 +211,7 @@ It compares with something that isn’t so, and it sounds like a story. 好像 d
 
 | text | es | en |
 | --- | --- | --- |
-| 病房 里=en/in 很 安静 ， [仿佛/急忙/立刻] 一=un/a 个 人=personas/people 也=ni/even 没有=no_hay/there_isn’t 。 | El cuarto está tan callado que parece que no hubiera nadie. | The ward is so quiet, it’s as if no one were there. |
+| 病房 里=en/in 很 安静 ， [仿佛/急忙/立刻] 一=un/a 个 人=persona/person 也=ni/even 没有=no_hay/there_isn’t 。 | El cuarto está tan callado que parece que no hubiera nadie. | The ward is so quiet, it’s as if no one were there. |
 | 她 笑·着 走 进来 ， 仿佛 什么=nada/anything 都=nada/anything 没 发生·过 。 | Entró sonriendo, como si nada hubiera pasado. | She walked in smiling, as if nothing had happened. |
 
 ## rule cannot-sit-cannot-stand

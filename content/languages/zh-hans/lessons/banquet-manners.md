@@ -129,7 +129,7 @@ At a 宴会 every chair belongs to someone: the seat facing the door is for the 
 
 | text | es | en |
 | --- | --- | --- |
-| 妈妈 给=para/for 每 个 人=personas/people [盛/夹/吐] 了=completado/completed 一=un/a 碗 汤 。 | Mi mamá le sirvió a cada quien un tazón de sopa. | Mom ladled out a bowl of soup for everyone. |
+| 妈妈 给=para/for 每 个 人=persona/person [盛/夹/吐] 了=completado/completed 一=un/a 碗 汤 。 | Mi mamá le sirvió a cada quien un tazón de sopa. | Mom ladled out a bowl of soup for everyone. |
 | 奶奶 一直 给=a/to 我 夹 菜=comida/food ， 碗 里=en/in 像=como/like 一=un/a 座 小 山 。 | La abuela no dejaba de ponerme comida, y mi tazón parecía un cerrito. | Grandma kept putting food in my bowl until it looked like a little mountain. |
 | 刺 要=hay_que/have_to 吐·在=en/at 盘子 里=en/in ， 别 吐·在=en/at 桌子 上 。 | Las espinas se dejan en el plato, no en la mesa. | Spit the bones out on your plate, not on the table. |
 | 服务=servicio/service·员=empleado/staff ， 再=más/more 来=tráigame/bring_me 一 壶 茶 ！ | ¡Mesera, otra jarra de té! | Waitress, another pot of tea, please! |

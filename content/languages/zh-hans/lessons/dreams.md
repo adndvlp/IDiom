@@ -78,7 +78,7 @@ review:
 
 | text | es | en |
 | --- | --- | --- |
-| 他 [一生/平时/刚才] 只2 写·了=completado/completed 一=un/a 本 书 ， 可是 每 个 人=personas/people 都 读·过 。 | En toda su vida escribió un solo libro, pero todo el mundo lo ha leído. | He wrote just one book in his whole life, but everyone has read it. |
+| 他 [一生/平时/刚才] 只2 写·了=completado/completed 一=un/a 本 书 ， 可是 每 个 人=persona/person 都 读·过 。 | En toda su vida escribió un solo libro, pero todo el mundo lo ha leído. | He wrote just one book in his whole life, but everyone has read it. |
 | 她 的 人生 经历=vivencia/experience 像=como/like 电影 一样 精彩 。 | La historia de su vida es tan emocionante como una película. | Her life story is as thrilling as a movie. |
 
 ## rule at-present
@@ -375,4 +375,4 @@ Two negatives make a strong yes: “there is no one who doesn’t” = “everyo
 | 五·十·五 岁 那 年 ， 她 重新 开始 学 画 画=dibujo/picture 。 班 里=en/in 的 同学 都 是=son/are 年轻 人=gente/people 。 | A los cincuenta y cinco años volvió a estudiar pintura. Todos sus compañeros eran jóvenes. | At fifty-five, she started studying painting again. All her classmates were young. |
 | 她 眼睛 不 好=bien/well ， 站2 久 了=completado/completed 腿 疼 。 可是 面对 这些 困难 ， 她 说=decir/say ： “ 我 的 人生 才=apenas/only 刚 开始 。 ” | Ve mal y le duelen las piernas si está mucho de pie. Pero ante esas dificultades dice: «Mi vida apenas empieza». | Her eyesight is poor, and her legs ache from standing. But facing these difficulties, she says, “My life has only just begun.” |
 | 第-一=primer/first 张2 画=dibujo/picture ， 我 看·了=completado/completed 半天 ， 也 看 不 出来 画 的 是=es/is 什么 。 她 说=decir/say 是=es/is 爸爸 。 | Miré un buen rato su primer cuadro sin entender qué era. Dijo que era papá. | I stared at her first painting for ages and couldn’t tell what it was. She said it was Dad. |
-| 上=pasado/last 个 月 ， 那 张2 画=dibujo/picture 竟然 挂·在=en/at 了=completado/completed 图书馆 里=en/in 。 爸爸 站2·在=en/at 画=dibujo/picture 前面 ， 骄傲 地 告诉 每 个 人=personas/people ： “ 这 是=es/is 我 。 ” | El mes pasado colgaron ese cuadro en la biblioteca. Papá se paró delante y le decía orgulloso a todo el mundo: «Este soy yo». | Last month that painting was actually hung in the library. Dad stood in front of it and proudly told everyone, “That’s me.” |
+| 上=pasado/last 个 月 ， 那 张2 画=dibujo/picture 竟然 挂·在=en/at 了=completado/completed 图书馆 里=en/in 。 爸爸 站2·在=en/at 画=dibujo/picture 前面 ， 骄傲 地 告诉 每 个 人=persona/person ： “ 这 是=es/is 我 。 ” | El mes pasado colgaron ese cuadro en la biblioteca. Papá se paró delante y le decía orgulloso a todo el mundo: «Este soy yo». | Last month that painting was actually hung in the library. Dad stood in front of it and proudly told everyone, “That’s me.” |

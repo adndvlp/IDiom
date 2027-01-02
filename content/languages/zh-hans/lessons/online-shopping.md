@@ -219,7 +219,7 @@ Before a verb, “with no steps in between”: 直接回家. As an adjective it 
 | --- | --- | --- | --- |
 | courier | 您 好 ， 取 快递=paquete/package 吗 ？ 请 您 扫码 。 | Buenas, ¿viene por un paquete? Escanee el código, por favor. | Hi, picking up a package? Please scan the code. |
 | dawei | 好 。 名字 写 的 是 “ 大卫 ” ， 号码 我 忘 了 。 | Claro. Está a nombre de David; el número se me olvidó. | Sure. It’s under David. I forgot the number. |
-| courier | 在=en/at 这儿 ， 一共 六 个 袋子 、 五 个 盒子 。 您 一=un/a 个 人=personas/people 拿=cargar/carry ？ | Aquí están: seis bolsas y cinco cajas. ¿Se las lleva usted solo? | Here they are: six bags and five boxes. Are you carrying them all by yourself? |
+| courier | 在=en/at 这儿 ， 一共 六 个 袋子 、 五 个 盒子 。 您 一=un/a 个 人=persona/person 拿=cargar/carry ？ | Aquí están: seis bolsas y cinco cajas. ¿Se las lleva usted solo? | Here they are: six bags and five boxes. Are you carrying them all by yourself? |
 | dawei | 我 刚 搬家 ， 什么=todo/everything 都=todo/anything 要=necesitar/need 买 。 等到 付 钱 的 时候 ， 我 才 发现 买 多 了 。 | Me acabo de mudar y me hacía falta de todo. Ya al pagar me di cuenta de que me había pasado. | I just moved, so I needed everything. It wasn’t until I paid that I realized I’d bought too much. |
 | courier | 需要 我 直接 给=para/for 您 送=entregar/deliver·到=hasta/to 家=casa/home 吗 ？ | ¿Quiere que se las lleve directo a su casa? | Would you like me to take them straight to your place? |
 | dawei | 不用 ， 谢谢 。 我 有=tiene/has 自行车 。 | No hace falta, gracias. Traigo bicicleta. | No need, thanks. I’ve got my bike. |

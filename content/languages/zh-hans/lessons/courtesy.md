@@ -208,7 +208,7 @@ It counts whole outfits: 一身衣服. And it measures what covers the whole bod
 | text | es | en |
 | --- | --- | --- |
 | 他 今天 穿·了=completado/completed 一 [身/双/张]=conjunto/outfit 新 衣服 ， 难道 要=ir_a/going_to 去 约会 ？ | Hoy trae un traje nuevo, ¿no será que tiene una cita? | He’s in a whole new outfit today. Is he going on a date? |
-| 孩子 们 在=en/at 雨 里=en/in 玩 ， 每 个 人=personas/people 都 是=son/are 一 身 水 。 | Los niños jugaron en la lluvia y quedaron empapados. | The kids played in the rain and got soaked from head to toe. |
+| 孩子 们 在=en/at 雨 里=en/in 玩 ， 每 个 人=persona/person 都 是=son/are 一 身 水 。 | Los niños jugaron en la lluvia y quedaron empapados. | The kids played in the rain and got soaked from head to toe. |
 
 ## rule ah-with-surprise
 
@@ -320,4 +320,4 @@ It is a more courteous 不用: “there’s no need to…”
 | 他 敲·开=abrir/open 门 ， 不 敢 抬头 ： “ 爷爷 ， 很 抱歉 。 我 有=tengo/have 二·十 块 钱 ……” | Tocó la puerta sin atreverse a levantar la mirada: «Señor, lo siento mucho. Tengo veinte yuanes…». | He knocked and didn’t dare look up. “Sir, I’m very sorry. I have twenty yuan…” |
 | 老人 点=asentir/nod·了=completado/completed 点头 ， 说=decir/say ： “ 我 小时候 也 踢·坏·过 别人 的 窗户 。 当时 我 跑 了 。 ” | El anciano asintió y dijo: «De niño yo también rompí una ventana ajena. Pero yo corrí». | The old man nodded. “When I was a boy, I broke someone’s window too. But I ran.” |
 | “ 后来 呢=énfasis/emphasis ？ ” “ 后来 ， 我 后悔·了=completado/completed 六·十 年 。 你 比 我 强 。 ” | —¿Y luego? —Luego me arrepentí sesenta años. Tú eres mejor que yo. | “And then?” “And then I regretted it for sixty years. You’re better than I was.” |
-| 第 二 天 ， 别的 孩子 也 都 来 道歉 了 。 老人 很 客气 ， 请=invitar/invite 他们 每 个 人=personas/people 吃·了=completado/completed 一=un/a 块=trozo/piece 西瓜 。 | Al día siguiente vinieron los demás a disculparse. El anciano, muy amable, le invitó a cada uno una rebanada de sandía. | The next day the other kids came to apologize too. The old man was very gracious and gave each of them a slice of watermelon. |
+| 第 二 天 ， 别的 孩子 也 都 来 道歉 了 。 老人 很 客气 ， 请=invitar/invite 他们 每 个 人=persona/person 吃·了=completado/completed 一=un/a 块=trozo/piece 西瓜 。 | Al día siguiente vinieron los demás a disculparse. El anciano, muy amable, le invitó a cada uno una rebanada de sandía. | The next day the other kids came to apologize too. The old man was very gracious and gave each of them a slice of watermelon. |

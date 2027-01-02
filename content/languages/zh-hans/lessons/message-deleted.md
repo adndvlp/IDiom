@@ -131,7 +131,7 @@ This is machine time. 播 is broadcasting; 实时, as it happens; 定时, at the
 
 | text | es | en |
 | --- | --- | --- |
-| 把 照片 放大 ， 你 会=futuro/will 看=ver/see·到=lograr/manage 后面 那 个 人=personas/people 在=está/is 吃=comiendo/eating 什么 。 | Si amplías la foto, se ve qué está comiendo el de atrás. | Zoom in on the photo and you can see what the man at the back is eating. |
+| 把 照片 放大 ， 你 会=futuro/will 看=ver/see·到=lograr/manage 后面 那 个 人=persona/person 在=está/is 吃=comiendo/eating 什么 。 | Si amplías la foto, se ve qué está comiendo el de atrás. | Zoom in on the photo and you can see what the man at the back is eating. |
 | 面部 识别 失败 了=completado/completed 三 次=veces/times ， 门 最后 认·出=hacia_fuera/out 了=completado/completed 他=su/his 的 声音=voz/voice 。 | El reconocimiento facial falló tres veces; al final la puerta lo reconoció por la voz. | Facial recognition failed three times. In the end the door recognized his voice. |
 | 我=mi/my 的 脑子 容量 有限 ， 只能 存 一=un/a 首 歌 的 同一 个 句子 。 | Mi cabeza tiene poca capacidad: solo le cabe una frase de una canción. | My brain’s capacity is limited. It can only store one line of one song. |
 | 婚礼 上=en/on 负责 [摄像/通信/容量] 的 亲戚 ， 拍=grabar/film·了=completado/completed 两 个 小时=horas/hours 的 菜 。 | El pariente que filmó la boda grabó dos horas de platillos. | The relative who was filming the wedding shot two hours of food. |

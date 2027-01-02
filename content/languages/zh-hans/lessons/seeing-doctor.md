@@ -153,7 +153,7 @@ You 量, “measure,” your temperature. The opposite of 正常 is 不正常.
 | text | es | en |
 | --- | --- | --- |
 | 发烧 的 时候 ， 全身 都=todo/all [难受/严重/丰富] 。 | Con fiebre, uno se siente mal de pies a cabeza. | When you have a fever, your whole body feels awful. |
-| 看见 朋友 一=un/a 个 人=personas/people 哭 ， 我 心里 也 很 难受 。 | Ver a mi amiga llorando sola también me dolió. | Seeing my friend crying alone made me feel terrible too. |
+| 看见 朋友 一=un/a 个 人=persona/person 哭 ， 我 心里 也 很 难受 。 | Ver a mi amiga llorando sola también me dolió. | Seeing my friend crying alone made me feel terrible too. |
 | 第-一=primer/first 次 爬 山 ， 第 二 天 全身 都=todo/all 疼 。 | Al día siguiente de subir un cerro por primera vez me dolía todo el cuerpo. | The day after my first mountain hike, my whole body ached. |
 
 ## rule lying-down

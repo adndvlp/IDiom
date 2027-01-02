@@ -132,7 +132,7 @@ People online have a lot of eyes, and that’s what 求助 is for: asking for he
 | --- | --- | --- |
 | 紧急 求助 ： 我=mi/my 的 猫 上=en/on 了=completado/completed 邻居 的 床 ， 怎么 要=hay_que/have_to 回来 ？ | Pido ayuda urgente: mi gato se metió en la cama del vecino, ¿cómo lo recupero? | Urgent help needed: my cat’s got into the neighbor’s bed. How do I get it back? |
 | 那 本 旧 书 散发=despedir_(olor)/give_off·着 雨 和 咖啡 的 味道=olor/smell 。 | Aquel libro viejo despedía olor a lluvia y café. | The old book gave off a smell of rain and coffee. |
-| 他 在=en/at 街 上=en/on 散发 广告 ， 一半 的 人=personas/people 转身 又=además/also 递·给=a/to 了=completado/completed 下=caer/fall 一=una/one 个 人=personas/people 。 | Repartía volantes en la calle, y la mitad de la gente se los pasaba al siguiente. | He handed out flyers in the street. Half the people turned round and handed them to somebody else. |
+| 他 在=en/at 街 上=en/on 散发 广告 ， 一半 的 人=personas/people 转身 又=además/also 递·给=a/to 了=completado/completed 下=caer/fall 一=una/one 个 人=persona/person 。 | Repartía volantes en la calle, y la mitad de la gente se los pasaba al siguiente. | He handed out flyers in the street. Half the people turned round and handed them to somebody else. |
 | 卖 假2 酒 卖·到=hasta/to 警察 头 上=en/on 来 了 ！ | ¡Mira que venderle licor adulterado a la policía! | You’d try to sell fake liquor to the police, of all people! |
 | 小 偷偷 到=hasta/to 我 [头/手/脚]=unidad/unit 上=en/on 来 了 ？ 我 家=casa/home 只2 有=hay/there_is 书 ！ | ¿Venir a robarme a mí? ¡Si en mi casa no hay más que libros! | A thief, robbing me of all people? There’s nothing in my house but books! |
 | ~ 我 在=en/at 网上 求助 。 | Pedí ayuda en internet. | I asked for help online. |

@@ -213,7 +213,7 @@ To contrast two groups, just put one sentence next to the other, with no connect
 | manager | 在 。 我 十 年 没 跟 他们 一起 过2=celebrar/celebrate 中秋节 了 。 | Sí. Llevo diez años sin celebrarla con ellos. | Yes. I haven’t spent the Mid-Autumn Festival with them in ten years. |
 | liming | 那=entonces/then 明天 晚上 来 我 家=casa/home 吧 ！ | ¡Entonces venga mañana en la noche a mi casa! | Then come to my place tomorrow evening! |
 | manager | 那 太 不好意思 了=énfasis/emphasis ， 不用 不用 。 | Qué pena, no hace falta, de veras. | I couldn’t possibly. No, really. |
-| liming | 奶奶 做·了=completado/completed 三·十 个 月饼 。 您 不 来 ， 我 就=entonces/then 得2 一=una/one 个 人=personas/people 吃·完 ！ | Mi abuela hizo treinta pasteles de luna. ¡Si no viene, me los tengo que comer yo solo! | My grandma made thirty mooncakes. If you don’t come, I’ll have to eat them all by myself! |
+| liming | 奶奶 做·了=completado/completed 三·十 个 月饼 。 您 不 来 ， 我 就=entonces/then 得2 一=una/one 个 人=persona/person 吃·完 ！ | Mi abuela hizo treinta pasteles de luna. ¡Si no viene, me los tengo que comer yo solo! | My grandma made thirty mooncakes. If you don’t come, I’ll have to eat them all by myself! |
 | manager | …… 那=entonces/then 我 带 茶 。 | … Entonces llevo el té. | … Then I’ll bring the tea. |
 
 ## text two-big-festivals

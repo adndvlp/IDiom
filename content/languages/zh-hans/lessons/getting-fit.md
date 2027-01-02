@@ -151,7 +151,7 @@ A strong person is 力气大. 没力气 is to have no energy left.
 
 | text | es | en |
 | --- | --- | --- |
-| 她 [力气/皮肤/体温] 真 大 ， 一=un/a 个 人=personas/people 就=ya/already 把 冰箱 搬 上去 了 。 | ¡Qué fuerza tiene! Subió el refrigerador sin ayuda. | She’s so strong! She carried the refrigerator up all by herself. |
+| 她 [力气/皮肤/体温] 真 大 ， 一=un/a 个 人=persona/person 就=ya/already 把 冰箱 搬 上去 了 。 | ¡Qué fuerza tiene! Subió el refrigerador sin ayuda. | She’s so strong! She carried the refrigerator up all by herself. |
 | 打·了=completado/completed 两 个 小时 羽毛球 ， 我 的 胳膊 疼 得 写 不 好=bien/well 字 。 | Jugué bádminton dos horas y me duele tanto el brazo que no puedo ni escribir bien. | I played badminton for two hours, and my arm hurts so much I can’t write properly. |
 
 ## rule sleepy

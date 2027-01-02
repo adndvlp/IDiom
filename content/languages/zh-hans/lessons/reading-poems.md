@@ -41,7 +41,7 @@ review:
 | 抽 | chōu | sacar de entre otros | pull out | verb |  |
 | 浅 | qiǎn | poco profundo; claro | shallow; light | adjective |  |
 | 保存 | bǎo·cún | guardar; conservar | keep; save | verb | 保=proteger/protect 存=guardar/store |
-| 李白 | Lǐ·Bái | Li Bai | Li Bai | proper-noun |  |
+| 李白 | Lǐ Bái | Li Bai | Li Bai | proper-noun |  |
 
 ## rule from-pen-to-page
 
