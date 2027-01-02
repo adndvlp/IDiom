@@ -113,7 +113,7 @@ New Year lasts fifteen days. On the first you go to 拜年, wishing people well 
 | 他 对=a/to 喝 茶 的 兴趣 很 浓厚 ， 泡 的 茶 很 淡 。 | Tiene un interés muy intenso en el té; el que prepara es muy suave. | He has a strong interest in tea. The tea he makes is weak. |
 | 他 崇拜 这 位 厨师 ， 可是 融入 厨房 的 第-一=primer/first 步 是=es/is 洗 碗 。 | Admira a esta chef, pero el primer paso para integrarse en la cocina es lavar platos. | He worships this chef, but the first step to fitting into the kitchen is washing dishes. |
 | 中央 的 新闻 他 知道 ， 地方2=locales/local 的 新闻 他 奶奶 知道 。 | De las noticias nacionales se entera él; de las locales, su abuela. | He knows the national news. His grandmother knows the local news. |
-| ~ 每 个 地方 都 有=tiene/has 自己=propio/own 的 习俗 。 | Cada lugar tiene sus costumbres. | Every place has its own customs. |
+| ~ 搬·到=a/to 新 地方2 ， 先 要=hay_que/have_to 了解 那里 的 习俗 。 | Al mudarte a un lugar nuevo, primero hay que conocer sus costumbres. | When you move somewhere new, learn the customs first. |
 
 ## dialogue never-empty-the-bowl
 
