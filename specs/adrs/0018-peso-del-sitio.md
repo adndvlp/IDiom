@@ -60,15 +60,15 @@ Buscar una palabra lleva primero a su ficha. Buscar por una glosa que no esté e
 
 ## Cuánto cabe
 
-Las filas sin medir suponen lo que ocupa el sitio con HSK 5, unos 46 KB por página contando todo, y el ritmo de páginas de ese nivel, 1,3 por palabra entre los dos idiomas de explicación. HSK 4 tuvo casi dos, así que son estimaciones a la baja si los niveles siguientes enseñan menos palabras por ficha:
+La fila sin medir supone lo que ocupa el sitio con HSK 6, unos 50 KB por página contando todo, y entre 0,9 y 1,3 páginas por palabra, que es lo que dieron HSK 6 y HSK 5 entre los dos idiomas de explicación:
 
-| Alcance | Páginas | Peso estimado |
+| Alcance | Páginas | Peso |
 | --- | ---: | ---: |
 | Hasta HSK 5 | 5 962 | 272 MB, medido |
-| Hasta HSK 6 | 8 400 | 385 MB |
-| Hasta HSK 7–9 | 15 600 | 715 MB |
+| Hasta HSK 6 | 7 522 | 382 MB, medido |
+| Hasta HSK 7–9 | entre 12 500 y 14 800 | entre 630 y 740 MB, estimado |
 
-El curso entero cabe en GitHub Pages. Varios idiomas completos no caben en el mismo sitio. Con HSK 7–9 el índice de búsqueda volvería a pasar de 2 MB comprimido y habrá que repartirlo por nivel.
+El curso entero cabe en GitHub Pages. Varios idiomas completos no caben en el mismo sitio. Con HSK 6 el índice de búsqueda en español pesa 1,4 MB comprimido, justo en el límite de la prueba. Antes de escribir HSK 7–9 hay que repartirlo por nivel.
 
 Repartir los idiomas en varios sitios queda para cuando haya un segundo curso completo.
 
