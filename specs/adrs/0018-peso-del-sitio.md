@@ -70,6 +70,8 @@ La fila sin medir supone lo que ocupa el sitio con HSK 6, unos 50 KB por página
 
 El curso entero cabe en GitHub Pages. Varios idiomas completos no caben en el mismo sitio. Con HSK 6 el índice de búsqueda en español pesa 1,4 MB comprimido, justo en el límite de la prueba. Antes de escribir HSK 7–9 hay que repartirlo por nivel.
 
+Compilar los dos idiomas de explicación con HSK 6 llega a 5,3 GB de memoria, y Node solo usa 4 GB si no se le dice otra cosa en las máquinas de GitHub Actions, que tienen 16. `npm run build` le permite hasta 8 GB. HSK 7–9 puede no caber: antes habrá que compilar cada idioma en su propio proceso.
+
 Repartir los idiomas en varios sitios queda para cuando haya un segundo curso completo.
 
 ## Alternativas descartadas

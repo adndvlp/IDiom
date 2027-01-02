@@ -6,7 +6,7 @@
   "description": "Sitio estático de consulta de idiomas",
   "scripts": {
     "start": "npm run content:generate && docusaurus start",
-    "build": "npm run content:generate && docusaurus build",
+    "build": "npm run content:generate && node --max-old-space-size=8192 node_modules/@docusaurus/core/bin/docusaurus.mjs build",
     "serve": "docusaurus serve",
     "typecheck": "tsc --noEmit",
     "test": "node --test tests/*.test.mjs",
