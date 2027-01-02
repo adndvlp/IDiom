@@ -1,6 +1,6 @@
 # P21 · Curso de HSK 6 en mandarín
 
-**Fecha** 2027-01-01. **Base** `fa7a0487`. **Estado** HSK 6 completo, revisado con IA y cotejado con el temario oficial. Sin publicar; las pruebas de interfaz están pendientes.
+**Fecha** 2027-01-01. **Base** `fa7a0487`. **Estado** HSK 6 completo, revisado con IA y cotejado con el temario oficial.
 
 Este informe es la evidencia a la que apunta el `review` de cada lección de HSK 6, según el [ADR 0014](../adrs/0014-revision-con-ia-y-voz-del-dispositivo.md). La revisión la hizo un asistente de IA, no una persona. No acredita una revisión humana, la calidad de una voz ni un nivel oficial.
 
@@ -73,9 +73,16 @@ Ejecutadas el 2027-01-01 sobre `c01f6078`, en Linux con Node 26.13.1 y las depen
 
 ## Pruebas de interfaz
 
-`npm run test:ui` y `npm run measure:static` no se han ejecutado: necesitan un navegador y el entorno local no lo tiene. Corren en GitHub Actions cuando la rama se sube. Hasta entonces no se sabe si las fichas de HSK 6 caben en una pantalla de 360 px ni si el índice lateral nuevo funciona en los tres navegadores.
+`npm run test:ui` se ejecuta en GitHub Actions, porque el entorno local no tiene navegadores. Cada vuelta usa Chromium, Firefox y WebKit. El flujo no publica nada fuera de `main`.
 
-Sí se comparó el largo de las palabras. Ninguna palabra de una explicación en español o en inglés es más larga que las que ya había y caben, y ningún término chino pasa de cuatro caracteres.
+| Ejecución | Commit | Resultado |
+| --- | --- | --- |
+| [53225609429](https://github.com/adndvlp/IDiom/actions/runs/53225609429) | `b23a811c` | No llega a las pruebas: al compilar se acaban los 4 GB de memoria que Node usa por omisión. Se canceló |
+| [53226591793](https://github.com/adndvlp/IDiom/actions/runs/53226591793) | `b543a137` | 1170 pasan, 0 fallan, 6 omitidas; el nivel entero, con más memoria para compilar |
+
+Las pruebas abren en 360 px las 3 436 fichas y los 297 índices de lección en español, y comprueban que nada se salga de la pantalla. En inglés no se abre cada ficha a ese ancho. Se comparó el largo de las palabras de las explicaciones, y en HSK 6 ninguna en inglés es más larga que las que ya había.
+
+Compilar el sitio llega a 5,3 GB de memoria. `npm run build` permite ahora hasta 8 GB, como explica el [ADR 0018](../adrs/0018-peso-del-sitio.md#cuánto-cabe). Ningún trabajo pasa de 17 minutos; el límite de cada uno es de 25.
 
 ## Peso
 
@@ -91,7 +98,6 @@ Una ficha de HSK 6 pesa 45 KB de media, más que las 35 KB de HSK 5, porque llev
 
 ## Sin comprobar
 
-- La interfaz en un navegador, como dice [Pruebas de interfaz](#pruebas-de-interfaz).
 - La estructura del examen nuevo. Está en otro documento oficial, que no se ha podido leer.
 - La lectura de una persona nativa o de un docente.
 - El uso en una clase real.
